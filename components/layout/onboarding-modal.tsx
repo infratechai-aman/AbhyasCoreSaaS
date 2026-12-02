@@ -333,4 +333,3 @@ export function OnboardingModal() {
     </div>
   );
 }
-}
