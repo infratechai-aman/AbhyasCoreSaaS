@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
+import { PRICING, getYearlyPrice, getYearlySavingsPercent, resolveUserRevenue } from "@/lib/pricing";
 
 export default function SettingsPage() {
   const { userData, user } = useAuth();
@@ -95,7 +96,17 @@ export default function SettingsPage() {
     return date.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
   };
 
-  const planPrice = isYearly ? "₹399" : isWeekly ? "₹7" : "₹49";
+  const isReferredUser = !!userData?.referredBy;
+  const effectiveYearlyPrice = getYearlyPrice(isReferredUser);
+  const yearlySavingsPercent = getYearlySavingsPercent(isReferredUser);
+  const resolvedAmount = resolveUserRevenue(userData);
+  const planPrice = resolvedAmount > 0
+    ? `₹${resolvedAmount}`
+    : isYearly
+      ? `₹${effectiveYearlyPrice}`
+      : isWeekly
+        ? `₹${PRICING.WEEKLY}`
+        : `₹${PRICING.MONTHLY}`;
   const billingCycle = isYearly ? "year" : isWeekly ? "week" : "month";
 
   const handleCancelSubscription = async () => {
@@ -208,7 +219,7 @@ export default function SettingsPage() {
                 >
                   <div>
                     <span className="text-[14px] font-bold text-slate-900">Change plan</span>
-                    <p className="text-[11px] text-slate-500">Switch to Yearly and save 32%</p>
+                    <p className="text-[11px] text-slate-500">Switch to Yearly and save {yearlySavingsPercent}%</p>
                   </div>
                   <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-slate-600 transition-colors" />
                 </button>
@@ -222,7 +233,7 @@ export default function SettingsPage() {
                   >
                     <div className="text-left">
                       <span className="text-[14px] font-bold">Upgrade to Pro</span>
-                      <p className="text-[11px] text-indigo-200">₹7/week · ₹49/month · ₹399/year — unlock everything</p>
+                      <p className="text-[11px] text-indigo-200">₹{PRICING.WEEKLY}/week · ₹{PRICING.MONTHLY}/month · ₹{effectiveYearlyPrice}/year — unlock everything</p>
                     </div>
                     <ArrowUpRight className="w-4 h-4 text-indigo-200 group-hover:text-white transition-colors" />
                   </button>

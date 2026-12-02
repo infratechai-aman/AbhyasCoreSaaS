@@ -17,10 +17,16 @@ import {
 } from "lucide-react";
 import { auth } from "@/lib/firebase";
 import { signInWithEmailAndPassword } from "firebase/auth";
+import { captureReferralFromUrl } from "@/lib/referral";
 
 export default function LoginPage() {
   const router = useRouter();
   const { signInWithGoogle, user } = useAuth();
+
+  // Capture any ?ref= param if present on login URL
+  useEffect(() => {
+    captureReferralFromUrl();
+  }, []);
 
   // Redirect already-logged-in users to dashboard
   useEffect(() => {

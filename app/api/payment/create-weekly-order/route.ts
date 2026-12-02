@@ -3,7 +3,9 @@ import Razorpay from 'razorpay';
 import { requireAuth } from '@/lib/auth-middleware';
 import { adminDb } from '@/lib/firebase-admin';
 import { isRateLimited } from '@/lib/rate-limit';
+import { PRICING } from '@/lib/pricing';
 
+const PENDING_ORDER_TTL_MS = 30 * 60 * 1000;
 
 export async function POST(req: Request) {
   try {
@@ -18,13 +20,14 @@ export async function POST(req: Request) {
 
     const userId = authResult.uid;
     const userEmail = authResult.email;
+    let userData: FirebaseFirestore.DocumentData | undefined;
 
     // 3. Enforce one-time-per-account rule using Admin SDK
     if (adminDb) {
       const userSnap = await adminDb.collection('users').doc(userId).get();
       if (userSnap.exists) {
-        const data = userSnap.data();
-        if (data?.weeklyPassUsed === true) {
+        userData = userSnap.data();
+        if (userData?.weeklyPassUsed === true) {
           return NextResponse.json(
             { error: 'Weekly Pass has already been used on this account. Upgrade to Pro Monthly.' },
             { status: 403 }
@@ -38,16 +41,49 @@ export async function POST(req: Request) {
       key_secret: process.env.RAZORPAY_KEY_SECRET!,
     });
 
+    // 4. Reuse recent unpaid Weekly Pass order so duplicate clicks don't spawn extra orders
+    const pendingOrder = userData?.pendingWeeklyOrder;
+    if (
+      pendingOrder?.orderId &&
+      typeof pendingOrder.createdAt === 'number' &&
+      Date.now() - pendingOrder.createdAt < PENDING_ORDER_TTL_MS
+    ) {
+      try {
+        const existingOrder: any = await razorpay.orders.fetch(pendingOrder.orderId);
+        if (existingOrder && existingOrder.status === 'created') {
+          return NextResponse.json({
+            orderId: existingOrder.id,
+            amount: existingOrder.amount,
+            currency: existingOrder.currency,
+            reused: true,
+          });
+        }
+      } catch {
+        // Proceed to create a fresh order
+      }
+    }
+
     const order = await razorpay.orders.create({
-      amount: 700, // ₹7 in paise
+      amount: PRICING.WEEKLY * 100, // ₹7 in paise
       currency: 'INR',
       receipt: `weekly_${userId}_${Date.now()}`,
       notes: {
         user_id: userId,
         user_email: userEmail,
         plan_type: 'weekly_pass',
+        plan_price: String(PRICING.WEEKLY),
       },
     });
+
+    if (adminDb && userData) {
+      await adminDb.collection('users').doc(userId).update({
+        pendingWeeklyOrder: {
+          orderId: order.id,
+          createdAt: Date.now(),
+        },
+        updatedAt: new Date().toISOString(),
+      }).catch(() => {});
+    }
 
     return NextResponse.json({
       orderId: order.id,

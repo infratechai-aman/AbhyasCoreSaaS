@@ -22,6 +22,8 @@ import {
 } from "lucide-react";
 import { Footer } from "@/components/layout/footer";
 import { pricing } from "@/lib/data";
+import { captureReferralFromUrl } from "@/lib/referral";
+import { PRICING, getYearlySavingsPercent } from "@/lib/pricing";
 
 /* ─── theme tokens ─── */
 const homeTheme = {
@@ -157,7 +159,8 @@ export default function HomePage() {
   const [isPromo, setIsPromo] = useState(false);
 
   useEffect(() => {
-    if (typeof window !== "undefined" && window.location.search.includes("ref=")) {
+    const ref = captureReferralFromUrl();
+    if (ref) {
       setIsPromo(true);
     }
   }, []);
@@ -175,7 +178,7 @@ export default function HomePage() {
             "operatingSystem": "Web",
             "offers": {
               "@type": "Offer",
-              "price": "399",
+              "price": "899",
               "priceCurrency": "INR"
             },
             "aggregateRating": {
@@ -506,8 +509,20 @@ export default function HomePage() {
                  </h2>
               </div>
 
-              <div className="grid gap-8 lg:grid-cols-3 max-w-[1200px] mx-auto">
-                 {pricing.map((plan, index) => (
+              <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4 max-w-[1360px] mx-auto">
+                 {pricing.map((plan, index) => {
+                    const isMonthly = plan.planKey === "pro_monthly";
+                    const isYearly = plan.planKey === "pro_yearly";
+                    const isWeekly = plan.planKey === "weekly_pass";
+                    const yearlySavings = getYearlySavingsPercent(isPromo);
+                    const checkoutHref =
+                      plan.planKey === "pro_monthly"
+                        ? `/dashboard?checkout=Pro%20Monthly${isPromo ? "&referred=1" : "&direct=1"}`
+                        : plan.planKey === "pro_yearly"
+                        ? `/dashboard?checkout=Pro%20Yearly${isPromo ? "&referred=1" : "&direct=1"}`
+                        : "/dashboard";
+
+                    return (
                     <motion.div 
                        key={plan.name}
                        initial={{ opacity: 0, y: 30 }}
@@ -515,55 +530,67 @@ export default function HomePage() {
                        viewport={{ once: true }}
                        transition={{ delay: index * 0.1 }}
                        className={`relative overflow-hidden rounded-[32px] p-[1px] ${
-                         index === 1
+                         isMonthly || isYearly
                            ? "bg-[linear-gradient(135deg,#7c3aed,#4f46e5,#22d3ee)] shadow-[0_20px_60px_rgba(99,102,241,0.15)]"
-                           : index === 2
+                           : isWeekly
                            ? "bg-[linear-gradient(135deg,#f59e0b,#d97706,#f97316)] shadow-[0_20px_60px_rgba(245,158,11,0.15)]"
                            : "bg-[linear-gradient(180deg,#e2e8f0,#cbd5e1)] shadow-sm"
                        }`}
                     >
-                       <div className={`flex flex-col h-full rounded-[31px] p-8 ${
-                         index === 1
+                       <div className={`flex flex-col h-full rounded-[31px] p-7 ${
+                         isMonthly || isYearly
                            ? "bg-[linear-gradient(180deg,#0e1433,#171d42)] text-white"
-                           : index === 2
+                           : isWeekly
                            ? "bg-[linear-gradient(180deg,#1c1008,#2d1a00)] text-white"
                            : "bg-white text-slate-950"
                        }`}>
                           <div>
-                             {index === 2 && (
+                             {isWeekly && (
                                <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/20 text-amber-400 px-3 py-1 text-[10px] font-bold uppercase tracking-widest mb-3">
                                  ⚡ One-Time · No Auto-Renewal
                                </div>
                              )}
-                             {index === 1 && (
+                             {isMonthly && (
                                <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/20 text-indigo-300 px-3 py-1 text-[10px] font-bold uppercase tracking-widest mb-3">
                                  {isPromo ? "🏷️ Referral Link Active" : "★ Most Popular"}
                                </div>
                              )}
+                             {isYearly && (
+                               <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 text-emerald-300 px-3 py-1 text-[10px] font-bold uppercase tracking-widest mb-3">
+                                 {isPromo ? `🏷️ Referral Offer · Save ${yearlySavings}%` : `★ Best Value · Save ${yearlySavings}%`}
+                               </div>
+                             )}
                              <div className={`text-[12px] font-bold uppercase tracking-[0.2em] ${
-                               index === 1 ? "text-indigo-300" : index === 2 ? "text-amber-400" : "text-indigo-600"
+                               isMonthly || isYearly ? "text-indigo-300" : isWeekly ? "text-amber-400" : "text-indigo-600"
                              }`}>{plan.name}</div>
-                             <div className="mt-4 font-display text-[46px] font-bold tracking-tight">
-                               {plan.price}
+                             <div className="mt-4 font-display text-[40px] font-bold tracking-tight flex items-baseline gap-2.5 flex-wrap">
+                               {isYearly && isPromo ? (
+                                 <>
+                                   <span>₹{PRICING.YEARLY_REFERRAL}/yr</span>
+                                   <span className="text-[20px] text-indigo-300/60 line-through font-semibold">₹{PRICING.YEARLY}</span>
+                                 </>
+                               ) : (
+                                 plan.price
+                               )}
                              </div>
-                             <p className={`mt-4 text-[14px] leading-relaxed font-medium ${
-                               index === 1 ? "text-indigo-100/78" : index === 2 ? "text-amber-100/70" : "text-slate-500"
+                             <p className={`mt-4 text-[13px] leading-relaxed font-medium ${
+                               isMonthly || isYearly ? "text-indigo-100/78" : isWeekly ? "text-amber-100/70" : "text-slate-500"
                              }`}>
-                               {isPromo && index === 1 
-                                 ? "Referral benefit: No 7-day trial. Your plan starts immediately with full autopay." 
-                                 : isPromo && index === 2
-                                 ? "Referral benefit: No 7-day trial. Your plan starts immediately with full autopay."
+                               {isPromo && isMonthly
+                                 ? `Referral benefit active: Starts immediately at ₹${PRICING.MONTHLY}/mo with autopay.`
+                                 : isPromo && isYearly
+                                 ? `Referral discount unlocked: ₹${PRICING.YEARLY_REFERRAL}/yr instead of ₹${PRICING.YEARLY}/yr. Starts immediately.`
                                  : plan.description}
                              </p>
                           </div>
                           
-                          <div className="mt-8 space-y-4 mb-10 flex-1">
+                          <div className="mt-8 space-y-3.5 mb-8 flex-1">
                              {plan.features.map((feature) => (
-                               <div key={feature} className="flex items-start gap-3 text-[14px] font-medium leading-relaxed">
+                               <div key={feature} className="flex items-start gap-3 text-[13px] font-medium leading-relaxed">
                                   <div className={`mt-0.5 rounded-full p-1 shrink-0 ${
-                                    index === 1
+                                    isMonthly || isYearly
                                       ? "bg-indigo-500/20 text-indigo-200"
-                                      : index === 2
+                                      : isWeekly
                                       ? "bg-amber-500/20 text-amber-300"
                                       : "bg-indigo-50 text-indigo-600"
                                   }`}>
@@ -575,21 +602,22 @@ export default function HomePage() {
                           </div>
 
                           <div className="mt-auto">
-                             <Link href="/dashboard" className="block w-full">
+                             <Link href={checkoutHref} className="block w-full">
                                 <button className={`w-full py-3.5 rounded-2xl text-[14px] font-bold transition-all ${
-                                   index === 1
+                                   isMonthly || isYearly
                                      ? "bg-white text-slate-900 hover:bg-indigo-50 shadow-[0_0_20px_rgba(255,255,255,0.15)] hover:scale-[1.02]"
-                                     : index === 2
+                                     : isWeekly
                                      ? "bg-amber-500 text-white hover:bg-amber-400 shadow-[0_0_20px_rgba(245,158,11,0.25)] hover:scale-[1.02]"
                                      : "bg-[linear-gradient(135deg,#7c3aed,#4f46e5)] text-white hover:shadow-[0_10px_20px_rgba(99,102,241,0.2)] hover:scale-[1.02]"
                                 }`}>
-                                   {plan.cta}
+                                   {isPromo && isYearly ? `Get Yearly at ₹${PRICING.YEARLY_REFERRAL}` : isPromo && isMonthly ? `Get Pro at ₹${PRICING.MONTHLY}/mo` : plan.cta}
                                 </button>
                              </Link>
                           </div>
                        </div>
                     </motion.div>
-                 ))}
+                    );
+                 })}
               </div>
 
            </div>

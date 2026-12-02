@@ -23,12 +23,25 @@ import { doc, setDoc, getDoc } from "firebase/firestore";
 import { Suspense } from "react";
 import { validateRegistrationEmail } from "@/lib/disposable-emails";
 import { useAuth } from "@/lib/auth-context";
+import { captureReferralFromUrl, getStoredReferralCode, persistReferralCode } from "@/lib/referral";
+import { PRICING } from "@/lib/pricing";
 
 function RegisterForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { user } = useAuth();
-  const referredBy = searchParams.get("ref") || "";
+  const urlRef = searchParams.get("ref") || "";
+  const [activeRef, setActiveRef] = useState(urlRef.trim());
+
+  useEffect(() => {
+    if (urlRef.trim()) {
+      const saved = persistReferralCode(urlRef);
+      if (saved) setActiveRef(saved);
+    } else {
+      const captured = captureReferralFromUrl();
+      if (captured) setActiveRef(captured);
+    }
+  }, [urlRef]);
 
   // Redirect already-logged-in users to dashboard
   useEffect(() => {
@@ -87,8 +100,8 @@ function RegisterForm() {
       // Update Auth Profile
       await updateProfile(user, { displayName: trimmedName });
 
-      // Use the referral code from the URL directly. The backend will validate it later.
-      let finalReferredBy = referredBy ? referredBy.trim() : null;
+      // Use the referral code from the URL or persisted storage. The backend will validate it later.
+      const finalReferredBy = (urlRef || activeRef || getStoredReferralCode() || "").trim() || null;
       
       // Check if user doc already exists (leftover from testing or auth-context race condition)
       const userDoc = await getDoc(doc(db, "users", user.uid));
@@ -135,8 +148,8 @@ function RegisterForm() {
       // check if user document already exists
       const userDoc = await getDoc(doc(db, "users", user.uid));
       if (!userDoc.exists() || !userDoc.data()?.targetExam) {
-        // Use the referral code from the URL directly.
-        let finalReferredBy = referredBy ? referredBy.trim() : null;
+        // Use the referral code from the URL or persisted storage.
+        const finalReferredBy = (urlRef || activeRef || getStoredReferralCode() || "").trim() || null;
 
         await setDoc(doc(db, "users", user.uid), {
           name: user.displayName || "Aspirant",
@@ -149,6 +162,10 @@ function RegisterForm() {
           ...(!userDoc.exists() && { subscription: { plan: "Free", status: "none" } }),
           ...(finalReferredBy && { referredBy: finalReferredBy })
         }, { merge: true });
+
+        if (finalReferredBy) {
+          try { sessionStorage.setItem("abhyas_referred", "1"); } catch {}
+        }
       }
       
       router.push("/dashboard");
@@ -178,6 +195,12 @@ function RegisterForm() {
           </Link>
           <h1 className="text-xl font-bold text-slate-800 tracking-tight">Create Your Account</h1>
           <p className="text-slate-500 text-sm mt-1">Join 50,000+ aspirants preparing smarter with AI</p>
+          {activeRef && (
+            <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 text-[12px] font-bold text-emerald-700">
+              <Sparkles className="w-3.5 h-3.5" />
+              Referral &ldquo;{activeRef}&rdquo; applied — Pro Yearly at ₹{PRICING.YEARLY_REFERRAL}/yr
+            </div>
+          )}
         </div>
 
         {/* Card */}

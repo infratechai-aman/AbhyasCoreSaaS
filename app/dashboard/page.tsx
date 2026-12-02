@@ -9,6 +9,7 @@ import { Syllabus } from "@/lib/syllabus";
 import { useAuth } from "@/lib/auth-context";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { useRazorpay } from "@/lib/hooks/useRazorpay";
+import { PRICING, getYearlyPrice, getYearlySavingsPercent } from "@/lib/pricing";
 import { X, CheckCircle, AlertTriangle, Timer } from "lucide-react";
 import { 
   FileText, 
@@ -30,7 +31,8 @@ function DashboardContent() {
   const router = useRouter();
   const { userData, user } = useAuth();
   const searchParams = useSearchParams();
-  const { openCheckout } = useRazorpay();
+  const { openCheckout, ensureReady } = useRazorpay();
+  const paymentInFlightRef = useRef(false);
   const [quickTestOpen, setQuickTestOpen] = useState(false);
   const [generating, setGenerating] = useState(false);
   const [isProcessingPayment, setIsProcessingPayment] = useState(false);
@@ -86,17 +88,31 @@ function DashboardContent() {
 
   // Pro features check — use centralized hook that handles expiry
   const { isPro: isPremium } = usePremium();
+  const isReferredUser = !!userData?.referredBy;
+  const yearlyPrice = getYearlyPrice(isReferredUser);
+  const yearlySavingsPercent = getYearlySavingsPercent(isReferredUser);
 
   const handleCheckout = async (planType: "monthly" | "yearly" = "monthly", skipTrial: boolean = false) => {
-    if (isDebouncing) return;
+    if (isDebouncing || paymentInFlightRef.current) return;
+    paymentInFlightRef.current = true;
     setIsDebouncing(true);
-    setTimeout(() => setIsDebouncing(false), 3000); // 3-second lockout
+    setTimeout(() => setIsDebouncing(false), 3000);
 
     // Determine if this is a direct purchase (no trial)
-    const isDirect = skipTrial || !!userData?.referredBy;
+    const isDirect = skipTrial || isReferredUser;
 
     try {
       setIsProcessingPayment(true);
+
+      // Wait for Razorpay checkout.js BEFORE creating any backend subscription/order
+      const sdkReady = await ensureReady(8000);
+      if (!sdkReady) {
+        setToast({ message: "Payment gateway is loading slowly. Please check your connection and try again.", type: "error" });
+        setIsProcessingPayment(false);
+        paymentInFlightRef.current = false;
+        return;
+      }
+
       // Use authenticated fetch — server will use the token to identify the user
       const res = await authenticatedFetch("/api/payment/create-subscription", {
         method: "POST",
@@ -108,10 +124,11 @@ function DashboardContent() {
       if (data.error) {
         setToast({ message: "Payment initialization failed: " + data.error, type: "error" });
         setIsProcessingPayment(false);
+        paymentInFlightRef.current = false;
         return;
       }
 
-      const priceLabel = planType === 'yearly' ? '399/year' : '49/month';
+      const priceLabel = planType === 'yearly' ? `${yearlyPrice}/year` : `${PRICING.MONTHLY}/month`;
 
       openCheckout({
         type: "subscription",
@@ -119,47 +136,66 @@ function DashboardContent() {
         name: "AbhyasCore Pro",
         description: isDirect
           ? `AbhyasCore Pro — ₹${priceLabel} with autopay`
-          : `₹7 for 7-day trial, then ₹${priceLabel}`,
+          : `₹${PRICING.TRIAL_UPFRONT} for ${PRICING.TRIAL_DAYS}-day trial, then ₹${priceLabel}`,
         prefill: {
           name: userData?.displayName || userData?.name || "Aspirant",
           email: userData?.email || "",
         },
         onSuccess: async (response) => {
-          // Verify payment signature — server writes subscription via Admin SDK
-          const verifyRes = await authenticatedFetch("/api/payment/verify", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ ...response, planType }),
-          });
-          const verifyData = await verifyRes.json();
+          try {
+            const verifyRes = await authenticatedFetch("/api/payment/verify", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ ...response, planType }),
+            });
+            const verifyData = await verifyRes.json();
 
-          setIsProcessingPayment(false);
-          if (verifyData.success) {
-            setToast({ message: `Payment successful! Your Pro plan is now active.`, type: "success" });
-            setTimeout(() => window.location.reload(), 1500);
-          } else {
-            setToast({ message: "Payment verified but activation failed. Contact support.", type: "error" });
+            if (verifyData.success) {
+              setToast({ message: `Payment successful! Your Pro plan is now active.`, type: "success" });
+              setTimeout(() => window.location.reload(), 1500);
+            } else {
+              setToast({ message: "Payment verified but activation failed. Contact support.", type: "error" });
+            }
+          } finally {
+            setIsProcessingPayment(false);
+            paymentInFlightRef.current = false;
           }
         },
         onError: () => {
           setIsProcessingPayment(false);
+          paymentInFlightRef.current = false;
           setToast({ message: "Payment failed or cancelled.", type: "error" });
-        }
+        },
+        onDismiss: () => {
+          setIsProcessingPayment(false);
+          paymentInFlightRef.current = false;
+        },
       });
 
     } catch (e) {
       console.error(e);
       setIsProcessingPayment(false);
+      paymentInFlightRef.current = false;
     }
   };
 
   const handleWeeklyPass = async () => {
-    if (isDebouncing) return;
+    if (isDebouncing || paymentInFlightRef.current) return;
+    paymentInFlightRef.current = true;
     setIsDebouncing(true);
     setTimeout(() => setIsDebouncing(false), 3000);
 
     try {
       setIsProcessingPayment(true);
+
+      const sdkReady = await ensureReady(8000);
+      if (!sdkReady) {
+        setToast({ message: "Payment gateway is loading slowly. Please check your connection and try again.", type: "error" });
+        setIsProcessingPayment(false);
+        paymentInFlightRef.current = false;
+        return;
+      }
+
       const res = await authenticatedFetch("/api/payment/create-weekly-order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -170,6 +206,7 @@ function DashboardContent() {
       if (data.error) {
         setToast({ message: data.error, type: "error" });
         setIsProcessingPayment(false);
+        paymentInFlightRef.current = false;
         return;
       }
 
@@ -179,24 +216,48 @@ function DashboardContent() {
         amount: data.amount,
         currency: data.currency || "INR",
         name: "AbhyasCore Weekly Pass",
-        description: "₹7 — 7 days of full Pro access. One-time, no auto-renewal.",
+        description: `₹${PRICING.WEEKLY} — ${PRICING.TRIAL_DAYS} days of full Pro access. One-time, no auto-renewal.`,
         prefill: {
           name: userData?.displayName || userData?.name || "Aspirant",
           email: userData?.email || "",
         },
-        onSuccess: async () => {
-          setIsProcessingPayment(false);
-          setToast({ message: "Weekly Pass activated! Enjoy 7 days of Pro access.", type: "success" });
-          setTimeout(() => window.location.reload(), 1500);
+        onSuccess: async (response) => {
+          try {
+            const verifyRes = await authenticatedFetch("/api/payment/verify", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ ...response, planType: "weekly" }),
+            });
+            const verifyData = await verifyRes.json();
+            if (verifyData.success) {
+              setToast({ message: "Weekly Pass activated! Enjoy 7 days of Pro access.", type: "success" });
+              setTimeout(() => window.location.reload(), 1500);
+            } else {
+              setToast({ message: "Payment captured. Syncing your Weekly Pass shortly.", type: "success" });
+              setTimeout(() => window.location.reload(), 2000);
+            }
+          } catch {
+            setToast({ message: "Weekly Pass activated! Enjoy 7 days of Pro access.", type: "success" });
+            setTimeout(() => window.location.reload(), 1500);
+          } finally {
+            setIsProcessingPayment(false);
+            paymentInFlightRef.current = false;
+          }
         },
         onError: () => {
           setIsProcessingPayment(false);
+          paymentInFlightRef.current = false;
           setToast({ message: "Payment failed or cancelled.", type: "error" });
+        },
+        onDismiss: () => {
+          setIsProcessingPayment(false);
+          paymentInFlightRef.current = false;
         },
       });
     } catch (e) {
       console.error(e);
       setIsProcessingPayment(false);
+      paymentInFlightRef.current = false;
     }
   };
 
@@ -211,26 +272,29 @@ function DashboardContent() {
     if (isProcessingPayment || checkoutTriggered.current) return;
 
     if (checkoutIntent) {
+      // Strip query params so refreshing /dashboard never re-creates Razorpay orders
+      router.replace("/dashboard", { scroll: false });
+
       // Don't trigger if they already have this exact plan
       if (userData?.subscription?.plan === checkoutIntent) return;
 
       checkoutTriggered.current = true;
       if (isReferredFromUrl || userData?.referredBy) {
-        // Referred users: show the Pro modal first
+        // Referred users: show the Pro modal with their ₹699/yr offer
         setSelectedProPlan(checkoutIntent === "Pro Yearly" ? "yearly" : "monthly");
-        setTimeout(() => setShowProModal(true), 600);
+        setTimeout(() => setShowProModal(true), 300);
       } else {
         // direct=1 means user clicked upgrade from sidebar/settings/lock-screen → skip trial
         // No direct param means user came from onboarding ₹7 trial flow
         const shouldSkipTrial = isDirectFromUrl;
         if (checkoutIntent === "Pro Monthly") {
-          setTimeout(() => handleCheckout("monthly", shouldSkipTrial), 800);
+          setTimeout(() => handleCheckout("monthly", shouldSkipTrial), 300);
         } else if (checkoutIntent === "Pro Yearly") {
-          setTimeout(() => handleCheckout("yearly", shouldSkipTrial), 800);
+          setTimeout(() => handleCheckout("yearly", shouldSkipTrial), 300);
         }
       }
     }
-  }, [checkoutIntent, isProcessingPayment, isPremium, userData, user]);
+  }, [checkoutIntent, isProcessingPayment, isPremium, userData, user, router, isReferredFromUrl, isDirectFromUrl]);
 
   const startTest = () => {
     setGenerating(true);
@@ -400,10 +464,10 @@ function DashboardContent() {
                    </button>
                  )}
                  <button onClick={() => handleCheckout("monthly", true)} disabled={isProcessingPayment} className="w-full py-2 rounded-lg border border-indigo-200 text-indigo-700 text-[12px] font-bold tracking-wide hover:bg-indigo-50 disabled:opacity-50 transition-colors flex items-center justify-center gap-2">
-                   <Zap className="w-3.5 h-3.5" /> Pro (₹49/mo)
+                   <Zap className="w-3.5 h-3.5" /> Pro (₹{PRICING.MONTHLY}/mo)
                  </button>
                  <button onClick={() => handleCheckout("yearly", true)} disabled={isProcessingPayment} className="w-full py-2 rounded-lg bg-indigo-600 text-white text-[12px] font-bold tracking-wide hover:bg-indigo-700 disabled:opacity-50 transition-colors flex items-center justify-center gap-2">
-                   <Crown className="w-3.5 h-3.5" /> Pro (₹399/yr)
+                   <Crown className="w-3.5 h-3.5" /> Pro (₹{yearlyPrice}/yr){isReferredUser ? " · Referral" : ""}
                  </button>
                </div>
             ) : (
@@ -568,7 +632,7 @@ function DashboardContent() {
               >
                 <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Monthly</div>
                 <div className="flex items-baseline gap-1">
-                  <span className={`text-[20px] font-black ${selectedProPlan === "monthly" ? "text-indigo-700" : "text-slate-800"}`}>₹49</span>
+                  <span className={`text-[20px] font-black ${selectedProPlan === "monthly" ? "text-indigo-700" : "text-slate-800"}`}>₹{PRICING.MONTHLY}</span>
                   <span className="text-[11px] text-slate-400 font-semibold">/month</span>
                 </div>
                 {selectedProPlan === "monthly" && (
@@ -585,10 +649,13 @@ function DashboardContent() {
                     : "border-slate-200 bg-white hover:border-slate-300"
                 }`}
               >
-                <div className="absolute -top-2 right-2.5 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[8px] font-bold tracking-wider">SAVE 32%</div>
+                <div className="absolute -top-2 right-2.5 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[8px] font-bold tracking-wider">SAVE {yearlySavingsPercent}%</div>
                 <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Yearly</div>
-                <div className="flex items-baseline gap-1">
-                  <span className={`text-[20px] font-black ${selectedProPlan === "yearly" ? "text-indigo-700" : "text-slate-800"}`}>₹399</span>
+                <div className="flex items-baseline gap-1.5 flex-wrap">
+                  <span className={`text-[20px] font-black ${selectedProPlan === "yearly" ? "text-indigo-700" : "text-slate-800"}`}>₹{yearlyPrice}</span>
+                  {isReferredUser && (
+                    <span className="text-[11px] text-slate-400 line-through font-semibold">₹{PRICING.YEARLY}</span>
+                  )}
                   <span className="text-[11px] text-slate-400 font-semibold">/year</span>
                 </div>
                 {selectedProPlan === "yearly" && (
@@ -631,7 +698,7 @@ function DashboardContent() {
                 disabled={isProcessingPayment}
                 className="w-full flex items-center justify-center gap-2 py-3.5 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 disabled:opacity-50 text-white rounded-[14px] font-bold text-[15px] transition-all shadow-xl shadow-indigo-500/25 hover:scale-[1.01]"
               >
-                <Crown className="w-4.5 h-4.5" /> Go Pro Now — ₹{selectedProPlan === "yearly" ? "399/yr" : "49/mo"}
+                <Crown className="w-4.5 h-4.5" /> Go Pro Now — ₹{selectedProPlan === "yearly" ? `${yearlyPrice}/yr` : `${PRICING.MONTHLY}/mo`}
               </button>
 
               {/* Skip Option */}

@@ -122,17 +122,17 @@ export const pricing = [
   },
   {
     name: "Pro Monthly",
-    price: "₹49/mo",
-    description: "₹7 trial for 7 days, then ₹49/mo auto-billed. Cancel anytime before Day 7 to pay nothing more.",
-    features: ["Unlimited mock tests", "Full AI Tutor access (40k tokens/day)", "Deep analytics & rank prediction", "Revision mode and bookmarks", "Custom Exam Builder (5/day)"],
+    price: "₹99/mo",
+    description: "₹7 trial for 7 days, then ₹99/mo auto-billed. Cancel anytime before Day 7 to pay nothing more.",
+    features: ["Unlimited mock tests", "Full AI Tutor access (40k tokens/day)", "Deep analytics & rank prediction", "Revision mode and bookmarks", "Custom Exam Builder (10/day)"],
     cta: "Start ₹7 Trial",
     planKey: "pro_monthly",
   },
   {
     name: "Pro Yearly",
-    price: "₹399/yr",
-    description: "₹7 trial for 7 days, then ₹399/yr auto-billed. Best value for serious long-term preparation.",
-    features: ["All Pro features", "Full AI Tutor access (40k tokens/day)", "Deep analytics & rank prediction", "Revision mode and bookmarks", "Custom Exam Builder (5/day)"],
+    price: "₹899/yr",
+    description: "₹7 trial for 7 days, then ₹899/yr auto-billed (or ₹699/yr via referral link). Best value for full-year prep.",
+    features: ["All Pro features", "Full AI Tutor access (40k tokens/day)", "Deep analytics & rank prediction", "Revision mode and bookmarks", "Custom Exam Builder (10/day)"],
     cta: "Start ₹7 Trial (Yearly)",
     planKey: "pro_yearly",
   },
@@ -154,9 +154,9 @@ export const adminRevenueData = [
 ];
 
 export const adminRecentUsers = [
-  { name: "Rahul Verma", email: "rahul.v@gmail.com", status: "Pro Monthly", joined: "Today", value: "₹49", referredBy: "DineshSir" },
+  { name: "Rahul Verma", email: "rahul.v@gmail.com", status: "Pro Monthly", joined: "Today", value: "₹99", referredBy: "DineshSir" },
   { name: "Sneha Reddy", email: "sneha.reddy@yahoo.com", status: "Weekly Pass", joined: "Yesterday", value: "₹7", referredBy: "AmanT" },
   { name: "Aditya Singh", email: "aditya_s@outlook.com", status: "Free", joined: "Yesterday", value: "₹0", referredBy: null },
-  { name: "Ananya Patel", email: "ananya.p_2026@gmail.com", status: "Pro Monthly", joined: "2 days ago", value: "₹49", referredBy: "DineshSir" },
+  { name: "Ananya Patel", email: "ananya.p_2026@gmail.com", status: "Pro Monthly", joined: "2 days ago", value: "₹99", referredBy: "DineshSir" },
   { name: "Karan S.", email: "karan.s@gmail.com", status: "Weekly Pass", joined: "3 days ago", value: "₹7", referredBy: "PhysicsWallah" },
 ];

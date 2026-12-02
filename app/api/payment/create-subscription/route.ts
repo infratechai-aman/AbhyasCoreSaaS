@@ -4,6 +4,14 @@ import { requireAuth } from '@/lib/auth-middleware';
 import { adminDb } from '@/lib/firebase-admin';
 import { isRateLimited } from '@/lib/rate-limit';
 import { parseBodyWithLimit } from '@/lib/body-limit';
+import {
+  findPromoCodeDoc,
+  getRazorpayPlanConfig,
+  isPromoValid,
+} from '@/lib/payment-server';
+import { PRICING } from '@/lib/pricing';
+
+const PENDING_SUB_TTL_MS = 30 * 60 * 1000; // 30 minutes
 
 export async function POST(req: Request) {
   try {
@@ -23,104 +31,133 @@ export async function POST(req: Request) {
 
     const body = await parseBodyWithLimit(req, '256kb');
     if (body instanceof NextResponse) return body;
-    const { planType = 'monthly', skipTrial = false } = body;
+    const rawPlanType = body.planType === 'yearly' ? 'yearly' : 'monthly';
+    const skipTrial = Boolean(body.skipTrial);
 
-    // Use authenticated user's identity — ignore client-supplied userId/email
     const userId = authResult.uid;
     const userEmail = authResult.email;
 
-    // Validate isReferred SERVER-SIDE from Firestore (don't trust client)
+    // 3. Validate referral status SERVER-SIDE without consuming promo quota yet.
+    //    Quota (promo_codes.currentUses) is incremented only on verified/captured payment.
     let isReferred = false;
+    let referralCode = '';
+    let userData: FirebaseFirestore.DocumentData | undefined;
+
     if (adminDb) {
       const userSnap = await adminDb.collection('users').doc(userId).get();
       if (userSnap.exists) {
-        const data = userSnap.data();
-        const referralCode = data?.referredBy;
-        if (referralCode) {
-          // SECURITY (VULN-07): Use transaction to prevent TOCTOU race condition
-          const { FieldValue } = await import('firebase-admin/firestore');
-          const promoRef = adminDb.collection('promo_codes').doc(referralCode);
+        userData = userSnap.data();
+        const rawCode = typeof userData?.referredBy === 'string' ? userData.referredBy.trim() : '';
+        if (rawCode) {
           try {
-            isReferred = await adminDb.runTransaction(async (tx) => {
-              const promoSnap = await tx.get(promoRef);
-              if (!promoSnap.exists) return false;
-              const promo = promoSnap.data();
-              const maxUses = promo?.maxUses || 500;
-              const currentUses = promo?.currentUses || 0;
-              if (currentUses >= maxUses || promo?.active === false) return false;
-              tx.update(promoRef, { currentUses: FieldValue.increment(1) });
-              return true;
-            });
-          } catch (txErr) {
-            console.error('[create-subscription] Promo transaction failed:', txErr);
-            // Treat as non-referred on error
+            const promo = await findPromoCodeDoc(adminDb, rawCode);
+            if (promo && isPromoValid(promo.data)) {
+              isReferred = true;
+              referralCode = promo.ref.id;
+            }
+          } catch (promoErr) {
+            console.error('[create-subscription] Promo lookup failed:', promoErr);
           }
         }
       }
     }
 
-    const planId = planType === 'yearly' 
-      ? process.env.RAZORPAY_PLAN_YEARLY_399 
-      : process.env.RAZORPAY_PLAN_MONTHLY_49;
+    const planConfig = getRazorpayPlanConfig(rawPlanType, isReferred);
+    const { planId, planKey, priceInr, isReferralPrice, totalCount } = planConfig;
 
     if (!planId) {
+      console.error(`[create-subscription] Missing Razorpay plan ID for ${planKey} (referred=${isReferred})`);
       return NextResponse.json(
         { error: 'Plan ID not configured. Contact support.' },
         { status: 500 }
       );
     }
 
-    // Yearly plans: 10 renewals (10 years). Monthly: 120 renewals (10 years).
-    // Razorpay caps total_count at 100 per interval.
-    const totalCount = planType === 'yearly' ? 10 : 120;
+    const useTrial = !(isReferred || skipTrial);
 
-    // Referred users OR direct purchase: skip trial, go straight to full plan
-    // Otherwise: ₹7 upfront for 7-day trial, then auto-renew at plan price
-    if (isReferred || skipTrial) {
-      const subscription = await razorpay.subscriptions.create({
+    // 4. Reuse recent unpaid ('created') subscription for the same user/plan/mode
+    //    so double-clicks or modal dismissals do not pile up orphan Razorpay orders.
+    const pending = userData?.pendingSubscription;
+    if (
+      pending?.subscriptionId &&
+      pending.planId === planId &&
+      pending.isTrial === useTrial &&
+      typeof pending.createdAt === 'number' &&
+      Date.now() - pending.createdAt < PENDING_SUB_TTL_MS
+    ) {
+      try {
+        const existingSub: any = await razorpay.subscriptions.fetch(pending.subscriptionId);
+        if (existingSub && existingSub.status === 'created') {
+          return NextResponse.json({
+            subscriptionId: existingSub.id,
+            status: existingSub.status,
+            reused: true,
+          });
+        }
+      } catch {
+        // Pending subscription expired or missing — create a fresh one below
+      }
+    }
+
+    const sharedNotes = {
+      user_id: userId,
+      user_email: userEmail,
+      plan_type: planKey,
+      plan_id: planId,
+      plan_price: String(priceInr),
+      is_referral_price: isReferralPrice ? 'true' : 'false',
+      referral: isReferred ? 'true' : 'false',
+      referral_code: referralCode,
+    };
+
+    let subscription: any;
+
+    if (!useTrial) {
+      // Referred users OR direct purchase: skip trial, go straight to full plan
+      subscription = await razorpay.subscriptions.create({
         plan_id: planId,
         customer_notify: 1,
         total_count: totalCount,
-        notes: {
-          user_id: userId,
-          user_email: userEmail,
-          plan_type: planType === 'yearly' ? 'pro_yearly' : 'pro_monthly',
-          referral: 'true',
-        },
+        notes: sharedNotes,
       });
+    } else {
+      // Non-referred trial flow: 7-day trial with ₹7 upfront addon
+      const trialDays = PRICING.TRIAL_DAYS;
+      const upfrontAmount = PRICING.TRIAL_UPFRONT * 100; // ₹7 in paise
+      const trialEndTimestamp = Math.floor(Date.now() / 1000) + trialDays * 24 * 60 * 60;
 
-      return NextResponse.json({
-        subscriptionId: subscription.id,
-        status: subscription.status,
+      subscription = await razorpay.subscriptions.create({
+        plan_id: planId,
+        customer_notify: 1,
+        total_count: totalCount,
+        start_at: trialEndTimestamp,
+        addons: [
+          {
+            item: {
+              name: '7-Day Pro Trial',
+              amount: upfrontAmount,
+              currency: 'INR',
+            },
+          },
+        ],
+        notes: sharedNotes,
       });
     }
 
-    // Non-referred flow: 7-day trial with ₹7 upfront
-    const trialDays = 7;
-    const upfrontAmount = 700; // ₹7 in paise
-    const upfrontName = "7-Day Pro Trial";
-    const trialEndTimestamp = Math.floor(Date.now() / 1000) + trialDays * 24 * 60 * 60;
-
-    const subscription = await razorpay.subscriptions.create({
-      plan_id: planId,
-      customer_notify: 1,
-      total_count: 120,
-      start_at: trialEndTimestamp,
-      addons: [
-        {
-          item: {
-            name: upfrontName,
-            amount: upfrontAmount,
-            currency: 'INR',
-          },
+    if (adminDb && userData) {
+      await adminDb.collection('users').doc(userId).update({
+        pendingSubscription: {
+          subscriptionId: subscription.id,
+          planId,
+          planType: rawPlanType,
+          isTrial: useTrial,
+          createdAt: Date.now(),
         },
-      ],
-      notes: {
-        user_id: userId,
-        user_email: userEmail,
-        plan_type: planType === 'yearly' ? 'pro_yearly' : 'pro_monthly',
-      },
-    });
+        updatedAt: new Date().toISOString(),
+      }).catch((err) => {
+        console.warn('[create-subscription] Failed to persist pendingSubscription:', err);
+      });
+    }
 
     return NextResponse.json({
       subscriptionId: subscription.id,

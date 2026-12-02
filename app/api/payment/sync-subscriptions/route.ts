@@ -83,13 +83,14 @@ export async function POST(req: Request) {
       .map((pay: any) => {
         const amount = Number(pay.amount);
         let planType = "pro_monthly";
-        if (amount >= 29900) planType = "pro_yearly";
+        if (amount >= 69900 || amount >= 29900) planType = "pro_yearly";
         else if (amount <= 700) planType = "weekly_pass";
 
         return {
           subscriptionId: "legacy_payment_" + pay.id,
           status: "active",
-          planId: null,
+          planId: pay.notes?.plan_id || null,
+          amountPaid: Math.round(amount / 100),
           userId: pay.notes?.user_id || null,
           userEmail: pay.notes?.user_email || pay.email || null,
           userName: pay.notes?.user_name || null,

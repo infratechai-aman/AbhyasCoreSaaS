@@ -33,16 +33,11 @@ import {
 
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
+import { resolveUserMonthlyRevenue, resolveUserRevenue } from "@/lib/pricing";
 
 // Helper to compute revenue from a user's plan
 function getUserRevenue(u: any): number {
-  const status = u.subscription?.status;
-  if (status !== "active" && status !== "cancelling") return 0;
-  const plan = u.subscription?.plan || "";
-  if (plan.includes("Yearly")) return 399;
-  if (plan.includes("Monthly")) return 49;
-  if (plan.includes("Weekly")) return 7;
-  return 0;
+  return resolveUserRevenue(u);
 }
 
 // Check if user is a paid subscriber (active or cancelling with remaining access)
@@ -115,13 +110,7 @@ export default function SuperAdminDashboard() {
         setRealUsers(usersList);
         const paidUsers = usersList.filter((u: any) => isPaidUser(u));
         const totalRev = paidUsers.reduce((sum: number, u: any) => sum + getUserRevenue(u), 0);
-        const monthlyRev = paidUsers.reduce((sum: number, u: any) => {
-          const plan = u.subscription?.plan || "";
-          if (plan.includes("Yearly")) return sum + Math.round(399 / 12);
-          if (plan.includes("Monthly")) return sum + 49;
-          if (plan.includes("Weekly")) return sum + 7;
-          return sum;
-        }, 0);
+        const monthlyRev = paidUsers.reduce((sum: number, u: any) => sum + resolveUserMonthlyRevenue(u), 0);
         setStats({ total: usersList.length, paid: paidUsers.length, monthlyRevenue: monthlyRev, totalRevenue: totalRev });
       })
       .catch(console.error);
@@ -816,7 +805,7 @@ export default function SuperAdminDashboard() {
               </div>
               <div>
                 <h2 className="text-[15px] font-bold text-slate-900">Monthly Subscribers</h2>
-                <p className="text-[11px] text-slate-400 font-medium">{realUsers.filter((u: any) => (u.subscription?.status === "active" || u.subscription?.status === "cancelling") && u.subscription?.plan?.includes("Monthly")).length} active · ₹7 trial then ₹49/mo</p>
+                <p className="text-[11px] text-slate-400 font-medium">{realUsers.filter((u: any) => (u.subscription?.status === "active" || u.subscription?.status === "cancelling") && u.subscription?.plan?.includes("Monthly")).length} active · ₹7 trial then ₹99/mo</p>
               </div>
             </div>
             <div className="divide-y divide-slate-100">

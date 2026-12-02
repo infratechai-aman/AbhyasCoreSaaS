@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { requireAuth } from "@/lib/auth-middleware";
 import { adminDb } from "@/lib/firebase-admin";
+import { resolveUserRevenue } from "@/lib/pricing";
 
 export const dynamic = "force-dynamic";
 
@@ -73,20 +74,12 @@ export async function GET(request: Request) {
     let signupsThisWeek = 0;
     let signupsThisMonth = 0;
 
-    // Plan pricing map (in ₹)
-    const planPricing: Record<string, number> = {
-      "Pro Monthly": 49,
-      "Pro Yearly": 399,
-      "Pro Weekly": 7,
-    };
-    
     // Process recent signups (masking emails for privacy)
     const recentSignups = referredUsers.map((user) => {
       const isPaid = user.subscription?.status === "active" && user.subscription?.plan && user.subscription.plan !== "Free";
       if (isPaid) {
         paidConversions++;
-        const planName = user.subscription?.plan || "";
-        totalRevenue += planPricing[planName] || 49; // default to ₹49 if unknown
+        totalRevenue += resolveUserRevenue(user);
       }
 
       // Time-based counts

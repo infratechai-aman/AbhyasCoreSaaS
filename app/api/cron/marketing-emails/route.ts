@@ -81,7 +81,7 @@ export async function GET(request: Request) {
             </ul>
             
             <div style="text-align: center; margin-top: 30px;">
-              <a href="https://abhyascore.com/dashboard/checkout" style="display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; font-weight: bold; font-size: 16px; text-decoration: none; padding: 14px 28px; border-radius: 8px; box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);">Upgrade to Premium Now</a>
+              <a href="https://abhyascore.com/dashboard?checkout=Pro%20Monthly&direct=1" style="display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; font-weight: bold; font-size: 16px; text-decoration: none; padding: 14px 28px; border-radius: 8px; box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);">Upgrade to Premium Now</a>
             </div>
           </div>
           

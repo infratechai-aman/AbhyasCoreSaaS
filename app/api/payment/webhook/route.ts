@@ -1,20 +1,24 @@
 import { NextResponse } from 'next/server';
 import crypto from 'crypto';
 import { adminDb } from '@/lib/firebase-admin';
+import {
+  activateSubscriptionAndCountReferral,
+  inferPlanFromRazorpayData,
+} from '@/lib/payment-server';
 
 /**
  * POST /api/payment/webhook
- * 
+ *
  * Razorpay sends webhook events here for server-side payment confirmation.
  * This is the AUTHORITATIVE source for subscription status — not the client.
- * 
+ *
  * Setup: Go to Razorpay Dashboard → Webhooks → Add New Webhook
  * URL: https://abhyascore.com/api/payment/webhook
- * Events: payment.captured, subscription.activated, subscription.cancelled,
- *         subscription.halted, subscription.completed, payment.failed
+ * Events: payment.captured, subscription.authenticated, subscription.activated,
+ *         subscription.charged, subscription.cancelled, subscription.halted,
+ *         subscription.completed, payment.failed, refund.created, refund.processed
  * Secret: Set RAZORPAY_WEBHOOK_SECRET in your .env.local and Vercel
  */
-// SECURITY (VULN-08): In-memory rate limiter to prevent basic DoS on webhook
 const webhookRateLimiter = new Map<string, number[]>();
 
 export async function POST(req: Request) {
@@ -31,25 +35,26 @@ export async function POST(req: Request) {
     const signature = req.headers.get('x-razorpay-signature');
     const secret = process.env.RAZORPAY_WEBHOOK_SECRET;
 
-    // CRITICAL: Reject ALL events if webhook secret is not configured
     if (!secret) {
       console.error('[webhook] RAZORPAY_WEBHOOK_SECRET not configured. Rejecting event.');
       return NextResponse.json({ error: 'Webhook not configured.' }, { status: 500 });
     }
 
-    // Reject events without a signature header
     if (!signature) {
       console.error('[webhook] Missing x-razorpay-signature header');
       return NextResponse.json({ error: 'Missing signature.' }, { status: 400 });
     }
 
-    // Verify webhook signature using timing-safe comparison (HIGH-13)
     const expectedSignature = crypto
       .createHmac('sha256', secret)
       .update(body)
       .digest('hex');
 
-    // Use timing-safe comparison to prevent side-channel attacks
+    const hexRegex = /^[0-9a-f]+$/i;
+    if (!hexRegex.test(signature) || signature.length % 2 !== 0) {
+      return NextResponse.json({ error: 'Invalid signature' }, { status: 400 });
+    }
+
     const sigBuffer = Buffer.from(signature, 'hex');
     const expectedBuffer = Buffer.from(expectedSignature, 'hex');
     if (sigBuffer.length !== expectedBuffer.length || !crypto.timingSafeEqual(sigBuffer, expectedBuffer)) {
@@ -67,7 +72,6 @@ export async function POST(req: Request) {
     }
 
     // Idempotency: check if we already processed this event
-    // Use content hash as fallback instead of Date.now() for collision resistance
     const eventId = event.event_id || `${eventType}_${crypto.createHash('sha256').update(body).digest('hex').slice(0, 16)}`;
     const webhookRef = adminDb.collection('webhook_events').doc(eventId);
     const existingEvent = await webhookRef.get();
@@ -75,7 +79,6 @@ export async function POST(req: Request) {
       return NextResponse.json({ status: 'already_processed' });
     }
 
-    // Process different event types
     switch (eventType) {
       case 'payment.captured': {
         const payment = payload.payment?.entity;
@@ -85,63 +88,49 @@ export async function POST(req: Request) {
         const planType = payment.notes?.plan_type;
 
         if (userId && planType) {
-          let plan = 'Pro Monthly';
-          if (planType === 'pro_yearly') plan = 'Pro Yearly';
-          else if (planType === 'weekly_pass') plan = 'Weekly Pass';
+          const inferred = inferPlanFromRazorpayData({
+            planId: payment.notes?.plan_id || null,
+            notes: payment.notes,
+            fallbackPlanType: planType,
+          });
 
-          const userRef = adminDb.collection('users').doc(userId);
-          const userSnap = await userRef.get();
-          
-          if (userSnap.exists) {
-            const updateData: Record<string, any> = {
-              'subscription.plan': plan,
-              'subscription.status': 'active',
-              'subscription.paymentId': payment.id,
-              'subscription.activatedAt': new Date().toISOString(),
-              updatedAt: new Date().toISOString(),
-            };
-
-            // CRITICAL-11: Set 7-day expiry for Weekly Pass
-            if (planType === 'weekly_pass') {
-              const expiry = new Date();
-              expiry.setDate(expiry.getDate() + 7);
-              updateData['subscription.expiryDate'] = expiry.toISOString();
-            }
-
-            await userRef.update(updateData);
-
-            // Mark weekly pass as used
-            if (planType === 'weekly_pass') {
-              await userRef.update({ weeklyPassUsed: true });
-            }
-          }
+          await activateSubscriptionAndCountReferral(adminDb, {
+            userId,
+            plan: inferred.plan,
+            amountPaid: inferred.amountPaid,
+            planId: payment.notes?.plan_id || null,
+            isReferralPrice: inferred.isReferralPrice,
+            razorpaySubscriptionId: payment.subscription_id || null,
+            paymentId: payment.id,
+            preserveActivatedAt: true,
+          });
         }
         break;
       }
 
-      case 'subscription.activated': {
+      case 'subscription.authenticated':
+      case 'subscription.activated':
+      case 'subscription.charged': {
         const subscription = payload.subscription?.entity;
         if (!subscription) break;
 
         const userId = subscription.notes?.user_id;
-        const planType = subscription.notes?.plan_type;
-
         if (userId) {
-          let plan = 'Pro Monthly';
-          if (planType === 'pro_yearly') plan = 'Pro Yearly';
+          const inferred = inferPlanFromRazorpayData({
+            planId: subscription.plan_id || null,
+            notes: subscription.notes,
+          });
 
-          const userRef = adminDb.collection('users').doc(userId);
-          const userSnap = await userRef.get();
-
-          if (userSnap.exists) {
-            await userRef.update({
-              'subscription.plan': plan,
-              'subscription.status': 'active',
-              'subscription.razorpaySubscriptionId': subscription.id,
-              'subscription.activatedAt': new Date().toISOString(),
-              updatedAt: new Date().toISOString(),
-            });
-          }
+          await activateSubscriptionAndCountReferral(adminDb, {
+            userId,
+            plan: inferred.plan,
+            amountPaid: inferred.amountPaid,
+            planId: subscription.plan_id || null,
+            isReferralPrice: inferred.isReferralPrice,
+            razorpaySubscriptionId: subscription.id,
+            paymentId: payload.payment?.entity?.id || null,
+            preserveActivatedAt: eventType === 'subscription.charged',
+          });
         }
         break;
       }
@@ -158,14 +147,10 @@ export async function POST(req: Request) {
           const userSnap = await userRef.get();
 
           if (userSnap.exists) {
-            // Razorpay fires subscription.cancelled immediately even when
-            // cancel_at_cycle_end=true (user just turned off auto-renewal).
-            // Check if the paid period has actually ended before downgrading.
             const endTimestamp = subscription.ended_at || subscription.end_at || subscription.current_end;
-            const now = Math.floor(Date.now() / 1000); // Razorpay uses Unix seconds
+            const nowSec = Math.floor(Date.now() / 1000);
 
-            if (endTimestamp && endTimestamp > now) {
-              // Paid period still active — keep access, mark as cancelling with expiry
+            if (endTimestamp && endTimestamp > nowSec) {
               const expiryDate = new Date(endTimestamp * 1000).toISOString();
               await userRef.update({
                 'subscription.status': 'cancelling',
@@ -175,7 +160,6 @@ export async function POST(req: Request) {
               });
               console.info(`[webhook] User ${userId} cancel-at-cycle-end. Access until ${expiryDate}`);
             } else {
-              // Paid period is over or no end timestamp — downgrade immediately
               await userRef.update({
                 'subscription.plan': 'Free',
                 'subscription.status': 'none',
@@ -214,21 +198,18 @@ export async function POST(req: Request) {
         break;
       }
 
-      // MEDIUM-15: Handle refunds — downgrade user when payment is refunded
       case 'refund.created':
       case 'refund.processed': {
         const refund = payload.refund?.entity;
         if (refund) {
-          // The refund entity contains the payment_id; find the original payment's notes
           const paymentId = refund.payment_id;
           console.info('[webhook] Refund event:', eventType, 'paymentId:', paymentId);
-          
-          // Look up the user by payment ID across all users
+
           if (paymentId) {
             const usersSnap = await adminDb.collection('users')
               .where('subscription.paymentId', '==', paymentId)
               .get();
-            
+
             for (const userDoc of usersSnap.docs) {
               await userDoc.ref.update({
                 'subscription.plan': 'Free',
@@ -248,12 +229,11 @@ export async function POST(req: Request) {
         console.info('[webhook] Unhandled event type:', eventType);
     }
 
-    // Record that we processed this event (idempotency)
     await webhookRef.set({
       eventType,
       processedAt: new Date().toISOString(),
-      userId: payload.payment?.entity?.notes?.user_id 
-           || payload.subscription?.entity?.notes?.user_id 
+      userId: payload.payment?.entity?.notes?.user_id
+           || payload.subscription?.entity?.notes?.user_id
            || null,
     });
 

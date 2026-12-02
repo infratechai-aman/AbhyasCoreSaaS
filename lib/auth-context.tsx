@@ -10,6 +10,7 @@ import {
 } from "firebase/auth";
 import { auth, db } from "./firebase";
 import { doc, getDoc, setDoc, onSnapshot } from "firebase/firestore";
+import { getStoredReferralCode } from "./referral";
 
 interface AuthContextType {
   user: User | null;
@@ -134,6 +135,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
             setLoading(false);
           } else {
             // Initialize user doc if it doesn't exist
+            const storedRef = getStoredReferralCode();
             const newData = {
               name: user.displayName || "Aspirant",
               email: user.email,
@@ -143,7 +145,8 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
               streak: 0,
               questionsSolved: 0,
               mocksCompleted: 0,
-              subscription: { plan: "Free", status: "none" }
+              subscription: { plan: "Free", status: "none" },
+              ...(storedRef && { referredBy: storedRef }),
             };
             try {
               await setDoc(doc(db!, "users", user.uid), newData);

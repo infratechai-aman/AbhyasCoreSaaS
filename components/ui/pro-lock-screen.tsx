@@ -2,6 +2,8 @@
 
 import { Lock, Sparkles, Crown, Zap } from "lucide-react";
 import Link from "next/link";
+import { useAuth } from "@/lib/auth-context";
+import { PRICING, getYearlyPrice } from "@/lib/pricing";
 
 interface ProLockScreenProps {
   featureName: string;
@@ -15,6 +17,9 @@ interface ProLockScreenProps {
  * from accessing Pro-only features.
  */
 export function ProLockScreen({ featureName, description, isTrialExpired }: ProLockScreenProps) {
+  const { userData } = useAuth();
+  const yearlyPrice = getYearlyPrice(!!userData?.referredBy);
+
   return (
     <div className="flex-1 flex items-center justify-center p-6">
       <div className="max-w-md w-full text-center">
@@ -69,13 +74,13 @@ export function ProLockScreen({ featureName, description, isTrialExpired }: ProL
           <Link href="/dashboard?checkout=Pro%20Monthly&direct=1" className="w-full sm:w-auto">
             <button className="w-full px-6 py-3.5 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white rounded-2xl font-bold text-[14px] shadow-xl shadow-indigo-600/25 transition-all hover:scale-[1.02] hover:-translate-y-0.5 flex items-center justify-center gap-2">
               <Zap className="w-4 h-4" />
-              Pro (₹49/mo)
+              Pro (₹{PRICING.MONTHLY}/mo)
             </button>
           </Link>
           <Link href="/dashboard?checkout=Pro%20Yearly&direct=1" className="w-full sm:w-auto">
             <button className="w-full px-6 py-3.5 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white rounded-2xl font-bold text-[14px] shadow-xl shadow-indigo-600/25 transition-all hover:scale-[1.02] hover:-translate-y-0.5 flex items-center justify-center gap-2">
               <Crown className="w-4 h-4" />
-              Pro (₹399/yr)
+              Pro (₹{yearlyPrice}/yr)
             </button>
           </Link>
         </div>
