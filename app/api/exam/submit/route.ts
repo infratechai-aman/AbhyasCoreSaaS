@@ -73,7 +73,7 @@ export async function POST(request: Request) {
     }
 
     // 4. Grade the exam server-side
-    const answerKey: Record<string, { answer: string; explanation: string }> = session.answerKey;
+    const answerKey: Record<string, { answer: string; explanation: string; explanationImage?: string }> = session.answerKey;
     const totalQuestions = session.questionCount || Object.keys(answerKey).length;
 
     let correctCount = 0;
@@ -86,6 +86,7 @@ export async function POST(request: Request) {
       userAnswer: string | null;
       correctAnswer: string;
       explanation: string;
+      explanationImage?: string;
       isCorrect: boolean;
     }> = [];
 
@@ -107,6 +108,7 @@ export async function POST(request: Request) {
         userAnswer,
         correctAnswer: correct,
         explanation: answerKey[qId].explanation,
+        ...(answerKey[qId].explanationImage && { explanationImage: answerKey[qId].explanationImage }),
         isCorrect,
       });
     }

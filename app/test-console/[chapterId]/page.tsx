@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { authenticatedFetch } from "@/lib/api";
+import { TestQuestionView } from "@/components/exam/test-question-view";
 
 export default function ExamConsole({ params }: { params: { chapterId: string } }) {
   const router = useRouter();
@@ -182,7 +183,12 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
         subject: result.subject,
         questions: data.questions.map((q: any) => {
           const graded = result.gradedQuestions?.find((g: any) => g.id === q.id);
-          return { ...q, answer: graded?.correctAnswer, explanation: graded?.explanation };
+          return {
+            ...q,
+            answer: graded?.correctAnswer,
+            explanation: graded?.explanation,
+            ...(graded?.explanationImage && { explanationImage: graded.explanationImage }),
+          };
         }),
         answers,
         correctCount: result.correctCount,
@@ -332,38 +338,12 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
            {/* Question Viewer */}
            <div className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar relative z-0">
               <div className="max-w-3xl pb-6">
-                 {/* Question Text */}
-                 <div className="text-[15px] md:text-[17px] leading-relaxed text-slate-800 font-medium mb-6 md:mb-10 pb-6 border-b border-slate-100">
-                    <span className="mr-3 text-indigo-300 font-bold">Q.</span>
-                    {currentQ.text}
-                 </div>
-                 
-                 {/* Options */}
-                 <div className="space-y-3">
-                    {currentQ.options.map((opt: any) => {
-                       const isSelected = answers[currentQ.id] === opt.id;
-                       return (
-                         <div 
-                           key={opt.id}
-                           onClick={() => handleOptionSelect(opt.id)}
-                           className={`group relative flex items-center p-3 md:p-4 rounded-xl md:rounded-2xl border-2 cursor-pointer transition-all ${
-                             isSelected 
-                               ? 'border-indigo-600 bg-indigo-50/50 shadow-sm' 
-                               : 'border-slate-200 hover:border-indigo-300 hover:bg-slate-50'
-                           }`}
-                         >
-                            <div className={`w-7 h-7 md:w-8 md:h-8 rounded-full border-2 flex items-center justify-center text-[12px] md:text-[13px] font-bold transition-colors mr-3 md:mr-4 shrink-0 ${
-                              isSelected ? 'bg-indigo-600 border-indigo-600 text-white' : 'border-slate-300 text-slate-500 group-hover:border-indigo-400'
-                            }`}>
-                               {opt.id}
-                            </div>
-                            <div className={`text-[14px] md:text-[15px] font-medium leading-relaxed ${isSelected ? 'text-indigo-900' : 'text-slate-700'}`}>
-                               {opt.text}
-                            </div>
-                         </div>
-                       )
-                    })}
-                 </div>
+                 <TestQuestionView
+                   question={currentQ}
+                   questionNumber={currentIndex + 1}
+                   selectedOptionId={answers[currentQ.id]}
+                   onSelectOption={handleOptionSelect}
+                 />
               </div>
            </div>
 

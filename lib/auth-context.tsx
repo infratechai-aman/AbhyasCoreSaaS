@@ -1,9 +1,9 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
-import { 
-  onAuthStateChanged, 
-  User, 
+import {
+  onAuthStateChanged,
+  User,
   signOut,
   GoogleAuthProvider,
   signInWithPopup
@@ -24,8 +24,8 @@ const AuthContext = createContext<AuthContextType>({
   user: null,
   userData: null,
   loading: true,
-  logout: async () => {},
-  signInWithGoogle: async () => {},
+  logout: async () => { },
+  signInWithGoogle: async () => { },
 });
 
 export const useAuth = () => useContext(AuthContext);
@@ -42,7 +42,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
       try {
         const cached = sessionStorage.getItem("abhyas_userData");
         if (cached) setUserData(JSON.parse(cached));
-      } catch {}
+      } catch { }
     }
   }, []);
 
@@ -76,8 +76,8 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
                     document.cookie = "abhyas_admin=1; path=/; max-age=86400; SameSite=Lax; Secure";
                   }
                 })
-                .catch(() => {});
-            }).catch(() => {});
+                .catch(() => { });
+            }).catch(() => { });
           }
           // Check if user is an institute owner
           if (currentUser) {
@@ -96,18 +96,18 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
                         id: d.instituteId,
                         name: d.instituteName,
                       }));
-                    } catch {}
+                    } catch { }
                   }
                 })
-                .catch(() => {});
-            }).catch(() => {});
+                .catch(() => { });
+            }).catch(() => { });
           }
         } else {
           sessionStorage.removeItem("abhyas_userData");
           document.cookie = "abhyas_session=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure";
           document.cookie = "abhyas_admin=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure";
         }
-      } catch {}
+      } catch { }
     }
   };
 
@@ -122,7 +122,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
 
     const unsubscribeAuth = onAuthStateChanged(auth, async (user) => {
       setUser(user);
-      
+
       if (unsubscribeSnapshot) {
         unsubscribeSnapshot();
         unsubscribeSnapshot = null;
@@ -159,10 +159,10 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
         }, (error) => {
           console.error("Firestore Snapshot Error:", error);
           // Use cached data if available, otherwise provide defaults
-          const cachedFallback = typeof window !== "undefined" 
-            ? (() => { try { const c = sessionStorage.getItem("abhyas_userData"); return c ? JSON.parse(c) : null; } catch { return null; } })() 
+          const cachedFallback = typeof window !== "undefined"
+            ? (() => { try { const c = sessionStorage.getItem("abhyas_userData"); return c ? JSON.parse(c) : null; } catch { return null; } })()
             : null;
-          
+
           if (!cachedFallback) {
             updateUserData({
               name: user?.displayName || "Aspirant",
@@ -196,11 +196,11 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
         await fetch("/api/auth/logout", {
           method: "POST",
           headers: { Authorization: `Bearer ${token}` },
-        }).catch(() => {}); // Don't block logout on network error
+        }).catch(() => { }); // Don't block logout on network error
       }
-    } catch {}
+    } catch { }
     if (typeof window !== "undefined") {
-      try { sessionStorage.removeItem("abhyas_userData"); } catch {}
+      try { sessionStorage.removeItem("abhyas_userData"); } catch { }
     }
     if (auth) await signOut(auth);
   };

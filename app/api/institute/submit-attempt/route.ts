@@ -69,7 +69,7 @@ export async function POST(request: Request) {
     }
 
     const sessionData = sessionSnap.data()!;
-    const answerKey: Record<string, { answer: string; explanation: string }> = sessionData.answerKey;
+    const answerKey: Record<string, { answer: string; explanation: string; explanationImage?: string }> = sessionData.answerKey;
 
     // Fetch exam to check retake policy and status
     const examSnap = await adminDb.collection("institute_exams").doc(examId).get();
@@ -108,6 +108,7 @@ export async function POST(request: Request) {
       userAnswer: string | null;
       correctAnswer: string;
       explanation: string;
+      explanationImage?: string;
       isCorrect: boolean;
     }> = [];
 
@@ -129,6 +130,7 @@ export async function POST(request: Request) {
         userAnswer,
         correctAnswer: correct,
         explanation: answerKey[qId].explanation,
+        ...(answerKey[qId].explanationImage && { explanationImage: answerKey[qId].explanationImage }),
         isCorrect,
       });
     }

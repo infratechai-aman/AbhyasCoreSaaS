@@ -68,7 +68,7 @@ export interface InstituteAttempt {
 export interface InstituteExamSession {
   examId: string;
   instituteId: string;
-  answerKey: Record<string, { answer: string; explanation: string }>;
+  answerKey: Record<string, { answer: string; explanation: string; explanationImage?: string }>;
   questionCount: number;
   questions: any[];         // Full question objects for serving to students
   createdAt: string;

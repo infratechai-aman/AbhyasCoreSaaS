@@ -14,6 +14,8 @@ import {
   processQuestion,
   stripAnswersForClient,
   distributeQuestionsBySubject,
+  buildAnswerKey,
+  hasQuestionContent,
 } from "@/lib/exam-utils";
 import type { CreateExamRequest, InstituteExam } from "@/lib/institute-types";
 
@@ -188,7 +190,7 @@ export async function POST(request: Request) {
               ];
             }
 
-            const filtered = combined.filter((q: any) => q && q.text);
+            const filtered = combined.filter(hasQuestionContent);
             const mapped = filtered
               .map((q: any, i: number) => {
                 const processed = processQuestion(q, i, q.difficulty);
@@ -234,10 +236,7 @@ export async function POST(request: Request) {
     }));
 
     // 10. Build answer key
-    const answerKey: Record<string, { answer: string; explanation: string }> = {};
-    questionsWithIds.forEach((q: any) => {
-      answerKey[q.id] = { answer: q.answer, explanation: q.explanation };
-    });
+    const answerKey = buildAnswerKey(questionsWithIds);
 
     // 11. Store everything in Firestore
     const examId = crypto.randomUUID();

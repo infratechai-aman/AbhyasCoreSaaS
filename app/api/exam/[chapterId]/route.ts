@@ -17,6 +17,7 @@ import {
   processQuestion,
   stripAnswersForClient,
   formatRawOptions,
+  buildAnswerKey,
 } from "@/lib/exam-utils";
 
 
@@ -99,10 +100,7 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
     const examSessionId = crypto.randomUUID();
 
     // Build answer key map (server-side only)
-    const answerKey: Record<string, { answer: string; explanation: string }> = {};
-    drillQuestions.forEach((q: any) => {
-      answerKey[q.id] = { answer: q.answer, explanation: q.explanation };
-    });
+    const answerKey = buildAnswerKey(drillQuestions);
 
     // Store answer key in Firestore (readable only by Admin SDK)
     if (adminDb) {

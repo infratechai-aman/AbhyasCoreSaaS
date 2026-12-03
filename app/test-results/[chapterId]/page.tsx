@@ -3,9 +3,9 @@
 import React, { useEffect, useState, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
-import { 
-  CheckCircle2, XCircle, ChevronDown, ChevronUp, 
-  Trophy, Target, Clock, Zap, RotateCcw, LayoutDashboard, 
+import {
+  CheckCircle2, XCircle, ChevronDown, ChevronUp,
+  Trophy, Target, Clock, Zap, RotateCcw, LayoutDashboard,
   TrendingUp, AlertCircle, BookOpen, Download, Users, Dumbbell
 } from "lucide-react";
 import { LineChart, Line, XAxis, Tooltip, ResponsiveContainer, YAxis, AreaChart, Area, PieChart, Pie, Cell } from "recharts";
@@ -13,13 +13,17 @@ import { LineChart, Line, XAxis, Tooltip, ResponsiveContainer, YAxis, AreaChart,
 // to avoid adding ~300kB to the initial page bundle.
 import { useAuth } from "@/lib/auth-context";
 import { getTestResultById, getUserTestHistory } from "@/lib/firebase-service";
+import { QuestionDiagram } from "@/components/ui/question-diagram";
 
 interface Question {
   id: string;
   text: string;
-  options: { id: string; text: string }[];
+  image?: string;
+  images?: string[];
+  options: { id: string; text: string; image?: string }[];
   answer: string;
   explanation: string;
+  explanationImage?: string;
   difficulty: string;
   subject?: string;
   chapterSource?: string;
@@ -56,20 +60,20 @@ export default function TestResultsPage() {
           router.push("/dashboard/repository");
         }
       }
-      
+
       if (user) {
         const userHist = await getUserTestHistory(user.uid);
         if (userHist) {
-           let formatted = [...userHist].reverse().map((h: any, i: number) => ({
-             name: `Test ${i+1}`,
-             score: h.accuracy || Math.round((h.correctCount/(h.correctCount+h.wrongCount))*100) || 0
-           })).slice(-6);
-           
-           if (formatted.length === 1) {
-             formatted.unshift({ name: "Start", score: 0 });
-           }
-           
-           setHistory(formatted.length > 0 ? formatted : [{name: "Start", score: 0}, {name: "Test 1", score: 0}]);
+          let formatted = [...userHist].reverse().map((h: any, i: number) => ({
+            name: `Test ${i + 1}`,
+            score: h.accuracy || Math.round((h.correctCount / (h.correctCount + h.wrongCount)) * 100) || 0
+          })).slice(-6);
+
+          if (formatted.length === 1) {
+            formatted.unshift({ name: "Start", score: 0 });
+          }
+
+          setHistory(formatted.length > 0 ? formatted : [{ name: "Start", score: 0 }, { name: "Test 1", score: 0 }]);
         }
       }
     }
@@ -92,11 +96,11 @@ export default function TestResultsPage() {
   const correct = questions.filter(q => answers[q.id] === q.answer).length;
   const wrong = questions.filter(q => answers[q.id] && answers[q.id] !== q.answer).length;
   const unattempted = questions.filter(q => !answers[q.id]).length;
-  const score = correct * 4 - wrong * 1; 
+  const score = correct * 4 - wrong * 1;
   const maxScore = total * 4;
   const percentage = Math.max(0, Math.round((score / maxScore) * 100));
   const accuracy = total - unattempted > 0 ? Math.round((correct / (total - unattempted)) * 100) : 0;
-  
+
   // FIX: timeTaken is seconds spent, no need to subtract from 3600 anymore
   const timeMins = Math.floor(timeTaken / 60);
   const timeSecs = timeTaken % 60;
@@ -184,7 +188,7 @@ export default function TestResultsPage() {
             <h1 className="font-display text-[20px] font-bold">{chapterName}</h1>
           </div>
           <div className="flex gap-3">
-            <button 
+            <button
               onClick={downloadReport}
               disabled={isDownloading}
               className="flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-white font-bold text-[13px] transition-colors"
@@ -203,18 +207,18 @@ export default function TestResultsPage() {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-8 py-8" id="report-dashboard">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
-          
+
           {/* Main Dashboard Card */}
           <div className="lg:col-span-8 bg-white rounded-[24px] border border-slate-200/60 p-6 md:p-8 shadow-[0_8px_30px_rgba(0,0,0,0.04)] relative overflow-hidden">
             <div className="flex flex-col md:flex-row gap-8 items-center mb-8">
-              
+
               {/* Score Arc */}
               <div className="relative w-48 h-48 shrink-0 flex flex-col items-center justify-center">
                 <svg className="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 120 120">
                   <circle cx="60" cy="60" r="46" fill="none" stroke="#f8fafc" strokeWidth="16" />
-                  <circle 
-                    cx="60" cy="60" r="46" fill="none" 
-                    stroke="url(#scoreGradient)" 
+                  <circle
+                    cx="60" cy="60" r="46" fill="none"
+                    stroke="url(#scoreGradient)"
                     strokeWidth="16" strokeLinecap="round"
                     strokeDasharray={`${2 * Math.PI * 46}`}
                     strokeDashoffset={`${2 * Math.PI * 46 * (1 - percentage / 100)}`}
@@ -239,14 +243,14 @@ export default function TestResultsPage() {
 
               <div className="flex-1 w-full flex flex-col justify-center">
                 <div className="mb-6 text-center md:text-left">
-                   <h2 className="font-display text-[24px] font-bold text-slate-900 mb-1.5 flex items-center justify-center md:justify-start gap-2">
-                     {percentage >= 70 ? "Excellent Effort! 🚀" : percentage >= 40 ? "Great Attempt! 🎉" : "Keep Practicing! 💪"}
-                   </h2>
-                   <p className="text-slate-500 text-[13px] font-medium">
-                     You've completed the test with strong effort and consistency.
-                   </p>
+                  <h2 className="font-display text-[24px] font-bold text-slate-900 mb-1.5 flex items-center justify-center md:justify-start gap-2">
+                    {percentage >= 70 ? "Excellent Effort! 🚀" : percentage >= 40 ? "Great Attempt! 🎉" : "Keep Practicing! 💪"}
+                  </h2>
+                  <p className="text-slate-500 text-[13px] font-medium">
+                    You've completed the test with strong effort and consistency.
+                  </p>
                 </div>
-                
+
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
                   {/* Correct */}
                   <div className="bg-white border border-emerald-100 rounded-[16px] p-4 text-center shadow-sm relative overflow-hidden group hover:border-emerald-200 transition-colors">
@@ -279,7 +283,7 @@ export default function TestResultsPage() {
                     <div className="absolute inset-0 bg-amber-50/30 opacity-0 group-hover:opacity-100 transition-opacity" />
                     <div className="relative z-10">
                       <div className="flex items-center justify-center gap-1.5 mb-2">
-                        <div className="w-4 h-4 rounded-full border-[2px] border-amber-500 flex items-center justify-center"><div className="w-2 h-0.5 bg-amber-500 rounded-full"/></div>
+                        <div className="w-4 h-4 rounded-full border-[2px] border-amber-500 flex items-center justify-center"><div className="w-2 h-0.5 bg-amber-500 rounded-full" /></div>
                         <span className="text-[12px] font-bold text-slate-700">Skipped</span>
                       </div>
                       <div className="text-[28px] font-display font-bold text-amber-500 leading-none mb-1">{unattempted}</div>
@@ -307,8 +311,8 @@ export default function TestResultsPage() {
               <div className="flex items-center justify-between mb-4">
                 <h3 className="text-[12px] font-bold text-slate-500 uppercase tracking-widest">Your Performance Trend</h3>
                 <div className="flex items-center gap-1.5 border border-slate-200 rounded-lg px-2.5 py-1 shadow-sm">
-                   <span className="text-[11px] font-bold text-slate-600">Score</span>
-                   <ChevronDown className="w-3 h-3 text-slate-400" />
+                  <span className="text-[11px] font-bold text-slate-600">Score</span>
+                  <ChevronDown className="w-3 h-3 text-slate-400" />
                 </div>
               </div>
               <div className="h-[180px] w-full mt-6">
@@ -327,7 +331,7 @@ export default function TestResultsPage() {
                 </ResponsiveContainer>
               </div>
             </div>
-            
+
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-r from-indigo-50 to-purple-50 p-3 px-6 flex items-center gap-3 border-t border-indigo-100/50">
               <Trophy className="w-5 h-5 text-indigo-500" />
               <p className="text-[13px] font-medium text-indigo-900">
@@ -348,7 +352,7 @@ export default function TestResultsPage() {
                 <div className="text-[11px] text-slate-400 font-medium">Keep practicing to improve speed!</div>
               </div>
             </div>
-            
+
             <div className="bg-white rounded-[24px] border border-slate-100 p-6 shadow-[0_2px_10px_rgba(0,0,0,0.02)]">
               <div className="flex items-center gap-5 mb-4">
                 <div className="w-12 h-12 rounded-full bg-rose-50/50 border border-rose-100/50 flex items-center justify-center shrink-0">
@@ -357,14 +361,14 @@ export default function TestResultsPage() {
                 <div>
                   <div className="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-0.5">Attempted</div>
                   <div className="font-display text-[20px] font-bold text-slate-800 leading-none mb-1">{total - unattempted} / {total}</div>
-                  <div className="text-[11px] text-slate-400 font-medium">{Math.round(((total-unattempted)/total)*100)}% Attempted</div>
+                  <div className="text-[11px] text-slate-400 font-medium">{Math.round(((total - unattempted) / total) * 100)}% Attempted</div>
                 </div>
               </div>
               <div className="flex items-center gap-3">
                 <div className="h-1.5 flex-1 bg-rose-50 rounded-full overflow-hidden">
-                  <div className="h-full bg-rose-400 rounded-full" style={{ width: `${Math.round(((total-unattempted)/total)*100)}%` }} />
+                  <div className="h-full bg-rose-400 rounded-full" style={{ width: `${Math.round(((total - unattempted) / total) * 100)}%` }} />
                 </div>
-                <span className="text-[11px] font-bold text-slate-500">{Math.round(((total-unattempted)/total)*100)}%</span>
+                <span className="text-[11px] font-bold text-slate-500">{Math.round(((total - unattempted) / total) * 100)}%</span>
               </div>
             </div>
 
@@ -386,7 +390,7 @@ export default function TestResultsPage() {
               <div>
                 <div className="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-0.5">Predicted Rank</div>
                 <div className="font-display text-[20px] font-bold text-slate-800 leading-none mb-1">
-                  {Math.max(1, Math.round(120000 * (1 - (percentage + 10)/100))) } / 1,20,000
+                  {Math.max(1, Math.round(120000 * (1 - (percentage + 10) / 100)))} / 1,20,000
                 </div>
                 <div className="text-[11px] text-amber-500 font-semibold">Rough estimate only</div>
               </div>
@@ -435,8 +439,8 @@ export default function TestResultsPage() {
                     </PieChart>
                   </ResponsiveContainer>
                   <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                     <span className="text-[16px] font-bold text-slate-800 leading-none">{Math.round(((total-unattempted)/total)*100)}%</span>
-                     <span className="text-[8px] uppercase tracking-wider text-slate-400 font-bold mt-0.5">Attempted</span>
+                    <span className="text-[16px] font-bold text-slate-800 leading-none">{Math.round(((total - unattempted) / total) * 100)}%</span>
+                    <span className="text-[8px] uppercase tracking-wider text-slate-400 font-bold mt-0.5">Attempted</span>
                   </div>
                 </div>
                 <div className="flex-1 w-full space-y-3">
@@ -452,10 +456,10 @@ export default function TestResultsPage() {
                     </div>
                   ))}
                   <div className="flex items-center justify-between pt-2 border-t border-slate-100">
-                      <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Total Attempted</span>
-                      <div className="text-[12px] font-bold text-slate-800">
-                        {total - unattempted} / {total}
-                      </div>
+                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Total Attempted</span>
+                    <div className="text-[12px] font-bold text-slate-800">
+                      {total - unattempted} / {total}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -501,9 +505,8 @@ export default function TestResultsPage() {
                 <button
                   key={tab.key}
                   onClick={() => setFilterMode(tab.key)}
-                  className={`px-4 py-2 rounded-lg text-[12px] font-bold transition-colors ${
-                    filterMode === tab.key ? "bg-slate-900 text-white" : "text-slate-500 hover:text-slate-700"
-                  }`}
+                  className={`px-4 py-2 rounded-lg text-[12px] font-bold transition-colors ${filterMode === tab.key ? "bg-slate-900 text-white" : "text-slate-500 hover:text-slate-700"
+                    }`}
                 >
                   {tab.label}
                 </button>
@@ -520,8 +523,7 @@ export default function TestResultsPage() {
               const isExpanded = expandedQ === q.id;
 
               return (
-                <div key={q.id} className={`bg-white rounded-[20px] border-2 overflow-hidden transition-all shadow-sm ${
-                    isCorrect ? "border-emerald-200" : isWrong ? "border-rose-200" : "border-slate-200"
+                <div key={q.id} className={`bg-white rounded-[20px] border-2 overflow-hidden transition-all shadow-sm ${isCorrect ? "border-emerald-200" : isWrong ? "border-rose-200" : "border-slate-200"
                   }`}>
                   <div className="flex items-start gap-4 p-5 cursor-pointer" onClick={() => setExpandedQ(isExpanded ? null : q.id)}>
                     <div className="shrink-0 mt-0.5">
@@ -532,12 +534,18 @@ export default function TestResultsPage() {
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Q{questions.indexOf(q) + 1}</span>
-                        <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${
-                          q.difficulty === "easy" ? "bg-emerald-50 text-emerald-600" 
+                        <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${q.difficulty === "easy" ? "bg-emerald-50 text-emerald-600"
                           : q.difficulty === "medium" ? "bg-amber-50 text-amber-600" : "bg-rose-50 text-rose-600"
-                        }`}>{q.difficulty}</span>
+                          }`}>{q.difficulty}</span>
+                        {q.image && (
+                          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-50 text-indigo-600">
+                            Diagram
+                          </span>
+                        )}
                       </div>
-                      <p className="text-[14px] font-medium text-slate-800 leading-snug line-clamp-2">{q.text}</p>
+                      <p className={`text-[14px] font-medium text-slate-800 leading-snug ${isExpanded ? "" : "line-clamp-2"}`}>
+                        {q.text || (q.image ? "Refer to the diagram" : `Question ${questions.indexOf(q) + 1}`)}
+                      </p>
                     </div>
                     <div className="shrink-0 text-slate-400 mt-0.5">
                       {isExpanded ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
@@ -546,33 +554,50 @@ export default function TestResultsPage() {
 
                   {isExpanded && (
                     <div className="border-t border-slate-100 p-5 pt-4 bg-slate-50/50">
+                      <QuestionDiagram
+                        image={q.image}
+                        images={q.images}
+                        variant="question"
+                        alt={`Question ${questions.indexOf(q) + 1} diagram`}
+                        className="mb-4 mt-0"
+                      />
                       <div className="space-y-2 mb-4">
                         {q.options.map(opt => {
                           const isCorrectOpt = opt.id === q.answer;
                           const isUserOpt = opt.id === userAnswer;
                           return (
-                            <div key={opt.id} className={`flex items-center gap-3 p-3 rounded-xl border-2 text-[13px] font-medium ${
-                                isCorrectOpt ? "border-emerald-400 bg-emerald-50 text-emerald-800" 
-                                : isUserOpt && !isCorrectOpt ? "border-rose-400 bg-rose-50 text-rose-800"
+                            <div key={opt.id} className={`flex items-center gap-3 p-3 rounded-xl border-2 text-[13px] font-medium ${isCorrectOpt ? "border-emerald-400 bg-emerald-50 text-emerald-800"
+                              : isUserOpt && !isCorrectOpt ? "border-rose-400 bg-rose-50 text-rose-800"
                                 : "border-slate-200 text-slate-600"
                               }`}>
-                              <span className={`w-7 h-7 rounded-full border-2 flex items-center justify-center font-bold text-[12px] shrink-0 ${
-                                isCorrectOpt ? "bg-emerald-500 border-emerald-500 text-white" 
+                              <span className={`w-7 h-7 rounded-full border-2 flex items-center justify-center font-bold text-[12px] shrink-0 ${isCorrectOpt ? "bg-emerald-500 border-emerald-500 text-white"
                                 : isUserOpt ? "bg-rose-500 border-rose-500 text-white" : "border-slate-300 text-slate-400"
-                              }`}>{opt.id}</span>
-                              {opt.text}
-                              {isCorrectOpt && <span className="ml-auto text-[10px] font-bold text-emerald-600 uppercase tracking-wider">Correct</span>}
-                              {isUserOpt && !isCorrectOpt && <span className="ml-auto text-[10px] font-bold text-rose-600 uppercase tracking-wider">Your Answer</span>}
+                                }`}>{opt.id}</span>
+                              <div className="flex-1 min-w-0">
+                                {opt.text && <div>{opt.text}</div>}
+                                <QuestionDiagram
+                                  image={opt.image}
+                                  variant="option"
+                                  alt={`Option ${opt.id} diagram`}
+                                />
+                              </div>
+                              {isCorrectOpt && <span className="ml-auto text-[10px] font-bold text-emerald-600 uppercase tracking-wider shrink-0">Correct</span>}
+                              {isUserOpt && !isCorrectOpt && <span className="ml-auto text-[10px] font-bold text-rose-600 uppercase tracking-wider shrink-0">Your Answer</span>}
                             </div>
                           );
                         })}
                       </div>
-                      {q.explanation && (
+                      {(q.explanation || q.explanationImage) && (
                         <div className="flex gap-3 p-4 bg-indigo-50 rounded-xl border border-indigo-100">
                           <Zap className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
-                          <div>
+                          <div className="flex-1 min-w-0">
                             <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 mb-1 block">Explanation</span>
-                            <p className="text-[13px] text-indigo-900 leading-relaxed">{q.explanation}</p>
+                            {q.explanation && <p className="text-[13px] text-indigo-900 leading-relaxed">{q.explanation}</p>}
+                            <QuestionDiagram
+                              image={q.explanationImage}
+                              variant="explanation"
+                              alt={`Question ${questions.indexOf(q) + 1} explanation diagram`}
+                            />
                           </div>
                         </div>
                       )}

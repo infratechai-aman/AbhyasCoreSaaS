@@ -3,6 +3,8 @@
  * Eliminates ~400 lines of duplicated code.
  */
 
+import type { Option } from "./types";
+
 // ── Array Shuffle ──
 export function shuffleArray<T>(array: T[]): T[] {
   const arr = [...array];
@@ -13,24 +15,32 @@ export function shuffleArray<T>(array: T[]): T[] {
   return arr;
 }
 
-// ── Shuffle Options & Remap Correct Answer ──
-export function shuffleOptionsAndAnswer(
-  options: { id: string; text: string }[],
+// ── Reassign Option IDs After Any Shuffle While Remapping Answer ──
+export function reassignShuffledOptions(
+  shuffled: Option[],
   answer: string
-) {
-  const shuffled = [...options];
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-  }
+): { options: Option[]; answer: string } {
   const ids = ["A", "B", "C", "D"];
   let newAnswer = answer;
   const reassigned = shuffled.map((opt, idx) => {
     const newId = ids[idx] || opt.id;
     if (opt.id === answer) newAnswer = newId;
-    return { id: newId, text: opt.text };
+    return {
+      id: newId,
+      text: opt.text,
+      ...(opt.image && { image: opt.image }),
+    };
   });
   return { options: reassigned, answer: newAnswer };
+}
+
+// ── Shuffle Options & Remap Correct Answer ──
+export function shuffleOptionsAndAnswer(
+  options: Option[],
+  answer: string
+) {
+  const shuffled = shuffleArray(options);
+  return reassignShuffledOptions(shuffled, answer);
 }
 
 // ── Math Symbol Formatting ──
@@ -74,9 +84,7 @@ export function sanitizeOptionText(str: string): string {
 }
 
 // ── Pad Options to Exactly 4 ──
-export function padOptionsToFour(
-  options: { id: string; text: string }[]
-): { id: string; text: string }[] {
+export function padOptionsToFour(options: Option[]): Option[] {
   const ids = ["A", "B", "C", "D"];
   const fillers = [
     "None of the above",
@@ -103,20 +111,145 @@ export function sampleQuestions(questions: any[], count: number): any[] {
   return shuffled.slice(0, count);
 }
 
+// ── Sanitize Diagram / Image Paths ──
+export function sanitizeQuestionImage(raw: unknown): string | undefined {
+  if (typeof raw !== "string") return undefined;
+  const trimmed = raw.trim();
+  if (!trimmed || /[\r\n\0]/.test(trimmed)) return undefined;
+
+  const normalizedSlashes = trimmed.replace(/\\/g, "/");
+  if (normalizedSlashes.includes("..")) return undefined;
+
+  // Allow safe local relative assets under /question-images/, /diagrams/, or /assets/
+  if (/^\/(question-images|diagrams|assets)\//i.test(normalizedSlashes)) {
+    return normalizedSlashes;
+  }
+
+  // Allow base64 raster data URIs (exclude svg+xml to prevent inline scripts)
+  if (/^data:image\/(png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=]+$/i.test(trimmed)) {
+    return trimmed;
+  }
+
+  // Allow explicit https:// URLs only
+  if (/^https:\/\//i.test(trimmed)) {
+    try {
+      const parsed = new URL(trimmed);
+      if (parsed.protocol === "https:") return parsed.toString();
+    } catch {
+      return undefined;
+    }
+  }
+
+  return undefined;
+}
+
+// ── Extract Plain Text Value From Scalar or XML Object Node ──
+export function extractXmlText(raw: unknown): string {
+  if (typeof raw === "string") return raw;
+  if (typeof raw === "number" || typeof raw === "boolean") return String(raw);
+  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    const obj = raw as Record<string, unknown>;
+    if (obj["#text"] !== undefined) return extractXmlText(obj["#text"]);
+    if (obj.text !== undefined) return extractXmlText(obj.text);
+    if (obj.label !== undefined) return extractXmlText(obj.label);
+  }
+  return "";
+}
+
+function collectImagesFromKeys(obj: any, keys: string[]): string[] {
+  if (!obj || typeof obj !== "object") return [];
+  const results: string[] = [];
+  const addCandidate = (val: unknown) => {
+    if (Array.isArray(val)) {
+      val.forEach(addCandidate);
+      return;
+    }
+    const candidate = typeof val === "string" ? val : extractXmlText(val);
+    const safe = sanitizeQuestionImage(candidate);
+    if (safe && !results.includes(safe)) results.push(safe);
+  };
+
+  for (const key of keys) {
+    if (obj[key] !== undefined && obj[key] !== null) {
+      addCandidate(obj[key]);
+    }
+  }
+  return results;
+}
+
+export function extractNodeImages(node: any): string[] {
+  return collectImagesFromKeys(node, [
+    "@_image",
+    "@_diagram",
+    "@_img",
+    "image",
+    "diagram",
+    "img",
+  ]);
+}
+
+export function extractQuestionMedia(q: any): {
+  text: string;
+  image?: string;
+  images?: string[];
+  explanation: string;
+  explanationImage?: string;
+} {
+  const rawText = extractXmlText(q?.text);
+  const questionImages = [
+    ...extractNodeImages(q),
+    ...extractNodeImages(q?.text),
+  ].filter((img, idx, arr) => arr.indexOf(img) === idx);
+
+  const rawExplanation = extractXmlText(q?.explanation);
+  const expImages = [
+    ...extractNodeImages(q?.explanation),
+    ...collectImagesFromKeys(q, [
+      "@_explanationImage",
+      "@_explanationDiagram",
+      "explanationImage",
+      "explanationDiagram",
+    ]),
+  ].filter((img, idx, arr) => arr.indexOf(img) === idx);
+
+  return {
+    text: formatMathText(rawText),
+    ...(questionImages[0] && { image: questionImages[0] }),
+    ...(questionImages.length > 1 && { images: questionImages }),
+    explanation: formatMathText(rawExplanation),
+    ...(expImages[0] && { explanationImage: expImages[0] }),
+  };
+}
+
+export function hasQuestionContent(q: any): boolean {
+  if (!q) return false;
+  if (extractXmlText(q.text).trim().length > 0) return true;
+  if (extractNodeImages(q).length > 0) return true;
+  return extractNodeImages(q.text).length > 0;
+}
+
 // ── Format Raw XML Options Into Structured Array ──
-export function formatRawOptions(rawOptions: any[]): { id: string; text: string }[] {
+export function formatRawOptions(rawOptions: any[]): Option[] {
   return rawOptions.map((opt: any) => {
-    if (typeof opt === "string") return { id: "?", text: sanitizeOptionText(opt) };
+    if (typeof opt === "string" || typeof opt === "number") {
+      return { id: "?", text: sanitizeOptionText(String(opt)) };
+    }
+    const image = extractNodeImages(opt)[0];
+    const rawText = extractXmlText(opt);
+    // Keep image-only options blank rather than inserting "None of the above"
+    const text =
+      image && rawText.trim().length === 0 ? "" : sanitizeOptionText(rawText);
     return {
-      id: String(opt["@_id"] ?? ""),
-      text: sanitizeOptionText(String(opt["#text"] ?? opt ?? "")),
+      id: String(opt?.["@_id"] ?? ""),
+      text,
+      ...(image && { image }),
     };
   });
 }
 
 // ── Process a Single Raw Question From XML ──
 export function processQuestion(q: any, index: number, difficulty?: string): any | null {
-  if (!q || !q.text) return null;
+  if (!hasQuestionContent(q)) return null;
 
   const rawOptions = q.option
     ? Array.isArray(q.option)
@@ -131,16 +264,39 @@ export function processQuestion(q: any, index: number, difficulty?: string): any
     formattedOptions,
     originalAnswer
   );
+  const media = extractQuestionMedia(q);
 
   return {
     id: q["@_id"] || `q${index + 1}`,
-    text: formatMathText(String(q.text ?? "")),
+    text: media.text,
+    ...(media.image && { image: media.image }),
+    ...(media.images && { images: media.images }),
     options: shuffledOpts,
     answer: newAnswer,
-    explanation: formatMathText(String(q.explanation ?? "")),
+    explanation: media.explanation,
+    ...(media.explanationImage && { explanationImage: media.explanationImage }),
     difficulty: difficulty || q.difficulty || "medium",
     ...(q.subject && { subject: String(q.subject) }),
   };
+}
+
+export type AnswerKeyEntry = {
+  answer: string;
+  explanation: string;
+  explanationImage?: string;
+};
+
+// ── Build Server-Side Answer Key Safely ──
+export function buildAnswerKey(questions: any[]): Record<string, AnswerKeyEntry> {
+  const answerKey: Record<string, AnswerKeyEntry> = {};
+  questions.forEach((q: any) => {
+    answerKey[q.id] = {
+      answer: q.answer,
+      explanation: q.explanation,
+      ...(q.explanationImage && { explanationImage: q.explanationImage }),
+    };
+  });
+  return answerKey;
 }
 
 // ── Strip Answers for Client Response ──
@@ -148,6 +304,8 @@ export function stripAnswersForClient(questions: any[]): any[] {
   return questions.map((q: any) => ({
     id: q.id,
     text: q.text,
+    ...(q.image && { image: q.image }),
+    ...(q.images && q.images.length > 0 && { images: q.images }),
     options: q.options,
     difficulty: q.difficulty,
     ...(q.chapterSource && { chapterSource: q.chapterSource }),

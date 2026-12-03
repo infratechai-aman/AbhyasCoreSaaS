@@ -3,14 +3,18 @@ export type Subject = "Physics" | "Chemistry" | "Mathematics" | "Biology";
 export interface Option {
   id: string; // A, B, C, D
   text: string;
+  image?: string;
 }
 
 export interface Question {
   id: string;
   text: string;
+  image?: string;
+  images?: string[];
   options: Option[];
   answer: string;
   explanation: string;
+  explanationImage?: string;
   difficulty: "easy" | "medium" | "hard";
   subject?: Subject;
   chapter?: string;

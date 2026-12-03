@@ -7,7 +7,7 @@ import { isRateLimited } from "@/lib/rate-limit";
 import { adminDb } from "@/lib/firebase-admin";
 import { Syllabus } from "@/lib/syllabus";
 import { sanitizeChapterId } from "@/lib/sanitize";
-import { shuffleArray, processQuestion, distributeQuestionsBySubject } from "@/lib/exam-utils";
+import { shuffleArray, processQuestion, distributeQuestionsBySubject, hasQuestionContent } from "@/lib/exam-utils";
 
 export const dynamic = "force-dynamic";
 
@@ -101,7 +101,7 @@ export async function POST(request: Request) {
               ];
             }
 
-            const filtered = combined.filter((q: any) => q && q.text);
+            const filtered = combined.filter(hasQuestionContent);
             const mapped = filtered
               .map((q: any, i: number) => {
                 const processed = processQuestion(q, i, q.difficulty);
@@ -142,9 +142,12 @@ export async function POST(request: Request) {
     const questionsWithIds = previewQuestions.map((q: any, i: number) => ({
       id: q.id || `q${i + 1}`,
       text: q.text,
+      ...(q.image && { image: q.image }),
+      ...(q.images && q.images.length > 0 && { images: q.images }),
       options: q.options,
       answer: q.answer,
       explanation: q.explanation,
+      ...(q.explanationImage && { explanationImage: q.explanationImage }),
       difficulty: q.difficulty,
       chapterSource: q.chapterSource,
       inferredSubject: q.inferredSubject,

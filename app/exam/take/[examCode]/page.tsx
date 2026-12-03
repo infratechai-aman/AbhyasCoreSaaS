@@ -3,11 +3,14 @@
 import React, { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import { useRouter, useParams } from "next/navigation";
 import Image from "next/image";
+import { QuestionDiagram } from "@/components/ui/question-diagram";
 
 interface Question {
   id: string;
   text: string;
-  options: { id: string; text: string }[];
+  image?: string;
+  images?: string[];
+  options: { id: string; text: string; image?: string }[];
   difficulty?: string;
   chapterSource?: string;
   inferredSubject?: string;
@@ -350,9 +353,42 @@ export default function ExamTakePage() {
                           }`}>
                             {gq.isCorrect ? "✓" : gq.userAnswer ? "✗" : "—"}
                           </span>
-                          <div className="flex-1">
+                          <div className="flex-1 min-w-0">
                             <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-slate-400 mb-1">Question {i + 1}</p>
-                            <p className="text-[13px] font-medium text-slate-900 leading-relaxed mb-2">{q?.text || `Q${i + 1}`}</p>
+                            <p className="text-[13px] font-medium text-slate-900 leading-relaxed mb-2">
+                              {q?.text || (q?.image ? "Refer to the diagram" : `Q${i + 1}`)}
+                            </p>
+                            <QuestionDiagram
+                              image={q?.image}
+                              images={q?.images}
+                              variant="compact"
+                              alt={`Question ${i + 1} diagram`}
+                              className="mt-1 mb-2"
+                            />
+                            {q?.options?.some((o) => o.image) && (
+                              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 my-2">
+                                {q.options.map((opt) => (
+                                  <div
+                                    key={opt.id}
+                                    className={`rounded-lg border p-2 text-[11px] ${
+                                      opt.id === gq.correctAnswer
+                                        ? "border-emerald-300 bg-emerald-50/70"
+                                        : opt.id === gq.userAnswer
+                                        ? "border-red-300 bg-red-50/70"
+                                        : "border-slate-200/80 bg-white/60"
+                                    }`}
+                                  >
+                                    <span className="font-bold mr-1.5">{opt.id}.</span>
+                                    {opt.text && <span>{opt.text}</span>}
+                                    <QuestionDiagram
+                                      image={opt.image}
+                                      variant="option"
+                                      alt={`Option ${opt.id} diagram`}
+                                    />
+                                  </div>
+                                ))}
+                              </div>
+                            )}
                             <p className="text-[12px] font-semibold">
                               {gq.userAnswer ? (
                                 <span className={gq.isCorrect ? "text-emerald-600" : "text-red-600"}>
@@ -362,8 +398,15 @@ export default function ExamTakePage() {
                                 <span className="text-amber-600">Skipped — Correct: {gq.correctAnswer}</span>
                               )}
                             </p>
-                            {gq.explanation && (
-                              <p className="text-[11px] text-slate-500 mt-1.5 leading-relaxed bg-indigo-50/50 rounded-lg px-3 py-2">💡 {gq.explanation}</p>
+                            {(gq.explanation || gq.explanationImage) && (
+                              <div className="text-[11px] text-slate-500 mt-1.5 leading-relaxed bg-indigo-50/50 rounded-lg px-3 py-2">
+                                {gq.explanation && <p>💡 {gq.explanation}</p>}
+                                <QuestionDiagram
+                                  image={gq.explanationImage}
+                                  variant="explanation"
+                                  alt={`Question ${i + 1} explanation diagram`}
+                                />
+                              </div>
                             )}
                           </div>
                         </div>
@@ -604,9 +647,16 @@ export default function ExamTakePage() {
                 Question {currentQ + 1}
               </span>
             </div>
-            <p className="text-[14px] md:text-[16px] font-semibold text-slate-900 leading-relaxed mb-5">
-              {currentQuestion?.text}
+            <p className="text-[14px] md:text-[16px] font-semibold text-slate-900 leading-relaxed mb-2">
+              {currentQuestion?.text || (currentQuestion?.image ? "Refer to the diagram below:" : "")}
             </p>
+            <QuestionDiagram
+              image={currentQuestion?.image}
+              images={currentQuestion?.images}
+              variant="question"
+              alt={`Question ${currentQ + 1} diagram`}
+              className="mb-5"
+            />
 
             {/* Options — Radio button style, centered layout */}
             <div className="flex flex-col gap-2 md:gap-2.5 max-w-[600px]">
@@ -636,10 +686,15 @@ export default function ExamTakePage() {
                         <span className="text-[12px] font-bold text-slate-400 group-hover:text-indigo-400">{opt.id}</span>
                       )}
                     </span>
-                    <span className={`text-[13px] md:text-[14px] transition-colors ${
+                    <span className={`flex-1 min-w-0 text-[13px] md:text-[14px] transition-colors ${
                       isSelected ? "font-semibold text-slate-900" : "font-medium text-slate-600 group-hover:text-slate-800"
                     }`}>
-                      {opt.text}
+                      {opt.text && <span className="block">{opt.text}</span>}
+                      <QuestionDiagram
+                        image={opt.image}
+                        variant="option"
+                        alt={`Option ${opt.id} diagram`}
+                      />
                     </span>
                   </button>
                 );

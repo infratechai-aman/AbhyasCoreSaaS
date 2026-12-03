@@ -15,6 +15,7 @@ import {
   padOptionsToFour,
   processQuestion,
   stripAnswersForClient,
+  buildAnswerKey,
 } from "@/lib/exam-utils";
 
 export const dynamic = 'force-dynamic';
@@ -230,10 +231,7 @@ export async function GET(request: Request) {
         const { adminDb } = await import("@/lib/firebase-admin");
         const examSessionId = crypto.randomUUID();
 
-        const answerKey: Record<string, { answer: string; explanation: string }> = {};
-        finalQuestions.forEach((q: any) => {
-          answerKey[q.id] = { answer: q.answer, explanation: q.explanation };
-        });
+        const answerKey = buildAnswerKey(finalQuestions);
 
         if (adminDb) {
           await adminDb.collection("exam_sessions").doc(examSessionId).set({

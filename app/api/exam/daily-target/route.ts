@@ -7,7 +7,16 @@ import { requireAuth } from '@/lib/auth-middleware';
 import { isRateLimited } from '@/lib/rate-limit';
 import { checkExamAccess } from '@/lib/subscription-middleware';
 import { sanitizeChapterId } from '@/lib/sanitize';
-import { formatMathText, sanitizeOptionText } from '@/lib/exam-utils';
+import {
+  buildAnswerKey,
+  extractQuestionMedia,
+  extractXmlText,
+  formatRawOptions,
+  hasQuestionContent,
+  padOptionsToFour,
+  reassignShuffledOptions,
+  stripAnswersForClient,
+} from '@/lib/exam-utils';
 
 export const dynamic = 'force-dynamic';
 
@@ -126,33 +135,30 @@ export async function GET(request: Request) {
           const easyArr   = Array.isArray(easyQs)   ? easyQs   : [easyQs];
           const mediumArr = Array.isArray(mediumQs) ? mediumQs : [mediumQs];
           const hardArr   = Array.isArray(hardQs)   ? hardQs   : [hardQs];
-          const combined  = [...easyArr, ...mediumArr, ...hardArr].filter((q: any) => q && q.text);
+          const combined = [...easyArr, ...mediumArr, ...hardArr].filter(hasQuestionContent);
           const mapped = combined.map((q: any, qIdx: number) => {
             const rawOptions = q.option ? (Array.isArray(q.option) ? q.option : [q.option]) : [];
-            const formattedOptions = rawOptions.map((opt: any) =>
-              typeof opt === "string"
-                ? { id: "?", text: sanitizeOptionText(opt) }
-                : { id: String(opt["@_id"] ?? ""), text: sanitizeOptionText(String(opt["#text"] ?? opt ?? "")) }
-            );
+            const formattedOptions = padOptionsToFour(formatRawOptions(rawOptions));
+            const media = extractQuestionMedia(q);
 
             // Shuffle options using seeded RNG so order is consistent per day
-            const optSeed = seed + qIdx + hashString(String(q.text ?? ""));
+            const optSeed = seed + qIdx + hashString(extractXmlText(q.text) || media.image || "");
             const originalAnswer = String(q.answer ?? "");
-            const shuffledOpts = seededShuffle(formattedOptions, optSeed);
-            const ids = ["A", "B", "C", "D"];
-            let newAnswer = originalAnswer;
-            const reassigned = shuffledOpts.map((opt: any, idx: number) => {
-              const newId = ids[idx] || opt.id;
-              if (opt.id === originalAnswer) newAnswer = newId;
-              return { id: newId, text: opt.text };
-            });
+            const seededOpts = seededShuffle(formattedOptions, optSeed);
+            const { options: reassigned, answer: newAnswer } = reassignShuffledOptions(
+              seededOpts,
+              originalAnswer
+            );
 
             return {
               id: q["@_id"] || Math.random().toString(36).slice(2, 9),
-              text: formatMathText(String(q.text ?? "")),
+              text: media.text,
+              ...(media.image && { image: media.image }),
+              ...(media.images && { images: media.images }),
               options: reassigned,
               answer: newAnswer,
-              explanation: formatMathText(String(q.explanation ?? "")),
+              explanation: media.explanation,
+              ...(media.explanationImage && { explanationImage: media.explanationImage }),
               difficulty: q.difficulty || "medium",
               chapterSource: chapter
             };
@@ -180,10 +186,7 @@ export async function GET(request: Request) {
     const { adminDb } = await import("@/lib/firebase-admin");
     const examSessionId = crypto.randomUUID();
 
-    const answerKey: Record<string, { answer: string; explanation: string }> = {};
-    finalQuestions.forEach((q: any) => {
-      answerKey[q.id] = { answer: q.answer, explanation: q.explanation };
-    });
+    const answerKey = buildAnswerKey(finalQuestions);
 
     if (adminDb) {
       await adminDb.collection("exam_sessions").doc(examSessionId).set({
@@ -198,13 +201,7 @@ export async function GET(request: Request) {
       });
     }
 
-    const clientQuestions = finalQuestions.map((q: any) => ({
-      id: q.id,
-      text: q.text,
-      options: q.options,
-      difficulty: q.difficulty,
-      chapterSource: q.chapterSource,
-    }));
+    const clientQuestions = stripAnswersForClient(finalQuestions);
 
     // Calculate seconds until next midnight IST
     const nowUTC = Date.now();

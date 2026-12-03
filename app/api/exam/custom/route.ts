@@ -16,6 +16,8 @@ import {
   padOptionsToFour,
   processQuestion,
   stripAnswersForClient,
+  buildAnswerKey,
+  hasQuestionContent,
 } from "@/lib/exam-utils";
 
 export const dynamic = 'force-dynamic';
@@ -97,7 +99,7 @@ export async function GET(request: Request) {
                             ...easyArr.map((q: any) => ({ ...q, difficulty: 'easy' })),
                             ...mediumArr.map((q: any) => ({ ...q, difficulty: 'medium' })),
                             ...hardArr.map((q: any) => ({ ...q, difficulty: 'hard' }))
-                        ].filter((q: any) => q && q.text); // filter out empty
+                        ].filter(hasQuestionContent); // filter out empty
 
                         const mapped = combined
                             .map((q: any, i: number) => {
@@ -213,10 +215,7 @@ export async function GET(request: Request) {
         const { adminDb } = await import("@/lib/firebase-admin");
         const examSessionId = crypto.randomUUID();
 
-        const answerKey: Record<string, { answer: string; explanation: string }> = {};
-        finalQuestions.forEach((q: any) => {
-          answerKey[q.id] = { answer: q.answer, explanation: q.explanation };
-        });
+        const answerKey = buildAnswerKey(finalQuestions);
 
         if (adminDb) {
           const { FieldValue } = await import("firebase-admin/firestore");
