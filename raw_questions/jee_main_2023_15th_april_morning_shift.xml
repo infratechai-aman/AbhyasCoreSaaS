@@ -394,7 +394,7 @@ So, a+b+c=96</explanation>
             <option id="D">11/50</option>
             <answer>C</answer>
             <explanation>Let X be the number rolled on the die, and let W be the event that all balls drawn are white. We want to find the probability P(W), which can be calculated using the law of total probability as follows :
-P(W) = ∑limitsₓ₌₁⁶ P(W|X=x)P(X=x)
+P(W) = ∑ₓ₌₁⁶ P(W|X=x)P(X=x)
 The probability of rolling any number from 1 to 6 on the die is equal, so P(X=x) = 1/6 for all x ∈ 1, 2, 3, 4, 5, 6.
 Now let's calculate the conditional probabilities P(W|X=x) for each possible value of x :
 1. P(W|X=1) = (⁶C₁)/(¹⁰C₁)= 6/10 = 3/5, since there are 6 white balls out of a total of 10 balls.
@@ -439,7 +439,7 @@ Put y=e⁴-2, x=1
         </question>
         <question id="jee_main_2023_15th_april_morning_shift_q25_e">
             <subject>Mathematics</subject>
-            <text>Let (a+b x+c x²)¹⁰=∑limitsᵢ₌₀²⁰ pᵢ xⁱ, a, b, c ∈ N.
+            <text>Let (a+b x+c x²)¹⁰=∑ᵢ₌₀²⁰ pᵢ xⁱ, a, b, c ∈ N.
 If p₁=20 and p₂=210, then
 2(a+b+c) is equal to :</text>
             <option id="A">15</option>
@@ -450,7 +450,7 @@ If p₁=20 and p₂=210, then
             <explanation>We are given that (a+bx+cx²)¹⁰ = ∑ᵢ₌₀²⁰ pᵢ xⁱ, and we are given that p₁ = 20 and p₂ = 210.
 We need to find the value of 2(a+b+c).
 Using the multinomial theorem, we can express the expansion of (a + bx + cx²)¹⁰ as follows:
-∑limits_(k₁+k₂+k₃=10) (10!)/(k₁!k₂!k₃!) a^(k₁) (bx)^(k₂) (cx²)^(k₃)
+∑_(k₁+k₂+k₃=10) (10!)/(k₁!k₂!k₃!) a^(k₁) (bx)^(k₂) (cx²)^(k₃)
 Now we need to find the coefficients of x¹ and x² in the expansion:
 For x¹ term, we have:
 k₂ = 1, k₁ = 9, k₃ = 0
@@ -497,7 +497,7 @@ f(1)=-1/(5 √3) tan ⁻¹((√3)/5)+π/(10 √3) ; ; f(1)=1/(5 √3) cot ⁻¹(
         </question>
         <question id="jee_main_2023_15th_april_morning_shift_q27_e">
             <subject>Mathematics</subject>
-            <text>If ∫limits₀¹ 1/((5+2 x-2 x²)(1+e^((2-4 x)))) d x=1/α log ₑ((α+1)/β), α, β&gt;0, then α⁴-β⁴
+            <text>If ∫₀¹ 1/((5+2 x-2 x²)(1+e^((2-4 x)))) d x=1/α log ₑ((α+1)/β), α, β&gt;0, then α⁴-β⁴
 is equal to :</text>
             <option id="A">-21</option>
             <option id="B">21</option>
@@ -1605,7 +1605,7 @@ So, the distance of the point (-3, 2, 0) from the plane 2x - 2y + z = 11 is 7.</
         <question id="jee_main_2023_15th_april_morning_shift_q23_h">
             <subject>Mathematics</subject>
             <text>Let S be the set of all values of λ, for which the shortest distance between
-the lines (x-λ)/0=(y-3)/4=(z+6)/1 and (x+λ)/3=y/(-4)=(z-6)/0 is 13. Then 8|∑limits_(λ ∈ S) λ| is equal to :</text>
+the lines (x-λ)/0=(y-3)/4=(z+6)/1 and (x+λ)/3=y/(-4)=(z-6)/0 is 13. Then 8|∑_(λ ∈ S) λ| is equal to :</text>
             <option id="A">306</option>
             <option id="B">304</option>
             <option id="C">308</option>
@@ -1628,7 +1628,7 @@ We have two cases :
 λ = 16/8
 2. 8λ + 153 = -169
 λ = (-322)/8
-Now, let's calculate 8|∑limits_(λ ∈ S) λ| :
+Now, let's calculate 8|∑_(λ ∈ S) λ| :
 8|16/8 + (-322)/8| = 8|(-306)/8| = 306
 Thus, the correct answer is Option A : 306.</explanation>
         </question>

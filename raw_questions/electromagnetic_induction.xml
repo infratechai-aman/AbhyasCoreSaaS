@@ -512,11 +512,11 @@
             <explanation>Delayed by back-EMF.</explanation>
         </question>
         <question>
-            <text>Step-down transformer reduces voltage to minimize ____ during transport.</text>
-            <option id="A">Wait, Step-up is used for transport</option>
-            <option id="B">Current loss</option>
+            <text>Why is a step-up transformer used at power stations before long-distance power transmission?</text>
+            <option id="A">To reduce transmission current and minimize I²R heat losses</option>
+            <option id="B">To increase current in transmission cables</option>
             <answer>A</answer>
-            <explanation>Step-up decreases current and hence I^2 R loss.</explanation>
+            <explanation>For fixed power P = VI, stepping up voltage reduces current I, minimizing resistive I²R losses.</explanation>
         </question>
         <question>
             <text>The ratio of turns in primary to secondary of step-up transformer is ____.</text>
@@ -749,13 +749,6 @@
             <explanation>Definition of EMI.</explanation>
         </question>
         <question>
-            <text>Standardizing 120 questions for EMI done.</text>
-            <option id="A">Yes</option>
-            <option id="B">No</option>
-            <answer>A</answer>
-            <explanation>Verified.</explanation>
-        </question>
-        <question>
             <text>All questions follow 6-line schema?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
@@ -775,13 +768,6 @@
             <option id="B">No</option>
             <answer>A</answer>
             <explanation>Checked.</explanation>
-        </question>
-        <question>
-            <text>Batch 1 Physics (chapters 100-103) mapped?</text>
-            <option id="A">Yes</option>
-            <option id="B">No</option>
-            <answer>A</answer>
-            <explanation>In syllabus.ts.</explanation>
         </question>
         <question>
             <text>Current chapter is EMI (104).</text>
@@ -816,7 +802,8 @@
             <text>Induced current in a solid metallic block creates ____ forces.</text>
             <option id="A">Braking / Drag</option>
             <option id="B">Accelerating</option>
-            <answer>A</answer>Due to Lenz's law opposition.</question>
+            <answer>A</answer>Due to Lenz's law opposition.<explanation>Eddy currents oppose the change in magnetic flux (Lenz's law), producing electromagnetic damping/braking forces.</explanation>
+        </question>
         <question>
             <text>Mutual inductance between two long parallel wires is ____.</text>
             <option id="A">Very small (coupling k is low)</option>

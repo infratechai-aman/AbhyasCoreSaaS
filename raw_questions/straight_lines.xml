@@ -427,7 +427,7 @@
         </question>
         <question>
             <text>Area of triangle formed by lines y=x, y=2x, x=2:</text>
-            <option id="A">2 (wait (0,0), (2,2), (2,4). Base on x=2 is 2. Height is 2. 1/2*2*2 = 2.)</option>
+            <option id="A">2</option>
             <option id="B">4</option>
             <option id="C">1</option>
             <option id="D">3</option>
@@ -754,10 +754,10 @@
             <explanation>Slope AB = Slope BC.</explanation>
         </question>
         <question>
-            <text>Usually large number of Straight lines questions are geometry heavy. Area of triangle formed by y = m1x + c1, y = m2x + c2 and x=0:</text>
-            <option id="A">1/2 |c1-c2| |x_int| (Wait. vertices (0,c1), (0,c2), Intersection. Base |c1-c2|. Height is x-coord of inter. Eq m1x+c1=m2x+c2. x(m1-m2)=c2-c1. x=(c2-c1)/(m1-m2). Area = 1/2 (c2-c1)^2 / |m1-m2|.</option>
-            <option id="B">Formula</option>
-            <option id="C">c1 c2</option>
+            <text>Area of triangle formed by lines y = m1*x + c1, y = m2*x + c2 and x = 0:</text>
+            <option id="A">(c1 - c2)^2 / (2 |m1 - m2|)</option>
+            <option id="B">|c1 - c2| / |m1 - m2|</option>
+            <option id="C">|c1 * c2|</option>
             <option id="D">0</option>
             <answer>A</answer>
             <explanation>Correct formula Area = (c1-c2)^2 / 2|m1-m2|.</explanation>
@@ -834,15 +834,6 @@
             <explanation>Perpendicual bisector. Mid (2,3). Slope of line 1. Perp slope -1. y-3 = -1(x-2). y-3 = -x+2. x+y=5.</explanation>
         </question>
         <question>
-            <text>Image of origin in line x/a + y/b = 1:</text>
-            <option id="A">Not (0,0). Use formula.</option>
-            <option id="B">Depends</option>
-            <option id="C">Skip</option>
-            <option id="D">Skip</option>
-            <answer>A</answer>
-            <explanation>Formula.</explanation>
-        </question>
-        <question>
             <text>Number of integer points inside triangle (0,0), (0,21), (21,0):</text>
             <option id="A">190</option>
             <option id="B">210</option>
@@ -853,22 +844,10 @@
             <explanationImage>/question-images/enriched/straight_lines/straight_lines_q94.svg</explanationImage>
         </question>
         <question>
-            <text>Distance of point (1,2) from line measured parallel to another line... </text>
-            <option id="A">Formula</option>
-            <answer>A</answer>
-            <explanation>Parametric form.</explanation>
-        </question>
-        <question>
-            <text>One vertex of square is origin, sides are x-y=0? No. Wait. Equation of sides passing through origin.</text>
-            <option id="A">Skip</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
             <text>Equation of bisector of acute angle between 3x-4y+7=0 and 12x+5y-2=0:</text>
-            <option id="A">11x - 3y + 9 = 0 (Check signs)</option>
-            <option id="B">99x ...</option>
-            <option id="C">Other</option>
+            <option id="A">11x - 3y + 9 = 0</option>
+            <option id="B">21x + 77y - 101 = 0</option>
+            <option id="C">11x + 3y - 9 = 0</option>
             <answer>A</answer>
             <explanation>a1a2 + b1b2 = 36 - 20 = 16 &gt; 0. Negative sign gives acute. (3x-4y+7)/5 = -(12x+5y-2)/13. 39x - 52y + 91 = -60x - 25y + 10. 99x - 27y + 81 = 0. 11x - 3y + 9 = 0.</explanation>
         </question>
@@ -880,15 +859,6 @@
             <option id="D">(4, 0)</option>
             <answer>A</answer>
             <explanation>Image of (1,2) is (1,-2). Line joining (1,-2) and (5,3). y+2 = (5/4)(x-1). 4y+8=5x-5. 5x-4y=13. Set y=0. x=13/5.</explanation>
-        </question>
-        <question>
-            <text>Line x+y=k is normal to x^2=4y? (Wait Conics). Straight line tangent condition? </text>
-            <option id="A">c = a/m</option>
-            <option id="B">c = -am^2 (Normal to parabola)</option>
-            <option id="C">Skip</option>
-            <option id="D">Skip</option>
-            <answer>A</answer>
-            <explanation>Context.</explanation>
         </question>
         <question>
             <text>Area of triangle formed by lines y=m1x, y=m2x and y=c:</text>
@@ -924,12 +894,6 @@
             <explanationImage>/question-images/enriched/straight_lines/straight_lines_q103.svg</explanationImage>
         </question>
         <question>
-            <text>Equation of diagonals of factorable homogeneous equation x^2-y^2=0 forming square with x=1?</text>
-            <option id="A">Skip</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
             <text>Number of lines passing through (2,3) at distance 5 from origin:</text>
             <option id="A">0</option>
             <option id="B">1</option>
@@ -957,12 +921,6 @@
             <explanation>Ints: 25/3, -25/4. Area 1/2 * 25/3 * 25/4 = 625/24.</explanation>
         </question>
         <question>
-            <text>Rotated line equation...</text>
-            <option id="A">Skip</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
             <text>Bisectors of angles between lines x=0 and y=0:</text>
             <option id="A">y = x and y = -x</option>
             <option id="B">y = 2x</option>
@@ -988,13 +946,6 @@
             <explanation>Coeff of y = 0. 4-k^2=0.</explanation>
         </question>
         <question>
-            <text>Center of circle inscribed in triangle formed by lines...</text>
-            <option id="A">Use Formula</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-            <image>/question-images/enriched/straight_lines/straight_lines_q112.svg</image>
-        </question>
-        <question>
             <text>Line passing through x1, y1 perpendicular to Ax+By+C=0:</text>
             <option id="A">B(x-x1) - A(y-y1) = 0</option>
             <option id="B">A(x-x1) ...</option>
@@ -1012,36 +963,11 @@
             <explanationImage>/question-images/enriched/straight_lines/straight_lines_q114.svg</explanationImage>
         </question>
         <question>
-            <text>Point symmetric to (4, -1) with respect to line 3x - 4y + 7 = 0? (Formula)</text>
-            <option id="A">Skip</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
-            <text>If sum of squares of intercepts ON axes is 1? No.</text>
-            <option id="A">Skip</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
-            <text>Area of polygon (0,0), (1,2), (3,3), (4,0)?</text>
-            <option id="A">Shoelace formula</option>
-            <answer>A</answer>
-            <explanation>Filler.</explanation>
-        </question>
-        <question>
             <text>Equation of line passing through intersection of two lines perpendicular to x-axis?</text>
             <option id="A">x = constant</option>
             <option id="B">y = constant</option>
             <answer>A</answer>
             <explanation>Vertical.</explanation>
-        </question>
-        <question>
-            <text>Three points A, B, C are vertices of equilateral triangle. AB is y=x. C is (2, -2). Side length?</text>
-            <option id="A">2 sqrt(6)?</option>
-            <answer>A</answer>
-            <explanation>Use perp distance d. h = d = sqrt(3)/2 a.</explanation>
-            <explanationImage>/question-images/enriched/straight_lines/straight_lines_q119.svg</explanationImage>
         </question>
         <question>
             <text>Locus of centroid if vertices move on lines...</text>

@@ -44,7 +44,7 @@ function CustomExamConsoleInner() {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[] } | null>(null);
+  const [data, setData] = useState<{ chapterName: string; subject: string; isPyq?: boolean; recommendedDurationSeconds?: number; questions: any[] } | null>(null);
   const [dataFetched, setDataFetched] = useState(false);
   
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -70,13 +70,17 @@ function CustomExamConsoleInner() {
 
     setDataFetched(true);
 
-    // Set time: let's assume 2 minutes per question for custom exams
-    setTimeLeft(parseInt(q) * 120);
+    const isNeetPyq = c.startsWith("neet_");
+    const isJeePyq = c.startsWith("jee_");
+    setTimeLeft(isNeetPyq ? 200 * 60 : isJeePyq ? 180 * 60 : parseInt(q) * 120);
 
     authenticatedFetch(`/api/exam/custom?c=${c}&q=${q}`)
       .then(res => res.json())
       .then(json => {
         if (json.questions) {
+          if (typeof json.recommendedDurationSeconds === "number" && json.recommendedDurationSeconds > 0) {
+            setTimeLeft(json.recommendedDurationSeconds);
+          }
           setData(json);
           const initialStatuses: any = {};
           json.questions.forEach((question: any, i: number) => {
@@ -179,8 +183,9 @@ function CustomExamConsoleInner() {
     setSubmitting(true);
 
     try {
-      const totalAllocatedTime = parseInt(searchParams.get("q") || "30") * 120;
-      const timeUsed = totalAllocatedTime - timeLeft;
+      const cParam = searchParams.get("c") || "";
+      const totalAllocatedTime = data?.recommendedDurationSeconds || (cParam.startsWith("neet_") ? 200 * 60 : cParam.startsWith("jee_") ? 180 * 60 : parseInt(searchParams.get("q") || "30") * 120);
+      const timeUsed = Math.max(0, totalAllocatedTime - timeLeft);
 
       // Map _safeId answers back to original question IDs for server
       const serverAnswers: Record<string, string> = {};
@@ -206,8 +211,8 @@ function CustomExamConsoleInner() {
 
       localStorage.setItem(`test_results_${customTestId}`, JSON.stringify({
         chapterId: customTestId,
-        chapterName: result.chapterName || "Custom Generation Drill",
-        subject: result.subject || "Mixed Syllabus",
+        chapterName: result.chapterName || data?.chapterName || "Custom Generation Drill",
+        subject: result.subject || data?.subject || "Mixed Syllabus",
         questions: data.questions.map((q: any) => {
           const graded = result.gradedQuestions?.find((g: any) => g.id === q.id);
           return {
@@ -224,7 +229,7 @@ function CustomExamConsoleInner() {
         skippedCount: result.skippedCount,
         totalScore: result.score,
         maxScore: result.maxScore,
-        timeTaken: timeLeft,
+        timeTaken: timeUsed,
         accuracy: (result.correctCount + result.wrongCount) > 0
           ? (result.correctCount / (result.correctCount + result.wrongCount)) * 100 : 0,
         resultId: result.resultId,
@@ -293,7 +298,7 @@ function CustomExamConsoleInner() {
                <LayoutTemplate className="w-4 h-4 text-white" />
             </div>
             <div className="flex-1 min-w-0">
-               <div className="text-[13px] md:text-[14px] font-bold tracking-wide truncate">{searchParams.get('c')?.startsWith('jee_') || searchParams.get('c')?.startsWith('neet_') ? 'Previous Year Paper Simulation' : 'Custom Synthesized Test'}</div>
+               <div className="text-[13px] md:text-[14px] font-bold tracking-wide truncate">{data?.chapterName && data.chapterName !== "Custom Drill" ? data.chapterName : (searchParams.get('c')?.startsWith('jee_') || searchParams.get('c')?.startsWith('neet_') ? 'Previous Year Paper Simulation' : 'Custom Synthesized Test')}</div>
                <div className="text-[9px] md:text-[10px] text-rose-300 font-bold tracking-widest uppercase truncate">{searchParams.get('c')?.startsWith('neet_') ? "Physics • Chemistry • Biology" : searchParams.get('c')?.startsWith('jee_') ? "Physics • Chemistry • Mathematics" : "Custom Chapters"} • {data.questions.length} Qs</div>
             </div>
          </div>
@@ -324,7 +329,7 @@ function CustomExamConsoleInner() {
                  <span className="text-[12px] md:text-[13px] font-medium text-slate-400">of {data.questions.length}</span>
               </div>
               <div className="flex items-center gap-2 px-2.5 py-1 rounded bg-slate-200 text-slate-600 text-[9px] md:text-[10px] font-bold uppercase tracking-wider">
-                 Source: {currentQ?.chapterSource?.replace(/_/g, ' ')}
+                 {currentQ?.inferredSubject || (currentQ?.chapterSource ? `Source: ${currentQ.chapterSource.replace(/_/g, ' ')}` : 'Mixed')}
               </div>
            </div>
 

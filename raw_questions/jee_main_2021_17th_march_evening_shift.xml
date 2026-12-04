@@ -90,8 +90,8 @@ x = √((mv²)/2K)
             <explanation>Official Answer: 4
 dm = σ 1/2R × Rdθ
 dm = (σ R²dθ)/2
-x_(cm) = (∫ x dm)/(∫ dm) = (∫limits₀^(π /2) (σ R²)/2dθ ( 2R/3cos θ ))/(∫limits₀^(π /2) (σ R²)/2dθ)
-= 2R/3(∫limits₀^(π /2) cos θ dθ)/(∫limits₀^(π /2) dθ)
+x_(cm) = (∫ x dm)/(∫ dm) = (∫₀^(π /2) (σ R²)/2dθ ( 2R/3cos θ ))/(∫₀^(π /2) (σ R²)/2dθ)
+= 2R/3(∫₀^(π /2) cos θ dθ)/(∫₀^(π /2) dθ)
 = 2R/3( 2/π )
 = 4R/3π
 So the value of x = 4</explanation>
@@ -479,14 +479,14 @@ then, ( (cos 3α + cos 3β + cos 3γ)/(cos α cos β cos γ) )² = 144</explanat
         </question>
         <question id="jee_main_2021_17th_march_evening_shift_q28_e">
             <subject>Mathematics</subject>
-            <text>The value of ∑limits_(r = 0)⁶ ( ⁶Cᵣ . ⁶C_(6 - r) ) is equal to :</text>
+            <text>The value of ∑_(r = 0)⁶ ( ⁶Cᵣ . ⁶C_(6 - r) ) is equal to :</text>
             <option id="A">924</option>
             <option id="B">1024</option>
             <option id="C">1124</option>
             <option id="D">1324</option>
             <answer>A</answer>
             <explanation>Given,
-∑limits_(r = 0)⁶ ⁶Cᵣ⁶C_(6 - r)
+∑_(r = 0)⁶ ⁶Cᵣ⁶C_(6 - r)
 = ⁶C₀.⁶C₆ + ⁶C₁.⁶C₅ + ... + ⁶C₆.⁶C₀
 Now,
 eqalign = ( ⁶C₀ + ⁶C₁x + ⁶C₂x² + ... + ⁶C₆x⁶ ) cr ( ⁶C₀ + ⁶C₁x + ⁶C₂x² + ... + ⁶C₆x⁶ ) cr
@@ -886,8 +886,8 @@ b = 14</explanation>
             <answer>B</answer>
             <explanation>F(x) = ∫₀^x f(t)dt
 ⇒ F'(x) = f(x) by Leibnitz theorem
-I = ∫limits₀¹ (F'(x) + f(x))e^xdx = ∫limits₀¹ 2f(x)e^xdx
-I = ∫limits₀¹ 2sin x dx
+I = ∫₀¹ (F'(x) + f(x))e^xdx = ∫₀¹ 2f(x)e^xdx
+I = ∫₀¹ 2sin x dx
 I = 2(1 - cos 1)
 = 2 1 - ( 1 - (1²)/(2!) + (1⁴)/(4!) - 1/(6!) + ... )
 = 2 1 - ( 1 - 1/2 + 1/24 ) &lt; 2(1 - cos 1) &lt; 2 1 - ( 1 - 1/2 + 1/24 - 1/720 )
@@ -904,8 +904,8 @@ I = 2(1 - cos 1)
             <option id="D">25</option>
             <answer>A</answer>
             <explanation>Given integral
-∫limits₀¹⁰ ([sin 2π x])/(e^(x - [x]))dx = 10∫limits₀¹ ([sin 2π x])/(e^ x)dx (using property of definite in.)
-= 10[ ∫limits₀^(1/2) 0.dx + ∫limits_(1/2)¹ (- 1)/(e^x)dx ]
+∫₀¹⁰ ([sin 2π x])/(e^(x - [x]))dx = 10∫₀¹ ([sin 2π x])/(e^ x)dx (using property of definite in.)
+= 10[ ∫₀^(1/2) 0.dx + ∫_(1/2)¹ (- 1)/(e^x)dx ]
 = - 10[ (e^(- x))/(- 1) ]_(1/2)¹ = 10[ e^(- 1) - e^(- 1/2) ]
 = 10e^(- 1) - 10e^(- 1/2)
 comparing with the given relation,
@@ -922,8 +922,8 @@ Therefore, the correct answer is (A).</explanation>
             <option id="D">0</option>
             <answer>A</answer>
             <explanation>Official Answer: 1
-Iₙ = 2∫limits₁^e x¹⁹(ln x)ⁿ . dx
-= (ln x)ⁿ . . (x²⁰)/20 |₁^e -∫limits₁^e n((ln x)^(n - 1))/x(x²⁰)/20dx
+Iₙ = 2∫₁^e x¹⁹(ln x)ⁿ . dx
+= (ln x)ⁿ . . (x²⁰)/20 |₁^e -∫₁^e n((ln x)^(n - 1))/x(x²⁰)/20dx
 Iₙ = (e²⁰)/20 - n/20(I_(n - 1))
 20Iₙ = e²⁰ - n I_(n - 1)
 Putting n = 10, we get
@@ -1011,22 +1011,22 @@ Therefore, the correct answer is (2).</explanation>
         <question id="jee_main_2021_17th_march_evening_shift_q28_m">
             <subject>Mathematics</subject>
             <text>The value of the limit
-mathop lim limits_(θ → 0) (tan (π cos ²θ ))/(sin (2π sin ²θ )) is equal to :</text>
+mathop lim _(θ → 0) (tan (π cos ²θ ))/(sin (2π sin ²θ )) is equal to :</text>
             <option id="A">0</option>
             <option id="B">-1/2</option>
             <option id="C">1/4</option>
             <option id="D">-1/4</option>
             <answer>B</answer>
             <explanation>Given,
-mathop lim limits_(θ → 0) (tan (π cos ²θ ))/(sin (2π sin ²θ ))
-= mathop lim limits_(θ → 0) (tan (π - π sin ²θ ))/(sin (2π sin ²θ )) ∴ ( cos ²θ = 1 - sin ²θ )
-= mathop lim limits_(θ → 0) (- tan (π sin ²θ ))/(sin (2π sin ²θ )) ∴ (tan (π - θ ) = - tan θ )
-= mathop lim limits_(θ → 0) ((- tan (π sin ²θ ))/(π sin ²θ))/((sin (2π sin ²θ ))/(2π sin ²θ) × 2)( matrix As θ → 0 hfill cr then sin ²θ → 0 hfill cr )
-= -1/2. ∵ ( matrix mathop lim limits_(θ → 0) (tan θ)/θ → 1 hfill cr mathop lim limits_(θ → 0) (sin θ)/θ = 1 hfill cr )</explanation>
+mathop lim _(θ → 0) (tan (π cos ²θ ))/(sin (2π sin ²θ ))
+= mathop lim _(θ → 0) (tan (π - π sin ²θ ))/(sin (2π sin ²θ )) ∴ ( cos ²θ = 1 - sin ²θ )
+= mathop lim _(θ → 0) (- tan (π sin ²θ ))/(sin (2π sin ²θ )) ∴ (tan (π - θ ) = - tan θ )
+= mathop lim _(θ → 0) ((- tan (π sin ²θ ))/(π sin ²θ))/((sin (2π sin ²θ ))/(2π sin ²θ) × 2)( matrix As θ → 0 hfill cr then sin ²θ → 0 hfill cr )
+= -1/2. ∵ ( matrix mathop lim _(θ → 0) (tan θ)/θ → 1 hfill cr mathop lim _(θ → 0) (sin θ)/θ = 1 hfill cr )</explanation>
         </question>
         <question id="jee_main_2021_17th_march_evening_shift_q29_m">
             <subject>Mathematics</subject>
-            <text>The value of mathop lim limits_(n → ∞) ([r] + [2r] + ... + [nr])/(n²), where r is a non-zero real number and [r] denotes the greatest integer less than or equal to r, is equal to :</text>
+            <text>The value of mathop lim _(n → ∞) ([r] + [2r] + ... + [nr])/(n²), where r is a non-zero real number and [r] denotes the greatest integer less than or equal to r, is equal to :</text>
             <option id="A">r</option>
             <option id="B">r/2</option>
             <option id="C">0</option>
@@ -1043,7 +1043,7 @@ mathop lim limits_(θ → 0) (tan (π cos ²θ ))/(sin (2π sin ²θ ))
 Adding
 (n(n + 1))/2r - n ≤ [r] + [2r] + .......[nr] &lt; (n(n + 1))/2r
 ((n( n + 1 ))/2r - n)/(n²) ≤ ([ r ] + [ 2r ] + .... + [ nr ])/(n²) ≤ ((n( n + 1 ))/2r)/(n²)
-mathop lim limits_(n → ∞) ( ((n(n + 1))/2r - n)/(n²) ) ≤ L &lt; mathop lim limits_(n → ∞) (n(n + 1))/2r
+mathop lim _(n → ∞) ( ((n(n + 1))/2r - n)/(n²) ) ≤ L &lt; mathop lim _(n → ∞) (n(n + 1))/2r
 ⇒ r/2 ≤ L &lt; r/2
 ⇒ L = r/2</explanation>
         </question>
@@ -1349,8 +1349,8 @@ No. of unpaired electrons = 4
         </question>
         <question id="jee_main_2021_17th_march_evening_shift_q19_h">
             <subject>Chemistry</subject>
-            <text>C₁₂H₂₂O₁₁ + H₂O Enzyme A/(⟶) mathop C₆H₁₂O₆limits_(Glucos e) + mathop C₆H₁₂O₆limits_(Fructose)
-mathop C₆H₁₂O₆limits_(Glucos e) Enzyme B/(⟶) 2C₂H₅OH + 2CO₂
+            <text>C₁₂H₂₂O₁₁ + H₂O Enzyme A/(⟶) mathop C₆H₁₂O₆_(Glucos e) + mathop C₆H₁₂O₆_(Fructose)
+mathop C₆H₁₂O₆_(Glucos e) Enzyme B/(⟶) 2C₂H₅OH + 2CO₂
 In the above reactions, the enzyme A and enzyme B respectively are :</text>
             <option id="A">Zymase and Invertase</option>
             <option id="B">Invertase and Amylase</option>
@@ -1554,7 +1554,7 @@ If the area bounded by y = f(x) and x-axis is A, then the value of 6A is equal t
             <option id="D">61</option>
             <answer>A</answer>
             <explanation>Official Answer: 41
-Area is ∫limits_(- 3)^(- 2) (x + 6)dx + ∫limits_(- 2)⁰ x²dx + ∫limits₀¹ √xdx = A
+Area is ∫_(- 3)^(- 2) (x + 6)dx + ∫_(- 2)⁰ x²dx + ∫₀¹ √xdx = A
 = 7/2 + [ (x³)/3 ]_(- 2)⁰ + [ 2/3x^(3/2) ]₀¹
 = 7/2 + 8/3 + 2/3 = 41/6
 So, 6A = 41</explanation>

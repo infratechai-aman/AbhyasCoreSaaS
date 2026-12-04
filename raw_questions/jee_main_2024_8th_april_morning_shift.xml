@@ -516,7 +516,7 @@ X̄=∑ X p(X) ; Ȳ=∑ Y p(Y) ; P(X=3)=P(Y=0)=(⁵ C₃ · C₀)/(⁹ C₃)=(�
             <option id="C">(8 e^x-1) (d² y)/(d x²)-(d y)/(d x)=0</option>
             <option id="D">(8 e^x-1) (d² y)/(d x²)+(d y)/(d x)=0</option>
             <answer>B</answer>
-            <explanation>∫_limits0^a f(x) d x=e^(-a)+4 a²+a-1
+            <explanation>∫₀^a f(x) d x=e^(-a)+4 a²+a-1
 Differentiate equation w.r.t. 'a'
 f(a)=-e^(-a)+8 a+1 ; ⇒ f(x)=-e^(-x)+8 x+1
 And y=c₁ f(x)+c₂
@@ -1044,8 +1044,8 @@ Therefore, the sum of the infinite geometric progression is 96.</explanation>
             <option id="C">7</option>
             <option id="D">10</option>
             <answer>C</answer>
-            <explanation>I(21)=∫_limits0¹(1-x^k)²¹ d x ; =∫_limits0¹(1-x^k)(1-x^k)²⁰ d x ; =∫_limits0¹(1-x^k)²⁰ d x-∫₀ x^k(1-x^k)²⁰ d x ; I(21)=I(20)-∫_limits0¹ x^k(1-x^k)²⁰ d x
-I(21)=I(20)-lfloor((1-x^k)²¹)/(-21 k) x-∫_limits0¹ ((1-x^k)²¹)/(-21 k) d xrfloor
+            <explanation>I(21)=∫₀¹(1-x^k)²¹ d x ; =∫₀¹(1-x^k)(1-x^k)²⁰ d x ; =∫₀¹(1-x^k)²⁰ d x-∫₀ x^k(1-x^k)²⁰ d x ; I(21)=I(20)-∫₀¹ x^k(1-x^k)²⁰ d x
+I(21)=I(20)-lfloor((1-x^k)²¹)/(-21 k) x-∫₀¹ ((1-x^k)²¹)/(-21 k) d xrfloor
 I(21)=I(20)-1/(21 k) I(20) ; ⇒[I(21)](21 k+1)=21 K I(20) ; ⇒ 21 K=147 ⇒ K=7</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_8th_april_morning_shift/q13_sol.png</explanationImage>
         </question>
@@ -1067,7 +1067,7 @@ Substituting in equation (1)
         </question>
         <question id="jee_main_2024_8th_april_morning_shift_q25_m">
             <subject>Mathematics</subject>
-            <text>If the set R=(a, b): a+5 b=42, a, b ∈ N has m elements and ∑_limitsn=1^m(1-i^(n !))=x+i y, where i=√(-1), then the value of m+x+y is</text>
+            <text>If the set R=(a, b): a+5 b=42, a, b ∈ N has m elements and ∑ₙ₌₁^m(1-i^(n !))=x+i y, where i=√(-1), then the value of m+x+y is</text>
             <option id="A">12</option>
             <option id="B">4</option>
             <option id="C">8</option>
@@ -1092,16 +1092,16 @@ Point P divide the line segment internally C₁ C₂ in the ratio 2 : 1
         </question>
         <question id="jee_main_2024_8th_april_morning_shift_q27_m">
             <subject>Mathematics</subject>
-            <text>The value of lim _limitsx → 0 2((1-cos x √(cos 2 x) ³√(cos 3 x) ... ... . ¹⁰√(cos 10 x))/(x²)) is __________. (Numerical Value Type)</text>
+            <text>The value of lim _(x → 0) 2((1-cos x √(cos 2 x) ³√(cos 3 x) ... ... . ¹⁰√(cos 10 x))/(x²)) is __________. (Numerical Value Type)</text>
             <option id="A">55</option>
             <option id="B">66</option>
             <option id="C">42</option>
             <option id="D">82</option>
             <answer>A</answer>
             <explanation>Official Answer: 55
-mathop lim limits_(x → 0) 2( (1 - cos x(cos 2x)^(1/2)(cos 3x)^(1/3) ... (cos 10x)^(1/10))/(x²) ) (0/0 form )
+mathop lim _(x → 0) 2( (1 - cos x(cos 2x)^(1/2)(cos 3x)^(1/3) ... (cos 10x)^(1/10))/(x²) ) (0/0 form )
 Using L' hospital
-2 lim _limitsx → 0 (sin x(cos 2 x)^(1/2) ...(cos 10 x)^(1/10) ...(sin 2 x)(cos x)(cos 3 x)^(1/3)+...)/(2 x)
+2 lim _(x → 0) (sin x(cos 2 x)^(1/2) ...(cos 10 x)^(1/10) ...(sin 2 x)(cos x)(cos 3 x)^(1/3)+...)/(2 x)
 ⇒ lim _(x → 0)((sin x)/x+(sin 2 x)/x+...+(sin 10 x)/x) ; =1+2+...+10=55</explanation>
         </question>
         <question id="jee_main_2024_8th_april_morning_shift_q28_m">
@@ -1488,7 +1488,7 @@ Therefore, the equilibrium constant for the reaction X ⇌ W is 8.0, which corre
             <explanation>Official Answer: 591
 Mole of aniline =279/93=3 ~mol
 Mole of aniline yellow formed =3 ~mol
-begingathered Mass =3 × 197 ; =591 ~g
+Mass =3 × 197 ; =591 ~g
 endgathered</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_8th_april_morning_shift/q83_sol.png</explanationImage>
         </question>
@@ -1701,7 +1701,7 @@ The number 5310 will be in the 103^rd row .</explanation>
         </question>
         <question id="jee_main_2024_8th_april_morning_shift_q26_h">
             <subject>Mathematics</subject>
-            <text>Let α=∑_limitsr=0ⁿ(4 r²+2 r+1) ⁿ Cᵣ and β=(∑_limitsr=0ⁿ (ⁿ Cᵣ)/(r+1))+1/(n+1). If 140&lt;(2 α)/β&lt;281, then the value of n is _________. (Numerical Value Type)</text>
+            <text>Let α=∑ᵣ₌₀ⁿ(4 r²+2 r+1) ⁿ Cᵣ and β=(∑ᵣ₌₀ⁿ (ⁿ Cᵣ)/(r+1))+1/(n+1). If 140&lt;(2 α)/β&lt;281, then the value of n is _________. (Numerical Value Type)</text>
             <option id="A">5</option>
             <option id="B">6</option>
             <option id="C">7</option>
@@ -1709,7 +1709,7 @@ The number 5310 will be in the 103^rd row .</explanation>
             <answer>A</answer>
             <explanation>Official Answer: 5
 α= ∑ᵣ₌₀ⁿ(4 r²+2 r+1) ⁿ Cᵣ ; =4 ∑ᵣ₌₀ⁿ r² ⁿ Cᵣ+2 ∑ᵣ₌₀ⁿ r · ⁿ Cᵣ+∑ᵣ₌₀ⁿ ⁿ Cᵣ ; =4 n(n+1) 2ⁿ⁻²+2 · n · 2ⁿ⁻¹+2ⁿ ; =2ⁿ(n(n+1)+n+1)=2ⁿ(n+1)² ; β=∑ᵣ₌₀ⁿ((ⁿ Cᵣ)/(r+1))+(1/(n+1)) ; (1+x)ⁿ=∑ᵣ₌₀ⁿ ⁿ Cᵣ x^r
-∫_limits0¹(1+x)ⁿ d x=.∑ᵣ₌₀ⁿ (ⁿ Cᵣ x^(r+1))/(r+1)|₀ ¹=∑_limitsr=0 (ⁿ C)/(r+1) ; .((1+x)⁺¹)/(n+1)|₀ ¹=(2ⁿ-1)/(n+1) ; ⇒ β=(2ⁿ⁺¹-1+1)/((n+1))=2/(n+1) ; ⇒ (2 α)/β=(2ⁿ⁺¹(n 1))/(((2ⁿ⁺¹)/(n+1)))=(n+1)³ ∈(140,281) ; ⇒ (n+1)³=216 ; ⇒ n+1=6 ⇒ n=5</explanation>
+∫₀¹(1+x)ⁿ d x=.∑ᵣ₌₀ⁿ (ⁿ Cᵣ x^(r+1))/(r+1)|₀ ¹=∑ᵣ₌₀ (ⁿ C)/(r+1) ; .((1+x)⁺¹)/(n+1)|₀ ¹=(2ⁿ-1)/(n+1) ; ⇒ β=(2ⁿ⁺¹-1+1)/((n+1))=2/(n+1) ; ⇒ (2 α)/β=(2ⁿ⁺¹(n 1))/(((2ⁿ⁺¹)/(n+1)))=(n+1)³ ∈(140,281) ; ⇒ (n+1)³=216 ; ⇒ n+1=6 ⇒ n=5</explanation>
         </question>
         <question id="jee_main_2024_8th_april_morning_shift_q27_h">
             <subject>Mathematics</subject>
@@ -1809,7 +1809,7 @@ Option B : Only (S1) is correct.</explanation>
             <answer>A</answer>
             <explanation>Official Answer: 16
 y=f(x)=min sin x, cos x
-A=-∫_limits-π^((-3 π)/4) cos x d x-∫_limits(-3 π)/4⁰ sin x d x+∫_limits0^(π/4) sin x d x+∫_limitsπ/4^(π/2) cos x d x ; -∫_limitsπ/2^π cos x d x ; A=4 ; A²=16</explanation>
+A=-∫_(-π)^((-3 π)/4) cos x d x-∫_((-3 π)/4)⁰ sin x d x+∫₀^(π/4) sin x d x+∫_(π/4)^(π/2) cos x d x ; -∫_(π/2)^π cos x d x ; A=4 ; A²=16</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_8th_april_morning_shift/q29_sol.png</explanationImage>
         </question>
     </hard>

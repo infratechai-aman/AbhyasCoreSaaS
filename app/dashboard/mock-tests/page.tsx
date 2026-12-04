@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { PlayCircle, Clock, Trophy, BarChart2, Star, Sparkles, ChevronRight, FileText, CheckCircle2 } from "lucide-react";
 
@@ -87,7 +88,7 @@ export default function MockTestsPage() {
              <div className="bg-white rounded-[24px] border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.03)] overflow-hidden">
                 <div className="px-6 py-5 border-b border-slate-100 flex items-center justify-between">
                    <h3 className="text-[15px] font-bold text-slate-900">Previous Year Papers Vault</h3>
-                   <button className="text-[11px] font-bold text-indigo-600 uppercase tracking-wider hover:text-indigo-800">View All</button>
+                   <Link href="/dashboard/pyq-archive" className="text-[11px] font-bold text-indigo-600 uppercase tracking-wider hover:text-indigo-800">View All</Link>
                 </div>
                 <div className="divide-y divide-slate-100">
                    {[

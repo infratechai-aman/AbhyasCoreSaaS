@@ -1077,19 +1077,19 @@ dy/dx for curve 2 = 2x
         </question>
         <question id="jee_main_2019_9th_january_morning_slot_q24_m">
             <subject>Mathematics</subject>
-            <text>The value of ∫limits₀^π | cos x |³ dx is :</text>
+            <text>The value of ∫₀^π | cos x |³ dx is :</text>
             <option id="A">4/3</option>
             <option id="B">- 4/3</option>
             <option id="C">0</option>
             <option id="D">2/3</option>
             <answer>A</answer>
-            <explanation>∫limits₀^π | cos x |³ dx
+            <explanation>∫₀^π | cos x |³ dx
 The period of | cos x | = π/2
-∴  I = 2 ∫limits₀^(π/2) | cos x |³ dx
+∴  I = 2 ∫₀^(π/2) | cos x |³ dx
 as in the range 0 to π/2 | cos x | is positive.
 So,     | cos x | = cosx
-∴  I = 2 ∫limits₀^(π/2) cos ³x dx
-= 2∫limits₀^(π/2) ( (cos 3x + 3cos x)/4 ) dx
+∴  I = 2 ∫₀^(π/2) cos ³x dx
+= 2∫₀^(π/2) ( (cos 3x + 3cos x)/4 ) dx
 I = 1/2[ (sin 3x)/3 + 3sin x ]₀^(π/2)
 I = 1/2[ 1/3( 3π/2 ) + 3.sin π/2 ]
 I = 1/2[ - 1/3 + 3 ]
@@ -1217,16 +1217,16 @@ a + b = 5 does not satisfy.
         </question>
         <question id="jee_main_2019_9th_january_morning_slot_q29_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(y → 0) (√(1 + √(1 + y⁴)) - √2)/(y⁴)</text>
+            <text>mathop lim _(y → 0) (√(1 + √(1 + y⁴)) - √2)/(y⁴)</text>
             <option id="A">exists and equals 1/(2√2)</option>
             <option id="B">exists and equals 1/(4√2)</option>
             <option id="C">exists and equals 1/(2√2 (1 + √(2)))</option>
             <option id="D">does not exists</option>
             <answer>B</answer>
-            <explanation>mathop lim limits_(y → 0) (√(1 + √(1 + y⁴)) - √2)/(y⁴)
+            <explanation>mathop lim _(y → 0) (√(1 + √(1 + y⁴)) - √2)/(y⁴)
 If you put y = 0 at (√(1 + √(1 + y⁴)) - √2)/(y⁴) it is in 0/0 form. So we can use L' Hospital's Rule.
-= mathop lim limits_(y → 0) (1/(2√(1 + √(1 + y⁴))) × ( 1/(2√(1 + y⁴)) ) × 4y³)/(4y³)
-= mathop lim limits_(y → 0) 1/(2√(1 + √(1 + y⁴))) × 1/(2√(1 + y⁴))
+= mathop lim _(y → 0) (1/(2√(1 + √(1 + y⁴))) × ( 1/(2√(1 + y⁴)) ) × 4y³)/(4y³)
+= mathop lim _(y → 0) 1/(2√(1 + √(1 + y⁴))) × 1/(2√(1 + y⁴))
 = 1/(4√2)</explanation>
         </question>
         <question id="jee_main_2019_9th_january_morning_slot_q30_m">
@@ -1320,18 +1320,18 @@ So, equivalent capacitance,
 ⇒   dC = (ε ₀ adx)/(( d - y ) + y/K)
 We can divide entire parallel plate capacitor into similar part like the strip of length dx and all the strips will have common end A and B. So they are in parallel.
 So equivalent capacitance is the sum of all the strips capacitance.
-∴   ∫ dC = ∫limits₀^a (ε ₀ adx)/(( d - y ) + y/K)
-⇒   C = ∫limits₀^a (ε ₀ a dx)/(( d - y ) + y/K)
+∴   ∫ dC = ∫₀^a (ε ₀ adx)/(( d - y ) + y/K)
+⇒   C = ∫₀^a (ε ₀ a dx)/(( d - y ) + y/K)
 From above diagram you can find this →
 tanθ = y/x
 Also tanθ = d/a
 ∴   y/x = d/a
 ⇒   y = d/a x
 By putting this value of y in the integration we get,
-C = ∫limits₀^a (ε ₀ a dx)/(d - d/ax + d/Kax)
-= ∫limits₀^a (ε ₀ a dx)/(d + ( 1/K - 1 )d/ax)
-= ∫limits₀^a (ε ₀ a² dx)/(da + ( (1 - K)/K )xd)
-= ∫limits₀^a (Kε ₀ a² dx)/(Kda + ( 1 - K )xd)
+C = ∫₀^a (ε ₀ a dx)/(d - d/ax + d/Kax)
+= ∫₀^a (ε ₀ a dx)/(d + ( 1/K - 1 )d/ax)
+= ∫₀^a (ε ₀ a² dx)/(da + ( (1 - K)/K )xd)
+= ∫₀^a (Kε ₀ a² dx)/(Kda + ( 1 - K )xd)
 = (Kε ₀a²)/(d( 1 - k ))[ ln ( ( 1 - K )x + Ka ) ]₀^a
 = (Kε ₀a²)/(d( 1 - k ))[ ln ( a ) - ln ( Ka ) ]
 = (Kε ₀ a²)/(d( 1 - k ))ln ( a/Ka )
@@ -1768,7 +1768,7 @@ By checking each options you can see only point (3, 2, 1) lies on the plane.</ex
             <answer>C</answer>
             <explanation>Average height of 5 students,
 x̄ = (x₁ + x₂ + x₃ + x₄ + x₅)/5 = 150
-⇒ ∑limits_(i = 1)⁵ xᵢ = 750
+⇒ ∑_(i = 1)⁵ xᵢ = 750
 We know,
 Variance ( σ ) = (∑ xᵢ²)/5 - ( x̄ )²
 given that,
@@ -1776,7 +1776,7 @@ given that,
 ⇒ ∑ xᵢ² = 112590
 Height of new student, x₆ = 156 cm
 New average height  ( x̄ _(new) ) = (750 + 156)/6 = 151
-New variance   = (∑limits_(i = 1)⁶ xᵢ²)/6 - ( x̄ _(new) )²
+New variance   = (∑_(i = 1)⁶ xᵢ²)/6 - ( x̄ _(new) )²
 = (112590 + ( 156 )²)/6 - ( 151 )²
 = 22821 - 22801
 = 20</explanation>
@@ -1784,7 +1784,7 @@ New variance   = (∑limits_(i = 1)⁶ xᵢ²)/6 - ( x̄ _(new) )²
         <question id="jee_main_2019_9th_january_morning_slot_q26_h">
             <subject>Mathematics</subject>
             <text>Let a₁,a₂,.......,a₃₀ be an A.P.,
-S = ∑limits_(i = 1)³⁰ aᵢ and T = ∑limits_(i = 1)¹⁵ a_( 2i - 1 ).
+S = ∑_(i = 1)³⁰ aᵢ and T = ∑_(i = 1)¹⁵ a_( 2i - 1 ).
 If a₅ = 27 and S - 2T = 75, then a₁₀ is equal to :</text>
             <option id="A">47</option>
             <option id="B">42</option>
@@ -1792,12 +1792,12 @@ If a₅ = 27 and S - 2T = 75, then a₁₀ is equal to :</text>
             <option id="D">57</option>
             <answer>C</answer>
             <explanation>Let the common difference = d
-S = ∑limits_(i = 1)³⁰ aᵢ
+S = ∑_(i = 1)³⁰ aᵢ
 = a₁ + a₂ + . . . . . + a₃₀
 ∴  S = 30/2[ a₁ + a₃₀ ]
 = 15 [a₁ + a₁ + 29d]
 = 15 (2a₁ + 29d)
-T = ∑limits_(i = 1)¹⁵ a_( 2i - 1 )
+T = ∑_(i = 1)¹⁵ a_( 2i - 1 )
 = a₁ + a₃ + . . . . . . + a₂₉
 = 15/2[ a₁ + a₂₉ ]
 = 15/2[ a₁ + a₁ + 28d ]
@@ -1899,7 +1899,7 @@ when sinθ = √(2/3)
 When x = 0 then for the tangent y = - 5
 ∴  Tangent cuts x y axis at (0, - 5) point.
 ∴  Area of the bounded region is
-= ∫limits_(- 5)³ (y + 5)/4 dy - ∫limits_(- 1)³ √(y + 1) dy
+= ∫_(- 5)³ (y + 5)/4 dy - ∫_(- 1)³ √(y + 1) dy
 = 1/4[ (y²)/2 + 5y ]_(- 5)³ - [ 2/3 × ( y + 1 )^(3/2) ]_(- 1)³
 1/4[ ( 9/2 + 15 ) - ( 25/2 - 25 ) ] - 2/3( 4 )^(3/2)
 = 1/4[ 93/2 + 25/2 ] - 2/3 × 8

@@ -864,20 +864,20 @@ x - 3 + 4 = 0 ⇒ x + 1 = 0.</explanation>
         </question>
         <question id="jee_main_2021_q23_m">
             <subject>Mathematics</subject>
-            <text>The value of the integral ∫limits₀¹ (√x dx)/((1 + x)(1 + 3x)(3 + x)) is :</text>
+            <text>The value of the integral ∫₀¹ (√x dx)/((1 + x)(1 + 3x)(3 + x)) is :</text>
             <option id="A">π/8( 1 - (√3)/2 )</option>
             <option id="B">π/4( 1 - (√3)/6 )</option>
             <option id="C">π/8( 1 - (√3)/6 )</option>
             <option id="D">π/4( 1 - (√3)/2 )</option>
             <answer>A</answer>
-            <explanation>I = ∫limits₀¹ (√x dx)/((1 + x)(1 + 3x)(3 + x)) dx
+            <explanation>I = ∫₀¹ (√x dx)/((1 + x)(1 + 3x)(3 + x)) dx
 Let x = t² ⇒ dx = 2t . dt
-I = ∫limits₀¹ (t(2t))/((t² + 1)(1 + 3t²)(3 + t²)) dt
-I = ∫limits₀¹ ((3t² + 1) - (t² + 1))/((3t² + 1)(t² + 1)(3 + t²)) dt
-I = ∫limits₀¹ dt/((t² + 1)(3 + t²)) - ∫limits₀¹ dt/((1 + 3t²)(3 + t²))
-= 1/2∫limits₀¹ ((3 + t²) - (t² + 1))/((t² + 1)(3 + t²)) dt + 1/8∫limits₀¹ ((1 + 3t²) - 3(3 + t²))/((1 + 3t²)(3 + t²)) dt
-= 1/2∫limits₀¹ dt/(1 + t²) - 1/2∫limits₀¹ dt/(t² + 3) + 1/8∫limits₀¹ dt/(t² + 3) - 3/8∫limits₀¹ dt/((1 + 3t²))
-= 1/2∫limits₀¹ dt/(t² + 1) - 3/8∫limits₀¹ dt/(t² + 3) - 3/8∫limits₀¹ dt/(1 + 3t²)
+I = ∫₀¹ (t(2t))/((t² + 1)(1 + 3t²)(3 + t²)) dt
+I = ∫₀¹ ((3t² + 1) - (t² + 1))/((3t² + 1)(t² + 1)(3 + t²)) dt
+I = ∫₀¹ dt/((t² + 1)(3 + t²)) - ∫₀¹ dt/((1 + 3t²)(3 + t²))
+= 1/2∫₀¹ ((3 + t²) - (t² + 1))/((t² + 1)(3 + t²)) dt + 1/8∫₀¹ ((1 + 3t²) - 3(3 + t²))/((1 + 3t²)(3 + t²)) dt
+= 1/2∫₀¹ dt/(1 + t²) - 1/2∫₀¹ dt/(t² + 3) + 1/8∫₀¹ dt/(t² + 3) - 3/8∫₀¹ dt/((1 + 3t²))
+= 1/2∫₀¹ dt/(t² + 1) - 3/8∫₀¹ dt/(t² + 3) - 3/8∫₀¹ dt/(1 + 3t²)
 = 1/2(tan ^(- 1)(t))₀¹ - 3/(8√3)( tan ^(- 1)( t/(√3) ) )₀¹ - 3/(8√3)( tan ^(- 1)( √3 t ) )₀¹
 = 1/2( π/4 ) - (√3)/8( π/6 ) - (√3)/8( π/3 )
 = π/8 - (√3)/16π
@@ -946,18 +946,18 @@ Now using parametric form
         </question>
         <question id="jee_main_2021_q27_m">
             <subject>Mathematics</subject>
-            <text>If mathop lim limits_(x → ∞) ( √(x² - x + 1) - ax ) = b, then the ordered pair (a, b) is :</text>
+            <text>If mathop lim _(x → ∞) ( √(x² - x + 1) - ax ) = b, then the ordered pair (a, b) is :</text>
             <option id="A">( 1,1/2 )</option>
             <option id="B">( 1, - 1/2 )</option>
             <option id="C">( - 1,1/2 )</option>
             <option id="D">( - 1, - 1/2 )</option>
             <answer>B</answer>
-            <explanation>mathop lim limits_(x → ∞) ( √(x² - x + 1) ) - ax = b (∞ - ∞)
-Now, mathop lim limits_(x → ∞) ((x² - x + 1 - a²x²))/(√(x² - x + 1) + ax) = b
-⇒ mathop lim limits_(x → ∞) ((1 - a²)x² - x + 1)/(√(x² - x + 1) + ax) = b
-⇒ mathop lim limits_(x → ∞) ((1 - a²)x² - x + 1)/(x( √(1 - 1/x + 1/(x²)) + a )) = b
+            <explanation>mathop lim _(x → ∞) ( √(x² - x + 1) ) - ax = b (∞ - ∞)
+Now, mathop lim _(x → ∞) ((x² - x + 1 - a²x²))/(√(x² - x + 1) + ax) = b
+⇒ mathop lim _(x → ∞) ((1 - a²)x² - x + 1)/(√(x² - x + 1) + ax) = b
+⇒ mathop lim _(x → ∞) ((1 - a²)x² - x + 1)/(x( √(1 - 1/x + 1/(x²)) + a )) = b
 ⇒ 1 - a² = 0 ⇒ a = 1
-Now, mathop lim limits_(x → ∞) (- x + 1)/(x( √(1 - 1/x + 1/(x²)) + a )) = b
+Now, mathop lim _(x → ∞) (- x + 1)/(x( √(1 - 1/x + 1/(x²)) + a )) = b
 ⇒ (- 1)/(1 + a) = b ⇒ b = - 1/2
 (a,b) = ( 1, - 1/2 )</explanation>
         </question>
@@ -1279,7 +1279,7 @@ K = 1/R × l/A = ( ( 1/1500 ) × 1.14 ) S cm^(-1)
             <option id="C">precipitate of [Cr(OH)₆]^(3-)</option>
             <option id="D">precipitate of Cr(OH)₃</option>
             <answer>B</answer>
-            <explanation>Cr^(3 +) + mathop NaOHlimits_(dil.) ()/(⟶) mathop Cr₂O₃.(H₂O)ₙlimits_(precipitate)</explanation>
+            <explanation>Cr^(3 +) + mathop NaOH_(dil.) ()/(⟶) mathop Cr₂O₃.(H₂O)ₙ_(precipitate)</explanation>
         </question>
         <question id="jee_main_2021_q18_h">
             <subject>Chemistry</subject>
@@ -1290,7 +1290,7 @@ K = 1/R × l/A = ( ( 1/1500 ) × 1.14 ) S cm^(-1)
             <option id="D">paramagnetic and green</option>
             <answer>D</answer>
             <explanation>2KMnO₄mathrelmathop ⟶
-limits_(200^° C)^Δ mathop K₂MnO₄limits_(Green) + mathop MnO₂limits_(Black) + O₂
+_(200^° C)^Δ mathop K₂MnO₄_(Green) + mathop MnO₂_(Black) + O₂
 In K₂MnO₄, manganese oxidation state is +6 and hence it has one unpaired e^(-).</explanation>
         </question>
         <question id="jee_main_2021_q19_h">
@@ -1515,7 +1515,7 @@ Diff. w.r.t x
 ⇒ y' = 1/(2(y - 2))
 ⇒ y'_((2,3)) = 1/2
 ⇒ (y - 3)/(x - 2) = 1/2 ⇒ x - 2y + 4 = 0
-Area = ∫limits₀³ ( (y - 2)² + 1 - (2y - 4) ) dy
+Area = ∫₀³ ( (y - 2)² + 1 - (2y - 4) ) dy
 = 9 sq. units</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021/q29_sol.png</explanationImage>
         </question>

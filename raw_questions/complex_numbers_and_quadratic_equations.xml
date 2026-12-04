@@ -827,7 +827,7 @@
         </question>
         <question>
             <text>Value of (1 + omega - omega^2)^7:</text>
-            <option id="A">-128 omega^2 (Wait: 1+w=-w^2. -2w^2)^7 = -128 w^14 = -128 w^2)</option>
+            <option id="A">-128 omega^2</option>
             <option id="B">128</option>
             <option id="C">128 omega</option>
             <option id="D">0</option>
@@ -842,15 +842,6 @@
             <option id="D">Undefined</option>
             <answer>A</answer>
             <explanation>Identity.</explanation>
-        </question>
-        <question>
-            <text>Solve x^2 - (2+i)x - (1-7i) = 0? (Too complex for medium?)</text>
-            <option id="A">Use formula</option>
-            <option id="B">Skip</option>
-            <option id="C">Guess</option>
-            <option id="D">Check</option>
-            <answer>A</answer>
-            <explanation>Quadratic formula applies to complex coeff.</explanation>
         </question>
         <question id="gen_math_arg_4">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (1, 1) in the Argand plane.</text>
@@ -971,14 +962,6 @@
             <explanation>(cos 2theta + i sin 2theta - 1) / (cos 2theta + i sin 2theta + 1). Use half angle.</explanation>
         </question>
         <question>
-            <text>One root of (1-i)x^2 - 2x + (2+i) = 0 is? </text>
-            <option id="A">Usage of Formula</option>
-            <option id="B">Skip</option>
-            <option id="C">Guess</option>
-            <answer>A</answer>
-            <explanation>Complex arithmetic.</explanation>
-        </question>
-        <question>
             <text>If |z - 4/z| = 2, max value of |z| is:</text>
             <option id="A">sqrt(5) + 1</option>
             <option id="B">sqrt(5) - 1</option>
@@ -989,9 +972,10 @@
         </question>
         <question>
             <text>Smallest positive argument of z satisfying |z-i| &lt;= 1?</text>
-            <option id="A">0 (Wait, circle center (0,1) radius 1. Touches x-axis at origin. Argument range 0 to pi? Smallest positive arg? 0 is solution. If strict positive, closest to 0? )</option>
+            <option id="A">0</option>
             <option id="B">pi/4</option>
             <option id="C">pi/2</option>
+            <option id="D">pi</option>
             <answer>A</answer>
             <explanation>Tangent at origin is x-axis.</explanation>
         </question>
@@ -1048,7 +1032,7 @@
         </question>
         <question>
             <text>Sum of series i + 2i^2 + 3i^3 + ... + 100i^100:</text>
-            <option id="A">50 - 50i (Wait: i(1-100 i^100)/(1-i) ... AGP formula)</option>
+            <option id="A">50 - 50i</option>
             <option id="B">50</option>
             <option id="C">-50i</option>
             <option id="D">0</option>
@@ -1187,9 +1171,10 @@
         </question>
         <question>
             <text>Solve z^2(conjugate z) = z:</text>
-            <option id="A">z=0, 1, -1, i, -i (Wait z=e^itheta. e^3itheta = e^itheta -&gt; 2theta = 2kpi. Roots of unity and 0.)</option>
-            <option id="B">0</option>
-            <option id="C">1</option>
+            <option id="A">z = 0 or |z| = 1 (including ±1, ±i)</option>
+            <option id="B">Only z = 0</option>
+            <option id="C">Only z = 1</option>
+            <option id="D">No solution</option>
             <answer>A</answer>
             <explanation>Modulus is 0 or 1.</explanation>
         </question>
@@ -1203,16 +1188,17 @@
         </question>
         <question>
             <text>Quadratic with roots tan(pi/8) and tan(3pi/8)?</text>
-            <option id="A">x^2 - 2x sqrt(2) + ... Wait. tan pi/8 = sqrt(2)-1. tan 3pi/8 = sqrt(2)+1. Sum 2sqrt(2). Prod 1. eq: x^2 - 2sqrt(2)x + 1 = 0.</option>
-            <option id="C">Check</option>
-            <option id="D">Skip</option>
+            <option id="A">x^2 - 2*sqrt(2)*x + 1 = 0</option>
+            <option id="B">x^2 + 2*sqrt(2)*x + 1 = 0</option>
+            <option id="C">x^2 - 2x + 1 = 0</option>
+            <option id="D">x^2 - sqrt(2)*x - 1 = 0</option>
             <answer>A</answer>
             <explanation>Correct logic.</explanation>
             <explanationImage>/question-images/enriched/complex_numbers_and_quadratic_equations/complex_numbers_and_quadratic_equations_q112.svg</explanationImage>
         </question>
         <question>
             <text>Remainder when x^100 divided by x^2 + 1:</text>
-            <option id="A">1 (Wait: put x=i. i^100 = 1. R(i)=1. R(x)=1.)</option>
+            <option id="A">1</option>
             <option id="B">x</option>
             <option id="C">-1</option>
             <option id="D">0</option>

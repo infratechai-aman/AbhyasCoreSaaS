@@ -359,14 +359,16 @@ def _convert_latex_expr(tex: str) -> str:
     s = tex.strip()
     if not s:
         return ""
-    s = re.sub(r"\\begin\{(?:aligned|array|cases|matrix|pmatrix|bmatrix)[^}]*\}(?:\{[^}]*\})?", "", s)
-    s = re.sub(r"\\end\{(?:aligned|array|cases|matrix|pmatrix|bmatrix)\}", "", s)
+    s = re.sub(r"\\begin\{(?:aligned|array|cases|matrix|pmatrix|bmatrix|equation|eqnarray|gather|split)[^}]*\}(?:\{[^}]*\})?", "", s)
+    s = re.sub(r"\\end\{(?:aligned|array|cases|matrix|pmatrix|bmatrix|equation|eqnarray|gather|split)\}", "", s)
+    s = re.sub(r"\\limits(?![a-zA-Z])", "", s)
+    s = re.sub(r"\\(?:ce|pu)(?=\s*\{)", "", s)
     s = s.replace(r"\\ ", "; ").replace(r"\\", "; ").replace(r"\&", "&").replace("&amp;", " ").replace("&", " ")
     s = re.sub(r"\\(?:mkern|kern|hspace|vspace)\s*[0-9.\-a-z]+", " ", s)
     s = s.replace(r"\,", " ").replace(r"\;", " ").replace(r"\:", " ").replace(r"\!", "").replace(r"\quad", " ").replace(r"\qquad", "  ")
     s = re.sub(r"\\(?:left|right|big|Big|bigg|Bigg)\b", "", s)
     for _ in range(15):
-        s_new = re.sub(r"\\(?:text|mathrm|textbf|mathbf|mathit|mathbb|mathcal|operatorname|rm|bf)\s*\{([^{}]*)\}", r"\1", s)
+        s_new = re.sub(r"\\(?:text|mathrm|textbf|mathbf|mathit|mathbb|mathcal|operatorname|ce|pu|rm|bf)\s*\{([^{}]*)\}", r"\1", s)
         if s_new == s:
             break
         s = s_new
@@ -601,10 +603,12 @@ def clean_rich_html(raw_html: str, is_svg_math: bool = False) -> Tuple[str, List
     s = re.sub(r"\$\$([^\n]+?)\$\$", lambda m: _convert_latex_expr(m.group(1)), s)
     s = re.sub(r"\$\$(.*?)\$\$", lambda m: _convert_latex_expr(m.group(1)), s, flags=re.S)
     s = re.sub(r"\$([^$\n]+)\$", lambda m: _convert_latex_expr(m.group(1)), s)
+    s = re.sub(r"\$([^$]{1,280})\$", lambda m: _convert_latex_expr(m.group(1)), s, flags=re.S)
     s = re.sub(r"\$\$(\\[A-Za-z]+)", lambda m: _convert_latex_expr(m.group(1)), s)
-    if re.search(r"\\(?:frac|dfrac|tfrac|sqrt|mathrm|mathbf|overrightarrow|widehat|overline|underline|underbrace|alpha|beta|gamma|theta|Delta|times|cdot|,|;)", s):
+    if re.search(r"\\(?:frac|dfrac|tfrac|sqrt|mathrm|mathbf|overrightarrow|widehat|overline|underline|underbrace|alpha|beta|gamma|theta|omega|Delta|Sigma|Omega|times|cdot|leq|geq|neq|approx|infty|forall|exists|in|limits|ce|pu|begin|end|,|;)", s):
         s = _convert_latex_expr(s)
-    s = s.replace("$$", "")
+    s = re.sub(r"\$([^$\n]{1,220}?)\$", lambda m: _convert_latex_expr(m.group(1)) if not re.fullmatch(r"\s*\d[\d,.]*\s*", m.group(1)) else m.group(0), s)
+    s = s.replace("$$", "").replace("∫ₗimits", "∫").replace("∫limits", "∫")
 
     # Normalize whitespace while keeping intentional table linebreaks
     lines = [re.sub(r"[ \t]{2,}", " ", ln).strip() for ln in s.splitlines()]

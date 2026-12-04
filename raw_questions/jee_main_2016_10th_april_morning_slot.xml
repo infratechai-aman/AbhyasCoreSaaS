@@ -110,10 +110,10 @@ Temperature of the toaster raised from 300 K to 500 K in 30 s.
 = 200/3t
 = 20/3t
 Total work done in raising the temperature
-= ∫limits₀^t (V²)/(R( t )) dt
-= ∫limits₀^t (V²)/(R₀( 1 + α Δ t )) dt
-= ∫limits₀³⁰ (( 200 )²)/(100( 1 + 10^(- 3) × 20/3t )) dt
-= 40000/100∫limits₀³⁰ dt/(( 1 + t/150 ))
+= ∫₀^t (V²)/(R( t )) dt
+= ∫₀^t (V²)/(R₀( 1 + α Δ t )) dt
+= ∫₀³⁰ (( 200 )²)/(100( 1 + 10^(- 3) × 20/3t )) dt
+= 40000/100∫₀³⁰ dt/(( 1 + t/150 ))
 400 × 150[ ln ( 1 + t/150 ) ]₀³⁰
 = 60000[ ln ( 1 + 30/150 ) - ln 1 ]
 = 60000ln ( 6/5 ) J</explanation>
@@ -905,18 +905,18 @@ Minimum value of t₁² = 8</explanation>
         <question id="jee_main_2016_10th_april_morning_slot_q22_m">
             <subject>Mathematics</subject>
             <text>For x ∈ R , x ≠ 0, if y(x) is a differentiable function such that
-x ∫limits₁^x y (t) dt = (x + 1) ∫limits₁^x ty (t) dt,  then y (x) equals :
+x ∫₁^x y (t) dt = (x + 1) ∫₁^x ty (t) dt,  then y (x) equals :
 (where C is a constant.)</text>
             <option id="A">C/xe^(- 1/x)</option>
             <option id="B">C/(x²)e^(- 1/x)</option>
             <option id="C">C/(x³)e^(- 1/x)</option>
             <option id="D">Cx³ 1/(e^x)</option>
             <answer>C</answer>
-            <explanation>x∫limits₁^x y( t )dt = x∫limits₁^x ty ( t )dt + ∫limits₁^x ty( t ) dt
+            <explanation>x∫₁^x y( t )dt = x∫₁^x ty ( t )dt + ∫₁^x ty( t ) dt
 Differentiate w.r. to x.
-∫limits₁^x y( t )dt + x[ y( x ) - y( 1 ) ]
-= ∫limits₁^x ty( t )dt + x[ xy( x ) - y( 1 ) ] + xy( x ) - y( 1 )
-∫limits₁^x y( t )dt = ∫limits₁^x ty( t )dt + x²y( x ) - y( 1 )
+∫₁^x y( t )dt + x[ y( x ) - y( 1 ) ]
+= ∫₁^x ty( t )dt + x[ xy( x ) - y( 1 ) ] + xy( x ) - y( 1 )
+∫₁^x y( t )dt = ∫₁^x ty( t )dt + x²y( x ) - y( 1 )
 Diff. again w.r.t to x
 y( x ) - y( a ) = xy( x ) - y( a ) + 2x y( x ) + x²y³( x )
 ( 1 - 3x )y( x ) = x²y³ ( x )
@@ -930,7 +930,7 @@ or   y = (ce^(- 1/x))/(x³)</explanation>
         <question id="jee_main_2016_10th_april_morning_slot_q23_m">
             <subject>Mathematics</subject>
             <text>The value of the integral
-∫limits₄¹⁰ ([ x² ]dx)/([ x² - 28x + 196 ] + [ x² ]) ,
+∫₄¹⁰ ([ x² ]dx)/([ x² - 28x + 196 ] + [ x² ]) ,
 where [x] denotes the greatest integer less than or
 equal to x, is :</text>
             <option id="A">6</option>
@@ -938,14 +938,14 @@ equal to x, is :</text>
             <option id="C">7</option>
             <option id="D">1/3</option>
             <answer>B</answer>
-            <explanation>Let   I   =   ∫limits₄¹⁰ ([ x² ] dx)/([ x² - 28x + 196 ] + [ x² ])
-=   ∫limits₄¹⁰ ([ x² ]dx)/([ ( x - 14 )² ] + [ x² ]) .....(1)
+            <explanation>Let   I   =   ∫₄¹⁰ ([ x² ] dx)/([ x² - 28x + 196 ] + [ x² ])
+=   ∫₄¹⁰ ([ x² ]dx)/([ ( x - 14 )² ] + [ x² ]) .....(1)
 Using,
-∫limitsₐ^b f( a + b - x )dx = ∫limitsₐ^b f(x) dx
-I   =   ∫limits₄¹⁰ (( x - 14 )²)/([ x² ] + [ ( x - 14 )² ]) dx ....(2)
+∫ₐ^b f( a + b - x )dx = ∫ₐ^b f(x) dx
+I   =   ∫₄¹⁰ (( x - 14 )²)/([ x² ] + [ ( x - 14 )² ]) dx ....(2)
 Adding (1) and (2)
-2I   =   ∫limits₄¹⁰ ([ ( x - 14 )² ] + [ x² ])/([ x² ] + [ ( x - 14 )² ]) dx
-⇒ 2I   =  ∫limits₄¹⁰ dx = [ x ]₄¹⁰ = 6
+2I   =   ∫₄¹⁰ ([ ( x - 14 )² ] + [ x² ])/([ x² ] + [ ( x - 14 )² ]) dx
+⇒ 2I   =  ∫₄¹⁰ dx = [ x ]₄¹⁰ = 6
 =   I = 3</explanation>
         </question>
         <question id="jee_main_2016_10th_april_morning_slot_q24_m">
@@ -1019,16 +1019,16 @@ b = 1 ± i  is not accepted.
         </question>
         <question id="jee_main_2016_10th_april_morning_slot_q27_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) (( 1 - cos 2x )²)/(2x tan x - xtan 2x) is :</text>
+            <text>mathop lim _(x → 0) (( 1 - cos 2x )²)/(2x tan x - xtan 2x) is :</text>
             <option id="A">- 2</option>
             <option id="B">- 1/2</option>
             <option id="C">1/2</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>mathop lim limits_(x → 0) (( 1 - cos 2x )²)/(2xtan x - xtan 2x)
-= mathop lim limits_(x → 0) (( 2sin ²x )²)/(2x( x + (x³)/3 + (2x⁵)/15 + .... ) - x( 2x + (2³x³)/3 + 2.(2⁵x⁵)/15+... ))
-= mathop lim limits_(x → 0) (4( x - (x³)/(3!) + (x⁵)/(5!) - .... )⁴)/(x⁴( 2/3 - 8/3 ) + x⁶( 4/15 - 64/15 ) + ....)
-= mathop lim limits_(x → 0) (4( 1 - (x²)/(3!) + (3⁴)/(5!) - .... )⁴)/(- 2 + x²( - 60/15 ) + ....)
+            <explanation>mathop lim _(x → 0) (( 1 - cos 2x )²)/(2xtan x - xtan 2x)
+= mathop lim _(x → 0) (( 2sin ²x )²)/(2x( x + (x³)/3 + (2x⁵)/15 + .... ) - x( 2x + (2³x³)/3 + 2.(2⁵x⁵)/15+... ))
+= mathop lim _(x → 0) (4( x - (x³)/(3!) + (x⁵)/(5!) - .... )⁴)/(x⁴( 2/3 - 8/3 ) + x⁶( 4/15 - 64/15 ) + ....)
+= mathop lim _(x → 0) (4( 1 - (x²)/(3!) + (3⁴)/(5!) - .... )⁴)/(- 2 + x²( - 60/15 ) + ....)
 (By dividing numerator and denominator by x⁴)
 = (4( 1 - 0 )⁴)/(- 2 + 0)
 = 4/(- 2)
@@ -1036,23 +1036,23 @@ b = 1 ± i  is not accepted.
         </question>
         <question id="jee_main_2016_10th_april_morning_slot_q28_m">
             <subject>Mathematics</subject>
-            <text>The sum ∑limits_(r = 1)¹⁰ ( r² + 1 ) × ( r! ) is equal to :</text>
+            <text>The sum ∑_(r = 1)¹⁰ ( r² + 1 ) × ( r! ) is equal to :</text>
             <option id="A">(11)!</option>
             <option id="B">10 × (11!)</option>
             <option id="C">101 × (10!)</option>
             <option id="D">11 × (11!)</option>
             <answer>B</answer>
-            <explanation>∑limits_(r = 1)¹⁰ ( r² + 1 ) × r!
-= ∑limits_(r = 1)¹⁰ [ ( r + 1 )² - 2r ] . r!
-= ∑limits_(r = 1)¹⁰ [ ( r + 1 )² . r! - 2r . r! ]
-= ∑limits_(r = 1)¹⁰ ( r + 1 )( r + 1 )! - 2∑limits_(r = 1)¹⁰ r . r!
-= ∑limits_(r = 1)¹⁰ [ ( r + 1 )( r + 1 )! - r . r! ] - ∑limits_(r = 1)¹⁰ r . r!
+            <explanation>∑_(r = 1)¹⁰ ( r² + 1 ) × r!
+= ∑_(r = 1)¹⁰ [ ( r + 1 )² - 2r ] . r!
+= ∑_(r = 1)¹⁰ [ ( r + 1 )² . r! - 2r . r! ]
+= ∑_(r = 1)¹⁰ ( r + 1 )( r + 1 )! - 2∑_(r = 1)¹⁰ r . r!
+= ∑_(r = 1)¹⁰ [ ( r + 1 )( r + 1 )! - r . r! ] - ∑_(r = 1)¹⁰ r . r!
 = [ ( 2.2! - 1.1! ) + ( 3.3! - 2.2! ) + .... + ( 11.11! - 10.10! ) ]
-- ∑limits_(r = 1)¹⁰ r . r!
-=   11.11! - 1.1! - ∑limits_(r = 1)¹⁰ r . r!
-= (11.11! - 1) - ∑limits_(r = 1)¹⁰ ( r + 1 - 1 ) . r!
-= (11.11! - 1) - ∑limits_(r = 1)¹⁰ [ ( r + 1 )r! - r! ]
-= (11.11! - 1) - ∑limits_(r = 1)¹⁰ [ ( r + 1 )! - r! ]
+- ∑_(r = 1)¹⁰ r . r!
+=   11.11! - 1.1! - ∑_(r = 1)¹⁰ r . r!
+= (11.11! - 1) - ∑_(r = 1)¹⁰ ( r + 1 - 1 ) . r!
+= (11.11! - 1) - ∑_(r = 1)¹⁰ [ ( r + 1 )r! - r! ]
+= (11.11! - 1) - ∑_(r = 1)¹⁰ [ ( r + 1 )! - r! ]
 = (11.11! - 1) - [(2! - 1!) + (3! - 2!) + . . . .+ (11! - 10!)]
 = (11.11! - 1) - (11! - 1)
 = 11.11! - 11!
@@ -1278,9 +1278,9 @@ Area of the circular loop, A = π r²
 Induced emf in the loop,
 ε = - dφ/dt = π r²B₀1/τe^(- t/τ)
 Heat generated
-= ∫limits₀^ ∝ i²R dt
-= ∫limits₀^ ∝ (ε ²)/R dt
-= 1/R(π ²r⁴B₀²)/(τ ²)∫limits₀^ ∝ e^(- 2t/τ) dt
+= ∫₀^ ∝ i²R dt
+= ∫₀^ ∝ (ε ²)/R dt
+= 1/R(π ²r⁴B₀²)/(τ ²)∫₀^ ∝ e^(- 2t/τ) dt
 = (π ²r⁴B₀²)/(τ ²R) × 1/(( - 2/τ ))[ e^(- 2t/τ) ]₀^ ∝
 = (- π ²r⁴B₀²)/(2τ ²R) × τ ( 0 - 1 )
 = (π ²r⁴B₀²)/(2τ R)</explanation>
@@ -1390,8 +1390,8 @@ Here in N1, N3 and N7 all the lone pairs are localised. As those lone pair do no
 2CH₃COOK + 2H₂O Electrolysis/(⟶) CH₃ - CH₃ + 2CO₂ + H₂ + 2KOH
 At the anode (Oxidation):
 At the cathode (Reduction):
-2H₂O + 2e^ - ()/(⟶) 2OH^ - + 2mathop Hlimits^ bullet
-2mathop Hlimits^ bullet ()/(⟶) H₂
+2H₂O + 2e^ - ()/(⟶) 2OH^ - + 2mathop H^ bullet
+2mathop H^ bullet ()/(⟶) H₂
 Total number of moles of gases
 = moles of C₂H₆ + moles of CO₂ + moles of H₂
 n = (0.2)/2 + (0.2)/1 + (0.2)/2 = 0.4

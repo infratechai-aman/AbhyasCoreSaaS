@@ -610,7 +610,7 @@ T₂ = 174 K</explanation>
             <option id="C">infinity</option>
             <option id="D">0^°C</option>
             <answer>A</answer>
-            <explanation>∫limits_p₀^p dp/P = - a∫limits₀^v dv
+            <explanation>∫_p₀^p dp/P = - a∫₀^v dv
 ln ( p/(p₀) ) = - av
 p = p₀e^(- av)
 For temperature maximum p-v product should be maximum
@@ -767,7 +767,7 @@ So, answer is (d).</explanation>
         </question>
         <question id="jee_main_2021_31st_august_morning_shift_q21_m">
             <subject>Mathematics</subject>
-            <text>Let f be a non-negative function in [0, 1] and twice differentiable in (0, 1). If ∫₀^x √(1 - (f'(t))²) dt = ∫₀^x f(t)dt, 0 ≤ x ≤ 1 and f(0) = 0, then mathop lim limits_(x → 0) 1/(x²)∫₀^x f(t)dt :</text>
+            <text>Let f be a non-negative function in [0, 1] and twice differentiable in (0, 1). If ∫₀^x √(1 - (f'(t))²) dt = ∫₀^x f(t)dt, 0 ≤ x ≤ 1 and f(0) = 0, then mathop lim _(x → 0) 1/(x²)∫₀^x f(t)dt :</text>
             <option id="A">equals 0</option>
             <option id="B">equals 1</option>
             <option id="C">does not exist</option>
@@ -780,21 +780,21 @@ differentiating both the sides
 (f'(x))/(√(1 - f²(x))) = 1
 sin ^(- 1)f(x) = x + C
 ∵ f(0) = 0 ⇒ C = 0 ⇒ f(x) = sin x
-Now, mathop lim limits_(x → 0) (∫limits₀^x sin t dt)/(x²)( 0/0 ) = 1/2</explanation>
+Now, mathop lim _(x → 0) (∫₀^x sin t dt)/(x²)( 0/0 ) = 1/2</explanation>
         </question>
         <question id="jee_main_2021_31st_august_morning_shift_q22_m">
             <subject>Mathematics</subject>
             <text>Let [t] denote the greatest integer ≤ t. Then the value of
-8.∫limits_(- 1/2)¹ ([2x] + |x|)dx is ___________. (Numerical Value Type)</text>
+8.∫_(- 1/2)¹ ([2x] + |x|)dx is ___________. (Numerical Value Type)</text>
             <option id="A">5</option>
             <option id="B">6</option>
             <option id="C">7</option>
             <option id="D">4</option>
             <answer>A</answer>
             <explanation>Official Answer: 5
-I = ∫limits_(- 1/2)¹ ([2x] + |x|)dx
-= ∫limits_(- 1/2)¹ [2x] dx + ∫limits_(- 1/2)¹ |x| dx
-= 0 + ∫limits_(- 1/2)⁰ ( - x) dx + ∫limits₀¹ x dx
+I = ∫_(- 1/2)¹ ([2x] + |x|)dx
+= ∫_(- 1/2)¹ [2x] dx + ∫_(- 1/2)¹ |x| dx
+= 0 + ∫_(- 1/2)⁰ ( - x) dx + ∫₀¹ x dx
 = ( - (x²)/2 )_(- 1/2)⁰ + ( (x²)/2 )₀¹
 = ( 0 + 1/8 ) + 1/2
 = 5/8
@@ -802,14 +802,14 @@ I = ∫limits_(- 1/2)¹ ([2x] + |x|)dx
         </question>
         <question id="jee_main_2021_31st_august_morning_shift_q23_m">
             <subject>Mathematics</subject>
-            <text>If xφ (x) = ∫limits₅^x (3t² - 2φ '(t))dt, x &gt; -2, and φ(0) = 4, then φ(2) is __________. (Numerical Value Type)</text>
+            <text>If xφ (x) = ∫₅^x (3t² - 2φ '(t))dt, x &gt; -2, and φ(0) = 4, then φ(2) is __________. (Numerical Value Type)</text>
             <option id="A">4</option>
             <option id="B">5</option>
             <option id="C">6</option>
             <option id="D">3</option>
             <answer>A</answer>
             <explanation>Official Answer: 4
-xφ (x) = ∫limits₅^x 3t² - 2φ '(t)dt
+xφ (x) = ∫₅^x 3t² - 2φ '(t)dt
 xφ (x) = x³ - 125 - 2[φ (x) - φ (5)]
 xφ (x) = x³ - 125 - 2φ (x) - 2φ (5)
 φ (0) = 4 ⇒ φ (5) = 133/2
@@ -914,24 +914,24 @@ at x = 0, then 1/a + 1/b + 4/k is equal to :</text>
             <option id="D">4</option>
             <answer>A</answer>
             <explanation>If f(x) is continuous at x = 0, RHL = LHL = f(0)
-mathop lim limits_x → 0^ + f(x) = mathop lim limits_x → 0^ + (cos ²x - sin ²x - 1)/(√(x² + 1) - 1).(√(x² + 1) + 1)/(√(x² + 1) + 1) (Rationalisation)
-mathop lim limits_x → 0^ + - (2sin ²x)/(x²).( √(x² + 1) + 1 ) = - 4
-mathop lim limits_x → 0^ - f(x) = mathop lim limits_x → 0^ - 1/xln ( (1 + x/a)/(1 - x/b) )
-mathop lim limits_x → 0^ - (ln ( 1x/a ))/(( x/a ). a) + (ln ( 1 - x/b ))/(( - x/b ) . b)= 1/a + 1/b
+mathop lim _x → 0^ + f(x) = mathop lim _x → 0^ + (cos ²x - sin ²x - 1)/(√(x² + 1) - 1).(√(x² + 1) + 1)/(√(x² + 1) + 1) (Rationalisation)
+mathop lim _x → 0^ + - (2sin ²x)/(x²).( √(x² + 1) + 1 ) = - 4
+mathop lim _x → 0^ - f(x) = mathop lim _x → 0^ - 1/xln ( (1 + x/a)/(1 - x/b) )
+mathop lim _x → 0^ - (ln ( 1x/a ))/(( x/a ). a) + (ln ( 1 - x/b ))/(( - x/b ) . b)= 1/a + 1/b
 So, 1/a + 1/b = - 4 = k
 ⇒ 1/a + 1/b + 4/k = - 4 - 1 = - 5</explanation>
         </question>
         <question id="jee_main_2021_31st_august_morning_shift_q30_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) (sin ²( π cos ⁴x ))/(x⁴) is equal to :</text>
+            <text>mathop lim _(x → 0) (sin ²( π cos ⁴x ))/(x⁴) is equal to :</text>
             <option id="A">π ²</option>
             <option id="B">2π ²</option>
             <option id="C">4π ²</option>
             <option id="D">4π</option>
             <answer>C</answer>
-            <explanation>mathop lim limits_(x → 0) (sin ²( π cos ⁴x ))/(x⁴)
-= mathop lim limits_(x → 0) (1 - cos ( 2π cos ⁴x ))/(2x⁴)
-= mathop lim limits_(x → 0) (1 - cos ( 2π - 2π cos ⁴x ))/([ 2π (1 - cos ⁴x) ]²)4π ².(sin ⁴x)/(2x⁴)( 1 + cos ²x )²
+            <explanation>mathop lim _(x → 0) (sin ²( π cos ⁴x ))/(x⁴)
+= mathop lim _(x → 0) (1 - cos ( 2π cos ⁴x ))/(2x⁴)
+= mathop lim _(x → 0) (1 - cos ( 2π - 2π cos ⁴x ))/([ 2π (1 - cos ⁴x) ]²)4π ².(sin ⁴x)/(2x⁴)( 1 + cos ²x )²
 = 1/2.4π ².1/2(2)² = 4π ²</explanation>
         </question>
     </medium>
@@ -1040,7 +1040,7 @@ l = 1000/(2 × 50) = 10</explanation>
             <option id="D">(μ ₀I)/8( (a - b)/(a + b) )</option>
             <answer>A</answer>
             <explanation>No. of turns in dx width = N/(b - a)dx
-∫ dB = ∫limitsₐ^b ( N/(b - a) )dx(μ ₀I)/2x
+∫ dB = ∫ₐ^b ( N/(b - a) )dx(μ ₀I)/2x
 B = (Nμ ₀i)/(2(b - a))ln ( b/a )
 Option (a)</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_31st_august_morning_shift/q56_sol.png</explanationImage>
@@ -1320,7 +1320,7 @@ point : (3, 5, 5)
 7 × 8, 10 × 10, 13 × 12, 16 × 14 ........
 Tₙ = (3n + 4) (2n + 6) = 2(3n + 4) (n + 3)
 = 2(3n² + 13n + 12) = 6n² + 26n + 24
-S₁₀ = ∑limits_(n = 1)¹⁰ Tₙ = 6∑limits_(n = 1)¹⁰ n² + 26∑limits_(n = 1)¹⁰ n + 24∑limits_(n = 1)¹⁰ 1
+S₁₀ = ∑_(n = 1)¹⁰ Tₙ = 6∑_(n = 1)¹⁰ n² + 26∑_(n = 1)¹⁰ n + 24∑_(n = 1)¹⁰ 1
 = (6(10 × 11 × 21))/6 + 26 × (10 × 11)/2 + 24 × 10
 = 10 × 11(21 + 13) + 240
 = 3980

@@ -210,6 +210,14 @@ export async function GET(request: Request) {
           ...q,
           id: q.id || `q${i + 1}`,
         }));
+        const uniqueSources = Array.from(new Set(finalQuestions.map((q: any) => q.chapterSource).filter(Boolean))) as string[];
+        const singlePyqSource = uniqueSources.length === 1 && /^(jee_main_|neet_)/.test(uniqueSources[0]) ? uniqueSources[0] : null;
+        const pyqMeta = singlePyqSource ? (await import("@/lib/pyq-catalog")).PYQ_CATALOG.find((p) => p.id === singlePyqSource) : undefined;
+        const resolvedChapterId = pyqMeta ? pyqMeta.id : "custom";
+        const resolvedChapterName = pyqMeta ? pyqMeta.title : "Custom Drill";
+        const resolvedSubject = pyqMeta ? (pyqMeta.exam === "NEET" ? "NEET (UG) Official Paper" : "JEE Main Official Paper") : "Mixed";
+        const isPyqPaper = Boolean(pyqMeta);
+        const recommendedDurationSeconds = pyqMeta ? (pyqMeta.exam === "NEET" ? 200 * 60 : 180 * 60) : finalQuestions.length * 120;
 
         // ── SECURITY: Store answer key server-side, strip from client response ──
         const { adminDb } = await import("@/lib/firebase-admin");
@@ -233,14 +241,15 @@ export async function GET(request: Request) {
 
           batch.set(adminDb.collection("exam_sessions").doc(examSessionId), {
             userId: authResult.uid,
-            chapterId: "custom",
-            chapterName: "Custom Drill",
-            subject: "Mixed",
+            chapterId: resolvedChapterId,
+            chapterName: resolvedChapterName,
+            subject: resolvedSubject,
             answerKey,
             questionCount: finalQuestions.length,
             createdAt: new Date().toISOString(),
             expiresAt: new Date(Date.now() + 4 * 60 * 60 * 1000).toISOString(),
             isCustom: true,
+            isPyq: isPyqPaper,
           });
 
           await batch.commit();
@@ -250,8 +259,10 @@ export async function GET(request: Request) {
 
         return NextResponse.json({ 
             examSessionId,
-            chapterName: "Custom Drill", 
-            subject: "Mixed", 
+            chapterName: resolvedChapterName, 
+            subject: resolvedSubject, 
+            isPyq: isPyqPaper,
+            recommendedDurationSeconds,
             questions: clientQuestions,
             totalAvailable: allQuestions.length
         });

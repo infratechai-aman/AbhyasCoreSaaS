@@ -118,7 +118,7 @@ So, P'₆₀ = Pₙₑₜ × 60/160 = 37.5 × 60/160 ≃ 14 W</explanation>
             <answer>A</answer>
             <explanation>Official Answer: 8
 ρ = ρ ₀( 1 - (x²)/(L²) ) kg/m
-x_(cm) = (A∫limits₀^L ρ ₀( 1 - (x²)/(L²) )x dx)/(A∫limits₀^L ρ ₀( 1 - (x²)/(L²) ) dx)
+x_(cm) = (A∫₀^L ρ ₀( 1 - (x²)/(L²) )x dx)/(A∫₀^L ρ ₀( 1 - (x²)/(L²) ) dx)
 x_(cm) = ((L²)/2 - (L²)/4)/(L - L/3) = ((L²)/4)/(2L/3) = 3L/8
 ⇒ α = 8</explanation>
         </question>
@@ -803,10 +803,10 @@ If these are also tangent to circle then d_c = r
             <option id="C">50 I₆-9 I₅=I₅^′</option>
             <option id="D">50 I₆-11 I₅=I₅^′</option>
             <answer>A</answer>
-            <explanation>Iₙ(x) = ∫limits₀^x 1/((t² + 5)ⁿ)dt
-= ∫limits₀^x 1/((t² + 5)ⁿ_I) × mathop Ilimits_(II) dt
-= . t/((t² + 5)ⁿ) |₀^x - ∫limits₀^x (- 2nt)/((t² + 5)^(n + 1)) × t dt
-= x/((x² + 5)ⁿ) + ∫limits₀^x 2n( (t² + 5 - 5)/((t² + 5)^(n + 1)) )dt
+            <explanation>Iₙ(x) = ∫₀^x 1/((t² + 5)ⁿ)dt
+= ∫₀^x 1/((t² + 5)ⁿ_I) × mathop I_(II) dt
+= . t/((t² + 5)ⁿ) |₀^x - ∫₀^x (- 2nt)/((t² + 5)^(n + 1)) × t dt
+= x/((x² + 5)ⁿ) + ∫₀^x 2n( (t² + 5 - 5)/((t² + 5)^(n + 1)) )dt
 Iₙ(x) = x/((x² + 5)ⁿ) + 2n Iₙ(x) - 10n I_(n + 1)(x)
 10n I_(n + 1)(x) - (2n - 1) Iₙ(x) = xI'ₙ(x)
 For n = 5
@@ -814,19 +814,19 @@ For n = 5
         </question>
         <question id="jee_main_2022_28th_july_evening_shift_q24_m">
             <subject>Mathematics</subject>
-            <text>The value of the integral ∫limits₀^(π/2) 60 (sin (6 x))/(sin x) d x is equal to _________. (Numerical Value Type)</text>
+            <text>The value of the integral ∫₀^(π/2) 60 (sin (6 x))/(sin x) d x is equal to _________. (Numerical Value Type)</text>
             <option id="A">104</option>
             <option id="B">124</option>
             <option id="C">78</option>
             <option id="D">156</option>
             <answer>A</answer>
             <explanation>Official Answer: 104
-I = ∫limits₀^(π/2) 60 . (sin 6x)/(sin x)dx
-= 60 . 2∫limits₀^(π/2) (3 - 4sin ²x)(4cos ²x - 3)cos x dx
-= 120∫limits₀^(π/2) (3 - 4sin ²x)(1 - 4sin ²x)cos x dx
+I = ∫₀^(π/2) 60 . (sin 6x)/(sin x)dx
+= 60 . 2∫₀^(π/2) (3 - 4sin ²x)(4cos ²x - 3)cos x dx
+= 120∫₀^(π/2) (3 - 4sin ²x)(1 - 4sin ²x)cos x dx
 Let sin x = t ⇒ cos xdx = dt
-= 120∫limits₀¹ (3 - 4t²)(1 - 4t²)dt
-= 120∫limits₀¹ (3 - 16t² + 16t⁴)dt
+= 120∫₀¹ (3 - 4t²)(1 - 4t²)dt
+= 120∫₀¹ (3 - 16t² + 16t⁴)dt
 = 120[ 3t - (16t³)/3 + (16t⁵)/5 ]₀¹
 = 104</explanation>
         </question>
@@ -896,20 +896,20 @@ and S = (0, - √2 )
         <question id="jee_main_2022_28th_july_evening_shift_q28_m">
             <subject>Mathematics</subject>
             <text>The function f: R → R defined by
-f(x)=limlimits_(n → ∞) (cos (2 π x)-x^(2 n) sin (x-1))/(1+x^(2 n+1)-x^(2 n)) is continuous for all x in :</text>
+f(x)=lim_(n → ∞) (cos (2 π x)-x^(2 n) sin (x-1))/(1+x^(2 n+1)-x^(2 n)) is continuous for all x in :</text>
             <option id="A">R--1</option>
             <option id="B">R--1,1</option>
             <option id="C">R-1</option>
             <option id="D">R-0</option>
             <answer>B</answer>
-            <explanation>f(x) = mathop lim limits_(n → ∞) (cos (2π x) - x²ⁿsin (x - 1))/(1 + x^(2n + 1) - x²ⁿ)
+            <explanation>f(x) = mathop lim _(n → ∞) (cos (2π x) - x²ⁿsin (x - 1))/(1 + x^(2n + 1) - x²ⁿ)
 For |x| &lt; 1, f(x) = cos 2π x, continuous function
-|x| &gt; 1, f(x) = mathop lim limits_(n → ∞) (1/(x²ⁿ)cos 2π x - sin (x - 1))/(1/(x²ⁿ) + x - 1)
+|x| &gt; 1, f(x) = mathop lim _(n → ∞) (1/(x²ⁿ)cos 2π x - sin (x - 1))/(1/(x²ⁿ) + x - 1)
 = (- sin (x - 1))/(x - 1), continuous
 For |x| = 1, f(x) = matrix 1 if x = 1 cr - (1 + sin 2) if x = - 1 cr .
 Now,
-mathop lim limits_x → 1^ + f(x) = - 1, mathop lim limits_x → 1^ - f(x) = 1, so discontinuous at x = 1
-mathop lim limits_x → 1^ + f(x) = 1, mathop lim limits_x → - 1^ - f(x) = - (sin 2)/2, so discontinuous at x = - 1
+mathop lim _x → 1^ + f(x) = - 1, mathop lim _x → 1^ - f(x) = 1, so discontinuous at x = 1
+mathop lim _x → 1^ + f(x) = 1, mathop lim _x → - 1^ - f(x) = - (sin 2)/2, so discontinuous at x = - 1
 ∴ f(x) is continuous for all x ∈ R - - 1,1</explanation>
         </question>
         <question id="jee_main_2022_28th_july_evening_shift_q29_m">

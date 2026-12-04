@@ -371,7 +371,25 @@ f(x)=x³-a x²+b x-c ; ; f^′(x)=3 x²-2 a x+b ; ; f^(′ ′)(x)=6 x-2 a ; ; f
             <option id="C">e²</option>
             <option id="D">2e²</option>
             <answer>D</answer>
-            <explanation>Given, ( x² - 3y² )dx + 3xydy = 0 ⇒ x²dx - 3y²dx + 3xydy = 0 ⇒ (x²dx)/3xdx - (3y²dx)/3xdx + 3ydy/3xdx = 0 ⇒ x/3 - (y²)/x + ydy/dx = 0 Let y² = t 2ydy/dx = dt/dx ∴ 1/2dt/dx - t/x + x/3 = 0 ⇒ dt/dx - 2t/x = - 2x/3 This is linear Differential Equation. I.F. =e^(∫-2/x d x)=e^(-2 ln |x|)=e^(ln 1/(x²))=1/(x²) So, $t · 1/(x²)=∫ 1/(x²)((-2 x)/3) d x $ ⇒ (y²)/(x²)=(-2)/3 ln |x|+C When, x=1, y=1 1=(-2)/3 ln (1)+C ⇒ C=1 ∴ (y²)/(x²)=(-2)/3 ln |x|+1 At x=e, (y²(e))/(e²)=(-2)/3+1 ⇒ y²(e)=(e²)/3 ⇒ 6 y²(e)=2 e²</explanation>
+            <explanation>Given,
+( x² - 3y² )dx + 3xydy = 0
+⇒ x²dx - 3y²dx + 3xydy = 0
+⇒ (x²dx)/3xdx - (3y²dx)/3xdx + 3ydy/3xdx = 0
+⇒ x/3 - (y²)/x + ydy/dx = 0
+Let y² = t
+2ydy/dx = dt/dx
+∴ 1/2dt/dx - t/x + x/3 = 0
+⇒ dt/dx - 2t/x = - 2x/3
+This is linear Differential Equation.
+I.F. =e^(∫-2/x d x)=e^(-2 ln |x|)=e^(ln 1/(x²))=1/(x²)
+So, t · 1/(x²)=∫ 1/(x²)((-2 x)/3) d x
+⇒ (y²)/(x²)=(-2)/3 ln |x|+C
+When, x=1, y=1
+1=(-2)/3 ln (1)+C ⇒ C=1
+∴ (y²)/(x²)=(-2)/3 ln |x|+1
+At x=e, (y²(e))/(e²)=(-2)/3+1
+⇒ y²(e)=(e²)/3
+⇒ 6 y²(e)=2 e²</explanation>
         </question>
         <question id="jee_main_2023_24th_january_evening_shift_q26_e">
             <subject>Mathematics</subject>
@@ -407,10 +425,10 @@ And coordinate of C=(8,5)
 Other Method :
 Given,
 1 . ( ³⁰C₁ )² + 2 . ( ³⁰C₂ )² + 3 . ( ³⁰C₃ )² + ..... + 30 . ( ³⁰C₃₀ )²
-= ∑limits_(r = 1)³⁰ r . ( ³⁰Cᵣ )²
-= ∑limits_(r = 1)³⁰ r . ³⁰Cᵣ . ³⁰Cᵣ
-= ∑limits_(r = 1)³⁰ r . 30/r . ²⁹C_(r - 1) . ³⁰Cᵣ
-= 30∑limits_(r = 1)³⁰ ²⁹C_(r - 1) . ³⁰Cᵣ
+= ∑_(r = 1)³⁰ r . ( ³⁰Cᵣ )²
+= ∑_(r = 1)³⁰ r . ³⁰Cᵣ . ³⁰Cᵣ
+= ∑_(r = 1)³⁰ r . 30/r . ²⁹C_(r - 1) . ³⁰Cᵣ
+= 30∑_(r = 1)³⁰ ²⁹C_(r - 1) . ³⁰Cᵣ
 = 30 × (Coefficient of x²⁹ in (1 + x)⁵⁹)
 = 30 × ( ⁵⁹C₂₉ )
 = 30 × 60/30 × ⁵⁹C₂₉ × 30/60
@@ -434,7 +452,7 @@ Required coefficient = ¹⁰ C₂(-3)² ; ; =45 × 9 ; ; =405</explanation>
         </question>
         <question id="jee_main_2023_24th_january_evening_shift_q29_e">
             <subject>Mathematics</subject>
-            <text>Let f(x) be a function such that f(x+y)=f(x).f(y) for all x,y∈ N. If f(1)=3 and ∑limits_(k = 1)ⁿ f(k) = 3279, then the value of n is</text>
+            <text>Let f(x) be a function such that f(x+y)=f(x).f(y) for all x,y∈ N. If f(1)=3 and ∑_(k = 1)ⁿ f(k) = 3279, then the value of n is</text>
             <option id="A">9</option>
             <option id="B">7</option>
             <option id="C">6</option>
@@ -800,7 +818,7 @@ T ≡(a/(m²), (2 a)/m) ; ; ≡(3/2, 3) ; ; ⇒ CT=√(4+4)=2 √2</explanation>
         </question>
         <question id="jee_main_2023_24th_january_evening_shift_q23_m">
             <subject>Mathematics</subject>
-            <text>∫limits_((3√2)/4)^((3√3)/4) 48/(√(9 - 4x²))dx is equal to :</text>
+            <text>∫_((3√2)/4)^((3√3)/4) 48/(√(9 - 4x²))dx is equal to :</text>
             <option id="A">π/2</option>
             <option id="B">π/3</option>
             <option id="C">π/6</option>
@@ -826,7 +844,6 @@ Hence ∫_((3 √2)/4)^((3 √3)/4) 48/(√(9-4 x²)) d x=48/2 ×[sin ⁻¹ (2 x
 f(x)+∫₀^x f(t) √(1-(log ₑ f(t))²) d t=e ...(1)
 So, f(0)=e
 Now differentiate w.r. to x
-begingathered
 f^′(x)+f(x) √(1-(log ₑ f(x)².)=0 ; ; (f^′(x))/(f(x) √(1-(log ₑ f(x))²))=-1
 endgathered
 Let log ₑ f(x)=t
@@ -884,39 +901,39 @@ So total 13 elements to be added to make equivalence.</explanation>
         </question>
         <question id="jee_main_2023_24th_january_evening_shift_q28_m">
             <subject>Mathematics</subject>
-            <text>The set of all values of a for which mathop lim limits_(x → a) ([x - 5] - [2x + 2]) = 0, where [α] denotes the greatest integer less than or equal to α is equal to</text>
+            <text>The set of all values of a for which mathop lim _(x → a) ([x - 5] - [2x + 2]) = 0, where [α] denotes the greatest integer less than or equal to α is equal to</text>
             <option id="A">[-7.5,-6.5]</option>
             <option id="B">(-7.5,-6.5]</option>
             <option id="C">[-7.5,-6.5)</option>
             <option id="D">(-7.5,-6.5)</option>
             <answer>D</answer>
-            <explanation>mathop lim limits_(x → a) ( [x - 5] - [2x + 2] ) = 0
-⇒ mathop lim limits_(x → a) ( [x] - 5 - [2x] - 2 ) = 0
-⇒ mathop lim limits_(x → a) [x] - [2x] - 7 = 0
+            <explanation>mathop lim _(x → a) ( [x - 5] - [2x + 2] ) = 0
+⇒ mathop lim _(x → a) ( [x] - 5 - [2x] - 2 ) = 0
+⇒ mathop lim _(x → a) [x] - [2x] - 7 = 0
 Case 1 :
 If a ∈ [ n,n + 1/2 )
-then mathop lim limits_(x → a) ( [x] - [2x] - 7 ) = 0
+then mathop lim _(x → a) ( [x] - [2x] - 7 ) = 0
 ⇒ n - 2n - 7 = 0
 ⇒ n = - 7
 ∴ a ∈ [ - 7, - 6.5 )
 Case 2 :
 If a ∈ [ n + 1/2,n + 1 )
-then mathop lim limits_(x → a) ( [x] - [2x] - 7 ) = 0
+then mathop lim _(x → a) ( [x] - [2x] - 7 ) = 0
 ⇒ n - (2n + 1) - 7 = 0
 ⇒ - n - 8 = 0
 ⇒ n = - 8
 ∴ a ∈ [ - 7.5, - 7 )
-R.H.L = mathop lim limits_x → - 7.5^ + ( [ x ] - [ 2x ] - 7 )
+R.H.L = mathop lim _x → - 7.5^ + ( [ x ] - [ 2x ] - 7 )
 = - 8 - ( - 15 ) - 7
 = - 8 + 15 - 7 = 0
-eqalign L.H.L = mathop lim limits_x → - 7.5^ - ( [ x ] - [ 2x ] - 7 ) cr ; = - 8 - ( - 16 ) - 7 cr ; = - 8 + 16 - 7 = 1 cr
+eqalign L.H.L = mathop lim _x → - 7.5^ - ( [ x ] - [ 2x ] - 7 ) cr ; = - 8 - ( - 16 ) - 7 cr ; = - 8 + 16 - 7 = 1 cr
 ∴ R.H.L ≠ L.H.L
 ∴ At x = -7.5, limit does not exists.
 ∴ a ∈ ( - 7.5, - 6.5 )</explanation>
         </question>
         <question id="jee_main_2023_24th_january_evening_shift_q29_m">
             <subject>Mathematics</subject>
-            <text>Let (S = θ ∈ [0,2π ):tan (π cos θ ) + tan (π sin θ ) = 0). Then ∑limits_(θ ∈ S) sin ²( θ + π/4 ) is equal to __________. (Numerical Value Type)</text>
+            <text>Let (S = θ ∈ [0,2π ):tan (π cos θ ) + tan (π sin θ ) = 0). Then ∑_(θ ∈ S) sin ²( θ + π/4 ) is equal to __________. (Numerical Value Type)</text>
             <option id="A">2</option>
             <option id="B">3</option>
             <option id="C">4</option>
@@ -927,7 +944,7 @@ tan (π cos θ)+tan (π sin θ)=0 ; ; tan (π cos θ)=-tan (π sin θ) ; ; tan (
 possible values are n=0,1 and -1 because
 -√2 ≤ sin θ+cos θ ≤ √2
 Now it gives θ ∈0, π/2, (3 π)/4, (7 π)/4, (3 π)/2, π
-So ∑ limits_(θ ∈ S) sin ²(θ+π/4)=2(0)+4(1/2)=2</explanation>
+So ∑ _(θ ∈ S) sin ²(θ+π/4)=2(0)+4(1/2)=2</explanation>
         </question>
     </medium>
     <hard>
@@ -1184,7 +1201,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C">0, 1, 2, 1</option>
             <option id="D">2, 1, 2, 1</option>
             <answer>C</answer>
-            <explanation>Molecule | begingathered No. of unpaired electron in ; highest occupied ; molecular orbital endgathered
+            <explanation>Molecule | No. of unpaired electron in ; highest occupied ; molecular orbital endgathered
 N₂ | 0
 N₂^(oplus) | 1
 O₂ | 2

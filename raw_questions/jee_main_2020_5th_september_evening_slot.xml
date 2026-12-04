@@ -169,7 +169,7 @@ As, Fv = P ⇒ (ma)v = P [∵ F = ma]
 ⇒ m[ vdv/ds ]v = P
 ⇒ 2v²dv = ds {∵ P = 1 J/s and m = 2 kg}
 Integrating both sides,
-∫limits₀³ 2v²dv = ∫limits₀^s ds ⇒ 2/3[v³]₀³ = 8
+∫₀³ 2v²dv = ∫₀^s ds ⇒ 2/3[v³]₀³ = 8
 2/3[27 - 0] = s ⇒ s = 18 m
 Hence, after 9 s, the body has moved a distance of 18 m.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2020_5th_september_evening_slot/q32_sol.png</explanationImage>
@@ -459,7 +459,7 @@ in powers of x, is ______. (Numerical Value Type)</text>
 + x³)⁶
 = ((1 + x) (1 + x²))⁶
 = (1 + x)⁶(1 + x²)⁶
-= ∑limits_(r = 0)⁶ ⁶Cᵣ.x^r ∑limits_(r = 0)⁶ ⁶Cᵣ.x^(2r)
+= ∑_(r = 0)⁶ ⁶Cᵣ.x^r ∑_(r = 0)⁶ ⁶Cᵣ.x^(2r)
 Coefficient of x⁴ = ⁶C₀
 ⁶C₂ + ⁶C₂
 ⁶C₁ + ⁶C₄
@@ -843,21 +843,21 @@ So (√3 r)/2 = (| 0 + 0 - 3 |)/(√5)
         </question>
         <question id="jee_main_2020_5th_september_evening_slot_q20_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) (x( e^( √(1 + x² + x⁴) - 1 )/x - 1 ))/(√(1 + x² + x⁴) - 1)</text>
+            <text>mathop lim _(x → 0) (x( e^( √(1 + x² + x⁴) - 1 )/x - 1 ))/(√(1 + x² + x⁴) - 1)</text>
             <option id="A">is equal to 0.</option>
             <option id="B">is equal to √e.</option>
             <option id="C">is equal to 1.</option>
             <option id="D">does not exist.</option>
             <answer>C</answer>
-            <explanation>mathop lim limits_(x → 0) (x( e^( √(1 + x² + x⁴) - 1 )/x - 1 ))/(√(1 + x² + x⁴) - 1)
-= mathop lim limits_(x → 0) (x[ e^((( √(1 + x² + x⁴) - 1 )( √(1 + x² + x⁴) + 1 ))/(x( √(1 + x² + x⁴) + 1 ))) - 1 ] × ( √(1 + x² + x⁴) + 1 ))/(( √(1 + x² + x⁴) - 1 )( √(1 + x² + x⁴) + 1 ))
-= mathop lim limits_(x → 0) (x[ e^((( 1 + x² + x⁴ ) - 1)/(x( √(1 + x² + x⁴) + 1 ))) - 1 ] × ( √(1 + x² + x⁴) + 1 ))/(( 1 + x² + x⁴ - 1 ))
-= mathop lim limits_(x → 0) ([ e^((x² + x⁴)/(x( √(1 + 0 + 0) + 1 ))) - 1 ] × ( √(1 + 0 + 0) + 1 ))/(x + x³)
-= 2mathop lim limits_(x → 0) ([ e^((x² + x⁴)/2x) - 1 ])/(x + x³)
-= 2mathop lim limits_(x → 0) ([ e^((x + x³)/2) - 1 ])/((x + x³)/2 × 2)
+            <explanation>mathop lim _(x → 0) (x( e^( √(1 + x² + x⁴) - 1 )/x - 1 ))/(√(1 + x² + x⁴) - 1)
+= mathop lim _(x → 0) (x[ e^((( √(1 + x² + x⁴) - 1 )( √(1 + x² + x⁴) + 1 ))/(x( √(1 + x² + x⁴) + 1 ))) - 1 ] × ( √(1 + x² + x⁴) + 1 ))/(( √(1 + x² + x⁴) - 1 )( √(1 + x² + x⁴) + 1 ))
+= mathop lim _(x → 0) (x[ e^((( 1 + x² + x⁴ ) - 1)/(x( √(1 + x² + x⁴) + 1 ))) - 1 ] × ( √(1 + x² + x⁴) + 1 ))/(( 1 + x² + x⁴ - 1 ))
+= mathop lim _(x → 0) ([ e^((x² + x⁴)/(x( √(1 + 0 + 0) + 1 ))) - 1 ] × ( √(1 + 0 + 0) + 1 ))/(x + x³)
+= 2mathop lim _(x → 0) ([ e^((x² + x⁴)/2x) - 1 ])/(x + x³)
+= 2mathop lim _(x → 0) ([ e^((x + x³)/2) - 1 ])/((x + x³)/2 × 2)
 = 2 × 1/2 × 1
 = 1
-Note : As from formula, mathop lim limits_(x → 0) ([ e^((x + x³)/2) - 1 ])/((x + x³)/2) = 1</explanation>
+Note : As from formula, mathop lim _(x → 0) ([ e^((x + x³)/2) - 1 ])/((x + x³)/2) = 1</explanation>
         </question>
         <question id="jee_main_2020_5th_september_evening_slot_q21_m">
             <subject>Mathematics</subject>
@@ -1469,7 +1469,7 @@ denotes the greatest integer function, is :</text>
             <option id="D">4/3√2 - 1/2</option>
             <answer>C</answer>
             <explanation>y = (x – 1)[x] = matrix 0, 0 ≤ x &lt; 1 cr x - 1, 1 ≤ x &lt; 2 cr 2, x = 2 cr .
-A = ∫limits₀² 2√x dx - 1/2.1.1
+A = ∫₀² 2√x dx - 1/2.1.1
 = 2[ (x^(3/2))/(3/2) ]₀² - 1/2
 = (8√2)/3 - 1/2</explanation>
             <explanationImage>/question-images/pyq/jee_main_2020_5th_september_evening_slot/q23_sol.png</explanationImage>

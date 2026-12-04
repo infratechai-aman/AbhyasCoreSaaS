@@ -447,7 +447,7 @@ Now P( (E₂^C ∩ E₃^C)/(E₁) )
         </question>
         <question id="jee_main_2020_2nd_september_evening_slot_q21_e">
             <subject>Mathematics</subject>
-            <text>If y = ∑limits_(k = 1)⁶ kcos ^(- 1) 3/5cos kx - 4/5sin kx,
+            <text>If y = ∑_(k = 1)⁶ kcos ^(- 1) 3/5cos kx - 4/5sin kx,
 then dy/dx at x = 0 is _______. (Numerical Value Type)</text>
             <option id="A">91</option>
             <option id="B">109</option>
@@ -459,9 +459,9 @@ Put, cos α = 3/5,sin α = 4/5
 ∴ 3/5cos kx - 4/5sin kx
 = cos α .cos kx - sin α .sin kx
 = cos ( α + kx )
-So, y = ∑limits_(k = 1)⁶ kcos ^(- 1)( cos ( α + kx ) )
-= ∑limits_(k = 1)⁶ ( k²x + kx )
-⇒ dy/dx = ∑limits_(k = 1)⁶ k²
+So, y = ∑_(k = 1)⁶ kcos ^(- 1)( cos ( α + kx ) )
+= ∑_(k = 1)⁶ ( k²x + kx )
+⇒ dy/dx = ∑_(k = 1)⁶ k²
 = (6 × 7 × 13)/6 = 91</explanation>
         </question>
         <question id="jee_main_2020_2nd_september_evening_slot_q22_e">
@@ -896,7 +896,7 @@ decreasing order of acidity :</text>
             <subject>Mathematics</subject>
             <text>Let f : R → R be a function which satisfies
 f(x + y) = f(x) + f(y) ∀ x, y ∈ R. If f(1) = 2 and
-g(n) = ∑limits_(k = 1)^( n - 1 ) f( k ), n ∈ N then the value of n, for
+g(n) = ∑_(k = 1)^( n - 1 ) f( k ), n ∈ N then the value of n, for
 which g(n) = 20, is :</text>
             <option id="A">20</option>
             <option id="B">9</option>
@@ -908,7 +908,7 @@ f(x + y) = f(x) + f(y)
 When x = y = 1 ⇒
 f(2) = 2 + 2 = 4
 When x = 2, y = 1 ⇒ f(3) = 4 + 2 = 6
-g(n) = ∑limits_(k = 1)^( n - 1 ) f( k )
+g(n) = ∑_(k = 1)^( n - 1 ) f( k )
 = f(1) + f(2) +.........+ f(n - 1)
 = 2 + 4 + 6 + ......+ 2(n - 1)
 = 2 × (( n-1) ( n))/2
@@ -944,22 +944,22 @@ Area of equilateral = 1/2 × 16√3 × 24
             <subject>Mathematics</subject>
             <text>Let [t] denote the greatest integer less than or
 equal to t.
-Then the value of ∫limits₁² | 2x - [ 3x ] |dx is ______. (Numerical Value Type)</text>
+Then the value of ∫₁² | 2x - [ 3x ] |dx is ______. (Numerical Value Type)</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
             <explanation>Official Answer: 1
-∫limits₁² | 2x - [ 3x ] |dx
-= ∫limits₁² | 2x - ( 3x - 3x ) |dx
-= ∫limits₁² | 3x - x |dx
+∫₁² | 2x - [ 3x ] |dx
+= ∫₁² | 2x - ( 3x - 3x ) |dx
+= ∫₁² | 3x - x |dx
 We know, 0 ≤ 3x &lt; 1 and x &gt; 1
 ∴ 3x - x &lt; 0
 So, | 3x - 2 | = - [ 3x - x ]
-= ∫limits₁² ( x - 3x )dx
-= [ (x²)/2 ]₁² - ∫limits_(3 × 1/3)^(6 × 1/3) 3x dx   [Period of {x} = 1, so period of {3x} = 1/3]
-= ( 2 - 1/2 ) - ( 6 - 3 )∫limits₀^(1/3) 3xdx
+= ∫₁² ( x - 3x )dx
+= [ (x²)/2 ]₁² - ∫_(3 × 1/3)^(6 × 1/3) 3x dx   [Period of {x} = 1, so period of {3x} = 1/3]
+= ( 2 - 1/2 ) - ( 6 - 3 )∫₀^(1/3) 3xdx
 = 3/2 - 3 × 3[ (x²)/2 ]₀^(1/3)
 = 3/2 - 9/2[ 1/9 - 0 ]
 = 3/2 - 1/2 = 1</explanation>
@@ -986,19 +986,19 @@ Similarly, ( 3 - 2√(- 54) ) = ( 3 - √6 i )²
         </question>
         <question id="jee_main_2020_2nd_september_evening_slot_q21_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) ( tan ( π/4 + x ) )^(1/x) is equal to :</text>
+            <text>mathop lim _(x → 0) ( tan ( π/4 + x ) )^(1/x) is equal to :</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">e</option>
             <option id="D">e²</option>
             <answer>D</answer>
-            <explanation>mathop lim limits_(x → 0) ( tan ( π/4 + x ) )^(1/x)
+            <explanation>mathop lim _(x → 0) ( tan ( π/4 + x ) )^(1/x)
 This is 1^(∞) form.
-= e^mathop lim limits_(x → 0) [ tan ( π/4 + x ) - 1 ] × 1/x
-= e^mathop lim limits_(x → 0) [ (1 + tan x)/(1 - tan x) - 1 ] × 1/x
-= e^mathop lim limits_(x → 0) [ (2tan x)/(x( 1 - tan x )) ]
-= e^2mathop lim limits_(x → 0) [ (tan x)/x × 1/(( 1 - tan x )) ]
-= e^2mathop lim limits_(x → 0) [ 1 × 1/(( 1 - 0 )) ]
+= e^mathop lim _(x → 0) [ tan ( π/4 + x ) - 1 ] × 1/x
+= e^mathop lim _(x → 0) [ (1 + tan x)/(1 - tan x) - 1 ] × 1/x
+= e^mathop lim _(x → 0) [ (2tan x)/(x( 1 - tan x )) ]
+= e^2mathop lim _(x → 0) [ (tan x)/x × 1/(( 1 - tan x )) ]
+= e^2mathop lim _(x → 0) [ 1 × 1/(( 1 - 0 )) ]
 = e²</explanation>
         </question>
         <question id="jee_main_2020_2nd_september_evening_slot_q22_m">
@@ -1667,7 +1667,7 @@ true?</text>
             <explanation>y ≥ x² ⇒ upper region of y = x²
 y ≤ 2x ⇒ lower region of y = 2x
 According to question, area of OABC = 2 × area of OAC
-⇒ ∫limits⁴₀ ( √y -y/2 ) dy = 2∫limits^α₀ ( √y -y/2 ) dy
+⇒ ∫⁴₀ ( √y -y/2 ) dy = 2∫^α₀ ( √y -y/2 ) dy
 ⇒ [ 2/3y^(3/2) - (y²)/4 ]₀⁴ = 2[ 2/3y^(3/2) - (y²)/4 ]₀^α
 ⇒ 16/3 - 4 = 2[ 2/3( α )^(3/2) - (α ²)/4 ]
 ⇒ 4/3 = 2[ 2/3α ^(3/2) - (α ²)/4 ]

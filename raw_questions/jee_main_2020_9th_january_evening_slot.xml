@@ -124,9 +124,9 @@ of x for the centre of mass of the rod is at :</text>
             <answer>C</answer>
             <explanation>ρ = a + b( x/L )²
 dm = ρdx = ( a + b(x²)/(L²) )dx
-M = ∫ dm = ∫limits₀^L ( a + b(x²)/(L²) )dx
+M = ∫ dm = ∫₀^L ( a + b(x²)/(L²) )dx
 X_(com) = (∫ xdm)/(∫ dm)
-= (∫limits₀^L ( a + b(x²)/(L²) )xdx)/(∫limits₀^L ( a + b(x²)/(L²) )dx)
+= (∫₀^L ( a + b(x²)/(L²) )xdx)/(∫₀^L ( a + b(x²)/(L²) )dx)
 = ((aL²)/2 + b/(L²).(L⁴)/4)/(aL + b/(L²).(L³)/3)
 = (( (4a + 2a)/8 )L)/(( (3a + b)/3 ))
 = 3/4( (2a + b)/(3a + b) )L</explanation>
@@ -344,7 +344,7 @@ activated charcoal.</explanation>
         </question>
         <question id="jee_main_2020_9th_january_evening_slot_q17_e">
             <subject>Mathematics</subject>
-            <text>If x = ∑limits_(n = 0)^∞ ( - 1 )ⁿtan ²ⁿθ and y = ∑limits_(n = 0)^∞ cos ²ⁿθ
+            <text>If x = ∑_(n = 0)^∞ ( - 1 )ⁿtan ²ⁿθ and y = ∑_(n = 0)^∞ cos ²ⁿθ
 for
 0 &lt; θ &lt; π/4, then :</text>
             <option id="A">x(1 + y) = 1</option>
@@ -352,10 +352,10 @@ for
             <option id="C">y(1 + x) = 1</option>
             <option id="D">x(1 – y) = 1</option>
             <answer>B</answer>
-            <explanation>x = ∑limits_(n = 0)^∞ ( - 1 )ⁿtan ²ⁿθ
+            <explanation>x = ∑_(n = 0)^∞ ( - 1 )ⁿtan ²ⁿθ
 = 1 – tan²θ + tan² 4θ + ...
 = 1/(1 + tan ²θ) = cos² θ ....(1)
-y = ∑limits_(n = 0)^∞ cos ²ⁿθ
+y = ∑_(n = 0)^∞ cos ²ⁿθ
 = 1 + cos²
 θ + cos⁴
 θ + cos⁶
@@ -422,7 +422,7 @@ Then P(X &gt; 2) is equal to :</text>
             <option id="C">1/36</option>
             <option id="D">23/36</option>
             <answer>D</answer>
-            <explanation>∑limits_(i = 1)⁵ P(X) = 1
+            <explanation>∑_(i = 1)⁵ P(X) = 1
 ⇒ K²
 + 2K + K + 2K + 5K²
 = 1
@@ -938,15 +938,15 @@ Other end of focal chord will be B( a/(t²), - 2a/t ) ≡ (8, 8)
             <subject>Mathematics</subject>
             <text>Let a function ƒ : [0, 5] → R be continuous,
 ƒ(1) = 3 and F be defined as :
-F(x) = ∫limits₁^x t²g(t)dt , where g(t) = ∫limits₁^t f(u)du
+F(x) = ∫₁^x t²g(t)dt , where g(t) = ∫₁^t f(u)du
 Then for the function F, the point x = 1 is :</text>
             <option id="A">a point of inflection.</option>
             <option id="B">a point of local maxima.</option>
             <option id="C">a point of local minima.</option>
             <option id="D">not a critical point.</option>
             <answer>C</answer>
-            <explanation>F(x) = ∫limits₁^x t²g(t)dt
-⇒ F'(x) = x²g(x) = x²∫limits₁^t f(u)du
+            <explanation>F(x) = ∫₁^x t²g(t)dt
+⇒ F'(x) = x²g(x) = x²∫₁^t f(u)du
 ∴ F'(1) = (1)(0) = 0
 Now, F''(x) = 2xg(x) + x²g'(x)
 F''(1) = 2g(1) + g'(1) = 0 + g'(1) = 3
@@ -1378,7 +1378,7 @@ B : x ∈ (–∞, –1] ∪ [5, ∞)
         <question id="jee_main_2020_9th_january_evening_slot_q20_h">
             <subject>Mathematics</subject>
             <text>Let [t] denote the greatest integer ≤ t
-and mathop lim limits_(x → 0) x[ 4/x ] = A.
+and mathop lim _(x → 0) x[ 4/x ] = A.
 Then the function,
 f(x) = [x²]sin(πx) is discontinuous, when x is
 equal to :</text>
@@ -1387,9 +1387,9 @@ equal to :</text>
             <option id="C">√(A + 21)</option>
             <option id="D">√A</option>
             <answer>A</answer>
-            <explanation>A = mathop lim limits_(x → 0) x[ 4/x ]
-= mathop lim limits_(x → 0) x( 4/x - 4/x )
-= mathop lim limits_(x → 0) ( 4 - 4/x )
+            <explanation>A = mathop lim _(x → 0) x[ 4/x ]
+= mathop lim _(x → 0) x( 4/x - 4/x )
+= mathop lim _(x → 0) ( 4 - 4/x )
 = 4
 Now, when x = √(A + 1) = √5, f(x) = [x²]sin(πx) is discontinuous at this non integer point.
 But at x = 2, 3 and 5, f(x) is continuous.</explanation>
@@ -1476,17 +1476,17 @@ Last term ≤ 407
         <question id="jee_main_2020_9th_january_evening_slot_q24_h">
             <subject>Mathematics</subject>
             <text>Let aₙ be the n^(th) term of a G.P. of positive terms.
-∑limits_(n = 1)¹⁰⁰ a_(2n + 1) = 200 and ∑limits_(n = 1)¹⁰⁰ a₂ₙ = 100,
-then ∑limits_(n = 1)²⁰⁰ aₙ is equal to :</text>
+∑_(n = 1)¹⁰⁰ a_(2n + 1) = 200 and ∑_(n = 1)¹⁰⁰ a₂ₙ = 100,
+then ∑_(n = 1)²⁰⁰ aₙ is equal to :</text>
             <option id="A">150</option>
             <option id="B">175</option>
             <option id="C">225</option>
             <option id="D">300</option>
             <answer>A</answer>
-            <explanation>∑limits_(n = 1)¹⁰⁰ a_(2n + 1) = 200
+            <explanation>∑_(n = 1)¹⁰⁰ a_(2n + 1) = 200
 ⇒ a₃ + a₅ + a₇ + .... + a₂₀₁ = 200
 ⇒ ar²(( r²⁰⁰ - 1 ))/(( r² - 1 )) = 200 ....(1)
-∑limits_(n = 1)¹⁰⁰ a₂ₙ = 100
+∑_(n = 1)¹⁰⁰ a₂ₙ = 100
 ⇒ a₂ + a₄ + a₆ + ... + a₂₀₀ = 100
 ⇒ ar(( r²⁰⁰ - 1 ))/(( r² - 1 )) = 100 ....(2)
 dividing (1) by (2)
@@ -1495,7 +1495,7 @@ adding both (1) and (2), we get
 a₂ + a₃ + a₄ + a₅ + ..... + a₂₀₁ = 300
 ⇒ r(a₁ + a₂ + ..... + a₂₀₀) = 300
 ⇒ a₁ + a₂ + ..... + a₂₀₀ = 300/r
-⇒ ∑limits_(n = 1)²⁰⁰ aₙ = 300/2 = 150</explanation>
+⇒ ∑_(n = 1)²⁰⁰ aₙ = 300/2 = 150</explanation>
         </question>
         <question id="jee_main_2020_9th_january_evening_slot_q25_h">
             <subject>Mathematics</subject>
@@ -1512,7 +1512,7 @@ curves, y = ƒ(x) and y = g(x) between the lines,
             <answer>D</answer>
             <explanation>Required area = Area of trepezium ABCD –
 Area of parabola between x = 1/2 and x = (√3)/2
-= Area of trepezium ABCD - ∫limits_(1/2)^((√3)/2) ( x - 1/2 )²dx
+= Area of trepezium ABCD - ∫_(1/2)^((√3)/2) ( x - 1/2 )²dx
 = 1/2( (√3)/2 - 1/2 )( 1/2 + 1 - (√3)/2 ) - 1/3[ ( x - 1/2 )³ ]_(1/2)^((√3)/2)
 = 1/2( (√3 - 1)/2 )( (3 - √3)/2 ) - 1/3[ ( (√3 - 1)/2 )³ - 0 ]
 = (√3)/4 - 1/3</explanation>

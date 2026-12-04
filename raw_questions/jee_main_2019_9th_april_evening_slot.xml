@@ -1053,48 +1053,48 @@ Then area of the circle
             <subject>Mathematics</subject>
             <text>If f : R → R is a differentiable function and
 f(2) = 6,
-then mathop lim limits_(x → 2) (∫limits₆^(f( x )) 2tdt)/(( x - 2 )) is :-</text>
+then mathop lim _(x → 2) (∫₆^(f( x )) 2tdt)/(( x - 2 )) is :-</text>
             <option id="A">2f'(2)</option>
             <option id="B">24f'(2)</option>
             <option id="C">0</option>
             <option id="D">12f'(2)</option>
             <answer>D</answer>
-            <explanation>mathop lim limits_(x → 2) (∫limits₆^(f( x )) 2tdt)/(( x - 2 ))
+            <explanation>mathop lim _(x → 2) (∫₆^(f( x )) 2tdt)/(( x - 2 ))
 This is 0/0 form so we use L – Hospital Rule.
-= mathop lim limits_(x → 2) (2f( x ).f'( x ) - 0)/1
+= mathop lim _(x → 2) (2f( x ).f'( x ) - 0)/1
 = 2f( 2 ).f'( 2 )
 = 12f'(2)
 Note : Newton - Leibnitz rule of differentiation under integration
-d/dx∫limits_(α ( x ))^(β ( x )) f( u ) du
+d/dx∫_(α ( x ))^(β ( x )) f( u ) du
 = f( β ( x ) )β '( x ) - f( α ( x ) )α '( x )</explanation>
         </question>
         <question id="jee_main_2019_9th_april_evening_slot_q23_m">
             <subject>Mathematics</subject>
-            <text>The value of the integral ∫limits₀¹ xcot ^(- 1)(1 - x² + x⁴)dx is :-</text>
+            <text>The value of the integral ∫₀¹ xcot ^(- 1)(1 - x² + x⁴)dx is :-</text>
             <option id="A">π/2 - 1/2log ₑ2</option>
             <option id="B">π/4 - log ₑ2</option>
             <option id="C">π/4 - 1/2log ₑ2</option>
             <option id="D">π/2 - log ₑ2</option>
             <answer>C</answer>
-            <explanation>I = ∫limits₀¹ xcot ^(- 1)(1 - x² + x⁴)dx
+            <explanation>I = ∫₀¹ xcot ^(- 1)(1 - x² + x⁴)dx
 Let x² = t
 ⇒ 2xdx = dt
 At x = 0, t = 0
 At x = 1, t = 1
-I = 1/2∫limits₀¹ cot ^(- 1)( 1 - t + t² )dt
-= 1/2∫limits₀¹ tan ^(- 1)( 1/(1 - t + t²) )dt
-= 1/2∫limits₀¹ tan ^(- 1)( (t + ( 1 - t ))/(1 - t + t²) )dt
-= 1/2∫limits₀¹ tan ^(- 1)( (t + ( 1 - t ))/(1 - t( 1 - t )) )dt
-= 1/2∫limits₀¹ [ tan ^(- 1)( 1 - t ) + tan ^(- 1)( t ) ]dt
-= 1/2∫limits₀¹ tan ^(- 1)( t )dt + 1/2∫limits₀¹ tan ^(- 1)( 1 - t )dt
-= 1/2∫limits₀¹ tan ^(- 1)( t )dt + 1/2∫limits₀¹ tan ^(- 1)( t )dt
-[ As 1/2∫limits₀¹ tan ^(- 1)( 1 - t )dt
-= 1/2∫limits₀¹ tan ^(- 1)[ 0 + 1 - ( 1 - t ) ]dt
-= 1/2∫limits₀¹ tan ^(- 1)( t )dt ]
-= 2 × 1/2∫limits₀¹ tan ^(- 1)( t )dt
-= ∫limits₀¹ tan ^(- 1)( t )dt
+I = 1/2∫₀¹ cot ^(- 1)( 1 - t + t² )dt
+= 1/2∫₀¹ tan ^(- 1)( 1/(1 - t + t²) )dt
+= 1/2∫₀¹ tan ^(- 1)( (t + ( 1 - t ))/(1 - t + t²) )dt
+= 1/2∫₀¹ tan ^(- 1)( (t + ( 1 - t ))/(1 - t( 1 - t )) )dt
+= 1/2∫₀¹ [ tan ^(- 1)( 1 - t ) + tan ^(- 1)( t ) ]dt
+= 1/2∫₀¹ tan ^(- 1)( t )dt + 1/2∫₀¹ tan ^(- 1)( 1 - t )dt
+= 1/2∫₀¹ tan ^(- 1)( t )dt + 1/2∫₀¹ tan ^(- 1)( t )dt
+[ As 1/2∫₀¹ tan ^(- 1)( 1 - t )dt
+= 1/2∫₀¹ tan ^(- 1)[ 0 + 1 - ( 1 - t ) ]dt
+= 1/2∫₀¹ tan ^(- 1)( t )dt ]
+= 2 × 1/2∫₀¹ tan ^(- 1)( t )dt
+= ∫₀¹ tan ^(- 1)( t )dt
 Using integration by parts rule
-= [ t.tan ^(- 1)( t ) ]₀¹- ∫limits₀¹ t.1/(1 + t²) dt
+= [ t.tan ^(- 1)( t ) ]₀¹- ∫₀¹ t.1/(1 + t²) dt
 = π/4 - 1/2[ log ( 1 + t² ) ]₀¹
 = π/4 - 1/2log ₑ2</explanation>
         </question>
@@ -1275,24 +1275,24 @@ Option D : 13.9.</explanation>
 4
 , where [x] denotes the
 greatest integer function, then</text>
-            <option id="A">Both mathop lim limits_(x → 4 -) f(x) and mathop lim limits_(x → 4 +) f(x) exist but are not equal</option>
+            <option id="A">Both mathop lim _(x → 4 -) f(x) and mathop lim _(x → 4 +) f(x) exist but are not equal</option>
             <option id="B">f is continuous at x = 4</option>
-            <option id="C">mathop lim limits_(x → 4 +) f(x) exists but mathop lim limits_(x → 4 -) f(x) does not exist</option>
-            <option id="D">mathop lim limits_(x → 4 -) f(x) exists but mathop lim limits_(x → 4 +) f(x) does not exist</option>
+            <option id="C">mathop lim _(x → 4 +) f(x) exists but mathop lim _(x → 4 -) f(x) does not exist</option>
+            <option id="D">mathop lim _(x → 4 -) f(x) exists but mathop lim _(x → 4 +) f(x) does not exist</option>
             <answer>B</answer>
             <explanation>f(x) = [x] - [ x/4 ]
 Here check continuty at x = 4
-LHL = mathop lim limits_x → 4^ - f( x )
-= mathop lim limits_x → 4^ - [ x ] - [ x/4 ]
-= mathop lim limits_(h → 0) [ 4 - h ] - [ (4 - h)/4 ]
+LHL = mathop lim _x → 4^ - f( x )
+= mathop lim _x → 4^ - [ x ] - [ x/4 ]
+= mathop lim _(h → 0) [ 4 - h ] - [ (4 - h)/4 ]
 = 3 - 0 = 3
 h → 0 means h &gt; 0 (very small positive value)
 So 4 - h = 3.something (means less than 4)
 ∴ [4 - h] = [3.something] = 3
 and [ (4 - h)/4 ] = [0.something] = 0
-RHL = mathop lim limits_x → 4^ + f( x )
-= mathop lim limits_x → 4^ + [ x ] - [ 4/x ]
-= mathop lim limits_(h → 0) [ 4 + h ] - [ (4 + h)/4 ]
+RHL = mathop lim _x → 4^ + f( x )
+= mathop lim _x → 4^ + [ x ] - [ 4/x ]
+= mathop lim _(h → 0) [ 4 + h ] - [ (4 + h)/4 ]
 = 4 - 1 = 3
 Here [4 + h] = [4.something] = 4
 and [ (4 + h)/4 ] = [1.something] = 1
@@ -1311,10 +1311,10 @@ continuous at x = 5, then the value of a – b is :-</text>
             <option id="D">2/(π + 5)</option>
             <answer>B</answer>
             <explanation>As f(x) is continuous at x = 5 then
-mathop lim limits_x → 5^ - f( x ) = f( 5 ) = mathop lim limits_x → 5^ + f( x )
-⇒ mathop lim limits_(h → 0) f( 5 - h ) = f( 5 ) = mathop lim limits_(h → 0) f( 5 + h )
-⇒ mathop lim limits_(h → 0) ( a| π - ( 5 - h ) | + 1 ) = a| π - 5 | + 1
-= mathop lim limits_(h → 0) ( b| 5 + h - π | + 3 )
+mathop lim _x → 5^ - f( x ) = f( 5 ) = mathop lim _x → 5^ + f( x )
+⇒ mathop lim _(h → 0) f( 5 - h ) = f( 5 ) = mathop lim _(h → 0) f( 5 + h )
+⇒ mathop lim _(h → 0) ( a| π - ( 5 - h ) | + 1 ) = a| π - 5 | + 1
+= mathop lim _(h → 0) ( b| 5 + h - π | + 3 )
 ⇒ a| π - 5 | + 1 = a| π - 5 | + 1
 = b| 5 - π | + 3
 Note : As π = 3.14, then π - 5 = 3.14 - 5 = -1.84 &lt; 0
@@ -1341,7 +1341,7 @@ its period T</text>
             <explanation>For circular motion of particle:
 (mV²)/r = mE
 = m( GM/(r²) )
-Where M = ∫limits₀^r ( 4π x²dx )( k/(x²) ) = 4π kr
+Where M = ∫₀^r ( 4π x²dx )( k/(x²) ) = 4π kr
 ⇒ (mV²)/r = m( (G( 4π k ))/r )
 ⇒ V = constant
 T = (2π r)/V
@@ -1918,7 +1918,7 @@ Solving (1) and (2)
 ⇒ x² - 10x + 16 = 0
 ⇒ x = 8, 2 and y = 4, -2
 Integrating in y direction from A to B
-Required area (A) = ∫limits_(- 2)⁴ ( y + 4 - (y²)/2 )dy
+Required area (A) = ∫_(- 2)⁴ ( y + 4 - (y²)/2 )dy
 = [ (y²)/2 + 4y - (y³)/6 ]_(- 2)⁴
 = ( 16/2 + 16 - 64/6 ) - ( 4/2 - 8 + 8/6 )
 = 30 - 12 sq. unit

@@ -151,7 +151,7 @@ A₁v₁ = A₂v₂
             <explanation>Equation of motion for the mass,
 ma = mg - kv
 ⇒    dv/dt = (mg - kv)/m
-⇒   ∫limits₀^v dv/(mg - kv) = 1/m∫limits₀^t dt
+⇒   ∫₀^v dv/(mg - kv) = 1/m∫₀^t dt
 ⇒   - 1/k[ ln ( mg - kv ) ]₀^v = t/m
 ⇒   ln ( (mg - kv)/mg ) = - kt/m
 ⇒   1 - kv/mg = e^(- kt/m)
@@ -176,9 +176,9 @@ dl = Fdx/AY
 = (Mg dx)/(π r² Y)
 = (Mg dx)/(π ( 3R - 2R/Lx )²Y)
 ∴   Change in wire length,
-ΔL = ∫limits₀^L dl
-= ∫limits₀^L (Mg dx)/(π ( 3R - 2R/Lx )²Y)
-= Mg/(π Y)∫limits₀^L dx/(( 3R - 2R/Lx )²)
+ΔL = ∫₀^L dl
+= ∫₀^L (Mg dx)/(π ( 3R - 2R/Lx )²Y)
+= Mg/(π Y)∫₀^L dx/(( 3R - 2R/Lx )²)
 = Mg/(π Y)[ - 1/(( 3R - 2R/Lx )) × ( - L/2R ) ]₀^L
 = Mg/(π Y) [ ( L/(2R²) - L/(6R²) ) ]
 = Mg/(π Y)( 2L/(6R²) )
@@ -495,16 +495,16 @@ and   P( A ∩ B ) = 3/20
         <question id="jee_main_2016_q25_e">
             <subject>Mathematics</subject>
             <text>If   f(x) is a differentiable function in the interval (0, ∞) such that f (1) = 1 and
-mathop lim limits_(t → x)   (t²f( x ) - x²f( t ))/(t - x) = 1, for each x &gt; 0, then f( raise0.5exhboxscriptstyle 3 / lower0.25exhboxscriptstyle 2 ) equal to :</text>
+mathop lim _(t → x)   (t²f( x ) - x²f( t ))/(t - x) = 1, for each x &gt; 0, then f( raise0.5exhboxscriptstyle 3 / lower0.25exhboxscriptstyle 2 ) equal to :</text>
             <option id="A">13/6</option>
             <option id="B">23/18</option>
             <option id="C">25/9</option>
             <option id="D">31/18</option>
             <answer>D</answer>
-            <explanation>mathop lim limits_(t → x) (t²f( x ) - x²f( t ))/(t - x) = 1
+            <explanation>mathop lim _(t → x) (t²f( x ) - x²f( t ))/(t - x) = 1
 It is in 0/0 form
 So, applying L' Hospital rule,
-mathop lim limits_(t → x) (2tf( x ) - x²f'( x ))/1 = 1
+mathop lim _(t → x) (2tf( x ) - x²f'( x ))/1 = 1
 ⇒   2xf(x) - x²f '(x) = 1
 ⇒   f '(x) - 2/xf(x) = 1/(x²)
 ∴   I.F = e^∫ (- 2)/xdx = e^(- 2log x) = 1/(x²)
@@ -570,7 +570,7 @@ Eliminate λ from (1) and (2), then we get
             <subject>Mathematics</subject>
             <text>For x ∈ R , x ≠ -1,
 if (1 + x)²⁰¹⁶ + x(1 + x)²⁰¹⁵ + x²(1 + x)²⁰¹⁴ + . . . . + x²⁰¹⁶ =
-∑limits_(i = 0)²⁰¹⁶ aᵢ xⁱ, then a₁₇ is equal to :</text>
+∑_(i = 0)²⁰¹⁶ aᵢ xⁱ, then a₁₇ is equal to :</text>
             <option id="A">(2017!)/(17! 2000!)</option>
             <option id="B">(2016!)/(17! 1999!)</option>
             <option id="C">(2017!)/(2000!)</option>
@@ -977,24 +977,24 @@ f₂( 3/2 ) = 3/2
         </question>
         <question id="jee_main_2016_q22_m">
             <subject>Mathematics</subject>
-            <text>If   2∫limits₀¹ tan ^(- 1)xdx = ∫limits₀¹ cot ^(- 1) ( 1 - x + x² )dx,
-then ∫limits₀¹ tan ^(- 1) ( 1 - x + x² )dx is equalto :</text>
+            <text>If   2∫₀¹ tan ^(- 1)xdx = ∫₀¹ cot ^(- 1) ( 1 - x + x² )dx,
+then ∫₀¹ tan ^(- 1) ( 1 - x + x² )dx is equalto :</text>
             <option id="A">log4</option>
             <option id="B">π/2 + log2</option>
             <option id="C">log2</option>
             <option id="D">π/2 - log4</option>
             <answer>C</answer>
             <explanation>Given,
-2∫limits₀¹ tan ^ - 1ₓ dₓ = ∫limits₀¹ cot ^(- 1) ( 1 - x + x² )dx
-=  ∫limits₀¹ ( π/2 - tan ^(- 1)( 1 - x + x² ) ) dx
-⇒2∫limits₀¹ tan ^(- 1) x dx = ∫limits₀¹ π/2 dx - ∫limits₀¹ tan ^(- 1) ( 1 - x + x² )dx
-⇒ ∫limits₀¹ tan ^(- 1) ( 1 - x + x² )dx = ∫limits₀¹ π/2 dx - 2∫limits₀¹ tan ^(- 1)x dx
-⇒ ∫limits₀¹ tan ^(- 1) ( 1 - x + x² )dx = π/2 - 2∫limits₀¹ tan ^(- 1)x dx
-Let  I = ∫limits₀¹ tan ^(- 1) x dx
-=   [ ( tan ^(- 1)x )x ]₀¹ - ∫limits₀¹ 1/(1 + x²) x dx
+2∫₀¹ tan ^ - 1ₓ dₓ = ∫₀¹ cot ^(- 1) ( 1 - x + x² )dx
+=  ∫₀¹ ( π/2 - tan ^(- 1)( 1 - x + x² ) ) dx
+⇒2∫₀¹ tan ^(- 1) x dx = ∫₀¹ π/2 dx - ∫₀¹ tan ^(- 1) ( 1 - x + x² )dx
+⇒ ∫₀¹ tan ^(- 1) ( 1 - x + x² )dx = ∫₀¹ π/2 dx - 2∫₀¹ tan ^(- 1)x dx
+⇒ ∫₀¹ tan ^(- 1) ( 1 - x + x² )dx = π/2 - 2∫₀¹ tan ^(- 1)x dx
+Let  I = ∫₀¹ tan ^(- 1) x dx
+=   [ ( tan ^(- 1)x )x ]₀¹ - ∫₀¹ 1/(1 + x²) x dx
 =  π/4 - 1/20[ log | 1 + x² | ]₀¹
 =  π/4 - 1/2log 2
-∴ ∫limits₀¹ tan ^(- 1) ( 1 - x + x² ) dx
+∴ ∫₀¹ tan ^(- 1) ( 1 - x + x² ) dx
 =  π/2 - 2( π/4 - 1/2log 2 )
 =  π/2 - π/2 + log 2
 =   log2</explanation>
@@ -1072,20 +1072,20 @@ is differentiable at x = 1, then a/b is equal to :</text>
             <option id="D">- 1 - cos ^(- 1)( 2 )</option>
             <answer>C</answer>
             <explanation>As   f(x) is differentiable at x = 1
-∴   mathop lim limits_x → 1^ - ( - x ) = mathop lim limits_x → 1^ + ( a + cos ^(- 1)( x + b ) ) = f(1)
+∴   mathop lim _x → 1^ - ( - x ) = mathop lim _x → 1^ + ( a + cos ^(- 1)( x + b ) ) = f(1)
 ⇒   -1 = a + cos^(-1)(1 + b)
 ⇒   cos^(-1) (1 + b) = -1 - a . . . . . .(1)
 As   f(x) is differentiable, so,
 2 . H . D = R . H . D
-Here, L . H . D = mathop lim limits_(h → 0) (f( 1 - h ) - f( 1 ))/(- h)
-= mathop lim limits_(h → 0) (- ( 1 - h ) - ( - 1 ))/(- h)
-= mathop lim limits_(x → 0) (- 1 + h + 1)/(- h)
-= = mathop lim limits_(x → 0) h/(- h)
+Here, L . H . D = mathop lim _(h → 0) (f( 1 - h ) - f( 1 ))/(- h)
+= mathop lim _(h → 0) (- ( 1 - h ) - ( - 1 ))/(- h)
+= mathop lim _(x → 0) (- 1 + h + 1)/(- h)
+= = mathop lim _(x → 0) h/(- h)
 = - 1
-R. H. D = mathop lim limits_(x → 0) (f( 1 + h ) - f( 1 ))/h
-= mathop lim limits_(h → 0) (a + cos ^(- 1)( 1 + h + b ) - [ a + cos ^(- 1)( 1 + b ) ])/h
-= mathop lim limits_(h → 0) (cos ^(- 1)( 1 + h + b ) - cos ^(- 1)( 1 + b ))/h[ 0/0 form. ] .
-= mathop lim limits_(h → 0) (- 1)/(√(1 - ( 1 + h + b )²)) [ Using L' Hospital Rule]
+R. H. D = mathop lim _(x → 0) (f( 1 + h ) - f( 1 ))/h
+= mathop lim _(h → 0) (a + cos ^(- 1)( 1 + h + b ) - [ a + cos ^(- 1)( 1 + b ) ])/h
+= mathop lim _(h → 0) (cos ^(- 1)( 1 + h + b ) - cos ^(- 1)( 1 + b ))/h[ 0/0 form. ] .
+= mathop lim _(h → 0) (- 1)/(√(1 - ( 1 + h + b )²)) [ Using L' Hospital Rule]
 = (- 1)/(√(1 - ( 1 + b )²))
 ∴   - 1 = (- 1)/(√(1 - ( 1 + b )²))
 ⇒ 1 - ( 1 + b )² = 1
@@ -1099,17 +1099,17 @@ cos ^(- 1)( 1 - 1 ) = - 1 - a
         </question>
         <question id="jee_main_2016_q27_m">
             <subject>Mathematics</subject>
-            <text>If    mathop lim limits_(x → ∞) ( 1 + a/x - 4/(x²) )^(2x) = e³, then 'a' is equal to :</text>
+            <text>If    mathop lim _(x → ∞) ( 1 + a/x - 4/(x²) )^(2x) = e³, then 'a' is equal to :</text>
             <option id="A">2</option>
             <option id="B">3/2</option>
             <option id="C">2/3</option>
             <option id="D">1/2</option>
             <answer>B</answer>
             <explanation>Given,
-mathop lim limits_(x → ∝) ( 1 + a/x - 4/(x²) )^(2x) = e³
-So,   mathop lim limits_(x → ∝) ( 1 + a/x - 4/(x²) )^(2x) [ 1^ ∝ form ]
-= e^mathop lim limits_(x → ∝) [ ( 1 + a/x - 4/(x²) - 1 )2x ]
-= e^mathop lim limits_(x → ∝) ( 2a - 8/x )
+mathop lim _(x → ∝) ( 1 + a/x - 4/(x²) )^(2x) = e³
+So,   mathop lim _(x → ∝) ( 1 + a/x - 4/(x²) )^(2x) [ 1^ ∝ form ]
+= e^mathop lim _(x → ∝) [ ( 1 + a/x - 4/(x²) - 1 )2x ]
+= e^mathop lim _(x → ∝) ( 2a - 8/x )
 = e^(2a)
 ∴   e^(2a) = e³
 ∴    2a = 3
@@ -1160,7 +1160,7 @@ Or two empty places can be filled with distinct letters [M, E, D, I, T, R, A, N]
         </question>
         <question id="jee_main_2016_q30_m">
             <subject>Mathematics</subject>
-            <text>The value of ∑limits_(r = 1)¹⁵ r² ( (¹⁵Cᵣ)/(¹⁵C_(r - 1)) ) is equal to :</text>
+            <text>The value of ∑_(r = 1)¹⁵ r² ( (¹⁵Cᵣ)/(¹⁵C_(r - 1)) ) is equal to :</text>
             <option id="A">560</option>
             <option id="B">680</option>
             <option id="C">1240</option>
@@ -1169,10 +1169,10 @@ Or two empty places can be filled with distinct letters [M, E, D, I, T, R, A, N]
             <explanation>We know,
 (ⁿCᵣ)/(ⁿC_(r - 1)) = (n - r + 1)/r
 ∴    (¹⁵Cᵣ)/(¹⁵C_(r - 1)) = (15 - r + 1)/r = (16 - r)/r
-∴     ∑limits_(r = 1)¹⁵ r² ( (¹⁵Cᵣ)/(¹⁵C_(r - 1)) )
-= ∑limits_(r = 1)¹⁵ r² ( (16 - r)/r )
-= ∑limits_(r = 1)¹⁵ ( 16r - r² )
-= 16∑limits_(r = 1)¹⁵ r - ∑limits_(r = 1)¹⁵ r²
+∴     ∑_(r = 1)¹⁵ r² ( (¹⁵Cᵣ)/(¹⁵C_(r - 1)) )
+= ∑_(r = 1)¹⁵ r² ( (16 - r)/r )
+= ∑_(r = 1)¹⁵ ( 16r - r² )
+= 16∑_(r = 1)¹⁵ r - ∑_(r = 1)¹⁵ r²
 = 16 × (15 × 16)/2 - (15 × 16 × 31)/6
 =  120 × 16 - 40 × 31
 = 680</explanation>
@@ -1380,7 +1380,7 @@ I = moment of inertia about edge,
             <option id="D">0.333 mol</option>
             <answer>C</answer>
             <explanation>2H₃ As O₄ + 5H₂S  mathrelmathop ⟶
-limits_(HCl)^(conc)   As₂S₅ + 8H₂O
+_(HCl)^(conc)   As₂S₅ + 8H₂O
 35.5 g of H₃AsO₄ = (35.5)/142 = 0.25 moles
 Let, As₂S₅ produced = n moles.
 ∴ (0.25)/2 = n/1
@@ -1730,7 +1730,7 @@ A= {(x, y) | .y≥ x² - 5x + 4, x + y ≥ 1, y ≤ 0} is :</text>
             <answer>B</answer>
             <explanation>Required Area
 = A₁ + A₂
-= | ∫limits₁³ ( 1 - x ) dx | + | ∫limits₃⁴ ( x² - 5x + 4 )dx |
+= | ∫₁³ ( 1 - x ) dx | + | ∫₃⁴ ( x² - 5x + 4 )dx |
 = | [ x - (x²)/2 ]₁³ | + | [ (x³)/3 - 5/2x² + 4x ]₃⁴ |
 = | [ ( 3 - 9/2 ) - ( 1 - 1/2 ) ] | + | [ ( 64/3 - 40 + 16 ) - ( 9 - 45/2 + 12 ) ] |
 = | ( 2 - 4 ) | + | ( (- 8)/3 + 3/2 ) |

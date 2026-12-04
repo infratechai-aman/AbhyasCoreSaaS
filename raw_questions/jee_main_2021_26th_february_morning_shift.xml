@@ -427,7 +427,7 @@ finally x is 5
             <answer>D</answer>
             <explanation>dx/dt ∝ x
 dx/dt = λ x
-∫limits₁₀₀₀^x dx/x = ∫limits₀^t λ dt
+∫₁₀₀₀^x dx/x = ∫₀^t λ dt
 ln x - ln 1000 = λ t
 ln ( x/1000 ) = λ t
 Put t = 2, x = 1200
@@ -914,9 +914,9 @@ T₆|ₘₐₓ = (10!)/(5!5!) × 2/(3√3) = (2.10!)/(3√3 (5!)²)</explanation
             <explanation>Official Answer: 45
 30(³⁰C₀) + 29(³⁰C₁) + .... + 2(³⁰C₂₈) + 1(³⁰C₂₉)
 = 30(³⁰C₃₀) + 29(³⁰C₂₉) + ...... + 2(³⁰C₂) + 1(³⁰C₁)
-= ∑limits_(r = 1)³⁰ r(³⁰Cᵣ)
-= ∑limits_(r = 1)³⁰ r( 30/r )(²⁹C_(r - 1) )
-= 30∑limits_(r = 1)³⁰ ²⁹C_(r - 1)
+= ∑_(r = 1)³⁰ r(³⁰Cᵣ)
+= ∑_(r = 1)³⁰ r( 30/r )(²⁹C_(r - 1) )
+= 30∑_(r = 1)³⁰ ²⁹C_(r - 1)
 = 30(²⁹C₀ + ²⁹C₁ + ²⁹C₂ + ..... + ²⁹C₂₉)
 = 30(2²⁹) = 15(2)³⁰ = n(2)^m
 ∴ n = 15, m = 30
@@ -924,47 +924,47 @@ T₆|ₘₐₓ = (10!)/(5!5!) × 2/(3√3) = (2.10!)/(3√3 (5!)²)</explanation
         </question>
         <question id="jee_main_2021_26th_february_morning_shift_q23_m">
             <subject>Mathematics</subject>
-            <text>The value of ∫limits_(- π /2)^(π /2) (cos ²x)/(1 + 3^x) dx is :</text>
+            <text>The value of ∫_(- π /2)^(π /2) (cos ²x)/(1 + 3^x) dx is :</text>
             <option id="A">2π</option>
             <option id="B">π/2</option>
             <option id="C">4π</option>
             <option id="D">π/4</option>
             <answer>D</answer>
-            <explanation>Let I = ∫limits_(- π/2)^(π/2) (cos ²x)/(1 + 3^x) dx .... (1)
+            <explanation>Let I = ∫_(- π/2)^(π/2) (cos ²x)/(1 + 3^x) dx .... (1)
 Replace x with -x,
-∴ I = ∫limits_(- π/2)^(π/2) (cos ²x)/(1 + 1/(3^x)) .... (2)
+∴ I = ∫_(- π/2)^(π/2) (cos ²x)/(1 + 1/(3^x)) .... (2)
 Adding (1) and (2), we get,
-2I = ∫limits_(- π/2)^(π/2) (cos ²x + 3^xcos ²x)/(1 + 3^x) dx
-= ∫limits_(- π/2)^(π/2) (cos ²x(1 + 3^x))/(1 + 3^x)dx
-= ∫limits_(- π/2)^(π/2) cos ²x dx
+2I = ∫_(- π/2)^(π/2) (cos ²x + 3^xcos ²x)/(1 + 3^x) dx
+= ∫_(- π/2)^(π/2) (cos ²x(1 + 3^x))/(1 + 3^x)dx
+= ∫_(- π/2)^(π/2) cos ²x dx
 [cos ²x is a even function as f(x) = f( - x) for cos ²x]
-= 2∫limits₀^(π/2) cos ²x dx
-= 2∫limits₀^(π/2) ( (1 + cos 2x)/2 ) dx
-⇒ I = 1/2∫limits₀^(π/2) (1 + cos 2x) dx
+= 2∫₀^(π/2) cos ²x dx
+= 2∫₀^(π/2) ( (1 + cos 2x)/2 ) dx
+⇒ I = 1/2∫₀^(π/2) (1 + cos 2x) dx
 = 1/2[ x + sin 2x ]₀^(π/2)
 = 1/2[ π/2 - 0 ]
 = π/4</explanation>
         </question>
         <question id="jee_main_2021_26th_february_morning_shift_q24_m">
             <subject>Mathematics</subject>
-            <text>The value of ∑limits_(n = 1)¹⁰⁰ ∫limits_(n - 1)ⁿ e^(x - [x])dx, where [ x ] is the greatest integer ≤ x, is :</text>
+            <text>The value of ∑_(n = 1)¹⁰⁰ ∫_(n - 1)ⁿ e^(x - [x])dx, where [ x ] is the greatest integer ≤ x, is :</text>
             <option id="A">100e</option>
             <option id="B">100(e - 1)</option>
             <option id="C">100(1 + e)</option>
             <option id="D">100(1 - e)</option>
             <answer>B</answer>
-            <explanation>∑limits_(n = 1)¹⁰⁰ ∫limits_(n - 1)ⁿ e^(x - [x]) dx
+            <explanation>∑_(n = 1)¹⁰⁰ ∫_(n - 1)ⁿ e^(x - [x]) dx
 Here, n - 1 ≤ x &lt; n
 ∴ [x] = n - 1
-∴ ∫limits_(n - 1)ⁿ e^(x - (n - 1)) dx
+∴ ∫_(n - 1)ⁿ e^(x - (n - 1)) dx
 = [ e^(x - (n - 1)) ]_(n - 1)ⁿ
 = e¹ - e⁰
 = e - 1
-Now, ∑limits_(n = 1)¹⁰⁰ (e - 1) = 100(e - 1)</explanation>
+Now, ∑_(n = 1)¹⁰⁰ (e - 1) = 100(e - 1)</explanation>
         </question>
         <question id="jee_main_2021_26th_february_morning_shift_q25_m">
             <subject>Mathematics</subject>
-            <text>The value of the integral ∫limits₀^π |sin 2x|dx is ___________. (Numerical Value Type)</text>
+            <text>The value of the integral ∫₀^π |sin 2x|dx is ___________. (Numerical Value Type)</text>
             <option id="A">2</option>
             <option id="B">3</option>
             <option id="C">4</option>
@@ -1007,17 +1007,17 @@ i.e., radius of circle = √(1² + 1²) = √2
         </question>
         <question id="jee_main_2021_26th_february_morning_shift_q28_m">
             <subject>Mathematics</subject>
-            <text>The value of mathop lim limits_(h → 0) 2 (√3 sin ( π/6 + h ) - cos ( π/6 + h ))/(√3 h( √3 cosh - sinh )) is :</text>
+            <text>The value of mathop lim _(h → 0) 2 (√3 sin ( π/6 + h ) - cos ( π/6 + h ))/(√3 h( √3 cosh - sinh )) is :</text>
             <option id="A">4/3</option>
             <option id="B">2/3</option>
             <option id="C">3/4</option>
             <option id="D">2/(√3)</option>
             <answer>A</answer>
-            <explanation>Let L = mathop lim limits_(h → 0) 2 (√3 sin ( π/6 + h ) - cos ( π/6 + h ))/(√3 h( √3 cosh - sinh ))
-⇒ L = mathop lim limits_(h → 0) 2 × 2 ((√3)/2sin ( π/6 + h ) - 1/2cos ( π/6 + h ))/(2√3 h( (√3)/2cosh - 1/2sinh ))
-⇒ L = mathop lim limits_(h → 0) 2 × 2 (cos π/6sin ( π/6 + h ) - sin π/6cos ( π/6 + h ))/(2√3 h( cos π/6cosh - sin π/6sinh ))
-⇒ L = mathop lim limits_(h → 0) 2 × 2 (sin ( π/6 + h - π/6 ))/(2√3 hcos ( h + π/6 ))
-⇒ L = 4/(2√3)mathop lim limits_(h → 0) (sin ( h ))/(hcos ( h + π/6 ))
+            <explanation>Let L = mathop lim _(h → 0) 2 (√3 sin ( π/6 + h ) - cos ( π/6 + h ))/(√3 h( √3 cosh - sinh ))
+⇒ L = mathop lim _(h → 0) 2 × 2 ((√3)/2sin ( π/6 + h ) - 1/2cos ( π/6 + h ))/(2√3 h( (√3)/2cosh - 1/2sinh ))
+⇒ L = mathop lim _(h → 0) 2 × 2 (cos π/6sin ( π/6 + h ) - sin π/6cos ( π/6 + h ))/(2√3 h( cos π/6cosh - sin π/6sinh ))
+⇒ L = mathop lim _(h → 0) 2 × 2 (sin ( π/6 + h - π/6 ))/(2√3 hcos ( h + π/6 ))
+⇒ L = 4/(2√3)mathop lim _(h → 0) (sin ( h ))/(hcos ( h + π/6 ))
 ⇒ L = 4/(2√3) × 2/(√3) = 4/3</explanation>
         </question>
         <question id="jee_main_2021_26th_february_morning_shift_q29_m">
@@ -1310,7 +1310,7 @@ Hence, in troposphere, the presence of ozone generates photochemical smog.</expl
             <text>An amine on reaction with benzensulphonyl chloride produces a compound insoluble in alkaline solution. This amine can be prepared by ammonolysis of ethyl chloride. The correct structure of amine is :</text>
             <option id="A">CH₃CH₂NH₂</option>
             <option id="B">CH₃CH₂CH₂NHCH₃</option>
-            <option id="C">CH₃CH₂CH₂mathop Nlimits^H-CH₂CH₃</option>
+            <option id="C">CH₃CH₂CH₂mathop N^H-CH₂CH₃</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_26th_february_morning_shift/q83_opt4.png">Figure (4)</option>
             <answer>C</answer>
             <explanation>Given amine on reaction with PhSO₂Cl
@@ -1318,7 +1318,7 @@ produces a compound insoluble in alkaline
 solution it means it is a 2º amine.
 Also It is prepared by ammonolysis of C₂H₅Cl, it
 must contain an ethyl group.
-CH₃CH₂CH₂mathop Nlimits^H-CH₂CH₃ is a 2° amine as well
+CH₃CH₂CH₂mathop N^H-CH₂CH₃ is a 2° amine as well
 as it contain ethyl group.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_february_morning_shift/q83_sol.png</explanationImage>
         </question>
@@ -1575,7 +1575,7 @@ If f(0) = 1, then :</text>
             <answer>C</answer>
             <explanation>|f(x) - f(y)| ≤ |(x - y)²|
 ⇒ | (f(x) - f(y))/(x - y) | ≤ |x - y|
-⇒ | mathop lim limits_(x → y) (f(x) - f(y))/(x - y) | ≤ |mathop lim limits_(x → y) (x - y)|
+⇒ | mathop lim _(x → y) (f(x) - f(y))/(x - y) | ≤ |mathop lim _(x → y) (x - y)|
 ⇒ |f'(x)| ≤ 0
 ⇒ f'(x) = 0
 ⇒ f(x) is constant function.

@@ -496,9 +496,9 @@ float is :</text>
             <option id="C">(ρ ₀)/5</option>
             <option id="D">(ρ ₀)/3</option>
             <answer>B</answer>
-            <explanation>Mass of solid = ∫limits₀^R ρ dV
-= ∫limits₀^R ρ ₀( 1 - (r²)/(R²) )4π r²dr
-= ρ ₀4π [ ∫limits₀^R r²dr - 1/(R²)∫limits₀^R r⁴dr ]
+            <explanation>Mass of solid = ∫₀^R ρ dV
+= ∫₀^R ρ ₀( 1 - (r²)/(R²) )4π r²dr
+= ρ ₀4π [ ∫₀^R r²dr - 1/(R²)∫₀^R r⁴dr ]
 = ρ ₀4π [ (R³)/3 - (R⁵)/5 ]
 = ρ ₀(8π R³)/15
 For minimum density of liquid, solid sphere has
@@ -834,16 +834,16 @@ So 0 - β/((2√2)/3) = - 1/2
         </question>
         <question id="jee_main_2020_8th_january_morning_slot_q20_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) ( (3x² + 2)/(7x² + 2) )^(1/(x²)) is equal to</text>
+            <text>mathop lim _(x → 0) ( (3x² + 2)/(7x² + 2) )^(1/(x²)) is equal to</text>
             <option id="A">e</option>
             <option id="B">e²</option>
             <option id="C">1/(e²)</option>
             <option id="D">1/e</option>
             <answer>C</answer>
-            <explanation>Given mathop lim limits_(x → 0) ( (3x² + 2)/(7x² + 2) )^(1/(x²))
+            <explanation>Given mathop lim _(x → 0) ( (3x² + 2)/(7x² + 2) )^(1/(x²))
 Putting x = 0 we get 1^(∞) form.
-∴ e^mathop lim limits_(x → 0) 1/(x²)[ (3x² + 2)/(7x² + 2) - 1 ]
-= e^mathop lim limits_(x → 0) 1/(x²)[ (- 4x²)/(7x² + 2) ]
+∴ e^mathop lim _(x → 0) 1/(x²)[ (3x² + 2)/(7x² + 2) - 1 ]
+= e^mathop lim _(x → 0) 1/(x²)[ (- 4x²)/(7x² + 2) ]
 = e^(-4/2)
 = e⁻² = 1/(e²)</explanation>
         </question>
@@ -1370,16 +1370,16 @@ As we know, A.M &gt; G.M</explanation>
         </question>
         <question id="jee_main_2020_8th_january_morning_slot_q21_h">
             <subject>Mathematics</subject>
-            <text>The sum ∑limits_(k = 1)²⁰ ( 1 + 2 + 3 + ... + k ) is : (Numerical Value Type)</text>
+            <text>The sum ∑_(k = 1)²⁰ ( 1 + 2 + 3 + ... + k ) is : (Numerical Value Type)</text>
             <option id="A">1540</option>
             <option id="B">1848</option>
             <option id="C">1155</option>
             <option id="D">2310</option>
             <answer>A</answer>
             <explanation>Official Answer: 1540
-∑limits_(k = 1)²⁰ ( 1 + 2 + 3 + ... + k )
-= ∑limits_(k = 1)²⁰ (k( k + 1 ))/2
-= ∑limits_(k = 1)²⁰ (k²)/2 + ∑limits_(k = 1)²⁰ k/2
+∑_(k = 1)²⁰ ( 1 + 2 + 3 + ... + k )
+= ∑_(k = 1)²⁰ (k( k + 1 ))/2
+= ∑_(k = 1)²⁰ (k²)/2 + ∑_(k = 1)²⁰ k/2
 = 1/2 × (20 × 21 × 41)/6 + 1/2 × (20 × 21)/2
 = 1540</explanation>
         </question>
@@ -1494,7 +1494,7 @@ Area ΔOQR = 1/2
 ⇒ 1/2 × b × b = 1/2
 ⇒ b = 1
 As line x = b bisect the area between curve
-∴ 1/2∫limits₀^a ( √ax - (x²)/a ) dx = ∫limits₀¹ ( √ax - (x²)/a ) dx
+∴ 1/2∫₀^a ( √ax - (x²)/a ) dx = ∫₀¹ ( √ax - (x²)/a ) dx
 ⇒ [ 1/2√a x^(3/2) × 2/3 - 1/2(x³)/3a ]₀^a = [ √a x^(3/2) × 2/3 - (x³)/3a ]₀¹
 ⇒ (a²)/3 - 1/2(a²)/3 - 0 = (2√a)/3 - 1/3a - 0
 ⇒ (a²)/2 + 1/a = 2√a

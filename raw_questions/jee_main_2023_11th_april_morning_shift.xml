@@ -510,7 +510,7 @@ Domain :
 x+7/2&gt;0 ; ; x&gt;(-7)/2 ; ; x+7/2 ≠ 1 ; ; x ≠ (-5)/2 ; ; (x-7)/(2 x-3) ≠ 0 ; ; x ≠ 7 ; ; x ≠ 3/2
 Taking intersection : x ∈((-7)/2, ∞)--5/2, 3/2, 7
 Now log ₐ b ≥ 0 if a&gt;1 and b ≥ 1
-begingathered Or ; ; a ∈(0,1) and b ∈(0,1)
+Or ; ; a ∈(0,1) and b ∈(0,1)
 endgathered
 Case I : x+7/2&gt;1 and ((x-7)/(2 x-3))² ≥ 1
 ∴ x &gt; -5/2
@@ -584,23 +584,22 @@ Mean =(⁹ C₁ × 2⁸+ ⁹ C₂ × 2⁷+ ⁹ C₃ × 2⁶+...+ ⁹ C₇ × 2²
             <explanation>Official Answer: 171
 General term of the expansion (3^(1/2)+5^(1/4))⁶⁸⁰ ; ; = ⁶⁸⁰ Cᵣ(3^(1 / 2))^(680-r)(5^(1 / 4))^r= ⁶⁸⁰ Cᵣ × 3^((680-r)/2) × 5^(r/4)
 The term will be integral if r is a multiple of 4 .
-begingathered
 ∴ r=0,4,8,12, ..., 680( which is an AP) ; ; 680=0+(n-1) 4 ; ; n=680/4+1=171
 endgathered</explanation>
         </question>
         <question id="jee_main_2023_11th_april_morning_shift_q28_e">
             <subject>Mathematics</subject>
-            <text>The value of the integral ∫_limits-log ₑ 2^log ₑ 2 e^x(log ₑ(e^x+√(1+e^(2 x)))) d x is equal to :</text>
+            <text>The value of the integral ∫_-log ₑ 2^log ₑ 2 e^x(log ₑ(e^x+√(1+e^(2 x)))) d x is equal to :</text>
             <option id="A">log ₑ(((2+√5)²)/(√(1+√5)))+(√5)/2</option>
             <option id="B">log ₑ((√2(2+√5)²)/(√(1+√5)))-(√5)/2</option>
             <option id="C">log ₑ((2(2+√5))/(√(1+√5)))-(√5)/2</option>
             <option id="D">log ₑ((√2(3-√5)²)/(√(1+√5)))+(√5)/2</option>
             <answer>B</answer>
-            <explanation>∫_limits-log ₑ 2^log ₑ 2 e^x(log ₑ(e^x+√(1+e^(2 x)))) d x
+            <explanation>∫_-log ₑ 2^log ₑ 2 e^x(log ₑ(e^x+√(1+e^(2 x)))) d x
 Let e^x=t ⇒ e^x d x=d t
 When, x →-log ₑ 2, then t → 1/2
 When, x → log ₑ 2, then t → 2
-I=∫_limits1/2²[log ₑ(t+√(1+t²))] d t ...........(i)
+I=∫_(1/2)²[log ₑ(t+√(1+t²))] d t ...........(i)
 On applying integration by part method in Eq. (i), we get
 I=[t log ₑ(t+√(1+t²))]_(1 / 2)²-∫_(1 / 2)² t/(t+√(1+t²))(1+(2 t)/(2 √(1+t²))) d t ; ; =2 log ₑ(2+√5)-1/2 log ₑ((1+√5)/2)-∫_(1 / 2)² t/(√(1+t²)) d t
 =log ₑ(((2+√5)²)/(((1+√5)/2)^(1 / 2)))-1/2 ∫_(1 / 2)² (2 t)/(√(1+t²)) d t .............(ii)
@@ -615,19 +614,19 @@ I=log ₑ((√2(2+√5)²)/(√(1+√5)))-(√5)/2</explanation>
         </question>
         <question id="jee_main_2023_11th_april_morning_shift_q29_e">
             <subject>Mathematics</subject>
-            <text>For m, n &gt; 0, let α(m, n)=∫_limits0² t^m(1+3 t)ⁿ d t. If 11 α(10,6)+18 α(11,5)=p(14)⁶, then p is equal to ___________. (Numerical Value Type)</text>
+            <text>For m, n &gt; 0, let α(m, n)=∫₀² t^m(1+3 t)ⁿ d t. If 11 α(10,6)+18 α(11,5)=p(14)⁶, then p is equal to ___________. (Numerical Value Type)</text>
             <option id="A">32</option>
             <option id="B">38</option>
             <option id="C">24</option>
             <option id="D">48</option>
             <answer>A</answer>
             <explanation>Official Answer: 32
-We have, α(m, n)=∫limits₀² t^m(1+3 t)ⁿ d t
+We have, α(m, n)=∫₀² t^m(1+3 t)ⁿ d t
 Also, 11 α(10,6)+18 α(11,5)=P(14)⁶
-⇒ 11 ∫limits₀² t¹⁰(1+3 t)⁶ d t+18 ∫limits₀² t¹¹(1+3 t)⁵ d t=P(14)⁶
+⇒ 11 ∫₀² t¹⁰(1+3 t)⁶ d t+18 ∫₀² t¹¹(1+3 t)⁵ d t=P(14)⁶
 Using integration by part for expression t¹⁰(1+3 t)⁶
-.⇒ 11[(1+3 t)⁶ × (t¹¹)/11]₀²-∫limits₀² 6(1+3 t)⁵ × 3 × (t¹¹)/11 d t] ; ; +18 ∫limits₀² t¹¹(1+3 t)⁵ d t=P(14)⁶
-⇒ 7⁶ × 2¹¹-18 ∫limits₀² t¹¹(1+3 t)⁵ d t+18 ∫limits₀² t¹¹(1+3 t)⁵ d t=P(14)⁶ ; ; ⇒ 7⁶ × 2¹¹=P(14)⁶ ⇒(7 × 2)⁶ × 2⁵=P(14)⁶ ; ; ⇒ P=2⁵=32</explanation>
+.⇒ 11[(1+3 t)⁶ × (t¹¹)/11]₀²-∫₀² 6(1+3 t)⁵ × 3 × (t¹¹)/11 d t] ; ; +18 ∫₀² t¹¹(1+3 t)⁵ d t=P(14)⁶
+⇒ 7⁶ × 2¹¹-18 ∫₀² t¹¹(1+3 t)⁵ d t+18 ∫₀² t¹¹(1+3 t)⁵ d t=P(14)⁶ ; ; ⇒ 7⁶ × 2¹¹=P(14)⁶ ⇒(7 × 2)⁶ × 2⁵=P(14)⁶ ; ; ⇒ P=2⁵=32</explanation>
         </question>
     </easy>
     <medium>
@@ -1046,7 +1045,7 @@ Option C : π-tan⁻¹ 8/9</explanation>
         </question>
         <question id="jee_main_2023_11th_april_morning_shift_q22_m">
             <subject>Mathematics</subject>
-            <text>Consider ellipses Eₖ: k x²+k² y²=1, k=1,2, ..., 20. Let Cₖ be the circle which touches the four chords joining the end points (one on minor axis and another on major axis) of the ellipse Eₖ. If rₖ is the radius of the circle Cₖ, then the value of ∑_limitsk=1²⁰ 1/(rₖ²) is :</text>
+            <text>Consider ellipses Eₖ: k x²+k² y²=1, k=1,2, ..., 20. Let Cₖ be the circle which touches the four chords joining the end points (one on minor axis and another on major axis) of the ellipse Eₖ. If rₖ is the radius of the circle Cₖ, then the value of ∑ₖ₌₁²⁰ 1/(rₖ²) is :</text>
             <option id="A">2870</option>
             <option id="B">3210</option>
             <option id="C">3320</option>
@@ -1099,7 +1098,7 @@ f(x)=
 x+1 ; -0.5 &lt; x &lt; 0 ; 0 ; x=0 ; -1+x ; 0 &lt; x &lt;1 ; 0 ; x=1 ; x-1 ; 1 &lt; x &lt; 1.5
 .
 At x=0,
-LHL =limlimits_(x → 0⁻) f(x)=1 ; ; RHL limlimits_(x → 0⁺) f(x)=-1 ; ; f(0)=0
+LHL =lim_(x → 0⁻) f(x)=1 ; ; RHL lim_(x → 0⁺) f(x)=-1 ; ; f(0)=0
 ∴ f(x) is not continuous at x=0
 At x=1
 LHL =lim _(x → 1⁻) f(x)=-1+1=0 ; ; RHL =lim _(x → 1⁺) f(x)=1-1=0 ; ; f(1) =0
@@ -1766,7 +1765,6 @@ After solving the above three equation, we get
 ∴ Co-ordinate of point P is (4,-5,2).
 Q is a point on line l₂
 Let co-ordinate of Q be (-1+2 μ, 2 μ, 1+μ)
-begingathered
 PQ⃗=(-5+2 μ) î+(2 μ+5) ĵ+(μ-1) k̂ ; ; PQ⃗ ·(2 î+2 ĵ+k̂)=0 [∵ PQ⃗ ⊥ l₂]; ; 2(-5+2 μ)+2(2 μ+5)+μ-1=0 ; ; 9 μ-1=0 ⇒ μ=1/9
 endgathered
 ∴ α=-1+2/9=(-7)/9, β=2 × 1/9=2/9, r=1+1/9=10/9 ; ; Hence, 9(α+β+γ)=9(-7/9+2/9+10/9)=5</explanation>
@@ -1815,11 +1813,11 @@ Option C : 38.</explanation>
             <answer>B</answer>
             <explanation>We have, mean of x₁, x₂ ... ... x₁₀₀=200
 Where, x₁, x₂ ... x₁₀₀ are in AP with first term as 2.
-Mean =200 ; ; =(∑limitsᵢ₌₁¹⁰⁰ xᵢ)/100=200
+Mean =200 ; ; =(∑ᵢ₌₁¹⁰⁰ xᵢ)/100=200
 100/2 ×[2 × 2+99 d] =20000 ; ; ⇒ 4+99 d =400 ; ; ⇒ 99 d =396 ; ; d =4
 Also,
 yᵢ =i(xᵢ-i) ; ; =i[2+(i-1) 4-i] ; ; =i[3 i-2] ; ; =3 i²-2 i
-Required mean =(∑limitsᵢ₌₁¹⁰⁰ yᵢ)/100 ; ; =1/100[∑ᵢ₌₁¹⁰⁰(3 i²-2 i)] ; ; =1/100[(3 × 100 × 101 × 201)/6-2 × (100 × 101)/2]; ; =20301/2-101 ; ; =10049.50</explanation>
+Required mean =(∑ᵢ₌₁¹⁰⁰ yᵢ)/100 ; ; =1/100[∑ᵢ₌₁¹⁰⁰(3 i²-2 i)] ; ; =1/100[(3 × 100 × 101 × 201)/6-2 × (100 × 101)/2]; ; =20301/2-101 ; ; =10049.50</explanation>
         </question>
         <question id="jee_main_2023_11th_april_morning_shift_q27_h">
             <subject>Mathematics</subject>
@@ -1857,8 +1855,7 @@ Then,</text>
 ⇒ d/(d x)[x log ₑ x f(x)] ≥ 1
 ⇒ d/(d x)[x log ₑ x f(x)-x] ≥ 0 [∵ d/(d x)(x)=1] ; ; ∀ x ∈[2,4]
 Let g(x)=x log ₑ x f(x)-x
-As $g(x) \geq 0, \forall x \in[2,4],
-g(x)is an increasing function in[2,4]$
+As g(x) ≥ 0, ∀ x ∈[2,4], g(x)is an increasing function in[2,4]
 g(2) =2 log ₑ 2 f(2)-2 ; ; =log ₑ 2-2 [∵ f(x)=1/2]
 g(4)=4 log ₑ 4 f(4)-4=log ₑ 4-4 ; ; =2(log ₑ 2-2); ; [∴ f(4)=1/4]
 As, g(x) is an increasing function,
@@ -1891,7 +1888,7 @@ If y=0, then x=0 and
 If y=2, then x= ± 2
 ∴ The intersecting point of circle and parabola are (0,0),(-2,2),(2,2)
 Area of the shaded region = =2 × 2-1/4 · π · 2²=4-π
-Required area =2[∫limits₀² (x²)/2 d x-(4-π)] ; ; =2[.(x³)/6|₀ ²-4+π] ; ; =2[4/3+π-4] ; ; =2[π-8/3] ; ; =2 π-16/6</explanation>
+Required area =2[∫₀² (x²)/2 d x-(4-π)] ; ; =2[.(x³)/6|₀ ²-4+π] ; ; =2[4/3+π-4] ; ; =2[π-8/3] ; ; =2 π-16/6</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_11th_april_morning_shift/q27_sol.png</explanationImage>
         </question>
         <question id="jee_main_2023_11th_april_morning_shift_q30_h">

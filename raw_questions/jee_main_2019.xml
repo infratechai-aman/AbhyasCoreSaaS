@@ -124,9 +124,9 @@ accelerations of equal magnitude with
 directions as shown. The acceleration of the
 centre of mass of the particles is :</text>
             <image>/question-images/pyq/jee_main_2019/q36.png</image>
-            <option id="A">a/5( mathop ilimits^ ∧ + mathop jlimits^ ∧ )</option>
-            <option id="B">a/5( mathop ilimits^ ∧ - mathop jlimits^ ∧ )</option>
-            <option id="C">a ( mathop ilimits^ ∧ + mathop jlimits^ ∧ )</option>
+            <option id="A">a/5( mathop i^ ∧ + mathop j^ ∧ )</option>
+            <option id="B">a/5( mathop i^ ∧ - mathop j^ ∧ )</option>
+            <option id="C">a ( mathop i^ ∧ + mathop j^ ∧ )</option>
             <option id="D">Zero</option>
             <answer>B</answer>
             <explanation>a⃗ _A = - aî;    a⃗ _B = - aĵ
@@ -641,8 +641,8 @@ So in case of
             <option id="D">2²³</option>
             <answer>A</answer>
             <explanation>Here general term = (3r + 2)²⁰Cᵣ
-∴ Sum of the series = ∑limits_(r = 0)²⁰ ( 3r + 2 ) ²⁰Cᵣ
-= 3∑limits_(r = 0)²⁰ r. ²⁰Cᵣ + 2∑limits_(r = 0)²⁰ ²⁰Cᵣ
+∴ Sum of the series = ∑_(r = 0)²⁰ ( 3r + 2 ) ²⁰Cᵣ
+= 3∑_(r = 0)²⁰ r. ²⁰Cᵣ + 2∑_(r = 0)²⁰ ²⁰Cᵣ
 = 3 × 20×2^(20 - 1) + 2×2²⁰
 = 60×2¹⁹ + 2²¹
 = 2²¹ [15 + 1]
@@ -1017,8 +1017,8 @@ T₁ = 300
 T₂ = 1000
 Cₚ = 23 + 0.01T
 We know,
-ΔH = ∫limits_T₁^T₂ nCₚdT
-= ∫limits₃₀₀¹⁰⁰⁰ 3( 23 + T/100 )dT
+ΔH = ∫_T₁^T₂ nCₚdT
+= ∫₃₀₀¹⁰⁰⁰ 3( 23 + T/100 )dT
 = 3[ 23T + (T²)/200 ]₃₀₀¹⁰⁰⁰
 = 3[ 23(1000 - 300 + 1/200((1000)² - (300)²)]
 = 3[ 23 × 700 + (700 × 1300)/200 ]
@@ -1128,17 +1128,17 @@ Shortest distance = length of perpendicular from P on line x – y = 0
             <subject>Mathematics</subject>
             <text>If f(x) = (2 - xcos x)/(2 + xcos x) and g(x) = logₑx, (x &gt; 0) then
 the value of integral
-∫limits_(- π/4)^(π/4) g( f( x ) )dx is</text>
+∫_(- π/4)^(π/4) g( f( x ) )dx is</text>
             <option id="A">logₑ3</option>
             <option id="B">logₑ2</option>
             <option id="C">logₑ1</option>
             <option id="D">logₑe</option>
             <answer>C</answer>
             <explanation>g( f( x ) ) = ln ( f( x ) ) = ln ( (2 - xcos x)/(2 + xcos x) )
-∴ I = ∫limits_(- π/4)^(π/4) ln ( (2 - xcos x)/(2 + xcos x) )dx
-( Using property ∫limits_(- a)^a f( x ) dx = ∫limits₀^a ( f( x ) + f( - x ) ) dx )
-I = ∫limits₀^(π/4) ( ln ( (2 - xcos x)/(2 + xcos x) ) + ln ( (2 + xcos x)/(2 - xcos x) ) )dx
-= ∫limits₀^(π/4) ( ln ( 1 ) )dx
+∴ I = ∫_(- π/4)^(π/4) ln ( (2 - xcos x)/(2 + xcos x) )dx
+( Using property ∫_(- a)^a f( x ) dx = ∫₀^a ( f( x ) + f( - x ) ) dx )
+I = ∫₀^(π/4) ( ln ( (2 - xcos x)/(2 + xcos x) ) + ln ( (2 + xcos x)/(2 - xcos x) ) )dx
+= ∫₀^(π/4) ( ln ( 1 ) )dx
 = 0 = logₑ1</explanation>
         </question>
         <question id="jee_main_2019_q25_m">
@@ -1224,17 +1224,17 @@ As point (a, b) lies on the ellipse
         </question>
         <question id="jee_main_2019_q28_m">
             <subject>Mathematics</subject>
-            <text>mathop lim limits_(x → 0) (sin ²x)/(√2 - √(1 + cos x)) equals:</text>
+            <text>mathop lim _(x → 0) (sin ²x)/(√2 - √(1 + cos x)) equals:</text>
             <option id="A">√2</option>
             <option id="B">2 √2</option>
             <option id="C">4</option>
             <option id="D">4 √2</option>
             <answer>D</answer>
-            <explanation>mathop lim limits_(x → 0) (sin ²x)/(√2 - √(1 + cos x))
-= mathop lim limits_(x → 0) ( (sin ²x)/(√2 - √(1 + cos x)) )( (√2 + √(1 + cos x))/(√2 + √(1 + cos x)) )
-= mathop lim limits_(x → 0) ( (sin ²x)/(1 - cos x) )( √2 + √(1 + cos x) )
-= mathop lim limits_(x → 0) ( (sin ²x)/(2sin ²( x/2 )) )( √2 + √(1 + cos x) )
-= mathop lim limits_(x → 0) 1/2( (sin x)/x )²x²( (x/2)/(sin x/2) )²1/((x²)/4)( √2 + √(1 + cos x) )
+            <explanation>mathop lim _(x → 0) (sin ²x)/(√2 - √(1 + cos x))
+= mathop lim _(x → 0) ( (sin ²x)/(√2 - √(1 + cos x)) )( (√2 + √(1 + cos x))/(√2 + √(1 + cos x)) )
+= mathop lim _(x → 0) ( (sin ²x)/(1 - cos x) )( √2 + √(1 + cos x) )
+= mathop lim _(x → 0) ( (sin ²x)/(2sin ²( x/2 )) )( √2 + √(1 + cos x) )
+= mathop lim _(x → 0) 1/2( (sin x)/x )²x²( (x/2)/(sin x/2) )²1/((x²)/4)( √2 + √(1 + cos x) )
 = 1/2 × 4 × 2√2
 = 4√2</explanation>
         </question>
@@ -1277,8 +1277,8 @@ Then the remaining 6 digits can be arrange = (6!)/(2!4!) ways
         <question id="jee_main_2019_q1_h">
             <subject>Physics</subject>
             <text>Ship A is sailing towards north-east with
-velocity mathop vlimits^ → = 30mathop ilimits^ ∧ + 50mathop jlimits^ ∧ km/hr where mathop ilimits^ ∧ points
-east and mathop jlimits^ ∧ , north. Ship B is at a distance of
+velocity mathop v^ → = 30mathop i^ ∧ + 50mathop j^ ∧ km/hr where mathop i^ ∧ points
+east and mathop j^ ∧ , north. Ship B is at a distance of
 80 km east and 150 km north of Ship A and
 is sailing towards west at 10 km/hr. A will be
 at minimum distance from B in :</text>
@@ -1458,7 +1458,7 @@ N = t/T = 10000/2 = 5000</explanation>
             <subject>Physics</subject>
             <text>A circular coil having N turns and radius r
 carries a current I. It is held in the XZ plane in
-a magnetic field Bmathop ilimits^ ∧ . The torque on the coil due
+a magnetic field Bmathop i^ ∧ . The torque on the coil due
 to the magnetic field is :</text>
             <option id="A">(Br²I)/(π N)</option>
             <option id="B">Bπr²IN</option>
@@ -1512,8 +1512,8 @@ coefficient a is :</text>
             <option id="C">8/5</option>
             <option id="D">3/5</option>
             <answer>C</answer>
-            <explanation>M = ∫limits₀^R ρ ₀r × 2π rdr = (2π ρ ₀R³)/3
-I_C = ∫limits₀^R ρ ₀r × 2π rdr × r² = (2π ρ ₀R⁵)/3
+            <explanation>M = ∫₀^R ρ ₀r × 2π rdr = (2π ρ ₀R³)/3
+I_C = ∫₀^R ρ ₀r × 2π rdr × r² = (2π ρ ₀R⁵)/3
 ∴ I = I_C + MR² = 2π ρ ₀R⁵( 1/3 + 1/5 )
 ⇒(16π ρ ₀R⁵)/15 = 8/5[ 2/3π ρ ₀R³ ]R² = 8/5MR²</explanation>
         </question>
@@ -1705,18 +1705,18 @@ So, Sum of all solutions = 9 + 1 = 10</explanation>
         <question id="jee_main_2019_q22_h">
             <subject>Mathematics</subject>
             <text>The magnitude of the projection of the vector
-mathop 2ilimits^ ∧ + mathop 3jlimits^ ∧ + mathop klimits^ ∧ on the vector perpendicular to the plane
-containing the vectors mathop ilimits^ ∧ + mathop jlimits^ ∧ + mathop klimits^ ∧ and mathop ilimits^ ∧ + mathop 2jlimits^ ∧ + mathop 3klimits^ ∧ , is :</text>
+mathop 2i^ ∧ + mathop 3j^ ∧ + mathop k^ ∧ on the vector perpendicular to the plane
+containing the vectors mathop i^ ∧ + mathop j^ ∧ + mathop k^ ∧ and mathop i^ ∧ + mathop 2j^ ∧ + mathop 3k^ ∧ , is :</text>
             <option id="A">(√3)/2</option>
             <option id="B">√6</option>
             <option id="C">√3/2</option>
             <option id="D">3√6</option>
             <answer>C</answer>
-            <explanation>Let vector p⃗ is perpendicular to the both vectors mathop ilimits^ ∧ + mathop jlimits^ ∧ + mathop klimits^ ∧ and mathop ilimits^ ∧ + mathop 2jlimits^ ∧ + mathop 3klimits^ ∧.
-∴ p⃗ = (mathop ilimits^ ∧ + mathop jlimits^ ∧ + mathop klimits^ ∧) × (mathop ilimits^ ∧ + mathop 2jlimits^ ∧ + mathop 3klimits^ ∧)
+            <explanation>Let vector p⃗ is perpendicular to the both vectors mathop i^ ∧ + mathop j^ ∧ + mathop k^ ∧ and mathop i^ ∧ + mathop 2j^ ∧ + mathop 3k^ ∧.
+∴ p⃗ = (mathop i^ ∧ + mathop j^ ∧ + mathop k^ ∧) × (mathop i^ ∧ + mathop 2j^ ∧ + mathop 3k^ ∧)
 = | matrix î ĵ k̂ cr 1 1 1 cr 1 2 3 cr |
 = î - 2ĵ + k̂
-Now a vector a⃗ = mathop 2ilimits^ ∧ + mathop 3jlimits^ ∧ + mathop klimits^ ∧ is given and we have to findout projection of vector a⃗ on p⃗.
+Now a vector a⃗ = mathop 2i^ ∧ + mathop 3j^ ∧ + mathop k^ ∧ is given and we have to findout projection of vector a⃗ on p⃗.
 ∴ Projection of vector a⃗ on p⃗
 = | a⃗ |cos θ
 = | a⃗ | × (a⃗ .p⃗)/(| a⃗ || p⃗ |)
@@ -1907,7 +1907,7 @@ As 0 ≤ x ≤ 3,
 so possible value of x = 1.
 ∴ y = x² + 3x parabola cut the line y = 4 at x = 1.
 Required area
-= ∫limits₀¹ ( x² + 3x ) dx + 2 × 4
+= ∫₀¹ ( x² + 3x ) dx + 2 × 4
 = [ (x³)/3 + 3( (x²)/2 ) ]₀¹ + 8
 = ( 1/3 + 3/2 ) + 8
 = 11/6 + 8

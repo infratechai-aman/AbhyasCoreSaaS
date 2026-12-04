@@ -543,7 +543,7 @@ export default function TestResultsPage() {
                           </span>
                         )}
                       </div>
-                      <p className={`text-[14px] font-medium text-slate-800 leading-snug ${isExpanded ? "" : "line-clamp-2"}`}>
+                      <p className={`text-[14px] font-medium text-slate-800 leading-snug whitespace-pre-line ${isExpanded ? "" : "line-clamp-2"}`}>
                         {q.text || (q.image ? "Refer to the diagram" : `Question ${questions.indexOf(q) + 1}`)}
                       </p>
                     </div>
@@ -574,7 +574,7 @@ export default function TestResultsPage() {
                                 : isUserOpt ? "bg-rose-500 border-rose-500 text-white" : "border-slate-300 text-slate-400"
                                 }`}>{opt.id}</span>
                               <div className="flex-1 min-w-0">
-                                {opt.text && <div>{opt.text}</div>}
+                                {opt.text && <div className="whitespace-pre-line">{opt.text}</div>}
                                 <QuestionDiagram
                                   image={opt.image}
                                   variant="option"
@@ -592,7 +592,7 @@ export default function TestResultsPage() {
                           <Zap className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
                           <div className="flex-1 min-w-0">
                             <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 mb-1 block">Explanation</span>
-                            {q.explanation && <p className="text-[13px] text-indigo-900 leading-relaxed">{q.explanation}</p>}
+                            {q.explanation && <p className="text-[13px] text-indigo-900 leading-relaxed whitespace-pre-line">{q.explanation}</p>}
                             <QuestionDiagram
                               image={q.explanationImage}
                               variant="explanation"
