@@ -29,7 +29,7 @@ export const biologyCards = [
   { id: "b28", subject: "Biology", topic: "Plant Growth", front: "Gibberellins", back: "Internode elongation, seed germination (breaks dormancy)." },
   { id: "b29", subject: "Biology", topic: "Plant Growth", front: "Ethylene", back: "Gaseous hormone. Fruit ripening, senescence." },
   { id: "b30", subject: "Biology", topic: "Digestion", front: "Dental Formula (Human Adult)", back: "2123 / 2123 (Incisors, Canines, Premolars, Molars)" },
-  { id: "b31", subject: "Biology", topic: "Digestion", front: "Gastric Gland Cells", back: "Mucus neck calls (mucus), Peptic/Chief (pepsinogen), Parietal/Oxyntic (HCl, Intrinsic factor)" },
+  { id: "b31", subject: "Biology", topic: "Digestion", front: "Gastric Gland Cells", back: "Mucus neck cells (mucus), Peptic/Chief (pepsinogen), Parietal/Oxyntic (HCl, Intrinsic factor)" },
   { id: "b32", subject: "Biology", topic: "Breathing", front: "Vital Capacity (VC)", back: "ERV + TV + IRV" },
   { id: "b33", subject: "Biology", topic: "Breathing", front: "Oxygen Dissociation Curve", back: "Sigmoid. Shifts Right = Low affinity (High pCO2, Low pH, High Temp)" },
   { id: "b34", subject: "Biology", topic: "Circulation", front: "Blood components", back: "Plasma (55%), Formed elements (45%: RBCs, WBCs, Platelets)" },

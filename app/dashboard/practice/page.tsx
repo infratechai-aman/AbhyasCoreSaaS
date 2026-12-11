@@ -13,7 +13,8 @@ import {
   ChevronRight, 
   Sparkles,
   Trophy,
-  Brain
+  Brain,
+  Gamepad2
 } from "lucide-react";
 import Link from "next/link";
 
@@ -40,13 +41,23 @@ const practiceCategories = [
   },
   {
     title: "Flashcard Formula Drive",
-    description: "Rapid-fire visual recall mechanism for essential laws, formulas, and chemistry exceptions.",
+    description: "Spaced visual recall, searchable formula cheat sheet, topic filters & starred formula decks.",
     icon: Zap,
     color: "bg-violet-50 text-violet-600 border border-violet-100",
     shadow: "shadow-none",
-    stats: "5 mins/set",
+    stats: "415 Formulas",
     tag: "Retention Tool",
     href: "/dashboard/flashcard-drive"
+  },
+  {
+    title: "Formula Blitz Arena",
+    description: "60-second arcade formula matching game & 25-formula NTA precision test across all JEE/NEET concepts or per subject.",
+    icon: Gamepad2,
+    color: "bg-amber-50 text-amber-600 border border-amber-100",
+    shadow: "shadow-none",
+    stats: "60s Blitz · Test",
+    tag: "Formula Game",
+    href: "/dashboard/formula-blitz"
   },
   {
     title: "All-India Elite Challenge",

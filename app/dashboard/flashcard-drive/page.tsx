@@ -1,246 +1,627 @@
 "use client";
 
-import { useState, useCallback, useEffect } from "react";
+import { useState, useCallback, useEffect, useMemo } from "react";
+import Link from "next/link";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { flashcardDecks, allDecks, Flashcard } from "@/lib/flashcard-data";
-import { Zap, RotateCcw, Check, X, Sparkles, Trophy, ArrowRight } from "lucide-react";
+import { shuffleArray } from "@/lib/exam-utils";
+import {
+  getAllFlashcards,
+  loadStarredFlashcards,
+  saveStarredFlashcards,
+} from "@/lib/flashcard-utils";
+import {
+  Zap,
+  RotateCcw,
+  Check,
+  X,
+  Sparkles,
+  Trophy,
+  Star,
+  Search,
+  Layers,
+  BookOpen,
+  Gamepad2,
+  Eye,
+  EyeOff,
+  ChevronRight,
+} from "lucide-react";
 import { useAuth } from "@/lib/auth-context";
 
-// Helper to shuffle an array
-function shuffleArray<T>(array: T[]): T[] {
-  const arr = [...array];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
+type DeckSelection = string; // "ALL_COMBINED" | deck name | "STARRED"
 
 export default function FlashcardDrivePage() {
   const { userData } = useAuth();
-  const targetExam = userData?.targetExam || "JEE";
-  
-  const visibleDecks = allDecks.filter(deck => {
-    if (targetExam === "JEE" && deck.includes("Biology")) return false;
-    if (targetExam === "NEET" && deck.includes("Mathematics")) return false;
-    return true;
-  });
+  const targetExam: "JEE" | "NEET" = userData?.targetExam === "NEET" ? "NEET" : "JEE";
 
-  const [selectedDeck, setSelectedDeck] = useState(visibleDecks[0] || allDecks[0]);
-  
+  const visibleDecks = useMemo(
+    () =>
+      allDecks.filter((deck) => {
+        if (targetExam === "JEE" && deck.includes("Biology")) return false;
+        if (targetExam === "NEET" && deck.includes("Mathematics")) return false;
+        return true;
+      }),
+    [targetExam]
+  );
+
+  const allExamCards = useMemo(() => getAllFlashcards(targetExam), [targetExam]);
+
+  const [selectedDeck, setSelectedDeck] = useState<DeckSelection>("ALL_COMBINED");
+  const [selectedTopic, setSelectedTopic] = useState<string>("ALL");
+  const [deckLimit, setDeckLimit] = useState<number>(30); // 20 | 40 | 0 (All)
+  const [viewMode, setViewMode] = useState<"CARDS" | "DIRECTORY">("CARDS");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [hideAnswersInDirectory, setHideAnswersInDirectory] = useState(false);
+
+  const [starredIds, setStarredIds] = useState<Set<string>>(new Set());
+
   useEffect(() => {
-    if (!visibleDecks.includes(selectedDeck) && visibleDecks.length > 0) {
-      setSelectedDeck(visibleDecks[0]);
+    setStarredIds(loadStarredFlashcards());
+  }, []);
+
+  useEffect(() => {
+    if (
+      selectedDeck !== "ALL_COMBINED" &&
+      selectedDeck !== "STARRED" &&
+      !visibleDecks.includes(selectedDeck)
+    ) {
+      setSelectedDeck("ALL_COMBINED");
+      setSelectedTopic("ALL");
     }
   }, [visibleDecks, selectedDeck]);
-  
-  // Game State
+
+  const baseDeckCards = useMemo<Flashcard[]>(() => {
+    if (selectedDeck === "ALL_COMBINED") return allExamCards;
+    if (selectedDeck === "STARRED") {
+      return allExamCards.filter((c) => starredIds.has(c.id));
+    }
+    return flashcardDecks[selectedDeck] || [];
+  }, [selectedDeck, allExamCards, starredIds]);
+
+  const topics = useMemo(() => {
+    const uniq = Array.from(new Set(baseDeckCards.map((c) => c.topic))).sort();
+    return uniq;
+  }, [baseDeckCards]);
+
+  useEffect(() => {
+    if (selectedTopic !== "ALL" && !topics.includes(selectedTopic)) {
+      setSelectedTopic("ALL");
+    }
+  }, [topics, selectedTopic]);
+
+  const filteredCards = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return baseDeckCards.filter((c) => {
+      if (selectedTopic !== "ALL" && c.topic !== selectedTopic) return false;
+      if (q) {
+        const hay = `${c.front} ${c.back} ${c.topic} ${c.subject}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }, [baseDeckCards, selectedTopic, searchQuery]);
+
+  // Spaced Mastery Loop Queue State
   const [activeQueue, setActiveQueue] = useState<Flashcard[]>([]);
   const [isFlipped, setIsFlipped] = useState(false);
   const [knownCount, setKnownCount] = useState(0);
   const [reviewCount, setReviewCount] = useState(0);
   const [totalInitial, setTotalInitial] = useState(0);
 
-  // Initialize or reset deck
-  const initDeck = useCallback((deckName: string) => {
-    const cards = flashcardDecks[deckName] || [];
-    const shuffled = shuffleArray(cards).slice(0, 20);
-    setActiveQueue(shuffled);
-    setTotalInitial(shuffled.length);
+  const initDeck = useCallback(() => {
+    const shuffled = shuffleArray(filteredCards);
+    const sliced = deckLimit > 0 ? shuffled.slice(0, deckLimit) : shuffled;
+    setActiveQueue(sliced);
+    setTotalInitial(sliced.length);
     setKnownCount(0);
     setReviewCount(0);
     setIsFlipped(false);
-  }, []);
+  }, [filteredCards, deckLimit]);
 
   useEffect(() => {
-    initDeck(selectedDeck);
-  }, [selectedDeck, initDeck]);
+    initDeck();
+  }, [initDeck]);
 
   const card = activeQueue[0];
   const isComplete = activeQueue.length === 0 && totalInitial > 0;
   const progress = totalInitial > 0 ? (knownCount / totalInitial) * 100 : 0;
 
-  const handleFlip = useCallback(() => setIsFlipped(f => !f), []);
+  const handleFlip = useCallback(() => setIsFlipped((f) => !f), []);
 
   const markKnown = useCallback(() => {
     setIsFlipped(false);
-    // Remove the current card from the front of the queue
-    setActiveQueue(prev => prev.slice(1));
-    setKnownCount(k => k + 1);
+    setActiveQueue((prev) => prev.slice(1));
+    setKnownCount((k) => k + 1);
   }, []);
 
   const markReview = useCallback(() => {
     setIsFlipped(false);
-    // Moving the missed card to the back of the line so it repeats later!
-    setActiveQueue(prev => {
-      if (prev.length <= 1) return prev; // If it's the last card, just keep it there to repeat
-      const current = prev[0];
-      const rest = prev.slice(1);
+    setActiveQueue((prev) => {
+      if (prev.length <= 1) return prev;
+      const [current, ...rest] = prev;
       return [...rest, current];
     });
-    setReviewCount(r => r + 1);
+    setReviewCount((r) => r + 1);
   }, []);
+
+  const toggleStar = useCallback((id: string) => {
+    setStarredIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      saveStarredFlashcards(next);
+      return next;
+    });
+  }, []);
+
+  // Keyboard shortcuts for quick desktop study
+  useEffect(() => {
+    if (viewMode !== "CARDS" || !card) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        handleFlip();
+      } else if (isFlipped && (e.key === "ArrowRight" || e.key.toLowerCase() === "d")) {
+        e.preventDefault();
+        markKnown();
+      } else if (isFlipped && (e.key === "ArrowLeft" || e.key.toLowerCase() === "a")) {
+        e.preventDefault();
+        markReview();
+      } else if (e.key.toLowerCase() === "s") {
+        e.preventDefault();
+        toggleStar(card.id);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [viewMode, card, isFlipped, handleFlip, markKnown, markReview, toggleStar]);
 
   return (
     <DashboardShell>
-      <div className="p-4 md:p-8 max-w-4xl mx-auto space-y-6">
-        {/* Header */}
-        <div className="flex items-center gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-violet-100 flex items-center justify-center">
-            <Zap className="w-6 h-6 text-violet-600" />
+      <div className="p-4 md:p-8 max-w-5xl mx-auto space-y-6 pb-20">
+        {/* Top Header */}
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 rounded-2xl bg-violet-100 flex items-center justify-center shrink-0">
+              <Zap className="w-6 h-6 text-violet-600" />
+            </div>
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h1 className="text-[28px] font-display font-bold text-slate-900">
+                  Flashcard Formula Drive
+                </h1>
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-violet-50 text-violet-700 border border-violet-200">
+                  {allExamCards.length} {targetExam} Concepts & Formulas
+                </span>
+              </div>
+              <p className="text-slate-500 text-[14px]">
+                Spaced recall loop + searchable cheat sheet across Physics, Chemistry & {targetExam === "NEET" ? "Biology" : "Maths"}.
+              </p>
+            </div>
           </div>
-          <div>
-            <h1 className="text-[28px] font-display font-bold text-slate-900">Flashcard Formula Drive</h1>
-            <p className="text-slate-500">Spaced Mastery Loop: Missed cards will repeat until you learn them.</p>
-          </div>
+
+          <Link
+            href="/dashboard/formula-blitz"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-[13px] font-bold shadow-lg shadow-indigo-500/20 hover:opacity-95 transition-all shrink-0"
+          >
+            <Gamepad2 className="w-4 h-4" />
+            Play Formula Blitz Game
+            <ChevronRight className="w-4 h-4" />
+          </Link>
         </div>
 
-        {/* Deck Selector */}
-        <div className="flex gap-2 flex-wrap">
-          {visibleDecks.map(deck => (
+        {/* Mode Switcher Tabs: Spaced Flashcards vs Formula Directory */}
+        <div className="flex flex-wrap items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl p-2">
+          <div className="inline-flex gap-1.5">
             <button
-              key={deck}
-              onClick={() => setSelectedDeck(deck)}
-              className={`px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
-                selectedDeck === deck
-                  ? "bg-violet-600 text-white shadow-lg shadow-violet-600/20"
-                  : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+              type="button"
+              onClick={() => setViewMode("CARDS")}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
+                viewMode === "CARDS"
+                  ? "bg-slate-900 text-white shadow-sm"
+                  : "text-slate-600 hover:bg-slate-100"
               }`}
             >
-              {deck}
+              <Layers className="w-4 h-4" />
+              Spaced Flashcards
             </button>
-          ))}
-        </div>
-
-        {/* Progress Bar */}
-        {!isComplete && (
-          <div className="flex items-center gap-4">
-            <div className="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden">
-              <div
-                className="h-full bg-gradient-to-r from-violet-500 to-indigo-500 rounded-full transition-all duration-500"
-                style={{ width: `${progress}%` }}
-              />
-            </div>
-            <span className="text-[13px] font-bold text-slate-500 shrink-0">
-              {knownCount} / {totalInitial} Mastered
-            </span>
-          </div>
-        )}
-
-        {/* Stats Row */}
-        {!isComplete && (
-          <div className="grid grid-cols-3 gap-3">
-            <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-3 text-center">
-              <div className="text-[20px] font-bold text-emerald-700">{knownCount}</div>
-              <div className="text-[11px] font-bold text-emerald-500 uppercase tracking-wider">Mastered</div>
-            </div>
-            <div className="bg-amber-50 border border-amber-100 rounded-2xl p-3 text-center">
-              <div className="text-[20px] font-bold text-amber-700">{reviewCount}</div>
-              <div className="text-[11px] font-bold text-amber-500 uppercase tracking-wider">Mistakes</div>
-            </div>
-            <div className="bg-slate-50 border border-slate-100 rounded-2xl p-3 text-center">
-              <div className="text-[20px] font-bold text-slate-700">{activeQueue.length}</div>
-              <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">In Queue</div>
-            </div>
-          </div>
-        )}
-
-        {/* Game Area */}
-        {isComplete ? (
-          <div className="py-20 text-center animate-in fade-in zoom-in duration-500">
-            <div className="w-24 h-24 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-full mx-auto flex items-center justify-center shadow-2xl shadow-emerald-500/30 mb-8">
-              <Trophy className="w-10 h-10 text-white" />
-            </div>
-            <h2 className="text-[32px] font-display font-bold text-slate-900 mb-2">Deck Mastered!</h2>
-            <p className="text-slate-500 max-w-sm mx-auto mb-8">
-              Incredible work. You successfully mapped all {totalInitial} formulas to your long-term memory.
-            </p>
-            <div className="flex justify-center gap-4">
-              <button
-                onClick={() => initDeck(selectedDeck)}
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 text-slate-600 font-bold text-[14px] hover:bg-slate-200 transition-all"
-              >
-                <RotateCcw className="w-4 h-4" /> Go Again
-              </button>
-            </div>
-          </div>
-        ) : card ? (
-          <div className="perspective-1000">
-            {/* The Flashcard */}
-            <div
-              onClick={handleFlip}
-              className="relative w-full min-h-[320px] cursor-pointer group"
+            <button
+              type="button"
+              onClick={() => setViewMode("DIRECTORY")}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
+                viewMode === "DIRECTORY"
+                  ? "bg-violet-600 text-white shadow-sm"
+                  : "text-slate-600 hover:bg-violet-50 hover:text-violet-700"
+              }`}
             >
-              {/* Front */}
-              <div
-                className={`absolute inset-0 rounded-[28px] border-2 p-8 flex flex-col justify-center items-center text-center transition-all duration-500 backface-hidden ${
-                  isFlipped
-                    ? "opacity-0 scale-95 pointer-events-none"
-                    : "opacity-100 scale-100"
-                } border-violet-200 bg-gradient-to-br from-violet-50 to-white hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/10`}
-              >
-                <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-500 mb-4 bg-violet-100 px-3 py-1 rounded-full">
-                  {card.topic}
-                </div>
-                <div className="text-[22px] md:text-[28px] font-display font-bold text-slate-900 leading-tight mb-6">
-                  {card.front}
-                </div>
-                <div className="flex items-center gap-2 text-[12px] font-bold text-violet-400">
-                  <Sparkles className="w-3.5 h-3.5" /> Tap to reveal answer
-                </div>
-              </div>
+              <BookOpen className="w-4 h-4" />
+              All Formula Sheet ({filteredCards.length})
+            </button>
+          </div>
 
-              {/* Back */}
-              <div
-                className={`absolute inset-0 rounded-[28px] border-2 border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-violet-50 p-8 flex flex-col justify-center items-center text-center transition-all duration-500 backface-hidden shadow-xl shadow-indigo-500/10 ${
-                  isFlipped
-                    ? "opacity-100 scale-100"
-                    : "opacity-0 scale-95 pointer-events-none"
+          <div className="flex items-center gap-1.5 px-2">
+            {[
+              { label: "20 Cards", val: 20 },
+              { label: "40 Cards", val: 40 },
+              { label: `All (${filteredCards.length})`, val: 0 },
+            ].map((opt) => (
+              <button
+                key={opt.val}
+                type="button"
+                onClick={() => setDeckLimit(opt.val)}
+                className={`px-3 py-1.5 rounded-lg text-[11px] font-bold transition-all ${
+                  deckLimit === opt.val
+                    ? "bg-violet-100 text-violet-800 border border-violet-300"
+                    : "text-slate-500 hover:bg-slate-100"
                 }`}
               >
-                <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-400 mb-4">
-                  Correct Answer
-                </div>
-                <pre className="text-[18px] md:text-[22px] font-mono font-bold text-slate-800 leading-relaxed whitespace-pre-wrap max-w-md">
-                  {card.back}
-                </pre>
-              </div>
-            </div>
-            
-            {/* Action Buttons (Only show when flipped) */}
-            <div className={`flex items-center justify-center gap-4 mt-8 transition-all duration-300 ${isFlipped ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'}`}>
-              <button
-                onClick={(e) => { e.stopPropagation(); markReview(); }}
-                className="flex items-center gap-2 px-8 py-4 rounded-2xl bg-amber-100 text-amber-700 font-bold text-[15px] hover:bg-amber-200 hover:-translate-y-1 transition-all"
-              >
-                <X className="w-5 h-5" /> Need Review
+                {opt.label}
               </button>
-
-              <button
-                onClick={(e) => { e.stopPropagation(); markKnown(); }}
-                className="flex items-center gap-2 px-8 py-4 rounded-2xl bg-emerald-500 text-white font-bold text-[15px] hover:bg-emerald-600 hover:-translate-y-1 shadow-lg shadow-emerald-500/30 transition-all"
-              >
-                <Check className="w-5 h-5" /> Got It!
-              </button>
-            </div>
-
-            {/* Tap instruction fallback */}
-            <div className={`text-center mt-8 text-[13px] font-bold text-slate-400 transition-all duration-300 ${isFlipped ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
-              Tap the card to view the formula
-            </div>
+            ))}
           </div>
-        ) : null}
+        </div>
 
-        {/* Global Reset */}
-        {!isComplete && (
-          <div className="flex justify-center pt-8 border-t border-slate-100">
+        {/* Deck Selector (All Combined + Subjects + Saved Stars) */}
+        <div className="flex gap-2 flex-wrap">
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedDeck("ALL_COMBINED");
+              setSelectedTopic("ALL");
+            }}
+            className={`px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
+              selectedDeck === "ALL_COMBINED"
+                ? "bg-violet-600 text-white shadow-md shadow-violet-600/20"
+                : "bg-white border border-slate-200 text-slate-700 hover:border-violet-300"
+            }`}
+          >
+            All {targetExam} Concepts ({allExamCards.length})
+          </button>
+
+          {visibleDecks.map((deck) => (
             <button
-              onClick={() => initDeck(selectedDeck)}
-              className="flex items-center gap-2 text-[12px] font-bold text-slate-400 hover:text-slate-600 transition-colors"
+              key={deck}
+              type="button"
+              onClick={() => {
+                setSelectedDeck(deck);
+                setSelectedTopic("ALL");
+              }}
+              className={`px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
+                selectedDeck === deck
+                  ? "bg-violet-600 text-white shadow-md shadow-violet-600/20"
+                  : "bg-white border border-slate-200 text-slate-700 hover:border-violet-300"
+              }`}
             >
-              <RotateCcw className="w-3.5 h-3.5" /> Restart Deck From Beginning
+              {deck} ({flashcardDecks[deck]?.length || 0})
             </button>
+          ))}
+
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedDeck("STARRED");
+              setSelectedTopic("ALL");
+            }}
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-bold transition-all ${
+              selectedDeck === "STARRED"
+                ? "bg-amber-500 text-white shadow-md shadow-amber-500/25"
+                : "bg-amber-50 border border-amber-200 text-amber-800 hover:bg-amber-100"
+            }`}
+          >
+            <Star className="w-3.5 h-3.5 fill-current" />
+            Saved ({starredIds.size})
+          </button>
+        </div>
+
+        {/* Search & Topic Filter */}
+        <div className="flex flex-col sm:flex-row gap-3">
+          <div className="relative flex-1">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search formula, law, constant, or topic (e.g. Bernoulli, Nernst, Bayes)..."
+              className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-white border border-slate-200 text-[13px] font-medium text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-violet-400 focus:ring-2 focus:ring-violet-100"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery("")}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
           </div>
+
+          <select
+            value={selectedTopic}
+            onChange={(e) => setSelectedTopic(e.target.value)}
+            className="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[13px] font-bold text-slate-700 focus:outline-none focus:border-violet-400 min-w-[190px]"
+          >
+            <option value="ALL">All Topics ({topics.length})</option>
+            {topics.map((t) => (
+              <option key={t} value={t}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        {viewMode === "DIRECTORY" ? (
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <p className="text-[13px] font-semibold text-slate-500">
+                Showing {filteredCards.length} formulas & rules
+              </p>
+              <button
+                type="button"
+                onClick={() => setHideAnswersInDirectory((v) => !v)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-700 hover:border-violet-300"
+              >
+                {hideAnswersInDirectory ? (
+                  <>
+                    <Eye className="w-3.5 h-3.5 text-violet-600" /> Reveal All Formulas
+                  </>
+                ) : (
+                  <>
+                    <EyeOff className="w-3.5 h-3.5 text-slate-500" /> Blur Formulas (Self-Test)
+                  </>
+                )}
+              </button>
+            </div>
+
+            {filteredCards.length === 0 ? (
+              <div className="bg-white rounded-[24px] border border-slate-200 p-10 text-center text-slate-500 text-[14px]">
+                No matching formulas found. Try clearing filters or starring cards first.
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {filteredCards.map((c) => {
+                  const isStar = starredIds.has(c.id);
+                  return (
+                    <div
+                      key={c.id}
+                      className="bg-white rounded-[20px] border border-slate-200 p-5 flex flex-col justify-between gap-3 hover:border-violet-300 transition-colors"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-violet-50 text-violet-700 border border-violet-200/70">
+                            {c.subject} • {c.topic}
+                          </span>
+                          <h3 className="text-[16px] font-bold text-slate-900 mt-2">
+                            {c.front}
+                          </h3>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => toggleStar(c.id)}
+                          aria-label="Toggle star"
+                          className={`p-1.5 rounded-lg transition-colors ${
+                            isStar
+                              ? "text-amber-500 bg-amber-50"
+                              : "text-slate-300 hover:text-amber-500"
+                          }`}
+                        >
+                          <Star className={`w-4 h-4 ${isStar ? "fill-current" : ""}`} />
+                        </button>
+                      </div>
+                      <pre
+                        className={`text-[14px] font-mono font-bold bg-slate-50 border border-slate-100 rounded-xl p-3 whitespace-pre-wrap text-slate-800 transition-all ${
+                          hideAnswersInDirectory ? "blur-sm hover:blur-none select-none cursor-pointer" : ""
+                        }`}
+                      >
+                        {c.back}
+                      </pre>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        ) : (
+          <>
+            {/* Progress Bar */}
+            {!isComplete && totalInitial > 0 && (
+              <div className="flex items-center gap-4">
+                <div className="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-gradient-to-r from-violet-500 to-indigo-500 rounded-full transition-all duration-500"
+                    style={{ width: `${progress}%` }}
+                  />
+                </div>
+                <span className="text-[13px] font-bold text-slate-500 shrink-0">
+                  {knownCount} / {totalInitial} Mastered
+                </span>
+              </div>
+            )}
+
+            {/* Stats Row */}
+            {!isComplete && totalInitial > 0 && (
+              <div className="grid grid-cols-3 gap-3">
+                <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-3 text-center">
+                  <div className="text-[20px] font-bold text-emerald-700">{knownCount}</div>
+                  <div className="text-[11px] font-bold text-emerald-500 uppercase tracking-wider">
+                    Mastered
+                  </div>
+                </div>
+                <div className="bg-amber-50 border border-amber-100 rounded-2xl p-3 text-center">
+                  <div className="text-[20px] font-bold text-amber-700">{reviewCount}</div>
+                  <div className="text-[11px] font-bold text-amber-500 uppercase tracking-wider">
+                    Mistakes
+                  </div>
+                </div>
+                <div className="bg-slate-50 border border-slate-100 rounded-2xl p-3 text-center">
+                  <div className="text-[20px] font-bold text-slate-700">{activeQueue.length}</div>
+                  <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                    In Queue
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* Flashcard Game Area */}
+            {filteredCards.length === 0 ? (
+              <div className="bg-white rounded-[24px] border border-slate-200 p-12 text-center">
+                <p className="text-[16px] font-bold text-slate-800 mb-1">
+                  {selectedDeck === "STARRED" ? "No starred formulas yet" : "No formulas match your filter"}
+                </p>
+                <p className="text-[13px] text-slate-500 mb-4">
+                  {selectedDeck === "STARRED"
+                    ? "Tap the ★ icon on any formula card to save tricky laws and exceptions here."
+                    : "Try clearing search or switching topics."}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedDeck("ALL_COMBINED");
+                    setSelectedTopic("ALL");
+                    setSearchQuery("");
+                  }}
+                  className="px-5 py-2.5 rounded-xl bg-violet-600 text-white text-[13px] font-bold hover:bg-violet-500"
+                >
+                  Browse All Formulas
+                </button>
+              </div>
+            ) : isComplete ? (
+              <div className="py-16 text-center animate-in fade-in zoom-in duration-500">
+                <div className="w-24 h-24 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-full mx-auto flex items-center justify-center shadow-2xl shadow-emerald-500/30 mb-8">
+                  <Trophy className="w-10 h-10 text-white" />
+                </div>
+                <h2 className="text-[32px] font-display font-bold text-slate-900 mb-2">
+                  Deck Mastered!
+                </h2>
+                <p className="text-slate-500 max-w-md mx-auto mb-8">
+                  Incredible work! You locked all {totalInitial} formulas into long-term memory. Ready to test your recall speed?
+                </p>
+                <div className="flex flex-wrap justify-center gap-4">
+                  <button
+                    type="button"
+                    onClick={initDeck}
+                    className="flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 text-slate-700 font-bold text-[14px] hover:bg-slate-200 transition-all"
+                  >
+                    <RotateCcw className="w-4 h-4" /> Replay Deck
+                  </button>
+                  <Link
+                    href="/dashboard/formula-blitz"
+                    className="flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 text-white font-bold text-[14px] hover:bg-indigo-500 shadow-lg shadow-indigo-500/20 transition-all"
+                  >
+                    <Gamepad2 className="w-4 h-4" /> Test Yourself in Formula Blitz
+                  </Link>
+                </div>
+              </div>
+            ) : card ? (
+              <div className="max-w-3xl mx-auto">
+                <div
+                  onClick={handleFlip}
+                  className="relative w-full min-h-[320px] cursor-pointer group"
+                >
+                  {/* Star button floating inside card */}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      toggleStar(card.id);
+                    }}
+                    aria-label="Bookmark formula"
+                    className={`absolute top-5 right-5 z-20 p-2 rounded-full border transition-all ${
+                      starredIds.has(card.id)
+                        ? "bg-amber-50 border-amber-200 text-amber-500"
+                        : "bg-white/80 border-slate-200 text-slate-400 hover:text-amber-500"
+                    }`}
+                  >
+                    <Star className={`w-4 h-4 ${starredIds.has(card.id) ? "fill-current" : ""}`} />
+                  </button>
+
+                  {/* Front */}
+                  <div
+                    className={`absolute inset-0 rounded-[28px] border-2 p-8 flex flex-col justify-center items-center text-center transition-all duration-300 ${
+                      isFlipped ? "opacity-0 scale-95 pointer-events-none" : "opacity-100 scale-100"
+                    } border-violet-200 bg-gradient-to-br from-violet-50 to-white hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/10`}
+                  >
+                    <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-600 mb-4 bg-violet-100 px-3 py-1 rounded-full">
+                      {card.subject} • {card.topic}
+                    </div>
+                    <div className="text-[22px] md:text-[30px] font-display font-bold text-slate-900 leading-tight mb-6">
+                      {card.front}
+                    </div>
+                    <div className="flex items-center gap-2 text-[12px] font-bold text-violet-400">
+                      <Sparkles className="w-3.5 h-3.5" /> Tap or press Space to reveal formula
+                    </div>
+                  </div>
+
+                  {/* Back */}
+                  <div
+                    className={`absolute inset-0 rounded-[28px] border-2 border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-violet-50 p-8 flex flex-col justify-center items-center text-center transition-all duration-300 shadow-xl shadow-indigo-500/10 ${
+                      isFlipped ? "opacity-100 scale-100" : "opacity-0 scale-95 pointer-events-none"
+                    }`}
+                  >
+                    <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-4">
+                      {card.topic} • Formula / Rule
+                    </div>
+                    <pre className="text-[18px] md:text-[22px] font-mono font-bold text-slate-800 leading-relaxed whitespace-pre-wrap max-w-lg">
+                      {card.back}
+                    </pre>
+                  </div>
+                </div>
+
+                {/* Action Buttons */}
+                <div
+                  className={`flex items-center justify-center gap-4 mt-8 transition-all duration-300 ${
+                    isFlipped ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
+                  }`}
+                >
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      markReview();
+                    }}
+                    className="flex items-center gap-2 px-8 py-4 rounded-2xl bg-amber-100 text-amber-800 font-bold text-[15px] hover:bg-amber-200 hover:-translate-y-0.5 transition-all"
+                  >
+                    <X className="w-5 h-5" /> Need Review (A)
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      markKnown();
+                    }}
+                    className="flex items-center gap-2 px-8 py-4 rounded-2xl bg-emerald-500 text-white font-bold text-[15px] hover:bg-emerald-600 hover:-translate-y-0.5 shadow-lg shadow-emerald-500/30 transition-all"
+                  >
+                    <Check className="w-5 h-5" /> Got It! (D)
+                  </button>
+                </div>
+
+                <div
+                  className={`text-center mt-6 text-[12px] font-semibold text-slate-400 transition-all ${
+                    isFlipped ? "opacity-0 pointer-events-none" : "opacity-100"
+                  }`}
+                >
+                  Shortcuts: <span className="font-mono">Space</span> flip •{" "}
+                  <span className="font-mono">S</span> star •{" "}
+                  <span className="font-mono">← / →</span> grade
+                </div>
+              </div>
+            ) : null}
+
+            {/* Global Reset */}
+            {!isComplete && filteredCards.length > 0 && (
+              <div className="flex justify-center pt-6 border-t border-slate-100">
+                <button
+                  type="button"
+                  onClick={initDeck}
+                  className="flex items-center gap-2 text-[12px] font-bold text-slate-400 hover:text-slate-600 transition-colors"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" /> Reshuffle Deck From Beginning
+                </button>
+              </div>
+            )}
+          </>
         )}
       </div>
     </DashboardShell>

@@ -70,10 +70,10 @@ function CustomExamConsoleInner() {
   const draftKey = pyqUniverseParamKey
     ? `pyq_universe_${pyqUniverseParamKey}_${examFilterKey}_${qLimitKey}`
     : pyqChapterParamKey
-    ? `pyq_ch_${pyqChapterParamKey}_${examFilterKey}_${qLimitKey}`
-    : cParamKey
-    ? `custom_${cParamKey}_${qLimitKey}`
-    : "";
+      ? `pyq_ch_${pyqChapterParamKey}_${examFilterKey}_${qLimitKey}`
+      : cParamKey
+        ? `custom_${cParamKey}_${qLimitKey}`
+        : "";
 
   useEffect(() => {
     if (authLoading) return; // Wait for Firebase Auth to initialize
@@ -113,8 +113,8 @@ function CustomExamConsoleInner() {
     const apiUrl = pyqUniverse
       ? `/api/exam/custom?pyqUniverse=${encodeURIComponent(pyqUniverse)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
       : pyqChapter
-      ? `/api/exam/custom?pyqChapter=${encodeURIComponent(pyqChapter)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
-      : `/api/exam/custom?c=${encodeURIComponent(c || "")}&q=${encodeURIComponent(q)}`;
+        ? `/api/exam/custom?pyqChapter=${encodeURIComponent(pyqChapter)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
+        : `/api/exam/custom?c=${encodeURIComponent(c || "")}&q=${encodeURIComponent(q)}`;
 
     authenticatedFetch(apiUrl)
       .then(res => res.json())
@@ -461,8 +461,8 @@ function CustomExamConsoleInner() {
                 type="button"
                 onClick={() => jumpToQuestion(sec.firstIndex)}
                 className={`px-3 py-1.5 rounded-lg text-[12px] font-bold transition-all flex items-center gap-2 shrink-0 ${isActive
-                    ? "bg-indigo-600 text-white shadow-sm"
-                    : "bg-slate-700/60 text-slate-200 hover:bg-slate-700"
+                  ? "bg-indigo-600 text-white shadow-sm"
+                  : "bg-slate-700/60 text-slate-200 hover:bg-slate-700"
                   }`}
               >
                 <span>{sec.name}</span>
