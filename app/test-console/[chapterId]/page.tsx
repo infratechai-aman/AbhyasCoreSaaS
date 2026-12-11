@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, PlayCircle, Loader2, Lock, Crown, ShieldAlert } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { authenticatedFetch } from "@/lib/api";
@@ -12,10 +12,18 @@ import { ExamInstructionsModal } from "@/components/exam/exam-instructions-modal
 import { formatStopwatch } from "@/lib/exam-draft";
 import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 
-export default function ExamConsole({ params }: { params: { chapterId: string } }) {
+function ExamConsoleInner({ chapterId }: { chapterId: string }) {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const { user, userData } = useAuth();
   const { canAttemptExam, canRepeatExam, remainingExamsToday, isPro } = usePremium();
+  const rawMode = (searchParams.get("mode") || "mixed").toLowerCase();
+  const modeParam = (["easy", "medium", "hard", "mixed"].includes(rawMode) ? rawMode : "mixed") as
+    | "easy"
+    | "medium"
+    | "hard"
+    | "mixed";
+  const repeatKey = modeParam === "mixed" ? chapterId : `${chapterId}_${modeParam}`;
   
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -34,7 +42,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
   // States: 'not_visited', 'not_answered', 'answered', 'marked'
   const [statuses, setStatuses] = useState<Record<string, string>>({});
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  const examDraftKey = `chapter_${params.chapterId}_${userData?.targetExam || "JEE"}`;
+  const examDraftKey = `chapter_${repeatKey}_${userData?.targetExam || "JEE"}`;
 
   useEffect(() => {
     // Check exam access before fetching
@@ -44,16 +52,16 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
       setLoading(false);
       return;
     }
-    if (!canRepeatExam(params.chapterId)) {
+    if (!canRepeatExam(repeatKey)) {
       setBlocked(true);
       setBlockReason("You have already attempted this exam. Free plan users cannot repeat exams. Upgrade to Pro for unlimited retakes.");
       setLoading(false);
       return;
     }
 
-    // Set dynamic timer based on exam
+    // Set dynamic timer based on exam & difficulty mode
     const examTarget = userData?.targetExam || "JEE";
-    const examTime = examTarget === "NEET" ? 2700 : 3600;
+    const examTime = examTarget === "NEET" ? (modeParam === "mixed" ? 2700 : 1800) : 3600;
     setInitialTime(examTime);
 
     const existingDraft = loadDraft();
@@ -73,11 +81,15 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
     setTimeLeft(examTime);
 
     // Fetch test data
-    authenticatedFetch(`/api/exam/${params.chapterId}?exam=${examTarget}`)
+    authenticatedFetch(`/api/exam/${chapterId}?exam=${examTarget}&mode=${modeParam}`)
       .then(res => res.json())
       .then(json => {
         if (json.questions) {
           setData({ ...json, examSessionId: json.examSessionId });
+          if (typeof json.recommendedDurationSeconds === "number" && json.recommendedDurationSeconds > 0) {
+            setInitialTime(json.recommendedDurationSeconds);
+            setTimeLeft(json.recommendedDurationSeconds);
+          }
           // Initialize statuses
           const initialStatuses: any = {};
           json.questions.forEach((q: any, i: number) => {
@@ -91,7 +103,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
         console.error(e);
         setLoading(false);
       });
-  }, [params.chapterId, canAttemptExam, userData?.targetExam]);
+  }, [chapterId, repeatKey, modeParam, canAttemptExam, userData?.targetExam]);
 
   // Timer logic
   useEffect(() => {
@@ -220,8 +232,8 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
       clearDraft();
 
       // Store server-graded results for the results page
-      localStorage.setItem(`test_results_${params.chapterId}`, JSON.stringify({
-        chapterId: params.chapterId,
+      localStorage.setItem(`test_results_${chapterId}`, JSON.stringify({
+        chapterId: repeatKey,
         chapterName: result.chapterName,
         subject: result.subject,
         questions: data.questions.map((q: any) => {
@@ -246,7 +258,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
         resultId: result.resultId,
       }));
 
-      router.push(`/test-results/${params.chapterId}`);
+      router.push(`/test-results/${chapterId}`);
     } catch (error: any) {
       console.error("Submission failed:", error);
       setSubmitError(error.message || "Failed to submit your test. Please check your connection.");
@@ -511,5 +523,21 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
       </div>
 
     </div>
+  );
+}
+
+export default function ExamConsole({ params }: { params: { chapterId: string } }) {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white">
+          <Loader2 className="w-12 h-12 text-indigo-500 animate-spin mb-4" />
+          <h2 className="font-display text-2xl font-bold tracking-widest">ABHYASCORE</h2>
+          <p className="text-slate-400 mt-2 tracking-widest text-sm uppercase">Loading Exam Console...</p>
+        </div>
+      }
+    >
+      <ExamConsoleInner chapterId={params.chapterId} />
+    </Suspense>
   );
 }

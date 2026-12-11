@@ -64,9 +64,12 @@ function CustomExamConsoleInner() {
 
   const cParamKey = searchParams.get("c") || "";
   const pyqChapterParamKey = searchParams.get("pyqChapter") || "";
+  const pyqUniverseParamKey = searchParams.get("pyqUniverse") || "";
   const examFilterKey = searchParams.get("exam") || "ALL";
   const qLimitKey = searchParams.get("q") || "30";
-  const draftKey = pyqChapterParamKey
+  const draftKey = pyqUniverseParamKey
+    ? `pyq_universe_${pyqUniverseParamKey}_${examFilterKey}_${qLimitKey}`
+    : pyqChapterParamKey
     ? `pyq_ch_${pyqChapterParamKey}_${examFilterKey}_${qLimitKey}`
     : cParamKey
     ? `custom_${cParamKey}_${qLimitKey}`
@@ -78,10 +81,11 @@ function CustomExamConsoleInner() {
 
     const c = searchParams.get("c");
     const pyqChapter = searchParams.get("pyqChapter");
+    const pyqUniverse = searchParams.get("pyqUniverse");
     const examFilter = searchParams.get("exam") || "ALL";
     const q = searchParams.get("q") || "30";
 
-    if (!c && !pyqChapter) {
+    if (!c && !pyqChapter && !pyqUniverse) {
       setLoading(false);
       return;
     }
@@ -106,7 +110,9 @@ function CustomExamConsoleInner() {
     const isJeePyq = Boolean(c?.startsWith("jee_"));
     setTimeLeft(isNeetPyq ? 200 * 60 : isJeePyq ? 180 * 60 : parseInt(q) * 120);
 
-    const apiUrl = pyqChapter
+    const apiUrl = pyqUniverse
+      ? `/api/exam/custom?pyqUniverse=${encodeURIComponent(pyqUniverse)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
+      : pyqChapter
       ? `/api/exam/custom?pyqChapter=${encodeURIComponent(pyqChapter)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
       : `/api/exam/custom?c=${encodeURIComponent(c || "")}&q=${encodeURIComponent(q)}`;
 

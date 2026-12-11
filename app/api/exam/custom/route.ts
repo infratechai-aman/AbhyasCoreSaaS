@@ -20,6 +20,7 @@ import {
   stripAnswersForClient,
   buildAnswerKey,
   hasQuestionContent,
+  distributeQuestionsBySubject,
 } from "@/lib/exam-utils";
 
 export const dynamic = 'force-dynamic';
@@ -34,6 +35,52 @@ function getPyqChapterIndex(): Record<string, Record<string, string[]>> | null {
   const parsed = JSON.parse(fs.readFileSync(indexPath, "utf-8"));
   cachedPyqIndex = parsed?.chapters || {};
   return cachedPyqIndex;
+}
+
+function readQuestionsFromXmlFile(
+  fileId: string,
+  parser: XMLParser,
+  baseDir: string,
+  opts?: {
+    wantedQids?: Set<string>;
+    fallbackSubject?: string;
+    paperTitle?: string;
+    onlyLevels?: ReadonlyArray<"easy" | "medium" | "hard">;
+  }
+): any[] {
+  const safeId = sanitizeChapterId(fileId);
+  if (!safeId) return [];
+  const xmlPath = path.join(baseDir, `${safeId}.xml`);
+  if (!fs.existsSync(xmlPath)) return [];
+
+  const xmlContent = fs.readFileSync(xmlPath, "utf-8");
+  const parsed = parser.parse(xmlContent);
+  const rootChapter = parsed?.chapter;
+  if (!rootChapter) return [];
+
+  const levels = opts?.onlyLevels || (["easy", "medium", "hard"] as const);
+  const out: any[] = [];
+  for (const level of levels) {
+    const node = rootChapter[level]?.question;
+    if (!node) continue;
+    const arr = Array.isArray(node) ? node : [node];
+    for (const rawQ of arr) {
+      const qid = String(rawQ?.["@_id"] || "");
+      if (opts?.wantedQids && (!qid || !opts.wantedQids.has(qid))) continue;
+      const processed = processQuestion(rawQ, out.length, level);
+      if (!processed) continue;
+      if (qid) processed.id = qid;
+      processed.chapterSource = fileId;
+      processed.inferredSubject =
+        processed.subject ||
+        opts?.fallbackSubject ||
+        rootChapter["@_subject"] ||
+        "Mixed";
+      if (opts?.paperTitle) processed.paperTitle = opts.paperTitle;
+      out.push(processed);
+    }
+  }
+  return out;
 }
 
 function loadPyqChapterQuestions(
@@ -96,32 +143,14 @@ function loadPyqChapterQuestions(
   const loadedQuestions: any[] = [];
 
   for (const [paperId, wantedQids] of Array.from(wantedByPaper.entries())) {
-    const safePaperId = sanitizeChapterId(paperId);
-    if (!safePaperId) continue;
-    const xmlPath = path.join(baseDir, `${safePaperId}.xml`);
-    if (!fs.existsSync(xmlPath)) continue;
-
-    const xmlContent = fs.readFileSync(xmlPath, "utf-8");
-    const parsed = parser.parse(xmlContent);
-    const rootChapter = parsed?.chapter;
-    if (!rootChapter) continue;
-
-    const levels = ["easy", "medium", "hard"] as const;
-    for (const level of levels) {
-      const node = rootChapter[level]?.question;
-      if (!node) continue;
-      const arr = Array.isArray(node) ? node : [node];
-      for (const rawQ of arr) {
-        const qid = String(rawQ?.["@_id"] || "");
-        if (!qid || !wantedQids.has(qid)) continue;
-        const processed = processQuestion(rawQ, loadedQuestions.length, level);
-        if (!processed) continue;
-        processed.id = qid;
-        processed.chapterSource = paperId;
-        processed.inferredSubject = meta.subject;
-        processed.paperTitle = pyqTitleMap.get(paperId) || paperId;
-        loadedQuestions.push(processed);
-      }
+    const items = readQuestionsFromXmlFile(paperId, parser, baseDir, {
+      wantedQids,
+      fallbackSubject: meta.subject,
+      paperTitle: pyqTitleMap.get(paperId) || paperId,
+    });
+    for (const item of items) {
+      item.inferredSubject = meta.subject;
+      loadedQuestions.push(item);
     }
   }
 
@@ -133,6 +162,100 @@ function loadPyqChapterQuestions(
     questions: shuffleArray(loadedQuestions).slice(0, limit),
     meta,
     totalAvailable: candidatePairs.length,
+  };
+}
+
+function loadPyqUniverseQuestions(
+  rawUniverseMode: string,
+  examFilter: string,
+  limit: number
+):
+  | { questions: any[]; totalAvailable: number; modeTitle: string }
+  | { error: string; status: number } {
+  const mode = (["all", "recent", "hybrid"].includes(rawUniverseMode.toLowerCase())
+    ? rawUniverseMode.toLowerCase()
+    : "all") as "all" | "recent" | "hybrid";
+  const targetExam = examFilter === "NEET" ? "NEET" : "JEE";
+
+  let matchingPapers = PYQ_CATALOG.filter((p) => p.exam === targetExam);
+  if (mode === "recent") {
+    const recentOnly = matchingPapers.filter((p) => p.year >= 2022);
+    if (recentOnly.length > 0) matchingPapers = recentOnly;
+  }
+
+  if (matchingPapers.length === 0) {
+    return { error: "No matching PYQ papers found for PYQs Universe", status: 404 };
+  }
+
+  const totalAvailable = matchingPapers.reduce((acc, p) => acc + p.count, 0);
+  const pickedPapers = shuffleArray(matchingPapers).slice(0, 12);
+  const parser = new XMLParser({
+    ignoreAttributes: false,
+    attributeNamePrefix: "@_",
+  });
+  const baseDir = path.join(process.cwd(), "raw_questions");
+
+  const pyqPool: any[] = [];
+  for (const paper of pickedPapers) {
+    const items = readQuestionsFromXmlFile(paper.id, parser, baseDir, {
+      paperTitle: paper.title,
+    });
+    pyqPool.push(...items);
+  }
+
+  let combinedPool = pyqPool;
+  if (mode === "hybrid") {
+    // Blend high-difficulty chapter mock questions alongside real PYQs
+    const allowedSubjects =
+      targetExam === "NEET"
+        ? new Set(["Physics", "Chemistry", "Biology"])
+        : new Set(["Physics", "Chemistry", "Mathematics"]);
+    const candidateChapters = shuffleArray(
+      PYQ_CHAPTER_CATALOG.filter((c) => allowedSubjects.has(c.subject))
+    ).slice(0, 9);
+    const mockPool: any[] = [];
+    for (const ch of candidateChapters) {
+      mockPool.push(
+        ...readQuestionsFromXmlFile(ch.fileId, parser, baseDir, {
+          fallbackSubject: ch.subject,
+          paperTitle: `${ch.name} Mock Bank`,
+          onlyLevels: ["medium", "hard"],
+        })
+      );
+    }
+    const halfPyq = Math.ceil(limit * 0.65);
+    const halfMock = Math.max(0, limit - halfPyq);
+    const pickedPyq = distributeQuestionsBySubject(pyqPool, halfPyq, targetExam);
+    const pickedMock = distributeQuestionsBySubject(mockPool, halfMock, targetExam);
+    combinedPool = [...pickedPyq, ...pickedMock];
+  } else {
+    combinedPool = distributeQuestionsBySubject(pyqPool, limit, targetExam);
+  }
+
+  if (combinedPool.length === 0) {
+    return { error: "Failed to build PYQs Universe test", status: 500 };
+  }
+
+  const deduped: any[] = [];
+  const seenIds = new Set<string>();
+  for (let i = 0; i < combinedPool.length; i++) {
+    const q = combinedPool[i];
+    const uid = q.id && !seenIds.has(q.id) ? q.id : `pyqu_${i + 1}`;
+    seenIds.add(uid);
+    deduped.push({ ...q, id: uid });
+  }
+
+  const modeTitle =
+    mode === "recent"
+      ? `PYQs Universe • ${targetExam} Recent Surge (2022–2025)`
+      : mode === "hybrid"
+      ? `PYQs Universe • ${targetExam} PYQ × Mock Fusion`
+      : `PYQs Universe • ${targetExam} ${deduped.length}-PYQ Mega Marathon`;
+
+  return {
+    questions: deduped.slice(0, limit),
+    totalAvailable,
+    modeTitle,
   };
 }
 
@@ -211,10 +334,11 @@ export async function GET(request: Request) {
         const { searchParams } = new URL(request.url);
         const chaptersParam = searchParams.get('c');
         const pyqChapterParam = searchParams.get('pyqChapter');
+        const pyqUniverseParam = searchParams.get('pyqUniverse');
         const examFilterParam = (searchParams.get('exam') || 'ALL').toUpperCase();
         const countParam = searchParams.get('q') || '30';
         
-        if (!chaptersParam && !pyqChapterParam) {
+        if (!chaptersParam && !pyqChapterParam && !pyqUniverseParam) {
             return NextResponse.json({ error: "No chapters provided" }, { status: 400 });
         }
 
@@ -234,6 +358,25 @@ export async function GET(request: Request) {
         // Pro users: enforce daily custom exam limit
         if (subInfo.isPro && subInfo.usage.customExamsCreatedToday >= subInfo.limits.customExamsPerDay) {
           return NextResponse.json({ error: 'Daily custom exam limit reached.' , limitReached: true }, { status: 403 });
+        }
+
+        if (pyqUniverseParam) {
+          const uniResult = loadPyqUniverseQuestions(pyqUniverseParam, examFilterParam, limit);
+          if ("error" in uniResult) {
+            return NextResponse.json({ error: uniResult.error }, { status: uniResult.status });
+          }
+          const targetExam = examFilterParam === "NEET" ? "NEET" : "JEE";
+          return finalizeCustomExamSession({
+            userId: authResult.uid,
+            finalQuestionsArray: uniResult.questions,
+            resolvedChapterId: `pyq_universe_${pyqUniverseParam.toLowerCase()}_${targetExam.toLowerCase()}`,
+            resolvedChapterName: uniResult.modeTitle,
+            resolvedSubject: targetExam === "NEET" ? "NEET (UG) Official PYQs" : "JEE Main / AIEEE Official PYQs",
+            isPyqPaper: true,
+            recommendedDurationSeconds:
+              targetExam === "NEET" ? uniResult.questions.length * 60 : 180 * 60,
+            totalAvailable: uniResult.totalAvailable,
+          });
         }
 
         if (pyqChapterParam) {

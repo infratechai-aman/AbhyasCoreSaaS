@@ -1,21 +1,24 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import { useAuth } from "@/lib/auth-context";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { Card } from "@/components/ui/card";
 import { History, Calendar, Play, Layers, Search, CheckCircle2, X, ArrowLeft, ChevronRight, BookOpen } from "lucide-react";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { PYQ_CATALOG } from "@/lib/pyq-catalog";
 import { PYQ_CHAPTER_CATALOG } from "@/lib/pyq-chapter-catalog";
 
-export default function PyqArchivePage() {
+function PyqArchiveInner() {
   const { userData } = useAuth();
   const router = useRouter();
+  const searchParams = useSearchParams();
 
   const defaultExam: "JEE" | "NEET" = userData?.targetExam === "NEET" ? "NEET" : "JEE";
+  const initialMode: "PAPERS" | "CHAPTERS" =
+    searchParams.get("mode")?.toLowerCase() === "chapters" ? "CHAPTERS" : "PAPERS";
   const [selectedExam, setSelectedExam] = useState<"JEE" | "NEET">(defaultExam);
-  const [archiveMode, setArchiveMode] = useState<"PAPERS" | "CHAPTERS">("PAPERS");
+  const [archiveMode, setArchiveMode] = useState<"PAPERS" | "CHAPTERS">(initialMode);
   const [selectedSubject, setSelectedSubject] = useState<"Physics" | "Chemistry" | "Mathematics" | "Biology">("Physics");
   const [selectedClass, setSelectedClass] = useState<"ALL" | "Class11" | "Class12">("ALL");
   const [selectedYear, setSelectedYear] = useState<number | null>(null);
@@ -645,5 +648,19 @@ export default function PyqArchivePage() {
         )}
       </div>
     </DashboardShell>
+  );
+}
+
+export default function PyqArchivePage() {
+  return (
+    <Suspense
+      fallback={
+        <DashboardShell>
+          <div className="p-8 text-slate-500 text-sm">Loading PYQ Archive...</div>
+        </DashboardShell>
+      }
+    >
+      <PyqArchiveInner />
+    </Suspense>
   );
 }

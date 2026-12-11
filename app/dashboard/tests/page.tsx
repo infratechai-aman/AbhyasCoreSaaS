@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
-import { Target, Clock, Trophy, ChevronRight, LayoutGrid, Rocket, Bookmark, Shield, Flame, Lock, X, CheckCircle, AlertTriangle } from "lucide-react";
+import { Target, Clock, Trophy, ChevronRight, LayoutGrid, Rocket, Bookmark, Shield, Flame, Lock, X, CheckCircle, AlertTriangle, Sparkles, History, BookOpen } from "lucide-react";
 import { Syllabus, SubjectSyllabus } from "@/lib/syllabus";
 import { useAuth } from "@/lib/auth-context";
 
@@ -13,6 +13,7 @@ export default function TestsPage() {
   const { userData } = useAuth();
   const [activeClass, setActiveClass] = useState<keyof typeof Syllabus>("Class11");
   const [activeSubject, setActiveSubject] = useState<keyof SubjectSyllabus>("Physics");
+  const [showUniverseModal, setShowUniverseModal] = useState(false);
 
   const [toast, setToast] = useState<{ message: string; type: "success" | "error" } | null>(null);
 
@@ -26,7 +27,11 @@ export default function TestsPage() {
   const targetExam = userData?.targetExam || "JEE";
   const totalMaxTierPassed = userData?.maxTierPassed || 0;
   
-  const handleTieredMock = (level: number) => {
+  const handleTieredMock = (level: number, isUniverse?: boolean) => {
+    if (isUniverse) {
+      setShowUniverseModal(true);
+      return;
+    }
     if (level > totalMaxTierPassed + 1) return;
     router.push(`/test-console/tiered?tier=${level}&exam=${targetExam}`);
   };
@@ -158,33 +163,35 @@ export default function TestsPage() {
                         { level: 8, name: "Elite Mock VIII",      difficulty: "Advanced", desc: "Paragraph-based and matching questions modeled after the hardest national patterns.", glow: "bg-violet-500", badge: "text-violet-700 bg-violet-100" },
                         { level: 9, name: "Apex Simulation IX",   difficulty: "Extreme",  desc: "Top 1% difficulty. Designed to simulate the hardest possible exam paper.", glow: "bg-rose-500", badge: "text-rose-700 bg-rose-100" },
                         { level: 10, name: "Apex Simulation X",   difficulty: "Extreme",  desc: "The ultimate stress test. If you conquer this, you conquer the exam.", glow: "bg-rose-500", badge: "text-rose-700 bg-rose-100" },
+                        { level: 11, name: "PYQs Universe",       difficulty: "100+ PYQs • Multi-Mode", desc: "Unlimited 100+ PYQ marathons, Mock × PYQ fusion & all-shift archives (2010–2025).", glow: "bg-amber-500", badge: "text-amber-800 bg-amber-100", isUniverse: true },
                       ].map((mock) => {
-                        const isLocked = mock.level > totalMaxTierPassed + 1;
+                        const isUniverse = Boolean((mock as any).isUniverse);
+                        const isLocked = !isUniverse && mock.level > totalMaxTierPassed + 1;
                         return (
-                        <div key={mock.level} onClick={() => handleTieredMock(mock.level)} className={`relative bg-white border border-slate-200 text-slate-800 rounded-[20px] p-5 overflow-hidden group w-[300px] shrink-0 flex flex-col h-[200px] ${isLocked ? 'cursor-not-allowed opacity-75' : 'cursor-pointer shadow-sm hover:border-indigo-400 hover:shadow-lg transition-all'}`}>
-                          <div className={`absolute -right-10 -top-10 w-24 h-24 ${mock.glow} rounded-full blur-[40px] opacity-10 group-hover:opacity-20 transition-all pointer-events-none`} />
+                        <div key={mock.level} onClick={() => handleTieredMock(mock.level, isUniverse)} className={`relative rounded-[20px] p-5 overflow-hidden group w-[300px] shrink-0 flex flex-col h-[200px] ${isUniverse ? 'bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-500/40 text-white cursor-pointer shadow-lg hover:border-amber-400 hover:shadow-xl transition-all' : `bg-white border border-slate-200 text-slate-800 ${isLocked ? 'cursor-not-allowed opacity-75' : 'cursor-pointer shadow-sm hover:border-indigo-400 hover:shadow-lg transition-all'}`}`}>
+                          <div className={`absolute -right-10 -top-10 w-24 h-24 ${mock.glow} rounded-full blur-[40px] ${isUniverse ? 'opacity-25 group-hover:opacity-40' : 'opacity-10 group-hover:opacity-20'} transition-all pointer-events-none`} />
                           
                           <div className="flex justify-between items-start mb-3 relative z-10">
-                             <div className={`px-2.5 py-1 rounded-md text-[10px] font-bold tracking-wider uppercase border border-white/50 ${mock.badge}`}>
+                             <div className={`px-2.5 py-1 rounded-md text-[10px] font-bold tracking-wider uppercase border ${isUniverse ? 'border-amber-400/30 bg-amber-500/20 text-amber-300' : `border-white/50 ${mock.badge}`}`}>
                                {mock.difficulty}
                              </div>
-                             <div className={`bg-slate-50 border border-slate-100 w-7 h-7 rounded-md flex items-center justify-center text-[12px] font-bold text-slate-400 ${!isLocked ? 'group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-colors' : ''}`}>
+                             <div className={`w-7 h-7 rounded-md flex items-center justify-center text-[12px] font-bold ${isUniverse ? 'bg-white/10 border border-white/20 text-amber-300' : `bg-slate-50 border border-slate-100 text-slate-400 ${!isLocked ? 'group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-colors' : ''}`}`}>
                                 {isLocked ? <Lock className="w-3.5 h-3.5" /> : `#${mock.level}`}
                              </div>
                           </div>
                           
                           <div className="relative z-10 flex-1 flex flex-col">
-                             <h4 className="text-[16px] font-bold mb-1.5 text-slate-900 leading-tight">{mock.name}</h4>
-                             <p className="text-[11px] text-slate-500 leading-relaxed mb-auto line-clamp-2">
+                             <h4 className={`text-[16px] font-bold mb-1.5 leading-tight ${isUniverse ? 'text-white' : 'text-slate-900'}`}>{mock.name}</h4>
+                             <p className={`text-[11px] leading-relaxed mb-auto line-clamp-2 ${isUniverse ? 'text-slate-300' : 'text-slate-500'}`}>
                                {mock.desc}
                              </p>
                              
-                             <div className="flex items-center justify-between border-t border-slate-100 pt-3 mt-4">
-                                <div className="flex items-center gap-3 text-[10px] font-bold text-slate-400">
-                                   <span className="flex items-center gap-1"><Clock className="w-3 h-3 text-slate-400" /> 180M</span>
-                                   <span className="flex items-center gap-1"><Target className="w-3 h-3 text-slate-400" /> {targetExam === "NEET" ? "720" : "300"}</span>
+                             <div className={`flex items-center justify-between border-t pt-3 mt-4 ${isUniverse ? 'border-white/10' : 'border-slate-100'}`}>
+                                <div className={`flex items-center gap-3 text-[10px] font-bold ${isUniverse ? 'text-indigo-200' : 'text-slate-400'}`}>
+                                   <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {isUniverse ? '100+ Qs' : '180M'}</span>
+                                   <span className="flex items-center gap-1"><Target className="w-3 h-3" /> {isUniverse ? '3 Modes' : (targetExam === "NEET" ? "720" : "300")}</span>
                                 </div>
-                                <button className={`flex items-center justify-center w-6 h-6 rounded-full transition-all shadow-sm ${isLocked ? 'bg-slate-100 text-slate-400' : 'bg-slate-50 text-slate-400 group-hover:bg-indigo-600 group-hover:text-white'}`}>
+                                <button className={`flex items-center justify-center w-6 h-6 rounded-full transition-all shadow-sm ${isUniverse ? 'bg-amber-400 text-slate-950 group-hover:scale-110' : isLocked ? 'bg-slate-100 text-slate-400' : 'bg-slate-50 text-slate-400 group-hover:bg-indigo-600 group-hover:text-white'}`}>
                                   <ChevronRight className="w-3 h-3" />
                                 </button>
                              </div>
@@ -230,9 +237,17 @@ export default function TestsPage() {
         {/* Micro Chapter Tests Section */}
         <div>
            <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
-              <h3 className="font-display text-[20px] font-bold text-slate-900 mb-2 md:mb-0 flex items-center gap-2">
-                 <Bookmark className="w-5 h-5 text-indigo-600" /> Chapter-wise Mocks
-              </h3>
+              <div>
+                <h3 className="font-display text-[20px] font-bold text-slate-900 mb-1 flex flex-wrap items-center gap-2">
+                   <Bookmark className="w-5 h-5 text-indigo-600" /> Chapter-wise Mocks
+                   <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70 uppercase tracking-wider">
+                     Easy · Medium · Hard · Mixed
+                   </span>
+                </h3>
+                <p className="text-[12px] text-slate-500">
+                  16,222 topic questions across 125 chapters — launch balanced Mixed mocks or target pure Easy, Medium, or Hard difficulty drills.
+                </p>
+              </div>
               
               {/* Class Toggle */}
               <div className="overflow-x-auto -mx-1 px-1 scrollbar-hide">
@@ -291,11 +306,13 @@ export default function TestsPage() {
                const displayMarks = targetExam === "JEE" ? "100" : "180";
                const maxQ = targetExam === "JEE" ? "25" : "45";
                const timeMins = targetExam === "JEE" ? "60" : "45";
+               const modeQ = targetExam === "JEE" ? "25" : "30";
+               const slug = chapter.file?.replace(".xml", "") || "";
 
                return (
                  <div 
                    key={chapter.name} 
-                   className={`bg-white rounded-[20px] p-6 text-left transition-all relative overflow-hidden group flex flex-col min-h-[220px] ${
+                   className={`bg-white rounded-[20px] p-6 text-left transition-all relative overflow-hidden group flex flex-col min-h-[245px] ${
                      isAvailable 
                        ? 'border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:border-indigo-300 hover:shadow-xl hover:shadow-indigo-500/10 hover:-translate-y-1' 
                        : 'border border-slate-100 bg-slate-50/50 opacity-70'
@@ -309,6 +326,11 @@ export default function TestsPage() {
                       <div className="text-[10px] font-bold uppercase tracking-[0.15em] text-slate-400">
                         Ch {chapter.chapterNumber}
                       </div>
+                      {isAvailable && (
+                        <div className="text-[10px] font-semibold text-slate-400">
+                          {modeQ} Qs/mode
+                        </div>
+                      )}
                     </div>
                     
                     <h3 className={`text-[15px] font-bold leading-snug mb-2 ${isAvailable ? 'text-slate-900' : 'text-slate-500'}`}>
@@ -316,14 +338,34 @@ export default function TestsPage() {
                     </h3>
                     
                     {isAvailable ? (
-                      <div className="mt-auto">
-                        <div className="flex justify-between items-center mb-4 text-[11px] font-medium text-slate-500">
-                           <span className="flex items-center gap-1"><LayoutGrid className="w-3.5 h-3.5" /> {maxQ} Qs</span>
+                      <div className="mt-auto space-y-2.5">
+                        <div className="flex justify-between items-center text-[11px] font-medium text-slate-500">
+                           <span className="flex items-center gap-1"><LayoutGrid className="w-3.5 h-3.5" /> {maxQ} Qs Mixed</span>
                            <span className="flex items-center gap-1"><Target className="w-3.5 h-3.5" /> {displayMarks}</span>
                         </div>
-                        <Link href={`/test-console/${chapter.file?.replace(".xml", "")}`} className="block w-full">
+                        <div className="grid grid-cols-3 gap-1.5">
+                          <Link
+                            href={`/test-console/${slug}?mode=easy`}
+                            className="text-center py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white text-[11px] font-bold border border-emerald-200/70 transition-colors"
+                          >
+                            Easy
+                          </Link>
+                          <Link
+                            href={`/test-console/${slug}?mode=medium`}
+                            className="text-center py-1.5 rounded-lg bg-sky-50 hover:bg-sky-600 text-sky-700 hover:text-white text-[11px] font-bold border border-sky-200/70 transition-colors"
+                          >
+                            Medium
+                          </Link>
+                          <Link
+                            href={`/test-console/${slug}?mode=hard`}
+                            className="text-center py-1.5 rounded-lg bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white text-[11px] font-bold border border-rose-200/70 transition-colors"
+                          >
+                            Hard
+                          </Link>
+                        </div>
+                        <Link href={`/test-console/${slug}?mode=mixed`} className="block w-full">
                           <button className="flex items-center justify-between w-full py-2.5 px-4 bg-indigo-50/50 text-indigo-700 group-hover:bg-indigo-600 group-hover:text-white transition-colors font-bold text-[12px] rounded-xl cursor-pointer">
-                             <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" /> Start {timeMins}m Mock</span>
+                             <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" /> Mixed ({timeMins}m)</span>
                              <ChevronRight className="w-4 h-4" />
                           </button>
                         </Link>
@@ -342,6 +384,106 @@ export default function TestsPage() {
         </div>
         
       </div>
+      {showUniverseModal && (
+        <div
+          className="fixed inset-0 z-[150] bg-slate-950/65 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setShowUniverseModal(false)}
+        >
+          <div
+            className="bg-white rounded-[28px] max-w-2xl w-full p-6 md:p-8 shadow-2xl border border-slate-200 space-y-5"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-bold uppercase tracking-wider mb-2">
+                  <Sparkles className="w-3.5 h-3.5" /> Tier #11 • PYQs Universe
+                </div>
+                <h3 className="text-[22px] font-display font-bold text-slate-900">
+                  Choose Your PYQs Universe Mode ({targetExam})
+                </h3>
+                <p className="text-[13px] text-slate-500 mt-1">
+                  Attempt 100+ authentic {targetExam} PYQs blended with mock bank drills, or jump into full shifts and chapter-wise PYQ archives.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowUniverseModal(false)}
+                className="p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3">
+              <button
+                type="button"
+                onClick={() => router.push(`/test-console/custom?pyqUniverse=all&exam=${targetExam}&q=100`)}
+                className="text-left p-4 rounded-2xl border border-indigo-200 bg-indigo-50/50 hover:bg-indigo-50 hover:border-indigo-400 transition-all flex items-center justify-between gap-4 group"
+              >
+                <div>
+                  <div className="text-[11px] font-bold text-indigo-700 uppercase tracking-wider mb-0.5">
+                    Mode 1 • 100 Real PYQs (2010–2025)
+                  </div>
+                  <div className="text-[15px] font-bold text-slate-900">100-PYQ Mega Marathon</div>
+                  <div className="text-[12px] text-slate-500">
+                    Full subject-balanced 100-question marathon drawn randomly across all official {targetExam} papers.
+                  </div>
+                </div>
+                <ChevronRight className="w-5 h-5 text-indigo-600 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => router.push(`/test-console/custom?pyqUniverse=hybrid&exam=${targetExam}&q=120`)}
+                className="text-left p-4 rounded-2xl border border-amber-200 bg-amber-50/50 hover:bg-amber-50 hover:border-amber-400 transition-all flex items-center justify-between gap-4 group"
+              >
+                <div>
+                  <div className="text-[11px] font-bold text-amber-800 uppercase tracking-wider mb-0.5">
+                    Mode 2 • 120 Qs (PYQs + Mock Bank Fusion)
+                  </div>
+                  <div className="text-[15px] font-bold text-slate-900">120-Question PYQ × Mock Fusion</div>
+                  <div className="text-[12px] text-slate-500">
+                    Combines high-yield official PYQs with medium & hard chapter mock questions in one marathon.
+                  </div>
+                </div>
+                <ChevronRight className="w-5 h-5 text-amber-700 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => router.push(`/test-console/custom?pyqUniverse=recent&exam=${targetExam}&q=100`)}
+                className="text-left p-4 rounded-2xl border border-emerald-200 bg-emerald-50/40 hover:bg-emerald-50 hover:border-emerald-400 transition-all flex items-center justify-between gap-4 group"
+              >
+                <div>
+                  <div className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider mb-0.5">
+                    Mode 3 • 100 Qs (Latest NTA Shifts 2022–2025)
+                  </div>
+                  <div className="text-[15px] font-bold text-slate-900">Recent Years NTA Shift Surge</div>
+                  <div className="text-[12px] text-slate-500">
+                    Focus purely on latest 2022–2025 exam trends, diagrams, and numericals.
+                  </div>
+                </div>
+                <ChevronRight className="w-5 h-5 text-emerald-600 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+              </button>
+            </div>
+
+            <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[12px]">
+              <Link
+                href="/dashboard/pyq-archive"
+                className="inline-flex items-center gap-1.5 font-bold text-slate-600 hover:text-indigo-600"
+              >
+                <History className="w-3.5 h-3.5" /> Browse All 187 Shift Papers
+              </Link>
+              <Link
+                href="/dashboard/pyq-archive?mode=chapters"
+                className="inline-flex items-center gap-1.5 font-bold text-indigo-600 hover:text-indigo-500"
+              >
+                <BookOpen className="w-3.5 h-3.5" /> Open Chapter-Wise PYQs (125 Chapters)
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
       {toast && (
         <div className={`fixed z-[200] flex items-center gap-3 rounded-2xl shadow-2xl border backdrop-blur-xl max-w-md
           bottom-20 left-4 right-4 px-4 py-3

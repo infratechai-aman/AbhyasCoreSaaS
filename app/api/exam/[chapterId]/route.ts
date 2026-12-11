@@ -72,28 +72,74 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
 
     const { searchParams } = new URL(req.url);
     const examParam = searchParams.get("exam")?.toUpperCase() || "JEE";
+    const rawMode = (searchParams.get("mode") || "mixed").toLowerCase();
+    const difficultyMode = (["easy", "medium", "hard", "mixed"].includes(rawMode)
+      ? rawMode
+      : "mixed") as "easy" | "medium" | "hard" | "mixed";
 
-    const easy = result.chapter.easy?.question || [];
-    const medium = result.chapter.medium?.question || [];
-    const hard = result.chapter.hard?.question || [];
+    const toArr = (v: any) => (Array.isArray(v) ? v : v ? [v] : []);
+    const easy = toArr(result.chapter.easy?.question);
+    const medium = toArr(result.chapter.medium?.question);
+    const hard = toArr(result.chapter.hard?.question);
 
-    let countEasy = 10, countMed = 10, countHard = 10;
-    if (examParam === "NEET") {
-      countEasy = 15; countMed = 15; countHard = 15;
-    } else if (examParam === "JEE") {
-      countEasy = 8; countMed = 8; countHard = 9;
+    let drillQuestions: any[] = [];
+    if (difficultyMode === "mixed") {
+      let countEasy = 10, countMed = 10, countHard = 10;
+      if (examParam === "NEET") {
+        countEasy = 15; countMed = 15; countHard = 15;
+      } else if (examParam === "JEE") {
+        countEasy = 8; countMed = 8; countHard = 9;
+      }
+
+      const sampledEasy = sampleQuestions(easy, countEasy).map(q => ({ ...q, difficulty: 'easy' }));
+      const sampledMedium = sampleQuestions(medium, countMed).map(q => ({ ...q, difficulty: 'medium' }));
+      const sampledHard = sampleQuestions(hard, countHard).map(q => ({ ...q, difficulty: 'hard' }));
+      drillQuestions = [...sampledEasy, ...sampledMedium, ...sampledHard];
+    } else {
+      const targetCount = examParam === "NEET" ? 30 : 25;
+      const pools: Record<"easy" | "medium" | "hard", any[]> = { easy, medium, hard };
+      const primary = sampleQuestions(pools[difficultyMode], targetCount).map((q) => ({
+        ...q,
+        difficulty: difficultyMode,
+      }));
+      drillQuestions = [...primary];
+
+      // Top up cleanly if a specific difficulty bucket has slightly fewer than targetCount (e.g. 29 hard vs 30)
+      if (drillQuestions.length < targetCount) {
+        const fallbackOrder: Array<"easy" | "medium" | "hard"> =
+          difficultyMode === "hard"
+            ? ["medium", "easy"]
+            : difficultyMode === "easy"
+            ? ["medium", "hard"]
+            : ["hard", "easy"];
+        for (const fb of fallbackOrder) {
+          if (drillQuestions.length >= targetCount) break;
+          const needed = targetCount - drillQuestions.length;
+          const extra = sampleQuestions(pools[fb], needed).map((q) => ({
+            ...q,
+            difficulty: fb,
+          }));
+          drillQuestions.push(...extra);
+        }
+      }
     }
 
-    const sampledEasy = sampleQuestions(easy, countEasy).map(q => ({ ...q, difficulty: 'easy' }));
-    const sampledMedium = sampleQuestions(medium, countMed).map(q => ({ ...q, difficulty: 'medium' }));
-    const sampledHard = sampleQuestions(hard, countHard).map(q => ({ ...q, difficulty: 'hard' }));
-
-    let drillQuestions = [...sampledEasy, ...sampledMedium, ...sampledHard];
-    
     // Process questions and format options cleanly
     drillQuestions = drillQuestions
       .map((q: any, i: number) => processQuestion(q, i, q.difficulty))
       .filter(Boolean);
+
+    const modeSuffix =
+      difficultyMode === "mixed"
+        ? ""
+        : ` • ${difficultyMode[0].toUpperCase()}${difficultyMode.slice(1)} Mode`;
+    const resolvedChapterName = `${result.chapter["@_name"] || "Practice Drill"}${modeSuffix}`;
+    const resolvedSessionChapterId =
+      difficultyMode === "mixed" ? chapterId : `${chapterId}_${difficultyMode}`;
+    const recommendedDurationSeconds =
+      examParam === "NEET"
+        ? (difficultyMode === "mixed" ? 45 : 30) * 60
+        : 60 * 60;
 
     // ── SECURITY: Store answer key server-side, send only questions to client ──
     const { adminDb } = await import("@/lib/firebase-admin");
@@ -106,8 +152,8 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
     if (adminDb) {
       await adminDb.collection("exam_sessions").doc(examSessionId).set({
         userId: authResult.uid,
-        chapterId,
-        chapterName: result.chapter["@_name"] || "Practice Drill",
+        chapterId: resolvedSessionChapterId,
+        chapterName: resolvedChapterName,
         subject: result.chapter["@_subject"] || "Unknown",
         answerKey,
         questionCount: drillQuestions.length,
@@ -121,8 +167,10 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
 
     return NextResponse.json({
       examSessionId,
-      chapterName: result.chapter["@_name"] || "Practice Drill",
+      chapterName: resolvedChapterName,
       subject: result.chapter["@_subject"] || "Unknown",
+      difficultyMode,
+      recommendedDurationSeconds,
       questions: clientQuestions
     });
 
