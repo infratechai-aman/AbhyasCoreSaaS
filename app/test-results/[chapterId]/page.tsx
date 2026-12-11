@@ -370,7 +370,7 @@ export default function TestResultsPage() {
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-r from-indigo-50 to-purple-50 p-3 px-6 flex items-center gap-3 border-t border-indigo-100/50">
               <Trophy className="w-5 h-5 text-indigo-500" />
               <p className="text-[13px] font-medium text-indigo-900">
-                <strong>Keep it up!</strong> You're on the right track. Consistency is the key to success.
+                <strong>Keep it up!</strong> You&apos;re on the right track. Consistency is the key to success.
               </p>
             </div>
           </div>

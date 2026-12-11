@@ -47,7 +47,7 @@ export default function RefundAndCancellationPage() {
           </p>
 
           <h2 className="flex items-center gap-2 text-2xl font-bold text-slate-900 mb-4 border-b border-slate-100 pb-4">
-             <ShieldCheck className="w-6 h-6 text-indigo-500" /> 2. Strict Digital "No-Refund" Policy
+             <ShieldCheck className="w-6 h-6 text-indigo-500" /> 2. Strict Digital &quot;No-Refund&quot; Policy
           </h2>
           <p>
             Due to the architecture described above, <strong>all purchases made for Monthly Pro or Yearly Pro plans are absolutely final and non-refundable</strong> once a payment has successfully cleared and the premium features have unlocked on your dashboard.
@@ -62,7 +62,7 @@ export default function RefundAndCancellationPage() {
              <History className="w-6 h-6 text-indigo-500" /> 3. Exceptions & Accidental Charges
           </h2>
           <p className="mb-8">
-             We acknowledge that billing anomalies may rarely occur. The sole exceptions to our "No-Refund" policy exist if:
+             We acknowledge that billing anomalies may rarely occur. The sole exceptions to our &quot;No-Refund&quot; policy exist if:
              <br/><br/>
              1. <strong>Double Deductions:</strong> If our payment gateway (Razorpay) erroneously deducts the identical subscription volume twice for the exact same billing cycle due to a network glitch. In such cases, the replica charge will be credited back.<br/>
              2. <strong>Immediate Rectification:</strong> If you accidentally purchase a Yearly plan instead of Monthly, you must reach out to our billing support precisely within <strong>12 hours</strong> of the transaction and zero premium mock examinations must have been started. We may, at our discretion, downgrade your tier and refund the proportional difference.
@@ -77,9 +77,9 @@ export default function RefundAndCancellationPage() {
              <strong>Steps to cancel:</strong><br/>
              1. Log into your active AbhyasCore account.<br/>
              2. Navigate to the <strong>Settings & Billing</strong> panel.<br/>
-             3. Click <strong>"Manage Subscription"</strong>.<br/>
-             4. Select <strong>"Cancel Auto-Renewal"</strong>.<br/><br/>
-             Once successfully halted, your account will retain its "Pro" status until the exact end moment of your previously paid billing cycle. Beyond that point, you will gracefully revert to our "Free Base Tier."
+             3. Click <strong>&quot;Manage Subscription&quot;</strong>.<br/>
+             4. Select <strong>&quot;Cancel Auto-Renewal&quot;</strong>.<br/><br/>
+             Once successfully halted, your account will retain its &quot;Pro&quot; status until the exact end moment of your previously paid billing cycle. Beyond that point, you will gracefully revert to our &quot;Free Base Tier.&quot;
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4 border-b border-slate-100 pb-4">

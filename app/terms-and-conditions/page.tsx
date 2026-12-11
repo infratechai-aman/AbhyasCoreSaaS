@@ -45,7 +45,7 @@ export default function TermsAndConditionsPage() {
              <FileText className="w-6 h-6 text-indigo-500" /> 1. Acceptance of Terms
           </h2>
           <p className="mb-8">
-            These Terms of Service ("Terms") dictate the rules and operations concerning your use of the AbhyasCore platform. If you register an account, purchase a subscription, or partake in a mock examination, you signify irrefutable acceptance of these Terms. If you do not agree with any clause, refrain from accessing the software.
+            These Terms of Service (&quot;Terms&quot;) dictate the rules and operations concerning your use of the AbhyasCore platform. If you register an account, purchase a subscription, or partake in a mock examination, you signify irrefutable acceptance of these Terms. If you do not agree with any clause, refrain from accessing the software.
           </p>
 
           <h2 className="flex items-center gap-2 text-2xl font-bold text-slate-900 mb-4 border-b border-slate-100 pb-4">
@@ -67,7 +67,7 @@ export default function TermsAndConditionsPage() {
             Our core product involves highly intensive computational operations to grade and analyze your mock responses via artificial intelligence.
           </p>
           <ul className="mb-8">
-            <li><strong>AI Token Limits:</strong> For free tier users, queries sent to the generative Tutor and examination analyses are capped to prevent server overloads. Premium users are subject to "Fair Use" volume limits to halt programmatic API scraping.</li>
+            <li><strong>AI Token Limits:</strong> For free tier users, queries sent to the generative Tutor and examination analyses are capped to prevent server overloads. Premium users are subject to &quot;Fair Use&quot; volume limits to halt programmatic API scraping.</li>
             <li><strong>Automated Scripts:</strong> Utilizing bots, scrapers, web-crawlers, or automated injection scripts to pull questions or flood the testing engine with artificial attempts is strictly prohibited. Doing so will result in an instant, unappealable IP and account ban.</li>
           </ul>
 
@@ -82,7 +82,7 @@ export default function TermsAndConditionsPage() {
              5. Premium Subscriptions
           </h2>
           <p className="mb-8">
-             Access to the "Pro Engine" requires an active subscription processed through authorized billing partners (Razorpay). 
+             Access to the &quot;Pro Engine&quot; requires an active subscription processed through authorized billing partners (Razorpay). 
              <br/><br/>
              Billing cycles apply automatically depending on the selected plan. Disruption of payment, fraudulent chargebacks, or manual circumvention of gated paywalls will result in the immediate forfeiture of your account and related historical data.
           </p>
@@ -91,7 +91,7 @@ export default function TermsAndConditionsPage() {
              6. Limitation of Liability
           </h2>
           <p className="mb-8">
-             AbhyasCore functions strictly "as-is". We make no warranties, explicit or implied, that the platform will be 100% immune from downtime or minor computational anomalies. Under no circumstances will our team be held legally or financially liable for an individual's failure to clear their actual JEE/NEET competitive examination. The predictive ranks and analytics serve to guide; they are not concrete prophecies.
+             AbhyasCore functions strictly &quot;as-is&quot;. We make no warranties, explicit or implied, that the platform will be 100% immune from downtime or minor computational anomalies. Under no circumstances will our team be held legally or financially liable for an individual&apos;s failure to clear their actual JEE/NEET competitive examination. The predictive ranks and analytics serve to guide; they are not concrete prophecies.
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4 border-b border-slate-100 pb-4">

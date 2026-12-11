@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, useRef, useMemo } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { useRouter, useParams } from "next/navigation";
 import Image from "next/image";
 import { QuestionDiagram } from "@/components/ui/question-diagram";
@@ -453,8 +453,9 @@ export default function ExamTakePage() {
   const isTimeCritical = timeLeft < 60;
   const totalDuration = session?.duration ? session.duration * 60 : 3600;
 
-  // Group questions by subject for sidebar display
-  const subjectGroups = useMemo(() => {
+  // Group questions by subject for sidebar display. Plain computation (cheap): a hook here would run
+  // after the early returns above and break the rules of hooks.
+  const subjectGroups = (() => {
     const groups: { subject: string; questions: { q: Question; index: number }[] }[] = [];
     const subjectMap = new Map<string, { q: Question; index: number }[]>();
     
@@ -472,7 +473,7 @@ export default function ExamTakePage() {
       groups.push({ subject: sub, questions: subjectMap.get(sub)! });
     }
     return groups;
-  }, [questions]);
+  })();
 
   const hasMultipleSubjects = subjectGroups.length > 1;
   // Timer ring: shows remaining time (ring shrinks as time passes)

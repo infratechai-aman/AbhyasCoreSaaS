@@ -79,7 +79,7 @@ export default function PrivacyPolicyPage() {
           <p className="mb-8">
              We integrate with highly reputable third-party services to ensure our platform is functional:
              <br/><br/>
-             - <strong>Razorpay:</strong> Acts as our authorized payment gateway for handling subscription transactions (Monthly Pro, Yearly Pro). By completing a purchase, your transaction data is subject to Razorpay's independent Privacy Policy.<br/>
+             - <strong>Razorpay:</strong> Acts as our authorized payment gateway for handling subscription transactions (Monthly Pro, Yearly Pro). By completing a purchase, your transaction data is subject to Razorpay&apos;s independent Privacy Policy.<br/>
              - <strong>OpenAI / Associated AI APIs:</strong> For processing complex textual prompts via the AI Tutor. User queries are sent securely, but we strictly advise students against inputting sensitive personal identifiable information into the chat boxes.
           </p>
 

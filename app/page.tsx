@@ -588,7 +588,7 @@ export default function HomePage() {
                     <span className="lp-gradient-text font-accent font-normal italic text-[1.12em] pr-1">serious students.</span>
                   </h2>
                   <p className="mt-6 text-[16px] leading-relaxed text-slate-600 font-medium max-w-[480px]">
-                    Don't guess where you stand. Our engine accurately maps your mocks against historical percentiles and isolates granular weaknesses down to the chapter.
+                    Don&apos;t guess where you stand. Our engine accurately maps your mocks against historical percentiles and isolates granular weaknesses down to the chapter.
                   </p>
 
                   <div className="mt-8 grid gap-4">
@@ -780,7 +780,7 @@ export default function HomePage() {
            <div className="mx-auto max-w-[1400px]">
               <div className="text-center max-w-2xl mx-auto mb-16">
                  <h2 className="font-landing text-[32px] font-bold text-slate-900">Trusted by <span className="font-accent font-normal italic text-[1.15em] text-indigo-600">top rankers</span></h2>
-                 <p className="mt-3 text-[15px] text-slate-500 font-medium">Don't take our word for it. Here's what actual crack aspirants have to say about AbhyasCore.</p>
+                 <p className="mt-3 text-[15px] text-slate-500 font-medium">Don&apos;t take our word for it. Here&apos;s what actual crack aspirants have to say about AbhyasCore.</p>
               </div>
 
               <div className="grid gap-6 md:grid-cols-3">
@@ -796,7 +796,7 @@ export default function HomePage() {
                       <div className="flex gap-1 mb-5">
                          {[1,2,3,4,5].map(s => <Star key={s} className="w-4 h-4 fill-amber-400 text-amber-400" />)}
                       </div>
-                      <p className="text-[15px] leading-relaxed text-slate-700 font-medium mb-8">"{t.text}"</p>
+                      <p className="text-[15px] leading-relaxed text-slate-700 font-medium mb-8">&quot;{t.text}&quot;</p>
                       <div className="flex items-center gap-3 border-t border-slate-200/80 pt-5">
                          <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-slate-800 to-slate-900 flex items-center justify-center text-[12px] font-bold text-white shadow-md">
                            {t.avatar}
@@ -836,7 +836,7 @@ export default function HomePage() {
                           </span>
                        </h2>
                        <p className="mt-4 text-[15px] leading-relaxed text-slate-500 font-medium max-w-xl">
-                          Generate password-protected exam links for your batch in 60 seconds. Full JEE &amp; NEET coverage — chapter-wise, subject-wise, full mocks. Track every student's performance in real-time.
+                          Generate password-protected exam links for your batch in 60 seconds. Full JEE &amp; NEET coverage — chapter-wise, subject-wise, full mocks. Track every student&apos;s performance in real-time.
                        </p>
                        <div className="mt-8 flex flex-col sm:flex-row gap-3">
                           <Link href="/contact">
@@ -888,7 +888,7 @@ export default function HomePage() {
                        Secure your <span className="font-accent font-normal italic text-[1.12em] text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-violet-300 to-cyan-300">target rank</span> today.
                     </h2>
                     <p className="mt-5 text-[16px] leading-relaxed text-slate-300 font-medium max-w-xl mx-auto">
-                       Stop guessing. Let AI pinpoint exactly what's holding your score back and train you to fix it.
+                       Stop guessing. Let AI pinpoint exactly what&apos;s holding your score back and train you to fix it.
                     </p>
                     
                     <div className="mt-10 flex flex-col sm:flex-row justify-center items-stretch sm:items-center gap-3 sm:gap-4">

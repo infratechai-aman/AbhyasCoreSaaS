@@ -66,9 +66,9 @@ export default function RepositoryPage() {
       {/* Header Summary */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
         <div>
-          <h1 className="text-[28px] font-display font-bold tracking-tight text-slate-900 flex items-center gap-2">
+          <h2 className="text-[28px] font-display font-bold tracking-tight text-slate-900 flex items-center gap-2">
             <Archive className="w-6 h-6 text-indigo-600" /> Examination Repository
-          </h1>
+          </h2>
           <p className="text-slate-500 text-sm mt-1">Review all your previous examination scores, reports, and AI insights.</p>
         </div>
         

@@ -741,7 +741,7 @@ export default function CreateExamPage() {
 
             {!previewLoading && previewQuestions.length === 0 && !previewError && (
               <div className="px-6 py-8 text-center">
-                <p className="text-[13px] text-slate-400">Click "Load Preview" to see the questions that will be generated.</p>
+                <p className="text-[13px] text-slate-400">Click &quot;Load Preview&quot; to see the questions that will be generated.</p>
               </div>
             )}
           </div>

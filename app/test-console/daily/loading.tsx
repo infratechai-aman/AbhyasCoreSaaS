@@ -13,7 +13,7 @@ export default function TestConsoleLoading() {
         </div>
         <div className="text-center">
           <p className="text-white/80 font-semibold text-sm">Preparing your daily target...</p>
-          <p className="text-white/40 text-xs mt-1">Loading today's questions</p>
+          <p className="text-white/40 text-xs mt-1">Loading today&apos;s questions</p>
         </div>
       </div>
     </div>
