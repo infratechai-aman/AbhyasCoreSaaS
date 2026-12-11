@@ -50,7 +50,7 @@ const ARCADE_GAMES: GameCardMeta[] = [
     title: "Formula Blitz Arena",
     tag: "60s Streak + 25Q Test",
     category: "SPEED",
-    subjectTag: "All Subjects · 415 Formulas",
+    subjectTag: "All Subjects · 605 Formulas",
     desc: "Match concepts to exact formulas at lightning speed with 5x combo multipliers or take a +4/-1 test.",
     metric: "Best",
     gradient: "from-indigo-600 to-violet-600",

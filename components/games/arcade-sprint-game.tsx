@@ -603,7 +603,7 @@ export function ArcadeSprintGame({
                   <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[11px] sm:text-[12px] font-bold text-slate-600 shrink-0 mt-0.5">
                     {idx + 1}
                   </span>
-                  <span className="font-mono text-[13px] sm:text-[14px] font-bold leading-snug">{opt}</span>
+                  <span className="font-sans text-[13px] sm:text-[14px] font-semibold leading-snug">{opt}</span>
                 </button>
               );
             })}

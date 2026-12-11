@@ -409,13 +409,13 @@ export default function FlashcardDrivePage() {
                           <Star className={`w-4 h-4 ${isStar ? "fill-current" : ""}`} />
                         </button>
                       </div>
-                      <pre
-                        className={`text-[14px] font-mono font-bold bg-slate-50 border border-slate-100 rounded-xl p-3 whitespace-pre-wrap text-slate-800 transition-all ${
+                      <div
+                        className={`text-[14px] font-sans font-semibold bg-slate-50 border border-slate-100 rounded-xl p-3.5 whitespace-pre-wrap text-slate-800 leading-relaxed transition-all ${
                           hideAnswersInDirectory ? "blur-sm hover:blur-none select-none cursor-pointer" : ""
                         }`}
                       >
                         {c.back}
-                      </pre>
+                      </div>
                     </div>
                   );
                 })}
@@ -562,9 +562,9 @@ export default function FlashcardDrivePage() {
                     <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-3 sm:mb-4">
                       {card.topic} • Formula / Rule
                     </div>
-                    <pre className="text-[16px] sm:text-[22px] font-mono font-bold text-slate-800 leading-relaxed whitespace-pre-wrap max-w-lg">
+                    <div className="text-[17px] sm:text-[22px] font-sans font-bold text-slate-800 leading-relaxed whitespace-pre-wrap max-w-lg">
                       {card.back}
-                    </pre>
+                    </div>
                   </div>
                 </div>
 

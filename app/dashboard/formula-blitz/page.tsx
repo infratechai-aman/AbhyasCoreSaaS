@@ -558,9 +558,9 @@ export default function FormulaBlitzPage() {
                     {currentQ.prompt}
                   </h2>
                 ) : (
-                  <pre className="text-[15px] sm:text-[21px] font-mono font-bold text-slate-900 bg-slate-50 border border-slate-200 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 whitespace-pre-wrap">
+                  <div className="text-[16px] sm:text-[22px] font-sans font-bold text-slate-900 bg-slate-50 border border-slate-200 rounded-xl sm:rounded-2xl p-4 sm:p-5 whitespace-pre-wrap leading-relaxed">
                     {currentQ.prompt}
-                  </pre>
+                  </div>
                 )}
               </div>
 
@@ -591,7 +591,7 @@ export default function FormulaBlitzPage() {
                       <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[11px] sm:text-[12px] font-bold text-slate-600 shrink-0 mt-0.5">
                         {idx + 1}
                       </span>
-                      <span className="font-mono text-[13px] sm:text-[15px] font-bold leading-snug whitespace-pre-wrap flex-1">
+                      <span className="font-sans text-[14px] sm:text-[15px] font-semibold leading-snug whitespace-pre-wrap flex-1">
                         {opt.text}
                       </span>
                     </button>
@@ -621,13 +621,13 @@ export default function FormulaBlitzPage() {
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6 max-w-2xl mx-auto">
                 <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-4">
-                  <div className="text-[24px] font-mono font-bold text-indigo-700">{score}</div>
+                  <div className="text-[24px] font-sans tabular-nums font-bold text-indigo-700">{score}</div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-500">
                     {gameMode === "BLITZ" ? "Blitz Score" : `Marks / ${questions.length * 4}`}
                   </div>
                 </div>
                 <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-4">
-                  <div className="text-[24px] font-mono font-bold text-emerald-700">
+                  <div className="text-[24px] font-sans tabular-nums font-bold text-emerald-700">
                     {accuracyPct}%
                   </div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-500">
@@ -635,13 +635,13 @@ export default function FormulaBlitzPage() {
                   </div>
                 </div>
                 <div className="bg-amber-50 border border-amber-100 rounded-2xl p-4">
-                  <div className="text-[24px] font-mono font-bold text-amber-700">{maxStreak}</div>
+                  <div className="text-[24px] font-sans tabular-nums font-bold text-amber-700">{maxStreak}</div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-amber-600">
                     Max Streak
                   </div>
                 </div>
                 <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4">
-                  <div className="text-[24px] font-mono font-bold text-slate-800">
+                  <div className="text-[24px] font-sans tabular-nums font-bold text-slate-800">
                     {gameMode === "BLITZ" ? bestScore : `${Math.round((elapsedSec / Math.max(1, history.length)) * 10) / 10}s`}
                   </div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
@@ -650,18 +650,18 @@ export default function FormulaBlitzPage() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap justify-center gap-3 mt-7">
+              <div className="flex flex-col sm:flex-row justify-center gap-2.5 sm:gap-3 mt-7">
                 <button
                   type="button"
                   onClick={() => startGame(gameMode)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-[13px] font-bold shadow-md"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-[13px] font-bold shadow-md"
                 >
                   <RotateCcw className="w-4 h-4" /> Play Again
                 </button>
                 <button
                   type="button"
                   onClick={() => setPhase("SETUP")}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[13px] font-bold"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[13px] font-bold"
                 >
                   Switch Subject / Mode
                 </button>
@@ -703,7 +703,7 @@ export default function FormulaBlitzPage() {
                           <div className="text-[15px] font-bold text-slate-900">
                             {item.question.card.front}
                           </div>
-                          <div className="text-[13px] font-mono font-bold text-emerald-700 mt-1 flex items-center gap-1.5">
+                          <div className="text-[13px] font-sans font-semibold text-emerald-700 mt-1 flex items-center gap-1.5">
                             <CheckCircle2 className="w-4 h-4 shrink-0" />
                             <span className="whitespace-pre-wrap">{item.question.card.back}</span>
                           </div>
