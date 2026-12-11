@@ -8,6 +8,9 @@ import { useAuth } from "@/lib/auth-context";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { authenticatedFetch } from "@/lib/api";
 import { TestQuestionView } from "@/components/exam/test-question-view";
+import { ExamInstructionsModal } from "@/components/exam/exam-instructions-modal";
+import { formatStopwatch } from "@/lib/exam-draft";
+import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 
 export default function ExamConsole({ params }: { params: { chapterId: string } }) {
   const router = useRouter();
@@ -17,7 +20,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[] } | null>(null);
+  const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[]; examSessionId?: string } | null>(null);
   const [blocked, setBlocked] = useState(false);
   const [blockReason, setBlockReason] = useState("");
   
@@ -25,10 +28,13 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
   const [timeLeft, setTimeLeft] = useState(3600); // 1 hour for 30 questions
   const [initialTime, setInitialTime] = useState(3600);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const [hasStarted, setHasStarted] = useState(false);
+  const [restoredDraft, setRestoredDraft] = useState(false);
   
   // States: 'not_visited', 'not_answered', 'answered', 'marked'
   const [statuses, setStatuses] = useState<Record<string, string>>({});
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const examDraftKey = `chapter_${params.chapterId}_${userData?.targetExam || "JEE"}`;
 
   useEffect(() => {
     // Check exam access before fetching
@@ -48,8 +54,23 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
     // Set dynamic timer based on exam
     const examTarget = userData?.targetExam || "JEE";
     const examTime = examTarget === "NEET" ? 2700 : 3600;
-    setTimeLeft(examTime);
     setInitialTime(examTime);
+
+    const existingDraft = loadDraft();
+    if (existingDraft && existingDraft.data?.questions?.length) {
+      setData(existingDraft.data);
+      setAnswers(existingDraft.answers || {});
+      setStatuses(existingDraft.statuses || {});
+      setCurrentIndex(Math.min(existingDraft.currentIndex || 0, existingDraft.data.questions.length - 1));
+      setTimeLeft(Math.max(10, existingDraft.timeLeft || examTime));
+      hydrateQuestionTimes(existingDraft.questionTimes);
+      setHasStarted(true);
+      setRestoredDraft(true);
+      setLoading(false);
+      return;
+    }
+
+    setTimeLeft(examTime);
 
     // Fetch test data
     authenticatedFetch(`/api/exam/${params.chapterId}?exam=${examTarget}`)
@@ -74,7 +95,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
 
   // Timer logic
   useEffect(() => {
-    if (loading || submitting) return;
+    if (loading || submitting || !hasStarted) return;
     const timer = setInterval(() => {
       setTimeLeft(prev => {
         if (prev <= 1) {
@@ -86,7 +107,7 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
       });
     }, 1000);
     return () => clearInterval(timer);
-  }, [loading, submitting]);
+  }, [loading, submitting, hasStarted]);
 
   const formatTime = (seconds: number) => {
     const min = Math.floor(seconds / 60);
@@ -95,6 +116,23 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
   };
 
   const currentQ = data?.questions[currentIndex];
+
+  const {
+    currentQuestionSeconds,
+    getQuestionTimes,
+    hydrateQuestionTimes,
+    loadDraft,
+    clearDraft,
+  } = useExamTimingAndDraft({
+    draftKey: examDraftKey,
+    activeKey: currentQ?.id,
+    isActive: !loading && !submitting && !blocked && hasStarted,
+    data,
+    answers,
+    statuses,
+    currentIndex,
+    timeLeft,
+  });
 
   const handleOptionSelect = (optionId: string) => {
     setAnswers({ ...answers, [currentQ.id]: optionId });
@@ -157,7 +195,8 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
     setSubmitting(true);
 
     try {
-      const timeUsed = initialTime - timeLeft;
+      const timeUsed = Math.max(0, initialTime - timeLeft);
+      const qTimes = getQuestionTimes();
 
       // Submit to server-side grading endpoint (answers validated server-side)
       const res = await authenticatedFetch("/api/exam/submit", {
@@ -167,14 +206,18 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
           examSessionId: (data as any).examSessionId,
           answers,
           timeTaken: timeUsed,
+          questionTimes: qTimes,
         }),
       });
 
       const result = await res.json();
 
       if (!res.ok) {
+        if (res.status === 409 || res.status === 410) clearDraft();
         throw new Error(result.error || "Submission failed");
       }
+
+      clearDraft();
 
       // Store server-graded results for the results page
       localStorage.setItem(`test_results_${params.chapterId}`, JSON.stringify({
@@ -191,12 +234,13 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
           };
         }),
         answers,
+        questionTimes: qTimes,
         correctCount: result.correctCount,
         wrongCount: result.wrongCount,
         skippedCount: result.skippedCount,
         totalScore: result.score,
         maxScore: result.maxScore,
-        timeTaken: timeLeft,
+        timeTaken: timeUsed,
         accuracy: (result.correctCount + result.wrongCount) > 0
           ? (result.correctCount / (result.correctCount + result.wrongCount)) * 100 : 0,
         resultId: result.resultId,
@@ -292,6 +336,18 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
         </div>
       )}
 
+      {/* Pre-Exam Instructions Window */}
+      <ExamInstructionsModal
+        isOpen={!hasStarted}
+        onStart={() => setHasStarted(true)}
+        onCancel={() => router.back()}
+        examTitle={data.chapterName}
+        examLabel={`${data.subject} Chapter Test`}
+        questionCount={data.questions.length}
+        durationMinutes={Math.round(initialTime / 60)}
+        sections={[{ name: data.subject, count: data.questions.length }]}
+      />
+
       {/* ─── Header ─── */}
       <header className="h-[60px] bg-slate-900 text-white flex items-center justify-between px-3 md:px-6 shrink-0 shadow-md relative z-20">
          <div className="flex items-center gap-3 md:gap-4 flex-1 min-w-0 pr-2">
@@ -304,9 +360,17 @@ export default function ExamConsole({ params }: { params: { chapterId: string } 
             </div>
          </div>
          
-         <div className="flex items-center gap-2 sm:gap-4 md:gap-8 shrink-0">
+         <div className="flex items-center gap-2 sm:gap-4 md:gap-6 shrink-0">
+            {restoredDraft && (
+              <div className="hidden lg:flex items-center gap-1.5 px-2.5 py-1 bg-emerald-900/60 border border-emerald-700 rounded-md text-[10px] font-bold text-emerald-200 uppercase tracking-wider">
+                Draft Restored
+              </div>
+            )}
             <div className="hidden md:flex items-center gap-2 px-3 py-1 bg-rose-900/50 border border-rose-700 rounded-md">
                <span className="text-[10px] font-bold text-rose-200 uppercase tracking-wider">Negative Marking active</span>
+            </div>
+            <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-slate-800/80 border border-slate-700 rounded-md text-[11px] font-bold text-slate-300" title="Time spent on current question">
+               <span>Q: {formatStopwatch(currentQuestionSeconds)}</span>
             </div>
             <div className="flex items-center gap-1.5 md:gap-2 px-3 md:px-4 py-1.5 bg-slate-800 rounded-md md:rounded-lg border border-slate-700">
                <Clock className="w-3.5 h-3.5 md:w-4 md:h-4 text-emerald-400 animate-pulse" />

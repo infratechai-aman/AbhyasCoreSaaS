@@ -34,7 +34,16 @@ export async function POST(request: Request) {
   try {
     const body = await parseBodyWithLimit(request, "1mb");
     if (body instanceof NextResponse) return body;
-    const { examSessionId, answers, timeTaken } = body;
+    const { examSessionId, answers, timeTaken, questionTimes } = body;
+
+    const sanitizedQuestionTimes: Record<string, number> = {};
+    if (questionTimes && typeof questionTimes === "object" && !Array.isArray(questionTimes)) {
+      for (const [k, v] of Object.entries(questionTimes)) {
+        if (typeof k === "string" && typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 86400) {
+          sanitizedQuestionTimes[k] = Math.round(v);
+        }
+      }
+    }
 
     // Validate input
     if (!examSessionId || typeof examSessionId !== "string") {
@@ -144,6 +153,7 @@ export async function POST(request: Request) {
       maxScore,
       percentage,
       timeTaken,
+      ...(Object.keys(sanitizedQuestionTimes).length > 0 && { questionTimes: sanitizedQuestionTimes }),
       timestamp: FieldValue.serverTimestamp(),
     });
 
@@ -184,6 +194,7 @@ export async function POST(request: Request) {
       maxScore,
       percentage,
       timeTaken,
+      ...(Object.keys(sanitizedQuestionTimes).length > 0 && { questionTimes: sanitizedQuestionTimes }),
       gradedQuestions,
     });
   } catch (error: any) {

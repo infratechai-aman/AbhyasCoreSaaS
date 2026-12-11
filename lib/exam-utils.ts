@@ -310,6 +310,7 @@ export function stripAnswersForClient(questions: any[]): any[] {
     difficulty: q.difficulty,
     ...(q.chapterSource && { chapterSource: q.chapterSource }),
     ...(q.inferredSubject && { inferredSubject: q.inferredSubject }),
+    ...(q.paperTitle && { paperTitle: q.paperTitle }),
   }));
 }
 

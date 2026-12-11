@@ -14,6 +14,8 @@ import { LineChart, Line, XAxis, Tooltip, ResponsiveContainer, YAxis, AreaChart,
 import { useAuth } from "@/lib/auth-context";
 import { getTestResultById, getUserTestHistory } from "@/lib/firebase-service";
 import { QuestionDiagram } from "@/components/ui/question-diagram";
+import { computeExamDiagnostics } from "@/lib/exam-diagnostics";
+import { formatStopwatch } from "@/lib/exam-draft";
 
 interface Question {
   id: string;
@@ -26,7 +28,9 @@ interface Question {
   explanationImage?: string;
   difficulty: string;
   subject?: string;
+  inferredSubject?: string;
   chapterSource?: string;
+  paperTitle?: string;
 }
 
 interface ResultData {
@@ -34,6 +38,7 @@ interface ResultData {
   subject: string;
   questions: Question[];
   answers: Record<string, string>;
+  questionTimes?: Record<string, number>;
   timeTaken: number;
 }
 
@@ -91,7 +96,13 @@ export default function TestResultsPage() {
     );
   }
 
-  const { questions, answers, chapterName, subject, timeTaken } = data;
+  const { questions, answers, questionTimes, chapterName, subject, timeTaken } = data;
+  const diagnostics = computeExamDiagnostics({
+    questions,
+    answers,
+    questionTimes,
+    subjectFallback: subject,
+  });
   const total = questions.length;
   const correct = questions.filter(q => answers[q.id] === q.answer).length;
   const wrong = questions.filter(q => answers[q.id] && answers[q.id] !== q.answer).length;
@@ -491,6 +502,92 @@ export default function TestResultsPage() {
           </div>
         </div>
 
+        {/* AI Speed, Mistake & Subject Diagnostics */}
+        {(diagnostics.hasTimingData || diagnostics.subjectStats.length > 1) && (
+          <div className="mb-8 space-y-5">
+            {diagnostics.hasTimingData && (
+              <div className="bg-white rounded-[24px] border border-slate-200/70 p-6 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                  <div>
+                    <div className="text-[10px] font-bold uppercase tracking-widest text-indigo-600 mb-1">
+                      AI Behavioral &amp; Speed Coach
+                    </div>
+                    <h3 className="text-[17px] font-display font-bold text-slate-900">
+                      Mistake Pattern &amp; Time Breakdown
+                    </h3>
+                  </div>
+                  {diagnostics.biggestOpportunity && (
+                    <div className="px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 text-[12px] font-bold text-amber-800">
+                      Biggest Opportunity: <span className="text-amber-950">{diagnostics.biggestOpportunity.name}</span> (+{diagnostics.biggestOpportunity.recoverableMarks} recoverable marks)
+                    </div>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+                  <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200/70">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Mastered In-Time</div>
+                    <div className="text-[24px] font-display font-bold text-emerald-700 mt-1">{diagnostics.inTimeCorrect}</div>
+                    <div className="text-[11px] text-emerald-600 mt-0.5">Solved within {diagnostics.idealSecPerQuestion}s pace</div>
+                  </div>
+                  <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/70">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-amber-700">Silly / Rushed Errors</div>
+                    <div className="text-[24px] font-display font-bold text-amber-700 mt-1">{diagnostics.rushedWrong}</div>
+                    <div className="text-[11px] text-amber-700/80 mt-0.5">Wrong answers under 25s</div>
+                  </div>
+                  <div className="p-4 rounded-2xl bg-rose-50/70 border border-rose-200/70">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-rose-700">Over-Time Traps</div>
+                    <div className="text-[24px] font-display font-bold text-rose-600 mt-1">{diagnostics.timeTrapWrong + diagnostics.overTimeSkipped}</div>
+                    <div className="text-[11px] text-rose-600/80 mt-0.5">Wrong/skipped after long time</div>
+                  </div>
+                  <div className="p-4 rounded-2xl bg-indigo-50/70 border border-indigo-200/70">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-indigo-700">Recoverable Potential</div>
+                    <div className="text-[24px] font-display font-bold text-indigo-700 mt-1">+{diagnostics.totalRecoverableMarks}</div>
+                    <div className="text-[11px] text-indigo-600 mt-0.5">From mistakes &amp; skips</div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {diagnostics.subjectStats.length > 1 && (
+              <div className="bg-white rounded-[24px] border border-slate-200/70 p-6 shadow-sm overflow-hidden">
+                <h3 className="text-[15px] font-display font-bold text-slate-900 mb-4">
+                  Subject-Wise Scorecard &amp; Pace
+                </h3>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-[13px]">
+                    <thead className="text-[11px] font-bold uppercase tracking-wider text-slate-400 border-b border-slate-100">
+                      <tr>
+                        <th className="py-2.5 pr-4">Subject</th>
+                        <th className="py-2.5 px-3 text-right">Score</th>
+                        <th className="py-2.5 px-3 text-right">Correct</th>
+                        <th className="py-2.5 px-3 text-right">Wrong</th>
+                        <th className="py-2.5 px-3 text-right">Skipped</th>
+                        <th className="py-2.5 px-3 text-right">Accuracy</th>
+                        {diagnostics.hasTimingData && <th className="py-2.5 pl-3 text-right">Avg Time/Q</th>}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100">
+                      {diagnostics.subjectStats.map((s) => (
+                        <tr key={s.name} className="hover:bg-slate-50/60">
+                          <td className="py-3 pr-4 font-bold text-slate-800">{s.name}</td>
+                          <td className="py-3 px-3 text-right font-bold text-indigo-600">{s.score}/{s.maxScore}</td>
+                          <td className="py-3 px-3 text-right font-semibold text-emerald-600">{s.correct}</td>
+                          <td className="py-3 px-3 text-right font-semibold text-rose-500">{s.wrong}</td>
+                          <td className="py-3 px-3 text-right font-semibold text-amber-500">{s.skipped}</td>
+                          <td className="py-3 px-3 text-right font-bold text-slate-800">{s.accuracy}%</td>
+                          {diagnostics.hasTimingData && (
+                            <td className="py-3 pl-3 text-right font-semibold text-slate-600">{formatStopwatch(s.avgTimeSec)}</td>
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Question Review Tabs */}
         <div>
           <div className="flex flex-col md:flex-row items-center justify-between mb-5 gap-4">
@@ -521,6 +618,7 @@ export default function TestResultsPage() {
               const isWrong = userAnswer && !isCorrect;
               const isSkipped = !userAnswer;
               const isExpanded = expandedQ === q.id;
+              const qDiag = diagnostics.perQuestionTag[q.id];
 
               return (
                 <div key={q.id} className={`bg-white rounded-[20px] border-2 overflow-hidden transition-all shadow-sm ${isCorrect ? "border-emerald-200" : isWrong ? "border-rose-200" : "border-slate-200"
@@ -540,6 +638,22 @@ export default function TestResultsPage() {
                         {q.image && (
                           <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-50 text-indigo-600">
                             Diagram
+                          </span>
+                        )}
+                        {(q.inferredSubject || q.subject) && (
+                          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-600">
+                            {q.inferredSubject || q.subject}
+                          </span>
+                        )}
+                        {q.paperTitle && (
+                          <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-violet-50 text-violet-700 truncate max-w-[200px]">
+                            {q.paperTitle}
+                          </span>
+                        )}
+                        {qDiag && qDiag.timeSec > 0 && (
+                          <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-600 inline-flex items-center gap-1">
+                            <Clock className="w-2.5 h-2.5" /> {formatStopwatch(qDiag.timeSec)}
+                            {qDiag.tag ? ` • ${qDiag.tag}` : ""}
                           </span>
                         )}
                       </div>

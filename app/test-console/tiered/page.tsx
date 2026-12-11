@@ -7,6 +7,9 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
 import { TestQuestionView } from "@/components/exam/test-question-view";
+import { ExamInstructionsModal } from "@/components/exam/exam-instructions-modal";
+import { formatStopwatch } from "@/lib/exam-draft";
+import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 
 
 function CustomExamConsoleInner() {
@@ -22,11 +25,13 @@ function CustomExamConsoleInner() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const [hasStarted, setHasStarted] = useState(false);
 
   const [statuses, setStatuses] = useState<Record<string, string>>({});
   const [answers, setAnswers] = useState<Record<string, string>>({});
 
   const [customTestId, setCustomTestId] = useState(`tiered_0_tmp`);
+  const tieredDraftKey = `tiered_${searchParams.get("tier") || "1"}_${searchParams.get("exam") || "JEE"}`;
 
   useEffect(() => {
     const tier = searchParams.get("tier");
@@ -69,7 +74,7 @@ function CustomExamConsoleInner() {
   }, [searchParams]);
 
   useEffect(() => {
-    if (loading) return;
+    if (loading || !hasStarted) return;
     const timer = setInterval(() => {
       setTimeLeft(prev => {
         if (prev <= 1) {
@@ -81,7 +86,7 @@ function CustomExamConsoleInner() {
       });
     }, 1000);
     return () => clearInterval(timer);
-  }, [loading]);
+  }, [loading, hasStarted]);
 
   const formatTime = (seconds: number) => {
     const min = Math.floor(seconds / 60);
@@ -92,6 +97,21 @@ function CustomExamConsoleInner() {
   const currentQ = data?.questions[currentIndex];
   // use the safeId
   const currentSafeId = currentQ?._safeId;
+
+  const {
+    currentQuestionSeconds,
+    getQuestionTimes,
+    clearDraft,
+  } = useExamTimingAndDraft({
+    draftKey: tieredDraftKey,
+    activeKey: currentSafeId,
+    isActive: !loading && !submitting && hasStarted,
+    data,
+    answers,
+    statuses,
+    currentIndex,
+    timeLeft,
+  });
 
   const handleOptionSelect = (optionId: string) => {
     setAnswers({ ...answers, [currentSafeId]: optionId });
@@ -153,14 +173,19 @@ function CustomExamConsoleInner() {
 
     try {
       const totalAllocatedTime = 10800;
-      const timeUsed = totalAllocatedTime - timeLeft;
+      const timeUsed = Math.max(0, totalAllocatedTime - timeLeft);
+      const safeTimes = getQuestionTimes();
 
       // Map _safeId answers back to original question IDs for server
       const serverAnswers: Record<string, string> = {};
+      const serverTimes: Record<string, number> = {};
       data.questions.forEach((q: any) => {
         const userAns = answers[q._safeId];
         if (userAns) {
           serverAnswers[q.id] = userAns;
+        }
+        if (safeTimes[q._safeId] > 0) {
+          serverTimes[q.id] = safeTimes[q._safeId];
         }
       });
 
@@ -172,11 +197,17 @@ function CustomExamConsoleInner() {
           examSessionId: (data as any).examSessionId,
           answers: serverAnswers,
           timeTaken: timeUsed,
+          questionTimes: serverTimes,
         }),
       });
 
       const result = await res.json();
-      if (!res.ok) throw new Error(result.error || "Submission failed");
+      if (!res.ok) {
+        if (res.status === 409 || res.status === 410) clearDraft();
+        throw new Error(result.error || "Submission failed");
+      }
+
+      clearDraft();
 
       // Store server-graded results for the results page
       localStorage.setItem(`test_results_${customTestId}`, JSON.stringify({
@@ -194,12 +225,13 @@ function CustomExamConsoleInner() {
           };
         }),
         answers,
+        questionTimes: safeTimes,
         correctCount: result.correctCount,
         wrongCount: result.wrongCount,
         skippedCount: result.skippedCount,
         totalScore: result.score,
         maxScore: result.maxScore,
-        timeTaken: timeLeft,
+        timeTaken: timeUsed,
         accuracy: (result.correctCount + result.wrongCount) > 0
           ? (result.correctCount / (result.correctCount + result.wrongCount)) * 100 : 0,
         resultId: result.resultId,
@@ -261,6 +293,17 @@ function CustomExamConsoleInner() {
         </div>
       )}
 
+      {/* Pre-Exam Instructions Window */}
+      <ExamInstructionsModal
+        isOpen={!hasStarted}
+        onStart={() => setHasStarted(true)}
+        onCancel={() => router.back()}
+        examTitle={`Tiered Simulation Mock — Tier ${searchParams.get("tier") || "1"}`}
+        examLabel={searchParams.get("exam") === "NEET" ? "NEET Pattern" : "JEE Pattern"}
+        questionCount={data.questions.length}
+        durationMinutes={180}
+      />
+
       {/* ─── Header ─── */}
       <header className="h-[60px] bg-slate-900 text-white flex items-center justify-between px-3 md:px-6 shrink-0 shadow-md relative z-20">
         <div className="flex items-center gap-3 md:gap-4 flex-1 min-w-0 pr-2">
@@ -273,9 +316,12 @@ function CustomExamConsoleInner() {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 sm:gap-4 md:gap-8 shrink-0">
+        <div className="flex items-center gap-2 sm:gap-4 md:gap-6 shrink-0">
           <div className="hidden md:flex items-center gap-2 px-3 py-1 bg-rose-900/50 border border-rose-700 rounded-md">
             <span className="text-[10px] font-bold text-rose-200 uppercase tracking-wider">Negative Marking active</span>
+          </div>
+          <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-slate-800/80 border border-slate-700 rounded-md text-[11px] font-bold text-slate-300" title="Time spent on current question">
+            <span>Q: {formatStopwatch(currentQuestionSeconds)}</span>
           </div>
           <div className="flex items-center gap-1.5 md:gap-2 px-3 md:px-4 py-1.5 bg-slate-800 rounded-md md:rounded-lg border border-slate-700">
             <Clock className="w-3.5 h-3.5 md:w-4 md:h-4 text-emerald-400 animate-pulse" />
