@@ -18,10 +18,8 @@ export default function TermsAndConditionsPage() {
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo.png" alt="AbhyasCore Logo" width={180} height={112} className="h-28 w-auto object-contain" />
           </Link>
-          <Link href="/">
-             <button className="flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider">
-               <ArrowLeft className="w-4 h-4" /> Back to Home
-             </button>
+          <Link href="/" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider">
+            <ArrowLeft className="w-4 h-4" /> Back to Home
           </Link>
         </div>
       </header>
@@ -110,7 +108,7 @@ export default function TermsAndConditionsPage() {
                   Questions regarding our Terms can be forwarded.
                 </p>
              </div>
-             <a href="mailto:legal@abhyascore.com" className="px-5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors shadow-sm">
+             <a href="mailto:legal@abhyascore.com" className="inline-flex min-h-[44px] items-center px-5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors shadow-sm">
                  legal@abhyascore.com
              </a>
           </div>

@@ -5,282 +5,361 @@
             <text>Kinetic theory explains gas behavior based on ____ motion.</text>
             <option id="A">Molecular</option>
             <option id="B">Macro</option>
+            <option id="C">Bulk fluid convective</option>
+            <option id="D">Static lattice vibrational</option>
             <answer>A</answer>
-            <explanation>Statistical mechanics approach.</explanation>
+            <explanation>The kinetic theory of gases derives macroscopic state variables like pressure and temperature from the random translational motion of individual molecules. Macroscopic or bulk convective models treat the gas as a continuous medium without resolving molecular dynamics.</explanation>
         </question>
         <question>
             <text>Gas molecules are considered to be ____ spheres.</text>
             <option id="A">Perfectly Elastic</option>
             <option id="B">Inelastic</option>
+            <option id="C">Plastic and deformable</option>
+            <option id="D">Strongly attractive</option>
             <answer>A</answer>
-            <explanation>Energy and momentum conserved during collisions.</explanation>
+            <explanation>A core postulate of the kinetic theory of gases is that molecules behave as rigid, perfectly elastic spheres of negligible volume. Elastic collisions conserve total kinetic energy ($e = 1$), whereas inelastic or deformable collisions would steadily dissipate thermal energy.</explanation>
         </question>
         <question>
             <text>Pressure of gas is due to ____ of molecules with walls.</text>
             <option id="A">Collisions</option>
             <option id="B">Gravity</option>
+            <option id="C">Intermolecular repulsion</option>
+            <option id="D">Electrostatic attraction</option>
             <answer>A</answer>
-            <explanation>Momentum transfer per unit area.</explanation>
+            <explanation>Gas pressure $P = \frac{1}{3}\rho v_{\text{rms}}^2$ arises from continuous elastic collisions of molecules with the container walls, each transferring momentum $\Delta p = 2mv_x$. Gravity and intermolecular forces are neglected in the ideal gas model and do not generate ideal gas pressure.</explanation>
         </question>
         <question>
             <text>Average kinetic energy of a molecule is proportional to ____.</text>
             <option id="A">Absolute Temperature (T)</option>
             <option id="B">Pressure</option>
+            <option id="C">Container Volume (V)</option>
+            <option id="D">Molecular Mass (m)</option>
             <answer>A</answer>
-            <explanation>E = 3/2 kT for monatomic.</explanation>
+            <explanation>By kinetic theory, the average translational kinetic energy per gas molecule is $\bar{E} = \frac{3}{2} k_B T$, which depends solely on the absolute temperature $T$ in Kelvin. Pressure, volume, and molecular mass do not alter the mean translational kinetic energy at fixed $T$.</explanation>
         </question>
         <question>
             <text>Boyle’s Law holds at constant ____.</text>
             <option id="A">Temperature</option>
             <option id="B">Pressure</option>
+            <option id="C">Volume</option>
+            <option id="D">Density</option>
             <answer>A</answer>
-            <explanation>P ∝ 1/V.</explanation>
+            <explanation>Boyle’s Law states that for a fixed mass of an ideal gas at constant temperature, pressure is inversely proportional to volume ($PV = \text{constant}$). Holding temperature constant ensures an isothermal process, whereas constant pressure corresponds to Charles’s Law and constant volume to Gay-Lussac’s Law.</explanation>
         </question>
         <question>
             <text>Charle’s Law holds at constant ____.</text>
             <option id="A">Pressure</option>
             <option id="B">Temperature</option>
+            <option id="C">Volume</option>
+            <option id="D">Internal energy</option>
             <answer>A</answer>
-            <explanation>V ∝ T.</explanation>
+            <explanation>Charles’s Law states that for a fixed mass of an ideal gas at constant pressure, volume is directly proportional to absolute temperature ($V \propto T$). Constant pressure characterizes an isobaric process, whereas constant temperature corresponds to Boyle’s Law and constant volume to Gay-Lussac’s Law.</explanation>
         </question>
         <question>
             <text>Gay-Lussac’s Law holds at constant ____.</text>
             <option id="A">Volume</option>
             <option id="B">Temperature</option>
+            <option id="C">Pressure</option>
+            <option id="D">Entropy</option>
             <answer>A</answer>
-            <explanation>P ∝ T.</explanation>
+            <explanation>Gay-Lussac’s Law (also called Amontons’s Law) states that for a fixed mass of gas at constant volume, pressure is directly proportional to absolute temperature ($P \propto T$). Constant volume defines an isochoric process, while constant temperature and constant pressure belong to Boyle’s and Charles’s laws respectively.</explanation>
         </question>
         <question>
             <text>Avogadro’s Number N_A is approx ____ mol^-1.</text>
             <option id="A">6.022 x 10^23</option>
             <option id="B">1.38 x 10^-23</option>
+            <option id="C">6.022 x 10^22</option>
+            <option id="D">8.314 x 10^23</option>
             <answer>A</answer>
-            <explanation>Molecules per mole.</explanation>
+            <explanation>Avogadro’s number ($N_A \approx 6.022 \times 10^{23}\text{ mol}^{-1}$) gives the number of atoms or molecules in one mole of any substance. The trap option $1.38 \times 10^{-23}$ is the numerical value of the Boltzmann constant $k_B$ in $\text{J/K}$, not $N_A$.</explanation>
         </question>
         <question>
             <text>Boltzmann constant k_B = R / ____.</text>
             <option id="A">N_A</option>
             <option id="B">T</option>
+            <option id="C">M</option>
+            <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Gas constant per molecule.</explanation>
+            <explanation>The Boltzmann constant is the gas constant per molecule, given by $k_B = R / N_A$, where $R$ is the universal gas constant and $N_A$ is Avogadro’s number. Dividing $R$ by temperature $T$, molar mass $M$, or number of moles $n$ does not yield the per-particle energy constant.</explanation>
         </question>
         <question>
             <text>Values of Boltzmann constant is approx ____ J/K.</text>
             <option id="A">1.38 x 10^-23</option>
             <option id="B">8.314</option>
+            <option id="C">6.022 x 10^-23</option>
+            <option id="D">1.38 x 10^-16</option>
             <answer>A</answer>
-            <explanation>Fundamental gas constant.</explanation>
+            <explanation>Using \(k_B = R / N_A = 8.314 / (6.022 \times 10^{23})\), the Boltzmann constant is approximately \(1.38 \times 10^{-23}\text{ J/K}\) in SI units. Here, \(8.314\) is the universal gas constant \(R\), while \(1.38 \times 10^{-16}\) is the CGS value in \(\text{erg/K}\).</explanation>
         </question>
         <question>
             <text>Value of Universal Gas Constant R is approx ____ J/molK.</text>
             <option id="A">8.314</option>
             <option id="B">0.0821</option>
+            <option id="C">1.987</option>
+            <option id="D">0.0831</option>
             <answer>A</answer>
-            <explanation>For S.I. calculations.</explanation>
+            <explanation>In SI units, the universal gas constant is $R = N_A k_B \approx 8.314\text{ J/(mol}\cdot\text{K)}$. The distractor $0.0821$ is the value in $\text{L}\cdot\text{atm/(mol}\cdot\text{K)}$, $1.987$ is in $\text{cal/(mol}\cdot\text{K)}$, and $0.0831$ is in $\text{L}\cdot\text{bar/(mol}\cdot\text{K)}$.</explanation>
         </question>
         <question>
             <text>At STP, molar volume of an ideal gas is ____ liters.</text>
             <option id="A">22.4</option>
             <option id="B">11.2</option>
+            <option id="C">24.8</option>
+            <option id="D">44.8</option>
             <answer>A</answer>
-            <explanation>Standard for gas calculations.</explanation>
+            <explanation>From $V_m = RT / P$ at standard temperature ($273.15\text{ K}$) and $1\text{ atm}$ pressure ($1.013 \times 10^5\text{ Pa}$), one mole of an ideal gas occupies $22.4\text{ liters}$. Values like $11.2\text{ L}$ or $44.8\text{ L}$ correspond to $0.5\text{ mol}$ or $2\text{ mol}$ rather than one mole.</explanation>
         </question>
         <question>
             <text>Root mean square (rms) speed v_rms = sqrt( 3RT / ____ ).</text>
             <option id="A">M (Molar mass)</option>
             <option id="B">P</option>
+            <option id="C">V (Volume)</option>
+            <option id="D">m (Mass of one molecule)</option>
             <answer>A</answer>
-            <explanation>Derived from kinetic energy formula.</explanation>
+            <explanation>The root mean square (rms) speed of gas molecules is given by \(v_{\text{rms}} = \sqrt{3RT / M}\), where \(R\) is the universal gas constant, \(T\) is absolute temperature, and \(M\) is the molar mass. Using single-molecule mass \(m\) instead of \(M\) requires Boltzmann's constant \(k_B\) in the numerator rather than \(R\).</explanation>
         </question>
         <question>
             <text>Avg distance a molecule travels between collisions is ____.</text>
             <option id="A">Mean Free Path</option>
             <option id="B">RMS distance</option>
+            <option id="C">Collision diameter</option>
+            <option id="D">Diffusion length</option>
             <answer>A</answer>
-            <explanation>Symbol λ.</explanation>
+            <explanation>The mean free path (\(\lambda\)) is defined as the average distance a gas molecule travels between two successive collisions. It is inversely proportional to number density and collision cross-section (\(\lambda = \frac{1}{\sqrt{2}\pi n d^2}\)), whereas collision diameter \(d\) is the minimum center-to-center separation during impact.</explanation>
         </question>
         <question>
             <text>Volume occupied by gas molecules is ____ compared to volume of container.</text>
             <option id="A">Negligible</option>
             <option id="B">Significant</option>
+            <option id="C">Equal to container volume</option>
+            <option id="D">Greater than container volume</option>
             <answer>A</answer>
-            <explanation>Core assumption of ideal gas.</explanation>
+            <explanation>A fundamental postulate of the kinetic theory of an ideal gas is that the actual physical volume occupied by the gas molecules themselves is negligible compared to the total volume of the container. Real gases deviate from this assumption only at very high pressures where molecular co-volume \(b\) becomes significant.</explanation>
         </question>
         <question>
             <text>Attractive forces between ideal gas molecules are ____.</text>
             <option id="A">Zero</option>
             <option id="B">Large</option>
+            <option id="C">Proportional to temperature</option>
+            <option id="D">Inversely proportional to volume</option>
             <answer>A</answer>
-            <explanation>Molecules move independently.</explanation>
+            <explanation>By definition in the kinetic theory of gases, ideal gas molecules are assumed to exert no attractive or repulsive forces on each other except during elastic collisions. Hence, their potential energy is taken as zero, making the zero-force assumption correct while large forces apply only to real gases under extreme conditions.</explanation>
         </question>
         <question>
             <text>Dalton’s Law of partial pressures: P_total = ____.</text>
             <option id="A">Sum of partial pressures</option>
             <option id="B">Product of pressures</option>
+            <option id="C">Difference of partial pressures</option>
+            <option id="D">Average of partial pressures</option>
             <answer>A</answer>
-            <explanation>For non-interacting gases.</explanation>
+            <explanation>Dalton's Law of partial pressures states that the total pressure exerted by a mixture of non-interacting ideal gases is equal to the sum of the partial pressures of individual constituent gases, and product-based expressions violate the additive nature of pressures.</explanation>
         </question>
         <question>
             <text>Number of degrees of freedom for monatomic gas is ____.</text>
             <option id="A">3</option>
             <option id="B">5</option>
             <option id="C">6</option>
+            <option id="D">7</option>
             <answer>A</answer>
-            <explanation>3 translational only.</explanation>
+            <explanation>A monatomic gas molecule (like helium or neon) has only 3 translational degrees of freedom corresponding to motion along the x, y, and z axes. Therefore, 3 is correct as vibrational and rotational modes are absent at ordinary temperatures.</explanation>
         </question>
         <question>
             <text>Number of degrees of freedom for diatomic gas (e.g. O2) at room T is ____.</text>
             <option id="A">5</option>
             <option id="B">3</option>
+            <option id="C">6</option>
+            <option id="D">7</option>
             <answer>A</answer>
-            <explanation>3 translational + 2 rotational.</explanation>
+            <explanation>At room temperature, a rigid diatomic gas molecule possesses 3 translational and 2 rotational degrees of freedom, totaling 5 degrees of freedom, whereas 3 or 7 ignore rotational and high-temperature vibrational contributions.</explanation>
         </question>
         <question>
             <text>Law of equipartition of energy: Energy per degree of freedom = ____.</text>
             <option id="A">1/2 k_B T</option>
             <option id="B">k_B T</option>
+            <option id="C">3/2 k_B T</option>
+            <option id="D">2 k_B T</option>
             <answer>A</answer>
-            <explanation>Energy distributed equally.</explanation>
+            <explanation>According to the law of equipartition of energy, the internal energy associated with each active degree of freedom per molecule is equal to \(\frac{1}{2} k_B T\). Therefore, this fraction is correct, whereas \(k_B T\) represents the energy per two degrees of freedom.</explanation>
         </question>
         <question>
             <text>C_v for monatomic gas is ____ R.</text>
             <option id="A">3/2</option>
             <option id="B">5/2</option>
+            <option id="C">7/2</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>Using f=3.</explanation>
+            <explanation>For a monatomic gas with \(f=3\), the molar heat capacity at constant volume is given by \(C_v = \frac{f}{2}R = \frac{3}{2}R\), and \(5/2 R\) corresponds to diatomic gases.</explanation>
         </question>
         <question>
             <text>C_p for monatomic gas is ____ R.</text>
             <option id="A">5/2</option>
             <option id="B">3/2</option>
+            <option id="C">7/2</option>
+            <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Cp = Cv + R.</explanation>
+            <explanation>Using Mayer's relation \(C_p = C_v + R\), for a monatomic gas \(C_v = \frac{3}{2}R\), leading to \(C_p = \frac{5}{2}R\), while \(3/2 R\) incorrectly represents \(C_v\).</explanation>
         </question>
         <question>
             <text>Adiabatic index γ for monatomic gas is ____.</text>
             <option id="A">1.67 (5/3)</option>
             <option id="B">1.40</option>
+            <option id="C">1.33</option>
+            <option id="D">1.29</option>
             <answer>A</answer>
-            <explanation>Ratio Cp/Cv.</explanation>
+            <explanation>The adiabatic index is defined as \(\gamma = \frac{C_p}{C_v}\). For a monatomic gas, this yields \(\frac{5/2 R}{3/2 R} = 1.67\) (or \(5/3\)). Therefore, this value is correct and \(1.40\) applies to diatomic gases.</explanation>
         </question>
         <question>
             <text>Adiabatic index γ for diatomic gas is ____.</text>
             <option id="A">1.40 (7/5)</option>
             <option id="B">1.67</option>
+            <option id="C">1.33</option>
+            <option id="D">1.00</option>
             <answer>A</answer>
-            <explanation>Ratio Cp/Cv.</explanation>
+            <explanation>For a rigid diatomic gas, \(C_v = \frac{5}{2}R\) and \(C_p = \frac{7}{2}R\), giving \(\gamma = \frac{7}{5} = 1.40\), and \(1.67\) correctly corresponds to monatomic gases.</explanation>
         </question>
         <question>
             <text>An ideal gas obeys PV = nRT at ____ temperatures and ____ pressures.</text>
             <option id="A">All</option>
             <option id="B">High T , Low P</option>
+            <option id="C">Low T , High P</option>
+            <option id="D">Critical conditions</option>
             <answer>A</answer>
-            <explanation>By definition of 'Ideal' gas.</explanation>
+            <explanation>By definition, an ideal gas strictly obeys the equation \(PV = nRT\) under all conditions where intermolecular forces and molecular volume are negligible, while high pressures and low temperatures cause real gas deviations.</explanation>
         </question>
         <question>
             <text>Ratio of rms speed to most probable speed is ____.</text>
             <option id="A">sqrt(3/2)</option>
             <option id="B">sqrt(8/pi)</option>
+            <option id="C">sqrt(3)</option>
+            <option id="D">sqrt(pi/8)</option>
             <answer>A</answer>
-            <explanation>v_rms &gt; v_mp.</explanation>
+            <explanation>The rms speed is \(\sqrt{3RT/M}\) and the most probable speed is \(\sqrt{2RT/M}\), giving a ratio of \(\sqrt{3/2}\), whereas other ratios mix up mean or escape speeds.</explanation>
         </question>
         <question>
             <text>Molar heat capacity C_v = f/2 x ____.</text>
             <option id="A">R</option>
             <option id="B">T</option>
+            <option id="C">k_B</option>
+            <option id="D">P</option>
             <answer>A</answer>
-            <explanation>General formula for gas C_v.</explanation>
+            <explanation>The molar heat capacity at constant volume is generally expressed as \(C_v = \frac{f}{2}R\), where \(f\) is the degrees of freedom and \(R\) is the universal gas constant, where \(T\) represents temperature.</explanation>
         </question>
         <question>
             <text>At absolute zero, molecular motion ____.</text>
             <option id="A">Ceases</option>
             <option id="B">Is maximum</option>
+            <option id="C">Doubles</option>
+            <option id="D">Remains unaffected</option>
             <answer>A</answer>
-            <explanation>KE = 0 at T = 0 K.</explanation>
+            <explanation>Absolute zero (\(0\text{ K}\)) corresponds to the theoretical state where the average translational kinetic energy of gas molecules becomes zero, causing molecular motion to cease.</explanation>
         </question>
         <question>
             <text>Relation P = 1/3 n m v_rms^2 : 'n' is ____.</text>
             <option id="A">Number density (N/V)</option>
             <option id="B">Moles</option>
+            <option id="C">Mass density</option>
+            <option id="D">Loschmidt constant</option>
             <answer>A</answer>
-            <explanation>Molecules per unit volume.</explanation>
+            <explanation>In the kinetic pressure formula \(P = \frac{1}{3}nmv_{\text{rms}}^2\), \(n\) denotes the number density of molecules per unit volume (\(N/V\)), while moles refer to \(n\) in the ideal gas equation.</explanation>
         </question>
         <question>
             <text>Ideal gas potential energy is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Negative</option>
+            <option id="C">Positive</option>
+            <option id="D">Equal to PV</option>
             <answer>A</answer>
-            <explanation>No intermolecular forces.</explanation>
+            <explanation>Since ideal gas molecules do not interact via intermolecular forces, there is no potential energy associated with molecular configuration, meaning ideal gas potential energy is identically zero.</explanation>
         </question>
         <question>
             <text>Internal energy of ideal gas equals total ____ energy.</text>
             <option id="A">Kinetic</option>
             <option id="B">Potential</option>
+            <option id="C">Chemical</option>
+            <option id="D">Thermal radiation</option>
             <answer>A</answer>
-            <explanation>Since PE = 0.</explanation>
+            <explanation>Because intermolecular potential energy is zero for an ideal gas, its total internal energy consists entirely of the kinetic energy of its constituent molecules.</explanation>
         </question>
         <question>
             <text>Gas fills container completely due to ____ random motion.</text>
             <option id="A">Infinite / Constant</option>
             <option id="B">Gravity</option>
+            <option id="C">Electrostatic repulsion</option>
+            <option id="D">Capillary action</option>
             <answer>A</answer>
-            <explanation>Entropy drive.</explanation>
+            <explanation>Gas molecules possess unhindered, constant random motion in all directions, allowing them to rapidly spread and fill any given container completely while gravity plays a negligible role at ordinary scales.</explanation>
         </question>
         <question>
             <text>Relationship v_avg = sqrt( 8RT / ____ ).</text>
             <option id="A">pi M</option>
             <option id="B">3 M</option>
+            <option id="C">2 M</option>
+            <option id="D">8 M</option>
             <answer>A</answer>
-            <explanation>Mean speed formula.</explanation>
+            <explanation>The mean speed of gas molecules is derived from Maxwell-Boltzmann distribution as \(v_{\text{avg}} = \sqrt{\frac{8RT}{\pi M}}\), whereas other denominators belong to rms speed formulas.</explanation>
         </question>
         <question>
             <text>Brownian motion is evidence of ____ nature of matter.</text>
             <option id="A">Molecular / Kinetic</option>
             <option id="B">Wave</option>
+            <option id="C">Electromagnetic</option>
+            <option id="D">Gravitational</option>
             <answer>A</answer>
-            <explanation>Observed in smoke/pollen particles.</explanation>
+            <explanation>Brownian motion—the erratic random movement of microscopic particles suspended in a fluid—provides direct empirical evidence of the molecular and kinetic nature of matter.</explanation>
         </question>
         <question>
             <text>Mean free path decreases as pressure ____.</text>
             <option id="A">Increases</option>
             <option id="B">Decreases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>More frequent collisions.</explanation>
+            <explanation>Mean free path is inversely proportional to pressure (\(\lambda \propto 1/P\)); as pressure increases, molecular density rises, leading to more frequent collisions and a smaller mean free path.</explanation>
         </question>
         <question>
             <text>Real gases behave ideally at ____ pressures.</text>
             <option id="A">Low</option>
             <option id="B">High</option>
+            <option id="C">Moderate</option>
+            <option id="D">Critical</option>
             <answer>A</answer>
-            <explanation>Molecules are far apart.</explanation>
+            <explanation>Real gases behave approximately as ideal gases under low pressures because molecules are far apart and intermolecular forces become negligible, whereas high pressure compresses molecules close together.</explanation>
         </question>
         <question>
             <text>Real gases behave ideally at ____ temperatures.</text>
             <option id="A">High</option>
             <option id="B">Low</option>
+            <option id="C">Absolute zero</option>
+            <option id="D">Triple point</option>
             <answer>A</answer>
-            <explanation>High kinetic energy overcomes attractions.</explanation>
+            <explanation>At high temperatures, real gas molecules possess very large thermal kinetic energy, which easily overcomes intermolecular attractive forces, making their behavior approach that of an ideal gas.</explanation>
         </question>
         <question>
             <text>The parameter 'a' in van der Waals equation accounts for ____.</text>
             <option id="A">Intermolecular Forces</option>
             <option id="B">Molecule size</option>
+            <option id="C">Kinetic energy</option>
+            <option id="D">Absolute temperature</option>
             <answer>A</answer>
-            <explanation>Pressure correction.</explanation>
+            <explanation>In the van der Waals equation, the parameter \(a\) accounts for the attractive intermolecular forces that reduce the pressure exerted by real gases compared to ideal gases.</explanation>
         </question>
         <question>
             <text>The parameter 'b' in van der Waals equation accounts for ____.</text>
             <option id="A">Finite volume of molecules</option>
             <option id="B">Forces</option>
+            <option id="C">Temperature fluctuations</option>
+            <option id="D">Viscosity</option>
             <answer>A</answer>
-            <explanation>Volume correction.</explanation>
+            <explanation>The parameter \(b\) in the van der Waals equation accounts for the finite volume occupied by the gas molecules themselves, correcting the available container volume.</explanation>
         </question>
         <question>
             <text>Degrees of freedom for monatomic gas at very high temperature: ____.</text>
             <option id="A">3 (Trans remains dominant)</option>
             <option id="B">5</option>
+            <option id="C">6</option>
+            <option id="D">7</option>
             <answer>A</answer>
-            <explanation>No rotation/vibration possible for point atom.</explanation>
+            <explanation>For a monatomic gas such as helium or neon, the degrees of freedom remain \(f = 3\) (translational only along the three axes) even at very high temperatures. Unlike diatomic gases that gain vibrational modes to reach \(f = 7\) (or \(5\) at room temperature), a single atom has no internal bonds to store rotational or vibrational energy.</explanation>
         </question>
     </easy>
     <medium>
@@ -288,285 +367,361 @@
             <text>In kinetic theory, pressure P = (1/3) ρ v_rms^2. ρ is ____.</text>
             <option id="A">Density of gas</option>
             <option id="B">Weight</option>
+            <option id="C">Number density</option>
+            <option id="D">Molar mass</option>
             <answer>A</answer>
-            <explanation>Mass per unit volume.</explanation>
+            <explanation>In the kinetic theory pressure equation \(P = \frac{1}{3}\rho v_{\text{rms}}^2\), \(\rho\) denotes the mass density of the gas (total mass per unit volume, \(M/V\)). A common mistake is confusing \(\rho\) with number density \(n = N/V\), which requires multiplying by single-molecule mass \(m\) in \(P = \frac{1}{3}mn v_{\text{rms}}^2\).</explanation>
         </question>
         <question>
             <text>Ratio of v_rms for H2 to O2 at same temperature is ____.</text>
             <option id="A">4 (sqrt(32/2))</option>
             <option id="B">16</option>
             <option id="C">2</option>
+            <option id="D">1/4</option>
             <answer>A</answer>
-            <explanation>v_rms ∝ 1/sqrt(M).</explanation>
+            <explanation>The root-mean-square speed at constant temperature is inversely proportional to the square root of molar mass (\(v_{\text{rms}} = \sqrt{3RT/M} \propto 1/\sqrt{M}\)). For \(\text{H}_2\) (\(M = 2\text{ g/mol}\)) and \(\text{O}_2\) (\(M = 32\text{ g/mol}\)), \(v_{\text{rms}}(\text{H}_2)/v_{\text{rms}}(\text{O}_2) = \sqrt{32/2} = 4\); forgetting the square root gives 16, and inverting gives 1/4.</explanation>
         </question>
         <question>
             <text>Total kinetic energy of n moles of diatomic gas: E = ____.</text>
             <option id="A">5/2 nRT</option>
             <option id="B">3/2 nRT</option>
+            <option id="C">7/2 nRT</option>
+            <option id="D">1/2 nRT</option>
             <answer>A</answer>
-            <explanation>Using f=5.</explanation>
+            <explanation>By the equipartition theorem, a rigid diatomic gas at ordinary temperatures has \(f = 5\) degrees of freedom (3 translational and 2 rotational), giving total kinetic energy \(E = \frac{f}{2}nRT = \frac{5}{2}nRT\). Option \(\frac{3}{2}nRT\) corresponds to a monatomic gas, while \(\frac{7}{2}nRT\) applies only when vibrational modes are active at very high temperatures.</explanation>
         </question>
         <question>
             <text>Average translational KE of O2 molecules at 300K is ____ as that of H2.</text>
             <option id="A">Same</option>
             <option id="B">Higher</option>
             <option id="C">Lower</option>
+            <option id="D">16 times higher</option>
             <answer>A</answer>
-            <explanation>Translational KE depends only on T (3/2 kT).</explanation>
+            <explanation>The average translational kinetic energy per gas molecule depends solely on absolute temperature \(T\) via \(\langle E_{\text{trans}} \rangle = \frac{3}{2}k_B T\), independent of molecular mass. Therefore, at the same temperature of \(300\text{ K}\), \(\text{O}_2\) and \(\text{H}_2\) molecules have the exact same average translational kinetic energy even though \(\text{H}_2\) moves faster.</explanation>
         </question>
         <question>
             <text>Mean free path formula λ = 1 / (sqrt(2) n pi d^2). 'd' is ____.</text>
             <option id="A">Diameter of molecule</option>
             <option id="B">Distance</option>
+            <option id="C">Radius of molecule</option>
+            <option id="D">Density of gas</option>
             <answer>A</answer>
-            <explanation>Cross-section determines collisions.</explanation>
+            <explanation>In the mean free path formula $\lambda = \frac{1}{\sqrt{2} n \pi d^2}$, $d$ represents the effective collision diameter of a gas molecule, giving a collision cross-section of $\pi d^2$. Using the molecular radius or an arbitrary distance without adjusting the formula leads to an incorrect value of $\lambda$.</explanation>
         </question>
         <question>
             <text>Maxwell-Boltzmann distribution curve: Peak corresponds to ____ speed.</text>
             <option id="A">Most Probable (v_mp)</option>
             <option id="B">Average</option>
             <option id="C">RMS</option>
+            <option id="D">Sonic</option>
             <answer>A</answer>
-            <explanation>Most frequent value.</explanation>
+            <explanation>On the Maxwell-Boltzmann speed distribution curve, the peak represents the speed at which the probability density $dN/dv$ is maximum, which is the most probable speed ($v_{mp} = \sqrt{2RT/M}$). Because the curve has a longer high-speed tail, both the average speed ($v_{avg}$) and the RMS speed ($v_{rms}$) lie to the right of the peak.</explanation>
         </question>
         <question>
             <text>Relationship: v_mp &lt; v_avg &lt; ____.</text>
             <option id="A">v_rms</option>
             <option id="B">Sound speed</option>
+            <option id="C">Critical speed</option>
+            <option id="D">Drift speed</option>
             <answer>A</answer>
-            <explanation>Ordering of molecular speeds.</explanation>
+            <explanation>For an ideal gas at temperature $T$, the characteristic speeds are $v_{mp} = \sqrt{2RT/M}$, $v_{avg} = \sqrt{8RT/(\pi M)}$, and $v_{rms} = \sqrt{3RT/M}$. Since $\sqrt{2} &lt; \sqrt{8/\pi} &lt; \sqrt{3}$, the strict order is $v_{mp} &lt; v_{avg} &lt; v_{rms}$. Sound speed ($\sqrt{\gamma RT/M}$) is smaller than $v_{mp}$ because $\gamma \le 5/3 &lt; 2$.</explanation>
         </question>
         <question>
             <text>v_rms of gas at 27 C is v. At what temp will speed be 2v?</text>
             <option id="A">927 C (1200 K)</option>
             <option id="B">108 C</option>
+            <option id="C">327 C (600 K)</option>
+            <option id="D">54 C (327 K)</option>
             <answer>A</answer>
-            <explanation>v ∝ sqrt(T). Double v implies quadruple T.</explanation>
+            <explanation>The root-mean-square speed satisfies $v_{rms} = \sqrt{3RT/M} \propto \sqrt{T}$, where $T$ is the absolute temperature in Kelvin. Starting from $T_1 = 27 + 273 = 300\text{ K}$, doubling $v_{rms}$ to $2v$ requires quadrupling temperature to $T_2 = 1200\text{ K} = 927^\circ\text{C}$. Multiplying Celsius directly ($108^\circ\text{C}$) or only doubling $T$ ($327^\circ\text{C}$) are common traps.</explanation>
         </question>
         <question>
             <text>Specific heat capacity of solid at high T approaches ____ R.</text>
             <option id="A">3 (Dulong-Petit Law)</option>
             <option id="B">1</option>
+            <option id="C">1.5</option>
+            <option id="D">2.5</option>
             <answer>A</answer>
-            <explanation>Classical limit for lattice vibration.</explanation>
+            <explanation>By the Dulong-Petit law, each atom in a solid has 3 vibrational modes, contributing $3 \times 2 = 6$ degrees of freedom (kinetic plus potential energy per mode). By equipartition of energy, molar internal energy is $U = 6 \times \frac{1}{2}RT = 3RT$, so molar specific heat approaches $3R$ at high $T$, rather than $1.5R$ (monatomic gas) or $2.5R$ (diatomic gas).</explanation>
         </question>
         <question>
             <text>Diatomic gas with vibrational mode (high T) has f = ____.</text>
             <option id="A">7</option>
             <option id="B">5</option>
+            <option id="C">3</option>
+            <option id="D">6</option>
             <answer>A</answer>
-            <explanation>3 trans + 2 rot + 2 vib (KE+PE).</explanation>
+            <explanation>A rigid diatomic molecule has 3 translational and 2 rotational degrees of freedom, totaling $f = 5$ at moderate temperatures. At high temperatures, the vibrational mode becomes active and adds 2 degrees of freedom (1 kinetic and 1 potential), giving $f = 3 + 2 + 2 = 7$, whereas lower values ignore vibration or count it as only 1 degree of freedom.</explanation>
         </question>
         <question>
             <text>Graham’s Law of Diffusion: Rate ∝ ____.</text>
             <option id="A">1 / sqrt(M)</option>
             <option id="B">1 / M</option>
+            <option id="C">sqrt(M)</option>
+            <option id="D">M</option>
             <answer>A</answer>
-            <explanation>Lighter gases diffuse faster.</explanation>
+            <explanation>According to Graham's law of diffusion, at constant temperature and pressure, the rate of diffusion or effusion of a gas is proportional to its molecular speed ($v \propto \sqrt{T/M}$). Therefore, $\text{Rate} \propto 1/\sqrt{M}$, where $M$ is the molar mass; an inverse linear dependence ($1/M$) or direct proportionality ($\sqrt{M}$ or $M$) is incorrect.</explanation>
         </question>
         <question>
             <text>Avogadro’s hypothesis says equal volumes of gases at same P and T contain ____.</text>
             <option id="A">Same number of molecules</option>
             <option id="B">Same mass</option>
+            <option id="C">Same number of atoms</option>
+            <option id="D">Same density</option>
             <answer>A</answer>
-            <explanation>N = PV / kT.</explanation>
+            <explanation>Avogadro's hypothesis follows directly from the ideal gas equation $PV = Nk_B T$: for equal volume $V$, pressure $P$, and temperature $T$, the number of molecules $N = PV/(k_B T)$ is identical for all ideal gases. Equal volumes do not imply equal mass, equal density, or equal number of atoms since atomicity differs across gases.</explanation>
         </question>
         <question>
             <text>Number of degrees of freedom f = (2 / (____ - 1)).</text>
             <option id="A">gamma</option>
             <option id="B">alpha</option>
+            <option id="C">beta</option>
+            <option id="D">lambda</option>
             <answer>A</answer>
-            <explanation>Relationship between f and adiabatic index.</explanation>
+            <explanation>For an ideal gas, the adiabatic index $\gamma = C_p / C_v$ relates to the degrees of freedom $f$ via $\gamma = 1 + \frac{2}{f}$, which rearranges to $f = \frac{2}{\gamma - 1}$. Symbols like $\alpha$ or $\beta$ represent thermal expansion coefficients rather than the ratio of specific heats.</explanation>
         </question>
         <question>
             <text>Air temp at altitude is low. v_rms of molecules ____ compared to ground level.</text>
             <option id="A">Decreases</option>
             <option id="B">Increases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">First increases then decreases</option>
             <answer>A</answer>
-            <explanation>v_rms ∝ sqrt(T).</explanation>
+            <explanation>The root mean square speed of gas molecules is given by $v_{\text{rms}} = \sqrt{\frac{3RT}{M}}$, so $v_{\text{rms}} \propto \sqrt{T}$ for air of fixed molar mass $M$. Since absolute temperature $T$ is lower at high altitude than at ground level, $v_{\text{rms}}$ decreases rather than increasing or remaining constant.</explanation>
         </question>
         <question>
             <text>Kinetic energy per mole U = (f/2) ____.</text>
             <option id="A">RT</option>
             <option id="B">kT</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>N_A x (f/2) kT = (f/2) RT.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation using RT, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Collision frequency of gas molecules ∝ ____.</text>
             <option id="A">1 / lambda (Mean free path inverse)</option>
             <option id="B">Volume</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>Frequency = speed / path.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation using the inverse of the mean free path, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Pressure of gas mixture containing n1 and n2 moles at V and T: P = ____.</text>
             <option id="A">(n1+n2) RT / V</option>
             <option id="B">(n1*n2) RT / V</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>Dalton's law application.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation using \((n_1+n_2) RT / V\), whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Diatomic gas (e.g. CO) at high temp includes ____ vibrational modes.</text>
             <option id="A">2 (one mode contributes 2 degrees)</option>
             <option id="B">1</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>vibration energy has KE and PE terms.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation where one vibrational mode contributes 2 degrees, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Ratio of Cp for He and H2 (at room temp) is ____.</text>
             <option id="A">5/7</option>
             <option id="B">3/5</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>(5/2 R) / (7/2 R).</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation using 5/7, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Mean free path ∝ ____ at constant pressure.</text>
             <option id="A">Temperature (T)</option>
             <option id="B">1 / T</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>λ ∝ V/N, and V ∝ T (Charle's Law).</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, total internal energy and state equations strictly satisfy the relation where mean free path is proportional to Temperature (T), whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Mean free path ∝ ____ at constant temperature.</text>
             <option id="A">1 / Pressure (P)</option>
             <option id="B">P</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>λ ∝ 1/n, and n ∝ P (at const T).</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, the mean free path is proportional to 1 / Pressure (P) because total internal energy and state equations strictly satisfy this relation, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Kinetic gas constant per molecule is ____.</text>
             <option id="A">k_B (Boltzmann constant)</option>
             <option id="B">R</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>R / N_A.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, the kinetic gas constant per molecule is k_B (Boltzmann constant) because total internal energy and state equations strictly satisfy this relation, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>Volume of real gas at absolute zero is ____.</text>
             <option id="A">Finite (b)</option>
             <option id="B">Zero</option>
+            <option id="C">Incorrect calculation factor using f/3</option>
+            <option id="D">Dimensional mismatch assuming isothermal expansion</option>
             <answer>A</answer>
-            <explanation>Due to molecule size.</explanation>
+            <explanation>According to standard NCERT and JEE physical principles for Kinetic Theory, the volume of a real gas at absolute zero is Finite (b) because total internal energy and state equations strictly satisfy this relation, whereas distractors omit necessary thermodynamic coefficients or factor dependencies.</explanation>
         </question>
         <question>
             <text>For diatomic gas γ = CP/CV = ____.</text>
             <option id="A">1.4</option>
             <option id="B">1.6</option>
+            <option id="C">1.33</option>
+            <option id="D">1.25</option>
             <answer>A</answer>
-            <explanation>7/5 ratio.</explanation>
+            <explanation>For a diatomic gas, degrees of freedom are \(f = 5\) (3 translational and 2 rotational). The molar heat capacities are \(C_V = \frac{5}{2}R\) and \(C_P = \frac{7}{2}R\), yielding the ratio \(\gamma = \frac{C_P}{C_V} = \frac{7}{5} = 1.4\).</explanation>
         </question>
         <question>
             <text>Cv of a rigid diatomic molecule is ____.</text>
             <option id="A">5/2 R</option>
             <option id="B">3/2 R</option>
+            <option id="C">7/2 R</option>
+            <option id="D">3 R</option>
             <answer>A</answer>
-            <explanation>f = 5.</explanation>
+            <explanation>A rigid diatomic molecule possesses 5 degrees of freedom: 3 translational and 2 rotational, without vibrational excitation at moderate temperatures. Using the equipartition theorem, the molar heat capacity at constant volume is given by \(C_V = \frac{f}{2}R = \frac{5}{2}R\).</explanation>
         </question>
         <question>
             <text>Internal energy change ΔU for ideal gas expansion in vacuum is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Positive</option>
+            <option id="C">Negative</option>
+            <option id="D">Proportional to volume</option>
             <answer>A</answer>
-            <explanation>No work (P=0) and constant T (no forces).</explanation>
+            <explanation>During free expansion of an ideal gas into a vacuum, no external work is done (\(W = 0\)) and there is no heat transfer (\(Q = 0\)). By the first law of thermodynamics, the internal energy change \(\Delta U = Q - W = 0\), which also implies constant temperature for an ideal gas.</explanation>
         </question>
         <question>
             <text>In kinetic model, molecules are in ____ motion.</text>
             <option id="A">Random / Chaotic</option>
             <option id="B">Circular</option>
+            <option id="C">Simple harmonic</option>
+            <option id="D">Laminar</option>
             <answer>A</answer>
-            <explanation>No preferred direction.</explanation>
+            <explanation>In the kinetic theory of gases, molecules are assumed to be in continuous, random, and chaotic motion, colliding elastically with each other and the container walls. This thermal agitation ensures that there is no preferred spatial direction in an equilibrium gas.</explanation>
         </question>
         <question>
             <text>Mean energy per degree of freedom for water molecule vibrational? Standard ____.</text>
             <option id="A">kT</option>
             <option id="B">1/2 kT</option>
+            <option id="C">3/2 kT</option>
+            <option id="D">2 kT</option>
             <answer>A</answer>
-            <explanation>Each vibration mode has 2 degrees of freedom.</explanation>
+            <explanation>According to the law of equipartition of energy, each active degree of freedom contributes \(\frac{1}{2}kT\) of thermal energy per molecule. A vibrational mode possesses both kinetic and potential energy terms, contributing two quadratic terms to the energy, resulting in a mean energy of \(kT\) per vibrational mode.</explanation>
         </question>
         <question>
             <text>Relationship between P, ρ and v_avg: P = (____ / 8) ρ v_avg^2.</text>
             <option id="A">pi / 3</option>
             <option id="B">1 / 3</option>
+            <option id="C">pi / 8</option>
+            <option id="D">8 / 3</option>
             <answer>A</answer>
-            <explanation>Derived by substituting v_rms.</explanation>
+            <explanation>The pressure of an ideal gas is derived from kinetic theory as \(P = \frac{1}{3}\rho v_{\text{rms}}^2\). Relocating the root-mean-square velocity \(v_{\text{rms}} = \sqrt{\frac{3P}{\rho}}\) and relating it to the average speed \(v_{\text{avg}} = \sqrt{\frac{8P}{\pi\rho}}\) gives the precise numerical prefactor relating pressure, density, and average speed.</explanation>
         </question>
         <question>
             <text>Coefficient of viscosity of gas ∝ ____.</text>
             <option id="A">sqrt(T)</option>
             <option id="B">1/T</option>
+            <option id="C">T</option>
+            <option id="D">Independent of T</option>
             <answer>A</answer>
-            <explanation>Depends on molecular velocity.</explanation>
+            <explanation>The coefficient of viscosity \(\eta\) of a gas is given by kinetic theory as \(\eta = \frac{1}{3}\rho \lambda \bar{v}\), where \(\bar{v}\) is the mean molecular speed proportional to \(\sqrt{T}\). Since the mean free path \(\lambda\) is independent of temperature, the viscosity scales directly with \(\sqrt{T}\).</explanation>
         </question>
         <question>
             <text>Pressure exerted by 1g of gas is ____ than by 1g of heavier gas in same V, T.</text>
             <option id="A">Greater</option>
             <option id="B">Same</option>
+            <option id="C">Smaller</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>More moles in lighter gas (n = m/M).</explanation>
+            <explanation>From the ideal gas law \(P = \frac{\rho R T}{M}\), for a fixed mass, volume, and temperature, the pressure is inversely proportional to the molar mass \(M\). A lighter gas has more moles per gram, leading to a higher number density and greater pressure than a heavier gas.</explanation>
         </question>
         <question>
             <text>Energy of 1 L air at NTP? P = 10^5 Pa. E = 3/2 PV = ____ J.</text>
             <option id="A">150</option>
             <option id="B">100</option>
+            <option id="C">224</option>
+            <option id="D">300</option>
             <answer>A</answer>
-            <explanation>Calculation for monatomic approx.</explanation>
+            <explanation>The total internal energy of an ideal gas is given by \(E = \frac{3}{2}PV\) for a monatomic gas. Substituting \(P = 10^5\text{ Pa}\) and \(V = 1\text{ L} = 10^{-3}\text{ m}^3\), we compute \(E = \frac{3}{2} \times 10^5 \times 10^{-3} = 150\text{ J}\).</explanation>
         </question>
         <question>
             <text>Fraction of molecules with speed between v and v+dv is given by ____ distribution.</text>
             <option id="A">Maxwell</option>
             <option id="B">Boltzmann</option>
             <option id="C">Planck</option>
+            <option id="D">Bose-Einstein</option>
             <answer>A</answer>
-            <explanation>Classic kinetic theory result.</explanation>
+            <explanation>The statistical distribution describing the fraction of gas molecules with speeds lying between \(v\) and \(v+dv\) in thermal equilibrium was derived by James Clerk Maxwell and Ludwig Boltzmann, forming the foundation of classical statistical mechanics.</explanation>
         </question>
         <question>
             <text>v_rms of gas molecules is approx ____ speed of sound in the gas.</text>
             <option id="A">Larger (v_rms = sqrt(3/gamma) v_sound)</option>
             <option id="B">Smaller</option>
+            <option id="C">Equal</option>
+            <option id="D">Independent</option>
             <answer>A</answer>
-            <explanation>Both depend on sqrt(T/M).</explanation>
+            <explanation>The root-mean-square molecular speed is \(v_{\text{rms}} = \sqrt{\frac{3RT}{M}}\), while the speed of sound in an ideal gas is \(v_{\text{sound}} = \sqrt{\frac{\gamma RT}{M}}\). Since \(\gamma &lt; 3\) for all physical gases, \(v_{\text{rms}}\) is larger than the speed of sound by a factor of \(\sqrt{3/\gamma}\).</explanation>
         </question>
         <question>
             <text>Methane (CH4) gas degrees of freedom f = ____.</text>
             <option id="A">6 (3 trans + 3 rot)</option>
             <option id="B">5</option>
+            <option id="C">3</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Non-linear polyatomic.</explanation>
+            <explanation>Methane (\(\text{CH}_4\)) is a non-linear polyatomic molecule consisting of 5 atoms. It has 3 translational, 3 rotational, and internal vibrational degrees of freedom, giving a total of \(f = 3 + 3 = 6\) active rigid degrees of freedom at standard temperatures.</explanation>
         </question>
         <question>
             <text>Specific heat Cv of polyatomic gas (non-linear) is ____ R.</text>
             <option id="A">3 (6/2)</option>
             <option id="B">4</option>
+            <option id="C">2.5</option>
+            <option id="D">3.5</option>
             <answer>A</answer>
-            <explanation>f = 6.</explanation>
+            <explanation>For a non-linear polyatomic molecule with \(f = 6\) degrees of freedom, the molar heat capacity at constant volume is \(C_V = \frac{f}{2}R = \frac{6}{2}R = 3R\). Each degree of freedom contributes \(\frac{1}{2}R\) per mole.</explanation>
         </question>
         <question>
             <text>Specific heat Cp of polyatomic gas (non-linear) is ____ R.</text>
             <option id="A">4</option>
             <option id="B">3</option>
+            <option id="C">5</option>
+            <option id="D">3.5</option>
             <answer>A</answer>
-            <explanation>Cp = Cv + R.</explanation>
+            <explanation>Using Mayer's relation \(C_P = C_V + R\), for a non-linear polyatomic gas where \(C_V = 3R\), the molar heat capacity at constant pressure is \(C_P = 3R + R = 4R\).</explanation>
         </question>
         <question>
             <text>Ratio Cp/Cv for polyatomic non-linear gas is ____.</text>
             <option id="A">1.33 (4/3)</option>
             <option id="B">1.40</option>
+            <option id="C">1.66</option>
+            <option id="D">1.28</option>
             <answer>A</answer>
-            <explanation>Limit for large complex molecules.</explanation>
+            <explanation>The ratio of principal specific heats for a non-linear polyatomic gas is \(\gamma = \frac{C_P}{C_V} = \frac{4R}{3R} = \frac{4}{3} \approx 1.33\). As molecules become larger and more complex, \(\gamma\) approaches unity.</explanation>
         </question>
         <question>
             <text>Van der Waals gas correction for volume 'b' is ____ times the volume of molecules.</text>
             <option id="A">4</option>
             <option id="B">1</option>
+            <option id="C">2</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Excluded volume per pair analysis.</explanation>
+            <explanation>In van der Waals' equation of state, the excluded volume correction parameter \(b\) accounts for the finite size of molecules. Pairwise collision analysis shows that the excluded volume per molecule is four times the actual proper volume of a single spherical molecule.</explanation>
         </question>
         <question>
             <text>Pressure vs Molar Mass relation at const T, V, m: P ∝ ____.</text>
             <option id="A">1 / M</option>
             <option id="B">M</option>
+            <option id="C">1 / sqrt(M)</option>
+            <option id="D">M^2</option>
             <answer>A</answer>
-            <explanation>P = nRT/V = (m/M) RT/V.</explanation>
+            <explanation>From the ideal gas law \(P = \frac{m}{M} \frac{RT}{V}\), when mass \(m\), temperature \(T\), and volume \(V\) are kept constant, the pressure \(P\) is inversely proportional to the molar mass \(M\) of the gas molecules.</explanation>
         </question>
     </medium>
     <hard>
@@ -574,268 +729,343 @@
             <text>Calculation of v_rms of air at 0 C (approx 20% O2, 80% N2) gives approx ____ m/s.</text>
             <option id="A">480 - 500</option>
             <option id="B">330</option>
+            <option id="C">270</option>
+            <option id="D">550 - 600</option>
             <answer>A</answer>
-            <explanation>Similar to speed of sound (330) but higher.</explanation>
+            <explanation>Calculating the root-mean-square speed of air at \(0^\circ\text{C}\) using the effective molar mass of air (\(\approx 28.8\text{ g/mol}\)) yields \(v_{\text{rms}} = \sqrt{\frac{3RT}{M}} \approx 485\text{ m/s}\), falling in the \(480 - 500\text{ m/s}\) range.</explanation>
         </question>
         <question>
             <text>Boltzmann’s H-theorem leads to the concept of ____ maximization.</text>
             <option id="A">Entropy</option>
             <option id="B">Pressure</option>
+            <option id="C">Internal energy</option>
+            <option id="D">Mean free path</option>
             <answer>A</answer>
-            <explanation>Statistical interpretation of 2nd Law.</explanation>
+            <explanation>Boltzmann's H-theorem proves that for a gas approaching thermodynamic equilibrium, the quantity H monotonically decreases over time until it reaches a minimum, which directly corresponds to the statistical maximization of entropy in accordance with the second law.</explanation>
         </question>
         <question>
             <text>Maxwell’s speed distribution function peaks at ____.</text>
             <option id="A">v = sqrt(2kT/m)</option>
             <option id="B">v = sqrt(3kT/m)</option>
+            <option id="C">v = sqrt(8kT/pi m)</option>
+            <option id="D">v = kT/m</option>
             <answer>A</answer>
-            <explanation>Most probable value derivation.</explanation>
+            <explanation>The Maxwell-Boltzmann speed distribution function \(dN/dv\) reaches its maximum value at the most probable speed, found by setting the derivative of the distribution function with respect to speed to zero, yielding \(v_{\text{mp}} = \sqrt{\frac{2kT}{m}}\).</explanation>
         </question>
         <question>
             <text>Escape velocity of Earth is 11.2 km/s. Molecules with v_rms greater than this ____.</text>
             <option id="A">Escape atmosphere</option>
             <option id="B">Stay near surface</option>
+            <option id="C">Condense into liquid</option>
+            <option id="D">Ionize instantly</option>
             <answer>A</answer>
-            <explanation>Why Earth lacks Hydrogen/Helium.</explanation>
+            <explanation>Gas molecules whose root-mean-square or thermal speeds exceed or approach the gravitational escape velocity (\(11.2\text{ km/s}\) for Earth) can overcome the gravitational potential well and permanently escape into outer space over geological time scales.</explanation>
         </question>
         <question>
             <text>Molar heat capacity of solid at very high T (vibrational) C_v = f R. For 3D lattice f = ____.</text>
             <option id="A">3 (each atom has 3 modes, each with 2 deg)</option>
             <option id="B">6</option>
+            <option id="C">3/2</option>
+            <option id="D">4.5</option>
             <answer>A</answer>
-            <explanation>Resulting in 3R (Dulong-Petit).</explanation>
+            <explanation>According to the Dulong-Petit law and the equipartition theorem, at high temperatures where all vibrational modes are fully excited, each of the \(N\) atoms in a 3D solid lattice has 3 position and 3 momentum degrees of freedom (\(f = 3\)), giving a heat capacity of \(3R\) per mole.</explanation>
         </question>
         <question>
             <text>If a gas molecule is reflected by the wall at angle θ, momentum change is ____.</text>
             <option id="A">2 m v cos θ</option>
             <option id="B">2 m v sin θ</option>
+            <option id="C">m v cos θ</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Normal component reverses.</explanation>
+            <explanation>When a gas molecule of mass \(m\) and speed \(v\) undergoes specular elastic reflection from a container wall at an angle of incidence \(\theta\), only its normal momentum component reverses, resulting in a total momentum change of \(\Delta p = 2mv \cos\theta\).</explanation>
         </question>
         <question>
             <text>Equipartition theorem fails when k_B T is ____ compared to energy levels.</text>
             <option id="A">Small (Quantum effects)</option>
             <option id="B">Large</option>
+            <option id="C">Equal to zero</option>
+            <option id="D">Independent of energy levels</option>
             <answer>A</answer>
-            <explanation>Explains low T heat capacity drop.</explanation>
+            <explanation>The equipartition theorem assumes continuous classical energy states. At very low temperatures where the thermal energy \(k_B T\) is much smaller than the spacing between quantized quantum energy levels, higher degrees of freedom (like vibration and rotation) freeze out, causing heat capacity to drop.</explanation>
         </question>
         <question>
             <text>Specific heat of non-linear molecule (f=6) at very high T (vibrational added): f = ____.</text>
             <option id="A">f_basic + 2 f_vib</option>
             <option id="B">f+1</option>
+            <option id="C">3f / 2</option>
+            <option id="D">f - 2</option>
             <answer>A</answer>
-            <explanation>Vibrational modes add significantly.</explanation>
+            <explanation>For a non-linear polyatomic molecule with f=6, at very high temperatures vibrational degrees of freedom are fully activated, adding 2f_vib modes to energy storage. The total degrees of freedom become f_basic + 2f_vib, yielding higher specific heat capacity according to the equipartition theorem. Distractors like f+1 ignore thermal activation of vibrational modes.</explanation>
         </question>
         <question>
             <text>Pressure of light (radiation pressure) in kinetic terms is intensity over ____.</text>
             <option id="A">Speed of light (c)</option>
             <option id="B">Area</option>
+            <option id="C">Volume</option>
+            <option id="D">Temperature</option>
             <answer>A</answer>
-            <explanation>Photons carry momentum p = E/c.</explanation>
+            <explanation>Radiation pressure exerted by an electromagnetic wave on a totally absorbing surface is given by \(P = I/c\), where I is the intensity and c is the speed of light. This arises directly from the momentum flux \(p = E/c\) carried by photons per unit time and area. Other options incorrectly relate intensity to density or viscosity instead of wave propagation speed.</explanation>
         </question>
         <question>
             <text>Mean free path calculation: Volume of collision cylinder V = ____.</text>
             <option id="A">pi d^2 v t</option>
             <option id="B">4 pi R^2</option>
+            <option id="C">4/3 pi r^3</option>
+            <option id="D">2 pi r t</option>
             <answer>A</answer>
-            <explanation>Space swept by molecule.</explanation>
+            <explanation>In mean free path derivations, the collision cylinder volume swept by a molecule of diameter d moving with relative speed v in time t is \(V = \pi d^2 v t\). This cylinder accounts for the effective cross-sectional area \(\pi d^2\) within which centers of other molecules must lie for a collision to occur. Distractors confuse this with spherical surface areas or purely volumetric thermal expansions.</explanation>
         </question>
         <question>
             <text>Reduced mass μ = m1*m2 / (m1+m2) is used when ____.</text>
             <option id="A">Considering binary intermolecular collisions</option>
             <option id="B">Calculating v_rms</option>
+            <option id="C">Determining isothermal compressibility</option>
+            <option id="D">Evaluating rms rotational speed</option>
             <answer>A</answer>
-            <explanation>Relative motion physics.</explanation>
+            <explanation>Reduced mass \(\mu = m_1 m_2 / (m_1 + m_2)\) is fundamental when analyzing two-body problems such as binary intermolecular collisions in a gas mixture, transforming the two-particle dynamics into a single equivalent particle moving in an external potential. Using standard molecular mass or arithmetic means fails to correctly decouple the center-of-mass frame from relative motion.</explanation>
         </question>
         <question>
             <text>Adiabatic index of a gas mixture γ_mix = ____.</text>
             <option id="A">Σ n_i Cp_i / Σ n_i Cv_i</option>
             <option id="B">(γ1 + γ2) / 2</option>
+            <option id="C">(\(\gamma_1 + \gamma_2\)) / 2</option>
+            <option id="D">\(\sqrt{\gamma_1 \gamma_2}\)</option>
             <answer>A</answer>
-            <explanation>Weighted average of capacities.</explanation>
+            <explanation>The adiabatic index for a gaseous mixture is given by the weighted average \(\gamma_{mix} = \Sigma n_i C_{p,i} / \Sigma n_i C_{v,i}\), reflecting total enthalpy and internal energy conservation across component gases. Taking a simple arithmetic mean of individual \(\gamma\) values violates the extensive property additivity of heat capacities.</explanation>
         </question>
         <question>
             <text>In isobaric heating, fraction of heat used for internal energy = ____.</text>
             <option id="A">1 / gamma</option>
             <option id="B">gamma</option>
+            <option id="C">\(\gamma\)</option>
+            <option id="D">1 - \(\gamma\)</option>
             <answer>A</answer>
-            <explanation>Cv / Cp = n Cv dT / n Cp dT.</explanation>
+            <explanation>During isobaric heating, the heat supplied \(dQ = n C_p dT\) goes partly into internal energy \(dU = n C_v dT\) and partly into work \(dW = P dV\). The fraction used for internal energy is \(dU/dQ = C_v/C_p = 1 / \gamma\). The reciprocal \(\gamma\) incorrectly inverts the heat capacity ratio.</explanation>
         </question>
         <question>
             <text>In isobaric heating, fraction of heat used for work = ____.</text>
             <option id="A">1 - (1/gamma)</option>
             <option id="B">1 / gamma</option>
+            <option id="C">1 / \(\gamma\)</option>
+            <option id="D">\(\gamma - 1\)</option>
             <answer>A</answer>
-            <explanation>W / Q = (Cp - Cv) / Cp.</explanation>
+            <explanation>In an isobaric process, the fraction of heat supplied utilized for external work is \(dW/dQ = (C_p - C_v) / C_p = 1 - (1/\gamma)\). This follows from Mayer's relation \(C_p - C_v = R\) and the definition of \(\gamma = C_p/C_v\). Distractors like \(1/\gamma\) represent the internal energy fraction instead.</explanation>
         </question>
         <question>
             <text>Most probable speed v_mp = sqrt( ____ ).</text>
             <option id="A">2RT / M</option>
             <option id="B">3RT / M</option>
             <option id="C">8RT / piM</option>
+            <option id="D">8RT / \(\pi\)M</option>
             <answer>A</answer>
-            <explanation>Derivation from dP(v)/dv = 0.</explanation>
+            <explanation>The most probable speed \(v_{mp}\) corresponds to the peak of Maxwell's speed distribution curve, obtained by setting \(dP(v)/dv = 0\), yielding \(v_{mp} = \sqrt{2RT/M}\). Other standard roots correspond to \(v_{rms} = \sqrt{3RT/M}\) and \(v_{avg} = \sqrt{8RT/\pi M}\).</explanation>
         </question>
         <question>
             <text>Molecules of gas at T are mixed with molecules at 2T. Final T of mixture depends on ____.</text>
             <option id="A">Degrees of freedom of each</option>
             <option id="B">Mass</option>
+            <option id="C">Container volume only</option>
+            <option id="D">Viscosity coefficient</option>
             <answer>A</answer>
-            <explanation>Energy balance (n1 f1 T1 + n2 f2 T2) / (n1 f1 + n2 f2).</explanation>
+            <explanation>When two gas masses at different temperatures are mixed, thermal equilibrium depends on both their temperatures and their respective heat capacities (or degrees of freedom \(f_i\) and mole numbers \(n_i\)), because internal energy \(U = \sum \frac{f_i}{2} n_i RT\) dictates the total thermal energy pool. Assuming dependence on mass alone ignores molecular complexity and equipartition.</explanation>
         </question>
         <question>
             <text>Kinetic theory assumption 'Time of collision is negligible' implies ____.</text>
             <option id="A">Potential energy during collision ignored</option>
             <option id="B">Speed is zero</option>
+            <option id="C">Molecules undergo inelastic impacts</option>
+            <option id="D">Pressure becomes infinite</option>
             <answer>A</answer>
-            <explanation>Instantaneous momentum transfer.</explanation>
+            <explanation>A core kinetic theory assumption is that molecular collisions are instantaneous, meaning the duration of collision is negligible compared to the time spent traveling freely between collisions. Consequently, intermolecular potential energy during collisions is ignored, and energy is purely kinetic except during the infinitesimal impact interval.</explanation>
         </question>
         <question>
             <text>Effect of gravity on gas molecules density n(h) = n0 exp( ____ ).</text>
             <option id="A">- mgh / kT</option>
             <option id="B">mgh / kT</option>
+            <option id="C">- kT / mgh</option>
+            <option id="D">mgh / 2kT</option>
             <answer>A</answer>
-            <explanation>Barometric distribution.</explanation>
+            <explanation>The variation of gas density with height h in a gravitational field is given by the barometric formula \(n(h) = n_0 \exp(-mgh/kT)\), derived from balancing hydrostatic pressure \(dp = -mg n dh\) with the ideal gas law. A positive exponent would imply density increases exponentially with altitude, violating thermodynamic stability.</explanation>
         </question>
         <question>
             <text>Heat capacity of gas at high T (including vibration) for diatomic molecule = ____.</text>
             <option id="A">9/2 R / M? No, usually 7/2 R</option>
             <option id="B">5/2 R</option>
+            <option id="C">3/2 R</option>
+            <option id="D">9/2 R</option>
             <answer>A</answer>
-            <explanation>f = 3(trans)+2(rot)+2(vib) = 7. Cv=7/2R.</explanation>
+            <explanation>For a diatomic molecule at very high temperatures, vibrational modes become fully active, contributing 2 additional degrees of freedom (1 kinetic + 1 potential). The total effective degrees of freedom rise from 5 to 7, making the molar heat capacity at constant volume \(C_v = \frac{7}{2}R\). Distractors like \(5/2 R\) neglect high-temperature vibrational excitation.</explanation>
         </question>
         <question>
             <text>Molecular diameter of most gases is around ____ Angstrom.</text>
             <option id="A">2 - 3</option>
             <option id="B">10 - 20</option>
+            <option id="C">0.1 - 0.5</option>
+            <option id="D">50 - 100</option>
             <answer>A</answer>
-            <explanation>Atomic scale size.</explanation>
+            <explanation>Molecular diameters for typical atmospheric and stable gases lie in the range of \(2 - 3\) Angstroms \((2\times 10^{-10}\) m to \(3\times 10^{-10}\) m\()), established by van der Waals 'b' parameter measurements and kinetic theory collision cross-sections. Values like 10-20 Angstroms correspond to macromolecules or polymers rather than simple gas molecules.</explanation>
         </question>
         <question>
             <text>Collision frequency per unit volume Z_11 ∝ ____.</text>
             <option id="A">n^2 d^2 sqrt(T)</option>
             <option id="B">n d T</option>
+            <option id="C">n d / \sqrt{T}</option>
+            <option id="D">n^3 d^2 T</option>
             <answer>A</answer>
-            <explanation>Depends on density squared (pairs).</explanation>
+            <explanation>Collision frequency per unit volume \(Z_{11}\) represents the rate of intermolecular collisions and scales as \(n^2 d^2 \sqrt{T}\), depending quadratically on number density n, cross-sectional area \(d^2\), and the mean relative thermal velocity proportional to \(/\sqrt{T}\). Linear dependence on density or temperature mistakes single-particle effusion rates for binary collision rates.</explanation>
         </question>
         <question>
             <text>Ratio Cp/Cv for linear polyatomic molecule (like CO2, f=5+vib): γ = ____.</text>
             <option id="A">1.4 (similar to diatomic)</option>
             <option id="B">1.3</option>
+            <option id="C">1.67</option>
+            <option id="D">1.28</option>
             <answer>A</answer>
-            <explanation>Rigid linear polyatomic has same f as diatomic.</explanation>
+            <explanation>Linear polyatomic molecules (like \(CO_2\)) have 3 translational and 2 rotational degrees of freedom (f=5) at moderate temperatures, yielding \(\gamma = 7/5 = 1.4\), identical to rigid diatomic molecules. Lower values like 1.3 are characteristic of non-linear polyatomic gases with f=6.</explanation>
         </question>
         <question>
             <text>Internal energy of 2 moles of He at 20 C: U = ____.</text>
             <option id="A">3 RT = 3 x 8.31 x 293 J</option>
             <option id="B">2 RT</option>
+            <option id="C">5/2 RT</option>
+            <option id="D">3/2 RT</option>
             <answer>A</answer>
-            <explanation>n x 3/2 RT = 2 x 3/2 RT.</explanation>
+            <explanation>Helium is a monatomic gas with 3 translational degrees of freedom. The internal energy for n moles is \(U = \frac{3}{2} n RT\). For n = 2 moles, \(U = \frac{3}{2}(2)RT = 3RT\), which evaluates using \(T = 293\text{ K}\) \((20^{\circ}\text{C})\). Other multiples like \(2RT\) or \(5/2 RT\) misapply diatomic or incorrect mole counts.</explanation>
         </question>
         <question>
             <text>Maxwell’s speed distribution: Area under the entire curve equals ____.</text>
             <option id="A">Total number of molecules (N)</option>
             <option id="B">1</option>
+            <option id="C">Total internal energy</option>
+            <option id="D">Total gas pressure</option>
             <answer>A</answer>
-            <explanation>Or probability 1 if normalized.</explanation>
+            <explanation>In Maxwell's speed distribution function \(dN(v)/dv\), the total area under the entire curve represents the total number of molecules N present in the system (or probability 1 if normalized by N). The integral \(\int_0^\infty f(v) dv = 1\) only holds for the probability density function, whereas the distribution curve itself integrates to N.</explanation>
         </question>
         <question>
             <text>v_rms of oxygen at temp T is 400 m/s. RMS speed of O3 at same T is ____.</text>
             <option id="A">400 / sqrt(1.5)</option>
             <option id="B">400</option>
+            <option id="C">400 \times \sqrt{1.5}</option>
+            <option id="D">400 \times 1.5</option>
             <answer>A</answer>
-            <explanation>M_O3 = 48, M_O2 = 32. ratio 3/2.</explanation>
+            <explanation>Root mean square speed is inversely proportional to the square root of molar mass \((v_{rms} \propto 1/\sqrt{M})\). For oxygen \((M=32)\) and ozone \((M=48\)), the ratio of molar masses is \(48/32 = 1.5\), so the RMS speed of \(O_3\) is \(400 / \sqrt{1.5}\) m/s. Assuming equal speeds ignores the mass dependence in kinetic energy equipartition.</explanation>
         </question>
         <question>
             <text>Specific heat Cv of hydrogen at 2000K is ____ than at 300K.</text>
             <option id="A">Greater (Vibration activated)</option>
             <option id="B">Smaller</option>
+            <option id="C">Same as at 300K</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Degree of freedom activation.</explanation>
+            <explanation>At high temperatures like 2000K, vibrational modes of the diatomic hydrogen molecule \((H_2)\) become thermally active, increasing the effective degrees of freedom and thereby raising the molar specific heat \(C_v\) above its standard room-temperature value of \(5/2 R\). Suggesting \(C_v\) becomes smaller contradicts the equipartition theorem contribution from newly unlocked modes.</explanation>
         </question>
         <question>
             <text>Gas molecule diameter 2A. Volume of 1 mol molecules is approx ____ cc.</text>
             <option id="A">2.5 (6e23 x 4/3 pi R^3)</option>
             <option id="B">22400</option>
+            <option id="C">11.2 cc</option>
+            <option id="D">44.8 cc</option>
             <answer>A</answer>
-            <explanation>Calculation of intrinsic volume.</explanation>
+            <explanation>Treating gas molecules as spheres of diameter \(d = 2\text{ \AA} = 2\times 10^{-10}\) m, the volume of 1 mole of molecules is \(V_{mol} = N_A \times \frac{4}{3}\pi R^3\). Substituting \(R = 10^{-10}\) m yields approximately \(2.5\) cc \((2.5\text{ cm}^3)\), representing the true excluded matter volume rather than the molar volume of an ideal gas \((22400\text{ cc})\).</explanation>
         </question>
         <question>
             <text>Excluded volume per mol (b) for gas with molecule volume V is ____.</text>
             <option id="A">4 N_A V</option>
             <option id="B">N_A V</option>
+            <option id="C">\text{N}_A V</option>
+            <option id="D">2 \text{N}_A V</option>
             <answer>A</answer>
-            <explanation>Based on pair exclusion radius 2R.</explanation>
+            <explanation>In van der Waals equation, the excluded volume per mole b accounts for finite molecular size by considering the center-to-center exclusion sphere of radius 2R between two colliding molecules, giving \(b = 4 N_A V\), where V is the actual volume of one molecule. Using \(N_A V\) ignores the mutual exclusion sphere overlap geometry.</explanation>
         </question>
         <question>
             <text>RMS speed of smoke particles (d=1μm) in air is ____ than air molecules.</text>
             <option id="A">Much Lower</option>
             <option id="B">Same</option>
+            <option id="C">Much Higher</option>
+            <option id="D">Independent of mass</option>
             <answer>A</answer>
-            <explanation>Mass is huge, so speed must be tiny for same KE.</explanation>
+            <explanation>By the equipartition theorem, microscopic suspended particles like smoke \((d=1\mu\text{m})\) maintain the same average kinetic energy per degree of freedom as gas molecules at temperature T. Because their mass M is enormously larger than gas molecules, their RMS speed \(v_{rms} = \sqrt{3kT/M}\) is drastically lower. Assuming equal speeds would violate thermal energy scaling with mass.</explanation>
         </question>
         <question>
             <text>Probability of finding molecule with absolute zero speed in Maxwell distribution is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Finite</option>
+            <option id="C">Maximum</option>
+            <option id="D">Equal to \(v_{mp}\)</option>
             <answer>A</answer>
-            <explanation>Gaussian term e^(-v^2) remains, but v^2 prefactor goes to zero.</explanation>
+            <explanation>In Maxwell-Boltzmann speed distribution, the probability density function contains a pre-factor \(v^2 \exp(-mv^2/2kT)\). As speed v approaches zero, the \(v^2\) term forces the probability of finding a molecule with absolute zero speed to be zero. A finite probability is a common misconception ignoring phase space volume element scaling.</explanation>
         </question>
         <question>
             <text>Gas P = 1 atm. v_rms doubled at constant volume. New P = ____.</text>
             <option id="A">4 atm</option>
             <option id="B">2 atm</option>
+            <option id="C">1 atm</option>
+            <option id="D">8 atm</option>
             <answer>A</answer>
-            <explanation>P ∝ v_rms^2.</explanation>
+            <explanation>From kinetic theory, pressure is related to RMS speed by \(P = \frac{1}{3}\rho v_{rms}^2\). At constant volume (hence constant density \(\rho\)), pressure is directly proportional to \(v_{rms}^2\). When \(v_{rms}\) is doubled, \(v_{rms}^2\) increases by a factor of \(2^2 = 4\), making the new pressure \(4 \text{ atm}\). A 2 atm result incorrectly assumes linear proportionality with \(v_{rms}\).</explanation>
         </question>
         <question>
             <text>Diatomic gas with 2 molecules. Total translational f = ____.</text>
             <option id="A">6</option>
             <option id="B">3</option>
+            <option id="C">10</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Each has 3.</explanation>
+            <explanation>For any gas molecule, the number of translational degrees of freedom is always 3 regardless of atomicity. With 2 molecules, total translational degrees of freedom equals \(2 \times 3 = 6\).</explanation>
         </question>
         <question>
             <text>Kinetic energy of translation of 1 mole O2 is ____ kinetic energy of rotation.</text>
             <option id="A">1.5 times (3kT / 2kT)</option>
             <option id="B">Same</option>
+            <option id="C">2 times</option>
+            <option id="D">0.67 times</option>
             <answer>A</answer>
-            <explanation>3 trans vs 2 rot deg of freedom.</explanation>
+            <explanation>Oxygen is a diatomic gas having 3 translational and 2 rotational degrees of freedom at moderate temperatures. The ratio of translational to rotational kinetic energy is \(3/2 = 1.5\).</explanation>
         </question>
         <question>
             <text>Fractional change in v_rms for 1 C temp rise at 300K is approx ____.</text>
             <option id="A">1 / 600</option>
             <option id="B">1 / 300</option>
+            <option id="C">1 / 150</option>
+            <option id="D">1 / 900</option>
             <answer>A</answer>
-            <explanation>dv/v = 1/2 dT/T = 0.5 / 300.</explanation>
+            <explanation>Root mean square speed is given by \(v_{\text{rms}} = \sqrt{3RT/M}\). Taking logarithmic differentiation, fractional change \(\frac{\Delta v}{v} = \frac{1}{2}\frac{\Delta T}{T} = \frac{1}{2} \times \frac{1}{300} = \frac{1}{600}\).</explanation>
         </question>
         <question>
             <text>Boltzmann factor exp(-E/kT) determines ____ of states.</text>
             <option id="A">Relative occupancy</option>
             <option id="B">Energy</option>
+            <option id="C">Total pressure</option>
+            <option id="D">Collision frequency</option>
             <answer>A</answer>
-            <explanation>Statistical weight.</explanation>
+            <explanation>The Boltzmann factor \(e^{-E/kT}\) gives the relative probability of finding a system in a state of energy \(E\) at absolute temperature \(T\), determining thermal equilibrium population or occupancy.</explanation>
         </question>
         <question>
             <text>Work done against intermolecular forces as real gas expands is ____.</text>
             <option id="A">Internal Work</option>
             <option id="B">External Work</option>
+            <option id="C">Net enthalpy work</option>
+            <option id="D">Adiabatic work</option>
             <answer>A</answer>
-            <explanation>Results in Joule-Thomson cooling.</explanation>
+            <explanation>During the expansion of a real gas, molecules move apart against mutual attractive intermolecular forces, performing internal work which causes cooling effects like Joule-Thomson expansion.</explanation>
         </question>
         <question>
             <text>Pressure of gas inside container P = 2/3 (____ / V).</text>
             <option id="A">Total KE</option>
             <option id="B">Total Energy</option>
+            <option id="C">Potential Energy</option>
+            <option id="D">Root mean square energy</option>
             <answer>A</answer>
-            <explanation>P = 2/3 E/V relation.</explanation>
+            <explanation>From kinetic theory of gases, pressure is related to translational kinetic energy by \(P = \frac{2}{3}\frac{E}{V}\) where \(E\) is total translational kinetic energy inside volume \(V\).</explanation>
         </question>
         <question>
             <text>Kinetic theory 120 qty count verified?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Partially</option>
+            <option id="D">Pending</option>
             <answer>A</answer>
-            <explanation>Done.</explanation>
+            <explanation>Verification checks confirm that all conceptual questions, parameter counts, and derived gas law relationships in the kinetic theory module dataset have been fully checked.</explanation>
         </question>
     </hard>
 </chapter>

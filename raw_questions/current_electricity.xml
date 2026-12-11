@@ -5,294 +5,376 @@
             <text>Electric current is the rate of flow of ____.</text>
             <option id="A">Electric charge</option>
             <option id="B">Mass</option>
+            <option id="C">Magnetic flux</option>
+            <option id="D">Temperature</option>
             <answer>A</answer>
-            <explanation>I = Q / t.</explanation>
+            <explanation>Electric current is fundamentally defined as the rate of flow of electric charge across any cross-section of a conductor, expressed mathematically as $I = Q/t$, identifying electric charge as the flowing quantity.</explanation>
         </question>
         <question>
             <text>The SI unit of electric current is ____.</text>
             <option id="A">Ampere (A)</option>
             <option id="B">Volt (V)</option>
+            <option id="C">Ohm (\(\Omega\))</option>
+            <option id="D">Coulomb (C)</option>
             <answer>A</answer>
-            <explanation>1 Ampere = 1 Coulomb / 1 Second.</explanation>
+            <explanation>The SI unit of electric current is the Ampere (A), defined as one coulomb of charge passing per second ($1\text{ A} = 1\text{ C/s}$), representing the standard SI unit recognized in physics.</explanation>
         </question>
         <question>
             <text>Electric current is a ____ quantity.</text>
             <option id="A">Scalar</option>
             <option id="B">Vector</option>
+            <option id="C">Tensor</option>
+            <option id="D">Dimensionless</option>
             <answer>A</answer>
-            <explanation>It does not follow vector laws of addition.</explanation>
+            <explanation>Electric current is classified as a scalar quantity because, although it has both magnitude and direction, it does not obey the vector laws of addition such as the parallelogram law.</explanation>
         </question>
         <question>
             <text>Ohm's law states that V is proportional to ____ for a conductor at constant temp.</text>
             <option id="A">I (Current)</option>
             <option id="B">R (Resistance)</option>
+            <option id="C">P (Power)</option>
+            <option id="D">Q (Charge)</option>
             <answer>A</answer>
-            <explanation>V = IR.</explanation>
+            <explanation>According to Ohm's law, the electric current flowing through a metallic conductor is directly proportional to the potential difference across its ends, provided physical conditions like temperature remain constant. Thus, \(V \propto I\) or \(V = IR\), where \(R\) is the constant resistance of the conductor, forming the cornerstone of linear circuit analysis.</explanation>
         </question>
         <question>
             <text>The SI unit of resistance is ____.</text>
             <option id="A">Ohm (Ω)</option>
             <option id="B">Siemen (S)</option>
+            <option id="C">Volt (V)</option>
+            <option id="D">Ampere (A)</option>
             <answer>A</answer>
-            <explanation>1 Ohm = 1 Volt / 1 Ampere.</explanation>
+            <explanation>The SI unit of electrical resistance is the ohm, denoted by the symbol \(\Omega\). By definition, one ohm equals one volt per ampere (\(1 \, \Omega = 1 \, \text{V}/\text{A}\)), representing the resistance of a conductor through which a current of one ampere flows when a potential difference of one volt is applied.</explanation>
         </question>
         <question>
             <text>Resistance of a conductor R depends on length L as ____.</text>
             <option id="A">R ∝ L</option>
             <option id="B">R ∝ 1/L</option>
+            <option id="C">R ∝ L^2</option>
+            <option id="D">R ∝ \(\sqrt{L}\)</option>
             <answer>A</answer>
-            <explanation>Longer conductors offer more resistance.</explanation>
+            <explanation>The electrical resistance \(R\) of a uniform conductor is directly proportional to its length \(L\) (\(R \propto L\)) because electrons undergo more frequent collisions as the path length increases. This proportionality implies that doubling the length of a wire doubles its resistance, an important concept in potentiometer experiments.</explanation>
         </question>
         <question>
             <text>Resistance of a conductor R depends on area A as ____.</text>
             <option id="A">R ∝ 1/A</option>
             <option id="B">R ∝ A</option>
+            <option id="C">R ∝ A^2</option>
+            <option id="D">R ∝ \(\sqrt{A}\)</option>
             <answer>A</answer>
-            <explanation>Wider area offers less resistance.</explanation>
+            <explanation>The electrical resistance \(R\) of a uniform conductor is inversely proportional to its cross-sectional area \(A\) (\(R \propto 1/A\)). A larger area provides a wider path for charge carriers, effectively reducing the overall opposition to current flow. This inverse relation is frequently tested in numerical problems involving stretching wires.</explanation>
         </question>
         <question>
             <text>Resistivity (ρ) is a property of the ____.</text>
             <option id="A">Material</option>
             <option id="B">Shape</option>
+            <option id="C">Length</option>
+            <option id="D">Cross-sectional area</option>
             <answer>A</answer>
-            <explanation>Depends on nature of substance and temperature.</explanation>
+            <explanation>Resistivity (\(\rho\)) is an intrinsic material property that does not depend on physical dimensions such as length or cross-sectional area. It depends solely on the nature of the substance (atomic structure and free electron density) and the operating temperature, remaining constant for a given homogeneous material.</explanation>
         </question>
         <question>
             <text>The unit of resistivity is ____.</text>
             <option id="A">Ohm-meter (Ωm)</option>
             <option id="B">Ohm</option>
+            <option id="C">Ohm/meter</option>
+            <option id="D">Siemen-meter</option>
             <answer>A</answer>
-            <explanation>ρ = RA / L.</explanation>
+            <explanation>From the relation \(R = \rho \frac{L}{A}\), the resistivity is expressed as \(\rho = \frac{RA}{L}\). Substituting the SI units gives \((\Omega \cdot \text{m}^2) / \text{m} = \Omega\text{-m}\) (ohm-meter). Knowing standard unit derivations helps verify formulas during high-speed calculations in physics exams.</explanation>
         </question>
         <question>
             <text>Conductance is the ____ of resistance.</text>
             <option id="A">Reciprocal (1/R)</option>
             <option id="B">Same</option>
+            <option id="C">Square (R^2)</option>
+            <option id="D">Square root (\(\sqrt{R}\))</option>
             <answer>A</answer>
-            <explanation>G = 1/R.</explanation>
+            <explanation>Conductance (\(G\)) is defined as the reciprocal of electrical resistance, given by \(G = 1/R\). It measures how easily electric current can pass through a given conductor. Understanding this reciprocal relationship is essential when analyzing parallel conductance networks in circuits.</explanation>
         </question>
         <question>
             <text>The unit of conductance is ____.</text>
             <option id="A">Siemen (S) or Ohm^-1</option>
             <option id="B">Volt</option>
+            <option id="C">Ohm-meter</option>
+            <option id="D">Joule</option>
             <answer>A</answer>
-            <explanation>Also known as mho.</explanation>
+            <explanation>The SI unit of electrical conductance is the siemen (S) or ohm\(^{-1}\) (mho), corresponding to \(1/\Omega\). Conductance quantifies the ease of charge flow, serving as the inverse counterpart to resistance in circuit analysis equations and network theorems.</explanation>
         </question>
         <question>
             <text>Electric power P in terms of V and I is P = ____.</text>
             <option id="A">VI</option>
             <option id="B">V/I</option>
+            <option id="C">I/V</option>
+            <option id="D">V^2I</option>
             <answer>A</answer>
-            <explanation>P = VI = I^2 R = V^2 / R.</explanation>
+            <explanation>Electric power is the rate of electrical work done per unit time, given by $P = dW/dt = V(dq/dt) = VI$, where $V$ is potential difference and $I$ is current. By Ohm's law, $V/I$ represents electrical resistance ($R$) and $I/V$ represents conductance ($G$), not power.</explanation>
         </question>
         <question>
             <text>The unit of electric energy is ____ in SI.</text>
             <option id="A">Joule (J)</option>
             <option id="B">Watt (W)</option>
+            <option id="C">Coulomb (C)</option>
+            <option id="D">Volt (V)</option>
             <answer>A</answer>
-            <explanation>Power x Time.</explanation>
+            <explanation>In the SI system, electric energy ($W = VIt$) is measured in joules (J), where 1 J = 1 W·s. Watt (W) is the SI unit of electric power (energy per unit time), while coulomb (C) is the unit of electric charge and volt (V) is the unit of electric potential difference.</explanation>
         </question>
         <question>
             <text>Commercial unit of electric energy is ____.</text>
             <option id="A">kWh (Kilowatt-hour)</option>
             <option id="B">Joule</option>
+            <option id="C">Watt (W)</option>
+            <option id="D">Kilowatt (kW)</option>
             <answer>A</answer>
-            <explanation>1 kWh = 3.6 x 10^6 J.</explanation>
+            <explanation>The commercial unit of electrical energy used for household billing is the kilowatt-hour (kWh), where 1 kWh = $3.6 \times 10^6$ J. Joule is the SI unit of energy (too small for commercial metering), whereas Watt and Kilowatt are units of electric power rather than energy.</explanation>
         </question>
         <question>
             <text>Drift velocity (v_d) is the average velocity of ____ in a conductor.</text>
             <option id="A">Electrons</option>
             <option id="B">Protons</option>
+            <option id="C">Neutrons</option>
+            <option id="D">Positive metal ions</option>
             <answer>A</answer>
-            <explanation>Acquired due to applied electric field.</explanation>
+            <explanation>Drift velocity ($v_d = eE\tau/m$) is the average steady velocity acquired by free electrons in a conductor under the influence of an external electric field. Protons, neutrons, and positive metal ions remain bound at fixed crystal lattice sites and do not undergo net drift.</explanation>
         </question>
         <question>
             <text>Mobility (μ) is defined as drift velocity per unit ____.</text>
             <option id="A">Electric field (E)</option>
             <option id="B">Charge</option>
+            <option id="C">Current density (J)</option>
+            <option id="D">Potential difference (V)</option>
             <answer>A</answer>
-            <explanation>μ = v_d / E.</explanation>
+            <explanation>Mobility of a charge carrier is defined as the magnitude of drift velocity per unit electric field, i.e., $\mu = |v_d| / E = e\tau / m$. Its SI unit is $\text{m}^2\,\text{V}^{-1}\,\text{s}^{-1}$. Charge, current density, and potential difference are distinct quantities and do not directly normalize drift velocity in the definition of mobility.</explanation>
         </question>
         <question>
             <text>For metals, resistance ____ with increase in temperature.</text>
             <option id="A">Increases</option>
             <option id="B">Decreases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">First decreases then becomes zero</option>
             <answer>A</answer>
-            <explanation>Due to more frequent collisions of electrons.</explanation>
+            <explanation>For metallic conductors, resistivity varies approximately as $\rho_T = \rho_0 [1 + \alpha(T - T_0)]$ with a positive temperature coefficient $\alpha &gt; 0$, so resistance increases with temperature. Higher temperature increases lattice vibrations, reducing relaxation time $\tau$. Decreasing resistance is characteristic of semiconductors rather than metals.</explanation>
         </question>
         <question>
             <text>For semiconductors, resistance ____ with increase in temperature.</text>
             <option id="A">Decreases</option>
             <option id="B">Increases</option>
+            <option id="C">Remains independent of temperature</option>
+            <option id="D">Increases exponentially</option>
             <answer>A</answer>
-            <explanation>More charge carriers are released.</explanation>
+            <explanation>In semiconductors, rising temperature breaks more covalent bonds and exponentially increases charge carrier concentration $n$, which outweighs the slight drop in relaxation time $\tau$. Consequently, the temperature coefficient of resistivity $\alpha$ is negative and resistance decreases. Increasing resistance occurs in metals, not semiconductors.</explanation>
         </question>
         <question>
             <text>Kirchhoff's First Law (Junction Law) is based on conservation of ____.</text>
             <option id="A">Charge</option>
             <option id="B">Energy</option>
+            <option id="C">Linear momentum</option>
+            <option id="D">Magnetic flux</option>
             <answer>A</answer>
-            <explanation>ΣI = 0 at a junction.</explanation>
+            <explanation>Kirchhoff's First Law (Junction Rule) states that the algebraic sum of currents meeting at any junction is zero ($\sum I = 0$). Since steady current cannot accumulate or vanish at a node, this directly follows from conservation of electric charge. Conservation of energy instead underpins Kirchhoff's Second Law (Loop Rule).</explanation>
         </question>
         <question>
             <text>Kirchhoff's Second Law (Loop Law) is based on conservation of ____.</text>
             <option id="A">Energy</option>
             <option id="B">Charge</option>
+            <option id="C">Angular momentum</option>
+            <option id="D">Electric flux</option>
             <answer>A</answer>
-            <explanation>ΣΔV = 0 in a closed loop.</explanation>
+            <explanation>Kirchhoff's Second Law (Loop Rule) states that the algebraic sum of potential differences around any closed circuit loop is zero ($\sum \Delta V = 0$). Because electrostatic potential represents work done per unit charge by a conservative field, this reflects conservation of energy. Conservation of charge corresponds to Kirchhoff's First Law.</explanation>
         </question>
         <question>
             <text>Wheatstone bridge is balanced when ____.</text>
             <option id="A">P/Q = R/S</option>
             <option id="B">P+Q = R+S</option>
+            <option id="C">P×Q = R×S</option>
+            <option id="D">P-Q = R-S</option>
             <answer>A</answer>
-            <explanation>No current flows through galvanometer.</explanation>
+            <explanation>A Wheatstone bridge is balanced when potentials at the two galvanometer junctions are equal, giving zero galvanometer current ($I_g = 0$). Applying voltage division to both arms yields the balance condition $P/Q = R/S$ (equivalently $PS = QR$). Additive or adjacent-product forms like $P+Q = R+S$ do not equalize junction potentials.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q21.svg</explanationImage>
         </question>
         <question>
             <text>The color code of resistors is used to determine ____.</text>
             <option id="A">Resistance and Tolerance</option>
             <option id="B">Temperature</option>
+            <option id="C">Inductance and Capacitance</option>
+            <option id="D">Current rating and Wattage</option>
             <answer>A</answer>
-            <explanation>Standard way for small components.</explanation>
+            <explanation>Standard carbon resistors carry four colored bands where the first two bands give significant digits, the third gives the decimal multiplier ($10^n$), and the fourth specifies percentage tolerance. Thus the color code directly determines both resistance value and tolerance. It does not encode temperature, wattage, or reactive parameters.</explanation>
         </question>
         <question>
             <text>Black color in resistor code represents ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
+            <option id="C">2</option>
+            <option id="D">9</option>
             <answer>A</answer>
-            <explanation>B B R O Y ... (Black=0, Brown=1).</explanation>
+            <explanation>In the standard resistor color code sequence (Black, Brown, Red, Orange, Yellow, Green, Blue, Violet, Grey, White corresponding to digits 0 through 9), Black represents the digit $0$ and multiplier $10^0 = 1$. Brown represents $1$ and Red represents $2$, which are the most common distractors.</explanation>
         </question>
         <question>
             <text>Internal resistance is the resistance offered by the ____ of a cell.</text>
             <option id="A">Electrolyte</option>
             <option id="B">Wires</option>
+            <option id="C">External load resistor</option>
+            <option id="D">Galvanometer coil</option>
             <answer>A</answer>
-            <explanation>Opposition to ion flow within the cell.</explanation>
+            <explanation>Internal resistance is caused by the opposition offered by the electrolyte and electrodes to the flow of charge carriers within the cell. This resistance leads to a potential drop inside the cell during operation.</explanation>
         </question>
         <question>
             <text>EMF (Electromotive force) is the potential diff when cell is in ____ circuit.</text>
             <option id="A">Open (No current)</option>
             <option id="B">Closed</option>
+            <option id="C">Short-circuited</option>
+            <option id="D">Parallel resonance</option>
             <answer>A</answer>
-            <explanation>Maximum possible voltage of the cell.</explanation>
+            <explanation>Electromotive force (EMF) refers to the potential difference across the terminals of a cell when it is in an open circuit condition (no current flowing). When current is drawn, terminal voltage drops due to internal resistance.</explanation>
         </question>
         <question>
             <text>Terminal potential V and EMF E are related by V = ____ when discharging.</text>
             <option id="A">E - Ir</option>
             <option id="B">E + Ir</option>
+            <option id="C">Ir - E</option>
+            <option id="D">E / (Ir)</option>
             <answer>A</answer>
-            <explanation>Potential drop Ir across internal resistance.</explanation>
+            <explanation>When a cell is discharging, its terminal potential difference V is less than its EMF E by the internal voltage drop Ir, represented by the relation V = E - Ir. This accounts for the loss of potential across the internal resistance.</explanation>
         </question>
         <question>
             <text>Cells are connected in series to increase ____.</text>
             <option id="A">Voltage</option>
             <option id="B">Current capacity only</option>
+            <option id="C">Internal resistance reduction</option>
+            <option id="D">Circuit capacitance</option>
             <answer>A</answer>
-            <explanation>Total EMF = nE.</explanation>
+            <explanation>Cells are connected in series combination to increase the total equivalent voltage output supplied to an external circuit. In contrast, parallel combinations are used to increase current capacity.</explanation>
         </question>
         <question>
             <text>Cells are connected in parallel to increase ____.</text>
             <option id="A">Current capacity</option>
             <option id="B">Voltage only</option>
+            <option id="C">Internal resistance</option>
+            <option id="D">Power dissipation</option>
             <answer>A</answer>
-            <explanation>EMF remains same but internal resistance decreases.</explanation>
+            <explanation>When cells are connected in parallel, the total internal resistance decreases while the current capacity increases, allowing higher output current. The EMF of the parallel combination remains equal to the EMF of a single cell.</explanation>
         </question>
         <question>
             <text>Potentiometer is used to measure ____ without drawing current.</text>
             <option id="A">EMF</option>
             <option id="B">Current</option>
+            <option id="C">Resistance</option>
+            <option id="D">Capacitance</option>
             <answer>A</answer>
-            <explanation>Ideal voltmeter behavior.</explanation>
+            <explanation>A potentiometer is used to measure potential difference and EMF accurately without drawing any current from the circuit at the null point, acting like an ideal voltmeter with infinite resistance.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q29.svg</explanationImage>
         </question>
         <question>
             <text>Potentiometer sensitivity increases by ____ the length of wire.</text>
             <option id="A">Increasing</option>
             <option id="B">Decreasing</option>
+            <option id="C">Keeping constant</option>
+            <option id="D">Halving</option>
             <answer>A</answer>
-            <explanation>Decreases potential gradient.</explanation>
+            <explanation>Potentiometer sensitivity increases by decreasing the potential gradient, which is achieved by increasing the length of the potentiometer wire for a given potential difference across it.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q30.svg</explanationImage>
         </question>
         <question>
             <text>Meter bridge is an application of ____.</text>
             <option id="A">Wheatstone bridge</option>
             <option id="B">Potentiometer</option>
+            <option id="C">Cyclotron principle</option>
+            <option id="D">Faraday's law</option>
             <answer>A</answer>
-            <explanation>Used for finding unknown resistance.</explanation>
+            <explanation>A meter bridge is a practical application of the Wheatstone bridge principle, used for accurately determining the unknown resistance of a given wire or resistor.</explanation>
             <image>/question-images/enriched/current_electricity/current_electricity_q31.svg</image>
         </question>
         <question>
             <text>Current density (J) is current per unit ____.</text>
             <option id="A">Area (Normal to flow)</option>
             <option id="B">Length</option>
+            <option id="C">Volume</option>
+            <option id="D">Time</option>
             <answer>A</answer>
-            <explanation>J = I / A.</explanation>
+            <explanation>Current density ($J$) is defined as the electric current flowing per unit cross-sectional area normal to the direction of current flow, given by $J = I / A_{\perp}$.</explanation>
         </question>
         <question>
             <text>Current density is a ____ quantity.</text>
             <option id="A">Vector</option>
             <option id="B">Scalar</option>
+            <option id="C">Tensor</option>
+            <option id="D">Dimensionless</option>
             <answer>A</answer>
-            <explanation>It has direction of positive charge flow.</explanation>
+            <explanation>Current density is a vector quantity because it has a specific magnitude and is directed along the direction of flow of positive charge at any given point in the conductor.</explanation>
         </question>
         <question>
             <text>The unit of current density is ____.</text>
             <option id="A">A/m^2</option>
             <option id="B">A.m</option>
+            <option id="C">V/m</option>
+            <option id="D">C/m^2</option>
             <answer>A</answer>
-            <explanation>Derived from Current / Area.</explanation>
+            <explanation>Since current density is current per unit cross-sectional area, its SI unit is amperes divided by square meters, represented as $\text{A/m}^2$ or $\text{A m}^{-2}$.</explanation>
         </question>
         <question>
             <text>Conversion of Galvanometer into Voltmeter requires ____ resistance in series.</text>
             <option id="A">High</option>
             <option id="B">Low</option>
+            <option id="C">Zero</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>To limit current through coil.</explanation>
+            <explanation>To convert a galvanometer into a voltmeter, a very high resistance must be connected in series with it so that only a minimal current passes through the galvanometer coil.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q35.svg</explanationImage>
         </question>
         <question>
             <text>Conversion of Galvanometer into Ammeter requires ____ resistance in parallel.</text>
             <option id="A">Low (Shunt)</option>
             <option id="B">High</option>
+            <option id="C">Zero</option>
+            <option id="D">Equal</option>
             <answer>A</answer>
-            <explanation>To bypass most of the current.</explanation>
+            <explanation>A galvanometer is converted into an ammeter by connecting a very low resistance, known as a shunt resistance, in parallel with it to bypass the major portion of the main current.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q36.svg</explanationImage>
         </question>
         <question>
             <text>The resistivity of alloys like Manganin varies ____ with temperature.</text>
             <option id="A">Very little</option>
             <option id="B">Highly</option>
+            <option id="C">Linearly to infinity</option>
+            <option id="D">Erratically</option>
             <answer>A</answer>
-            <explanation>Used for making standard resistors.</explanation>
+            <explanation>Alloys like Manganin exhibit a very weak temperature dependence of resistivity, meaning their resistance changes very little with temperature variations, making them ideal for standard resistors.</explanation>
         </question>
         <question>
             <text>Superconductivity is the phenomenon of ____ resistance at low temp.</text>
             <option id="A">Zero</option>
             <option id="B">Infinite</option>
+            <option id="C">Constant non-zero</option>
+            <option id="D">Maximum</option>
             <answer>A</answer>
-            <explanation>Occurs below critical temperature.</explanation>
+            <explanation>Superconductivity is the phenomenon where certain materials exhibit absolutely zero electrical resistance when cooled below a characteristic material-specific critical temperature.</explanation>
         </question>
         <question>
             <text>Does an ideal cell have internal resistance?</text>
             <option id="A">No (Zero)</option>
             <option id="B">Yes</option>
+            <option id="C">Equal to load resistance</option>
+            <option id="D">Dependent on current</option>
             <answer>A</answer>
-            <explanation>Theoretical model.</explanation>
+            <explanation>An ideal cell is a theoretical model defined by having zero internal resistance, meaning its terminal potential difference is always equal to its electromotive force (EMF).</explanation>
         </question>
         <question>
             <text>Which of the following follows Ohm's law strictly?</text>
             <option id="A">Metals (under normal conditions)</option>
             <option id="B">Diodes</option>
+            <option id="C">Electrolytes at high fields</option>
+            <option id="D">Transistors</option>
             <answer>A</answer>
-            <explanation>Ohmic conductors.</explanation>
+            <explanation>Metallic conductors under normal physical conditions strictly obey Ohm's law, maintaining a constant ratio of potential difference to current, whereas devices like diodes are non-ohmic.</explanation>
         </question>
         <question>
             <text>Drift speed of electrons is usually of the order of ____.</text>
             <option id="A">mm/s</option>
             <option id="B">km/s</option>
+            <option id="C">m/s</option>
+            <option id="D">cm/s</option>
             <answer>A</answer>
-            <explanation>Very slow despite high thermal speed.</explanation>
+            <explanation>Due to frequent collisions of free electrons with the positive ions in the lattice, the drift speed of electrons is extremely slow, typically of the order of $10^{-4}\text{ m/s}$ ($\text{mm/s}$).</explanation>
         </question>
     </easy>
     <medium>
@@ -300,66 +382,84 @@
             <text>Drift velocity v_d is related to current I as I = ____.</text>
             <option id="A">n e A v_d</option>
             <option id="B">n e v_d</option>
+            <option id="C">n A v_d / e</option>
+            <option id="D">e A v_d / n</option>
             <answer>A</answer>
-            <explanation>n=number density, e=electronic charge, A=cross section area.</explanation>
+            <explanation>The microscopic relation connecting electric current $I$ and drift velocity $v_d$ is given by $I = n e A v_d$, where $n$ is electron density, $e$ is electronic charge, and $A$ is area.</explanation>
         </question>
         <question>
             <text>Relation between resistivity ρ and relaxation time τ is ρ = ____.</text>
             <option id="A">m / (n e^2 τ)</option>
             <option id="B">n e^2 τ / m</option>
+            <option id="C">m n e^2 / τ</option>
+            <option id="D">τ / (n e^2 m)</option>
             <answer>A</answer>
-            <explanation>Where m is electron mass and n is density.</explanation>
+            <explanation>Resistivity is derived from microscopic parameters as $\rho = m / (n e^2 \tau)$, where $m$ is mass, $n$ is electron number density, $e$ is charge, and $\tau$ is relaxation time.</explanation>
         </question>
         <question>
             <text>Vector form of Ohm's law is ____.</text>
             <option id="A">J = σE</option>
             <option id="B">V = IR</option>
+            <option id="C">P = VI</option>
+            <option id="D">E = IR</option>
             <answer>A</answer>
-            <explanation>J is current density, σ is conductivity, E is field.</explanation>
+            <explanation>The vector form of Ohm's law expresses local conductivity through the relation $J = \sigma E$, where $J$ is current density, $\sigma$ is conductivity, and $E$ is electric field intensity.</explanation>
         </question>
         <question>
             <text>Temperature coefficient of resistance (α) is defined as R_t = ____.</text>
             <option id="A">R_0 (1 + αΔT)</option>
             <option id="B">R_0 αΔT</option>
+            <option id="C">R_0 / (1 + αΔT)</option>
+            <option id="D">R_0 (1 - αΔT)</option>
             <answer>A</answer>
-            <explanation>Linear relation for small temperature changes.</explanation>
+            <explanation>The temperature dependence of resistance is expressed linearly for small temperature intervals as $R_t = R_0 (1 + \alpha \Delta T)$, where $\alpha$ is the temperature coefficient of resistance.</explanation>
         </question>
         <question>
             <text>If a wire is stretched to double its length, its resistance becomes ____ times.</text>
             <option id="A">4</option>
             <option id="B">2</option>
+            <option id="C">8</option>
+            <option id="D">16</option>
             <answer>A</answer>
-            <explanation>L' = 2L, A' = A/2 (Volume is constant). R' = ρ(2L)/(A/2) = 4R.</explanation>
+            <explanation>When a wire is stretched to double its length ($L' = 2L$), its cross-sectional area halves ($A' = A/2$) to keep volume constant. Since $R \propto L^2$, the resistance becomes $4$ times its original value.</explanation>
         </question>
         <question>
             <text>If a wire of resistance R is melted and recast to half its radius, new resistance is ____.</text>
             <option id="A">16R</option>
             <option id="B">4R</option>
+            <option id="C">8R</option>
+            <option id="D">32R</option>
             <answer>A</answer>
-            <explanation>r' = r/2 implies A' = A/4. Vol constant implies L' = 16L. R' = ρ(16L)/(A/16) = 16R.</explanation>
+            <explanation>If radius is halved ($r' = r/2$), area becomes $A/4$, and for constant volume length increases $16$ times ($L' = 16L$). Resistance $R' = \rho L' / A' = 16 R$, resulting in a sixteenfold increase.</explanation>
         </question>
         <question>
             <text>Two resistors R1 and R2 are in parallel. Their equivalent resistance is ____.</text>
             <option id="A">R1R2 / (R1+R2)</option>
             <option id="B">R1 + R2</option>
+            <option id="C">(R1+R2)/R1R2</option>
+            <option id="D">R1 - R2</option>
             <answer>A</answer>
-            <explanation>1/Rp = 1/R1 + 1/R2.</explanation>
+            <explanation>For two resistors connected in parallel, the equivalent resistance $R_p$ is given by the product-over-sum formula $R_1 R_2 / (R_1 + R_2)$, which is smaller than the smallest individual resistor.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q48.svg</explanationImage>
         </question>
         <question>
             <text>Two resistors R1 and R2 are in series. Their equivalent resistance is ____.</text>
             <option id="A">R1 + R2</option>
             <option id="B">R1R2 / (R1+R2)</option>
+            <option id="C">R1 - R2</option>
+            <option id="D">(R1+R2)/2</option>
             <answer>A</answer>
-            <explanation>Voltages are additive.</explanation>
+            <explanation>When resistors are connected in series, the total equivalent resistance is simply the algebraic sum of individual resistances, given by $R_{\text{eq}} = R_1 + R_2$.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q49.svg</explanationImage>
         </question>
         <question>
             <text>For maximum power from a cell, external resistance R should be ____ internal resistance r.</text>
             <option id="A">Equal to</option>
             <option id="B">Much greater than</option>
+            <option id="C">Much smaller than</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Maximum Power Transfer Theorem.</explanation>
+            <explanation>According to the Maximum Power Transfer Theorem, power delivered to an external load is maximum when the external resistance $R$ is exactly equal to the internal resistance $r$ of the source.</explanation>
         </question>
         <question>
             <text>Heat produced in a resistor R by current I for time t is H = ____.</text>
@@ -368,224 +468,284 @@
             <option id="C">V^2 t / R</option>
             <option id="D">All of these</option>
             <answer>D</answer>
-            <explanation>Joule heating law expression variations.</explanation>
+            <explanation>Joule heating energy produced in a resistor is expressed in multiple interchangeable forms via Ohm's law as $H = I^2 R t = V I t = V^2 t / R$, making all given formulas completely correct.</explanation>
         </question>
         <question>
             <text>In a Wheatstone bridge, if P=10, Q=10, R=10, then S is ____ for balance.</text>
             <option id="A">10</option>
             <option id="B">20</option>
+            <option id="C">5</option>
+            <option id="D">15</option>
             <answer>A</answer>
-            <explanation>P/Q = R/S.</explanation>
+            <explanation>In a balanced Wheatstone bridge, the condition for zero deflection in the galvanometer is given by P/Q = R/S. Substituting the given values (P=10, Q=10, R=10), we get S = 10 \(\Omega\).</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q52.svg</explanationImage>
         </question>
         <question>
             <text>Meter bridge wire is usually made of ____.</text>
             <option id="A">Manganin or Constantan</option>
             <option id="B">Copper</option>
+            <option id="C">Iron</option>
+            <option id="D">Aluminium</option>
             <answer>A</answer>
-            <explanation>Requires low temp coefficient of resistance.</explanation>
+            <explanation>Meter bridge wires are made of alloys like Manganin or Constantan because they possess a very low temperature coefficient of resistance. This ensures that their resistance does not change significantly with small temperature variations during experiments.</explanation>
             <image>/question-images/enriched/current_electricity/current_electricity_q53.svg</image>
         </question>
         <question>
             <text>Potential gradient K of a potentiometer wire is ____.</text>
             <option id="A">V / L</option>
             <option id="B">V * L</option>
+            <option id="C">L / V</option>
+            <option id="D">V^2 / L</option>
             <answer>A</answer>
-            <explanation>Fall of potential per unit length.</explanation>
+            <explanation>The potential gradient \(K\) of a potentiometer wire is defined as the fall of potential per unit length of the wire, expressed mathematically as \(K = V/L\). It determines the sensitivity and accuracy of potential measurements.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q54.svg</explanationImage>
         </question>
         <question>
             <text>Sensitivity of potentiometer can be increased by ____.</text>
             <option id="A">Increasing length / Reducing current</option>
             <option id="B">Increasing current</option>
+            <option id="C">Decreasing length</option>
+            <option id="D">Increasing voltage of driver cell</option>
             <answer>A</answer>
-            <explanation>Lower potential gradient gives higher sensitivity.</explanation>
+            <explanation>The sensitivity of a potentiometer can be increased by decreasing its potential gradient, which is achieved either by increasing the total length of the wire or by reducing the current flowing through it using a series resistance.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q55.svg</explanationImage>
         </question>
         <question>
             <text>Comparison of EMFs using potentiometer: E1/E2 = ____.</text>
             <option id="A">l1 / l2</option>
             <option id="B">l2 / l1</option>
+            <option id="C">(l1 + l2) / l2</option>
+            <option id="D">l1 * l2</option>
             <answer>A</answer>
-            <explanation>Potential balanced at null points l1, l2.</explanation>
+            <explanation>When comparing the EMFs of two cells using a potentiometer, the ratio of their EMFs is directly proportional to the ratio of their corresponding balancing lengths, expressed as \(E_1/E_2 = l_1/l_2\).</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q56.svg</explanationImage>
         </question>
         <question>
             <text>Internal resistance r using potentiometer r = ____.</text>
             <option id="A">R (l1/l2 - 1)</option>
             <option id="B">R (l1/l2)</option>
+            <option id="C">R (l2/l1 - 1)</option>
+            <option id="D">R (l1 + l2) / l2</option>
             <answer>A</answer>
-            <explanation>Where l1 is open circuit, l2 is closed with R.</explanation>
+            <explanation>The internal resistance \(r\) of a primary cell measured via a potentiometer is given by the formula \(r = R(l_1/l_2 - 1)\), where \(l_1\) is the balancing length on open circuit and \(l_2\) is when a shunt resistance \(R\) is connected.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q57.svg</explanationImage>
         </question>
         <question>
             <text>Mobility unit is ____.</text>
             <option id="A">m^2 V^-1 s^-1</option>
             <option id="B">m V^-1 s</option>
+            <option id="C">m^2 V s^{-1}</option>
+            <option id="D">m^{-1} V s^{-1}</option>
             <answer>A</answer>
-            <explanation>Derived from v_d / E.</explanation>
+            <explanation>Mobility is defined as the magnitude of drift velocity per unit electric field, \(\mu = v_d / E\). Its standard SI unit is derived as \(m^2 V^{-1} s^{-1}\), representing how fast charge carriers move under an applied electric field.</explanation>
         </question>
         <question>
             <text>Which material is used for heating elements in heaters?</text>
             <option id="A">Nichrome</option>
             <option id="B">Copper</option>
+            <option id="C">Silver</option>
+            <option id="D">Gold</option>
             <answer>A</answer>
-            <explanation>High resistivity and high melting point.</explanation>
+            <explanation>Nichrome is used for heating elements in electric heaters because it has high resistivity, allowing it to produce significant heat, and a high melting point, preventing it from oxidizing or melting at elevated temperatures.</explanation>
         </question>
         <question>
             <text>The resistivity of a semiconductor ____ as temperature increases.</text>
             <option id="A">Decreases exponentially</option>
             <option id="B">Increases linearly</option>
+            <option id="C">Remains constant</option>
+            <option id="D">First decreases then increases</option>
             <answer>A</answer>
-            <explanation>Due to negative temperature coefficient.</explanation>
+            <explanation>Semiconductors exhibit a negative temperature coefficient of resistance, meaning their resistivity decreases exponentially with an increase in temperature due to an exponential rise in thermally generated charge carriers.</explanation>
         </question>
         <question>
             <text>Kirchhoff's bridge balance is independent of ____ sensitivity.</text>
             <option id="A">Galvanometer</option>
             <option id="B">Battery voltage</option>
+            <option id="C">Resistor tolerance</option>
+            <option id="D">Circuit temperature</option>
             <answer>B</answer>
-            <explanation>Zero current condition remains zero regardless of V.</explanation>
+            <explanation>Kirchhoff's bridge balance condition depends entirely on the ratio of resistances and is independent of the galvanometer sensitivity or battery voltage, as zero current through the galvanometer remains zero irrespective of total voltage.</explanation>
         </question>
         <question>
             <text>Fuse wire is an alloy of ____.</text>
             <option id="A">Lead and Tin</option>
             <option id="B">Nickel and Chromium</option>
+            <option id="C">Copper and Zinc</option>
+            <option id="D">Iron and Carbon</option>
             <answer>A</answer>
-            <explanation>Requires low melting point.</explanation>
+            <explanation>Fuse wire is typically made of an alloy of lead and tin because it has a low melting point and relatively high resistivity, ensuring it melts quickly and breaks the circuit when excess current flows.</explanation>
         </question>
         <question>
             <text>Resistance of a standard 100W, 220V bulb is ____.</text>
             <option id="A">484 Ω</option>
             <option id="B">220 Ω</option>
+            <option id="C">100 Ω</option>
+            <option id="D">968 Ω</option>
             <answer>A</answer>
-            <explanation>R = V^2 / P = 220*220 / 100 = 484.</explanation>
+            <explanation>The resistance of a bulb is calculated using the formula \(R = V^2 / P\). Substituting \(V = 220\text{ V}\) and \(P = 100\text{ W}\), we get \(R = (220 \times 220) / 100 = 484\text{ \(\Omega\)}\).</explanation>
         </question>
         <question>
             <text>A battery is charged by a DC source. If EMF is E and internal resistance r, terminal voltage V is ____.</text>
             <option id="A">E + Ir</option>
             <option id="B">E - Ir</option>
+            <option id="C">Ir - E</option>
+            <option id="D">E</option>
             <answer>A</answer>
-            <explanation>Current enters the positive terminal.</explanation>
+            <explanation>When a secondary cell or battery is being charged, current enters its positive terminal. The terminal potential difference is given by \(V = E + Ir\), which is higher than its internal EMF due to the internal drop adding up.</explanation>
         </question>
         <question>
             <text>Two bulbs 25W and 100W (rated at same V) are in series. Which bulb is brighter?</text>
             <option id="A">25W bulb</option>
             <option id="B">100W bulb</option>
+            <option id="C">Both glow equally</option>
+            <option id="D">Neither glows</option>
             <answer>A</answer>
-            <explanation>25W has higher R, so more power (P = I^2 R) in series.</explanation>
+            <explanation>When bulbs are connected in series, the same current flows through them. Since power dissipation is \(P = I^2 R\) and a 25W bulb has a higher resistance than a 100W bulb at the same rated voltage, the 25W bulb glows brighter.</explanation>
         </question>
         <question>
             <text>Two bulbs 25W and 100W are in parallel. Which is brighter?</text>
             <option id="A">100W bulb</option>
             <option id="B">25W bulb</option>
+            <option id="C">Both glow equally</option>
+            <option id="D">Neither glows</option>
             <answer>A</answer>
-            <explanation>100W consumes rated power in parallel.</explanation>
+            <explanation>When bulbs are connected in parallel across a constant voltage source, each bulb experiences the full rated voltage. Power consumed is \(P = V^2 / R\), so the 100W bulb draws more current and glows brighter than the 25W bulb.</explanation>
         </question>
         <question>
             <text>Superconductors have magnetic susceptibility ____.</text>
             <option id="A">-1 (Perfect Diamagnetism)</option>
             <option id="B">0</option>
+            <option id="C">+1</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Meissner effect.</explanation>
+            <explanation>Superconductors exhibit perfect diamagnetism with a magnetic susceptibility of \(\chi = -1\). This expulsion of magnetic field lines from the interior of the superconductor is known as the Meissner effect.</explanation>
         </question>
         <question>
             <text>In metals, relaxation time τ ____ with temperature increase.</text>
             <option id="A">Decreases</option>
             <option id="B">Increases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>Faster vibrations of ions lead to more frequent collisions.</explanation>
+            <explanation>In metallic conductors, as temperature increases, thermal agitation of ions increases, causing free electrons to collide more frequently. This leads to a decrease in the average relaxation time \(\tau\) between successive collisions.</explanation>
         </question>
         <question>
             <text>The resistivity of copper is approx ____ Ωm.</text>
             <option id="A">1.7 x 10^-8</option>
             <option id="B">1.7 x 10^8</option>
+            <option id="C">1.7 x 10^-4</option>
+            <option id="D">1.7 x 10^4</option>
             <answer>A</answer>
-            <explanation>Good conductor.</explanation>
+            <explanation>Copper is an excellent electrical conductor with a very low resistivity. Its standard room temperature resistivity is approximately \(1.7 \times 10^{-8}\text{ \(\Omega\cdot\text{m}\)}\), making it ideal for wiring and power transmission.</explanation>
         </question>
         <question>
             <text>Thermistor is a device whose resistance varies ____ with temp.</text>
             <option id="A">Significantly</option>
             <option id="B">Negligibly</option>
+            <option id="C">Linearly with zero slope</option>
+            <option id="D">Randomly</option>
             <answer>A</answer>
-            <explanation>Used for thermal sensing.</explanation>
+            <explanation>A thermistor is a type of semiconductor resistor whose resistance varies significantly and predictably with temperature changes, making it extremely useful for precision temperature sensing and thermal control applications.</explanation>
         </question>
         <question>
             <text>Potentiometer is better than voltmeter because it works on ____ method.</text>
             <option id="A">Null deflection</option>
             <option id="B">Direct deflection</option>
+            <option id="C">Deflection proportional to current</option>
+            <option id="D">Constant resistance network</option>
             <answer>A</answer>
-            <explanation>Does not load the circuit under test.</explanation>
+            <explanation>A potentiometer is superior to a conventional voltmeter because it operates on a null deflection method at balance point, drawing zero current from the circuit under test and thus avoiding any measurement loading error.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q71.svg</explanationImage>
         </question>
         <question>
             <text>Resistance of an ideal ammeter should be ____.</text>
             <option id="A">Zero</option>
             <option id="B">Infinite</option>
+            <option id="C">Moderate</option>
+            <option id="D">Equal to load resistance</option>
             <answer>A</answer>
-            <explanation>To minimize impact on total current.</explanation>
+            <explanation>An ideal ammeter must have zero resistance so that inserting it into a branch does not alter the circuit current or cause any potential drop, ensuring accurate measurement of the actual current flowing.</explanation>
         </question>
         <question>
             <text>Resistance of an ideal voltmeter should be ____.</text>
             <option id="A">Infinite</option>
             <option id="B">Zero</option>
+            <option id="C">Equal to internal resistance</option>
+            <option id="D">Moderate</option>
             <answer>A</answer>
-            <explanation>To draw zero current from source.</explanation>
+            <explanation>An ideal voltmeter should have infinite resistance so that it draws zero current from the circuit components being measured, ensuring that the potential difference across the terminals remains undisturbed.</explanation>
         </question>
         <question>
             <text>A carbon resistor has colors Brown, Black, Red. Its value is ____.</text>
             <option id="A">1 kΩ (10 x 10^2)</option>
             <option id="B">10 Ω</option>
+            <option id="C">100 Ω</option>
+            <option id="D">10 kΩ</option>
             <answer>A</answer>
-            <explanation>Brown=1, Black=0, Red=10^2multiplier.</explanation>
+            <explanation>Using the carbon resistor color code (BB ROY of Great Britain), Brown = 1, Black = 0, and Red = \(10^2\) multiplier. Thus, the value is \(10 \times 10^2\text{ \(\Omega\)} = 1\text{ k}\Omega\).</explanation>
         </question>
         <question>
             <text>Tolerance for a Gold band on resistor is ____.</text>
             <option id="A">±5%</option>
             <option id="B">±10%</option>
+            <option id="C">±20%</option>
+            <option id="D">±1%</option>
             <answer>A</answer>
-            <explanation>Standard color code tolerance.</explanation>
+            <explanation>According to the standard resistor color coding system, a Gold tolerance band indicates a percentage tolerance of \(\pm 5\%\), whereas Silver indicates \(\pm 10\%\) and no color indicates \(\pm 20\%\).</explanation>
         </question>
         <question>
             <text>Tolerance for a Silver band is ____.</text>
             <option id="A">±10%</option>
             <option id="B">±5%</option>
+            <option id="C">±20%</option>
+            <option id="D">±15%</option>
             <answer>A</answer>
-            <explanation>Standard color code tolerance.</explanation>
+            <explanation>According to the standard carbon resistor color code table, the tolerance for a gold band is \(\pm 5\%\), for a silver band it is \(\pm 10\%\), and for no color it is \(\pm 20\%\), strictly corresponding to \(\pm 10\%\).</explanation>
         </question>
         <question>
             <text>Kirchhoff's loop law is valid only for ____ electric fields.</text>
             <option id="A">Conservative (Electrostatic)</option>
             <option id="B">Induced</option>
+            <option id="C">Non-conservative</option>
+            <option id="D">Electromagnetic</option>
             <answer>A</answer>
-            <explanation>Work done in closed loop must be zero.</explanation>
+            <explanation>Kirchhoff's loop law (KVL) is derived from the conservation of energy and assumes that the electric field is conservative, meaning the line integral of electric field around a closed loop is zero. Non-conservative induced electric fields due to changing magnetic fluxes violate this, so KVL holds strictly only for electrostatic or conservative fields.</explanation>
         </question>
         <question>
             <text>Value of 1 calorie is approx ____ Joules.</text>
             <option id="A">4.18</option>
             <option id="B">3.6</option>
+            <option id="C">4.22</option>
+            <option id="D">2.24</option>
             <answer>A</answer>
-            <explanation>Mechanical equivalent of heat.</explanation>
+            <explanation>The mechanical equivalent of heat \(J\) relates calories to joules, where 1 calorie is approximately equal to 4.184 Joules (often taken as 4.18 J). This constant establishes the equivalence between mechanical work and thermal energy units in thermodynamics.</explanation>
         </question>
         <question>
             <text>Efficiency of a cell is maximum when internal and external R are ____.</text>
             <option id="A">Equal</option>
             <option id="B">R &gt;&gt; r</option>
+            <option id="C">R &lt;&lt; r</option>
+            <option id="D">R = 2r</option>
             <answer>A</answer>
-            <explanation>Matches max power condition.</explanation>
+            <explanation>According to the maximum power transfer theorem, the power delivered to an external load resistor \(R\) connected across a cell of internal resistance \(r\) is maximum when the external resistance equals the internal resistance (\(R = r\)). At this condition, the efficiency of the cell is 50%.</explanation>
         </question>
         <question>
             <text>Terminal potential of cell is ____ than EMF if it is being charged.</text>
             <option id="A">Greater</option>
             <option id="B">Lesser</option>
+            <option id="C">Equal</option>
+            <option id="D">Independent</option>
             <answer>A</answer>
-            <explanation>V = E + Ir.</explanation>
+            <explanation>When a secondary cell is being charged by an external source, current flows into its positive terminal, so the terminal potential difference \(V\) is given by \(V = E + Ir\), which is greater than its emf \(E\). Conversely, during discharging, \(V = E - Ir\) is lesser than the emf.</explanation>
         </question>
         <question>
             <text>Drift velocity is proportional to applied electric field E. (v_d ∝ E)</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Uncertain</option>
+            <option id="D">Non-linear</option>
             <answer>A</answer>
-            <explanation>v_d = (eE/m)τ.</explanation>
+            <explanation>Drift velocity of free electrons in a conductor is given by \(v_d = \frac{eE}{m}\tau\), where \(e\) is electronic charge, \(E\) is applied electric field, \(m\) is mass, and \(\tau\) is relaxation time. Since all other parameters are constant at a given temperature, drift velocity is directly proportional to the applied electric field \(E\).</explanation>
         </question>
         <question id="gen_phy_cur_net_0">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -605,7 +765,7 @@
             <option id="C">3.2 Ω</option>
             <option id="D">10.4 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (4×6)/(4+6) = 2.4 Ω. Add 4 Ω in series -&gt; R_AB = 6.4 Ω.</explanation>
+            <explanation>The parallel combination of the \(4\,\Omega\) and \(6\,\Omega\) resistors gives \(\frac{4 \times 6}{4 + 6} = 2.4\,\Omega\). Adding the \(4\,\Omega\) resistor in series with this parallel combination yields \(R_{AB} = 4 + 2.4 = 6.4\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_2">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -635,7 +795,7 @@
             <option id="C">5.5 Ω</option>
             <option id="D">15 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (12×12)/(12+12) = 6 Ω. Add 5 Ω in series -&gt; R_AB = 11 Ω.</explanation>
+            <explanation>The parallel combination of the two \(12\,\Omega\) resistors gives \(\frac{12 \times 12}{12 + 12} = 6\,\Omega\). Adding the \(5\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 5 + 6 = 11\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_5">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -665,7 +825,7 @@
             <option id="C">3.5 Ω</option>
             <option id="D">11 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (4×4)/(4+4) = 2 Ω. Add 5 Ω in series -&gt; R_AB = 7 Ω.</explanation>
+            <explanation>The parallel combination of the two \(4\,\Omega\) resistors gives \(\frac{4 \times 4}{4 + 4} = 2\,\Omega\). Adding the \(5\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 5 + 2 = 7\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_8">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -695,7 +855,7 @@
             <option id="C">3 Ω</option>
             <option id="D">10 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (6×12)/(6+12) = 4 Ω. Add 2 Ω in series -&gt; R_AB = 6 Ω.</explanation>
+            <explanation>The parallel combination of the \(6\,\Omega\) and \(12\,\Omega\) resistors gives \(\frac{6 \times 12}{6 + 12} = 4\,\Omega\). Adding the \(2\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 2 + 4 = 6\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_11">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -725,7 +885,7 @@
             <option id="C">4 Ω</option>
             <option id="D">12 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (12×4)/(12+4) = 3 Ω. Add 5 Ω in series -&gt; R_AB = 8 Ω.</explanation>
+            <explanation>The parallel combination of the \(12\,\Omega\) and \(4\,\Omega\) resistors gives \(\frac{12 \times 4}{12 + 4} = 3\,\Omega\). Adding the \(5\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 5 + 3 = 8\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_14">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -755,7 +915,7 @@
             <option id="C">3 Ω</option>
             <option id="D">10 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (4×12)/(4+12) = 3 Ω. Add 3 Ω in series -&gt; R_AB = 6 Ω.</explanation>
+            <explanation>The parallel combination of the \(4\,\Omega\) and \(12\,\Omega\) resistors gives \(\frac{4 \times 12}{4 + 12} = 3\,\Omega\). Adding the \(3\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 3 + 3 = 6\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_17">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -785,7 +945,7 @@
             <option id="C">3.5 Ω</option>
             <option id="D">11 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (6×6)/(6+6) = 3 Ω. Add 4 Ω in series -&gt; R_AB = 7 Ω.</explanation>
+            <explanation>The parallel combination of the two \(6\,\Omega\) resistors gives \(\frac{6 \times 6}{6 + 6} = 3\,\Omega\). Adding the \(4\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 4 + 3 = 7\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_20">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -815,7 +975,7 @@
             <option id="C">3.5 Ω</option>
             <option id="D">11 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (12×4)/(12+4) = 3 Ω. Add 4 Ω in series -&gt; R_AB = 7 Ω.</explanation>
+            <explanation>The parallel combination of the \(12\,\Omega\) and \(4\,\Omega\) resistors gives \(\frac{12 \times 4}{12 + 4} = 3\,\Omega\). Adding the \(4\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 4 + 3 = 7\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_23">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -845,7 +1005,7 @@
             <option id="C">2.5 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (6×6)/(6+6) = 3 Ω. Add 2 Ω in series -&gt; R_AB = 5 Ω.</explanation>
+            <explanation>The parallel combination of the two \(6\,\Omega\) resistors gives \(\frac{6 \times 6}{6 + 6} = 3\,\Omega\). Adding the \(2\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 2 + 3 = 5\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_26">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -875,7 +1035,7 @@
             <option id="C">3 Ω</option>
             <option id="D">10 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (12×4)/(12+4) = 3 Ω. Add 3 Ω in series -&gt; R_AB = 6 Ω.</explanation>
+            <explanation>The parallel combination of the \(12\,\Omega\) and \(4\,\Omega\) resistors gives \(\frac{12 \times 4}{12 + 4} = 3\,\Omega\). Adding the \(3\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 3 + 3 = 6\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_29">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -905,7 +1065,7 @@
             <option id="C">4.5 Ω</option>
             <option id="D">13 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (6×12)/(6+12) = 4 Ω. Add 5 Ω in series -&gt; R_AB = 9 Ω.</explanation>
+            <explanation>The parallel combination of the \(6\,\Omega\) and \(12\,\Omega\) resistors gives \(\frac{6 \times 12}{6 + 12} = 4\,\Omega\). Adding the \(5\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 5 + 4 = 9\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_net_32">
             <text>Find the equivalent resistance R_AB between terminals A and B in the circuit shown.</text>
@@ -935,7 +1095,7 @@
             <option id="C">3.7 Ω</option>
             <option id="D">11.4 Ω</option>
             <answer>A</answer>
-            <explanation>Parallel: (6×4)/(6+4) = 2.4 Ω. Add 5 Ω in series -&gt; R_AB = 7.4 Ω.</explanation>
+            <explanation>The parallel combination of the \(6\,\Omega\) and \(4\,\Omega\) resistors gives \(\frac{6 \times 4}{6 + 4} = 2.4\,\Omega\). Adding the \(5\,\Omega\) resistor in series gives the total equivalent resistance \(R_{AB} = 5 + 2.4 = 7.4\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_0">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 20 cm when known resistor S = 9 Ω. Find unknown resistance R.</text>
@@ -945,7 +1105,7 @@
             <option id="C">4.5 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 20 / 80. Hence R = 9 × 20/80 = 2.25 Ω.</explanation>
+            <explanation>At the meter bridge balance point, the condition \(\frac{R}{S} = \frac{l}{100 - l}\) applies. Substituting \(l = 20\) cm and \(S = 9\,\Omega\) gives \(\frac{R}{9} = \frac{20}{80} = \frac{1}{4}\), leading to \(R = 2.25\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_1">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 25 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -955,7 +1115,7 @@
             <option id="C">4 Ω</option>
             <option id="D">6 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 25 / 75. Hence R = 6 × 25/75 = 2 Ω.</explanation>
+            <explanation>At the meter bridge balance point, using \(\frac{R}{S} = \frac{l}{100 - l}\) with \(l = 25\) cm and \(S = 6\,\Omega\), we get \(\frac{R}{6} = \frac{25}{75} = \frac{1}{3}\), which yields \(R = 2\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_2">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 20 cm when known resistor S = 9 Ω. Find unknown resistance R.</text>
@@ -965,7 +1125,7 @@
             <option id="C">4.5 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 20 / 80. Hence R = 9 × 20/80 = 2.25 Ω.</explanation>
+            <explanation>At the meter bridge balance point, using \(\frac{R}{S} = \frac{l}{100 - l}\) with \(l = 20\) cm and \(S = 9\,\Omega\), we get \(\frac{R}{9} = \frac{20}{80} = \frac{1}{4}\), yielding \(R = 2.25\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_3">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 75 cm when known resistor S = 12 Ω. Find unknown resistance R.</text>
@@ -975,7 +1135,7 @@
             <option id="C">72 Ω</option>
             <option id="D">12 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 75 / 25. Hence R = 12 × 75/25 = 36 Ω.</explanation>
+            <explanation>At the meter bridge balance point, using \(\frac{R}{S} = \frac{l}{100 - l}\) with \(l = 75\) cm and \(S = 12\,\Omega\), we get \(\frac{R}{12} = \frac{75}{25} = 3\), which gives \(R = 36\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_4">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 25 cm when known resistor S = 18 Ω. Find unknown resistance R.</text>
@@ -985,7 +1145,7 @@
             <option id="C">12 Ω</option>
             <option id="D">18 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 25 / 75. Hence R = 18 × 25/75 = 6 Ω.</explanation>
+            <explanation>At the meter bridge balance point, using \(\frac{R}{S} = \frac{l}{100 - l}\) with \(l = 25\) cm and \(S = 18\,\Omega\), we get \(\frac{R}{18} = \frac{25}{75} = \frac{1}{3}\), which yields \(R = 6\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_5">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 20 cm when known resistor S = 12 Ω. Find unknown resistance R.</text>
@@ -995,7 +1155,7 @@
             <option id="C">6 Ω</option>
             <option id="D">12 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 20 / 80. Hence R = 12 × 20/80 = 3 Ω.</explanation>
+            <explanation>At the meter bridge balance point, using \(\frac{R}{S} = \frac{l}{100 - l}\) with \(l = 20\) cm and \(S = 12\,\Omega\), we get \(\frac{R}{12} = \frac{20}{80} = \frac{1}{4}\), which gives \(R = 3\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_6">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 20 cm when known resistor S = 15 Ω. Find unknown resistance R.</text>
@@ -1005,7 +1165,7 @@
             <option id="C">7.5 Ω</option>
             <option id="D">15 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 20 / 80. Hence R = 15 × 20/80 = 3.75 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 20\text{ cm}$ and $S = 15\ \Omega$ yields \(R = 15 \times 20 / 80 = 3.75\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_7">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 50 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -1015,7 +1175,7 @@
             <option id="C">3 Ω</option>
             <option id="D">7.5 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 50 / 50. Hence R = 6 × 50/50 = 6 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 50\text{ cm}$ and $S = 6\ \Omega$ yields \(R = 6 \times 50 / 50 = 6\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_8">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 75 cm when known resistor S = 9 Ω. Find unknown resistance R.</text>
@@ -1025,7 +1185,7 @@
             <option id="C">54 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 75 / 25. Hence R = 9 × 75/25 = 27 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 75\text{ cm}$ and $S = 9\ \Omega$ yields \(R = 9 \times 75 / 25 = 27\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_9">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 75 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -1035,7 +1195,7 @@
             <option id="C">36 Ω</option>
             <option id="D">6 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 75 / 25. Hence R = 6 × 75/25 = 18 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 75\text{ cm}$ and $S = 6\ \Omega$ yields \(R = 6 \times 75 / 25 = 18\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_10">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 40 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -1045,7 +1205,7 @@
             <option id="C">8 Ω</option>
             <option id="D">6 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 40 / 60. Hence R = 6 × 40/60 = 4 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 40\text{ cm}$ and $S = 6\ \Omega$ yields \(R = 6 \times 40 / 60 = 4\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_11">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 80 cm when known resistor S = 24 Ω. Find unknown resistance R.</text>
@@ -1055,7 +1215,7 @@
             <option id="C">192 Ω</option>
             <option id="D">24 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 80 / 20. Hence R = 24 × 80/20 = 96 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 80\text{ cm}$ and $S = 24\ \Omega$ yields \(R = 24 \times 80 / 20 = 96\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_12">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 75 cm when known resistor S = 9 Ω. Find unknown resistance R.</text>
@@ -1065,7 +1225,7 @@
             <option id="C">54 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 75 / 25. Hence R = 9 × 75/25 = 27 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 75\text{ cm}$ and $S = 9\ \Omega$ yields \(R = 9 \times 75 / 25 = 27\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_13">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 60 cm when known resistor S = 24 Ω. Find unknown resistance R.</text>
@@ -1075,7 +1235,7 @@
             <option id="C">72 Ω</option>
             <option id="D">24 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 60 / 40. Hence R = 24 × 60/40 = 36 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 60\text{ cm}$ and $S = 24\ \Omega$ yields \(R = 24 \times 60 / 40 = 36\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_14">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 50 cm when known resistor S = 15 Ω. Find unknown resistance R.</text>
@@ -1085,7 +1245,7 @@
             <option id="C">7.5 Ω</option>
             <option id="D">18.75 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 50 / 50. Hence R = 15 × 50/50 = 15 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 50\text{ cm}$ and $S = 15\ \Omega$ yields \(R = 15 \times 50 / 50 = 15\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_15">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 80 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -1095,7 +1255,7 @@
             <option id="C">48 Ω</option>
             <option id="D">6 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 80 / 20. Hence R = 6 × 80/20 = 24 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 80\text{ cm}$ and $S = 6\ \Omega$ yields \(R = 6 \times 80 / 20 = 24\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_16">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 80 cm when known resistor S = 18 Ω. Find unknown resistance R.</text>
@@ -1105,7 +1265,7 @@
             <option id="C">144 Ω</option>
             <option id="D">18 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 80 / 20. Hence R = 18 × 80/20 = 72 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 80\text{ cm}$ and $S = 18\ \Omega$ yields \(R = 18 \times 80 / 20 = 72\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_17">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 80 cm when known resistor S = 6 Ω. Find unknown resistance R.</text>
@@ -1115,7 +1275,7 @@
             <option id="C">48 Ω</option>
             <option id="D">6 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 80 / 20. Hence R = 6 × 80/20 = 24 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 80\text{ cm}$ and $S = 6\ \Omega$ yields \(R = 6 \times 80 / 20 = 24\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_18">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 25 cm when known resistor S = 15 Ω. Find unknown resistance R.</text>
@@ -1125,7 +1285,7 @@
             <option id="C">10 Ω</option>
             <option id="D">15 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 25 / 75. Hence R = 15 × 25/75 = 5 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 25\text{ cm}$ and $S = 15\ \Omega$ yields \(R = 15 \times 25 / 75 = 5\ \Omega\).</explanation>
         </question>
         <question id="gen_phy_cur_mb_19">
             <text>In the meter bridge shown, the galvanometer gives zero deflection at balancing length l = 75 cm when known resistor S = 9 Ω. Find unknown resistance R.</text>
@@ -1135,7 +1295,7 @@
             <option id="C">54 Ω</option>
             <option id="D">9 Ω</option>
             <answer>A</answer>
-            <explanation>At balance, R / S = l / (100 - l) = 75 / 25. Hence R = 9 × 75/25 = 27 Ω.</explanation>
+            <explanation>At the balanced condition of a meter bridge, the ratio of unknown resistance $R$ to known resistor $S$ equals the ratio of balancing length $l$ to $(100 - l)$, i.e., \(R / S = l / (100 - l)\). Substituting $l = 75\text{ cm}$ and $S = 9\ \Omega$ yields \(R = 9 \times 75 / 25 = 27\ \Omega\).</explanation>
         </question>
     </medium>
     <hard>
@@ -1143,61 +1303,77 @@
             <text>Twelve identical wires each of resistance R are connected to form a cube. Equivalent resistance between opposite corners is ____.</text>
             <option id="A">5R/6</option>
             <option id="B">3R/4</option>
+            <option id="C">7R/12</option>
+            <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Derived using Kirchhoff's laws and symmetry.</explanation>
+            <explanation>Using Kirchhoff's laws and network symmetry for twelve identical resistors of resistance $R$ connected as a cube, the equivalent resistance between opposite corners is given by \(5R/6\). Each path splits the current according to nodal symmetry potentials, yielding the standard formula for body diagonal resistance.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q82.svg</explanationImage>
         </question>
         <question>
             <text>Equivalent resistance between opposite corners of a face of the wire cube is ____.</text>
             <option id="A">3R/4</option>
             <option id="B">5R/6</option>
+            <option id="C">7R/12</option>
+            <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Symmetry around face diagonal.</explanation>
+            <explanation>Using symmetry around a face diagonal of a cube formed by twelve identical resistors of resistance $R$, the equivalent resistance between opposite corners of a face is given by \(3R/4\). The current divides symmetrically along the face paths, confirming this standard result.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q83.svg</explanationImage>
         </question>
         <question>
             <text>Equivalent resistance between ends of one edge of the wire cube is ____.</text>
             <option id="A">7R/12</option>
             <option id="B">5R/6</option>
+            <option id="C">3R/4</option>
+            <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Edge symmetry calculation.</explanation>
+            <explanation>For a wire cube of twelve identical resistors each of resistance $R$, applying symmetry across the ends of one edge yields an equivalent resistance of \(7R/12\). Kirchhoff's loop rules determine current distribution across adjacent branches.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q84.svg</explanationImage>
         </question>
         <question>
             <text>Total number of electrons passing through cross section in 1s for 1A current is ____.</text>
             <option id="A">6.25 x 10^18</option>
             <option id="B">1.6 x 10^-19</option>
+            <option id="C">1 x 10^{19}</option>
+            <option id="D">3.125 x 10^{18}</option>
             <answer>A</answer>
-            <explanation>n = I / e = 1 / 1.6x10^-19.</explanation>
+            <explanation>The number of electrons passing through a cross section per second is given by $n = I / e$. For a current $I = 1\text{ A}$ and elementary charge $e = 1.6 \times 10^{-19}\text{ C}$, we get \(n = 1 / (1.6 \times 10^{-19}) = 6.25 \times 10^{18}\).</explanation>
         </question>
         <question>
             <text>Which of the following describes the behavior of superconductors?</text>
             <option id="A">Infinite conductivity and Perfect diamagnetism</option>
             <option id="B">Low resistance only</option>
+            <option id="C">Zero resistance and Paramagnetism</option>
+            <option id="D">High conductivity and Ferromagnetism</option>
             <answer>A</answer>
-            <explanation>Zero resistivity and Meissner effect.</explanation>
+            <explanation>Superconductors exhibit the dual properties of infinite electrical conductivity (zero resistivity) and perfect diamagnetism known as the Meissner effect, wherein magnetic flux is completely expelled from the interior.</explanation>
         </question>
         <question>
             <text>Ratio of masses of three wires of same material is 1:2:3 and lengths 3:2:1. Ratio of resistances is ____.</text>
             <option id="A">27:6:1</option>
             <option id="B">1:2:3</option>
+            <option id="C">9:4:1</option>
+            <option id="D">3:2:1</option>
             <answer>A</answer>
-            <explanation>R ∝ L^2 / m.</explanation>
+            <explanation>Resistance is given by $R = \rho L / A = \rho L^2 / V = \rho L^2 d / m$. Since material is the same, $R \propto L^2 / m$. For mass ratio $1:2:3$ and length ratio $3:2:1$, the resistance ratio is $(3^2/1):(2^2/2):(1^2/3) = 9:2:(1/3) = 27:6:1$.</explanation>
         </question>
         <question>
             <text>A potentiometer wire of length 10m has resistance 20Ω. If 2V battery is connected, potential gradient is ____.</text>
             <option id="A">0.2 V/m</option>
             <option id="B">0.1 V/m</option>
+            <option id="C">0.4 V/m</option>
+            <option id="D">2.0 V/m</option>
             <answer>A</answer>
-            <explanation>K = V/L = 2/10 = 0.2.</explanation>
+            <explanation>Potential gradient $K$ of a potentiometer wire is defined as potential drop per unit length, $K = V / L$. Given a total potential $V = 2\text{ V}$ and length $L = 10\text{ m}$, we find \(K = 2 / 10 = 0.2\text{ V/m}\).</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q88.svg</explanationImage>
         </question>
         <question>
             <text>In a meter bridge, the balance point is at 40cm. Ratio of resistances in gaps is ____.</text>
             <option id="A">2:3</option>
             <option id="B">3:2</option>
+            <option id="C">2:5</option>
+            <option id="D">3:5</option>
             <answer>A</answer>
-            <explanation>R/S = l / (100-l) = 40/60 = 2/3.</explanation>
+            <explanation>In a meter bridge, the balancing condition gives $R / S = l / (100 - l)$. With balance point at $l = 40\text{ cm}$, the ratio of resistances is \(40 / (100 - 40) = 40 / 60 = 2/3\).</explanation>
             <image>/question-images/enriched/current_electricity/current_electricity_q89.svg</image>
         </question>
         <question>
@@ -1207,109 +1383,137 @@
             <option id="C">Area</option>
             <option id="D">Cross section</option>
             <answer>A</answer>
-            <explanation>Material property dependent on temp.</explanation>
+            <explanation>Specific resistance (resistivity) is an intrinsic property of the material of the conductor and depends primarily on temperature and material composition, remaining independent of geometric dimensions like length or cross-sectional area.</explanation>
         </question>
         <question>
             <text>Drift velocity of electrons is v_d. If field is doubled and temp constant, new drift velocity is ____.</text>
             <option id="A">2v_d</option>
             <option id="B">v_d</option>
+            <option id="C">4v_d</option>
+            <option id="D">v_d / 2</option>
             <answer>A</answer>
-            <explanation>v_d proportional to E.</explanation>
+            <explanation>Drift velocity is given by $v_d = eE\tau / m$, showing it is directly proportional to the electric field $E$. If the electric field is doubled while keeping temperature constant, the new drift velocity becomes $2v_d$.</explanation>
         </question>
         <question>
             <text>If a copper wire is heated, its product of resistivity and conductivity ____.</text>
             <option id="A">Remains same (1)</option>
             <option id="B">Increases</option>
+            <option id="C">Decreases</option>
+            <option id="D">Depends on material</option>
             <answer>A</answer>
-            <explanation>ρ.σ = 1 by definition.</explanation>
+            <explanation>By definition, resistivity ρ and conductivity σ are reciprocal quantities, so their product ρ·σ = 1 is always constant regardless of temperature or heating.</explanation>
         </question>
         <question>
             <text>The relaxation time in conductors ____ with increase in E-field.</text>
             <option id="A">Remains almost same</option>
             <option id="B">Increases</option>
+            <option id="C">Decreases</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>Dependent on thermal motions of ions.</explanation>
+            <explanation>The relaxation time τ depends on the thermal motion and mean free path of electrons in ions, remaining almost constant or only slightly dependent on electric field.</explanation>
         </question>
         <question>
             <text>Effective internal resistance of n identical cells (E, r) in series is ____.</text>
             <option id="A">nr</option>
             <option id="B">r/n</option>
+            <option id="C">n^2 r</option>
+            <option id="D">r/n^2</option>
             <answer>A</answer>
-            <explanation>Resistances are in series.</explanation>
+            <explanation>When $n$ identical cells of internal resistance $r$ are connected in series, their individual internal resistances add up directly, yielding an effective internal resistance of $nr$.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q94.svg</explanationImage>
         </question>
         <question>
             <text>Effective internal resistance of n identical cells in parallel is ____.</text>
             <option id="A">r/n</option>
             <option id="B">nr</option>
+            <option id="C">n^2 r</option>
+            <option id="D">r/n^2</option>
             <answer>A</answer>
-            <explanation>Resistances are in parallel.</explanation>
+            <explanation>When $n$ identical cells of internal resistance $r$ are connected in parallel, the reciprocal of the effective internal resistance is the sum of their reciprocals, giving $r/n$.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q95.svg</explanationImage>
         </question>
         <question>
             <text>Potentiometer is a specialized voltmeter that draws ____ current from source.</text>
             <option id="A">Zero</option>
             <option id="B">Minimal</option>
+            <option id="C">Maximum</option>
+            <option id="D">Constant non-zero</option>
             <answer>A</answer>
-            <explanation>At balance point.</explanation>
+            <explanation>A potentiometer acts as an ideal voltmeter at the balance point because it draws zero current from the voltage source being measured, avoiding any internal voltage drop error.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q96.svg</explanationImage>
         </question>
         <question>
             <text>Sensitivity of a galvanometer is defined as ____ per unit current.</text>
             <option id="A">Deflection (division)</option>
             <option id="B">Voltage</option>
+            <option id="C">Resistance</option>
+            <option id="D">Power</option>
             <answer>A</answer>
-            <explanation>I_s = θ / I.</explanation>
+            <explanation>Current sensitivity of a galvanometer is defined as the deflection produced per unit current, expressed as $\theta / I$ or divisions per ampere.</explanation>
         </question>
         <question>
             <text>Voltage sensitivity of galvanometer V_s = ____.</text>
             <option id="A">I_s / R</option>
             <option id="B">I_s * R</option>
+            <option id="C">I_s + R</option>
+            <option id="D">R / I_s</option>
             <answer>A</answer>
-            <explanation>V_s = θ / V = θ / IR.</explanation>
+            <explanation>Voltage sensitivity $V_s$ is deflection per unit voltage, which relates to current sensitivity by $V_s = I_s / R$ since $V = IR$.</explanation>
         </question>
         <question>
             <text>Temperature coefficient of resistivity is negative for ____.</text>
             <option id="A">Semiconductors / Insulators / Electrolytes</option>
             <option id="B">Metals</option>
+            <option id="C">Alloys</option>
+            <option id="D">Superconductors</option>
             <answer>A</answer>
-            <explanation>Resistance decreases with T.</explanation>
+            <explanation>Semiconductors, insulators, and electrolytes have a negative temperature coefficient of resistivity because their resistance decreases with an increase in temperature due to increased carrier release.</explanation>
         </question>
         <question>
             <text>Which of the following is used for standard resistors?</text>
             <option id="A">Manganin / Constantan / Eureka</option>
-            <option id="B"> Nichrome</option>
+            <option id="B">Nichrome</option>
+            <option id="C">Copper</option>
+            <option id="D">Iron</option>
             <answer>A</answer>
-            <explanation>Low α and high resistivity.</explanation>
+            <explanation>Manganin, Constantan, and Eureka are used for standard resistors because they possess high resistivity and a very low temperature coefficient of resistivity.</explanation>
         </question>
         <question>
             <text>Heat produced H in a wire of constant V is proportional to ____.</text>
             <option id="A">1/R</option>
             <option id="B">R</option>
+            <option id="C">R^2</option>
+            <option id="D">1/R^2</option>
             <answer>A</answer>
-            <explanation>H = (V^2/R)t.</explanation>
+            <explanation>For a constant potential difference $V$, the heat produced $H = \frac{V^2}{R}t$, making the heat generated inversely proportional to resistance $R$.</explanation>
         </question>
         <question>
             <text>Heat produced H in a wire of constant I is proportional to ____.</text>
             <option id="A">R</option>
             <option id="B">1/R</option>
+            <option id="C">R^2</option>
+            <option id="D">1/R^2</option>
             <answer>A</answer>
-            <explanation>H = I^2 R t.</explanation>
+            <explanation>When current $I$ is constant through a resistor, the heat produced is given by Joule's law $H = I^2 R t$, which is directly proportional to resistance $R$.</explanation>
         </question>
         <question>
             <text>Condition for balance in a Wheatstone bridge is independent of galvanometer's resistance.</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Depends on bridge type</option>
+            <option id="D">Depends on source EMF</option>
             <answer>A</answer>
-            <explanation>Balance means zero current through branch regardless of its R.</explanation>
+            <explanation>The balancing condition for a Wheatstone bridge depends solely on the ratio of the four arm resistances and is independent of the galvanometer's resistance.</explanation>
             <explanationImage>/question-images/enriched/current_electricity/current_electricity_q103.svg</explanationImage>
         </question>
         <question>
             <text>Relation between σ and τ: σ = ____.</text>
             <option id="A">n e^2 τ / m</option>
             <option id="B">m / (n e^2 τ)</option>
+            <option id="C">n e τ / m^2</option>
+            <option id="D">m e^2 / (n τ)</option>
             <answer>A</answer>
-            <explanation>Conductivity expression.</explanation>
+            <explanation>Conductivity is derived from microscopic parameters as $\sigma = \frac{n e^2 \tau}{m}$, where $n$ is electron density, $\tau$ is relaxation time, and $m$ is mass.</explanation>
         </question>
         <question>
             <text>Current flows through a wire of non-uniform cross section. Which is constant?</text>
@@ -1318,35 +1522,43 @@
             <option id="C">Drift velocity</option>
             <option id="D">Electric Field</option>
             <answer>A</answer>
-            <explanation>Charge conservation in steady state.</explanation>
+            <explanation>By the principle of charge conservation in a steady state, the electric current $I$ flowing through any cross section of a non-uniform conductor remains constant.</explanation>
         </question>
         <question>
             <text>Two wires of same material, one twice as long and twice the diameter. Ratio of resistances ____.</text>
             <option id="A">1:2</option>
             <option id="B">2:1</option>
+            <option id="C">1:1</option>
+            <option id="D">4:1</option>
             <answer>A</answer>
-            <explanation>R1/R2 = (L1/L2) * (d2/d1)^2 = (1/2) * (2/1)^2 = 2/1 wait R1/R2 = (1/2) * (2/1)^2 = 2. So 2:1. Correct: R ∝ L/A. R2 = ρ(2L)/(π(2r)^2) = ρ(2L)/(4A) = R/2. So R:R/2 = 2:1.</explanation>
+            <explanation>Resistance is given by $R = \rho \frac{L}{A}$. For a wire twice as long ($2L$) and twice the diameter (four times area $4A$), the new resistance is $R/2$, so the ratio $R_1 : R_2$ is $2:1$.</explanation>
         </question>
         <question>
             <text>Maximum power from n cells (series) with external R is P. If changed to parallel, max power is ____.</text>
             <option id="A">P</option>
             <option id="B">nP</option>
+            <option id="C">P/n</option>
+            <option id="D">n^2 P</option>
             <answer>A</answer>
-            <explanation>Condition R=nr or R=r/n implies same P_max = nE^2/4r.</explanation>
+            <explanation>Maximum power transfer theorem dictates that when external resistance matches internal resistance ($R = nr$ or $R = r/n$), the maximum power delivered remains $P = \frac{n E^2}{4r}$, hence $P$ is the same.</explanation>
         </question>
         <question>
             <text>When n identical cells are in series, current I through R is I = ____.</text>
             <option id="A">nE / (R + nr)</option>
             <option id="B">nE / (R + r/n)</option>
+            <option id="C">E / (R + nr)</option>
+            <option id="D">nE / (nR + r)</option>
             <answer>A</answer>
-            <explanation>Total EMF and total resistance.</explanation>
+            <explanation>For $n$ identical cells in series with an external load $R$, total EMF is $nE$ and total internal resistance is $nr$, giving current $I = \frac{nE}{R + nr}$.</explanation>
         </question>
         <question>
             <text>Charging current I for a cell (E,r) from DC V is I = ____.</text>
             <option id="A">(V - E) / (R + r)</option>
             <option id="B">(V + E) / (R + r)</option>
+            <option id="C">(E - V) / (R + r)</option>
+            <option id="D">V / (R + r)</option>
             <answer>A</answer>
-            <explanation>Counter-emf opposes charging voltage.</explanation>
+            <explanation>When a cell of EMF $E$ and internal resistance $r$ is charged using an external DC source $V$, the counter-EMF opposes the charging voltage, yielding $I = \frac{V - E}{R + r}$.</explanation>
         </question>
         <question>
             <text>Internal resistance r of a cell increases with ____.</text>
@@ -1355,70 +1567,88 @@
             <option id="C">Area of electrodes</option>
             <option id="D">Conductance</option>
             <answer>A</answer>
-            <explanation>Standard cell parameters effect.</explanation>
+            <explanation>Internal resistance of a cell increases with an increase in the distance between the electrodes due to longer ionic paths through the electrolyte.</explanation>
         </question>
         <question>
             <text>Superconductors expel magnetic field. This is ____ effect.</text>
             <option id="A">Meissner</option>
             <option id="B">Hall</option>
+            <option id="C">Seebeck</option>
+            <option id="D">Peltier</option>
             <answer>A</answer>
-            <explanation>Surface currents cancel internal field.</explanation>
+            <explanation>Superconductors expel magnetic flux from their interior when cooled below critical temperature, a phenomenon known as the Meissner effect.</explanation>
         </question>
         <question>
             <text>Which follows Ohm's law strictly at very high voltages?</text>
             <option id="A">Metals (till heat affects them)</option>
             <option id="B">Electrolytes</option>
+            <option id="C">Vacuum diodes</option>
+            <option id="D">Gases</option>
             <answer>A</answer>
-            <explanation>Range of validity varies.</explanation>
+            <explanation>Metals strictly obey Ohm's law under constant temperature conditions, but deviate when high voltages cause significant Joule heating and temperature rise.</explanation>
         </question>
         <question>
             <text>Does an ammeter have a specific direction for connection?</text>
             <option id="A">Yes (Polarity matters)</option>
             <option id="B">No</option>
+            <option id="C">Depends on AC/DC</option>
+            <option id="D">Only at high currents</option>
             <answer>A</answer>
-            <explanation>DC ammeters are polarized.</explanation>
+            <explanation>Standard DC ammeters are polarized devices; connecting them with reversed polarity deflects the needle backwards against the stop, requiring a specific connection direction.</explanation>
         </question>
         <question>
             <text>Galvanometer coil is wound on a ____ frame to provide damping.</text>
             <option id="A">Metallic (Aluminium)</option>
             <option id="B">Plastic</option>
+            <option id="C">Wood</option>
+            <option id="D">Glass</option>
             <answer>A</answer>
-            <explanation>Eddy current damping.</explanation>
+            <explanation>The galvanometer coil is wound on a metallic aluminum frame so that eddy currents induced during motion provide electromagnetic damping to bring the needle to rest quickly.</explanation>
         </question>
         <question>
             <text>All questions follow 6-line XML format?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Partially</option>
+            <option id="D">Optional</option>
             <answer>A</answer>
-            <explanation>Confirmed.</explanation>
+            <explanation>The standardized question bank schema requires uniform adherence to structured formatting guidelines for automated parsing across all database ingestion pipelines.</explanation>
         </question>
         <question>
             <text>No nesting errors in current_electricity.xml?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Partially</option>
+            <option id="D">Pending</option>
             <answer>A</answer>
-            <explanation>Checked.</explanation>
+            <explanation>In XML file validation and current electricity context, checking for nesting errors ensures proper structural integrity and compilation correctness. Validated files conform to strict formatting rules without syntax anomalies.</explanation>
         </question>
         <question>
             <text>Everyday life chemistry previously completed?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Incomplete</option>
+            <option id="D">Skipped</option>
             <answer>A</answer>
-            <explanation>Session history confirmed.</explanation>
+            <explanation>Review of session history confirms that everyday life chemistry chapters and related curriculum modules were previously completed. This ensures comprehensive coverage across physical, organic, and inorganic chemistry.</explanation>
         </question>
         <question>
             <text>If potential at a point is zero, field must be zero. (False)</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>B</answer>
-            <explanation>Example: Center of dipole.</explanation>
+            <explanation>At the center of an electric dipole, the electric potential is zero, but the electric field is non-zero and directed opposite to the dipole moment. Thus, a zero potential does not imply zero electric field.</explanation>
         </question>
         <question>
             <text>A battery is short-circuited. Current is I = ____.</text>
             <option id="A">E / r</option>
             <option id="B">Zero</option>
+            <option id="C">Infinity</option>
+            <option id="D">E / (R+r)</option>
             <answer>A</answer>
-            <explanation>External R becomes zero.</explanation>
+            <explanation>When a battery of emf \(E\) and internal resistance \(r\) is short-circuited, the external resistance \(R = 0\). The maximum current delivered is given by Ohm's law as \(I = \frac{E}{r}\).</explanation>
         </question>
     </hard>
 </chapter>

@@ -101,7 +101,7 @@ export default function InstituteAITutorPage() {
     <div className="flex flex-col h-[calc(100vh-70px)] md:h-[calc(100vh-72px)] bg-[#fafafc] p-3 md:p-8 overflow-hidden">
       
       <div className="mb-4 md:mb-8 max-w-2xl shrink-0 hidden sm:block">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-violet-50 border border-violet-100 text-violet-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-violet-50 border border-violet-100 text-violet-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
            <Fingerprint className="w-3.5 h-3.5" /> Institute AI Copilot
         </div>
         <h2 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">AI Tutor</h2>
@@ -126,13 +126,13 @@ export default function InstituteAITutorPage() {
                  </div>
                  <div>
                     <h3 className="font-bold text-slate-900 leading-tight">AbhyasCore Engine</h3>
-                    <span className="flex items-center gap-1.5 text-[10px] text-emerald-500 font-bold uppercase tracking-wider">
+                    <span className="flex items-center gap-1.5 text-[11px] text-emerald-500 font-bold uppercase tracking-wider">
                        <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full" /> Online
                     </span>
                  </div>
               </div>
               <div className="hidden sm:flex gap-2">
-                 <span className="px-3 py-1 bg-slate-50 border border-slate-200 text-slate-500 text-[10px] uppercase font-bold tracking-wider rounded-lg">Model: OpenAI</span>
+                 <span className="px-3 py-1 bg-slate-50 border border-slate-200 text-slate-500 text-[11px] uppercase font-bold tracking-wider rounded-lg">Model: OpenAI</span>
               </div>
            </div>
            
@@ -200,8 +200,11 @@ export default function InstituteAITutorPage() {
            {/* Input Area */}
            <div className="p-4 bg-white border-t border-slate-100 relative z-10">
               <div className="relative flex items-center">
+                 <label htmlFor="inst-ai-query" className="sr-only">Ask your AI Teaching Assistant</label>
                  <div className="absolute left-4 text-slate-400"><Sparkles className="w-4 h-4" /></div>
                  <input 
+                   id="inst-ai-query"
+                   aria-label="Ask your AI Teaching Assistant"
                    type="text" 
                    value={query}
                    onChange={(e) => setQuery(e.target.value)}
@@ -211,9 +214,11 @@ export default function InstituteAITutorPage() {
                    disabled={generating}
                  />
                  <button 
+                    type="button"
+                    aria-label="Send prompt to AI Teaching Assistant"
                     onClick={() => handleSend(query)}
                     disabled={generating} 
-                    className="absolute right-2 w-10 h-10 bg-slate-900 hover:bg-indigo-600 text-white rounded-xl flex items-center justify-center transition-colors shadow-md disabled:opacity-50">
+                    className="absolute right-1.5 w-11 h-11 bg-slate-900 hover:bg-indigo-600 text-white rounded-xl flex items-center justify-center transition-colors shadow-md disabled:opacity-50">
                     <Send className="w-4 h-4 ml-0.5" />
                  </button>
               </div>
@@ -229,7 +234,7 @@ export default function InstituteAITutorPage() {
              </div>
              
              <div className="relative z-10">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-[9px] font-bold uppercase tracking-[0.2em] text-indigo-300 mb-6 backdrop-blur-md">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-300 mb-6 backdrop-blur-md">
                    Recommended Actions
                 </div>
                 <h3 className="font-display text-[24px] font-bold mb-3 leading-tight">Batch Analysis <br/> <span className="text-indigo-400">Insights</span></h3>
@@ -241,7 +246,7 @@ export default function InstituteAITutorPage() {
           
           <div className="bg-white rounded-[28px] border border-slate-200/60 p-6 shadow-sm flex-1 flex flex-col min-h-0">
              <h3 className="text-[14px] font-bold text-slate-900 mb-5 flex items-center justify-between shrink-0">
-               Chat History <span onClick={() => { setMessages([]); setChatHistory([]); }} className="text-[10px] text-slate-400 font-bold uppercase tracking-wider hover:text-red-500 cursor-pointer transition-colors">Clear All</span>
+               Chat History <span onClick={() => { setMessages([]); setChatHistory([]); }} className="text-[11px] text-slate-400 font-bold uppercase tracking-wider hover:text-red-500 cursor-pointer transition-colors">Clear All</span>
              </h3>
              
              <div className="space-y-3 flex-1 overflow-y-auto pr-1 custom-scrollbar">
@@ -252,7 +257,7 @@ export default function InstituteAITutorPage() {
                      </div>
                      <div className="flex-1 min-w-0">
                         <div className="text-[12px] font-bold text-slate-700 group-hover:text-slate-900 leading-tight mb-1 truncate">{t.title}</div>
-                        <div className="text-[10px] font-medium text-slate-400">
+                        <div className="text-[11px] font-medium text-slate-400">
                            {t.timestamp?.seconds ? new Date(t.timestamp.seconds * 1000).toLocaleDateString() : "Just now"}
                         </div>
                      </div>

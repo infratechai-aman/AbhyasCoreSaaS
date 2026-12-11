@@ -43,15 +43,15 @@ export default function MockTestsPage() {
 
   return (
     <DashboardShell>
-      <div className="flex flex-col h-full bg-[#fafafc] p-4 md:p-8 overflow-x-hidden overflow-y-auto">
+      <div className="flex flex-col h-full bg-[var(--app-bg)] md:bg-[#fafafc] px-4 pt-2 pb-4 md:p-8 overflow-x-hidden overflow-y-auto">
         
         {/* Header Section */}
         <div className="flex items-end justify-between mb-10">
            <div>
-             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+             <div className="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
                <Sparkles className="w-3.5 h-3.5" /> Premium Testing Engine
              </div>
-             <h2 className="text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">Mock Tests Arena</h2>
+             <h1 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-tight md:leading-none mb-2 md:mb-3">Mock Tests Arena</h1>
              <p className="text-slate-500 text-[14px] max-w-xl">
                Full-scale exam simulations calibrated with NTA-level difficulty. Experience the exact CBT interface of JEE & NEET.
              </p>
@@ -60,12 +60,12 @@ export default function MockTestsPage() {
            <div className="hidden lg:flex items-center gap-4">
               <div className="bg-white rounded-xl border border-slate-200/60 p-3 shadow-sm flex items-center gap-4 h-[60px]">
                  <div>
-                    <div className="text-[10px] font-bold tracking-[0.1em] text-slate-400 uppercase">Official Vault</div>
+                    <div className="text-[11px] font-bold tracking-[0.1em] text-slate-400 uppercase">Official Vault</div>
                     <div className="text-[16px] font-bold text-slate-900">{PYQ_CATALOG.length}<span className="text-[12px] text-slate-400 font-medium"> Papers</span></div>
                  </div>
                  <div className="w-[1px] h-full bg-slate-200" />
                  <div>
-                    <div className="text-[10px] font-bold tracking-[0.1em] text-slate-400 uppercase">Attempted</div>
+                    <div className="text-[11px] font-bold tracking-[0.1em] text-slate-400 uppercase">Attempted</div>
                     <div className="text-[16px] font-bold text-emerald-600">{attemptedPyqCount}</div>
                  </div>
               </div>
@@ -77,7 +77,7 @@ export default function MockTestsPage() {
            {/* Left Section: Available Mocks */}
            <div>
              <h3 className="text-[15px] font-bold text-slate-900 mb-5 flex items-center gap-2">
-               Recommended for You <span className="flex h-5 items-center rounded bg-indigo-100 px-2 text-[10px] text-indigo-700">NEW</span>
+               Recommended for You <span className="flex h-5 items-center rounded bg-indigo-100 px-2 text-[11px] text-indigo-700">NEW</span>
              </h3>
              
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
@@ -123,7 +123,7 @@ export default function MockTestsPage() {
                             <PlayCircle className="w-6 h-6" />
                           </div>
                           {test.tag && (
-                             <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-600 text-[10px] font-bold uppercase tracking-wider">
+                             <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-600 text-[11px] font-bold uppercase tracking-wider">
                                <div className="w-1.5 h-1.5 rounded-full bg-indigo-500" /> {test.tag}
                              </span>
                           )}
@@ -134,16 +134,16 @@ export default function MockTestsPage() {
                        
                        <div className="grid grid-cols-2 gap-3 mb-6 mt-auto">
                           <div className="bg-slate-50 rounded-xl p-2.5">
-                             <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5 flex items-center gap-1"><Clock className="w-3 h-3" /> Duration</div>
+                             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-0.5 flex items-center gap-1"><Clock className="w-3 h-3" /> Duration</div>
                              <div className="text-[13px] font-bold text-slate-700">{test.time}</div>
                           </div>
                           <div className="bg-slate-50 rounded-xl p-2.5">
-                             <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5 flex items-center gap-1"><FileText className="w-3 h-3" /> Qs</div>
+                             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-0.5 flex items-center gap-1"><FileText className="w-3 h-3" /> Qs</div>
                              <div className="text-[13px] font-bold text-slate-700">{test.qps}</div>
                           </div>
                        </div>
                        
-                       <Link href={test.href} className="w-full py-3 bg-slate-900 text-white group-hover:bg-indigo-600 transition-colors font-bold text-[13px] rounded-xl flex items-center justify-center gap-2">
+                       <Link href={test.href} className="w-full min-h-[44px] py-3 bg-slate-900 text-white group-hover:bg-indigo-600 transition-colors font-bold text-[13px] rounded-xl flex items-center justify-center gap-2">
                           {test.cta} <ChevronRight className="w-4 h-4" />
                        </Link>
                     </div>
@@ -155,7 +155,7 @@ export default function MockTestsPage() {
              <div className="bg-white rounded-[24px] border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.03)] overflow-hidden">
                 <div className="px-6 py-5 border-b border-slate-100 flex items-center justify-between">
                    <h3 className="text-[15px] font-bold text-slate-900">Previous Year Papers Vault</h3>
-                   <Link href="/dashboard/pyq-archive" className="text-[11px] font-bold text-indigo-600 uppercase tracking-wider hover:text-indigo-800">View All ({PYQ_CATALOG.length})</Link>
+                   <Link href="/dashboard/pyq-archive" className="min-h-[44px] inline-flex items-center text-[11px] font-bold text-indigo-600 uppercase tracking-wider hover:text-indigo-800">View All ({PYQ_CATALOG.length})</Link>
                 </div>
                 <div className="divide-y divide-slate-100">
                    {vaultPapers.map((paper) => {
@@ -204,7 +204,7 @@ export default function MockTestsPage() {
               <div className="bg-slate-900 rounded-[24px] p-6 text-white overflow-hidden relative shadow-xl">
                  <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-500 rounded-full blur-[60px] opacity-50 mix-blend-screen" />
                  <div className="relative z-10">
-                    <div className="flex items-center gap-2 text-indigo-300 font-bold tracking-[0.15em] text-[10px] uppercase mb-4">
+                    <div className="flex items-center gap-2 text-indigo-300 font-bold tracking-[0.15em] text-[11px] uppercase mb-4">
                        <Trophy className="w-3.5 h-3.5" /> Official PYQ Coverage
                     </div>
                     <div className="text-[32px] font-display font-bold leading-none mb-1">{PYQ_CATALOG.length} Papers</div>
@@ -231,7 +231,7 @@ export default function MockTestsPage() {
                        </div>
                     </div>
 
-                    <Link href="/dashboard/performance" className="mt-6 w-full py-2.5 bg-white/10 hover:bg-white/20 text-white rounded-xl text-[12px] font-bold flex items-center justify-center gap-2 transition-colors">
+                    <Link href="/dashboard/performance" className="mt-6 w-full min-h-[44px] py-2.5 bg-white/10 hover:bg-white/20 text-white rounded-xl text-[12px] font-bold flex items-center justify-center gap-2 transition-colors">
                        View Performance Analytics <ChevronRight className="w-4 h-4" />
                     </Link>
                  </div>

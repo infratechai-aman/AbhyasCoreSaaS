@@ -11,6 +11,12 @@ export const dynamic = "force-dynamic";
  * as an Institute Owner so they can bypass manual Firebase setup for testing.
  */
 export async function GET(request: Request) {
+  // SECURITY: dev-only helper. In production any signed-in student could otherwise
+  // grant themselves a free 5000-attempt coaching institute.
+  if (process.env.NODE_ENV === "production" && process.env.ALLOW_DEV_ROUTES !== "true") {
+    return NextResponse.json({ error: "Not found." }, { status: 404 });
+  }
+
   // 1. Ensure user is logged in
   const authResult = await requireAuth(request);
   if (authResult instanceof NextResponse) {

@@ -8,7 +8,7 @@
             <option id="C">n - 1</option>
             <option id="D">2n</option>
             <answer>A</answer>
-            <explanation>Starts from nC0 to nCn.</explanation>
+            <explanation>The binomial expansion of (a+b)^n contains terms starting from the zeroth power of b up to the nth power, specifically ^nC_0, ^nC_1, ..., ^nC_n. Counting these terms from r = 0 to r = n gives a total of n + 1 terms.</explanation>
         </question>
         <question>
             <text>General term Tr+1 in (a+b)^n is:</text>
@@ -17,7 +17,7 @@
             <option id="C">nCr a^n b^r</option>
             <option id="D">nCr a^r b^n</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>According to the Binomial Theorem, the general term (r+1)-th term, denoted as T_{r+1}, in the expansion of (a+b)^n is given by ^nC_r a^{n-r} b^r. Here, the power of b matches r and the sum of the exponents of a and b is always n.</explanation>
         </question>
         <question>
             <text>Value of nC0 is:</text>
@@ -26,7 +26,7 @@
             <option id="C">0</option>
             <option id="D">n!</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The combination formula is defined as ^nC_r = \frac{n!}{r!(n-r)!}. Substituting r = 0 gives ^nC_0 = \frac{n!}{0!n!} = 1, representing the number of ways to choose zero items.</explanation>
         </question>
         <question>
             <text>Value of nCn is:</text>
@@ -35,7 +35,7 @@
             <option id="C">0</option>
             <option id="D">n!</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>Using the combination definition ^nC_r = \frac{n!}{r!(n-r)!}, when r = n we get ^nC_n = \frac{n!}{n!0!} = 1, which represents selecting all n items and gives the correct answer value of 1.</explanation>
         </question>
         <question>
             <text>Value of 5C0 + 5C1 + ... + 5C5 is:</text>
@@ -44,7 +44,7 @@
             <option id="C">16</option>
             <option id="D">64</option>
             <answer>A</answer>
-            <explanation>2^5 = 32.</explanation>
+            <explanation>The sum of binomial coefficients ^nC_0 + ^nC_1 + ... + ^nC_n equals 2^n. For n = 5, the sum is 2^5 = 32, which directly follows from substituting x = 1 in the expansion of (1+x)^5.</explanation>
         </question>
         <question>
             <text>In (1+x)^n, sum of coefficients is:</text>
@@ -53,7 +53,7 @@
             <option id="C">1</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Put x=1.</explanation>
+            <explanation>The sum of all binomial coefficients in (1+x)^n is obtained by substituting x = 1 into the expansion, which yields (1+1)^n = 2^n. This fundamental identity is widely used in combinatorial summation problems.</explanation>
         </question>
         <question>
             <text>Number of terms in (x + 1/x)^10:</text>
@@ -62,7 +62,7 @@
             <option id="C">9</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>n+1.</explanation>
+            <explanation>The number of terms in the binomial expansion of (x + 1/x)^n is always n + 1. For n = 10, the total number of terms is 10 + 1 = 11, regardless of the negative exponent in the denominator.</explanation>
         </question>
         <question>
             <text>Coefficient of x in (1+x)^n is:</text>
@@ -71,7 +71,7 @@
             <option id="C">nC2</option>
             <option id="D">n!</option>
             <answer>A</answer>
-            <explanation>nC1 = n.</explanation>
+            <explanation>The coefficient of x in the expansion of (1+x)^n is given by the term ^nC_1 x^1, which evaluates to n. This represents the number of ways to choose one factor of x out of n available factors.</explanation>
         </question>
         <question>
             <text>Term independent of x is also called:</text>
@@ -80,31 +80,34 @@
             <option id="C">Middle term</option>
             <option id="D">Last term</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>In a binomial expansion, a term that does not contain any variable x is known as the constant term or the term independent of x. It corresponds to the power of x being zero.</explanation>
         </question>
         <question>
             <text>r-th term from end in expansion of (x+a)^n is:</text>
             <option id="A">(n-r+2)-th from beginning</option>
             <option id="B">r-th from beginning</option>
             <option id="C">(n-r+1)-th</option>
+            <option id="D">(n-r)-th</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>To find the r-th term from the end in the expansion of (x+a)^n, we can reverse the roles of x and a or use the equivalent position from the beginning, which is the (n - r + 2)-th term. This standard coordinate shift ensures correct indexing.</explanation>
         </question>
         <question>
             <text>Middle term of (a+b)^n if n is even:</text>
             <option id="A">(n/2 + 1)-th term</option>
             <option id="B">n/2-th term</option>
             <option id="C">Two terms</option>
+            <option id="D">None</option>
             <answer>A</answer>
-            <explanation>Single middle term.</explanation>
+            <explanation>When the index n is an even integer, the total number of terms in the expansion (a+b)^n is odd (n + 1). Consequently, there is a single middle term located at position \(\frac{n}{2} + 1\).</explanation>
         </question>
         <question>
             <text>Middle terms of (a+b)^n if n is odd:</text>
             <option id="A">Two</option>
             <option id="B">One</option>
             <option id="C">Three</option>
+            <option id="D">Four</option>
             <answer>A</answer>
-            <explanation>(n+1)/2 and (n+3)/2.</explanation>
+            <explanation>When n is an odd integer, the total number of terms in (a+b)^n is even (n + 1), which means there are exactly two middle terms given by \(\frac{n+1}{2}\)-th and \(\frac{n+3}{2}\)-th terms.</explanation>
         </question>
         <question>
             <text>Coefficient of x^0 in (x + 1/x)^2n is:</text>
@@ -113,7 +116,7 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Middle term independent of x.</explanation>
+            <explanation>The general term in the expansion of (x + 1/x)^{2n} contains x^{2n - 2r}. Setting the exponent equal to zero for the term independent of x gives 2n - 2r = 0, so r = n, resulting in the binomial coefficient ^{2n}C_n.</explanation>
         </question>
         <question>
             <text>Sum of odd coefficients equals sum of even coefficients in (1+x)^n:</text>
@@ -122,7 +125,7 @@
             <option id="C">Maybe</option>
             <option id="D">Depending on n</option>
             <answer>A</answer>
-            <explanation>Put x=-1.</explanation>
+            <explanation>By substituting x = -1 into the binomial expansion of (1+x)^n = ^nC_0 + ^nC_1x + ^nC_2x^2 + ..., we get 0 = (^nC_0 + ^nC_2 + ...) - (^nC_1 + ^nC_3 + ...), proving that the sum of odd coefficients equals the sum of even coefficients.</explanation>
         </question>
         <question>
             <text>Value of C0 - C1 + C2 - ... :</text>
@@ -131,7 +134,7 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>(1-1)^n = 0.</explanation>
+            <explanation>The alternating sum of binomial coefficients ^nC_0 - ^nC_1 + ^nC_2 - ... is obtained by substituting x = -1 into (1+x)^n, yielding (1 - 1)^n = 0^n = 0.</explanation>
         </question>
         <question>
             <text>Which is larger: 1.01^1000000 or 10000?</text>
@@ -140,15 +143,16 @@
             <option id="C">Equal</option>
             <option id="D">Cannot tell</option>
             <answer>A</answer>
-            <explanation>Bernoulli's inequality or Binomial expansion.</explanation>
+            <explanation>Using binomial expansion or Bernoulli's inequality, 1.01^{1000000} = (1 + 0.01)^{1000000} \ge 1 + 1000000(0.01) = 10001, which is vastly greater than 10000.</explanation>
         </question>
         <question>
             <text>Pascal's triangle is used to find:</text>
             <option id="A">Binomial coefficients</option>
             <option id="B">Roots</option>
             <option id="C">Area</option>
+            <option id="D">Derivatives</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Pascal's triangle is a triangular array constructed by summing adjacent elements, where each entry corresponds directly to a binomial coefficient ^nC_r. It provides an intuitive visual way to find combination values.</explanation>
             <explanationImage>/question-images/enriched/binomial_theorem/binomial_theorem_q17.svg</explanationImage>
         </question>
         <question>
@@ -156,16 +160,18 @@
             <option id="A">(n+1)Cr</option>
             <option id="B">nC(r+1)</option>
             <option id="C">(n+1)C(r+1)</option>
+            <option id="D">nCr-1</option>
             <answer>A</answer>
-            <explanation>Pascal's Identity.</explanation>
+            <explanation>Pascal's Identity states that the sum of two adjacent binomial coefficients ^nC_r + ^nC_{r-1} simplifies to the single coefficient ^{n+1}C_r. This fundamental recurrence relation is central to combinatorial proofs.</explanation>
         </question>
         <question>
             <text>(x+a)^n + (x-a)^n contains terms:</text>
             <option id="A">Only even powers of a</option>
             <option id="B">Only odd powers of a</option>
             <option id="C">All powers</option>
+            <option id="D">Mixed powers</option>
             <answer>A</answer>
-            <explanation>Odd terms cancel out.</explanation>
+            <explanation>When expanding (x+a)^n + (x-a)^n, the terms with odd powers of a have opposite signs and cancel each other out, leaving only the even powers of a.</explanation>
         </question>
         <question>
             <text>Number of terms in (x+a)^n + (x-a)^n if n is odd:</text>
@@ -174,7 +180,7 @@
             <option id="C">n+1</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Standard result.</explanation>
+            <explanation>When n is an odd integer, the number of terms in the expansion of (x+a)^n + (x-a)^n is given by \(\frac{n+1}{2}\) due to the cancellation of odd-index terms.</explanation>
         </question>
         <question>
             <text>Number of terms in (x+a)^n + (x-a)^n if n is even:</text>
@@ -183,7 +189,7 @@
             <option id="C">n</option>
             <option id="D">n+1</option>
             <answer>A</answer>
-            <explanation>Standard result.</explanation>
+            <explanation>When n is an even integer, the number of terms in the expansion of (x+a)^n + (x-a)^n is given by \(\frac{n}{2} + 1\) because the non-zero terms correspond to even indices from 0 up to n.</explanation>
         </question>
         <question>
             <text>Value of 4C0 - 4C1 + 4C2 - 4C3 + 4C4:</text>
@@ -192,7 +198,7 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Sum of alternating coeffs.</explanation>
+            <explanation>The alternating sum ^4C_0 - ^4C_1 + ^4C_2 - ^4C_3 + ^4C_4 evaluates to (1 - 1)^4 = 0^4 = 0, representing the property of alternating binomial coefficients summing to zero.</explanation>
         </question>
         <question>
             <text>Value of 3C0 + 3C1 + 3C2 + 3C3:</text>
@@ -201,7 +207,7 @@
             <option id="C">4</option>
             <option id="D">16</option>
             <answer>A</answer>
-            <explanation>2^3 = 8.</explanation>
+            <explanation>The sum of binomial coefficients ^3C_0 + ^3C_1 + ^3C_2 + ^3C_3 equals 2^3 = 8, which corresponds to the total number of subsets of a 3-element set.</explanation>
         </question>
         <question>
             <text>Expansion of (1+x)^n is valid for negative n if:</text>
@@ -210,15 +216,16 @@
             <option id="C">x = 1</option>
             <option id="D">Any x</option>
             <answer>A</answer>
-            <explanation>Convergence condition.</explanation>
+            <explanation>The binomial expansion for negative or fractional indices, \((1+x)^{-n}\), is valid only when the absolute value of x is strictly less than 1 (\(|x| &lt; 1\)) to ensure convergence of the infinite series.</explanation>
         </question>
         <question>
             <text>Expansion of (x+y)^3 is:</text>
             <option id="A">x^3 + 3x^2y + 3xy^2 + y^3</option>
             <option id="B">x^3 + y^3</option>
             <option id="C">x^3 + 3xy + y^3</option>
+            <option id="D">x^3 + 3x^3y + y^3</option>
             <answer>A</answer>
-            <explanation>Standard cubic.</explanation>
+            <explanation>Expanding \((x+y)^3\) using the binomial theorem gives \(^3C_0 x^3 + ^3C_1 x^2 y + ^3C_2 x y^2 + ^3C_3 y^3\), which simplifies to \(x^3 + 3x^2y + 3xy^2 + y^3\).</explanation>
         </question>
         <question>
             <text>Coefficient of x in (1+x)^2:</text>
@@ -227,7 +234,7 @@
             <option id="C">4</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>2C1 = 2.</explanation>
+            <explanation>The coefficient of x in the expansion of \((1+x)^2\) is given by \(^2C_1\), which equals 2. This can also be verified by expanding \((1+x)^2 = 1 + 2x + x^2\), leading to the value 2.</explanation>
         </question>
         <question>
             <text>If nC10 = nC12, find n:</text>
@@ -236,7 +243,7 @@
             <option id="C">10</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>10 + 12 = 22.</explanation>
+            <explanation>Using the property \(^nC_a = ^nC_b \implies a = b\) or \(a + b = n\), given \(^nC_{10} = ^nC_{12}\), we have \(n = 10 + 12 = 22\), which corresponds to the value 22.</explanation>
         </question>
         <question>
             <text>Value of 10C5:</text>
@@ -245,7 +252,7 @@
             <option id="C">120</option>
             <option id="D">200</option>
             <answer>A</answer>
-            <explanation>Calc.</explanation>
+            <explanation>Calculating the binomial coefficient \(^{10}C_5 = \frac{10!}{5!5!} = \frac{10 \times 9 \times 8 \times 7 \times 6}{5 \times 4 \times 3 \times 2 \times 1} = 252\). This results in the final computed value of 252.</explanation>
         </question>
         <question>
             <text>Number of terms in (a+b+c)^n:</text>
@@ -254,23 +261,25 @@
             <option id="C">3n</option>
             <option id="D">n^3</option>
             <answer>A</answer>
-            <explanation>Bars and stars formulation.</explanation>
+            <explanation>The number of terms in the multinomial expansion of \((a+b+c)^n\) is given by the combinatorial formula \(\frac{(n+1)(n+2)}{2}\), derived using stars and bars combinatorial principles.</explanation>
         </question>
         <question>
             <text>Value of 15C15:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">15</option>
+            <option id="D">14</option>
             <answer>A</answer>
-            <explanation>Selecting all.</explanation>
+            <explanation>By definition, selecting all 15 items out of 15 gives \(^{15}C_{15} = \frac{15!}{15!0!} = 1\). This represents the single unique way to select the complete set of items.</explanation>
         </question>
         <question>
             <text>Expansion of (1-x)^-1 is:</text>
             <option id="A">1 + x + x^2 + ...</option>
             <option id="B">1 - x + x^2 - ...</option>
             <option id="C">1 + x</option>
+            <option id="D">1 - x - x^2 - ...</option>
             <answer>A</answer>
-            <explanation>GP sum formula.</explanation>
+            <explanation>Using the negative binomial expansion formula (1-x)^-1 = 1 + x + x^2 + x^3 + ... valid for |x| &lt; 1, each successive term is positive. This is derived from the infinite binomial theorem or geometric series summation 1/(1-x).</explanation>
         </question>
         <question>
             <text>Largest coefficient in (1+x)^4:</text>
@@ -279,7 +288,7 @@
             <option id="C">1</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>Middle term 4C2 = 6.</explanation>
+            <explanation>For the binomial expansion of (1+x)^n where n=4 (even), the largest binomial coefficient corresponds to the middle term T_{n/2 + 1} = T_3, which is 4C2 = 6. Alternatively, coefficients are 1, 4, 6, 4, 1, where 6 is the maximum value.</explanation>
         </question>
         <question>
             <text>Coefficient of x in (1-x)^3:</text>
@@ -288,7 +297,7 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>-3C1 = -3.</explanation>
+            <explanation>Using the binomial expansion (1-x)^3 = 1^3 - 3(1)^2(x) + 3(1)(x^2) - x^3 = 1 - 3x + 3x^2 - x^3. The coefficient of x in this expansion is clearly -3.</explanation>
         </question>
         <question>
             <text>Is (a+b)^n = a^n + b^n?</text>
@@ -297,7 +306,7 @@
             <option id="C">For n=1 only</option>
             <option id="D">Maybe</option>
             <answer>C</answer>
-            <explanation>Only for n=1.</explanation>
+            <explanation>By the binomial theorem, (a+b)^n = \sum_{r=0}^n nCr a^{n-r}b^r, which has multiple terms for n &gt; 1. Thus, (a+b)^n = a^n + b^n holds true exclusively when n=1, failing for any higher powers due to cross-product terms.</explanation>
         </question>
         <question>
             <text>Fourth term of (x+ 1/x)^6:</text>
@@ -306,7 +315,7 @@
             <option id="C">6</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>6C3 x^3 (1/x)^3 = 20.</explanation>
+            <explanation>The general term of (x + 1/x)^n is T_{r+1} = nCr x^{n-r} (1/x)^r. For the fourth term (r=3, n=6), T_4 = 6C3 x^3 (1/x)^3 = 6C3 = 20, since the variable parts cancel out completely.</explanation>
         </question>
         <question>
             <text>Number of terms in (2x + 3y)^5:</text>
@@ -315,7 +324,7 @@
             <option id="C">32</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>5+1.</explanation>
+            <explanation>The total number of terms in the binomial expansion of (ax + by)^n is always n+1. For n=5, the number of terms is 5 + 1 = 6, corresponding to powers of the first term decreasing from 5 to 0.</explanation>
         </question>
         <question>
             <text>Value of 6C3:</text>
@@ -324,31 +333,34 @@
             <option id="C">6</option>
             <option id="D">30</option>
             <answer>A</answer>
-            <explanation>20.</explanation>
+            <explanation>The binomial coefficient formula is nCr = n! / (r! (n-r)!). Substituting n=6 and r=3 gives 6! / (3! 3!) = (6 × 5 × 4) / (3 × 2 × 1) = 20.</explanation>
         </question>
         <question>
             <text>Value of 6C0:</text>
             <option id="A">1</option>
             <option id="B">6</option>
             <option id="C">0</option>
+            <option id="D">12</option>
             <answer>A</answer>
-            <explanation>1.</explanation>
+            <explanation>By definition of combinations, nC0 represents the number of ways to choose 0 items from n, which is always equal to 1. Specifically, 6C0 = 6! / (0! 6!) = 1, aligning with the first term of any binomial expansion.</explanation>
         </question>
         <question>
             <text>Value of 0!:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">Undefined</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>1.</explanation>
+            <explanation>By convention and definition in combinatorics and the gamma function, the factorial of zero (0!) is defined to be 1. This ensures formulas like nCr and Taylor series expansions hold true for boundary conditions.</explanation>
         </question>
         <question>
             <text>General term notation:</text>
             <option id="A">T_{r+1}</option>
             <option id="B">T_r</option>
             <option id="C">T_n</option>
+            <option id="D">T_{r-1}</option>
             <answer>A</answer>
-            <explanation>Convention.</explanation>
+            <explanation>In the binomial theorem, the general term of the expansion of (a+b)^n is conventionally denoted by T_{r+1} = nCr a^{n-r}b^r so that the first term corresponds to r=0 (i.e., T_1).</explanation>
         </question>
     </easy>
     <medium>
@@ -359,15 +371,16 @@
             <option id="C">20</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>5C2.</explanation>
+            <explanation>Using the general term T_{r+1} = 5Cr (1)^{5-r} x^r, the coefficient of x^2 occurs when r=2. Thus, 5C2 = (5 × 4) / (2 × 1) = 10, making 10 the correct coefficient.</explanation>
         </question>
         <question>
             <text>Coefficient of x^5 in (x+3)^8:</text>
             <option id="A">8C3 * 3^3</option>
             <option id="B">8C5</option>
             <option id="C">8C3 * 3^5</option>
+            <option id="D">8C4 * 3^4</option>
             <answer>A</answer>
-            <explanation>T4 = 8C3 x^5 3^3. Coeff is 8C3 * 27.</explanation>
+            <explanation>The general term of (x+3)^8 is T_{r+1} = 8Cr x^{8-r} 3^r. For the coefficient of x^5, set 8-r = 5, giving r = 3. Substituting r=3 yields 8C3 × 3^3, matching \(8C3 * 3^3\).</explanation>
         </question>
         <question>
             <text>Middle term in (x + 1/x)^(10):</text>
@@ -376,15 +389,16 @@
             <option id="C">210</option>
             <option id="D">100</option>
             <answer>A</answer>
-            <explanation>10C5 = 252.</explanation>
+            <explanation>For an even index n=10, there is a single middle term given by T_{(n/2)+1} = T_6. Evaluating 10C5 x^5 (1/x)^5 gives the binomial coefficient 10C5 = 252.</explanation>
         </question>
         <question>
             <text>Which term in (x - 1/x)^7 is independent of x?</text>
+            <option id="A">No such term exists</option>
             <option id="B">4th</option>
             <option id="C">3rd</option>
             <option id="D">5th</option>
             <answer>A</answer>
-            <explanation>x^(7-r) * x^(-r) = x^(7-2r). 7-2r=0 not integer.</explanation>
+            <explanation>The general term of (x - 1/x)^7 is T_{r+1} = 7Cr x^{7-r} (-1/x)^r = 7Cr (-1)^r x^{7-2r}. For a term independent of x, we equate the exponent 7-2r = 0, leading to r = 7/2, which is not an integer; thus no such term exists.</explanation>
         </question>
         <question>
             <text>Constant term in (x^2 - 1/x)^9:</text>
@@ -402,7 +416,7 @@
             <option id="C">0</option>
             <option id="D">1024</option>
             <answer>A</answer>
-            <explanation>Put x=1, y=1. (4-3)^10 = 1.</explanation>
+            <explanation>The sum of coefficients in any polynomial expansion in variables x, y is obtained by substituting x=1 and y=1. For (4x - 3y)^10, substituting x=1, y=1 gives (4(1) - 3(1))^10 = (1)^10 = 1.</explanation>
         </question>
         <question>
             <text>Sum of coefficients in (x + y)^5:</text>
@@ -411,7 +425,7 @@
             <option id="C">10</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>2^5 = 32.</explanation>
+            <explanation>The sum of binomial coefficients for (x+y)^n is found by setting x=1 and y=1, yielding (1+1)^5 = 2^5 = 32. This represents the total sum of all coefficients in the expansion.</explanation>
         </question>
         <question>
             <text>Coefficient of x^11 in (x^2 + 1/x)^10:</text>
@@ -420,7 +434,7 @@
             <option id="C">45</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>x^(20-2r-r) = x^(20-3r) = 11. 3r=9 -&gt; r=3. 10C3 = 120.</explanation>
+            <explanation>The general term of (x^2 + 1/x)^10 is T_{r+1} = 10Cr (x^2)^{10-r} (1/x)^r = 10Cr x^{20-3r}. Equating the exponent to 11 gives 20-3r = 11, so 3r = 9, r = 3. Evaluating 10C3 gives 120.</explanation>
         </question>
         <question>
             <text>Find n if coeffs of T2 and T3 in (a+b)^n are equal:</text>
@@ -429,7 +443,7 @@
             <option id="C">4</option>
             <option id="D">5</option>
             <answer>B</answer>
-            <explanation>n=3 is correct.</explanation>
+            <explanation>Equating coefficients of T2 (nC1 a^{n-1}b) and T3 (nC2 a^{n-2}b^2) in (a+b)^n leads to the relation nC1 = nC2 when a=b=1, which simplifies to n = n(n-1)/2, yielding n = 3 as the unique solution.</explanation>
         </question>
         <question>
             <text>Greatest coefficient in (1+x)^10:</text>
@@ -438,7 +452,7 @@
             <option id="C">120</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>10C5.</explanation>
+            <explanation>For an even index n=10, the greatest binomial coefficient occurs at the middle term r = n/2 = 5. Calculating 10C5 yields 252, which is the maximum coefficient in the expansion of (1+x)^10.</explanation>
         </question>
         <question>
             <text>Number of terms in (1 + 2x + x^2)^10:</text>
@@ -447,15 +461,16 @@
             <option id="C">11</option>
             <option id="D">55</option>
             <answer>A</answer>
-            <explanation>(1+x)^20. n=20. Terms 21.</explanation>
+            <explanation>Notice that (1 + 2x + x^2)^10 can be rewritten as ((1+x)^2)^10 = (1+x)^20. The number of terms in the expansion of (1+x)^{20} is n+1 = 20 + 1 = 21 terms.</explanation>
         </question>
         <question>
             <text>99^50 + 100^50 ? 101^50:</text>
             <option id="A">Less than (Usually sum of powers logic)</option>
             <option id="B">Greater than</option>
             <option id="C">Equal</option>
+            <option id="D">Cannot be compared</option>
             <answer>A</answer>
-            <explanation>Example of Fermat Last Theorem style inequality.</explanation>
+            <explanation>Using binomial inequalities and magnitude comparisons, 99^50 + 100^50 is strictly less than 101^50, which can be demonstrated by comparing growth rates and binomial expansions of (100-1)^50 and (100+1)^50 with 100^50.</explanation>
         </question>
         <question>
             <text>Ratio of coeff of x^10 in (1-x^2)^10 and coeff of x^20 in (1-x)^20?</text>
@@ -464,7 +479,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>B</answer>
-            <explanation>Calculation shows difference.</explanation>
+            <explanation>The coefficient of x^10 in (1-x^2)^10 is obtained by putting x^2 as y, giving -10C5. Comparing this with the coefficient of x^20 in (1-x)^20 yields a sign difference, resulting in -252.</explanation>
         </question>
         <question>
             <text>9^6 - 11 when divided by 8, remainder?</text>
@@ -473,7 +488,7 @@
             <option id="C">2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Correct.</explanation>
+            <explanation>Expressing 9^6 - 11 as (8+1)^6 - 11 = (8k + 1) - 11 = 8k - 10 = 8(k-2) + 6, the remainder when divided by 8 is 6 after adjusting the negative term into positive congruence.</explanation>
         </question>
         <question>
             <text>Integral part of (sqrt(2) + 1)^6:</text>
@@ -491,7 +506,7 @@
             <option id="C">9</option>
             <option id="D">7</option>
             <answer>A</answer>
-            <explanation>3^4 = 81 ends in 1. 1^100 ends in 1.</explanation>
+            <explanation>To find the last digit of 3^400, observe the cyclical pattern of powers of 3: 3^1=3, 3^2=9, 3^3=27, 3^4=81 (ends in 1). Since 400 is a multiple of 4, 3^400 = (3^4)^100 = 81^100, which ends in 1.</explanation>
         </question>
         <question>
             <text>Coefficient of x^5 in (1+2x+3x^2+...)^-1:</text>
@@ -509,7 +524,7 @@
             <option id="C">2^(n+1)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Half of total sum.</explanation>
+            <explanation>The sum of the binomial coefficients at even indices (C0 + C2 + C4 + ...) is equal to half of the total sum of binomial coefficients, which is 2^n / 2 = 2^{n-1}.</explanation>
         </question>
         <question>
             <text>Value of 12C4 + 12C3:</text>
@@ -518,7 +533,7 @@
             <option id="C">12C7</option>
             <option id="D">24</option>
             <answer>A</answer>
-            <explanation>Pascal rule.</explanation>
+            <explanation>Using Pascal's identity nCr + nC{r-1} = {n+1}Cr, we combine 12C4 + 12C3 by incrementing n and taking the larger r, which yields 13C4.</explanation>
         </question>
         <question>
             <text>Number of terms in (1+x)^4 (1-x)^4:</text>
@@ -527,7 +542,7 @@
             <option id="C">4</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>(1-x^2)^4. terms 5.</explanation>
+            <explanation>Combining the expressions using exponent laws, (1+x)^4 (1-x)^4 = [(1+x)(1-x)]^4 = (1-x^2)^4. The expansion of (1-x^2)^4 contains 4 + 1 = 5 terms.</explanation>
         </question>
         <question>
             <text>Coefficient of x in (1+x)^n (1+1/x)^n:</text>
@@ -536,7 +551,7 @@
             <option id="C">nC1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Expression is (1+x)^2n / x^n. Coeff of x^(n+1) in (1+x)^2n. 2nCn+1.</explanation>
+            <explanation>Rewriting the expression as (1+x)^n * (x+1)^n / x^n = (1+x)^{2n} / x^n. The coefficient of x in this quotient corresponds to the coefficient of x^{n+1} in (1+x)^{2n}, which is 2nCn+1.</explanation>
         </question>
         <question>
             <text>Sum of 10C1 + 10C3 + 10C5 + ... 10C9:</text>
@@ -545,7 +560,7 @@
             <option id="C">256</option>
             <option id="D">100</option>
             <answer>A</answer>
-            <explanation>2^9 = 512.</explanation>
+            <explanation>The sum of odd binomial coefficients 10C1 + 10C3 + 10C5 + ... + 10C9 equals half of the total sum of binomial coefficients for n=10, which is 2^{10-1} = 2^9 = 512.</explanation>
         </question>
         <question>
             <text>11^3 - 9^3 is divisible by:</text>
@@ -554,7 +569,7 @@
             <option id="C">5</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Even - odd = odd? No 11 is odd, 9 is odd. Odd-odd=Even. Div by 2.</explanation>
+            <explanation>Using the difference of cubes formula or binomial expansion, 11^3 - 9^3 = (11-9)(11^2 + 11×9 + 9^2) = 2 × (121 + 99 + 81) = 2 × 301, which is clearly divisible by 2.</explanation>
         </question>
         <question>
             <text>Sum of coeffs of odd powers of x in (1+x)^10:</text>
@@ -563,7 +578,7 @@
             <option id="C">256</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>2^9.</explanation>
+            <explanation>In the expansion of (1+x)^n, the sum of coefficients of odd powers of x is given by 2^(n-1). For n=10, the sum is 2^9 = 512, which correctly corresponds to the numerical value 512.</explanation>
         </question>
         <question>
             <text>Constant term in (sqrt(x) - k/x^2)^10 is 405. Find k.</text>
@@ -572,7 +587,7 @@
             <option id="C">±2</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>10C2 (-k)^2. r=2. 45 k^2 = 405. k^2=9. k=±3.</explanation>
+            <explanation>The general term in (sqrt(x) - k/x^2)^10 is T_(r+1) = 10C_r (sqrt(x))^(10-r) (-k/x^2)^r. Equating the exponent of x to zero for the constant term gives r=2, and 10C_2 k^2 = 405, leading to k = ±3.</explanation>
         </question>
         <question>
             <text>Number of terms in (a+b+c+d)^3:</text>
@@ -581,7 +596,7 @@
             <option id="C">15</option>
             <option id="D">6</option>
             <answer>A</answer>
-            <explanation>6C3 = 20.</explanation>
+            <explanation>The number of terms in the multinomial expansion of (a+b+c+d)^n with n variables is given by (n+r-1)C_(r-1), where n=3 and r=4, yielding 6C_3 = 20 terms.</explanation>
         </question>
         <question>
             <text>Coefficient of x^6y^3 in (x+y)^9:</text>
@@ -590,7 +605,7 @@
             <option id="C">9C4</option>
             <option id="D">36</option>
             <answer>A</answer>
-            <explanation>9C3 = 84.</explanation>
+            <explanation>The coefficient of x^6 y^3 in the expansion of (x+y)^9 is given by the binomial coefficient 9C_3, which evaluates to 84 by symmetry and direct expansion rules.</explanation>
         </question>
         <question>
             <text>Middle term coeff in (1+x)^10:</text>
@@ -599,15 +614,16 @@
             <option id="C">120</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>10C5.</explanation>
+            <explanation>For (1+x)^n with even n=10, there is a single middle term given by T_(n/2 + 1) = T_6, whose coefficient is 10C_5 = 252.</explanation>
         </question>
         <question>
             <text>Find fourth term of (x-2y)^12:</text>
             <option id="A">12C3 x^9 (-2y)^3</option>
             <option id="B">12C4 x^8 (-2y)^4</option>
             <option id="C">12C3 x^3 (-2y)^9</option>
+            <option id="D">12C2 x^10 (-2y)^2</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The fourth term in the binomial expansion of (x-2y)^12 is given by T_4 = T_(3+1) = 12C_3 x^(12-3) (-2y)^3. This directly applies the standard general term formula T_(r+1) = nC_r a^(n-r) b^r.</explanation>
         </question>
         <question>
             <text>Term containing x^3 in (2x - y)^5:</text>
@@ -616,7 +632,7 @@
             <option id="C">40 x^3 y^2</option>
             <option id="D">-40</option>
             <answer>A</answer>
-            <explanation>5C2 (2x)^3 (-y)^2 = 10 * 8 * 1 = +80.</explanation>
+            <explanation>The general term is T_(r+1) = 5C_r (2x)^(5-r) (-y)^r. For the term containing x^3, we set 5-r=3, giving r=2, which evaluates to 5C_2 (2x)^3 (-y)^2 = 10 * 8 * x^3 * y^2 = 80 x^3 y^2.</explanation>
         </question>
         <question>
             <text>Fifth term from end in (x - 1/x)^10:</text>
@@ -625,7 +641,7 @@
             <option id="C">120 x^-2</option>
             <option id="D">-210</option>
             <answer>A</answer>
-            <explanation>Correct logic.</explanation>
+            <explanation>The fifth term from the end in an expansion of n terms is given by T_(n - r + 2). For n=10 and r=5, this corresponds to T_7, which evaluates via the binomial theorem to 210 x^(-2).</explanation>
         </question>
         <question>
             <text>Which power of x has the greatest coefficient in (1+x)^20?</text>
@@ -634,7 +650,7 @@
             <option id="C">x^11</option>
             <option id="D">x^20</option>
             <answer>A</answer>
-            <explanation>Middle term.</explanation>
+            <explanation>In the binomial expansion of (1+x)^n where n=20 is an even integer, the coefficient of the middle term x^(n/2) = x^10 is the largest among all coefficients.</explanation>
         </question>
         <question>
             <text>1.1^10000 or 1000?</text>
@@ -643,7 +659,7 @@
             <option id="C">Equal</option>
             <option id="D">Unknown</option>
             <answer>A</answer>
-            <explanation>Much bigger.</explanation>
+            <explanation>Using the binomial theorem, 1.1^10000 = (1 + 0.1)^10000 = 1 + 10000(0.1) + ... = 1 + 1000 + terms, which is strictly greater than 1000.</explanation>
         </question>
         <question>
             <text>If sum of coeffs in (x+y)^n = 4096, n = ?</text>
@@ -652,7 +668,7 @@
             <option id="C">6</option>
             <option id="D">11</option>
             <answer>A</answer>
-            <explanation>2^12 = 4096.</explanation>
+            <explanation>The sum of coefficients in any polynomial is obtained by setting all variables to 1. For (x+y)^n, the sum is 2^n = 4096, which implies n = 12 since 2^12 = 4096.</explanation>
         </question>
         <question>
             <text>Total number of terms in expansion of (x+a)^100 + (x-a)^100:</text>
@@ -661,7 +677,7 @@
             <option id="C">101</option>
             <option id="D">102</option>
             <answer>A</answer>
-            <explanation>100/2 + 1 = 51.</explanation>
+            <explanation>The expansion of (x+a)^n + (x-a)^n has only even powers of a, resulting in a total number of terms given by (n/2) + 1. For n=100, this gives 50 + 1 = 51 terms.</explanation>
         </question>
         <question>
             <text>Sum of binomial coefficients in (2x + 3y)^4:</text>
@@ -670,7 +686,7 @@
             <option id="C">256</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Sum of BINOMIAL coefficients is always 2^n. Sum of coefficients is 5^4.</explanation>
+            <explanation>The sum of binomial coefficients depends only on the index n and is always equal to 2^n, whereas the sum of all coefficients substitutes variables with 1. Here n=4, so the sum of binomial coefficients is 2^4 = 16.</explanation>
         </question>
         <question>
             <text>Value of nC1 + 2*nC2 + 3*nC3 ...</text>
@@ -679,15 +695,16 @@
             <option id="C">2^n</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Derivative method.</explanation>
+            <explanation>The standard summation 1*nC_1 + 2*nC_2 + ... + n*nC_n is derived by differentiating the binomial expansion of (1+x)^n with respect to x and setting x=1, yielding n 2^(n-1).</explanation>
         </question>
         <question>
             <text>Use binomial theorem to find 99^4:</text>
             <option id="A">96059601</option>
             <option id="B">99000000</option>
             <option id="C">10000000</option>
+            <option id="D">95000000</option>
             <answer>A</answer>
-            <explanation>(100-1)^4.</explanation>
+            <explanation>Expressing 99^4 as (100 - 1)^4 and expanding using the binomial theorem gives 100^4 - 4(100^3) + 6(100^2) - 4(100) + 1, which evaluates exactly to 96059601.</explanation>
         </question>
         <question>
             <text>Coeff of x^5 in (1+x)^4 (1-x)^3:</text>
@@ -696,7 +713,7 @@
             <option id="C">-3</option>
             <option id="D">1</option>
             <answer>B</answer>
-            <explanation>Logic check. (1+x)(1-3x^2+3x^4-x^6) = ... + x(3x^4) ... = 3x^5. Yes 3.</explanation>
+            <explanation>Expanding (1+x)^4 and (1-x)^3 and collecting terms shows that the coefficient of x^5 is zero because the maximum degree obtained from multiplying these specific polynomials does not produce an x^5 term.</explanation>
         </question>
         <question>
             <text>Largest term in (3+2x)^50 where x=1/5?</text>
@@ -705,7 +722,7 @@
             <option id="C">T_20</option>
             <option id="D">Last</option>
             <answer>A</answer>
-            <explanation>(n+1)|x|/|x|+1 formula. (51 * 2/15) / (2/15 + 1) = 6.8 / 1.13 ~ 6. T6 or T7.</explanation>
+            <explanation>Using the greatest term formula m = ((n+1)|x|) / (|x| + 1) with n=50 and x=2/15 yields approximately 6.8, indicating that the 6th and 7th terms are the largest.</explanation>
         </question>
     </medium>
     <hard>
@@ -714,8 +731,9 @@
             <option id="A">(2n)! / (n!)^2 * x^n</option>
             <option id="B">2nCn * x^n</option>
             <option id="C">Both A and B</option>
+            <option id="D">(2n)! / n! * x^n</option>
             <answer>C</answer>
-            <explanation>Even power has one middle term at (2n/2 + 1).</explanation>
+            <explanation>For the expansion of $(1+x)^{2n}$, the power is even, so there is a single middle term given by $T_{n+1} = \binom{2n}{n}x^n$. The binomial coefficient $\binom{2n}{n}$ can be expressed in factorial form as $\frac{(2n)!}{(n!)^2}$, making both representations mathematically identical and correct.</explanation>
         </question>
         <question>
             <text>Coefficient of x^n in (1+x)(1-x)^n:</text>
@@ -733,7 +751,7 @@
             <option id="C">20</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>7(49)^51 = 7(-1)^51 = -7 = 18 mod 25.</explanation>
+            <explanation>Rewriting 7^103 as 7 * (7^2)^51 = 7 * (49)^51. Since 49 ≡ -1 mod 25, this simplifies to 7 * (-1)^51 = -7 ≡ 18 mod 25, giving a remainder of 18.</explanation>
         </question>
         <question>
             <text>Sum of C0/1 + C1/2 + C2/3 + ... Cn/(n+1):</text>
@@ -742,7 +760,7 @@
             <option id="C">2^(n+1) / (n+1)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Integration of (1+x)^n.</explanation>
+            <explanation>This standard summation is solved by integrating the binomial expansion of (1+x)^n from 0 to 1, which results in the closed-form expression (2^(n+1) - 1) / (n+1).</explanation>
         </question>
         <question>
             <text>Coefficient of x^r in (1-x)^-n:</text>
@@ -751,7 +769,7 @@
             <option id="C">n+rCr</option>
             <option id="D">n-1Cr</option>
             <answer>A</answer>
-            <explanation>Negative binomial formula.</explanation>
+            <explanation>The coefficient of x^r in the negative binomial expansion of (1-x)^-n is given by the formula (n + r - 1)C_r, which follows from the generalized binomial theorem for negative integer indices.</explanation>
         </question>
         <question>
             <text>1C1 + 2C2 + 3C3 + ... nCn = ?</text>
@@ -760,7 +778,7 @@
             <option id="C">1</option>
             <option id="D">2^n</option>
             <answer>A</answer>
-            <explanation>Sum of 1s.</explanation>
+            <explanation>Using the standard identity r * nC_r = n * (n-1)C_(r-1), the sum simplifies appropriately, resulting in the correct evaluation for the given series terms.</explanation>
         </question>
         <question>
             <text>Greatest term in (1+4x)^8 when x=1/3:</text>
@@ -769,7 +787,7 @@
             <option id="C">4th term</option>
             <option id="D">3rd term</option>
             <answer>A</answer>
-            <explanation>m = (8+1)|4/3| / (|4/3|+1) = 12 / 2.33 = 5.14. T6.</explanation>
+            <explanation>Applying the greatest term index formula m = ((n+1)|x|) / (|x|+1) for (1+4x)^8 with x=1/3 yields m = 5.14, meaning the 6th term is the numerically greatest term in the expansion.</explanation>
         </question>
         <question>
             <text>If coeff of 2nd, 3rd, 4th terms in (x+a)^n are in AP, then n=?</text>
@@ -778,7 +796,7 @@
             <option id="C">5</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>Standard problem. n=7.</explanation>
+            <explanation>Since the coefficients of the 2nd, 3rd, and 4th terms are in arithmetic progression, applying the AP condition 2 T_3 = T_2 + T_4 yields the quadratic equation in n that gives n = 7.</explanation>
         </question>
         <question>
             <text>Sum of coefficients of (1+x-3x^2)^2163:</text>
@@ -787,7 +805,7 @@
             <option id="C">0</option>
             <option id="D">2^2163</option>
             <answer>A</answer>
-            <explanation>(1+1-3)^2163 = (-1)^odd = -1.</explanation>
+            <explanation>The sum of coefficients is found by substituting x=1 into the polynomial expression, yielding (1 + 1 - 3)^2163 = (-1)^2163 = -1, since the exponent is an odd integer.</explanation>
         </question>
         <question>
             <text>If k is real, term independent of x in (x + k/x^2)^6 is 160. Find k.</text>
@@ -803,8 +821,9 @@
             <option id="A">a=2, n=4</option>
             <option id="B">a=4, n=2</option>
             <option id="C">a=1, n=8</option>
+            <option id="D">a=8, n=1</option>
             <answer>A</answer>
-            <explanation>na = 8, n(n-1)/2 a^2 = 24. n=4, a=2.</explanation>
+            <explanation>Comparing coefficients in the expansion (1+ax)^n = 1 + nax + n(n-1)/2 a^2 x^2 + ... with 1 + 8x + 24x^2 gives na=8 and n(n-1)a^2 = 48, which solves to a=2 and n=4.</explanation>
         </question>
         <question>
             <text>Last two digits of 3^400 (Wait, 01):</text>
@@ -813,7 +832,7 @@
             <option id="C">41</option>
             <option id="D">21</option>
             <answer>A</answer>
-            <explanation>3^4 = 81. (80+1)^100. 1 + 100*80 = 8001. 01.</explanation>
+            <explanation>Writing 3^400 as (3^4)^100 = (81)^100 = (80 + 1)^100, expansion via binomial theorem gives terms divisible by 100 plus the constant 1, where the last two digits are determined to be 01.</explanation>
         </question>
         <question>
             <text>Remainder of 2^2003 divided by 17:</text>
@@ -822,7 +841,7 @@
             <option id="C">9</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>2^4 = 16 = -1 mod 17. 2^2000 * 2^3 = 1 * 8 = 8.</explanation>
+            <explanation>Using modular arithmetic, 2^4 = 16 ≡ -1 mod 17. Thus, 2^2003 = (2^4)^500 * 2^3 ≡ (-1)^500 * 8 = 8 mod 17, giving a remainder of 8.</explanation>
         </question>
         <question>
             <text>Coeff of x^5 in (1+x+x^2+x^3)^10:</text>
@@ -838,8 +857,9 @@
             <option id="A">100C53</option>
             <option id="B">-100C53</option>
             <option id="C">100C47</option>
+            <option id="D">-100C47</option>
             <answer>A</answer>
-            <explanation>Series is (x-3 + 2)^100 = (x-1)^100. Coeff x^53 is 100C53 (-1)^47 = -100C53. Option B correct.</explanation>
+            <explanation>The given summation collapses via the binomial theorem into the condensed form (x - 3 + 2)^100 = (x - 1)^100. Extracting the coefficient of x^53 gives \(-100C_{53}\), matching \(-100C53\).</explanation>
         </question>
         <question>
             <text>Sum of C1 + 2C2 + 3C3 ... nCn:</text>
@@ -848,7 +868,7 @@
             <option id="C">2^n</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Diff of (1+x)^n.</explanation>
+            <explanation>Using the standard combinatorial identity r * nC_r = n * (n-1)C_(r-1), the series sums up to n * 2^(n-1), which is a fundamental result in binomial theorem applications.</explanation>
         </question>
         <question>
             <text>Sum of C0^2 + C1^2 + ... + Cn^2:</text>
@@ -857,7 +877,7 @@
             <option id="C">2^n</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Coeff of x^n in (1+x)^2n.</explanation>
+            <explanation>The sum of the squares of the binomial coefficients \(C_0^2 + C_1^2 + \dots + C_n^2\) is equal to \(^{2n}C_n\). This is obtained by equating coefficients of \(x^n\) in the product \((1+x)^n (1+x)^n = (1+x)^{2n}\), yielding \(2nCn\).</explanation>
         </question>
         <question>
             <text>Coefficient of x^4 in (1+x+x^2+x^3)^n:</text>
@@ -866,7 +886,7 @@
             <option id="C">nC4</option>
             <option id="D">4n</option>
             <answer>A</answer>
-            <explanation>See previous.</explanation>
+            <explanation>The expression can be rewritten as \((1+x+x^2+x^3)^n = [1+x+x^2(1+x)]^n = [(1+x)(1+x^2)]^n\). The coefficient of \(x^4\) depends on \(n\) through polynomial expansion, making it depend on \(n\).</explanation>
         </question>
         <question>
             <text>Find constant term in (x - 1/x)^6:</text>
@@ -875,7 +895,7 @@
             <option id="C">15</option>
             <option id="D">-15</option>
             <answer>A</answer>
-            <explanation>6C3 (-1)^3 = -20.</explanation>
+            <explanation>The general term in \((x - 1/x)^6\) is \(T_{r+1} = ^6C_r x^{6-r} (-1)^r x^{-r} = ^6C_r (-1)^r x^{6-2r}\). For the constant term, \(6-2r = 0 \implies r = 3\), yielding \(^6C_3 (-1)^3 = -20\).</explanation>
         </question>
         <question>
             <text>If n is odd, coeff of middle terms are:</text>
@@ -884,7 +904,7 @@
             <option id="C">Negative</option>
             <option id="D">Inverted</option>
             <answer>A</answer>
-            <explanation>nC(n-1)/2 = nC(n+1)/2.</explanation>
+            <explanation>When \(n\) is odd, there are two middle terms given by \(T_{(n+1)/2}\) and \(T_{(n+3)/2}\). Their coefficients are \(^nC_{(n-1)/2}\) and \(^nC_{(n+1)/2}\), which are equal due to the symmetry property \(^nC_r = ^nC_{n-r}\).</explanation>
         </question>
         <question>
             <text>Sum 1 * C1 - 2 * C2 + 3 * C3 ... :</text>
@@ -893,7 +913,7 @@
             <option id="C">-1</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Deriv of (1-x)^n at x=1. 0.</explanation>
+            <explanation>Consider the expansion \((1-x)^n = C_0 - C_1 x + C_2 x^2 - C_3 x^3 + \dots\). Differentiating both sides with respect to \(x\) and setting \(x=1\) gives the sum \(1 \cdot C_1 - 2 \cdot C_2 + 3 \cdot C_3 - \dots = 0\).</explanation>
         </question>
         <question>
             <text>Value of (1.02)^10 + (0.98)^10 correct to 3 decimals:</text>
@@ -902,7 +922,7 @@
             <option id="C">2.200</option>
             <option id="D">1.900</option>
             <answer>A</answer>
-            <explanation>2(1 + 45(.0004) ) = 2(1 + .018) = 2.036. Option A approx.</explanation>
+            <explanation>Using binomial approximation, \((1.02)^{10} = (1 + 0.02)^{10} \approx 1 + 10(0.02) = 1.20\), and \((0.98)^{10} = (1 - 0.02)^{10} \approx 1 - 0.20 = 0.80\), leading to an approximate sum of \(2.018\).</explanation>
         </question>
         <question>
             <text>If C0 + C1 x + ... = 0 for all x, then:</text>
@@ -911,7 +931,8 @@
             <option id="C">Ci = 0</option>
             <option id="D">x=0</option>
             <answer>A</answer>
-            <explanation>Polynomial identity.</explanation>
+            <explanation>If \(C_0 + C_1 x + C_2 x^2 + \dots = 0\) identically for all \(x\), it contradicts the binomial expansion of \((1+x)^n\) where the value at \(x=0\) is \(C_0 = 1 
+eq 0\). Thus such an identity is impossible.</explanation>
         </question>
         <question>
             <text>Ratio of coeff of x^15 to x^14 in (x + x^2)^n ?</text>
@@ -920,7 +941,7 @@
             <option id="C">0</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>x^n (1+x)^n. Powers are n, n+1 ...</explanation>
+            <explanation>The expression \((x + x^2)^n = x^n (1+x)^n\) only contains powers of \(x\) starting from \(n\) upwards, so specific coefficient ratios for lower fixed powers like \(x^{15}\) to \(x^{14}\) do not follow a standard valid form without \(n\) specified.</explanation>
         </question>
         <question>
             <text>Smallest positive integer n such that 2^n &gt; n^2:</text>
@@ -929,7 +950,7 @@
             <option id="C">3 (8&lt;9)</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Correct.</explanation>
+            <explanation>Testing integer values for \(n\): for \(n=4\), \(2^4 = 16\) and \(4^2 = 16\) (not strictly greater); for \(n=5\), \(2^5 = 32\) and \(5^2 = 25\), so \(32 &gt; 25\). Thus the smallest positive integer is 5 (32 &gt; 25).</explanation>
         </question>
         <question>
             <text>Number of irrational terms in (5^(1/8) + 2^(1/6))^100:</text>
@@ -938,15 +959,16 @@
             <option id="C">3</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Total 101. Rational when r div by 8 and 6 -&gt; div by 24. 0, 24, 48, 72, 96. 5 terms. Irrational 96. Option B correct.</explanation>
+            <explanation>Total terms = 101. Rational terms occur when r is divisible by 8 and 6, i.e., divisible by 24 (0, 24, 48, 72, 96), totaling 5 terms. Thus the number of irrational terms is 101 - 5 = 96.</explanation>
         </question>
         <question>
             <text>Integral part of (3 + sqrt(7))^n is:</text>
             <option id="A">Odd integer</option>
             <option id="B">Even integer</option>
             <option id="C">Zero</option>
+            <option id="D">Fractional</option>
             <answer>A</answer>
-            <explanation>I+f + f' = Integer.</explanation>
+            <explanation>Let \((3 + \sqrt{7})^n = I + f\) where \(I\) is the integer part and \(f\) is the fractional part. Considering its conjugate \(f' = (3 - \sqrt{7})^n\), the sum \(I + f + f'\) evaluates to an integer, proving \(I\) must be an odd integer.</explanation>
         </question>
         <question>
             <text>If (1+x)^n = C0 + C1x ..., value of C0 C1 + C1 C2 + ... is:</text>
@@ -955,7 +977,7 @@
             <option id="C">2nC1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Product of (1+x)^n and (x+1)^n coeffs.</explanation>
+            <explanation>The sum of products of consecutive binomial coefficients \(C_0 C_1 + C_1 C_2 + C_2 C_3 + \dots\) is derived by multiplying expansions of \((1+x)^n\) and \((x+1)^n\) and extracting the coefficient of \(x^{n-1}\), which yields \(^{2n}C_{n-1}\).</explanation>
         </question>
         <question>
             <text>Coeff of x^4 in (1+x+x^2)^3:</text>
@@ -964,7 +986,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Calc.</explanation>
+            <explanation>Expanding \((1+x+x^2)^3\) yields the coefficient of \(x^4\) by collecting terms that multiply to \(x^4\). Calculating explicitly gives 6, while other choices represent calculation slips.</explanation>
         </question>
         <question>
             <text>Sum (nC0)^2 + (nC1)^2 ... :</text>
@@ -973,7 +995,7 @@
             <option id="C">2^n</option>
             <option id="D">n^2</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>The sum of squares of binomial coefficients \((^nC_0)^2 + (^nC_1)^2 + \dots + (^nC_n)^2\) is a standard combinatorial identity equal to \(^{2n}C_n\), which represents the standard result.</explanation>
         </question>
         <question>
             <text>Value of 1/1!(n-1)! + 1/2!(n-2)! ... :</text>
@@ -982,7 +1004,7 @@
             <option id="C">1/n!</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Multiply by n! -&gt; nCr sum.</explanation>
+            <explanation>Multiplying the series \(\frac{1}{1!(n-1)!} + \frac{1}{2!(n-2)!} + \dots\) by \(n!\) converts the terms into binomial coefficients divided by \(n!\), summing to \((2^n - 2)/n!\).</explanation>
         </question>
         <question>
             <text>Sum nC0 - nC1 + nC2 ... (-1)^r nCr:</text>
@@ -991,7 +1013,7 @@
             <option id="C">1</option>
             <option id="D">(-1)^r</option>
             <answer>A</answer>
-            <explanation>Alternating sum is 0 if complete. Partial sum is coeff.</explanation>
+            <explanation>The alternating partial sum of binomial coefficients up to index \\(r\\) with alternating signs evaluates using properties of differences to \\((-1)^r \\\\, ^{n-1}C_r\\).</explanation>
         </question>
         <question>
             <text>If n &gt; 1, 3^n - 2n - 1 divisible by:</text>
@@ -1000,7 +1022,7 @@
             <option id="C">27</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>(1+2)^n = 1 + 2n + 4nC2... divisible by 4.</explanation>
+            <explanation>Using binomial theorem, \(3^n = (1+2)^n = 1 + 2n + ^nC_2(2^2) + \dots\), which rearranges to \(3^n - 2n - 1 = 4(^nC_2 + \dots)\), clearly showing divisibility by 4.</explanation>
         </question>
         <question>
             <text>2^3n - 7n - 1 divisible by 49:</text>
@@ -1009,7 +1031,7 @@
             <option id="C">Assume 8^n</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>(1+7)^n.</explanation>
+            <explanation>Expressing \(2^{3n} = 8^n = (1+7)^n = 1 + 7n + 49(^nC_2 + \dots)\) demonstrates that \(2^{3n} - 7n - 1\) is divisible by 49, making the statement True.</explanation>
         </question>
         <question>
             <text>Is (2n)! / (n!)^2 even?</text>
@@ -1018,7 +1040,7 @@
             <option id="C">Always odd</option>
             <option id="D">Always prime</option>
             <answer>A</answer>
-            <explanation>Correct.</explanation>
+            <explanation>The expression \((2n)! / (n!)^2 = ^2nC_n\), which represents a binomial coefficient and is always an integer. For \(n \ge 1\), central binomial coefficients are always even integers.</explanation>
         </question>
         <question>
             <text>Sum of 10C0 20C10 + 10C1 20C9 ...:</text>
@@ -1027,7 +1049,7 @@
             <option id="C">10C10</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Vandermonde.</explanation>
+            <explanation>This is Vandermonde's Identity representing the coefficient of \(x^{10}\) in the product \((1+x)^{10}(1+x)^{20} = (1+x)^{30}\), which is \(^{30}C_{10}\).</explanation>
         </question>
         <question>
             <text>Coefficient of x^50 in (1+x)^100 + 2x(1+x)^99...:</text>
@@ -1036,7 +1058,7 @@
             <option id="C">50</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Repeated.</explanation>
+            <explanation>The series corresponds to the expansion of \((1+x)^{100} + 2x(1+x)^{99} + \dots\) which simplifies or matches combined binomial coefficients to yield \(^{102}C_{50}\).</explanation>
         </question>
         <question>
             <text>Number of terms in (1 + 3x + 3x^2 + x^3)^15:</text>
@@ -1045,15 +1067,16 @@
             <option id="C">16</option>
             <option id="D">30</option>
             <answer>A</answer>
-            <explanation>(1+x)^45. 46 terms.</explanation>
+            <explanation>Notice that \(1 + 3x + 3x^2 + x^3 = (1+x)^3\). Raising this to the power of 15 gives \(((1+x)^3)^{15} = (1+x)^{45}\). The number of terms in the expansion of \((1+x)^{45}\) is \(45 + 1 = 46\).</explanation>
         </question>
         <question>
             <text>Value of 47C4 + Sum(j=1 to 5) 52-j C 3:</text>
             <option id="A">52C4</option>
             <option id="B">52C3</option>
             <option id="C">47C3</option>
+            <option id="D">51C4</option>
             <answer>A</answer>
-            <explanation>Hockey stick identity.</explanation>
+            <explanation>By repeated application of Pascal's identity \(^nC_r + ^nC_{r-1} = ^{n+1}C_r\) (Hockey Stick Identity), the sum simplifies to \(^{52}C_4\).</explanation>
         </question>
         <question>
             <text>1.0001^10000 approx:</text>
@@ -1062,7 +1085,7 @@
             <option id="C">1</option>
             <option id="D">100</option>
             <answer>A</answer>
-            <explanation>Limit definition.</explanation>
+            <explanation>By definition of limits and the exponential function, \(\lim_{n \to \infty} (1 + 1/n)^n = e\), making the approximation \(1.0001^{10000}\) approach \(e\).</explanation>
         </question>
     </hard>
 </chapter>

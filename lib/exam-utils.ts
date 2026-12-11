@@ -108,7 +108,25 @@ export function sampleQuestions(questions: any[], count: number): any[] {
   if (!questions) return [];
   const validQuestions = Array.isArray(questions) ? questions : [questions];
   const shuffled = shuffleArray(validQuestions);
-  return shuffled.slice(0, count);
+  // The bank holds ~1,000 repeated question texts; never serve the same one twice in a test.
+  const seen = new Set<string>();
+  const picked: any[] = [];
+  for (const q of shuffled) {
+    if (picked.length >= count) break;
+    const key = questionKey(q);
+    if (key && seen.has(key)) continue;
+    if (key) seen.add(key);
+    picked.push(q);
+  }
+  return picked;
+}
+
+function questionKey(q: any): string {
+  try {
+    return extractXmlText(q?.text).toLowerCase().replace(/\s+/g, " ").trim();
+  } catch {
+    return "";
+  }
 }
 
 // ── Sanitize Diagram / Image Paths ──
@@ -258,8 +276,10 @@ export function processQuestion(q: any, index: number, difficulty?: string): any
     : [];
 
   let formattedOptions = formatRawOptions(rawOptions);
+  const originalAnswer = String(q.answer ?? "").trim();
+  // A key that points at an option that doesn't exist can never be marked correct: skip it.
+  if (formattedOptions.length > 0 && !formattedOptions.some((o) => o.id === originalAnswer)) return null;
   formattedOptions = padOptionsToFour(formattedOptions);
-  const originalAnswer = String(q.answer ?? "");
   const { options: shuffledOpts, answer: newAnswer } = shuffleOptionsAndAnswer(
     formattedOptions,
     originalAnswer

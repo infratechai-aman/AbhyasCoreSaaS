@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { Languages, Loader2 } from "lucide-react";
 import { QuestionDiagram } from "@/components/ui/question-diagram";
+import { FormulaText } from "@/components/ui/formula-text";
 import { authenticatedFetch } from "@/lib/api";
 
 interface OptionItem {
@@ -164,7 +165,7 @@ export function TestQuestionView({
           <button
             type="button"
             onClick={() => setLang("en")}
-            className={`px-2 py-1 rounded-md transition-colors ${
+            className={`min-h-[44px] sm:min-h-[28px] min-w-[44px] sm:min-w-0 px-2.5 py-1 rounded-md transition-colors ${
               lang === "en"
                 ? "bg-white text-slate-900 shadow-sm"
                 : "text-slate-500 hover:text-slate-800"
@@ -175,7 +176,7 @@ export function TestQuestionView({
           <button
             type="button"
             onClick={() => setLang("hi")}
-            className={`px-2 py-1 rounded-md transition-colors ${
+            className={`min-h-[44px] sm:min-h-[28px] min-w-[44px] sm:min-w-0 px-2.5 py-1 rounded-md transition-colors ${
               lang === "hi"
                 ? "bg-indigo-600 text-white shadow-sm"
                 : "text-slate-500 hover:text-slate-800"
@@ -187,9 +188,9 @@ export function TestQuestionView({
       </div>
 
       <div className="text-[15px] md:text-[17px] leading-relaxed text-slate-800 font-medium mb-6 md:mb-10 pb-6 border-b border-slate-100">
-        <div className="whitespace-pre-line">
+        <div className="whitespace-pre-line break-words">
           <span className="mr-3 text-indigo-300 font-bold">Q.</span>
-          {displayText}
+          <FormulaText text={displayText} />
         </div>
         <QuestionDiagram
           image={question.image}
@@ -230,7 +231,7 @@ export function TestQuestionView({
                   isSelected ? "text-indigo-900" : "text-slate-700"
                 }`}
               >
-                {displayOptText && <div className="whitespace-pre-line">{displayOptText}</div>}
+                {displayOptText && <div className="whitespace-pre-line break-words"><FormulaText text={displayOptText} /></div>}
                 <QuestionDiagram
                   image={opt.image}
                   variant="option"

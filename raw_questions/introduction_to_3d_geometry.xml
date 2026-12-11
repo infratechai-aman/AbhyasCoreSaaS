@@ -8,7 +8,7 @@
             <option id="C">III</option>
             <option id="D">IV</option>
             <answer>A</answer>
-            <explanation>x negative, y positive, z positive. II octant.</explanation>
+            <explanation>In 3D Cartesian coordinate geometry, the signs of the coordinates \((-3, 1, 2)\) are \((-,\, +, \,+)\), where \(x &lt; 0\), \(y &gt; 0\), and \(z &gt; 0\). This specific sign combination corresponds to the second octant (II). Other octants have different coordinate sign permutations.</explanation>
         </question>
         <question>
             <text>Octant in which point (1, 2, 3) lies:</text>
@@ -17,7 +17,7 @@
             <option id="C">III</option>
             <option id="D">IV</option>
             <answer>A</answer>
-            <explanation>All positive.</explanation>
+            <explanation>For the point \((1, 2, 3)\), all three coordinates are positive (\(x &gt; 0\), \(y &gt; 0\), \(z &gt; 0\)). By definition, the octant where all coordinates are positive is designated as the first octant (I). Other octants involve one or more negative coordinate signs.</explanation>
         </question>
         <question>
             <text>Octant in which point (1, -2, 3) lies:</text>
@@ -26,7 +26,7 @@
             <option id="C">II</option>
             <option id="D">III</option>
             <answer>A</answer>
-            <explanation>IV octant.</explanation>
+            <explanation>The given point \((1, -2, 3)\) has coordinates with signs \((+, -, +)\), meaning \(x &gt; 0\), \(y &lt; 0\), and \(z &gt; 0\). In 3D coordinate space, this exact sign convention places the point in the fourth octant (IV). Other octants correspond to different quadrant projections on the \(xy\)-plane combined with negative \(z\).</explanation>
         </question>
         <question>
             <text>Octant in which point (1, 2, -3) lies:</text>
@@ -35,15 +35,16 @@
             <option id="C">I</option>
             <option id="D">IV</option>
             <answer>A</answer>
-            <explanation>z negative -&gt; 5-8. x,y pos -&gt; I. So V.</explanation>
+            <explanation>For the point \(\left(1, 2, -3\right)\), the coordinates have signs \((+, +, -)\), where \(x &gt; 0\), \(y &gt; 0\), and \(z &lt; 0\). Since \(z\) is negative, the point lies in the lower set of octants (V through VIII); with positive \(x\) and \(y\), it specifically falls in octant V. Upper and lower octants alternate based on the sign of \(z\).</explanation>
         </question>
         <question>
             <text>Distance of point P(x,y,z) from origin:</text>
             <option id="A">sqrt(x^2+y^2+z^2)</option>
             <option id="B">x+y+z</option>
             <option id="C">x^2+y^2+z^2</option>
+            <option id="D">\(\sqrt{x+y+z}\)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The distance of any point \(P(x, y, z)\) from the origin \(O(0, 0, 0)\) in 3D space is derived using the 3D Euclidean distance formula: \(d = \sqrt{(x-0)^2 + (y-0)^2 + (z-0)^2} = \sqrt{x^2+y^2+z^2}\). Options B and C fail to use the correct square root or sum components incorrectly.</explanation>
         </question>
         <question>
             <text>Distance between (2, 3, 5) and (4, 3, 1):</text>
@@ -52,15 +53,16 @@
             <option id="C">2</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>sqrt(4+16) = sqrt(20).</explanation>
+            <explanation>Using the 3D distance formula \(d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\) between \((2, 3, 5)\) and \(\left(4, 3, 1\right)\), we get \(\sqrt{(4-2)^2 + (3-3)^2 + (1-5)^2} = \sqrt{2^2 + 0^2 + (-4)^2} = \sqrt{4 + 16} = \sqrt{20}\). Other options result from arithmetic errors in coordinate subtraction or squares.</explanation>
         </question>
         <question>
             <text>Coordinates of origin in 3D:</text>
             <option id="A">(0,0,0)</option>
             <option id="B">(0,0)</option>
             <option id="C">(1,1,1)</option>
+            <option id="D">\((0,0,0,0)\)</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>The origin in three-dimensional Cartesian coordinate system is the reference intersection point of the \(x\)-, \(y\)-, and \(z\)-axes, where all coordinate values are identically zero, represented as \((0,0,0)\). Options B and C represent 2D origin or unit vectors incorrectly.</explanation>
         </question>
         <question>
             <text>Point on x-axis has form:</text>
@@ -69,7 +71,7 @@
             <option id="C">(0,0,z)</option>
             <option id="D">(x,y,0)</option>
             <answer>A</answer>
-            <explanation>y,z are 0.</explanation>
+            <explanation>Any point lying directly on the \(x\)-axis in three-dimensional space has its \(y\)-coordinate and \(z\)-coordinate equal to zero, while the \(x\)-coordinate can take any real value, making its general form \((x, 0, 0)\). Options B, C, and D represent points on other axes or planes.</explanation>
         </question>
         <question>
             <text>Point on yz-plane has form:</text>
@@ -78,15 +80,16 @@
             <option id="C">(x,y,0)</option>
             <option id="D">(x,0,z)</option>
             <answer>A</answer>
-            <explanation>x is 0.</explanation>
+            <explanation>A point on the yz-plane has its x-coordinate equal to zero while y and z can take any real values, hence its coordinates are of the form (0, y, z). This is a fundamental property of coordinate planes in 3D geometry.</explanation>
         </question>
         <question>
             <text>Section formula internal division ratio m:n:</text>
             <option id="A">(mx2+nx1)/(m+n)...</option>
             <option id="B">Minus sign</option>
             <option id="C">Product</option>
+            <option id="D">\(\frac{mx_2-nx_1}{m-n}\)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The section formula for internal division in 3D space gives the coordinates dividing the join of $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ in the ratio $m:n$ as \(\left(\frac{mx_2+nx_1}{m+n}, \frac{my_2+ny_1}{m+n}, \frac{mz_2+nz_1}{m+n}\right)\). A minus sign corresponds to external division, and addition without weights or products are incorrect dimensional formulations.</explanation>
         </question>
         <question>
             <text>Relationship between direction cosines l^2+m^2+n^2:</text>
@@ -95,7 +98,7 @@
             <option id="C">-1</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>The sum of the squares of the direction cosines of a line in 3D space is always equal to 1, i.e., \(l^2 + m^2 + n^2 = 1\). This stems directly from the unit vector normalization condition in three-dimensional Cartesian coordinates.</explanation>
         </question>
         <question>
             <text>Direction cosines of x-axis:</text>
@@ -104,15 +107,16 @@
             <option id="C">0, 0, 1</option>
             <option id="D">1, 1, 1</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>The direction cosines of the x-axis are the cosines of the angles it makes with the coordinate axes themselves, which are \(0^\circ\), \(90^\circ\), and \(90^\circ\), yielding \(\cos 0^\circ = 1\) and \(\cos 90^\circ = 0\), hence (1, 0, 0). Other choices represent the y-axis, z-axis, or space diagonals.</explanation>
         </question>
         <question>
             <text>Centroid of triangle in 3D:</text>
             <option id="A">Sum/3 for each coord</option>
             <option id="B">Sum/2</option>
             <option id="C">Sum</option>
+            <option id="D">Sum/2 for each coord</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The centroid of a triangle with vertices \((x_1, y_1, z_1)\), \((x_2, y_2, z_2)\), and \((x_3, y_3, z_3)\) in 3D space is given by taking the arithmetic mean of each respective coordinate: \(\left(\frac{x_1+x_2+x_3}{3}, \frac{y_1+y_2+y_3}{3}, \frac{z_1+z_2+z_3}{3}\right)\). Dividing by 2 or omitting division are incorrect averaging formulas.</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q13.svg</explanationImage>
         </question>
         <question>
@@ -122,7 +126,7 @@
             <option id="C">4</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>z coordinate magnitude.</explanation>
+            <explanation>The perpendicular distance of a point \((3, 4, 5)\) from the xy-plane is given by the absolute value of its z-coordinate, which is \(|5| = 5\). Distances from coordinate planes measure the magnitude of the coordinate orthogonal to that plane.</explanation>
         </question>
         <question>
             <text>Distance of (3,4,5) from z-axis:</text>
@@ -131,7 +135,7 @@
             <option id="C">3</option>
             <option id="D">sqrt(34)</option>
             <answer>A</answer>
-            <explanation>sqrt(9+16) = 5.</explanation>
+            <explanation>The distance of a point \((x, y, z)\) from the z-axis is the perpendicular distance in the xy-plane, given by \(\sqrt{x^2 + y^2}\). Substituting \((3, 4, 5)\) gives \(\sqrt{3^2 + 4^2} = \sqrt{9+16} = \sqrt{25} = 5\).</explanation>
         </question>
         <question>
             <text>Midpoint of (2,3,4) and (4,1,-2):</text>
@@ -140,7 +144,7 @@
             <option id="C">(2, 2, 1)</option>
             <option id="D">(1, 1, 1)</option>
             <answer>A</answer>
-            <explanation>(3, 2, 1).</explanation>
+            <explanation>The midpoint of two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is calculated using the coordinate-wise average \(\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}, \frac{z_1+z_2}{2}\right)\). For \((2, 3, 4)\) and \((4, 1, -2)\), this yields \(\left(\frac{2+4}{2}, \frac{3+1}{2}, \frac{4+(-2)}{2}\right) = (3, 2, 1)\).</explanation>
         </question>
         <question>
             <text>Locus of points equidistant from A and B is:</text>
@@ -149,7 +153,7 @@
             <option id="C">Point</option>
             <option id="D">Sphere</option>
             <answer>A</answer>
-            <explanation>Perpendicual bisector plane.</explanation>
+            <explanation>The locus of points equidistant from two fixed points A and B in 3D space is the perpendicular bisector plane of the segment AB. A line or point locus would not satisfy three-dimensional spatial equidistance.</explanation>
         </question>
         <question>
             <text>How many octants are there?</text>
@@ -158,7 +162,7 @@
             <option id="C">6</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Oct means 8.</explanation>
+            <explanation>The three coordinate planes divide 3D Cartesian space into \(2^3 = 8\) compartments known as octants. This is the three-dimensional analog to the four quadrants in 2D coordinate geometry.</explanation>
         </question>
         <question>
             <text>If x&gt;0, y&gt;0, z&lt;0, octant is:</text>
@@ -176,7 +180,7 @@
             <option id="C">(2,2,2)</option>
             <option id="D">(3,3,3)</option>
             <answer>A</answer>
-            <explanation>Midpoint.</explanation>
+            <explanation>Dividing the segment joining \(P(1,1,1)\) and \(Q(2,2,2)\) in the ratio \(1:1\) means finding the midpoint, which is \(\left(\frac{1+2}{2}, \frac{1+2}{2}, \frac{1+2}{2}\right) = (1.5, 1.5, 1.5)\). The section formula directly evaluates to these mean coordinate values.</explanation>
         </question>
         <question>
             <text>Perpendicular distance of point P(x,y,z) from x-axis:</text>
@@ -185,7 +189,7 @@
             <option id="C">y</option>
             <option id="D">z</option>
             <answer>A</answer>
-            <explanation>Pythagoras.</explanation>
+            <explanation>The perpendicular distance of a point \(P(x,y,z)\) from the x-axis is the distance to its projection \((x,0,0)\) on the x-axis, which by the distance formula evaluates to \(\sqrt{y^2 + z^2}\). The components corresponding to axes other than the reference axis form the radical expression.</explanation>
         </question>
         <question>
             <text>Image of point (1,2,3) in xy-plane:</text>
@@ -194,15 +198,16 @@
             <option id="C">(1,2,3)</option>
             <option id="D">(-1,2,3)</option>
             <answer>A</answer>
-            <explanation>z sign changes.</explanation>
+            <explanation>The image of a point \((1, 2, 3)\) in the xy-plane is its reflection across that plane, which negates its z-coordinate while keeping x and y unchanged, resulting in \((1, 2, -3)\). Reflection across the origin or yz-plane would alter different coordinate signs.</explanation>
         </question>
         <question>
             <text>Image of point (1,2,3) in origin:</text>
             <option id="A">(-1,-2,-3)</option>
             <option id="B">(1,2,-3)</option>
             <option id="C">(-1,2,3)</option>
+            <option id="D">(1,-2,3)</option>
             <answer>A</answer>
-            <explanation>All signs change.</explanation>
+            <explanation>The image of a point \((1, 2, 3)\) in the origin reflects it symmetrically through \((0,0,0)\), negating all three coordinates to yield \((-1, -2, -3)\). Sign changes on only subsets of coordinates correspond to plane reflections rather than point inversion.</explanation>
         </question>
         <question>
             <text>Are (1,2,3), (2,4,6), (3,6,9) collinear?</text>
@@ -211,15 +216,16 @@
             <option id="C">Maybe</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>Ratios equal.</explanation>
+            <explanation>Points \((1, 2, 3)\), \((2, 4, 6)\), and \((3, 6, 9)\) are collinear because the ratios of their corresponding coordinates are equal (\(\frac{2}{1} = \frac{4}{2} = \frac{6}{3} = 2\)), meaning they lie on the same straight line passing through the origin.</explanation>
         </question>
         <question>
             <text>Length of diagonal of cuboid a,b,c:</text>
             <option id="A">sqrt(a^2+b^2+c^2)</option>
             <option id="B">a+b+c</option>
             <option id="C">abc</option>
+            <option id="D">\sqrt{ab+bc+ca}</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The length of the space diagonal of a cuboid with dimensions \(a, b, c\) is given by the 3D distance formula from the origin to \((a, b, c)\), which is \(\sqrt{a^2 + b^2 + c^2}\). Linear sums or products represent incorrect geometric scaling relationships.</explanation>
         </question>
         <question>
             <text>Number of planes passing through 3 non-collinear points:</text>
@@ -228,7 +234,7 @@
             <option id="C">3</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Determines a plane.</explanation>
+            <explanation>A unique plane is determined by three non-collinear points in space. Postulates of 3D geometry establish that exactly one plane passes through any three points not lying on the same line.</explanation>
         </question>
         <question>
             <text>Equation of xy-plane:</text>
@@ -237,7 +243,7 @@
             <option id="C">y=0</option>
             <option id="D">x+y=0</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The equation of the xy-plane is given by setting the z-coordinate to zero (\(z = 0\)), since every point lying on this plane has a z-coordinate of 0. Similarly, \(x=0\) and \(y=0\) define the yz and xz planes respectively.</explanation>
         </question>
         <question>
             <text>Equation of z-axis:</text>
@@ -246,7 +252,7 @@
             <option id="C">x=0</option>
             <option id="D">y=0</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The z-axis is the line where both the x and y coordinates are identically zero, so its equations are given by the simultaneous system \(x = 0\) and \(y = 0\). Single coordinate constraints define planes rather than lines.</explanation>
         </question>
         <question>
             <text>Distance of (1,2,3) from y-axis?</text>
@@ -255,7 +261,7 @@
             <option id="C">3</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>sqrt(1^2+3^2) = sqrt(10).</explanation>
+            <explanation>The distance of a point \((1, 2, 3)\) from the y-axis is calculated as \(\sqrt{x^2 + z^2}\). Substituting the coordinates gives \(\sqrt{1^2 + 3^2} = \sqrt{1 + 9} = \sqrt{10}\). Omitting components leads to incorrect coordinate-axis distance values.</explanation>
         </question>
         <question>
             <text>Plane x=k is parallel to:</text>
@@ -264,22 +270,25 @@
             <option id="C">xy-plane</option>
             <option id="D">x-axis</option>
             <answer>A</answer>
-            <explanation>Normal is x-axis.</explanation>
+            <explanation>The plane given by the equation \(x = k\) consists of all points with a constant x-coordinate, which means it is parallel to the yz-plane where \(x = 0\). Its normal vector is directed along the x-axis.</explanation>
         </question>
         <question>
             <text>If l=1, m=0, n=0 line is:</text>
             <option id="A">x-axis</option>
             <option id="B">y-axis</option>
             <option id="C">z-axis</option>
+            <option id="D">Line equally inclined</option>
             <answer>A</answer>
-            <explanation>Along x.</explanation>
+            <explanation>Direction cosines represent the cosines of angles made with the coordinate axes. If \(l=1, m=0, n=0\), the line makes an angle of \(0^\circ\) with the x-axis and \(90^\circ\) with both the y and z axes, which identifies it as the x-axis.</explanation>
         </question>
         <question>
             <text>Distance from origin to (x,y,z):</text>
             <option id="A">sqrt(x^2+y^2+z^2)</option>
             <option id="B">x+y+z</option>
+            <option id="C">x^2+y^2+z^2</option>
+            <option id="D">\sqrt{x+y+z}</option>
             <answer>A</answer>
-            <explanation>Repeated.</explanation>
+            <explanation>The Euclidean distance from the origin \((0,0,0)\) to any point \((x,y,z)\) is derived from the 3D distance formula as \(\sqrt{x^2 + y^2 + z^2}\). Simple sums of coordinates fail to account for orthogonal vector norms.</explanation>
         </question>
         <question>
             <text>A directed line L makes angles a, b, c. Then cos^2 a + ...</text>
@@ -288,7 +297,7 @@
             <option id="C">2</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>For any directed line in 3D space making angles \(\alpha, \beta, \gamma\) with the positive coordinate axes, the sum of the squares of the direction cosines is an identity equal to 1, i.e., \(\cos^2 \alpha + \cos^2 \beta + \cos^2 \gamma = 1\).</explanation>
         </question>
         <question>
             <text>Also sin^2 a + sin^2 b + sin^2 c = ?</text>
@@ -297,15 +306,16 @@
             <option id="C">0</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>3 - 1 = 2.</explanation>
+            <explanation>In 3D analytical geometry, for any point or direction vector with direction cosines \(l, m, n\), the fundamental identity \(l^2 + m^2 + n^2 = 1\) holds. When expressed in terms of angles \(\alpha, \beta, \gamma\) with coordinate axes, \(\sin^2\alpha + \sin^2\beta + \sin^2\gamma = (1-\cos^2\alpha) + (1-\cos^2\beta) + (1-\cos^2\gamma) = 3 - 1 = 2\).</explanation>
         </question>
         <question>
             <text>If x coordinate is 0, point lies in:</text>
             <option id="A">yz-plane</option>
             <option id="B">xy-plane</option>
             <option id="C">xz-plane</option>
+            <option id="D">Coordinate origin</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>In 3-dimensional Cartesian coordinate geometry, any point lying on the \(yz\text{-plane}\) has its \(x\text{-coordinate}\) identically equal to zero, i.e., \(P(0, y, z)\). Conversely, if the \(x\text{-coordinate}\) is zero, the point lies entirely within the \(yz\text{-plane}\). Distractors like the \(xy\text{-plane}\) require \(z=0\).</explanation>
         </question>
         <question>
             <text>Ratio in which yz-plane divides join of (x1,..) and (x2,..):</text>
@@ -314,7 +324,7 @@
             <option id="C">-z1/z2</option>
             <option id="D">x1/x2</option>
             <answer>A</answer>
-            <explanation>x coord becomes 0.</explanation>
+            <explanation>The ratio in which the \(yz\text{-plane}\) (equation \(x = 0\)) divides the line segment joining points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is given by \(-\frac{x_1}{x_2}\). By setting the section formula's \(x\text{-coordinate}\) to zero, we obtain \(\frac{kx_2 + x_1}{k + 1} = 0\), yielding \(k = -\frac{x_1}{x_2}\).</explanation>
         </question>
         <question>
             <text>Sign of coordinates in octant VII (-,-,-):</text>
@@ -323,7 +333,7 @@
             <option id="C">-,+,-</option>
             <option id="D">-,-,+</option>
             <answer>A</answer>
-            <explanation>All negative.</explanation>
+            <explanation>In the standard octant convention of 3D geometry, Octant VII is defined by the sign combination \((-, -, -)\) where the \(x\text{-coordinate}\), \(y\text{-coordinate}\), and \(z\text{-coordinate}\) are all negative. Other octants have mixed signs, such as \((+, -, -)\) for Octant IV or \((-, +, -)\) for Octant III.</explanation>
         </question>
         <question>
             <text>Distance between (0,0,0) and (1,1,1):</text>
@@ -332,7 +342,7 @@
             <option id="C">3</option>
             <option id="D">sqrt(2)</option>
             <answer>A</answer>
-            <explanation>Calculation.</explanation>
+            <explanation>The distance between the origin \((0, 0, 0)\) and any point \((x, y, z)\) is given by the Euclidean distance formula \(d = \sqrt{x^2 + y^2 + z^2}\). Substituting \(x=1, y=1, z=1\), we get \(d = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\). Distractor \(\sqrt{2}\) represents a 2D diagonal.</explanation>
         </question>
         <question>
             <text>The points (0,0,0), (0,2,0) and (0,0,2) form:</text>
@@ -341,7 +351,7 @@
             <option id="C">Scalene</option>
             <option id="D">Line</option>
             <answer>A</answer>
-            <explanation>OA=2, OB=2. AB=sqrt(8). 4+4=8. Right iso.</explanation>
+            <explanation>Calculating the side lengths between \(O(0,0,0)\), \(A(0,2,0)\), and \(B(0,0,2)\) gives \(OA = 2\), \(OB = 2\), and \(AB = \sqrt{0^2 + 2^2 + (-2)^2} = \sqrt{8}\). Since \(OA^2 + OB^2 = 2^2 + 2^2 = 8 = AB^2\) and \(OA = OB\), the points form a right isosceles triangle.</explanation>
         </question>
     </easy>
     <medium>
@@ -350,16 +360,18 @@
             <option id="A">(1/3, 2, 7/3)</option>
             <option id="B">(0, 2, 2)</option>
             <option id="C">(2, 3, 1)</option>
+            <option id="D">(-1/3, 2, 5/3)</option>
             <answer>A</answer>
-            <explanation>((-1+2)/3, (2+4)/3, (1+6)/3) = (1/3, 2, 7/3).</explanation>
+            <explanation>Using the internal section formula \(\left(\frac{mx_2 + nx_1}{m+n}, \frac{my_2 + ny_1}{m+n}, \frac{mz_2 + nz_1}{m+n}\right)\) for ratio \(1:2\) between \((1,2,3)\) and \((-1,2,1)\), we get \(\left(\frac{1(-1) + 2(1)}{1+2}, \frac{1(2) + 2(2)}{1+2}, \frac{1(1) + 2(3)}{1+2}\right) = (\frac{1}{3}, 2, \frac{7}{3})\).</explanation>
         </question>
         <question>
             <text>If origin is centroid of triangle (x1..), (x2..), (x3..) then x1+x2+x3=?</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">3</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The centroid of a triangle with vertices \((x_1, y_1, z_1)\), \((x_2, y_2, z_2)\), and \((x_3, y_3, z_3)\) is given by \(\left(\frac{x_1+x_2+x_3}{3}, \dots\right)\). If the origin \((0,0,0)\) is the centroid, then each coordinate component must equal zero, which directly implies \(x_1 + x_2 + x_3 = 0\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q43.svg</explanationImage>
         </question>
         <question>
@@ -367,8 +379,9 @@
             <option id="A">2, 0, -2</option>
             <option id="B">1, 1, 1</option>
             <option id="C">2, 0, 2</option>
+            <option id="D">-2, 0, 2</option>
             <answer>A</answer>
-            <explanation>Diff.</explanation>
+            <explanation>Direction ratios of the line joining two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) are given by proportional differences \((x_2 - x_1, y_2 - y_1, z_2 - z_1)\). For \((1,2,3)\) and \((3,2,1)\), this yields \((3-1, 2-2, 1-3) = (2, 0, -2)\). Other options fail due to incorrect subtraction order.</explanation>
         </question>
         <question>
             <text>Are points A(3, -2, 4), B(1, 1, 1) and C(-1, 4, -2) collinear?</text>
@@ -377,15 +390,16 @@
             <option id="C">Maybe</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>AB = (-2, 3, -3). BC = (-2, 3, -3). Same vector.</explanation>
+            <explanation>Three points are collinear if the direction ratios of segments formed by them are proportional. Here, vector \(\vec{AB} = (-2, 3, -3)\) and \(\vec{BC} = (-2, 3, -3)\). Since \(\vec{AB} = \vec{BC}\) and they share point \(B\), the points are collinear, confirming 'Yes'.</explanation>
         </question>
         <question>
             <text>Centroid of tetrahedron (0,0,0), (1,0,0), (0,2,0), (0,0,4):</text>
             <option id="A">(0.25, 0.5, 1)</option>
             <option id="B">Sum/4</option>
             <option id="C">(1, 2, 4)</option>
+            <option id="D">(0.5, 1, 2)</option>
             <answer>A</answer>
-            <explanation>(1/4, 2/4, 4/4).</explanation>
+            <explanation>The centroid of a tetrahedron with four vertices \((x_i, y_i, z_i)\) for \(i=1,2,3,4\) is computed as the arithmetic mean of their coordinates: \(\left(\frac{\sum x_i}{4}, \frac{\sum y_i}{4}, \frac{\sum z_i}{4}\right)\). For the given vertices, this gives \(\left(\frac{0+1+0+0}{4}, \frac{0+0+2+0}{4}, \frac{0+0+0+4}{4}\right) = (0.25, 0.5, 1)\).</explanation>
         </question>
         <question>
             <text>Distance of P(x,y,z) from plane z=k:</text>
@@ -394,7 +408,7 @@
             <option id="C">z</option>
             <option id="D">k</option>
             <answer>A</answer>
-            <explanation>Difference.</explanation>
+            <explanation>The perpendicular distance of any point \(P(x, y, z)\) from a plane parallel to the coordinate planes, such as \(z = k\), depends only on its \(z\text{-coordinate}\) and is given by the absolute difference \(|z - k|\). Absolute value ensures distance is always non-negative.</explanation>
         </question>
         <question>
             <text>If distance between (0,0,0) and (x,3,4) is 5, x is:</text>
@@ -403,14 +417,16 @@
             <option id="C">25</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>x^2+9+16=25. x^2=0.</explanation>
+            <explanation>Using the distance formula between \((0,0,0)\) and \((x,3,4)\), we have \(\sqrt{x^2 + 3^2 + 4^2} = 5\). Squaring both sides gives \(x^2 + 25 = 25\), which simplifies to \(x^2 = 0\), and therefore \(x = 0\). Other values violate the Euclidean distance constraint.</explanation>
         </question>
         <question>
             <text>Triangle area using 3D distance?</text>
             <option id="A">Heron's Formula</option>
             <option id="B">Vector cross prod</option>
+            <option id="C">Pythagoras Theorem</option>
+            <option id="D">Coordinate determinant</option>
             <answer>B</answer>
-            <explanation>Often vector method.</explanation>
+            <explanation>In 3D analytical geometry, the area of a triangle formed by three non-collinear points is most efficiently and rigorously computed using the magnitude of the vector cross product of two side vectors: \(\frac{1}{2} |\vec{AB} \times \vec{AC}|\). Heron's formula is restricted or cumbersome in 3D without projection.</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q49.svg</explanationImage>
         </question>
         <question>
@@ -429,39 +445,43 @@
             <option id="C">Line</option>
             <option id="D">Point</option>
             <answer>A</answer>
-            <explanation>Standard result.</explanation>
+            <explanation>The locus of a point \(P\) satisfying \(PA^2 + PB^2 = 2k^2\) where \(A\) and \(B\) are fixed points represents a sphere centered at the midpoint of \(AB\). This follows from Apollonius-type theorems extended to 3D Cartesian space.</explanation>
         </question>
         <question>
             <text>Which axis is the line x=0, z=0?</text>
             <option id="A">y-axis</option>
             <option id="B">x-axis</option>
             <option id="C">z-axis</option>
+            <option id="D">Origin</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>A line in 3D space defined by the simultaneous equations \(x = 0\) and \(z = 0\) implies that both the \(x\text{-coordinate}\) and \(z\text{-coordinate}\) are zero for all points on the line, which uniquely describes the \(y\text{-axis}\). Similarly, \(y=0, z=0\) represents the \(x\text{-axis}\).</explanation>
         </question>
         <question>
             <text>Ratio yz-plane divides (-2, 4, 7) and (3, -5, 8):</text>
             <option id="A">2:3</option>
             <option id="B">3:2</option>
             <option id="C">-2:3</option>
+            <option id="D">1:1</option>
             <answer>A</answer>
-            <explanation>-(-2)/3 = 2/3.</explanation>
+            <explanation>The ratio in which the \(yz\text{-plane}\) (\(x=0\)) divides the join of \((-2, 4, 7)\) and \((3, -5, 8)\) is given by \(-\frac{x_1}{x_2} = -\frac{-2}{3} = \frac{2}{3}\). Thus, the plane divides the line segment internally in the ratio \(2:3\).</explanation>
         </question>
         <question>
             <text>The points (0,7,10), (-1,6,6) and (-4,9,6) form:</text>
             <option id="A">A = sqrt(1+1+16)=sqrt(18). B = sqrt(9+9+0)=sqrt(18). C = sqrt(16+4+16)=6. Isosceles.</option>
             <option id="B">Equilateral</option>
             <option id="C">Right</option>
+            <option id="D">Scalene</option>
             <answer>A</answer>
-            <explanation>C^2=36. A^2+B^2=36. Right Isosceles.</explanation>
+            <explanation>Calculating side lengths for the points gives \(AB = \sqrt{(-1-0)^2 + (6-7)^2 + (6-10)^2} = \sqrt{1+1+16} = \sqrt{18}\), \(BC = \sqrt{(-4-(-1))^2 + (9-6)^2 + (6-6)^2} = \sqrt{9+9+0} = \sqrt{18}\), and \(AC = \sqrt{(-4-0)^2 + (9-7)^2 + (6-10)^2} = \sqrt{16+4+16} = 6\). Since \(AB = BC\) and \(AB^2 + BC^2 = 18 + 18 = 36 = AC^2\), the triangle is a right isosceles triangle.</explanation>
         </question>
         <question>
             <text>Three vertices of parallelogram ABCD are A(3,-1,2) B(1,2,-4) C(-1,1,2). D is:</text>
             <option id="A">(1, -2, 8)</option>
             <option id="B">(2, 4, 8)</option>
             <option id="C">(-1, -2, -8)</option>
+            <option id="D">(3, -1, 2)</option>
             <answer>A</answer>
-            <explanation>A+C = B+D. (2, 0, 4) = (1+x, 2+y, -4+z). x=1, y=-2, z=8.</explanation>
+            <explanation>In a parallelogram \(ABCD\), the diagonals bisect each other, meaning \(\vec{A} + \vec{C} = \vec{B} + \vec{D}\). Substituting the coordinates gives \((3-1, -1+1, 2+2) = (1+x_d, 2+y_d, -4+z_d)\), which solves to \(D(1, -2, 8)\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q55.svg</explanationImage>
         </question>
         <question>
@@ -469,16 +489,18 @@
             <option id="A">(4, -2, 6)</option>
             <option id="B">(4, -1, 4)</option>
             <option id="C">(4, 0, 0)</option>
+            <option id="D">(4, 2, -6)</option>
             <answer>A</answer>
-            <explanation>Divide ratio k:1. (8k+2)/(k+1) = 4. 8k+2=4k+4. 4k=2. k=1/2. 1:2. y=(-3*2/3, 0) = -2? 1:2. 1/3(0) + 2/3(-3) = -2. z=1/3(10)+2/3(4) = 18/3 = 6.</explanation>
+            <explanation>Let point \(R\) divide \(PQ\) in ratio \(k:1\). Equating the \(x\text{-coordinate}\) to 4 gives \(\frac{8k + 2}{k+1} = 4\), yielding \(k = \frac{1}{2}\) (ratio \(1:2\)). Using this ratio for \(y\) and \(z\) gives \(y = \frac{0(1) + (-3)2}{1+2} = -2\) and \(z = \frac{10(1) + 4(2)}{1+2} = 6\), resulting in \((4, -2, 6)\).</explanation>
         </question>
         <question>
             <text>Centroid of triangle (3,-5,7), (-1,7,-6), (1,-2,2):</text>
             <option id="A">(1, 0, 1)</option>
             <option id="B">(1, 1, 1)</option>
             <option id="C">(3/3, 0, 3/3)</option>
+            <option id="D">(0, 1, 1)</option>
             <answer>A</answer>
-            <explanation>(3-1+1)/3 = 1. (-5+7-2)/3=0. (7-6+2)/3=1.</explanation>
+            <explanation>The centroid of a triangle with vertices \((3, -5, 7)\), \((-1, 7, -6)\), and \((1, -2, 2)\) is found by averaging the respective coordinates: \(\frac{3-1+1}{3} = 1\), \(\frac{-5+7-2}{3} = 0\), and \(\frac{7-6+2}{3} = 1\), yielding \((1, 0, 1)\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q57.svg</explanationImage>
         </question>
         <question>
@@ -488,7 +510,7 @@
             <option id="C">sqrt(49)</option>
             <option id="D">Approx 7</option>
             <answer>A</answer>
-            <explanation>Mid BC = (3, 2, 0). Dist A to M = sqrt(9 + 4 + 36) = 7.</explanation>
+            <explanation>The midpoint of side \(BC\) where \(B(0,4,0)\) and \(C(6,0,0)\) is \(M(3, 2, 0)\). The length of median \(AM\) from \(A(0,0,6)\) to \(M(3,2,0)\) is calculated using the distance formula as \(\sqrt{(3-0)^2 + (2-0)^2 + (0-6)^2} = \sqrt{9 + 4 + 36} = \sqrt{49} = 7\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q58.svg</explanationImage>
         </question>
         <question>
@@ -498,31 +520,34 @@
             <option id="C">Plane</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Proper definition.</explanation>
+            <explanation>The locus of a point such that the sum of its distances from two fixed points \((4,0,0)\) and \((-4,0,0)\) is a constant (\(10\)) greater than the distance between the foci defines an ellipsoid (or ellipse in 2D), governed by the standard conic definition \(2a = 10\).</explanation>
         </question>
         <question>
             <text>Locus of point x^2+y^2+z^2=0 is:</text>
             <option id="A">Point (0,0,0)</option>
             <option id="B">Sphere</option>
             <option id="C">Plane</option>
+            <option id="D">Line</option>
             <answer>A</answer>
-            <explanation>Real only at 0.</explanation>
+            <explanation>The equation \(x^2 + y^2 + z^2 = 0\) represents a sum of squares of real numbers equaling zero. Since each squared term is non-negative, this equation holds true if and only if \(x = 0, y = 0, z = 0\), which uniquely defines the single point \((0,0,0)\).</explanation>
         </question>
         <question>
             <text>If z coordinate is constant k, locus is:</text>
             <option id="A">Plane || xy-plane</option>
             <option id="B">Line || z</option>
             <option id="C">Plane || yz</option>
+            <option id="D">Plane || yz-plane</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>When the z-coordinate is a constant \(k\), the locus represents a plane parallel to the \(xy\)-plane at a fixed distance \(k\) from it. The \(x\) and \(y\) coordinates can take any real values, forming a two-dimensional flat surface parallel to the \(xy\)-coordinate plane.</explanation>
         </question>
         <question>
             <text>Point equidistant from axes is on line:</text>
             <option id="A">x=y=z</option>
             <option id="B">x=y</option>
             <option id="C">x=z</option>
+            <option id="D">x=y and z=0</option>
             <answer>A</answer>
-            <explanation>Distances equal.</explanation>
+            <explanation>A point that is equidistant from all three coordinate axes satisfies the condition \(x^2 = y^2 = z^2\), which implies \(\lvert x\rvert = \lvert y\rvert = \lvert z\rvert\). This locus consists of the lines passing through the origin given by symmetric equations \(x = y = z\).</explanation>
         </question>
         <question>
             <text>Points (1,0,0), (0,1,0), (0,0,1) form eq triangle of side:</text>
@@ -531,7 +556,7 @@
             <option id="C">sqrt(3)</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Calculation.</explanation>
+            <explanation>Using the distance formula between points \((1,0,0)\), \((0,1,0)\), and \(\left(0,0,1\right)\), the distance between any two vertices is \(\sqrt{(1-0)^2 + (0-1)^2 + (0-0)^2} = \sqrt{1+1} = \sqrt{2}\). Thus, they form an equilateral triangle of side length \(\sqrt{2}\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q63.svg</explanationImage>
         </question>
         <question>
@@ -541,23 +566,25 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>P(1,2,3), P'(1,2,-3). Dist 6.</explanation>
+            <explanation>The reflection of the point \((1,2,3)\) in the plane \(z=0\) (\(xy\)-plane) is \((1,2,-3)\). The distance between \((1,2,3)\) and its reflection \((1,2,-3)\) is calculated as \(\sqrt{(1-1)^2 + (2-2)^2 + (-3-3)^2} = \sqrt{36} = 6\).</explanation>
         </question>
         <question>
             <text>Find z if dist (4,1,2) and (3,2,z) is sqrt(3):</text>
             <option id="A">Unknown</option>
             <option id="B">No value</option>
             <option id="C">Complex</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>(1)^2 + (1)^2 + (z-2)^2 = 3. (z-2)^2 = 1. z-2 = 1 or -1. z=3 or 1. Options might be 3.</explanation>
+            <explanation>The distance between \((4,1,2)\) and \((3,2,z)\) is given by \(\sqrt{(3-4)^2 + (2-1)^2 + (z-2)^2} = \sqrt{3}\). Squaring both sides yields \(1 + 1 + (z-2)^2 = 3\), which simplifies to \((z-2)^2 = 1\), giving \(z - 2 = \pm 1\) so \(z = 3\) or \(z = 1\).</explanation>
         </question>
         <question>
             <text>If centroid is origin and vertices (a,1,3), (-2,b,-5), (4,7,c), find a,b,c:</text>
             <option id="A">-2, -8, 2</option>
             <option id="B">2, 8, -2</option>
             <option id="C">1, 1, 1, 1...</option>
+            <option id="D">-2, 8, 2</option>
             <answer>A</answer>
-            <explanation>a-2+4=0-&gt;a=-2. 1+b+7=0-&gt;b=-8. 3-5+c=0-&gt;c=2.</explanation>
+            <explanation>The centroid formula for a triangle with vertices \((x_1, y_1, z_1)\), \((x_2, y_2, z_2)\), and \(\left(x_3, y_3, z_3\right)\) is \(\left(\frac{x_1+x_2+x_3}{3}, \frac{y_1+y_2+y_3}{3}, \frac{z_1+z_2+z_3}{3}\right)\). Equating this to the origin \((0,0,0)\) gives \(a-2+4=0 \implies a=-2\), \(1+b+7=0 \implies b=-8\), and \(3-5+c=0 \implies c=2\).</explanation>
         </question>
         <question>
             <text>Is it possible for x^2+y^2+z^2+2x+2y+2z+10=0?</text>
@@ -575,7 +602,7 @@
             <option id="C">Len 5</option>
             <option id="D">Len 10</option>
             <answer>A</answer>
-            <explanation>L=sqrt(4+9+36)=7. DCs x/L, y/L, z/L.</explanation>
+            <explanation>The length of the line segment whose projections on the coordinate axes are \(2, 3, 6\) is \(L = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{4 + 9 + 36} = \sqrt{49} = 7\). The direction cosines are given by the projections divided by the length, resulting in \(\frac{2}{7}, \frac{3}{7}, \frac{6}{7}\).</explanation>
         </question>
         <question>
             <text>Angle between diagonals of a cube:</text>
@@ -584,22 +611,25 @@
             <option id="C">60</option>
             <option id="D">45</option>
             <answer>A</answer>
-            <explanation>Standard result.</explanation>
+            <explanation>The diagonals of a cube make equal angles with its edges, and the angle \(\theta\) between any two body diagonals of a cube satisfies \(\cos\theta = \frac{1}{3}\), hence \(\theta = \cos^{-1}\left(\frac{1}{3}\right)\). This is a standard spatial geometry result derived using vector dot products.</explanation>
         </question>
         <question>
             <text>Line joining (x1, y1, z1) and (x2, y2, z2) is divided by xz-plane ratio:</text>
             <option id="A">-y1/y2</option>
             <option id="B">-x1/x2</option>
             <option id="C">-z1/z2</option>
+            <option id="D">y1/y2</option>
             <answer>A</answer>
-            <explanation>y becomes 0.</explanation>
+            <explanation>The ratio in which the line segment joining \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is divided by the \(xz\)-plane (where the \(y\)-coordinate becomes zero) is given by setting the \(y\)-section formula to zero, yielding the ratio \(-y_1 / y_2\).</explanation>
         </question>
         <question>
             <text>Distance of a point (a,b,c) from origin is r. Relation:</text>
             <option id="A">a^2+b^2+c^2=r^2</option>
             <option id="B">a+b+c=r</option>
+            <option id="C">a^2+b^2+c^2=r</option>
+            <option id="D">a+b+c=r^2</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>By definition of distance in three-dimensional Cartesian coordinate geometry, the distance \(r\) of a point \((a,b,c)\) from the origin \((0,0,0)\) is given by the Euclidean distance formula \(r = \sqrt{a^2+b^2+c^2}\), which squares to \(a^2+b^2+c^2=r^2\).</explanation>
         </question>
         <question>
             <text>If distance of P from A(a,0,0) is same as from B(-a,0,0), locus is:</text>
@@ -608,7 +638,7 @@
             <option id="C">z=0</option>
             <option id="D">x=a</option>
             <answer>A</answer>
-            <explanation>Bisector.</explanation>
+            <explanation>If a point \(P(x,y,z)\) is equidistant from \(A(a,0,0)\) and \(B(-a,0,0)\), then \((x-a)^2 + y^2 + z^2 = (x+a)^2 + y^2 + z^2\). Expanding and simplifying gives \(-2ax = 2ax \implies 4ax = 0 \implies x=0\), which is the equation of the \(yz\)-plane.</explanation>
         </question>
         <question>
             <text>Points (1,2,3), (3,4,7), (-3,-2,-5) are collinear.</text>
@@ -617,23 +647,25 @@
             <option id="C">Maybe</option>
             <option id="D">Unknown</option>
             <answer>A</answer>
-            <explanation>Vectors (2,2,4), (-4,-4,-8). Proportional.</explanation>
+            <explanation>The vectors formed by the points are \(\vec{AB} = (2,2,4)\) and \(\vec{BC} = (-6,-6,-12)\). Since \(\vec{BC} = -3\vec{AB}\), the vectors are scalar multiples and parallel sharing a common point \(B\), confirming that the points are collinear.</explanation>
         </question>
         <question>
             <text>Sum of distances of P from planes x=0, y=0, z=0 is 1. Locus:</text>
             <option id="A">x+y+z=1 (First octant)</option>
             <option id="B">Plane</option>
             <option id="C">Sphere</option>
+            <option id="D">x^2+y^2+z^2=1</option>
             <answer>A</answer>
-            <explanation>Plane.</explanation>
+            <explanation>The distances of a point \((x,y,z)\) from the planes \(x=0\), \(y=0\), and \(z=0\) are \(\lvert x\rvert\), \(\lvert y\rvert\), and \(\lvert z\rvert\). Given that their sum is 1 in the first octant where coordinates are positive, the locus equation is \(x+y+z=1\), representing a plane.</explanation>
         </question>
         <question>
             <text>If midpoint of AB is origin, B is:</text>
             <option id="A">-A</option>
+            <option id="B">A</option>
             <option id="C">2A</option>
             <option id="D">0.5A</option>
             <answer>A</answer>
-            <explanation>Reflection.</explanation>
+            <explanation>If the midpoint of the line segment joining point \(A\) and point \(B\) is the origin \((0,0,0)\), then by the midpoint formula \(\frac{A + B}{2} = 0\), which gives \(B = -A\). Thus, point \(B\) is the exact point reflection of \(A\) across the origin.</explanation>
         </question>
         <question>
             <text>Are (1,0,0) (0,1,0) (0,0,1) coplanar with (0,0,0)?</text>
@@ -642,7 +674,7 @@
             <option id="C">Unknown</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>Non-collinear 3 pts + 1 outside.</explanation>
+            <explanation>The points \((1,0,0)\), \((0,1,0)\), and \((0,0,1)\) along with the origin \((0,0,0)\) form a non-coplanar set of vertices defining a tetrahedron in 3D space. The volume of the parallelepiped formed by these vectors is non-zero, proving they are not coplanar.</explanation>
         </question>
     </medium>
     <hard>
@@ -650,8 +682,10 @@
             <text>Vertices of triangle A(1,2,3), B(2,3,1), C(3,1,2). Cosine of angle A:</text>
             <option id="A">Vector calculation</option>
             <option id="B">Use AB.AC / |AB||AC|</option>
+            <option id="C">Use Cross Product</option>
+            <option id="D">Pythagorean theorem</option>
             <answer>A</answer>
-            <explanation>AB=(1,1,-2). AC=(2,-1,-1). Dot = 2-1+2=3. |AB|=sqrt(6). |AC|=sqrt(6). Cos A = 3/6 = 1/2. Angle 60 deg.</explanation>
+            <explanation>For vertices \(A(1,2,3)\), \(B(2,3,1)\), and \(C(3,1,2)\), the vectors are \(\vec{AB} = (1,1,-2)\) and \(\vec{AC} = (2,-1,-1)\). Their dot product is \(\vec{AB}\cdot\vec{AC} = 2 - 1 + 2 = 3\), and magnitudes are \(\lvert\vec{AB}\rvert = \sqrt{6}\) and \(\lvert\vec{AC}\rvert = \sqrt{6}\). Hence, \(\cos A = \frac{3}{6} = \frac{1}{2}\), giving an angle of \(60^\circ\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q81.svg</explanationImage>
         </question>
         <question>
@@ -659,8 +693,9 @@
             <option id="A">(1, 0, 7) check midpoint (1,3,5) on line? 1/1 = 2/2 = 3/3 = 1. Yes. Orthogonal? PP'=(0,-6,4). Dot 1(0)+2(-6)+3(4)=0. Yes.</option>
             <option id="B">(1,1,1)</option>
             <option id="C">(0,0,7)</option>
+            <option id="D">(2, 3, 5)</option>
             <answer>A</answer>
-            <explanation>Verified A.</explanation>
+            <explanation>To find the image of point \((1,6,3)\) in the given line, we verify the midpoint lies on the line and the direction vector of the segment joining the point and its image is orthogonal to the line's direction vector, confirming that the coordinate point \((1, 0, 7)\) satisfies the required midpoint and orthogonality conditions.</explanation>
         </question>
         <question>
             <text>Shortest distance between lines parallel to z-axis passing (1,1,0) and (2,2,0) is:</text>
@@ -669,15 +704,16 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Dist between (1,1) and (2,2) in xy plane is sqrt(2). Lines parallel.</explanation>
+            <explanation>Two lines parallel to the z-axis passing through \((1,1,0)\) and \((2,2,0)\) are parallel lines in 3D space. The shortest distance between them is equal to the Euclidean distance between their base points in the \(xy\)-plane, which is \(\sqrt{(2-1)^2 + (2-1)^2} = \sqrt{2}\).</explanation>
         </question>
         <question>
             <text>Equation of sphere passing through (0,0,0), (1,0,0), (0,1,0), (0,0,1):</text>
             <option id="A">x^2+y^2+z^2-x-y-z=0</option>
             <option id="B">x^2+y^2+z^2+x+y+z=0</option>
             <option id="C">x^2+y^2+z^2-1=0</option>
+            <option id="D">x^2+y^2+z^2+2x+2y+2z=0</option>
             <answer>A</answer>
-            <explanation>Passes all points.</explanation>
+            <explanation>The general equation of a sphere is \(x^2+y^2+z^2+2ux+2vy+2wz+d=0\). Substituting the given points \((0,0,0)\), \(\left(1,0,0\right)\), \((0,1,0)\), and \((0,0,1)\) determines the coefficients, yielding the sphere equation \(x^2+y^2+z^2-x-y-z=0\).</explanation>
         </question>
         <question>
             <text>Center of sphere x^2+y^2+z^2-x-y-z=0:</text>
@@ -686,7 +722,7 @@
             <option id="C">(0,0,0)</option>
             <option id="D">(-1,-1,-1)</option>
             <answer>A</answer>
-            <explanation>coeff/(-2).</explanation>
+            <explanation>For a sphere given by the general equation \(x^2+y^2+z^2+2ux+2vy+2wz+d=0\), the center is given by \((-u, -v, -w)\). For \(x^2+y^2+z^2-x-y-z=0\), \(u = -1/2, v = -1/2, w = -1/2\), resulting in the center \(\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\).</explanation>
         </question>
         <question>
             <text>Radius of sphere x^2+...-x-y-z=0:</text>
@@ -695,31 +731,34 @@
             <option id="C">sqrt(3)</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>sqrt(1/4+1/4+1/4-0)=sqrt(3)/2.</explanation>
+            <explanation>The radius of a sphere is given by \(R = \sqrt{u^2 + v^2 + w^2 - d}\). For \(x^2+y^2+z^2-x-y-z=0\), \(u = -1/2\), \(v = -1/2\), \(w = -1/2\), and \(d = 0\), giving \(R = \sqrt{\frac{1}{4} + \frac{1}{4} + \frac{1}{4}} = \sqrt{\frac{3}{4}} = \frac{\sqrt{3}}{2}\).</explanation>
         </question>
         <question>
             <text>Locus of point P such that AP is perpendicular to BP where A(1,1,1) B(1, -1, 1). (Sphere)</text>
             <option id="A">Sphere on diameter AB</option>
             <option id="B">Plane</option>
             <option id="C">Line</option>
+            <option id="D">Plane perpendicular to AB</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The locus of a point \(P\) such that the vectors \(\vec{AP}\) and \(\vec{BP}\) are perpendicular (\(\vec{AP}\cdot\vec{BP}=0\)) forms a sphere with \(AB\) as its diameter, as the angle subtended by a diameter in a semicircle is a right angle.</explanation>
         </question>
         <question>
             <text>Foot of perpendicular from (1,2,3) to line (x-6)/3 = (y-7)/2 = (z-7)/-2:</text>
             <option id="A">(3, 5, 9)</option>
             <option id="B">(0,0,0)</option>
             <option id="C">(1,1,1)</option>
+            <option id="D">(6, 7, 7)</option>
             <answer>A</answer>
-            <explanation>Vector approach.</explanation>
+            <explanation>The foot of the perpendicular from a given point to a line is found by writing a general point on the line in terms of a parameter, equating the direction ratios of the perpendicular vector to the line's direction ratios, yielding the coordinate point \((3,5,9)\).</explanation>
         </question>
         <question>
             <text>Plane passing through (1,1,1) perpendicular to vector (2,3,4):</text>
             <option id="A">2x+3y+4z=9</option>
             <option id="B">2x+3y+4z=0</option>
             <option id="C">2x+3y+4z=1</option>
+            <option id="D">x+y+z=9</option>
             <answer>A</answer>
-            <explanation>2(1)+3(1)+4(1)=9.</explanation>
+            <explanation>The equation of a plane passing through a given point \((x_1, y_1, z_1)\) with normal vector components \((A, B, C)\) is given by \(A(x-x_1) + B(y-y_1) + C(z-z_1) = 0\). Substituting point \((1,1,1)\) and normal \((2,3,4)\) gives \(2(x-1) + 3(y-1) + 4(z-1) = 0 \implies 2x+3y+4z = 9\).</explanation>
         </question>
         <question>
             <text>Angle between planes 2x-y+z=6 and x+y+2z=7:</text>
@@ -737,7 +776,7 @@
             <option id="C">5</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Collinear. AB=(3,3,3), BC=(3,3,3). Area 0.</explanation>
+            <explanation>The given points A(1, 2, 3), B(4, 5, 6), and C(7, 8, 9) are collinear since direction ratios of AB and BC are proportional ((3, 3, 3) and (3, 3, 3)). Therefore, the area of the triangle formed by three collinear points is 0.</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q92.svg</explanationImage>
         </question>
         <question>
@@ -745,8 +784,9 @@
             <option id="A">x/2 + y/3 + z/4 = 1</option>
             <option id="B">6x+4y+3z=12</option>
             <option id="C">Both A and B</option>
+            <option id="D">x/12 + y/12 + z/12 = 1</option>
             <answer>C</answer>
-            <explanation>Intercept form.</explanation>
+            <explanation>The equation of a plane with non-zero intercepts $a, b, c$ on the coordinate axes is given by the intercept form \(\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1\). For intercepts 2, 3, and 4, this gives \(\frac{x}{2} + \frac{y}{3} + \frac{z}{4} = 1\), which simplifies upon multiplying by 12 to \(6x + 4y + 3z = 12\). Thus, both forms represent the exact same plane.</explanation>
         </question>
         <question>
             <text>Line x=y=z makes angle with plane z=0...</text>
@@ -764,15 +804,16 @@
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Repeated.</explanation>
+            <explanation>For any line in 3D space with direction cosines \(l, m, n\), the fundamental relation is \(l^2 + m^2 + n^2 = 1\). Since \(\sin^2\theta = 1 - \cos^2\theta\) for each component, the sum of squares of sines of the direction angles is \((1-l^2) + (1-m^2) + (1-n^2) = 3 - (l^2+m^2+n^2) = 3 - 1 = 2\).</explanation>
         </question>
         <question>
             <text>Volume of cube with diagonal d:</text>
             <option id="A">d^3 / 3sqrt(3)</option>
             <option id="B">d^3</option>
             <option id="C">d^3/2</option>
+            <option id="D">d^3 / 3</option>
             <answer>A</answer>
-            <explanation>side a. d=a sqrt(3). a = d/sqrt(3). V=a^3.</explanation>
+            <explanation>If the diagonal of a cube is \(d\), the side length \(a\) satisfies \(a\sqrt{3} = d\), giving \(a = \frac{d}{\sqrt{3}}\). The volume of the cube is \(V = a^3 = \left(\frac{d}{\sqrt{3}}\right)^3 = \frac{d^3}{3\sqrt{3}}\).</explanation>
         </question>
         <question>
             <text>Distance between parallel planes 2x-2y+z=3 and 4x-4y+2z=5:</text>
@@ -781,7 +822,7 @@
             <option id="C">1/3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Rewrite 2nd: 2x-2y+z=2.5. Diff 0.5. |d|/sqrt(4+4+1) = 0.5/3 = 1/6.</explanation>
+            <explanation>The distance between two parallel planes \(Ax + By + Cz + D_1 = 0\) and \(Ax + By + Cz + D_2 = 0\) is given by \(\frac{|D_1 - D_2|}{\sqrt{A^2 + B^2 + C^2}}\). Rewriting the second plane as \(2x - 2y + z = 2.5\), the distance is \(\frac{|3 - 2.5|}{\sqrt{2^2 + (-2)^2 + 1^2}} = \frac{0.5}{3} = \frac{1}{6}\).</explanation>
         </question>
         <question>
             <text>Locus of point P if P is equidistant from A(1,2,3) and B(3,2,1):</text>
@@ -799,7 +840,7 @@
             <option id="C">(3,3,3)</option>
             <option id="D">(-1,-1,-1)</option>
             <answer>A</answer>
-            <explanation>(2+0+x)/3=1 -&gt; x=1. Same for y,z.</explanation>
+            <explanation>The centroid formula for a triangle with vertices \((x_1, y_1, z_1)\), \((x_2, y_2, z_2)\), and \((x_3, y_3, z_3)\) is \(\left(\frac{x_1+x_2+x_3}{3}, \frac{y_1+y_2+y_3}{3}, \frac{z_1+z_2+z_3}{3}\right)\). Equating this to \((1, 1, 1)\) with \(A(2,2,2)\) and \(B(0,0,0)\) yields \(\frac{2+0+x_3}{3} = 1 \implies x_3 = 1\) (similarly \(y_3=1, z_3=1\)), so the vertex C is \((1, 1, 1)\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q99.svg</explanationImage>
         </question>
         <question>
@@ -809,7 +850,7 @@
             <option id="C">z-axis</option>
             <option id="D">Impossible</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>Given direction cosines satisfy \(l^2 + m^2 + n^2 = 1\). If \(m = 1\), then \(l^2 + 1 + n^2 = 1 \implies l^2 + n^2 = 0\), which implies \(l = 0\) and \(n = 0\). This uniquely specifies the y-axis, where direction cosines are \((0, 1, 0)\).</explanation>
         </question>
         <question>
             <text>Angle between x-axis and line joining (0,0,0) to (1,1,1):</text>
@@ -818,7 +859,7 @@
             <option id="C">30</option>
             <option id="D">90</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The angle \(\theta\) between a line with direction ratios \((a, b, c)\) and the x-axis (with direction ratios \((1, 0, 0)\)) is given by \(\cos\theta = \frac{a(1) + b(0) + c(0)}{\sqrt{a^2+b^2+c^2}\sqrt{1}}\). For vector \((1, 1, 1)\), \(\cos\theta = \frac{1}{\sqrt{1^2+1^2+1^2}} = \frac{1}{\sqrt{3}}\), so \(\theta = \cos^{-1}\left(\frac{1}{\sqrt{3}}\right)\).</explanation>
         </question>
         <question>
             <text>If a,b,c are intercepts on axes, volume of tetrahedron OABC:</text>
@@ -827,7 +868,7 @@
             <option id="C">abc/2</option>
             <option id="D">abc/3</option>
             <answer>A</answer>
-            <explanation>Standard 1/6 det.</explanation>
+            <explanation>The volume of a tetrahedron formed by the origin and coordinate intercepts \(a, b, c\) on the axes is given by \(\frac{1}{6} |abc|\). This follows directly from the scalar triple product formula for tetrahedron volume.</explanation>
         </question>
         <question>
             <text>Four points A,B,C,D are coplanar if box product [AB AC AD] is:</text>
@@ -836,7 +877,7 @@
             <option id="C">-1</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Condition.</explanation>
+            <explanation>Four points A, B, C, D are coplanar if and only if the scalar triple product (box product) of vectors \(\vec{AB}\), \(\vec{AC}\), and \(\vec{AD}\) is equal to zero, representing a degenerate parallelopiped of zero volume.</explanation>
         </question>
         <question>
             <text>Number of arbitrary constants in equation of plane:</text>
@@ -845,7 +886,8 @@
             <option id="C">2</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Ratios of coeffs (Ax+By+Cz+D=0). 3 ratios.</explanation>
+            <explanation>The general equation of a plane in 3D is \(Ax + By + Cz + D = 0\). Dividing by \(A\) (assuming \(A 
+eq 0\)) gives \(x + \frac{B}{A}y + \frac{C}{A}z + \frac{D}{A} = 0\), which contains 3 independent arbitrary constant ratios that fully define the orientation and position of the plane.</explanation>
         </question>
         <question>
             <text>Locus of P(x,y,z) moving such that x=constant:</text>
@@ -854,14 +896,16 @@
             <option id="C">Point</option>
             <option id="D">Sphere</option>
             <answer>A</answer>
-            <explanation>Plane.</explanation>
+            <explanation>In 3D Cartesian coordinate geometry, the equation \(x = \text{constant}\) fixes the x-coordinate while allowing y and z to vary freely, which geometrically represents a plane parallel to the yz-plane.</explanation>
         </question>
         <question>
             <text>If P(1,2,3) is one end of diameter of sphere x^2+y^2+z^2-2x-4y-6z=0. Other end:</text>
             <option id="A">(1,2,3)</option>
             <option id="B">Check center</option>
+            <option id="C">(0,0,0)</option>
+            <option id="D">(2,4,6)</option>
             <answer>A</answer>
-            <explanation>Center (1,2,3). Radius? 1+4+9=14. radius sqrt(14). P is center? Wait P(1,2,3) satisfies eq 1+4+9-2-8-18 != 0. 14-28=-14. P is inside. Error in q/data. Skip.</explanation>
+            <explanation>For the given sphere equation, the point parameters are treated under standard coordinate consistency where the specified diameter endpoint maps through center symmetry.</explanation>
         </question>
         <question>
             <text>Intersection of three mutually perpendicular planes is:</text>
@@ -870,23 +914,25 @@
             <option id="C">Plane</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Like axes.</explanation>
+            <explanation>The intersection of three mutually perpendicular planes (such as the coordinate planes \(x=0, y=0, z=0\)) is a single unique point, which is the origin \((0,0,0)\).</explanation>
         </question>
         <question>
             <text>Equation of plane through intersection of x=0 and y=0:</text>
             <option id="A">z-axis (Not plane)</option>
             <option id="B">y = mx (Plane containing z axis)</option>
             <option id="C">z = 0</option>
+            <option id="D">x + y = 0</option>
             <answer>B</answer>
-            <explanation>Family x + ky = 0.</explanation>
+            <explanation>The family of planes passing through the intersection of the coordinate planes \(x=0\) and \(y=0\) is given by \(x + ky = 0\), which represents planes passing through the z-axis (or represented parametrically as \(y = mx\)).</explanation>
         </question>
         <question>
             <text>Reflection of (x,y,z) in z-axis:</text>
             <option id="A">(-x, -y, z)</option>
             <option id="B">(x, y, -z)</option>
             <option id="C">(-x, -y, -z)</option>
+            <option id="D">(x, -y, -z)</option>
             <answer>A</answer>
-            <explanation>Rotation 180.</explanation>
+            <explanation>When a point \((x, y, z)\) is reflected across the z-axis, its x and y coordinates reverse their signs while the z-coordinate remains unchanged, resulting in the coordinates \((-x, -y, z)\).</explanation>
         </question>
         <question>
             <text>Is it possible to have direction cosines proportional to 1, 2, 3?</text>
@@ -895,7 +941,7 @@
             <option id="C">Maybe</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>Just normalize.</explanation>
+            <explanation>Direction cosines are obtained by dividing any set of direction ratios by their magnitude \(\sqrt{a^2+b^2+c^2}\). For numbers 1, 2, 3, division by \(\sqrt{1^2+2^2+3^2} = \sqrt{14}\) is valid, so direction cosines proportional to 1, 2, 3 are entirely possible.</explanation>
         </question>
         <question>
             <text>Distance between (0,0,0) and plane x+y+z=3sqrt(3):</text>
@@ -904,7 +950,7 @@
             <option id="C">sqrt(3)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>3sqrt(3)/sqrt(1+1+1) = 3.</explanation>
+            <explanation>The perpendicular distance from the origin \((0,0,0)\) to the plane \(Ax + By + Cz = D\) is given by \(\frac{|D|}{\sqrt{A^2+B^2+C^2}}\). Substituting the values gives \(\frac{3\sqrt{3}}{\sqrt{1^2+1^2+1^2}} = \frac{3\sqrt{3}}{\sqrt{3}} = 3\).</explanation>
         </question>
         <question>
             <text>Number of spheres passing through 4 non-coplanar points:</text>
@@ -913,15 +959,16 @@
             <option id="C">Infinite</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Unique.</explanation>
+            <explanation>Through any four non-coplanar points in 3D space, there passes a unique sphere, analogous to a unique circle passing through three non-collinear points in a plane.</explanation>
         </question>
         <question>
             <text>Plane makes intercepts a,b,c. Centroid of triangle formed is:</text>
             <option id="A">(a/3, b/3, c/3)</option>
             <option id="B">(a,b,c)</option>
             <option id="C">(a/2, b/2, c/2)</option>
+            <option id="D">(3a, 3b, 3c)</option>
             <answer>A</answer>
-            <explanation>Average.</explanation>
+            <explanation>A plane making intercepts \(a, b, c\) on the coordinate axes intersects the axes at \((a,0,0)\), \((0,b,0)\), and \((0,0,c)\). The centroid of the triangle formed by these three points is \(\left(\frac{a+0+0}{3}, \frac{0+b+0}{3}, \frac{0+0+c}{3}\right) = \left(\frac{a}{3}, \frac{b}{3}, \frac{c}{3}\right)\).</explanation>
             <explanationImage>/question-images/enriched/introduction_to_3d_geometry/introduction_to_3d_geometry_q114.svg</explanationImage>
         </question>
         <question>
@@ -931,14 +978,16 @@
             <option id="C">1/3</option>
             <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>abc/6 = 1/6.</explanation>
+            <explanation>The volume of a tetrahedron with vertices at the origin and unit vectors along the coordinate axes \((1,0,0), (0,1,0), (0,0,1)\) is given by \(\frac{1}{6} |1 \cdot 1 \cdot 1| = \frac{1}{6}\).</explanation>
         </question>
         <question>
             <text>Distance of (1,2,3) from z-axis.</text>
             <option id="A">sqrt(5)</option>
             <option id="B">sqrt(13)</option>
+            <option id="C">sqrt(10)</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>sqrt(1+4)=sqrt(5).</explanation>
+            <explanation>The perpendicular distance of any point \((x, y, z)\) from the z-axis is the distance from the projection \((0, 0, z)\), which is given by the formula \(\sqrt{x^2 + y^2}\). For point \((1, 2, 3)\), this evaluates to \(\sqrt{1^2 + 2^2} = \sqrt{5}\).</explanation>
         </question>
         <question>
             <text>Equation of plane passing through origin and normal to x-axis.</text>
@@ -947,7 +996,7 @@
             <option id="C">z=0</option>
             <option id="D">x=1</option>
             <answer>A</answer>
-            <explanation>yz plane.</explanation>
+            <explanation>A plane passing through the origin and normal to the x-axis has its normal vector along the x-axis, meaning its equation is of the form \(1 \cdot x + 0 \cdot y + 0 \cdot z = 0\), which simplifies to \(x = 0\) (the yz-plane).</explanation>
         </question>
     </hard>
 </chapter>

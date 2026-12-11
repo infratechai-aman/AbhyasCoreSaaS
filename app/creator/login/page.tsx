@@ -21,7 +21,7 @@ export default function CreatorLogin() {
 
   useEffect(() => {
     if (user) {
-      router.push("/creator/dashboard");
+      router.replace("/creator/dashboard");
     }
   }, [user, router]);
 
@@ -54,7 +54,7 @@ export default function CreatorLogin() {
       >
         <div className="flex flex-col items-center mb-8 text-center px-4">
           <Link href="/" className="flex flex-col items-center gap-3 mb-4">
-            <Image src="/logo.png" alt="AbhyasCore Logo" width={280} height={176} className="h-44 w-auto object-contain" priority />
+            <Image src="/logo.png" alt="AbhyasCore Logo" width={280} height={176} style={{ height: "auto" }} className="w-56 h-auto object-contain" priority />
           </Link>
           <div className="flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1 border border-indigo-100 mb-4">
             <span className="text-[11px] font-bold uppercase tracking-widest text-indigo-600">Creator Portal</span>
@@ -77,10 +77,11 @@ export default function CreatorLogin() {
             )}
 
             <div>
-              <label className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Email Address</label>
+              <label htmlFor="creator-email" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-500 block mb-2 px-1">Email Address</label>
               <div className="relative group">
                 <Mail className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" />
                 <input 
+                  id="creator-email"
                   type="email" 
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -92,10 +93,11 @@ export default function CreatorLogin() {
             </div>
 
             <div>
-              <label className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Password</label>
+              <label htmlFor="creator-password" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-500 block mb-2 px-1">Password</label>
               <div className="relative group">
                 <Lock className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" />
                 <input 
+                  id="creator-password"
                   type="password" 
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}

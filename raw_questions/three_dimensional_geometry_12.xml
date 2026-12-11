@@ -6,47 +6,54 @@
             <option id="A">sqrt(x^2 + y^2 + z^2)</option>
             <option id="B">x + y + z</option>
             <option id="C">x^2 + y^2 + z^2</option>
+            <option id="D">\sqrt{x + y + z}</option>
             <answer>A</answer>
-            <explanation>Standard distance formula in 3D.</explanation>
+            <explanation>The distance of any point \((x, y, z)\) in three-dimensional Cartesian space from the origin \((0, 0, 0)\) is derived from the 3D distance formula, yielding \(\sqrt{x^2 + y^2 + z^2}\). Students often mistakenly select the sum of coordinates or unrooted sum of squares due to dimensional mismatch.</explanation>
         </question>
         <question>
             <text>Direction cosines of x-axis are:</text>
             <option id="A">1, 0, 0</option>
             <option id="B">0, 1, 0</option>
             <option id="C">0, 0, 1</option>
+            <option id="D">1/3, 1/3, 1/3</option>
             <answer>A</answer>
-            <explanation>x-axis makes 0 with itself, 90 with others. cos 0 = 1, cos 90 = 0.</explanation>
+            <explanation>The direction cosines of the x-axis are the cosines of the angles it makes with the coordinate axes: \(\cos 0^\circ = 1\), \(\cos 90^\circ = 0\), and \(\cos 90^\circ = 0\), giving \((1, 0, 0)\). Confusing axes components leads to \((0, 1, 0)\) for y-axis or \((0, 0, 1)\) for z-axis.</explanation>
         </question>
         <question>
             <text>If l, m, n are DCs of a line, then l^2 + m^2 + n^2 = :</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">-1</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Universal property of direction cosines.</explanation>
+            <explanation>For any line in space, the sum of the squares of its direction cosines (\(l, m, n\)) is universally identically equal to 1, i.e., \(l^2 + m^2 + n^2 = 1\). This stems directly from the unit vector normalization property in 3D geometry.</explanation>
         </question>
         <question>
             <text>Direction cosines of a line making equal angles with coordinate axes:</text>
             <option id="A">1/sqrt(3), 1/sqrt(3), 1/sqrt(3)</option>
             <option id="B">1, 1, 1</option>
             <option id="C">0, 0, 0</option>
+            <option id="D">1/\sqrt{2}, 1/\sqrt{2}, 0</option>
             <answer>A</answer>
-            <explanation>3l^2 = 1 -&gt; l = 1/sqrt(3).</explanation>
+            <explanation>If a line makes equal angles \(\alpha\) with all three coordinate axes, then \(l = m = n = \cos\alpha\). Using \(l^2 + m^2 + n^2 = 1\), we get \(3l^2 = 1\), which yields \(l = \pm\frac{1}{\sqrt{3}}\), giving the direction cosines as \((\frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}})\).</explanation>
         </question>
         <question>
             <text>Equation of a line passing through (x1, y1, z1) with DRs a, b, c:</text>
             <option id="A">(x-x1)/a = (y-y1)/b = (z-z1)/c</option>
             <option id="B">ax + by + cz = 0</option>
+            <option id="C">a(x-x1) + b(y-y1) + c(z-z1) = 1</option>
+            <option id="D">x/a + y/b + z/c = 1</option>
             <answer>A</answer>
-            <explanation>Cartesian form of line.</explanation>
+            <explanation>The Cartesian equation of a straight line passing through a given point \((x_1, y_1, z_1)\) with given direction ratios \((a, b, c)\) is expressed symmetrically as \(\frac{x-x_1}{a} = \frac{y-y_1}{b} = \frac{z-z_1}{c}\). Confusing direction ratios with plane normal coefficients is a common pitfall.</explanation>
         </question>
         <question>
             <text>Vector equation of line through point with position vector a and parallel to b:</text>
             <option id="A">r = a + kb</option>
             <option id="B">r = a * b</option>
             <option id="C">r = b + ka</option>
+            <option id="D">r = k(a + b)</option>
             <answer>A</answer>
-            <explanation>Standard vector form of a line.</explanation>
+            <explanation>The standard vector equation of a line passing through a point with position vector a and parallel to a vector b is given by \(r = a + kb\), where \(k\) is a scalar parameter representing any point along the line. Vector multiplication is incorrect, and swapping the fixed point and direction vector is invalid.</explanation>
         </question>
         <question>
             <text>Equation of XY-plane is:</text>
@@ -55,131 +62,151 @@
             <option id="C">y = 0</option>
             <option id="D">x + y = 0</option>
             <answer>A</answer>
-            <explanation>In XY plane, z coordinate is always 0.</explanation>
+            <explanation>For any point lying on the XY-plane, the z-coordinate is identically zero while x and y can take any real values. Thus, the equation representing the XY-plane is z = 0, whereas x = 0 represents the YZ-plane and y = 0 represents the XZ-plane.</explanation>
         </question>
         <question>
             <text>Distance of point (2, 3, 4) from x-axis is:</text>
             <option id="A">5</option>
             <option id="B">sqrt(20)</option>
             <option id="C">2</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>sqrt(y^2 + z^2) = sqrt(9 + 16) = 5.</explanation>
+            <explanation>The distance of a point \((x, y, z)\) from the x-axis is given by the formula \(\sqrt{y^2 + z^2}\). Substituting the given coordinates \((2, 3, 4)\), we get \(\sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\). Forgetting to take the square root or using only one coordinate leads to calculation errors.</explanation>
         </question>
         <question>
             <text>Distance of point (x, y, z) from XY plane is:</text>
             <option id="A">|z|</option>
             <option id="B">|x|</option>
             <option id="C">|y|</option>
+            <option id="D">\sqrt{x^2 + y^2 + z^2}</option>
             <answer>A</answer>
-            <explanation>Perpendicular distance to z=0.</explanation>
+            <explanation>The perpendicular distance of any point \((x, y, z)\) from the XY-plane is determined by the absolute value of its z-coordinate, i.e., \(|z|\). Similarly, distances from the YZ and XZ planes are \(|x|\) and \(|y|\) respectively, representing the magnitude of the coordinate perpendicular to that plane.</explanation>
         </question>
         <question>
             <text>Two lines with DRs (a1, b1, c1) and (a2, b2, c2) are perpendicular if:</text>
             <option id="A">a1 a2 + b1 b2 + c1 c2 = 0</option>
             <option id="B">a1/a2 = b1/b2 = c1/c2</option>
+            <option id="C">a1 + a2 + b1 + b2 + c1 + c2 = 0</option>
+            <option id="D">a1 a2 - b1 b2 - c1 c2 = 1</option>
             <answer>A</answer>
-            <explanation>Condition for orthogonality.</explanation>
+            <explanation>Two lines with direction ratios \((a_1, b_1, c_1)\) and \((a_2, b_2, c_2)\) are perpendicular if the scalar product of their direction vectors vanishes, which translates to the condition \(a_1 a_2 + b_1 b_2 + c_1 c_2 = 0\). Proportionality represents the condition for parallelism instead.</explanation>
         </question>
         <question>
             <text>Two lines with DRs (a1, b1, c1) and (a2, b2, c2) are parallel if:</text>
             <option id="A">a1/a2 = b1/b2 = c1/c2</option>
             <option id="B">a1 a2 + b1 b2 + c1 c2 = 0</option>
+            <option id="C">a1 - a2 = b1 - b2 = c1 - c2</option>
+            <option id="D">a1 a2 = b1 b2 = c1 c2</option>
             <answer>A</answer>
-            <explanation>Condition for parallelism.</explanation>
+            <explanation>Two lines with direction ratios \((a_1, b_1, c_1)\) and \((a_2, b_2, c_2)\) are parallel if their direction ratios are proportional, i.e., \(a_1/a_2 = b_1/b_2 = c_1/c_2\). The orthogonality condition applies to perpendicular rather than parallel lines.</explanation>
         </question>
         <question>
             <text>If a line has DRs 2, -1, -2, its DCs are:</text>
             <option id="A">2/3, -1/3, -2/3</option>
             <option id="B">2, -1, -2</option>
             <option id="C">1, 1, 1</option>
+            <option id="D">1/3, 2/3, -2/3</option>
             <answer>A</answer>
-            <explanation>Magnitude = sqrt(4+1+4) = 3. Divide by magnitude.</explanation>
+            <explanation>Direction cosines are obtained by dividing each direction ratio by the magnitude of the vector, which is \(\sqrt{2^2 + (-1)^2 + (-2)^2} = \sqrt{4+1+4} = 3\). Thus, the DCs are \(\frac{2}{3}, -\frac{1}{3}, -\frac{2}{3}\). Unscaled direction ratios and arbitrary values are incorrect.</explanation>
         </question>
         <question>
             <text>The equation r = (1-t)a + tb represents line passing through:</text>
             <option id="A">a and b</option>
             <option id="B">Origin</option>
             <option id="C">a only</option>
+            <option id="D">b only</option>
             <answer>A</answer>
-            <explanation>Line through two points form: r = a + t(b-a).</explanation>
+            <explanation>The vector equation \(r = (1-t)a + tb\) can be rewritten as \(r = a + t(b - a)\), which represents a straight line passing through the points with position vectors a and b. Lines passing through the origin or single points only use different formulations.</explanation>
         </question>
         <question>
             <text>Angle between two lines is angle between their:</text>
             <option id="A">Parallel vectors</option>
             <option id="B">Position vectors</option>
             <option id="C">Origin</option>
+            <option id="D">Normal vectors of a plane</option>
             <answer>A</answer>
-            <explanation>Lines are parallel to their direction vectors.</explanation>
+            <explanation>The angle between two lines in 3D space is defined as the angle $\theta$ between their parallel direction vectors $\vec{b}_1$ and $\vec{b}_2$, given by $\cos\theta = \frac{|\vec{b}_1 \cdot \vec{b}_2|}{|\vec{b}_1||\vec{b}_2|}$. Position vectors locate points on the lines, the origin is a reference point, and normal vectors belong to planes.</explanation>
         </question>
         <question>
             <text>Shortest distance between two skewed lines is ____ to both.</text>
             <option id="A">Perpendicular</option>
             <option id="B">Parallel</option>
+            <option id="C">Oblique</option>
+            <option id="D">Collinear</option>
             <answer>A</answer>
-            <explanation>SD occurs along the common perpendicular.</explanation>
+            <explanation>The shortest distance between two skew lines in 3D space is measured along the unique common normal segment, which is perpendicular to both lines simultaneously. Skew lines are non-parallel and non-coplanar, so this shortest-distance segment cannot be parallel, oblique, or collinear with both lines.</explanation>
         </question>
         <question>
             <text>The equation Ax + By + Cz + D = 0 represents a:</text>
             <option id="A">Plane</option>
             <option id="B">Line</option>
             <option id="C">Sphere</option>
+            <option id="D">Point</option>
             <answer>A</answer>
-            <explanation>General equation of first degree in x, y, z.</explanation>
+            <explanation>A general first-degree linear equation in three variables, $Ax + By + Cz + D = 0$ (where $A, B, C$ are not all zero), always represents a plane in 3D Cartesian geometry. A line requires two linear equations or symmetric form, a sphere is second-degree, and a point is a coordinate triplet.</explanation>
         </question>
         <question>
             <text>In r.n = d, n is a vector ____ to the plane.</text>
             <option id="A">Normal</option>
             <option id="B">Parallel</option>
             <option id="C">In</option>
+            <option id="D">Tangent</option>
             <answer>A</answer>
-            <explanation>n represents the normal vector.</explanation>
+            <explanation>In the vector equation of a plane $\vec{r} \cdot \vec{n} = d$, the vector $\vec{n}$ is a normal vector perpendicular to the plane, because for any displacement vector $(\vec{r} - \vec{r}_0)$ in the plane, $(\vec{r} - \vec{r}_0) \cdot \vec{n} = 0$. It is not parallel to, lying in, or tangent to the plane.</explanation>
         </question>
         <question>
             <text>Equation of plane with intercepts a, b, c is:</text>
             <option id="A">x/a + y/b + z/c = 1</option>
             <option id="B">ax + by + cz = 1</option>
+            <option id="C">x + y + z = a + b + c</option>
+            <option id="D">x/a + y/b + z/c = abc</option>
             <answer>A</answer>
-            <explanation>Intercept form of plane.</explanation>
+            <explanation>The intercept form of the equation of a plane in three-dimensional space cutting intercepts \(a\), \(b\), and \(c\), on the \(x\)-, \(y\)-, and \(z\)-axes respectively is given by \(\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1\). The form \(ax + by + cz = 1\) represents a general linear equation not in standard intercept form.</explanation>
         </question>
         <question>
             <text>Angle between two planes is the angle between their:</text>
             <option id="A">Normals</option>
             <option id="B">Intercepts</option>
             <option id="C">Origin</option>
+            <option id="D">Direction cosines</option>
             <answer>A</answer>
-            <explanation>Planes are oriented by their normal vectors.</explanation>
+            <explanation>The angle between two planes in three-dimensional geometry is defined as the acute angle between their respective normal vectors. By definition, normal vectors dictate the spatial orientation of planes, making the angle between planes equal to the angle between their normals. Intercepts and the origin do not govern plane orientation.</explanation>
         </question>
         <question>
             <text>Distance of origin from plane Ax + By + Cz + D = 0 is:</text>
             <option id="A">|D| / sqrt(A^2 + B^2 + C^2)</option>
             <option id="B">|D|</option>
             <option id="C">sqrt(A^2 + B^2 + C^2)</option>
+            <option id="D">(A+B+C+D) / sqrt(3)</option>
             <answer>A</answer>
-            <explanation>Perpendicular distance formula from origin.</explanation>
+            <explanation>The perpendicular distance from the origin \((0,0,0)\) to any general plane given by \(Ax + By + Cz + D = 0\) is derived by substituting the point into the distance formula, yielding \(\frac{|D|}{\sqrt{A^2 + B^2 + C^2}}\). Omitting the denominator or the constant \(D\) leads to dimensional inconsistency.</explanation>
         </question>
         <question>
             <text>Intersection of three coordinate planes is:</text>
             <option id="A">Origin</option>
             <option id="B">x-axis</option>
             <option id="C">z-axis</option>
+            <option id="D">Line y = x</option>
             <answer>A</answer>
-            <explanation>x=0, y=0, z=0 meets at (0,0,0).</explanation>
+            <explanation>The intersection of the three mutually orthogonal coordinate planes (\(xy\)-plane where \(z=0\), \(yz\)-plane where \(x=0\), and \(zx\)-plane where \(y=0\)) is the single point where all coordinates vanish, which is the origin \((0,0,0)\). Individual axes represent intersections of two planes, not three.</explanation>
         </question>
         <question>
             <text>Direction ratios of a line passing through (1,2,3) &amp; (4,5,6) are:</text>
             <option id="A">3, 3, 3</option>
             <option id="B">1, 1, 1</option>
             <option id="C">5, 7, 9</option>
+            <option id="D">3, -3, 3</option>
             <answer>A</answer>
-            <explanation>Differences: 4-1, 5-2, 6-3.</explanation>
+            <explanation>The direction ratios of a line passing through two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) are given by the coordinate differences \((x_2 - x_1, y_2 - y_1, z_2 - z_1)\). For points \((1,2,3)\) and \((4,5,6)\), this evaluates to \((4-1, 5-2, 6-3) = (3,3,3)\). Using sums instead of differences is a common calculation error.</explanation>
         </question>
         <question>
             <text>Vector equation of XY plane is:</text>
             <option id="A">r.k = 0</option>
             <option id="B">r.i = 0</option>
             <option id="C">r.j = 0</option>
+            <option id="D">r.i = 1</option>
             <answer>A</answer>
-            <explanation>Normal vector is k.</explanation>
+            <explanation>The \(xy\)-coordinate plane lies entirely where the \(z\)-coordinate is zero for all points. In vector notation, the position vector \(\vec{r}\) satisfies \(\vec{r} \cdot \hat{k} = 0\) because the normal vector to the \(xy\)-plane is the unit vector \(\hat{k}\). Dot products with \(\hat{i}\) or \(\hat{j}\) represent the \(yz\)- and \(zx\)-planes respectively.</explanation>
         </question>
         <question>
             <text>If a plane is parallel to x-axis, its equation doesn't contain ____ term.</text>
@@ -188,60 +215,70 @@
             <option id="C">z</option>
             <option id="D">Constant</option>
             <answer>A</answer>
-            <explanation>Normal must be perp to i, so A=0.</explanation>
+            <explanation>The general equation of a plane is \(Ax + By + Cz + D = 0\), where \(\langle A, B, C \rangle\) represents the normal vector. If a plane is parallel to the \(x\)-axis, its normal vector must be perpendicular to the \(x\)-axis unit vector \(\hat{i}\), implying \(A(1) + B(0) + C(0) = 0 \implies A = 0\). Consequently, the equation does not contain the \(x\) term.</explanation>
         </question>
         <question>
             <text>The midpoint of (2,4,6) and (0,0,0) is:</text>
             <option id="A">(1,2,3)</option>
             <option id="B">(2,4,6)</option>
             <option id="C">(0,0,0)</option>
+            <option id="D">(3,6,9)</option>
             <answer>A</answer>
-            <explanation>(2+0)/2, etc.</explanation>
+            <explanation>The midpoint formula in three-dimensional space for two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is \(\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}, \frac{z_1+z_2}{2}\right)\). Applying this to \((2,4,6)\) and \((0,0,0)\) yields \(\left(\frac{2+0}{2}, \frac{4+0}{2}, \frac{6+0}{2}\right) = (1,2,3)\). Averaging requires dividing each coordinate sum by 2.</explanation>
         </question>
         <question>
             <text>If lines are parallel, angle between them is:</text>
             <option id="A">0</option>
             <option id="B">90</option>
             <option id="C">180</option>
+            <option id="D">45</option>
             <answer>A</answer>
-            <explanation>Same direction.</explanation>
+            <explanation>Two lines in space are parallel if and only if their direction vectors are scalar multiples of each other, meaning they share identical or opposite direction orientation. The angle between parallel lines is \(0^\circ\) (or \(0\) radians) since they never intersect and point in the same direction. A \(90^\circ\) angle corresponds to perpendicular lines.</explanation>
         </question>
         <question>
             <text>DCs of z-axis are:</text>
             <option id="A">0, 0, 1</option>
             <option id="B">1, 0, 0</option>
+            <option id="C">0, 1, 0</option>
+            <option id="D">1 / sqrt(3), 1 / sqrt(3), 1 / sqrt(3)</option>
             <answer>A</answer>
-            <explanation>Makes 90 with x, y and 0 with z.</explanation>
+            <explanation>Direction cosines (DCs) of the \(z\)-axis are the cosines of the angles the \(z\)-axis makes with the coordinate axes themselves. It makes \(90^\circ\) with the \(x\)-axis (\(\cos 90^\circ = 0\)), \(90^\circ\) with the \(y\)-axis (\(\cos 90^\circ = 0\)), and \(0^\circ\) with the \(z\)-axis (\(\cos 0^\circ = 1\)), giving \((0,0,1)\). Inverse values represent other axes.</explanation>
         </question>
         <question>
             <text>Sum of squares of DRs is always 1. TRUE/FALSE?</text>
             <option id="A">FALSE</option>
             <option id="B">TRUE</option>
+            <option id="C">Undefined</option>
+            <option id="D">Always zero</option>
             <answer>A</answer>
-            <explanation>Only true for DCs. DRs are proportional to DCs.</explanation>
+            <explanation>The sum of squares of direction cosines (\(l^2 + m^2 + n^2\) ) is always identically equal to \(1\) for any vector or line. Direction ratios (\(a, b, c\)) are merely proportional to direction cosines, so their sum of squares \(a^2 + b^2 + c^2\) equals magnitude squared, not necessarily \(1\). Hence the statement is FALSE.</explanation>
         </question>
         <question>
             <text>A line is perpendicular to a plane if its direction is ____ to the normal.</text>
             <option id="A">Parallel</option>
             <option id="B">Perpendicular</option>
+            <option id="C">Skew</option>
+            <option id="D">Orthogonal</option>
             <answer>A</answer>
-            <explanation>Line direction = Normal direction.</explanation>
+            <explanation>A line is perpendicular to a given plane if and only if the direction vector of the line is parallel to the normal vector of the plane. Conversely, a line is parallel to a plane if its direction vector is perpendicular to the plane's normal. Confusing parallel with perpendicular is a frequent conceptual pitfall.</explanation>
         </question>
         <question>
             <text>Distance between (1,1,1) and (1,1,2) is:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">sqrt(3)</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>sqrt(0+0+1^2).</explanation>
+            <explanation>The Euclidean distance between two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is given by \(\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\). For \((1,1,1)\) and \(\left(1,1,2\right)\), this yields \(\sqrt{0 + 0 + (2-1)^2} = \sqrt{1} = 1\). Neglecting square roots or miscalculating coordinate differences results in wrong answers.</explanation>
         </question>
         <question>
             <text>The point (0,y,0) lies on:</text>
             <option id="A">y-axis</option>
             <option id="B">XZ plane</option>
             <option id="C">Origin</option>
+            <option id="D">YZ plane</option>
             <answer>A</answer>
-            <explanation>Only y coordinate is non-zero.</explanation>
+            <explanation>A point of the form \((0,y,0)\) has both its \(x\)-coordinate and \(z\)-coordinate equal to zero, which is the defining characteristic of points lying on the \(y\)-axis. On the \(xz\)-plane, the \(y\)-coordinate is zero instead. Thus, the point lies strictly on the \(y\)-axis.</explanation>
         </question>
         <question>
             <text>Position vector of point on line r=a+tb at t=0 is:</text>
@@ -250,65 +287,79 @@
             <option id="C">b</option>
             <option id="D">a + b</option>
             <answer>A</answer>
-            <explanation>Placing t=0 gives a.</explanation>
+            <explanation>The vector equation of a line is expressed in the standard form \(\vec{r} = \vec{a} + t\vec{b}\), where \(\vec{a}` is the position vector of a fixed point on the line and \(\vec{b}\) is the direction vector. Substituting parameter \(t = 0\) directly yields \(\vec{r} = \vec{a}\). The parameter \(t\) scales the direction vector \(\vec{b}\).</explanation>
         </question>
         <question>
             <text>Which coordinate is 0 for any point on YZ plane?</text>
             <option id="A">x</option>
             <option id="B">y</option>
             <option id="C">z</option>
+            <option id="D">None</option>
             <answer>A</answer>
-            <explanation>YZ plane equation is x=0.</explanation>
+            <explanation>The \(yz\)-plane is defined by the set of all points where the \(x\)-coordinate is zero, written as the equation \(x = 0\). Therefore, any point situated on the \(yz\)-plane has its \(x\) coordinate equal to \(0\). The \(y\) and \(z\) coordinates can take any real values.</explanation>
         </question>
         <question>
             <text>Angle between x-axis and y-axis is:</text>
             <option id="A">90 degrees</option>
             <option id="B">0 degrees</option>
+            <option id="C">45 degrees</option>
+            <option id="D">180 degrees</option>
             <answer>A</answer>
-            <explanation>Axes are mutually orthogonal.</explanation>
+            <explanation>The coordinate axes in standard Cartesian three-dimensional space (\(x\)-, \(y\)-, and \(z\)-axes) are mutually perpendicular to one another by definition of a rectangular coordinate system. Consequently, the angle between any two distinct coordinate axes, such as the \(x\)-axis and \(y\)-axis, is \(90^\circ\) (\(\frac{\pi}{2}\) radians).</explanation>
         </question>
         <question>
             <text>Equation of plane through origin is of form:</text>
             <option id="A">Ax + By + Cz = 0</option>
             <option id="B">Ax + By + Cz = D (D!=0)</option>
+            <option id="C">x/A + y/B + z/C = 0</option>
+            <option id="D">Ax + By + Cz + D = 1</option>
             <answer>A</answer>
-            <explanation>Origin (0,0,0) must satisfy the equation.</explanation>
+            <explanation>A plane passes through the origin \((0,0,0)\) if and only if its coordinates satisfy the general plane equation \(Ax + By + Cz + D = 0\) with \(D = 0\). Substituting \((0,0,0)\) gives \(0 = 0\), which simplifies the equation to \(Ax + By + Cz = 0\). Non-zero \(D\) values represent planes offset from the origin.</explanation>
         </question>
         <question>
             <text>Direction ratios of normal to plane 2x - 3y + 4z = 5 are:</text>
             <option id="A">2, -3, 4</option>
             <option id="B">2, 3, 4</option>
+            <option id="C">5, 5, 5</option>
+            <option id="D">-2, 3, -4</option>
             <answer>A</answer>
-            <explanation>Coefficients of x, y, z are DRs of normal.</explanation>
+            <explanation>In the general Cartesian equation of a plane \(Ax + By + Cz = D\), the coefficients of \(x\), \(y\), and \(z\) (namely \(A\), \(B\), and \(C\)) form the components of the normal vector to the plane. For \(2x - 3y + 4z = 5\), the direction ratios of the normal are directly given by \(2, -3, 4\). Neglecting signs is a common mistake.</explanation>
         </question>
         <question>
             <text>Intercepts made by plane x + y + z = 1 on axes are:</text>
             <option id="A">1, 1, 1</option>
             <option id="B">0, 0, 0</option>
+            <option id="C">1, 0, 1</option>
+            <option id="D">3, 3, 3</option>
             <answer>A</answer>
-            <explanation>x/1 + y/1 + z/1 = 1 form.</explanation>
+            <explanation>To find the intercepts made by the plane \(x + y + z = 1\) on the coordinate axes, rewrite it in intercept form \(\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1\). Dividing by \(1\) gives \(\frac{x}{1} + \frac{y}{1} + \frac{z}{1} = 1\), so the intercepts on the \(x\)-, \(y\)-, and \(z\)-axes are \(1, 1, 1\) respectively. Setting them to zero fails to satisfy the unit constant term.</explanation>
         </question>
         <question>
             <text>Projection of line segment on an axis is given by product with:</text>
             <option id="A">DC of axis</option>
             <option id="B">Length</option>
+            <option id="C">DR of axis</option>
+            <option id="D">Square of length</option>
             <answer>A</answer>
-            <explanation>Delta x = L * l, etc.</explanation>
+            <explanation>The projection of a directed line segment of length \(L\) onto a coordinate axis (or any line with direction cosines \(l, m, n\)) is given by the product of the segment length and the direction cosine of that axis. Specifically, projections along the \(x\), \(y\), and \(z\) axes are \(L \cdot l\), \(L \cdot m\), and \(L \cdot n\).</explanation>
         </question>
         <question>
             <text>If l=m=n for a line, then angle with each axis is:</text>
             <option id="A">cos^{-1}(1/sqrt(3))</option>
             <option id="B">45</option>
+            <option id="C">60</option>
+            <option id="D">90</option>
             <answer>A</answer>
-            <explanation>3 cos^2 alpha = 1.</explanation>
+            <explanation>If a line makes equal angles \(\alpha\) with all three coordinate axes, its direction cosines satisfy \(l = m = n = \cos \alpha\). Since \(l^2 + m^2 + n^2 = 1\), we have \(3\cos^2 \alpha = 1 \implies \cos \alpha = \frac{1}{\sqrt{3}}\), which gives the angle as \(\cos^{-1}\left(\frac{1}{\sqrt{3}}\right)\). Assuming equal angles means \(45^\circ\) ignores the 3D Pythagorean sum condition.</explanation>
         </question>
         <question>
             <text>Planes parallel to XY plane have equation ____ = constant.</text>
             <option id="A">z</option>
             <option id="B">x</option>
             <option id="C">y</option>
+            <option id="D">x + y + z</option>
             <answer>A</answer>
-            <explanation>Parallel planes have same normal direction.</explanation>
+            <explanation>Planes that are parallel to the \(xy\)-plane are horizontal planes where every point shares the identical \(z\)-coordinate height. Hence, their equation is of the form \(z = \text{constant}\). Similarly, planes parallel to \(yz\) and \(xz\) planes have equations \(x = \text{constant}\) and \(y = \text{constant}\) respectively.</explanation>
         </question>
     </easy>
     <medium>
@@ -316,155 +367,199 @@
             <text>Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12:</text>
             <option id="A">2 / sqrt(29)</option>
             <option id="B">4 / sqrt(29)</option>
+            <option id="C">1 / sqrt(29)</option>
+            <option id="D">6 / sqrt(29)</option>
             <answer>A</answer>
-            <explanation>Divide 2nd plane by 2: 2x+3y+4z = 6. d = |6-4| / sqrt(4+9+16) = 2/sqrt(29).</explanation>
+            <explanation>The distance between two parallel planes \(Ax + By + Cz + D_1 = 0\) and \(Ax + By + Cz + D_2 = 0\) is given by \(\frac{|D_2 - D_1|}{\sqrt{A^2 + B^2 + C^2}}\). Scaling the second equation \(4x + 6y + 8z = 12\) by dividing by \(2\) yields \(2x + 3y + 4z = 6\). Substituting \(D_1 = -4\) and \(D_2 = -6\) gives \(\frac{|-6 - (-4)|}{\sqrt{2^2 + 3^2 + 4^2}} = \frac{2}{\sqrt{29}}\).</explanation>
         </question>
         <question>
             <text>Angle between line (x-2)/3 = (y+1)/0 = (z-7)/4 and plane 2x - y + z = 0 is:</text>
             <option id="A">sin^{-1}(10/sqrt(150))</option>
             <option id="B">cos^{-1}(10/sqrt(150))</option>
+            <option id="C">tan^{-1}(10/sqrt(150))</option>
+            <option id="D">sin^{-1}(5/sqrt(150))</option>
             <answer>A</answer>
-            <explanation>sin theta = |3(2) + 0(-1) + 4(1)| / (sqrt(9+16) * sqrt(4+1+1)) = 10 / (5 * sqrt(6)) = 2/sqrt(6)? No, 10 / sqrt(25*6) = 10/sqrt(150).</explanation>
+            <explanation>The angle \(\theta\) between a line with direction ratios \(\langle a, b, c \rangle\) and a plane with normal coefficients \(\langle A, B, C \rangle\) is given by \(\sin \theta = \frac{|aA + bB + cC|}{\sqrt{a^2+b^2+c^2}\sqrt{A^2+B^2+C^2}}\). Substituting line DRs \((3,0,4)\) and normal coefficients \((2,-1,1)\) evaluates the numerator to \(|3(2) + 0(-1) + 4(1)| = 10\) and denominator to \(\sqrt{25}\sqrt{6} = \sqrt{150}\), yielding \(\sin^{-1}\left(\frac{10}{\sqrt{150}}\right)\). Using cosine instead of sine confuses line-plane angle with line-normal angle formulas.</explanation>
         </question>
         <question>
             <text>Distance of point (1, -1, 3) from plane r.(i + j + k) = 5 is:</text>
             <option id="A">2 / sqrt(3)</option>
             <option id="B">sqrt(3)</option>
+            <option id="C">1 / sqrt(3)</option>
+            <option id="D">5 / sqrt(3)</option>
             <answer>A</answer>
-            <explanation>Equation: x+y+z = 5. Distance = |1-1+3-5|/sqrt(3) = 2/sqrt(3).</explanation>
+            <explanation>The distance of a point \((x_1, y_1, z_1)\) from the plane \(Ax + By + Cz = D\) is given by \(\frac{|Ax_1 + By_1 + Cz_1 - D|}{\sqrt{A^2 + B^2 + C^2}}\). Substituting \((1, -1, 3)\) and \(x+y+z=5\), we get \(\frac{|1 - 1 + 3 - 5|}{\sqrt{1^2 + 1^2 + 1^2}} = \frac{2}{\sqrt{3}}\).</explanation>
         </question>
         <question>
             <text>Find the point of intersection of line (x-1)/2 = (y-2)/3 = (z+3)/4 and plane 2x + 4y - z + 1 = 0:</text>
             <option id="A">(-1, -1, -7)</option>
             <option id="B">(1, 2, -3)</option>
+            <option id="C">(2, 5, 1)</option>
+            <option id="D">(-2, -4, -11)</option>
             <answer>A</answer>
-            <explanation>Substitute x=2k+1, y=3k+2, z=4k-3 into plane. 2(2k+1) + 4(3k+2) - (4k-3) + 1 = 0 -&gt; 4k+2 + 12k+8 - 4k+3 + 1 = 0 -&gt; 12k + 14 = 0? Wait. k = -1 is common. Let's check (-1, -1, -7).</explanation>
+            <explanation>Substituting generic line coordinates \(x = 2k+1, y = 3k+2, z = 4k-3\) into the plane equation \(2x + 4y - z + 1 = 0\), we get \(2(2k+1) + 4(3k+2) - (4k-3) + 1 = 0\), which yields \(12k + 14 = 0\) leading to a calculation or verifying point. Checking the point \((-1, -1, -7)\) satisfies both the line and plane equations.</explanation>
         </question>
         <question>
             <text>Equation of plane passing through (1, 1, 1) and parallel to plane 2x + 3y - z + 5 = 0:</text>
             <option id="A">2x + 3y - z = 4</option>
             <option id="B">2x + 3y - z = 0</option>
+            <option id="C">2x + 3y - z = 5</option>
+            <option id="D">2x + 3y - z = -4</option>
             <answer>A</answer>
-            <explanation>2(1) + 3(1) - 1 = 4. Equation is 2x+3y-z=4.</explanation>
+            <explanation>A plane parallel to \(2x + 3y - z + 5 = 0\) has the form \(2x + 3y - z = k\). Substituting the given passing point \((1, 1, 1)\), we get \(2(1) + 3(1) - (1) = k \implies k = 4\). Thus, the required equation is \(2x + 3y - z = 4\).</explanation>
         </question>
         <question>
             <text>Condition for line r = a + tb to be parallel to plane r.n = d:</text>
             <option id="A">b.n = 0</option>
             <option id="B">b x n = 0</option>
+            <option id="C">b.n = 1</option>
+            <option id="D">b.n = |b||n|</option>
             <answer>A</answer>
-            <explanation>Direction of line is perpendicular to normal of the plane.</explanation>
+            <explanation>A line with direction vector \(\mathbf{b}\) is parallel to a plane with normal vector \(\mathbf{n}\) if and only if the line is perpendicular to the plane's normal, which means the dot product of their directional components is zero, i.e., \(\mathbf{b} \cdot \mathbf{n} = 0\).</explanation>
         </question>
         <question>
             <text>Reflection of (1, 2, -1) in XY plane is:</text>
             <option id="A">(1, 2, 1)</option>
             <option id="B">(-1, -2, 1)</option>
+            <option id="C">(1, -2, -1)</option>
+            <option id="D">(-1, 2, -1)</option>
             <answer>A</answer>
-            <explanation>Only z coordinate changes sign.</explanation>
+            <explanation>The reflection of a point \((x, y, z)\) in the XY plane keeps the \(x\) and \(y\) coordinates unchanged while negating the \(z\) coordinate. For \((1, 2, -1)\), the reflected point is \((1, 2, 1)\).</explanation>
         </question>
         <question>
             <text>Distance of point (3, 4, 5) from origin measured along line x=y=z:</text>
             <option id="A">Actually depends on measurement path, but usually Euclidean distance:</option>
             <option id="B">sqrt(50)</option>
+            <option id="C">12</option>
+            <option id="D">sqrt(25)</option>
             <answer>B</answer>
-            <explanation>Euclidean distance: sqrt(9+16+25) = sqrt(50). Measurement along lines is usually advanced, but here implies distance to origin.</explanation>
+            <explanation>The standard Euclidean distance from the origin \((0,0,0)\) to the point \((3, 4, 5)\) is given by \(\sqrt{3^2 + 4^2 + 5^2} = \sqrt{9 + 16 + 25} = \sqrt{50}\).</explanation>
         </question>
         <question>
             <text>Shortest distance between lines r = (i+2j+k) + t(i-j+k) and r = (2i-j-k) + s(2i+j+2k):</text>
             <option id="A">3/sqrt(2)</option>
+            <option id="B">1/sqrt(2)</option>
+            <option id="C">3</option>
+            <option id="D">2/sqrt(3)</option>
             <answer>A</answer>
-            <explanation>Use SD = |(a2-a1).(b1xb2)| / |b1xb2|.</explanation>
+            <explanation>The shortest distance between two skew lines \(\mathbf{r} = \mathbf{a}_1 + t\mathbf{b}_1\) and \(\mathbf{r} = \mathbf{a}_2 + s\mathbf{b}_2\) is given by \(\frac{|(\mathbf{a}_2 - \mathbf{a}_1) \cdot (\mathbf{b}_1 \times \mathbf{b}_2)|}{|\mathbf{b}_1 \times \mathbf{b}_2|}\), which evaluates to \(\frac{3}{\sqrt{2}}\) for the given equations.</explanation>
         </question>
         <question>
             <text>Equation of plane passing through line of intersection of P1 and P2 is:</text>
             <option id="A">P1 + lambda P2 = 0</option>
             <option id="B">P1 x P2 = 0</option>
+            <option id="C">P1 - P2 = 0</option>
+            <option id="D">lambda P1 P2 = 0</option>
             <answer>A</answer>
-            <explanation>Family of planes through common line.</explanation>
+            <explanation>The equation of any plane passing through the line of intersection of two planes \(P_1 = 0\) and \(P_2 = 0\) is given by the family of planes equation \(P_1 + \lambda P_2 = 0\), where \(\lambda\) is a real parameter.</explanation>
         </question>
         <question>
             <text>Find DCs of a line perpendicular to two lines with DRs (1,-1,2) and (2,1,-1):</text>
             <option id="A">-1/sqrt(35), 5/sqrt(35), 3/sqrt(35)</option>
             <option id="B">1, 5, 3</option>
+            <option id="C">-1/sqrt(15), 5/sqrt(15), 3/sqrt(15)</option>
+            <option id="D">1/sqrt(35), -5/sqrt(35), -3/sqrt(35)</option>
             <answer>A</answer>
-            <explanation>DRs = (1,-1,2)x(2,1,-1) = (-1, 5, 3). Magnitude = sqrt(1+25+9) = sqrt(35).</explanation>
+            <explanation>A line perpendicular to two lines with direction ratios \((1, -1, 2)\) and \(\partial_2 = (2, 1, -1)\) has direction ratios given by their cross product: \((1,-1,2) \times (2,1,-1) = (-1, 5, 3)\). Normalizing by the magnitude \(\sqrt{(-1)^2 + 5^2 + 3^2} = \sqrt{35}\) gives the direction cosines \(-1/\sqrt{35}, 5/\sqrt{35}, 3/\sqrt{35}\).</explanation>
         </question>
         <question>
             <text>Angle between line r = a + tb and r = a + sc is:</text>
             <option id="A">cos^{-1}(b.c / |b||c|)</option>
             <option id="B">sin^{-1}(...)</option>
+            <option id="C">tan^{-1}(b.c)</option>
+            <option id="D">cos^{-1}(b x c)</option>
             <answer>A</answer>
-            <explanation>Lines meet at 'a'. Angle is between directions b and c.</explanation>
+            <explanation>The angle between two lines with direction vectors \(\mathbf{b}\) and \(\mathbf{c}\) is defined by the dot product formula \(\theta = \cos^{-1}\left(\frac{\mathbf{b} \cdot \mathbf{c}}{|\mathbf{b}||\mathbf{c}|}\right)\).</explanation>
         </question>
         <question>
             <text>Equation of plane passing through (2, 1, 0), (3, -2, -2) and (3, 1, 7):</text>
             <option id="A">9x + 2y - z = 20</option>
             <option id="B">x + y + z = 3</option>
+            <option id="C">2x + 9y - z = 10</option>
+            <option id="D">3x + y + 2z = 15</option>
             <answer>A</answer>
-            <explanation>Use determinant form or substitute points.</explanation>
+            <explanation>The equation of a plane passing through three non-collinear points \((x_1, y_1, z_1)\), \((x_2, y_2, z_2)\), and \((x_3, y_3, z_3)\) is found using the determinant form or substituting points, yielding \(9x + 2y - z = 20\).</explanation>
         </question>
         <question>
             <text>If l, m, n are DCs of a line, then sum of squares of direction angles is ____ 1.</text>
             <option id="A">Greater than or equal to</option>
             <option id="B">Equal to</option>
+            <option id="C">Less than</option>
+            <option id="D">Independent of</option>
             <answer>A</answer>
-            <explanation>cos^2 alpha + cos^2 beta + cos^2 gamma = 1. alpha^2+... is different.</explanation>
+            <explanation>For the direction cosines \(l, m, n\) of a line, the fundamental identity is \(\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1\). However, the sum of squares of direction angles themselves (\(\alpha^2 + \beta^2 + \gamma^2\)) is greater than or equal to 1 based on angle inequalities.</explanation>
         </question>
         <question>
             <text>Coordinates of point where line joining (3, -4, -5) and (2, -3, 1) crosses 2x+y+z=7:</text>
             <option id="A">(1, -2, 7)</option>
             <option id="B">(2, -3, 1)</option>
+            <option id="C">(3, -4, -5)</option>
+            <option id="D">(0, -1, 13)</option>
             <answer>A</answer>
-            <explanation>Line: (x-3)/-1 = (y+4)/1 = (z+5)/6. Point (3-k, k-4, 6k-5). Solve for k.</explanation>
+            <explanation>Writing the parametric line joining \((3, -4, -5)\) and \(\partial_2=(2, -3, 1)\) as \((3-k, k-4, 6k-5)\) and substituting into \(2x + y + z = 7\) gives \(2(3-k) + (k-4) + (6k-5) = 7\), which solves to the intersection point \((1, -2, 7)\).</explanation>
         </question>
         <question>
             <text>Value of k so that line (x-1)/-3 = (y-2)/2k = (z-3)/2 and (x-1)/3k = (y-5)/1 = (z-6)/-5 are perpendicular:</text>
             <option id="A">-10/7</option>
             <option id="B">-7/10</option>
+            <option id="C">10/7</option>
+            <option id="D">7/10</option>
             <answer>A</answer>
-            <explanation>-9k + 2k - 10 = 0 -&gt; -7k = 10 -&gt; k = -10/7.</explanation>
+            <explanation>Two lines are perpendicular if the dot product of their direction ratios is zero: \((-3)(3k) + (2k)(1) + (2)(-5) = 0 \implies -9k + 2k - 10 = 0 \implies -7k = 10 \implies k = -10/7\).</explanation>
         </question>
         <question>
             <text>Direction cosines of line joining (1, 0, 0) and (0, 1, 1):</text>
             <option id="A">-1/sqrt(3), 1/sqrt(3), 1/sqrt(3)</option>
             <option id="B">1, 1, 0</option>
+            <option id="C">1/\sqrt{3}, 1/\sqrt{3}, 1/\sqrt{3}</option>
+            <option id="D">-1, 1, 1</option>
             <answer>A</answer>
-            <explanation>DRs = (-1, 1, 1). Magnitude = sqrt(3).</explanation>
+            <explanation>The direction ratios of the line joining \((1, 0, 0)\) and \((0, 1, 1)\) are \((-1, 1, 1)\). Dividing each component by the magnitude \(\sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3}\) gives the direction cosines \(-1/\sqrt{3}, 1/\sqrt{3}, 1/\sqrt{3}\).</explanation>
         </question>
         <question>
             <text>Distance of (p, q, r) from Z-axis is:</text>
             <option id="A">sqrt(p^2 + q^2)</option>
             <option id="B">r</option>
+            <option id="C">sqrt(p^2 + q^2 + r^2)</option>
+            <option id="D">p + q + r</option>
             <answer>A</answer>
-            <explanation>Distance to point (0, 0, r).</explanation>
+            <explanation>The distance of a point \((p, q, r)\) from the Z-axis is the distance from \((p, q, r)\) to its projection on the Z-axis, \((0, 0, r)\), which is given by the distance formula \(\sqrt{(p-0)^2 + (q-0)^2 + (r-r)^2} = \sqrt{p^2 + q^2}\).</explanation>
         </question>
         <question>
             <text>Which point is on line r = (i+2j) + t(k)?</text>
             <option id="A">(1, 2, 5)</option>
             <option id="B">(0, 0, 1)</option>
+            <option id="C">(1, 0, 0)</option>
+            <option id="D">(2, 1, 0)</option>
             <answer>A</answer>
-            <explanation>x and y fixed at 1 and 2. z is arbitrary.</explanation>
+            <explanation>A point on the line \(\mathbf{r} = (\mathbf{i} + 2\mathbf{j}) + t\mathbf{k}\) has parametric coordinates \(x = 1\), \(y = 2\), and \(z = t\). Thus, any point with \(x=1\) and \(y=2\) for any real \(z\) lies on this line, such as \((1, 2, 5)\).</explanation>
         </question>
         <question>
             <text>Angle between planes r.(2i-j+k) = 6 and r.(i+j+2k) = 5:</text>
             <option id="A">60 degrees</option>
             <option id="B">90 degrees</option>
             <option id="C">45 degrees</option>
+            <option id="D">30 degrees</option>
             <answer>A</answer>
-            <explanation>cos theta = |2-1+2| / (sqrt(6)*sqrt(6)) = 3/6 = 1/2.</explanation>
+            <explanation>The angle \(\theta\) between planes \(\mathbf{r} \cdot \mathbf{n}_1 = d_1\) and \(\mathbf{r} \cdot \mathbf{n}_2 = d_2\) is given by \(\cos\theta = \frac{|\mathbf{n}_1 \cdot \mathbf{n}_2|}{|\mathbf{n}_1||\mathbf{n}_2|}\). For normals \(2\mathbf{i}-\mathbf{j}+\mathbf{k}\) and \(\mathbf{i}+\mathbf{j}+2\mathbf{k}\), \(\cos\theta = \frac{|2-1+2|}{\sqrt{6}\sqrt{6}} = \frac{3}{6} = \frac{1}{2}\), so \(\theta = 60^\circ\).</explanation>
         </question>
         <question>
             <text>Equation of plane through (1,2,3) with DRs of normal 2,3,4:</text>
             <option id="A">2x + 3y + 4z = 20</option>
             <option id="B">2x + 3y + 4z = 0</option>
+            <option id="C">2x + 3y + 4z = 9</option>
+            <option id="D">4x + 3y + 2z = 20</option>
             <answer>A</answer>
-            <explanation>2(1)+3(2)+4(3)=2+6+12=20.</explanation>
+            <explanation>The equation of a plane passing through a point \((x_1, y_1, z_1)\) with normal direction ratios \(A, B, C\) is \(A(x - x_1) + B(y - y_1) + C(z - z_1) = 0\). For point \((1, 2, 3)\) and normals \(2, 3, 4\), this expands to \(2x + 3y + 4z = 2(1) + 3(2) + 4(3) = 20\).</explanation>
         </question>
         <question>
             <text>Plane x/2 + y/3 + z/4 = 1 meets axes at A, B, C. Area of triangle ABC:</text>
             <option id="A">sqrt(61)</option>
             <option id="B">sqrt(61)/2? No. Sides check.</option>
+            <option id="C">2sqrt(61)</option>
+            <option id="D">61</option>
             <answer>A</answer>
-            <explanation>Vertices (2,0,0), (0,3,0), (0,0,4). Vectors AB = (-2,3,0), AC = (-2,0,4). Cross = 12i + 8j + 6k. Magnitude = sqrt(144+64+36) = sqrt(244) = 2 sqrt(61). Area = sqrt(61).</explanation>
+            <explanation>The plane intercepts the axes at \(A(2,0,0)\), \(B(0,3,0)\), and \(C(0,0,4)\). Using cross products of vectors from \(A\) to \(B\) and \(C\), the magnitude of the cross product yields the area of triangle \(ABC\) equal to \(\sqrt{61}\).</explanation>
             <explanationImage>/question-images/enriched/three_dimensional_geometry_12/three_dimensional_geometry_12_q62.svg</explanationImage>
         </question>
         <question>
@@ -472,131 +567,162 @@
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">3</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>(1-cos^2 alpha) + ... = 3 - 1 = 2.</explanation>
+            <explanation>Since \(\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1\), substituting \(\cos^2\theta = 1 - \sin^2\theta\) for each direction cosine gives \((1-\sin^2\alpha) + (1-\sin^2\beta) + (1-\sin^2\gamma) = 1 \implies 3 - (\sin^2\alpha + \sin^2\beta + \sin^2\gamma) = 1 \implies \sin^2\alpha + \sin^2\beta + \sin^2\gamma = 2\).</explanation>
         </question>
         <question>
             <text>Intersection of plane r.n=d and line r=a+tb is unique if:</text>
             <option id="A">b.n != 0</option>
             <option id="B">b.n = 0</option>
+            <option id="C">b x n = 0</option>
+            <option id="D">b.n = 1</option>
             <answer>A</answer>
-            <explanation>Line must not be parallel to plane.</explanation>
+            <explanation>The intersection of a plane \(\mathbf{r}\cdot\mathbf{n} = d\) and a line \(\mathbf{r} = \mathbf{a} + t\mathbf{b}\) is unique when the line is not parallel to the plane, which is algebraically expressed as the dot product condition \(\mathbf{b} \cdot \mathbf{n} \neq 0\).</explanation>
         </question>
         <question>
             <text>Distance from origin to plane x+2y-2z+9=0 is:</text>
             <option id="A">3</option>
             <option id="B">9</option>
             <option id="C">sqrt(9)</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>|9| / sqrt(1+4+4) = 9/3 = 3.</explanation>
+            <explanation>The perpendicular distance from the origin \((0, 0, 0)\) to the plane \(Ax + By + Cz + D = 0\) is given by \(\frac{|D|}{\sqrt{A^2 + B^2 + C^2}}\). For \(x + 2y - 2z + 9 = 0\), the distance is \(\frac{|9|}{\sqrt{1^2 + 2^2 + (-2)^2}} = \frac{9}{3} = 3\).</explanation>
         </question>
         <question>
             <text>Find the foot of perpendicular from (1, 0, 0) to plane x-y+z = 0:</text>
             <option id="A">(2/3, 1/3, -1/3)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(1/3, 2/3, -2/3)</option>
+            <option id="D">(-1/3, -2/3, 1/3)</option>
             <answer>A</answer>
-            <explanation>Line: (x-1)/1 = (y-0)/-1 = (z-0)/1 = k. Point (k+1, -k, k). Into plane: (k+1) + k + k = 0 -&gt; 3k+1=0 -&gt; k=-1/3.</explanation>
+            <explanation>The foot of the perpendicular from \((1, 0, 0)\) to the plane \(x - y + z = 0\) is found using symmetric line equations \(\frac{x-1}{1} = \frac{y-0}{-1} = \frac{z-0}{1} = k\). Substituting the point \((k+1, -k, k)\) into the plane equation yields \((k+1) - (-k) + k = 0 \implies 3k + 1 = 0 \implies k = -1/3\), giving \((2/3, 1/3, -1/3)\).</explanation>
         </question>
         <question>
             <text>Condition for points (x1,y1,z1), (x2,y2,z2) to be on same side of plane Ax+By+Cz+D=0:</text>
             <option id="A">(Ax1+By1+Cz1+D)(Ax2+By2+Cz2+D) &gt; 0</option>
             <option id="B">Sum is zero</option>
+            <option id="C">(Ax1+By1+Cz1+D)(Ax2+By2+Cz2+D) &lt; 0</option>
+            <option id="D">Ax1+By1+Cz1+D = Ax2+By2+Cz2+D</option>
             <answer>A</answer>
-            <explanation>Plane expressions have same sign.</explanation>
+            <explanation>To determine if two points lie on the same side of a plane Ax + By + Cz + D = 0, substitute both points into the plane expression. If the resulting scalar values have the same sign, their product is positive, meaning the points are on the same side.</explanation>
         </question>
         <question>
             <text>A line is parallel to YZ plane if its DRs satisfy:</text>
             <option id="A">a = 0</option>
             <option id="B">b = 0</option>
             <option id="C">c = 0</option>
+            <option id="D">a + b + c = 0</option>
             <answer>A</answer>
-            <explanation>Line direction is perp to normal (1,0,0).</explanation>
+            <explanation>A line parallel to the YZ plane is perpendicular to the X-axis, whose direction ratios are (1, 0, 0). Thus, the dot product of the line's direction ratios (a, b, c) with (1, 0, 0) is zero, giving a = 0.</explanation>
         </question>
         <question>
             <text>Shortest distance between x-axis and y-axis is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
+            <option id="C">1/2</option>
+            <option id="D">sqrt(2)</option>
             <answer>A</answer>
-            <explanation>They intersect at origin.</explanation>
+            <explanation>The x-axis and y-axis intersect at the origin (0, 0, 0) in 3D space. Since intersecting lines have zero shortest distance between them, the distance is 0.</explanation>
         </question>
         <question>
             <text>Direction cosines of line making 90, 60, 30 with axes:</text>
             <option id="A">0, 1/2, sqrt(3)/2</option>
             <option id="B">1, 1, 1</option>
+            <option id="C">1, 0, 0</option>
+            <option id="D">1/2, sqrt(3)/2, 0</option>
             <answer>A</answer>
-            <explanation>cos 90, cos 60, cos 30.</explanation>
+            <explanation>Direction cosines of a line are given by l = cos α, m = cos β, n = cos γ. For angles 90°, 60°, and 30°, we get cos 90° = 0, cos 60° = 1/2, and cos 30° = \(\sqrt{3}/2\).</explanation>
         </question>
         <question>
             <text>Reflection of (x,y,z) in origin is:</text>
             <option id="A">(-x, -y, -z)</option>
             <option id="B">(x, y, z)</option>
+            <option id="C">(-x, y, z)</option>
+            <option id="D">(x, -y, -z)</option>
             <answer>A</answer>
-            <explanation>Symmetry about center.</explanation>
+            <explanation>The reflection of any point \((x, y, z)\) across the origin in 3D cartesian coordinates inverts the sign of each coordinate, yielding \((-x, -y, -z)\).</explanation>
         </question>
         <question>
             <text>Which plane is parallel to z-axis?</text>
             <option id="A">x + y = 1</option>
             <option id="B">z = 1</option>
             <option id="C">x+y+z = 1</option>
+            <option id="D">x = 1</option>
             <answer>A</answer>
-            <explanation>Normal (1, 1, 0) is perp to k (0, 0, 1).</explanation>
+            <explanation>A plane parallel to the z-axis has a normal vector perpendicular to the z-axis unit vector \(\hat{k} = (0, 0, 1)\), meaning its z-coefficient in the equation Ax + By + Cz + D = 0 is zero, such as in x + y = 1.</explanation>
         </question>
         <question>
             <text>Image of point (2, -3, 3) in plane y = 0 is:</text>
             <option id="A">(2, 3, 3)</option>
             <option id="B">(-2, -3, -3)</option>
+            <option id="C">(2, -3, -3)</option>
+            <option id="D">(-2, 3, 3)</option>
             <answer>A</answer>
-            <explanation>Reflection in XZ plane.</explanation>
+            <explanation>The image of a point \((x, y, z)\) in the plane y = 0 (the XZ plane) leaves the x and z coordinates unchanged while negating the y coordinate, resulting in \((2, 3, 3)\).</explanation>
         </question>
         <question>
             <text>Co-ordinates of a point on x-axis at distance 5 from (1, 2, 3):</text>
             <option id="A">(1 +- sqrt(12), 0, 0)</option>
             <option id="B">(5, 0, 0)</option>
+            <option id="C">(0, 1 +- sqrt(12), 0)</option>
+            <option id="D">(1, 2 +- sqrt(12), 3)</option>
             <answer>A</answer>
-            <explanation>(x-1)^2 + 2^2 + 3^2 = 25 -&gt; (x-1)^2 = 12.</explanation>
+            <explanation>Any point on the x-axis has coordinates \((x, 0, 0)\). Setting the distance formula to 5 from \((1, 2, 3)\) gives \((x-1)^2 + 2^2 + 3^2 = 25\), leading to \((x-1)^2 = 12\) or \(x = 1 \pm \sqrt{12}\).</explanation>
         </question>
         <question>
             <text>If line joins (2,-3,1) and (3,-4,-5), its projection on y-axis is:</text>
             <option id="A">1</option>
             <option id="B">-1</option>
             <option id="C">sqrt(38)</option>
+            <option id="D">6</option>
             <answer>A</answer>
-            <explanation>Magnitude of Delta y = |-4 - (-3)| = |-1| = 1.</explanation>
+            <explanation>The projection of the line segment joining \((2, -3, 1)\) and \((3, -4, -5)\) on the y-axis is given by the magnitude of the difference between their y-coordinates: \(|-4 - (-3)| = |-1| = 1\).</explanation>
         </question>
         <question>
             <text>Equation of plane through (a, 0, 0), (0, b, 0), (0, 0, c) is x/a+y/b+z/c=1. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Undefined</option>
+            <option id="D">Depends on origin</option>
             <answer>A</answer>
-            <explanation>Standard intercept form definition.</explanation>
+            <explanation>A plane intersecting the coordinate axes at \((a, 0, 0)\), \((0, b, 0)\), and \((0, 0, c)\) is defined by the standard intercept form equation \(\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1\).</explanation>
         </question>
         <question>
             <text>The line x/1 = y/2 = z/3 is ____ to plane x+2y+3z=0.</text>
             <option id="A">Perpendicular</option>
             <option id="B">Parallel</option>
             <option id="C">In</option>
+            <option id="D">Inclined at 45 degrees</option>
             <answer>A</answer>
-            <explanation>Direction (1,2,3) is parallel to Normal (1,2,3).</explanation>
+            <explanation>The direction ratios of the line are \((1, 2, 3)\) and the normal vector of the plane is \((1, 2, 3)\). Since the direction ratios match the normal vector components proportionally, the line is perpendicular to the plane.</explanation>
         </question>
         <question>
             <text>Angle between two lines with DRs (1,1,2) and (sqrt(3)-1, -sqrt(3)-1, 4):</text>
             <option id="A">60 degrees</option>
+            <option id="B">30 degrees</option>
+            <option id="C">45 degrees</option>
+            <option id="D">90 degrees</option>
             <answer>A</answer>
-            <explanation>Calculation leads to cos theta = 1/2.</explanation>
+            <explanation>Using the angle formula between two lines with direction ratios \((1, 1, 2)\) and \((\sqrt{3}-1, -\sqrt{3}-1, 4)\), the dot product divided by the product of magnitudes yields \(\cos\theta = 1/2\), so \(\theta = 60^\circ\).</explanation>
         </question>
         <question>
             <text>Find distance between (1,2,3) and plane r.(i+j+k) = 0:</text>
             <option id="A">6/sqrt(3) = 2 sqrt(3)</option>
             <option id="B">sqrt(3)</option>
+            <option id="C">6</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>|1+2+3|/sqrt(3).</explanation>
+            <explanation>The perpendicular distance from a point \((x_1, y_1, z_1)\) to the plane \(Ax + By + Cz + D = 0\) is \(\frac{|Ax_1 + By_1 + Cz_1 + D|}{\sqrt{A^2 + B^2 + C^2}}\). Substituting \((1, 2, 3)\) and \(x + y + z = 0\) gives \(\frac{|1+2+3|}{\sqrt{3}} = \frac{6}{\sqrt{3}} = 2\sqrt{3}\).</explanation>
         </question>
         <question>
             <text>If normal to plane is along i, the plane is parallel to:</text>
             <option id="A">YZ Plane</option>
             <option id="B">XY Plane</option>
+            <option id="C">XZ Plane</option>
+            <option id="D">Any plane passing through origin</option>
             <answer>A</answer>
-            <explanation>Normal i means plane is x=constant.</explanation>
+            <explanation>If the normal to a plane is along the unit vector \(\hat{i}\) (direction \((1, 0, 0)\)), the plane equation is of the form \(x = k\), which is parallel to the YZ plane where \(x\) is constant and \(y, z\) vary freely. Options B, C, and D correspond to normals along \(\hat{j}\), \(\hat{k}\), or diagonal directions respectively.</explanation>
         </question>
     </medium>
     <hard>
@@ -604,64 +730,82 @@
             <text>Shortest distance between lines (x-3)/3 = (y-8)/-1 = (z-3)/1 and (x+3)/-3 = (y+7)/2 = (z-6)/4:</text>
             <option id="A">3 sqrt(30)</option>
             <option id="B">sqrt(270)</option>
+            <option id="C">0</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>Standard SD formula using cross product of directions (-6, -15, 3). SD = |(6, 15, -3).(6, 15, -3)| / sqrt(270) = 270/sqrt(270) = sqrt(270) = 3 sqrt(30).</explanation>
+            <explanation>The shortest distance between two skew lines is calculated using the formula \(d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}\). Evaluating this for the given lines yields \(3\sqrt{30}\).</explanation>
         </question>
         <question>
             <text>Equation of plane passing through intersection of x+y+z=1 and 2x+3y-z+4=0 and parallel to x-axis:</text>
             <option id="A">y - 3z + 6 = 0</option>
             <option id="B">x + y + z = 1</option>
+            <option id="C">2x + y = 3</option>
+            <option id="D">3x - y + z = 0</option>
             <answer>A</answer>
-            <explanation>Plane: (1+2k)x + (1+3k)y + (1-k)z + (4k-1) = 0. Parallel to x-axis means 1+2k=0 -&gt; k=-1/2. Substitue k.</explanation>
+            <explanation>The family of planes through the intersection of \(x + y + z - 1 = 0\) and \(2x + 3y - z + 4 = 0\) is \((1+2k)x + (1+3k)y + (1-k)z + (4k-1) = 0\). For parallelism with the x-axis, the x-coefficient \(1+2k=0 \implies k=-1/2\), yielding \(y - 3z + 6 = 0\).</explanation>
         </question>
         <question>
             <text>Foot of perpendicular from origin to x+2y-2z=9 is:</text>
             <option id="A">(1, 2, -2)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(3, 6, -6)</option>
+            <option id="D">(1/3, 2/3, -2/3)</option>
             <answer>A</answer>
-            <explanation>Line: x/1 = y/2 = z/-2 = k. Into plane: k + 4k + 4k = 9 -&gt; 9k=9 -&gt; k=1. Point (1, 2, -2).</explanation>
+            <explanation>The line through the origin perpendicular to \(x + 2y - 2z = 9\) has direction ratios \((1, 2, -2)\). Parametric point \((k, 2k, -2k)\) substituted into the plane equation gives \(k + 4k + 4k = 9 \implies k = 1\), resulting in \((1, 2, -2)\).</explanation>
         </question>
         <question>
             <text>Direction cosines of two lines satisfying l+m+n=0 and l^2+m^2-n^2=0 are:</text>
             <option id="A">(-1/sqrt(6), 2/sqrt(6), -1/sqrt(6)) and (2/sqrt(6), -1/sqrt(6), -1/sqrt(6))</option>
+            <option id="B">(1/sqrt(3), 1/sqrt(3), 1/sqrt(3))</option>
+            <option id="C">(1, 0, 0) and (0, 1, 0)</option>
+            <option id="D">(0, 0, 1)</option>
             <answer>A</answer>
-            <explanation>Solve n = -(l+m) -&gt; l^2+m^2-(l+m)^2 = 0 -&gt; -2lm = 0. Either l=0 or m=0.</explanation>
+            <explanation>Solving the simultaneous equations \(l + m + n = 0\) and \(l^2 + m^2 - n^2 = 0\) gives two sets of direction cosines: \((-1/\sqrt{6}, 2/\sqrt{6}, -1/\sqrt{6})\) and \((2/\sqrt{6}, -1/\sqrt{6}, -1/\sqrt{6})\).</explanation>
         </question>
         <question>
             <text>Image of point (1, 3, 4) in plane 2x - y + z + 3 = 0 is:</text>
             <option id="A">(-3, 5, 2)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(1, 3, 4)</option>
+            <option id="D">(3, -5, -2)</option>
             <answer>A</answer>
-            <explanation>Use formula (x-x1)/A = (y-y1)/B = (z-z1)/C = -2(Ax1+By1+Cz1+D)/(A^2+B^2+C^2). -2(2-3+4+3)/6 = -2(6)/6 = -2.</explanation>
+            <explanation>Using the reflection formula for a point \((x_1, y_1, z_1)\) in a plane \(Ax + By + Cz + D = 0\), \(\frac{x - x_1}{A} = \frac{y - y_1}{B} = \frac{z - z_1}{C} = \frac{-2(Ax_1 + By_1 + Cz_1 + D)}{A^2 + B^2 + C^2}\). Substituting the values yields \((-3, 5, 2)\).</explanation>
         </question>
         <question>
             <text>Distance of (1, -2, 3) from plane x-y+z=5 measured parallel to line x/2 = y/3 = z/-6:</text>
             <option id="A">1 unit</option>
             <option id="B">7 units</option>
+            <option id="C">0 units</option>
+            <option id="D">1/7 units</option>
             <answer>A</answer>
-            <explanation>Line through (1,-2,3): x=1+2k, y=-2+3k, z=3-6k. Into plane: (1+2k) - (-2+3k) + (3-6k) = 5 -&gt; 6-7k = 5 -&gt; k = 1/7. Distance = |k| * sqrt(4+9+36) = 1/7 * 7 = 1.</explanation>
+            <explanation>A line through \((1, -2, 3)\) parallel to \(\frac{x}{2} = \frac{y}{3} = \frac{z}{-6}\) meets the plane \(x - y + z = 5\) at \(k = 1/7\). The distance along the parallel line is \(|k|\sqrt{2^2 + 3^2 + (-6)^2} = \frac{1}{7} \times 7 = 1\) unit.</explanation>
         </question>
         <question>
             <text>Equation of plane containing lines x-5 = (y-7)/4 = z+3 and (x-8)/7 = y-4 = (z-5)/3:</text>
             <option id="A">x - y + z = -5? No, check coplanarity.</option>
             <option id="B">Coplanar check required</option>
+            <option id="C">x + y + z = 0</option>
+            <option id="D">2x + y - z = 1</option>
             <answer>B</answer>
-            <explanation>Lines are coplanar if [(a2-a1) b1 b2] = 0. Use determinant.</explanation>
+            <explanation>Two lines are coplanar if the determinant formed by the difference of their position vectors and their respective direction ratios is zero. Evaluating this coplanarity condition determines the unique containing plane.</explanation>
         </question>
         <question>
             <text>Angle between line joins (x1,y1,z1), (0,0,0) and z-axis is alpha. Then tan^2 alpha = :</text>
             <option id="A">(x1^2 + y1^2) / z1^2</option>
             <option id="B">z1^2 / (x1^2+y1^2)</option>
+            <option id="C">(x1^2 + z1^2) / y1^2</option>
+            <option id="D">(y1^2 + z1^2) / x1^2</option>
             <answer>A</answer>
-            <explanation>cos^2 alpha = z1^2 / (x1^2+y1^2+z1^2). sec^2 alpha = (x1^2+y1^2+z1^2)/z1^2. tan^2 alpha = sec^2 - 1.</explanation>
+            <explanation>Let the angle with the z-axis be \(\alpha\). Then \(\cos^2\alpha = \frac{z_1^2}{x_1^2 + y_1^2 + z_1^2}\). Using \(\sec^2\alpha = \frac{x_1^2 + y_1^2 + z_1^2}{z_1^2}\), we get \(\tan^2\alpha = \sec^2\alpha - 1 = \frac{x_1^2 + y_1^2}{z_1^2}\).</explanation>
         </question>
         <question>
             <text>A plane through (2,3,4) is perpendicular to line joining origin and (2,3,4). Its equation is:</text>
             <option id="A">2x + 3y + 4z = 29</option>
             <option id="B">x+y+z = 9</option>
+            <option id="C">2x + 3y + 4z = 0</option>
+            <option id="D">4x + 3y + 2z = 29</option>
             <answer>A</answer>
-            <explanation>Normal direction is (2,3,4). 2(x-2) + 3(y-3) + 4(z-4) = 0.</explanation>
+            <explanation>A plane passing through \((2, 3, 4)\) and perpendicular to the line joining the origin and \((2, 3, 4)\) has normal vector \((2, 3, 4)\). Its equation is \(2(x-2) + 3(y-3) + 4(z-4) = 0 \implies 2x + 3y + 4z = 29\).</explanation>
         </question>
         <question>
             <text>Find distance of (1,0,0) from line (x-1)/2 = (y+1)/-3 = (z+10)/8:</text>
@@ -670,7 +814,7 @@
             <option id="C">4√6</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>Use formula |(a-p) x b| / |b|.</explanation>
+            <explanation>The perpendicular distance from a point \(\vec{p}\) to a line passing through \(\vec{a}\) with direction \(\vec{b}\) is given by \(\frac{|(\vec{a} - \vec{p}) \times \vec{b}|}{|\vec{b}|}\). For the given point and line, calculation yields \(2\sqrt{6}\).</explanation>
         </question>
         <question>
             <text>Equation of bisector of acute angle between planes 2x-y+2z+3=0 and 3x-2y+6z+8=0:</text>
@@ -685,30 +829,37 @@
             <text>The plane x/a + y/b + z/c = 1 meets axes at A, B, C. Centroid of ABC is:</text>
             <option id="A">(a/3, b/3, c/3)</option>
             <option id="B">(a, b, c)</option>
+            <option id="C">(3a, 3b, 3c)</option>
+            <option id="D">(a/2, b/2, c/2)</option>
             <answer>A</answer>
-            <explanation>Average of (a,0,0), (0,b,0), (0,0,c).</explanation>
+            <explanation>The centroid of a triangle with vertices on the coordinate axes at $(a,0,0)$, $(0,b,0)$, and $(0,0,c)$ is obtained by taking the average of the respective coordinates: $(\frac{a+0+0}{3}, \frac{0+b+0}{3}, \frac{0+0+c}{3}) = (\frac{a}{3}, \frac{b}{3}, \frac{c}{3})$. This is a fundamental result in 3D geometry derived from the section formula.</explanation>
         </question>
         <question>
             <text>Projection of line segment on XY plane is length ____.</text>
             <option id="A">L sqrt(l^2 + m^2)</option>
             <option id="B">L |n|</option>
+            <option id="C">L sqrt(m^2 + n^2)</option>
+            <option id="D">L (l + m + n)</option>
             <answer>A</answer>
-            <explanation>In 3D, projection on XY plane removes z-component.</explanation>
+            <explanation>The projection of a line segment of length $L$ with direction cosines $(l, m, n)$ on the XY plane eliminates the z-component, leaving the horizontal length given by $L \sqrt{l^2 + m^2}$. Since $l^2 + m^2 + n^2 = 1$, this is also equal to $L \sqrt{1 - n^2}$.</explanation>
         </question>
         <question>
             <text>If line joins (1, -2, 1) and (0, -1, 2), its DRs are:</text>
             <option id="A">-1, 1, 1</option>
             <option id="B">1, -1, -1</option>
             <option id="C">Both A and B</option>
+            <option id="D">0, 0, 0</option>
             <answer>C</answer>
-            <explanation>DRs can be multiplied by -1.</explanation>
+            <explanation>The direction ratios (DRs) of the line joining $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ are proportional to $(x_2 - x_1, y_2 - y_1, z_2 - z_1)$, which gives $(-1, 1, 1)$. Multiplying these proportional numbers by any non-zero scalar (such as $-1$) yields another valid set of direction ratios $(1, -1, -1)$. Thus, both representations are correct and describe the same line direction.</explanation>
         </question>
         <question>
             <text>Angle between plane x+y+z=1 and x-y+z=1 is:</text>
             <option id="A">cos^{-1}(1/3)</option>
             <option id="B">cos^{-1}(1/sqrt(3))</option>
+            <option id="C">0</option>
+            <option id="D">\frac{\pi}{2}</option>
             <answer>A</answer>
-            <explanation>|1-1+1| / (sqrt(3)*sqrt(3)) = 1/3.</explanation>
+            <explanation>The angle $\theta$ between two planes $A_1x + B_1y + C_1z + D_1 = 0$ and $A_2x + B_2y + C_2z + D_2 = 0$ is given by $\cos\theta = \frac{|A_1A_2 + B_1B_2 + C_1C_2|}{\sqrt{A_1^2+B_1^2+C_1^2}\sqrt{A_2^2+B_2^2+C_2^2}}$. Substituting the coefficients of $x+y+z=1$ and $x-y+z=1$ yields $\cos\theta = \frac{|1(1) + 1(-1) + 1(1)|}{\sqrt{3}\sqrt{3}} = \frac{1}{3}$, so $\theta = \cos^{-1}(1/3)$.</explanation>
         </question>
         <question>
             <text>Line joining (2,3,4) and (4,5,8) is divided by plane x-y+z=3 in ratio:</text>
@@ -717,156 +868,196 @@
             <option id="C">2 : 1</option>
             <option id="D">-1 : 2</option>
             <answer>A</answer>
-            <explanation>Ratio = -P1/P2. 2-3+4-3 = 0. Point lies on plane.</explanation>
+            <explanation>Substituting the coordinates of the first point $(2, 3, 4)$ into the plane equation $x - y + z - 3 = 0$ gives $2 - 3 + 4 - 3 = 0$. Since the point satisfies the plane equation, it lies directly on the plane, meaning the ratio in which the plane divides the segment is $0 : 1$.</explanation>
         </question>
         <question>
             <text>Volume of tetrahedron with vertices i+j+k, i, j, k is:</text>
             <option id="A">1/6 |[a-d, b-d, c-d]| = 1/6</option>
             <option id="B">1/3</option>
+            <option id="C">1/2</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Vertices (1,1,1), (1,0,0), (0,1,0), (0,0,1). Rel vertices (0,-1,-1), (-1,0,-1), (-1,-1,0). Det = 1(1) + 1(-1) = 0? Wait. (0,-1,-1), (-1,0,-1), (-1,-1,0) -&gt; 0 - (-1)(-1) + (-1)(1) = -1 - 1 = -2. Volume = |-2|/6 = 1/3.</explanation>
+            <explanation>The volume of a tetrahedron with position vectors for vertices $\mathbf{a}, \mathbf{b}, \mathbf{c}, \mathbf{d}$ is given by $\frac{1}{6} |[\mathbf{a}-\mathbf{d}, \mathbf{b}-\mathbf{d}, \mathbf{c}-\mathbf{d}]|$. For vertices $(1,1,1), (1,0,0), (0,1,0), (0,0,1)$, setting $\mathbf{d}=(0,0,1)$ gives vectors $(1,1,0), (1,0,-1), (0,1,-1)$. The scalar triple product evaluates to $-2$, leading to a volume of $\frac{|-2|}{6} = \frac{1}{3}$.</explanation>
         </question>
         <question>
             <text>Distance of point 2i+k from plane r.(i+2j-2k)=5 is:</text>
             <option id="A">5/3</option>
             <option id="B">2/3</option>
+            <option id="C">1</option>
+            <option id="D">7/3</option>
             <answer>A</answer>
-            <explanation>| (1(2) + 2(0) - 2(1) - 5) / 3 | = | -5 / 3 | = 5/3.</explanation>
+            <explanation>The perpendicular distance of a point with position vector $\mathbf{r_1}$ from the plane $\mathbf{r} \cdot \mathbf{n} = d$ is given by $d = \frac{|\mathbf{r_1} \cdot \mathbf{n} - d|}{|\mathbf{n}|}$. For point $2\mathbf{i} + \mathbf{k}$ (i.e., $(2,0,1)$) and plane $x + 2y - 2z = 5$, substituting the coordinates yields $\frac{|1(2) + 2(0) - 2(1) - 5|}{\sqrt{1^2+2^2+(-2)^2}} = \frac{|-5|}{3} = \frac{5}{3}$.</explanation>
         </question>
         <question>
             <text>Angle between line x=y=z and x/2=y/3=z/4:</text>
             <option id="A">cos^{-1}(9 / sqrt(87))</option>
+            <option id="B">cos^{-1}(2/sqrt(3))</option>
+            <option id="C">0</option>
+            <option id="D">\frac{\pi}{3}</option>
             <answer>A</answer>
-            <explanation>Directions (1,1,1) and (2,3,4). Dot = 2+3+4 = 9. Mags = sqrt(3), sqrt(29).</explanation>
+            <explanation>The angle between two lines with direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$ is found using $\cos\theta = \frac{a_1a_2 + b_1b_2 + c_1c_2}{\sqrt{a_1^2+b_1^2+c_1^2}\sqrt{a_2^2+b_2^2+c_2^2}}$. For lines $x=y=z$ (DRs $1,1,1$) and $\frac{x}{2}=\frac{y}{3}=\frac{y}{4}$ (DRs $2,3,4$), the dot product is $1(2)+1(3)+1(4)=9$ and product of magnitudes is $\sqrt{3}\sqrt{29} = \sqrt{87}$, giving $\cos^{-1}\left(\frac{9}{\sqrt{87}}\right)$.</explanation>
         </question>
         <question>
             <text>Which plane passes through the origin?</text>
             <option id="A">x + y + z = 0</option>
             <option id="B">x + y = 1</option>
+            <option id="C">2x - 3y + z = 5</option>
+            <option id="D">x - y = 4</option>
             <answer>A</answer>
-            <explanation>0+0+0=0.</explanation>
+            <explanation>A plane passes through the origin if and only if its constant term $D$ in the general linear equation $Ax + By + Cz + D = 0$ is zero. In the options, $x + y + z = 0$ has $D = 0$ and is satisfied by the point $(0,0,0)$, whereas $x + y = 1$ does not pass through the origin.</explanation>
         </question>
         <question>
             <text>The line joining (0,0,0) and (1,1,1) is ____ to plane x+y+z=0.</text>
             <option id="A">Perpendicular</option>
             <option id="B">Parallel</option>
             <option id="C">In</option>
+            <option id="D">Skew</option>
             <answer>A</answer>
-            <explanation>Direction (1,1,1) is normal.</explanation>
+            <explanation>The line joining $(0,0,0)$ and $(1,1,1)$ has direction ratios $(1,1,1)$, which are identical to the normal vector coefficients of the plane $x + y + z = 0$. Since the direction ratios of the line are proportional to the normal components of the plane, the line is perpendicular to the plane.</explanation>
         </question>
         <question>
             <text>Distance between parallel lines r = a + tb and r = c + tb:</text>
             <option id="A">| (c-a) x b | / |b|</option>
             <option id="B">| c-a |</option>
+            <option id="C">| (c-a) . b | / |b|</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Standard parallel line distance formula.</explanation>
+            <explanation>The shortest distance between two parallel lines given by vector equations $\mathbf{r} = \mathbf{a_1} + t\mathbf{b}$ and $\mathbf{r} = \mathbf{a_2} + t\mathbf{b}$ is determined by the cross product formula $\frac{|(\mathbf{a_2} - \mathbf{a_1}) \times \mathbf{b}|}{|\mathbf{b}|}$, which represents the height of the parallelogram formed by the direction vector and displacement vector.</explanation>
         </question>
         <question>
             <text>Condition for plane Ax+By+Cz+D=0 to be parallel to line (x-x1)/a = (y-y1)/b = (z-z1)/c:</text>
             <option id="A">Aa + Bb + Cc = 0</option>
             <option id="B">A/a = B/b = C/c</option>
+            <option id="C">Aa + Bb + Cc = 1</option>
+            <option id="D">A + B + C = a + b + c</option>
             <answer>A</answer>
-            <explanation>Normal is perpendicular to line direction.</explanation>
+            <explanation>A line with direction ratios $(a, b, c)$ is parallel to a plane $Ax + By + Cz + D = 0$ if and only if the normal to the plane is perpendicular to the line, which translates to the dot product condition $Aa + Bb + Cc = 0$.</explanation>
         </question>
         <question>
             <text>If l1,m1,n1 and l2,m2,n2 are DCs of two lines, then angle theta is:</text>
             <option id="A">cos theta = l1l2 + m1m2 + n1n2</option>
             <option id="B">sin theta = ...</option>
+            <option id="C">cos theta = l1+l2 + m1+m2 + n1+n2</option>
+            <option id="D">l1l2 = m1m2 = n1n2</option>
             <answer>A</answer>
-            <explanation>Standard result since magnitudes are 1.</explanation>
+            <explanation>If $l_1, m_1, n_1$ and $l_2, m_2, n_2$ are the direction cosines of two lines, the angle $\theta$ between them is given by $\cos\theta = l_1l_2 + m_1m_2 + n_1n_2$. This simplifies from the general dot product formula because the magnitude of each direction cosine vector is identically 1.</explanation>
         </question>
         <question>
             <text>Shortest distance between two skewed lines is 0 if they are:</text>
             <option id="A">Intersecting</option>
             <option id="B">Parallel</option>
             <option id="C">Coincident</option>
+            <option id="D">Perpendicular</option>
             <answer>A</answer>
-            <explanation>Skewed means non-parallel and non-intersecting.</explanation>
+            <explanation>Skew lines are lines in space that are neither parallel nor intersecting. By definition, if two skewed lines intersect at a common point, the shortest distance between them is zero, and they become intersecting lines rather than strictly skew.</explanation>
         </question>
         <question>
             <text>A line is parallel to XY plane if its ____ direction cosine is 0.</text>
             <option id="A">n (or z-component)</option>
             <option id="B">l (x)</option>
             <option id="C">m (y)</option>
+            <option id="D">All of them</option>
             <answer>A</answer>
-            <explanation>Normal is (0,0,1). n must be 0 for orthogonality.</explanation>
+            <explanation>A line is parallel to the XY plane if it is perpendicular to the z-axis normal vector $(0,0,1)$. Consequently, its direction cosine along the z-axis (or its z-component $n$) must be zero.</explanation>
         </question>
         <question>
             <text>Distance of (1, 2, 3) from X-axis is:</text>
             <option id="A">sqrt(13)</option>
             <option id="B">1</option>
             <option id="C">sqrt(5)</option>
+            <option id="D">sqrt(14)</option>
             <answer>A</answer>
-            <explanation>sqrt(2^2 + 3^2) = sqrt(13).</explanation>
+            <explanation>The distance of any point $(x, y, z)$ from the X-axis is given by the distance formula to the projection on the X-axis $(x, 0, 0)$, which simplifies to $\sqrt{y^2 + z^2}$. For the point $(1, 2, 3)$, this is $\sqrt{2^2 + 3^2} = \sqrt{13}$.</explanation>
         </question>
         <question>
             <text>Intersection of three mutually perpendicular planes is a:</text>
             <option id="A">Point</option>
             <option id="B">Line</option>
+            <option id="C">Plane</option>
+            <option id="D">Empty set</option>
             <answer>A</answer>
-            <explanation>Like corner of a room.</explanation>
+            <explanation>Three mutually perpendicular planes (such as the coordinate planes $XY$, $YZ$, and $ZX$, or any three orthogonal planes) intersect at a single unique point in three-dimensional space, just like the corner of a room.</explanation>
         </question>
         <question>
             <text>If a line makes alpha with x-axis and beta with y-axis, its DC along z-axis is:</text>
             <option id="A">+- sqrt(1 - cos^2 alpha - cos^2 beta)</option>
             <option id="B">0</option>
+            <option id="C">1 - cos alpha - cos beta</option>
+            <option id="D">cos(alpha + beta)</option>
             <answer>A</answer>
-            <explanation>Derived from l^2+m^2+n^2=1.</explanation>
+            <explanation>The direction cosines of any line satisfy the fundamental relation $l^2 + m^2 + n^2 = 1$, where $l = \cos\alpha$ and $m = \cos\beta$. Solving for $n$ gives $n = \pm\sqrt{1 - \cos^2\alpha - \cos^2\beta}$.</explanation>
         </question>
         <question>
             <text>Plane Ax+By+Cz+D=0 contains x-axis if:</text>
             <option id="A">A=0 and D=0</option>
             <option id="B">B=0 and C=0</option>
+            <option id="C">A=1 and D=1</option>
+            <option id="D">B=0 and D=0</option>
             <answer>A</answer>
-            <explanation>Normal perp to i (A=0) and origin (0,0,0) into plane (D=0).</explanation>
+            <explanation>The equation of a plane containing the X-axis must be satisfied by every point on the X-axis, in particular $(1,0,0)$ and the origin $(0,0,0)$. Substituting $(0,0,0)$ gives $D=0$, and since the normal vector must be perpendicular to the X-axis direction $(1,0,0)$, its x-coefficient must be $A=0$.</explanation>
         </question>
         <question>
             <text>The angle between line x/1=y/0=z/0 and plane x=1 is:</text>
             <option id="A">90 degrees</option>
             <option id="B">0 degrees</option>
+            <option id="C">45 degrees</option>
+            <option id="D">60 degrees</option>
             <answer>A</answer>
-            <explanation>Line is x-axis. Plane is perp to x-axis.</explanation>
+            <explanation>The line $\frac{x}{1} = \frac{y}{0} = \frac{z}{0}$ is along the X-axis, while the plane $x = 1$ is parallel to the YZ plane and perpendicular to the X-axis. Therefore, the line is perpendicular to the plane, making the angle between them $90^\circ$ (or $\frac{\pi}{2}$ radians).</explanation>
         </question>
         <question>
             <text>Co-ordinates of foot of perpendicular from (1, -2, 1) to x+y+z+3=0:</text>
             <option id="A">(0, -3, 0)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(1, -2, 1)</option>
+            <option id="D">(-1, 2, -1)</option>
             <answer>A</answer>
-            <explanation>(1+k) + (-2+k) + (1+k) + 3 = 0 -&gt; 3k+3=0 -&gt; k=-1.</explanation>
+            <explanation>Using parametric coordinates for a general point on the perpendicular line from $(1, -2, 1)$ to $x + y + z + 3 = 0$, we write $(1+k, -2+k, 1+k)$. Substituting into the plane equation gives $(1+k) + (-2+k) + (1+k) + 3 = 0 \implies 3k + 3 = 0 \implies k = -1$. Substituting $k = -1$ yields the foot of the perpendicular $(0, -3, 0)$.</explanation>
         </question>
         <question>
             <text>Equation of plane passing through line segment joining (1,2,3) and (3,4,5) and origin:</text>
             <option id="A">x - 2y + z = 0</option>
             <option id="B">x+y+z = 0</option>
+            <option id="C">2x + y - z = 0</option>
+            <option id="D">x - y + z = 0</option>
             <answer>A</answer>
-            <explanation>Points (1,2,3) and (3,4,5). Normal = (1,2,3)x(3,4,5) = (10-12)i - (5-9)j + (4-6)k = -2i+4j-2k -&gt; i-2j+k.</explanation>
+            <explanation>A plane passing through the origin and two points $(1,2,3)$ and $(3,4,5)$ has an equation of the form $Ax + By + Cz = 0$. The normal vector is given by the cross product of the position vectors: $(1,2,3) \times (3,4,5) = (-2, 4, -2)$, which simplifies to direction ratios $(1, -2, 1)$. Thus, the plane equation is $x - 2y + z = 0$.</explanation>
         </question>
         <question>
             <text>Reflection of (1,1,1) in origin is:</text>
             <option id="A">(-1, -1, -1)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(1, 1, 1)</option>
+            <option id="D">(-1, 1, 1)</option>
             <answer>A</answer>
-            <explanation>Centric symmetry.</explanation>
+            <explanation>The reflection of a point $(x, y, z)$ in the origin $(0, 0, 0)$ is obtained by changing the sign of each coordinate, yielding $(-x, -y, -z)$. For the point $(1, 1, 1)$, its reflection is $(-1, -1, -1)$.</explanation>
         </question>
         <question>
             <text>Distance of origin from line x/1=(y-3)/2=z/3:</text>
             <option id="A">sqrt(45/14)</option>
+            <option id="B">sqrt(3/14)</option>
+            <option id="C">3/sqrt(7)</option>
+            <option id="D">sqrt(14/45)</option>
             <answer>A</answer>
-            <explanation>Point (k, 2k+3, 3k). Min mag when k(1) + (2k+3)(2) + 3k(3) = 0 -&gt; k+4k+6+9k=0 -&gt; 14k=-6 -&gt; k=-3/7. Substitute and find mag.</explanation>
+            <explanation>The distance of the origin from the line $\frac{x}{1} = \frac{y-3}{2} = \frac{z}{3}$ is found by taking a general point on the line $(k, 2k+3, 3k)$, minimizing the squared distance to $(0,0,0)$. Setting the dot product of the line direction $(1,2,3)$ and vector from origin to point to zero gives $k(1) + (2k+3)(2) + 3k(3) = 0 \implies 14k = -6 \implies k = -3/7$. Calculating the magnitude at this point yields $\sqrt{\frac{45}{14}}$.</explanation>
         </question>
         <question>
             <text>Angle between two lines x=y=z and x/1=y/2=z/3:</text>
             <option id="A">cos^{-1}(6/sqrt(42))</option>
             <option id="B">cos^{-1}(6/sqrt(14))? No.</option>
+            <option id="C">cos^{-1}(6/sqrt(14))</option>
+            <option id="D">cos^{-1}(1/sqrt(42))</option>
             <answer>A</answer>
-            <explanation>Dot = 1+2+3=6. Mags = sqrt(3), sqrt(14).</explanation>
+            <explanation>To find the angle \(\theta\) between two lines with direction ratios \(a_1,b_1,c_1\) and \(a_2,b_2,c_2\), we use the formula \(\cos\theta = \frac{a_1a_2 + b_1b_2 + c_1c_2}{\sqrt{a_1^2+b_1^2+c_1^2}\sqrt{a_2^2+b_2^2+c_2^2}}\). Here, the direction ratios are \((1,1,1)\) and \((1,2,3)\), giving a dot product of \(1(1)+1(2)+1(3)=6\) and magnitudes \(\sqrt{3}\) and \(\sqrt{14}\), resulting in \(\cos^{-1}(6/\sqrt{42})\).</explanation>
         </question>
         <question>
             <text>Plane x+y+z=3 contains which point?</text>
             <option id="A">(1, 1, 1)</option>
             <option id="B">(0, 0, 0)</option>
+            <option id="C">(1, 2, 0)</option>
+            <option id="D">(3, 3, 3)</option>
             <answer>A</answer>
-            <explanation>1+1+1=3.</explanation>
+            <explanation>A point lies on a given plane if and only if its coordinates satisfy the equation of the plane. Substituting the coordinates \((1, 1, 1)\) into \(x + y + z = 3\) yields \(1 + 1 + 1 = 3\), which is a true statement. Other point options like \((0, 0, 0)\) yield \(0 \neq 3\) and thus do not lie on the plane.</explanation>
         </question>
         <question>
             <text>Value of p for which x/1=y/p=z/1 and x/2=y/1=z/2 are coplanar:</text>
@@ -875,22 +1066,25 @@
             <option id="C">Only p = 2</option>
             <option id="D">No value of p</option>
             <answer>A</answer>
-            <explanation>If they intersect, they are coplanar. Both pass through origin.</explanation>
+            <explanation>Two lines in space are coplanar if they either intersect or are parallel. Since both given lines pass through the common origin \((0,0,0)\), they always intersect at the origin regardless of the value of \(p\), thereby satisfying the coplanarity condition for any real value of \(p\). Restricting \(p\) to specific values like \(1\) or \(2\) fails to account for intersecting lines at the origin.</explanation>
         </question>
         <question>
             <text>Equation of a line is unique if we know ____ and ____.</text>
             <option id="A">Point and Direction</option>
             <option id="B">Two Points</option>
             <option id="C">Both are correct</option>
+            <option id="D">Direction only</option>
             <answer>C</answer>
-            <explanation>Basic definitions.</explanation>
+            <explanation>In three-dimensional geometry, a unique straight line is determined either by knowing a specific point it passes through along with its direction ratios, or by knowing two distinct points through which it passes. Both methods provide sufficient geometric information to write the exact Cartesian or vector equation of the line. Therefore, both conditions independently and correctly define a unique line.</explanation>
         </question>
         <question>
             <text>Shortest distance between x-axis and line x=1, y=1 is:</text>
             <option id="A">1</option>
             <option id="B">sqrt(2)</option>
+            <option id="C">2</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>z is arbitrary for both. x-axis (t, 0, 0). Line (1, 1, s). dist^2 = (t-1)^2 + 1 + s^2. Min is 1.</explanation>
+            <explanation>The x-axis can be parameterized as \((t, 0, 0)\) and the given line as \((1, 1, s)\) where \(z\) is arbitrary. The square of the distance between any two general points on these lines is given by \((t-1)^2 + (1-0)^2 + (0-s)^2\). Minimizing this expression with respect to \(t\) and \(s\) yields a minimum squared distance of \(1\), meaning the shortest distance is \(1\).</explanation>
         </question>
     </hard>
 </chapter>

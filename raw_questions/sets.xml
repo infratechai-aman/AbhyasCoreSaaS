@@ -8,7 +8,7 @@
             <option id="C">{0}</option>
             <option id="D">{x : x^2 = 4, x is odd}</option>
             <answer>A</answer>
-            <explanation>No natural number is both less than 5 and greater than 7.</explanation>
+            <explanation>A null set (or empty set) contains no elements. The condition \(\{x : x \text{ is a natural number, } x &lt; 5 \text{ and } x &gt; 7\}\) is impossible because no natural number can be simultaneously less than 5 and greater than 7, making it an empty set.</explanation>
         </question>
         <question>
             <text>The set of all vowels in the English alphabet is:</text>
@@ -17,7 +17,7 @@
             <option id="C">{a, e, i, o}</option>
             <option id="D">{a, e, i, o, u, y}</option>
             <answer>A</answer>
-            <explanation>Standard vowels.</explanation>
+            <explanation>The vowels in the English alphabet are 'a', 'e', 'i', 'o', and 'u'. In roster form, a set of vowels is represented by enclosing these elements in curly brackets, giving \(\{a, e, i, o, u\}\).</explanation>
         </question>
         <question>
             <text>If A = {1, 2, 3, 4, 5}, then 3 belongs to A is written as:</text>
@@ -26,7 +26,7 @@
             <option id="C">3 subset A</option>
             <option id="D">3 = A</option>
             <answer>A</answer>
-            <explanation>Symbol for belongs to.</explanation>
+            <explanation>In set theory, if an element belongs to a set, it is denoted by the Greek letter epsilon (\(\in\)). Thus, saying '3 belongs to set A' is written mathematically as \(3 \in A\) (represented here textually as '3 in A').</explanation>
         </question>
         <question>
             <text>Which of the following is a singleton set?</text>
@@ -35,7 +35,7 @@
             <option id="C">{0, 1}</option>
             <option id="D">{}</option>
             <answer>A</answer>
-            <explanation>Only 2 is even prime. {2} is singleton.</explanation>
+            <explanation>A singleton set is a set containing exactly one element. The set of even prime numbers contains only the number \(2\) (since all other even numbers are divisible by 2 and thus composite), so \(\{2\}\) is a singleton set.</explanation>
         </question>
         <question>
             <text>The number of subsets of a set with n elements is:</text>
@@ -44,7 +44,7 @@
             <option id="C">2n</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>If a finite set \(A\) has \(n\) elements, each element has two choices (either it is included in a subset or excluded). By the fundamental counting principle, the total number of subsets of a set with \(n\) elements is \(2^n\).</explanation>
         </question>
         <question>
             <text>If A = {1, 2}, then the power set P(A) is:</text>
@@ -53,7 +53,7 @@
             <option id="C">{{1}, {2}, {1, 2}}</option>
             <option id="D">{1, 2}</option>
             <answer>A</answer>
-            <explanation>Set of all subsets.</explanation>
+            <explanation>The power set \(P(A)\) of a set \(A\) is the set of all possible subsets of \(A\). For \(A = \{1, 2\}\), the subsets are the empty set \(\{\}\), singletons \(\{1\}\) and \(\{2\}\), and the set itself \(\{1, 2\}\). Thus, \(P(A) = \{\{\}, \{1\}, \{2\}, \{1, 2\}\}\).</explanation>
         </question>
         <question>
             <text>A set which contains all the sets under consideration is called:</text>
@@ -62,7 +62,7 @@
             <option id="C">Super Set</option>
             <option id="D">Null Set</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>In set theory, a universal set is a larger set that contains all the elements and subsets under consideration for a given discussion or problem, typically denoted by \(U\).</explanation>
         </question>
         <question>
             <text>U = {1, 2, 3, 4, 5}, A = {1, 2}. Complement of A is:</text>
@@ -71,7 +71,7 @@
             <option id="C">{1, 2, 3}</option>
             <option id="D">{}</option>
             <answer>A</answer>
-            <explanation>U - A.</explanation>
+            <explanation>The complement of a set \(A\) with respect to a universal set \(U\) (denoted \(A'\) or \(U - A\)) consists of all elements of \(U\) that are not in \(A\). Given \(U = \{1, 2, 3, 4, 5\}\) and \(A = \{1, 2\}\), removing elements of \(A\) from \(U\) leaves \(\{3, 4, 5\}\).</explanation>
         </question>
         <question>
             <text>Union of sets A and B is denoted by:</text>
@@ -80,7 +80,7 @@
             <option id="C">A - B</option>
             <option id="D">A'</option>
             <answer>A</answer>
-            <explanation>Symbol.</explanation>
+            <explanation>The union of two sets \(A\) and \(B\) is the set of all elements that belong to \(A\) or to \(B\) (or to both). It is standardly denoted by the symbol \(\cup\), written as \(A \cup B\).</explanation>
         </question>
         <question>
             <text>Intersection of sets A and B is denoted by:</text>
@@ -89,7 +89,7 @@
             <option id="C">A - B</option>
             <option id="D">B'</option>
             <answer>A</answer>
-            <explanation>Inverted U.</explanation>
+            <explanation>The intersection of two sets \(A\) and \(B\) is the set of all elements that are common to both \(A\) and \(B\). It is standardly denoted by the intersection symbol \(\cap\) (an inverted 'U'), written as \(A \cap B\).</explanation>
         </question>
         <question>
             <text>Two sets A and B are disjoint if:</text>
@@ -98,21 +98,25 @@
             <option id="C">A = B</option>
             <option id="D">A - B = {}</option>
             <answer>A</answer>
-            <explanation>No common elements.</explanation>
+            <explanation>Two sets \(A\) and \(B\) are called disjoint if they have no elements in common, which means their intersection contains no elements, expressed mathematically as \(A \cap B = \emptyset\) or \(\{\}\).</explanation>
         </question>
         <question>
             <text>If A is a subset of B, then A U B is:</text>
+            <option id="A">B</option>
+            <option id="B">A</option>
             <option id="C">Null</option>
             <option id="D">Universal</option>
             <answer>A</answer>
-            <explanation>B contains A.</explanation>
+            <explanation>If set \(A\) is a subset of set \(B\) (\(A \subseteq B\)), every element of \(A\) is already contained in \(B\). Therefore, combining all elements of \(A\) and \(B\) via union yields the larger set \(B\), so \(A \cup B = B\).</explanation>
         </question>
         <question>
             <text>If A is a subset of B, then A n B is:</text>
+            <option id="A">A</option>
+            <option id="B">B</option>
             <option id="C">Null</option>
             <option id="D">Universal</option>
             <answer>A</answer>
-            <explanation>Common part is A.</explanation>
+            <explanation>If set \(A\) is a subset of set \(B\) (\(A \subseteq B\)), every element of \(A\) is also in \(B\). The intersection (common elements) of \(A\) and \(B\) is precisely the smaller set \(A\), so \(A \cap B = A\).</explanation>
         </question>
         <question>
             <text>Commutative law for union states:</text>
@@ -121,15 +125,16 @@
             <option id="C">A n B = B n A</option>
             <option id="D">A - B = B - A</option>
             <answer>A</answer>
-            <explanation>Order doesn't matter.</explanation>
+            <explanation>The commutative law for the union of sets states that the order of sets does not affect their combined elements, expressed algebraically as \(A \cup B = B \cup A\).</explanation>
         </question>
         <question>
             <text>Associative law for intersection:</text>
             <option id="A">(A n B) n C = A n (B n C)</option>
             <option id="B">A n B = B n A</option>
             <option id="C">A U B = B U A</option>
+            <option id="D">(A U B) U C = A U (B U C)</option>
             <answer>A</answer>
-            <explanation>Grouping.</explanation>
+            <explanation>The associative law for set intersection states that when taking the intersection of three sets, the grouping order does not change the result: \((A \cap B) \cap C = A \cap (B \cap C)\).</explanation>
         </question>
         <question>
             <text>Difference of sets A - B means:</text>
@@ -138,7 +143,7 @@
             <option id="C">Elements in both</option>
             <option id="D">Elements in neither</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>By definition, the difference of two sets \(A - B\) consists of all elements that belong to set \(A\) but do not belong to set \(B\). Thus, it filters out any elements of \(A\) that are also common in \(B\).</explanation>
         </question>
         <question>
             <text>Symmetric difference of two sets is denoted by:</text>
@@ -147,15 +152,16 @@
             <option id="C">A U B</option>
             <option id="D">A n B</option>
             <answer>A</answer>
-            <explanation>Triangle symbol.</explanation>
+            <explanation>The symmetric difference of two sets \(A\) and \(B\) represents the set containing elements which are in either of the sets, but not in their intersection. It is standardly denoted by the symbol \(A \Delta B\).</explanation>
         </question>
         <question>
             <text>De Morgan's First Law:</text>
             <option id="A">(A U B)' = A' n B'</option>
             <option id="B">(A U B)' = A' U B'</option>
             <option id="C">(A n B)' = A' n B'</option>
+            <option id="D">(A n B)' = A' U B'</option>
             <answer>A</answer>
-            <explanation>Complement of union is intersection of complements.</explanation>
+            <explanation>According to De Morgan's First Law in set theory, the complement of the union of two sets is equal to the intersection of their individual complements, given by \((A \cup B)' = A' \cap B'\). This fundamental property relates union, intersection, and complement operations.</explanation>
         </question>
         <question>
             <text>Set builder form of {2, 4, 6, 8} is:</text>
@@ -164,15 +170,16 @@
             <option id="C">{x : x is natural number}</option>
             <option id="D">{2n}</option>
             <answer>A</answer>
-            <explanation>Precise definition.</explanation>
+            <explanation>In set builder form, a set is described by a property that its members must satisfy. For the set \(\{2, 4, 6, 8\}\), each element is an even positive multiple of natural numbers up to \(4\), represented as \(\{x : x = 2n, n \in \mathbb{N}, n \le 4\}\).</explanation>
         </question>
         <question>
             <text>Roster form of {x : x is an integer and -3 &lt; x &lt; 7}:</text>
             <option id="A">{-2, -1, 0, 1, 2, 3, 4, 5, 6}</option>
             <option id="B">{-3, -2, 0, ... 7}</option>
             <option id="C">{-2, -1, ... 7}</option>
+            <option id="D">{-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7}</option>
             <answer>A</answer>
-            <explanation>Strict inequality.</explanation>
+            <explanation>The roster form lists all elements of the set explicitly. For integers satisfying \(-3 &lt; x &lt; 7\), the integers strictly greater than \(-3\) and strictly less than \(7\) are \(\{-2, -1, 0, 1, 2, 3, 4, 5, 6\}\).</explanation>
         </question>
         <question>
             <text>Which is an infinite set?</text>
@@ -181,15 +188,16 @@
             <option id="C">Set of leaves on a tree</option>
             <option id="D">Set of stars (finite observable)</option>
             <answer>A</answer>
-            <explanation>Uncountable.</explanation>
+            <explanation>An infinite set has an unending number of elements that cannot be put into a one-to-one correspondence with a finite natural number segment. The set of points on a line contains uncountably infinitely many points, making it an infinite set.</explanation>
         </question>
         <question>
             <text>A = {1, 2}, B = {1, 2, 3}. Is A a subset of B?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Improper</option>
+            <option id="D">Equal</option>
             <answer>A</answer>
-            <explanation>Every element of A is in B.</explanation>
+            <explanation>A set \(A\) is a subset of set \(B\) if every element of \(A\) is also an element of \(B\). Since every element of \(\{1, 2\}\) is present in \(\{1, 2, 3\}\), \(A\) is indeed a subset of \(B\), so the answer is Yes.</explanation>
         </question>
         <question>
             <text>Empty set is subset of:</text>
@@ -198,7 +206,7 @@
             <option id="C">Only finite sets</option>
             <option id="D">No set</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>By universal convention in set theory, the empty set (\(\emptyset\)) contains no elements, meaning vacuously all its elements belong to any given set \(A\). Therefore, the empty set is a subset of every set.</explanation>
         </question>
         <question>
             <text>Assume A = B. Then:</text>
@@ -207,7 +215,7 @@
             <option id="C">Neither</option>
             <option id="D">Disjoint</option>
             <answer>A</answer>
-            <explanation>Equality definition.</explanation>
+            <explanation>Two sets \(A\) and \(B\) are equal (\(A = B\)) if and only if every element of \(A\) is in \(B\) and every element of \(B\) is in \(A\). This is equivalently expressed as \(A \subseteq B\) and \(B \subseteq A\).</explanation>
         </question>
         <question>
             <text>Number of elements in power set of null set:</text>
@@ -216,23 +224,25 @@
             <option id="C">2</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>2^0 = 1.</explanation>
+            <explanation>The power set of any set \(S\) is the set of all subsets of \(S\). For the null set \(\emptyset\), its only subset is \(\emptyset\) itself, so its power set is \(\{\emptyset\}\), which contains exactly \(1\) element (\(2^0 = 1\)).</explanation>
         </question>
         <question>
             <text>Interval [a, b] represents:</text>
             <option id="A">{x : a &lt;= x &lt;= b}</option>
             <option id="B">{x : a &lt; x &lt; b}</option>
             <option id="C">{x : a &lt;= x &lt; b}</option>
+            <option id="D">{x : a &lt; x &lt;= b}</option>
             <answer>A</answer>
-            <explanation>Closed interval.</explanation>
+            <explanation>A closed interval includes its endpoints and is denoted by square brackets \([a, b]\). In set-builder notation, it is written as \(\{x : a \le x \le b\}\), incorporating both boundary values.</explanation>
         </question>
         <question>
             <text>Interval (a, b) represents:</text>
             <option id="A">{x : a &lt; x &lt; b}</option>
             <option id="B">{x : a &lt;= x &lt;= b}</option>
             <option id="C">Closed</option>
+            <option id="D">{x : a &lt;= x &lt; b}</option>
             <answer>A</answer>
-            <explanation>Open interval.</explanation>
+            <explanation>An open interval excludes its endpoints and is represented by parentheses \((a, b)\). In set-builder form, it is defined strictly as \(\{x : a &lt; x &lt; b\}\) without equality at the boundaries.</explanation>
         </question>
         <question>
             <text>Venn diagrams were named after:</text>
@@ -241,7 +251,7 @@
             <option id="C">Cantor</option>
             <option id="D">Newton</option>
             <answer>A</answer>
-            <explanation>English logician.</explanation>
+            <explanation>Venn diagrams were introduced and popularized by the English logician and philosopher John Venn in 1880 to graphically illustrate logical relationships between sets.</explanation>
             <image>/question-images/enriched/sets/sets_q28.svg</image>
         </question>
         <question>
@@ -251,7 +261,7 @@
             <option id="C">Triangle</option>
             <option id="D">Square</option>
             <answer>A</answer>
-            <explanation>Convention.</explanation>
+            <explanation>In standard Venn diagrams, the universal set is conventionally represented by a closed rectangular region, while subsets within it are represented by circular or enclosed regions.</explanation>
             <image>/question-images/enriched/sets/sets_q29.svg</image>
         </question>
         <question>
@@ -259,39 +269,45 @@
             <option id="A">A U A = A</option>
             <option id="B">A U A = U</option>
             <option id="C">A U A = {}</option>
+            <option id="D">A U A = A'</option>
             <answer>A</answer>
-            <explanation>Union with self.</explanation>
+            <explanation>The idempotent law for set union states that the union of a set with itself yields the same set: \(A \cup A = A\). Repeating elements under union operation does not change the set.</explanation>
         </question>
         <question>
             <text>Law of Identity (Union):</text>
             <option id="A">A U {} = A</option>
             <option id="B">A U U = A</option>
             <option id="C">A U {} = {}</option>
+            <option id="D">A U U = {}</option>
             <answer>A</answer>
-            <explanation>Identity element is null set.</explanation>
+            <explanation>The identity law for union states that taking the union of any set \(A\) with the empty set \(\emptyset\) leaves the set unchanged: \(A \cup \emptyset = A\). Here the empty set acts as the identity element for union.</explanation>
         </question>
         <question>
             <text>Law of U:</text>
             <option id="A">A U U = U</option>
             <option id="B">A U U = A</option>
             <option id="C">Null</option>
+            <option id="D">A U U = {}</option>
             <answer>A</answer>
-            <explanation>Domination.</explanation>
+            <explanation>The domination law (or law of universal set) states that the union of any set \(A\) with the universal set \(U\) results in the universal set itself: \(A \cup U = U\).</explanation>
         </question>
         <question>
             <text>Distributive Law (Union over Intersection):</text>
             <option id="A">A U (B n C) = (A U B) n (A U C)</option>
             <option id="B">A U (B n C) = (A U B) U C</option>
             <option id="C">A U B</option>
+            <option id="D">(A U B) n C</option>
             <answer>A</answer>
-            <explanation>Expands like multiplication.</explanation>
+            <explanation>The distributive law of union over intersection states that set union distributes across intersection, following the algebraic expansion rule: \(A \cup (B \cap C) = (A \cup B) \cap (A \cup C)\).</explanation>
         </question>
         <question>
             <text>Complement of Universal set is:</text>
             <option id="A">Null set</option>
             <option id="B">Universal set</option>
+            <option id="C">Set A</option>
+            <option id="D">Complement of A</option>
             <answer>A</answer>
-            <explanation>U' = {}.</explanation>
+            <explanation>The complement of the universal set \(U\) contains all elements in \(U\) that are not in \(U\), which is none. Thus, the complement of the universal set is the null (empty) set.</explanation>
         </question>
         <question>
             <text>Double Complement Law:</text>
@@ -300,15 +316,16 @@
             <option id="C">U</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Returns to original.</explanation>
+            <explanation>The double complement law states that taking the complement of the complement of a set \(A\) returns the original set itself: \((A')' = A\). This mirrors logical double negation.</explanation>
         </question>
         <question>
             <text>n(A U B) formula:</text>
             <option id="A">n(A) + n(B) - n(A n B)</option>
             <option id="B">n(A) + n(B)</option>
             <option id="C">n(A) - n(B)</option>
+            <option id="D">n(A) * n(B)</option>
             <answer>A</answer>
-            <explanation>Inclusion-Exclusion.</explanation>
+            <explanation>The fundamental counting principle (inclusion-exclusion principle) for the union of two finite sets is given by \(n(A \cup B) = n(A) + n(B) - n(A \cap B)\), which avoids double counting the overlapping elements.</explanation>
         </question>
         <question>
             <text>If A and B are disjoint, n(A U B) is:</text>
@@ -317,15 +334,16 @@
             <option id="C">0</option>
             <option id="D">n(A) - n(B)</option>
             <answer>A</answer>
-            <explanation>Intersection is zero.</explanation>
+            <explanation>If two sets \(A\) and \(B\) are disjoint, their intersection is empty, so \(n(A \cap B) = 0\). Substituting this into the inclusion-exclusion formula gives \(n(A \cup B) = n(A) + n(B)\).</explanation>
         </question>
         <question>
             <text>Set of letters in "BETTER":</text>
             <option id="A">{B, E, T, R}</option>
             <option id="B">{B, E, T, T, E, R}</option>
             <option id="C">{B, E, T}</option>
+            <option id="D">{E, T, R}</option>
             <answer>A</answer>
-            <explanation>No repetition.</explanation>
+            <explanation>In roster form, elements in a set are distinct and listed without repetition. For the word \"BETTER\", the unique letters are \(\text{B}, \text{E}, \text{T}, \text{R}\), yielding \(\{B, E, T, R\}\).</explanation>
         </question>
         <question>
             <text>Which is finite?</text>
@@ -334,7 +352,7 @@
             <option id="C">Set of real numbers</option>
             <option id="D">Lines parallel to x-axis</option>
             <answer>A</answer>
-            <explanation>Countable and bounded.</explanation>
+            <explanation>A finite set has a countable, bounded number of elements. The set \(\{x \in \mathbb{N} : x &lt; 100\}\) contains precisely \(99\) positive integers, making it a finite set, unlike infinite number systems.</explanation>
         </question>
         <question>
             <text>Set {1, 2, 3} and {2, 1, 3} are:</text>
@@ -343,7 +361,7 @@
             <option id="C">Disjoint</option>
             <option id="D">Distinct</option>
             <answer>A</answer>
-            <explanation>Order doesn't matter.</explanation>
+            <explanation>Two sets are equal if they have exactly the same elements, regardless of the order in which they are written. Here, both sets contain the elements 1, 2, and 3, making them equal sets under standard set theory definitions.</explanation>
         </question>
         <question id="gen_math_venn_0">
             <text>Which set expression corresponds to the shaded region shown in the Venn diagram?</text>
@@ -474,7 +492,7 @@
             <option id="C">{1, 2, 3, 4}</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Cartesian product.</explanation>
+            <explanation>The Cartesian product of two sets A and B, denoted as $A \times B$, is the set of all ordered pairs \((a, b)\) where \(a \in A\) and \(b \in B\). For \(A = \{1, 2\}\) and \(B = \{3, 4\}\), we pair each element of A with every element of B.</explanation>
         </question>
         <question>
             <text>If n(A) = 3, n(B) = 2. Number of elements in A x B?</text>
@@ -483,7 +501,7 @@
             <option id="C">9</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>3 * 2 = 6.</explanation>
+            <explanation>The number of elements in the Cartesian product of two finite sets is given by \(n(A \times B) = n(A) \times n(B)\). Substituting the given values, \(3 \times 2 = 6\), which gives the total number of ordered pairs.</explanation>
         </question>
         <question>
             <text>In a group of 400 people, 250 speak Hindi, 200 speak English. How many speak both?</text>
@@ -492,21 +510,25 @@
             <option id="C">150</option>
             <option id="D">450</option>
             <answer>A</answer>
-            <explanation>n(Both) = n(H)+n(E)-n(Total) = 250+200-400 = 50.</explanation>
+            <explanation>Using the principle of inclusion-exclusion, \(n(H \cup E) = n(H) + n(E) - n(H \cap E)\). Rearranging for the intersection gives \(n(H \cap E) = 250 + 200 - 400 = 50\) people who speak both languages.</explanation>
         </question>
         <question>
             <text>If A subset B, then A n B is:</text>
+            <option id="A">A</option>
+            <option id="B">B</option>
             <option id="C">Null</option>
             <option id="D">U</option>
             <answer>A</answer>
-            <explanation>Intersection is smaller set.</explanation>
+            <explanation>When set A is a subset of set B (\(A \subseteq B\)), every element of A is also an element of B. Therefore, their intersection \(A \cap B\) consists precisely of the elements common to both, which is simply set A.</explanation>
         </question>
         <question>
             <text>If A subset B, then A U B is:</text>
+            <option id="A">B</option>
+            <option id="B">A</option>
             <option id="C">Null</option>
             <option id="D">U</option>
             <answer>A</answer>
-            <explanation>Union is larger set.</explanation>
+            <explanation>If set A is a subset of set B (\(A \subseteq B\)), every element of A is contained within B. Consequently, their union \(A \cup B\) encompasses all elements from both sets, resulting in the larger set B.</explanation>
         </question>
         <question>
             <text>Representation of (A U B)' in Venn diagram:</text>
@@ -515,7 +537,7 @@
             <option id="C">Region A only</option>
             <option id="D">Region B only</option>
             <answer>A</answer>
-            <explanation>Complement of union.</explanation>
+            <explanation>By De Morgan's laws, \((A \cup B)' = A' \cap B'\), which represents the set of elements belonging to neither A nor B. On a Venn diagram, this corresponds to the entire region situated outside both circles U.</explanation>
             <explanationImage>/question-images/enriched/sets/sets_q46.svg</explanationImage>
         </question>
         <question>
@@ -525,7 +547,7 @@
             <option id="C">Multiples of 5</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>LCM of 3 and 5.</explanation>
+            <explanation>The intersection of the set of multiples of 3 and multiples of 5 consists of numbers that are divisible by both 3 and 5. Since 3 and 5 are coprime, their common multiples are the multiples of their least common multiple, which is 15.</explanation>
         </question>
         <question>
             <text>Number of proper subsets of set {1, 2, 3}:</text>
@@ -534,7 +556,7 @@
             <option id="C">6</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>2^n - 1 = 8 - 1 = 7.</explanation>
+            <explanation>For a finite set with \(n\) elements, the total number of subsets is \(2^n\) and the number of proper subsets is \(2^n - 1\). For a set with 3 elements, \(2^3 - 1 = 8 - 1 = 7\) proper subsets.</explanation>
         </question>
         <question>
             <text>If A = {a, b}, B = {a, b, c}. A U B = ?</text>
@@ -543,7 +565,7 @@
             <option id="C">{a, c}</option>
             <option id="D">{c}</option>
             <answer>A</answer>
-            <explanation>Combination.</explanation>
+            <explanation>The union of two sets contains all distinct elements belonging to either set without duplication. Combining \(A = \{a, b\}\) and \(B = \{a, b, c\}\) yields the set \(\{a, b, c\}\) since duplicate elements are listed only once.</explanation>
         </question>
         <question>
             <text>If A = {x : x^2 - 5x + 6 = 0}, B = {2, 4}. A U B = ?</text>
@@ -552,7 +574,7 @@
             <option id="C">{2, 4}</option>
             <option id="D">{2, 3, 4, 6}</option>
             <answer>A</answer>
-            <explanation>A={2,3}. A U B = {2,3,4}.</explanation>
+            <explanation>Solving the quadratic equation \(x^2 - 5x + 6 = 0\) gives roots \(x = 2\) and \(x = 3\), so \(A = \{2, 3\}\). Given \(B = \{2, 4\}\), their union \(A \cup B\) combines all elements to form \(\{2, 3, 4\}\).</explanation>
         </question>
         <question>
             <text>n(A)=20, n(B)=35, n(A n B)=10. n(A U B)?</text>
@@ -561,7 +583,7 @@
             <option id="C">65</option>
             <option id="D">30</option>
             <answer>A</answer>
-            <explanation>20+35-10=45.</explanation>
+            <explanation>Using the fundamental cardinality formula \(n(A \cup B) = n(A) + n(B) - n(A \cap B)\), we substitute the given values: \(20 + 35 - 10 = 45\). This gives the correct number of elements in the union.</explanation>
         </question>
         <question>
             <text>If A and B are sets, A - B is equal to:</text>
@@ -570,7 +592,7 @@
             <option id="C">A' n B</option>
             <option id="D">B - A</option>
             <answer>A</answer>
-            <explanation>Set difference identity.</explanation>
+            <explanation>The set difference \(A - B\) represents elements that belong to set A but not to set B. In set identity terms, this is equivalently expressed as the intersection of A with the complement of B, written as \(A \cap B'\).</explanation>
         </question>
         <question>
             <text>Symmetric difference A delta B is equal to:</text>
@@ -579,7 +601,7 @@
             <option id="C">A U B</option>
             <option id="D">A n B</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The symmetric difference of two sets A and B, denoted as \(A \Delta B\), contains elements that are in either set but not in their intersection. This is defined structurally as the union of the two disjoint set differences \((A - B) \cup (B - A)\).</explanation>
         </question>
         <question>
             <text>Assume U={1..10}, A={1,2,5}, B={6,7}. A n B'?</text>
@@ -588,7 +610,7 @@
             <option id="C">{1..10}</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>B' includes A. Intersection is A.</explanation>
+            <explanation>Given \(U = \{1, 2, \dots, 10\}\), \(A = \{1, 2, 5\}\), and \(B = \{6, 7\}\), the complement \(B' = U - B\) contains all elements except 6 and 7, which notably includes all elements of A. Thus, the intersection \(A \cap B'\) simplifies directly to set A.</explanation>
         </question>
         <question>
             <text>If A = {1, 2, 3, 4}, B = {3, 4, 5, 6}. A - B = ?</text>
@@ -597,15 +619,16 @@
             <option id="C">{5, 6}</option>
             <option id="D">{1, 2, 3, 4}</option>
             <answer>A</answer>
-            <explanation>Remove B elements from A.</explanation>
+            <explanation>The set difference \(A - B\) removes any elements present in B from set A. For \(A = \{1, 2, 3, 4\}\) and \(B = \{3, 4, 5, 6\}\), removing 3 and 4 leaves the remaining unique elements \(\{1, 2\}\).</explanation>
         </question>
         <question>
             <text>If A = {1, 2, 3, 4}, B = {3, 4, 5, 6}. B - A = ?</text>
             <option id="A">{5, 6}</option>
             <option id="B">{1, 2}</option>
             <option id="C">{3, 4}</option>
+            <option id="D">{1, 3, 5}</option>
             <answer>A</answer>
-            <explanation>Remove A elements from B.</explanation>
+            <explanation>The set difference \(B - A\) consists of all elements in B that are not in A. Subtracting elements \(\{1, 2, 3, 4\}\) from \(\{3, 4, 5, 6\}\) leaves the remaining elements \(\{5, 6\}\).</explanation>
         </question>
         <question>
             <text>Interval [-3, 5) contains:</text>
@@ -614,15 +637,16 @@
             <option id="C">Both</option>
             <option id="D">Neither</option>
             <answer>A</answer>
-            <explanation>Left closed, right open.</explanation>
+            <explanation>A half-open interval like \([-3, 5)\) includes all real numbers from \(-3\) up to but not including \(5\). Therefore, the left endpoint \(-3\) is included in the set, while the right endpoint \(5\) is strictly excluded.</explanation>
         </question>
         <question>
             <text>Length of interval [a, b] is:</text>
             <option id="A">b - a</option>
             <option id="B">a - b</option>
             <option id="C">b + a</option>
+            <option id="D">a \times b</option>
             <answer>A</answer>
-            <explanation>Difference.</explanation>
+            <explanation>The length of any real interval defined by endpoints \(a\) and \(b\) (where \(a \le b\)) is measured by the absolute difference between its upper and lower bounds, which is given by \(b - a\).</explanation>
         </question>
         <question>
             <text>If A is set of letters of "ALLOY" and B is set of letters of "LOYAL", then:</text>
@@ -631,7 +655,7 @@
             <option id="C">B subset A</option>
             <option id="D">Disjoint</option>
             <answer>A</answer>
-            <explanation>Both {A, L, O, Y}.</explanation>
+            <explanation>In set theory, duplicate elements are ignored, so the set of letters in \"ALLOY\" is \(\{A, L, O, Y\}\) and in \"LOYAL\" is \(\{L, O, Y, A\}\). Since both sets contain the exact same elements, \(A = B\).</explanation>
         </question>
         <question>
             <text>Power set of {a, b, c} has how many elements?</text>
@@ -640,23 +664,25 @@
             <option id="C">6</option>
             <option id="D">16</option>
             <answer>A</answer>
-            <explanation>2^3 = 8.</explanation>
+            <explanation>The power set of a set is the collection of all its subsets, and its cardinality is given by \(2^n\) where \(n\) is the number of elements. For a set with 3 elements, the power set contains \(2^3 = 8\) distinct elements.</explanation>
         </question>
         <question>
             <text>Consider A = {1}. {1} is _ of A.</text>
             <option id="A">Subset</option>
             <option id="B">Element</option>
             <option id="C">Proper subset</option>
+            <option id="D">Superset</option>
             <answer>A</answer>
-            <explanation>Set contains element 1.</explanation>
+            <explanation>For set \(A = \{1\}\), the individual number 1 is an element of A, whereas the set \(\{1\}\) containing 1 is formed by taking subsets. Since every element of \(\{1\}\) belongs to A, \(\{1\}\) acts as a subset of A.</explanation>
         </question>
         <question>
             <text>Consider A = {{1}}. {1} is _ of A.</text>
             <option id="A">Element</option>
             <option id="B">Subset</option>
             <option id="C">Not related</option>
+            <option id="D">Proper subset</option>
             <answer>A</answer>
-            <explanation>Set contains set {1}.</explanation>
+            <explanation>In the set \(A = \{\{1\}\}\), the primary element contained within the outer braces is the set \(\{1\}\). Therefore, \(\{1\}\) bears the relation of being an element of set A rather than a subset.</explanation>
         </question>
         <question>
             <text>If n(A)=4, n(B)=3, n(A x B x C)=24, then n(C)=?</text>
@@ -665,7 +691,7 @@
             <option id="C">4</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>4*3*C = 24. 12C = 24. C=2.</explanation>
+            <explanation>The cardinality rule for Cartesian products of three sets states that \(n(A \times B \times C) = n(A) \times n(B) \times n(C)\). Substituting the given numbers, \(4 \times 3 \times n(C) = 24\), which simplifies to \(12 \times n(C) = 24\), yielding \(n(C) = 2\).</explanation>
         </question>
         <question>
             <text>A = {x : x is real, x^2 + 1 = 0}. A is:</text>
@@ -674,39 +700,43 @@
             <option id="C">{1, -1}</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>No real solution.</explanation>
+            <explanation>The equation \(x^2 + 1 = 0\) implies \(x^2 = -1\), which has no solutions in the set of real numbers. Therefore, set \(A\) contains no elements and is an empty set (or null set).</explanation>
         </question>
         <question>
             <text>A' U A = ?</text>
             <option id="A">U</option>
+            <option id="B">A</option>
             <option id="C">Null</option>
             <option id="D">A'</option>
             <answer>A</answer>
-            <explanation>Everything.</explanation>
+            <explanation>The union of any set \(A\) with its complement \(A'\) contains all elements in the universal set \(U\). By definition, \(A' \cup A = U\) because every element either belongs to \(A\) or does not belong to \(A\).</explanation>
         </question>
         <question>
             <text>A' n A = ?</text>
             <option id="A">Null</option>
             <option id="B">U</option>
+            <option id="C">A</option>
             <option id="D">A'</option>
             <answer>A</answer>
-            <explanation>Nothing.</explanation>
+            <explanation>The intersection of any set \(A\) with its complement \(A'\) contains no common elements since nothing can simultaneously belong to a set and its complement. Hence, \(A' \cap A\) is the null set (\(\phi\)).</explanation>
         </question>
         <question>
             <text>(A')' is equal to:</text>
+            <option id="A">A</option>
             <option id="B">A'</option>
             <option id="C">U</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Involution.</explanation>
+            <explanation>By the law of complementation (involution law), the complement of the complement of a set \(A\) returns the original set itself. Thus, \((A')' = A\) for any subset \(A\) of universal set \(U\).</explanation>
         </question>
         <question>
             <text>n(A U B U C) expansion starts with:</text>
             <option id="A">n(A)+n(B)+n(C)</option>
             <option id="B">n(A)n(B)n(C)</option>
             <option id="C">n(A)+n(B)</option>
+            <option id="D">n(A)n(B)+n(C)</option>
             <answer>A</answer>
-            <explanation>First terms.</explanation>
+            <explanation>The cardinality formula for the union of three sets begins with the sum of individual cardinalities, \(n(A) + n(B) + n(C)\), before subtracting pairwise intersections and adding back the triple intersection.</explanation>
         </question>
         <question>
             <text>If A = {1, 2, 3, 4}, number of non-empty proper subsets?</text>
@@ -715,7 +745,7 @@
             <option id="C">16</option>
             <option id="D">13</option>
             <answer>A</answer>
-            <explanation>2^4 - 2 (empty and self) = 14.</explanation>
+            <explanation>For a set with \(n = 4\) elements, the total number of subsets is \(2^4 = 16\). Excluding the empty set and the set itself gives the number of non-proper or proper subsets, but non-empty proper subsets excludes the empty set and the set itself, yielding \(16 - 2 = 14\).</explanation>
         </question>
         <question>
             <text>Which is false?</text>
@@ -724,7 +754,7 @@
             <option id="C">A n B = B n A</option>
             <option id="D">(A')' = A</option>
             <answer>A</answer>
-            <explanation>Subtraction not commutative.</explanation>
+            <explanation>Set subtraction is not commutative; \(A - B\) represents elements in \(A\) but not in \(B\), which generally differs from \(B - A\). Hence, \(A - B = B - A\) is false except when \(A = B\).</explanation>
         </question>
         <question>
             <text>If A = {1, 2, 3}, B = {3, 4, 5}. (A U B) - (A n B) = ?</text>
@@ -733,23 +763,25 @@
             <option id="C">{1, 2, 3, 4, 5}</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Symmetric diff. 1,2,4,5.</explanation>
+            <explanation>Symmetric difference \((A \cup B) - (A \cap B)\) includes elements belonging to either \(A\) or \(B\) but not both. For \(A = \{1,2,3\}\) and \(B = \{3,4,5\}\), the union is \(\{1,2,3,4,5\}\) and intersection is \(\{3\}\), leaving \(\{1,2,4,5\}\).</explanation>
         </question>
         <question>
             <text>Equivalent sets have:</text>
             <option id="A">Same number of elements</option>
             <option id="B">Same elements</option>
             <option id="C">Same subset</option>
+            <option id="D">Different cardinality</option>
             <answer>A</answer>
-            <explanation>Cardinality.</explanation>
+            <explanation>Two sets are said to be equivalent if they have the exact same cardinality, meaning they contain the same number of elements, even if the elements themselves differ.</explanation>
         </question>
         <question>
             <text>Equal sets have:</text>
             <option id="A">Exactly same elements</option>
             <option id="B">Same number</option>
             <option id="C">Same types</option>
+            <option id="D">Disjoint elements</option>
             <answer>A</answer>
-            <explanation>Equality.</explanation>
+            <explanation>Two sets are equal if and only if they possess the exact same elements, such that every element of \(A\) is in \(B\) and every element of \(B\) is in \(A\).</explanation>
         </question>
         <question>
             <text>Which is a subset of {1, 2, 3}?</text>
@@ -758,7 +790,7 @@
             <option id="C">{0, 1}</option>
             <option id="D">{3, 1, 2, 4}</option>
             <answer>A</answer>
-            <explanation>Only elements from set.</explanation>
+            <explanation>A set \(X\) is a subset of \(Y\) if every element of \(X\) is also an element of \(Y\). For \(\{1, 2, 3\}\), \(\{1, 2\}\) is a valid subset since both 1 and 2 belong to the parent set.</explanation>
         </question>
         <question>
             <text>Total number of subsets of a set with 0 elements?</text>
@@ -767,7 +799,7 @@
             <option id="C">2</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Empty set has 1 subset.</explanation>
+            <explanation>The total number of subsets of any set with \(n\) elements is \(2^n\). For a set with \(0\) elements (the empty set), \(2^0 = 1\), which corresponds to the empty set itself.</explanation>
         </question>
         <question>
             <text>If n(A)=100, n(B)=100, n(A n B)=50. n(A U B)?</text>
@@ -776,23 +808,25 @@
             <option id="C">100</option>
             <option id="D">50</option>
             <answer>A</answer>
-            <explanation>100+100-50 = 150.</explanation>
+            <explanation>Using the inclusion-exclusion principle, \(n(A \cup B) = n(A) + n(B) - n(A \cap B)\). Substituting the given values gives \(100 + 100 - 50 = 150\).</explanation>
         </question>
         <question>
             <text>A - (B U C) is equal to:</text>
             <option id="A">(A - B) n (A - C)</option>
             <option id="B">(A - B) U (A - C)</option>
             <option id="C">A - B - C</option>
+            <option id="D">(A U B) n C</option>
             <answer>A</answer>
-            <explanation>De Morgan analogue.</explanation>
+            <explanation>By De Morgan's laws applied to set differences, the complement of a union distributes over intersection: \(A - (B \cup C) = (A - B) \cap (A - C)\).</explanation>
         </question>
         <question>
             <text>A x {} = ?</text>
             <option id="A">{}</option>
+            <option id="B">A</option>
             <option id="C">{0}</option>
             <option id="D">U</option>
             <answer>A</answer>
-            <explanation>Cartesian product with empty set.</explanation>
+            <explanation>The Cartesian product of any set \(A\) with an empty set results in an empty set, because no ordered pairs can be formed without elements from the second set.</explanation>
         </question>
         <question>
             <text>If A = {x : x = 4n}, B = {x : x = 6n}. A n B?</text>
@@ -801,7 +835,7 @@
             <option id="C">{x : x = 2n}</option>
             <option id="D">{x : x = 10n}</option>
             <answer>A</answer>
-            <explanation>LCM of 4,6 is 12.</explanation>
+            <explanation>The intersection of sets defined by multiples \(A = \{x : x = 4n\}\) and \(B = \{x : x = 6n\}\) consists of common multiples, which are multiples of the least common multiple of 4 and 6, i.e., \(\text{LCM}(4,6) = 12\).</explanation>
         </question>
         <question>
             <text>Which set is finite?</text>
@@ -810,7 +844,7 @@
             <option id="C">{x : x is point on circle}</option>
             <option id="D">{x : x is integer}</option>
             <answer>A</answer>
-            <explanation>50 states.</explanation>
+            <explanation>A finite set has a countable, bounded number of elements. The set of states in the US contains exactly 50 elements, making it finite, whereas real numbers, points on a circle, and integers are infinite.</explanation>
         </question>
         <question id="gen_math_venn_12">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A ∩ B.</text>
@@ -820,17 +854,17 @@
             <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/B_-_A.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A ∩ B.</explanation>
+            <explanation>The intersection \(A \cap B\) represents the common region shared by both sets \(A\) and \(B\) in a Venn diagram, which corresponds to the overlapping middle section.</explanation>
         </question>
         <question id="gen_math_venn_13">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A ∪ B.</text>
             <image>/question-images/generated/math/venn_13.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_I_B.svg">Shaded region representing only the intersection</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg">Shaded region representing the outside of U</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg">Shaded region representing only A excluding B</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A ∪ B.</explanation>
+            <explanation>The union \(A \cup B\) represents the combination of all elements in set \(A\) and set \(B\), illustrated by shading both entire circles in the Venn diagram.</explanation>
         </question>
         <question id="gen_math_venn_14">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A - B.</text>
@@ -840,57 +874,57 @@
             <option id="C" image="/question-images/generated/math/venn_opts/B_-_A.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A - B.</explanation>
+            <explanation>The relative complement \(A - B\) contains elements that belong to set \(A\) but do not belong to set \(B\), shown by shading the portion of circle \(A\) that does not overlap with \(B\).</explanation>
         </question>
         <question id="gen_math_venn_15">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents B - A.</text>
             <image>/question-images/generated/math/venn_15.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/B_-_A.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_-_B.svg">Shaded region of A excluding B</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_I_B.svg">Shaded region of the entire union</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/A_U_B.svg">Shaded region outside U</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of B - A.</explanation>
+            <explanation>The relative complement \(B - A\) contains elements belonging to set \(B\) but not to set \(A\), represented by shading the portion of circle \(B\) outside the intersection with \(A\).</explanation>
         </question>
         <question id="gen_math_venn_16">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents (A ∪ B)'.</text>
             <image>/question-images/generated/math/venn_16.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_I_Bcomp.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/A_sym_B.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_I_Bcomp.svg">Shaded region inside the intersection</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_U_B.svg">Shaded region inside A only</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/A_sym_B.svg">Shaded region inside B only</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of (A ∪ B)'.</explanation>
+            <explanation>The complement of the union \((A \cup B)'\) represents all elements in the universal set \(U\) that are neither in \(A\) nor in \(B\), shown by shading everything outside both circles \(A\) and \(B\).</explanation>
         </question>
         <question id="gen_math_venn_17">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents (A ∩ B)'.</text>
             <image>/question-images/generated/math/venn_17.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/A_I_Bcomp.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg">Shaded region covering only the intersection</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg">Shaded region covering only A</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/A_I_B.svg">Shaded region covering only B</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of (A ∩ B)'.</explanation>
+            <explanation>The complement of the intersection \((A \cap B)'\) includes all elements of the universal set except those in the common overlap of \(A\) and \(B\), shading everything except the central intersection.</explanation>
         </question>
         <question id="gen_math_venn_18">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A Δ B.</text>
             <image>/question-images/generated/math/venn_18.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/A_sym_B.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_U_B.svg">Shaded region of the intersection only</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_I_B.svg">Shaded region of the entire union</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg">Shaded region outside A and B</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A Δ B.</explanation>
+            <explanation>The symmetric difference \(A \Delta B\) consists of elements that are in either \(A\) or \(B\) but not in their intersection, represented by shading both non-overlapping lobes of sets \(A\) and \(B\).</explanation>
         </question>
         <question id="gen_math_venn_19">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A ∩ B.</text>
             <image>/question-images/generated/math/venn_19.svg</image>
             <option id="A" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
-            <option id="B" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
-            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
-            <option id="D" image="/question-images/generated/math/venn_opts/B_-_A.svg" />
+            <option id="B" image="/question-images/generated/math/venn_opts/A_U_B.svg">A ∪ B</option>
+            <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg">A - B</option>
+            <option id="D" image="/question-images/generated/math/venn_opts/B_-_A.svg">B - A</option>
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A ∩ B.</explanation>
+            <explanation>The shaded region matches the definition of A ∩ B, representing the common intersection elements shared simultaneously by both sets A and B within the universal set U.</explanation>
         </question>
         <question id="gen_math_venn_20">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A ∪ B.</text>
@@ -900,7 +934,7 @@
             <option id="C" image="/question-images/generated/math/venn_opts/A_-_B.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A ∪ B.</explanation>
+            <explanation>The union of two sets A and B, denoted by \(A \cup B\), includes all elements belonging to either set A or set B or both. In a Venn diagram, this is represented by shading both entire circles of A and B completely.</explanation>
         </question>
         <question id="gen_math_venn_21">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents A - B.</text>
@@ -910,7 +944,7 @@
             <option id="C" image="/question-images/generated/math/venn_opts/B_-_A.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/A_U_Bcomp.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of A - B.</explanation>
+            <explanation>The set difference \(A - B\) comprises all elements that belong to set A but do not belong to set B. On a Venn diagram, this is represented by shading the portion of circle A that does not overlap with circle B.</explanation>
         </question>
         <question id="gen_math_venn_22">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents B - A.</text>
@@ -920,7 +954,7 @@
             <option id="C" image="/question-images/generated/math/venn_opts/A_I_B.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of B - A.</explanation>
+            <explanation>The set difference \(B - A\) contains all elements that belong to set B but not to set A. In a Venn diagram, this corresponds to shading the exclusive region of circle B outside the intersection with circle A.</explanation>
         </question>
         <question id="gen_math_venn_23">
             <text>Using the universal set U with subsets A and B, choose the Venn diagram whose shaded region accurately represents (A ∪ B)'.</text>
@@ -930,7 +964,7 @@
             <option id="C" image="/question-images/generated/math/venn_opts/A_U_B.svg" />
             <option id="D" image="/question-images/generated/math/venn_opts/A_sym_B.svg" />
             <answer>A</answer>
-            <explanation>The shaded region matches the definition of (A ∪ B)'.</explanation>
+            <explanation>By De Morgan's laws, the complement of the union \((A \cup B)'\) represents all elements in the universal set U that lie outside both sets A and B. The shaded region covers the outer universal area excluding circles A and B.</explanation>
         </question>
     </medium>
     <hard>
@@ -941,7 +975,7 @@
             <option id="C">15</option>
             <option id="D">45</option>
             <answer>A</answer>
-            <explanation>60 - (25+20-10) = 60 - 35 = 25.</explanation>
+            <explanation>Using the principle of inclusion-exclusion, \(n(C \cup T) = n(C) + n(T) - n(C \cap T) = 25 + 20 - 10 = 35\). The number of students playing neither is total students minus union, so \(60 - 35 = 25\).</explanation>
         </question>
         <question>
             <text>n(A)=3, n(B)=? knowing A x B has 15 elements?</text>
@@ -950,7 +984,7 @@
             <option id="C">12</option>
             <option id="D">45</option>
             <answer>A</answer>
-            <explanation>15/3 = 5.</explanation>
+            <explanation>The number of elements in the Cartesian product of two finite sets is given by \(n(A \times B) = n(A) \times n(B)\). Given \(n(A) = 3\) and \(n(A \times B) = 15\), we find \(n(B) = 15 / 3 = 5\).</explanation>
         </question>
         <question>
             <text>If A, B, C are sets such that A U B = A U C and A n B = A n C, then:</text>
@@ -959,7 +993,7 @@
             <option id="C">A = C</option>
             <option id="D">A = B = C</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>From the conditions \(A \cup B = A \cup C\) and \(A \cap B = A \cap C\), distributive laws and set properties imply that set B must be identical to set C, establishing uniqueness in set cancellation laws.</explanation>
         </question>
         <question>
             <text>In a survey of 400 students: 100 Apple, 150 Orange, 75 Banana. 25 A+O, 25 O+B, 20 A+B, 10 All three. How many None?</text>
@@ -968,7 +1002,7 @@
             <option id="C">100</option>
             <option id="D">200</option>
             <answer>A</answer>
-            <explanation>Inclusion-Exclusion Principle.</explanation>
+            <explanation>Using the inclusion-exclusion principle for three sets, the total union is \(100 + 150 + 75 - (25 + 25 + 20) + 10 = 265\). The number of students in none of the sets is \(400 - 265 = 135\).</explanation>
         </question>
         <question>
             <text>Number of elements in exactly two sets (from above data)?</text>
@@ -977,7 +1011,7 @@
             <option id="C">50</option>
             <option id="D">60</option>
             <answer>A</answer>
-            <explanation>Sum of (Intersection of pair - Intersection of all three).</explanation>
+            <explanation>The number of elements belonging to exactly two sets is calculated by subtracting three times the intersection of all three sets from the sum of pairwise intersections: \((25-10) + (25-10) + (20-10) = 15 + 15 + 10 = 40\).</explanation>
         </question>
         <question>
             <text>Number of subsets of A containing elements 1 and 2, where A={1,2,3,4,5}?</text>
@@ -986,7 +1020,7 @@
             <option id="C">32</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Specific elements fixed. Remaining 3 elements have 2^3 subsets.</explanation>
+            <explanation>When 2 specific elements out of 5 are fixed to be present in every subset, the remaining \(5 - 2 = 3\) elements can be chosen in \(2^3 = 8\) different ways, giving the exact count of valid subsets.</explanation>
         </question>
         <question>
             <text>If n(P(A)) = 256, n(A) = ?</text>
@@ -995,7 +1029,7 @@
             <option id="C">16</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>2^8 = 256.</explanation>
+            <explanation>The power set cardinality relation is \(n(P(A)) = 2^{n(A)}\). Since \(2^{n(A)} = 256 = 2^8\), it follows that \(n(A) = 8\).</explanation>
         </question>
         <question>
             <text>A = {1, 2, {3, 4}}, number of elements in P(A)?</text>
@@ -1004,7 +1038,7 @@
             <option id="C">4</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Set has 3 elements: 1, 2, {3,4}. 2^3 = 8.</explanation>
+            <explanation>The set \(A = \{1, 2, \{3, 4\}\}\) contains 3 distinct elements: 1, 2, and the set \(\{3, 4\}\). The number of subsets in its power set is \(2^3 = 8\).</explanation>
         </question>
         <question>
             <text>Two finite sets have m and n elements. Subsets of first is 112 more than second. Find m, n.</text>
@@ -1013,7 +1047,7 @@
             <option id="C">m=8, n=5</option>
             <option id="D">m=7, n=5</option>
             <answer>A</answer>
-            <explanation>2^7 - 2^4 = 128 - 16 = 112.</explanation>
+            <explanation>The difference between the number of subsets of two sets with cardinalities \(m\) and \(n\) is \(2^m - 2^n = 112\). Testing values, for \(m=7\) and \(n=4\), \(128 - 16 = 112\), which satisfies the equation.</explanation>
         </question>
         <question>
             <text>Set A has 3 elements, B has 6. Min elements in A U B?</text>
@@ -1022,7 +1056,7 @@
             <option id="C">9</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>If A subset B.</explanation>
+            <explanation>The minimum number of elements in the union of two sets A and B occurs when one set is a subset of the other. Thus, \(\min(n(A \cup B)) = \max(n(A), n(B)) = \max(3, 6) = 6\).</explanation>
         </question>
         <question>
             <text>Max elements in A U B (same A=3, B=6)?</text>
@@ -1031,7 +1065,7 @@
             <option id="C">3</option>
             <option id="D">18</option>
             <answer>A</answer>
-            <explanation>If disjoint.</explanation>
+            <explanation>The maximum number of elements in the union of two sets occurs when the sets are disjoint. Thus, \(\max(n(A \cup B)) = n(A) + n(B) = 3 + 6 = 9\).</explanation>
         </question>
         <question>
             <text>Min elements in A n B (same A=3, B=6)?</text>
@@ -1040,7 +1074,7 @@
             <option id="C">6</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Disjoint.</explanation>
+            <explanation>The minimum number of elements in the intersection of two sets occurs when they are disjoint, meaning they share no common elements, so \(\min(n(A \cap B)) = 0\).</explanation>
         </question>
         <question>
             <text>X and Y are sets. X n (Y U X)' equals:</text>
@@ -1049,7 +1083,7 @@
             <option id="C">Y</option>
             <option id="D">U</option>
             <answer>A</answer>
-            <explanation>X n Y' n X' = {} n Y' = {}.</explanation>
+            <explanation>Using set identities, \(X \cap (Y \cup X)' = X \cap (Y' \cap X') = (X \cap X') \cap Y' = \emptyset \cap Y' = \emptyset\) (Null set).</explanation>
         </question>
         <question>
             <text>Let A = {1,2,3...10}. Subsets containing at least one odd number?</text>
@@ -1058,7 +1092,7 @@
             <option id="C">512</option>
             <option id="D">990</option>
             <answer>A</answer>
-            <explanation>Total - All even.</explanation>
+            <explanation>Total subsets of \(A\) is \(2^{10} = 1024\). Subsets containing no odd numbers consist only of even numbers (5 evens), yielding \(2^5 = 32\) subsets. Thus, subsets with at least one odd number are \(1024 - 32 = 992\).</explanation>
         </question>
         <question>
             <text>Set A has m elements. Number of non-empty proper subsets?</text>
@@ -1067,7 +1101,7 @@
             <option id="C">2^m</option>
             <option id="D">2^m - 3</option>
             <answer>A</answer>
-            <explanation>Remove empty and self.</explanation>
+            <explanation>A set with \(m\) elements has \(2^m\) total subsets. Excluding the empty set and the set itself gives \(2^m - 2\) non-empty proper subsets.</explanation>
         </question>
         <question>
             <text>In a town of 10,000 families, 40% buy A, 20% buy B, 10% buy C. 5% A+B, 3% B+C, 4% A+C, 2% All. Num families buy only A?</text>
@@ -1076,7 +1110,7 @@
             <option id="C">3000</option>
             <option id="D">3500</option>
             <answer>A</answer>
-            <explanation>A_only = A - (A n B) - (A n C) + (A n B n C).</explanation>
+            <explanation>Using the formula for families buying only set A: \(A_{\text{only}} = A - (A \cap B) - (A \cap C) + (A \cap B \cap C) = 40 - 5 - 4 + 2 = 33\% = 3300\).</explanation>
         </question>
         <question>
             <text>From above town, num buy none?</text>
@@ -1085,7 +1119,7 @@
             <option id="C">10</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>Total Union = 40+20+10 - (5+3+4) + 2 = 70 - 12 + 2 = 60%. None = 40% = 4000.</explanation>
+            <explanation>The total union percentage is \(40 + 20 + 10 - (5 + 3 + 4) + 2 = 60\%\). The percentage buying none is \(100\% - 60\% = 40\%\), which equals 4000 families.</explanation>
         </question>
         <question>
             <text>A = {x : x^2 - 3x + 2 = 0}, B = {x : x^2 + 4x - 12 = 0}. A - B?</text>
@@ -1094,15 +1128,16 @@
             <option id="C">{1, 2}</option>
             <option id="D">{-6}</option>
             <answer>A</answer>
-            <explanation>A={1,2}. B={2,-6}. A-B={1}.</explanation>
+            <explanation>Solving \(x^2 - 3x + 2 = 0\) gives \(A = \{1, 2\}\). Solving \(x^2 + 4x - 12 = 0\) gives \(B = \{2, -6\}\). The set difference \(A - B\) is the set of elements in A not in B, resulting in \(\{1\}\).</explanation>
         </question>
         <question>
             <text>If P(A) = P(B), then:</text>
             <option id="A">A = B</option>
             <option id="B">A subset B</option>
             <option id="C">A disjoint B</option>
+            <option id="D">P(A ∩ B) = empty</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The power set of a set uniquely determines the original set because \(P(A) = P(B)\) implies that every subset of A is a subset of B and vice versa, leading directly to \(A = B\).</explanation>
         </question>
         <question>
             <text>Which represents shaded region A n B' in Venn?</text>
@@ -1111,7 +1146,7 @@
             <option id="C">A U B</option>
             <option id="D">Common</option>
             <answer>A</answer>
-            <explanation>Only A.</explanation>
+            <explanation>The relative complement A - B consists of elements belonging to set A but not to set B, which is precisely defined by the set-theoretic intersection A ∩ B'.</explanation>
             <image>/question-images/enriched/sets/sets_q100.svg</image>
         </question>
         <question>
@@ -1121,7 +1156,7 @@
             <option id="C">7</option>
             <option id="D">64</option>
             <answer>A</answer>
-            <explanation>Relations A-&gt;B.</explanation>
+            <explanation>The total number of relations from set A to set B is given by 2^(n(A) · n(B)), which evaluates to 2^(4 × 3) = 2^12 = 4096, representing the power set of the Cartesian product A × B.</explanation>
         </question>
         <question>
             <text>Out of 200 students, 35 failed Maths, 40 Science, 40 English. 20 M+S, 17 S+E, 15 M+E, 5 all. Failed in M only?</text>
@@ -1130,7 +1165,7 @@
             <option id="C">15</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>M_only.</explanation>
+            <explanation>Students failing Mathematics only are computed by subtracting those who failed Mathematics and at least one other subject: n(M) - n(M ∩ S) - n(M ∩ E) + n(M ∩ S ∩ E) = 35 - 20 - 15 + 5 = 5.</explanation>
         </question>
         <question>
             <text>In a group of 200 students, 35 failed Physics, 40 failed Chemistry, 40 failed Maths, 20 failed P&amp;C, 17 failed C&amp;M, 15 failed M&amp;P, and 5 failed all three. How many passed all 3 subjects?</text>
@@ -1139,7 +1174,7 @@
             <option id="C">68</option>
             <option id="D">100</option>
             <answer>B</answer>
-            <explanation>Total - Union of Failed.</explanation>
+            <explanation>Using the Principle of Inclusion-Exclusion, the number of students failing at least one subject is 35 + 40 + 40 - 20 - 17 - 15 + 5 = 68. Thus, the number passing all three subjects is total students minus failing union: 200 - 68 = 132.</explanation>
         </question>
         <question>
             <text>If X and Y are sets, X n (X U Y) is:</text>
@@ -1148,7 +1183,7 @@
             <option id="C">X U Y</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Absorption Law.</explanation>
+            <explanation>By the fundamental absorption law of set theory, the intersection of set X with the union of X and Y, expressed as X ∩ (X ∪ Y), always simplifies directly to X.</explanation>
         </question>
         <question>
             <text>Consider A = {phi, {phi}}. P(A) is:</text>
@@ -1157,7 +1192,7 @@
             <option id="C">4 elements</option>
             <option id="D">2 elements</option>
             <answer>A</answer>
-            <explanation>Power set construction.</explanation>
+            <explanation>Given A has 2 elements, its power set P(A) contains 2^2 = 4 subsets, formed by taking all combinations of elements of A, resulting in proper set representations.</explanation>
         </question>
         <question>
             <text>Number of elements in P(P(P(phi))):</text>
@@ -1166,7 +1201,7 @@
             <option id="C">1</option>
             <option id="D">16</option>
             <answer>A</answer>
-            <explanation>n(phi)=0. P(phi)=1. P(P)=2. P(P(P))=2^2=4.</explanation>
+            <explanation>The cardinality progresses iteratively: n(phi) = 0, so n(P(phi)) = 2^0 = 1, n(P(P(phi))) = 2^1 = 2, and finally n(P(P(P(phi)))) = 2^2 = 4 elements.</explanation>
         </question>
         <question>
             <text>Assume A = {1, 2, 3, 4}. Number of subsets with sum of elements = 5?</text>
@@ -1175,15 +1210,16 @@
             <option id="C">3</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Counting.</explanation>
+            <explanation>Checking all subsets of A = {1, 2, 3, 4}, the unique combinations whose element sums equal 5 are {1, 4} and {2, 3}, giving exactly 2 valid subsets.</explanation>
         </question>
         <question>
             <text>A = {1, 2}, B = {2, 1}, C = {1, 2, 2}. Which is true?</text>
             <option id="A">A = B = C</option>
             <option id="B">A != C</option>
             <option id="C">B != C</option>
+            <option id="D">A != B</option>
             <answer>A</answer>
-            <explanation>Repetition ignored.</explanation>
+            <explanation>Set equality is independent of element order and repetition; hence A = {1, 2}, B = {2, 1}, and C = {1, 2} (since duplicate elements are ignored) are identically equal sets.</explanation>
         </question>
         <question>
             <text>If A has n elements, how many relations on A?</text>
@@ -1192,7 +1228,7 @@
             <option id="C">n^2</option>
             <option id="D">2n</option>
             <answer>A</answer>
-            <explanation>Subset of A x A.</explanation>
+            <explanation>A relation on set A is any subset of the Cartesian product A × A. Since n(A × A) = n^2, the total number of subsets (relations) is 2^(n^2).</explanation>
         </question>
         <question>
             <text>Is Intersection distributive over Union?</text>
@@ -1201,7 +1237,7 @@
             <option id="C">Only for finite</option>
             <option id="D">Only for infinite</option>
             <answer>A</answer>
-            <explanation>Yes.</explanation>
+            <explanation>Intersection satisfies distributivity over union universally in set algebra, obeying the law A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) for any sets without restriction.</explanation>
         </question>
         <question>
             <text>If A delta B = A U B, then:</text>
@@ -1210,23 +1246,25 @@
             <option id="C">A subset B</option>
             <option id="D">B subset A</option>
             <answer>A</answer>
-            <explanation>Symmetric diff equals Union means Intersection empty.</explanation>
+            <explanation>The symmetric difference is A Δ B = (A ∪ B) - (A ∩ B). For this to equal A ∪ B, the subtracted intersection term must be the empty set, meaning A ∩ B = {}.</explanation>
         </question>
         <question>
             <text>Cartesian product A x B x C is set of:</text>
             <option id="A">Ordered triplets</option>
             <option id="B">Ordered pairs</option>
             <option id="C">Sets</option>
+            <option id="D">Scalars</option>
             <answer>A</answer>
-            <explanation>Geometry.</explanation>
+            <explanation>The Cartesian product of three sets A × B × C consists of all ordered triplets (a, b, c) where a in A, b in B, and c in C.</explanation>
         </question>
         <question>
             <text>Set of all triangles in a plane. R = {(T1, T2) : T1 congruent T2}. R is:</text>
             <option id="A">Equivalence Relation</option>
             <option id="B">Only reflexive</option>
             <option id="C">Only symmetric</option>
+            <option id="D">Only transitive</option>
             <answer>A</answer>
-            <explanation>Sets foundation for relations.</explanation>
+            <explanation>Congruence of triangles is reflexive, symmetric, and transitive, thereby forming a classic equivalence relation satisfying all three conditions in axiomatic set theory.</explanation>
             <explanationImage>/question-images/enriched/sets/sets_q113.svg</explanationImage>
         </question>
         <question>
@@ -1234,8 +1272,9 @@
             <option id="A">{}</option>
             <option id="B">{-1}</option>
             <option id="C">{1}</option>
+            <option id="D">{1, -1}</option>
             <answer>A</answer>
-            <explanation>A={1,-1}, B={1,-1}. Equal sets. Diff is null.</explanation>
+            <explanation>Solving over real numbers, A = {1, -1} and B = {1, -1}. Since sets A and B are identical, their symmetric difference A Δ B is the empty set.</explanation>
         </question>
         <question>
             <text>Number of reflexive relations on set with n elements?</text>
@@ -1244,7 +1283,7 @@
             <option id="C">2^(n^2)</option>
             <option id="D">n^2</option>
             <answer>A</answer>
-            <explanation>Diagonal fixed.</explanation>
+            <explanation>For a reflexive relation, all n diagonal elements of A × A must be included. The remaining n^2 - n pairs are free to be chosen or omitted, yielding 2^(n^2 - n) possible relations.</explanation>
         </question>
         <question>
             <text>If A U B = A n B, then:</text>
@@ -1253,7 +1292,7 @@
             <option id="C">Disjoint</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>Only if equal.</explanation>
+            <explanation>If the union of two sets equals their intersection, every element in A is in B and vice versa, which forces the sets to be equal (A = B).</explanation>
         </question>
         <question>
             <text>Which is correct Venn representation of A - B?</text>
@@ -1262,7 +1301,7 @@
             <option id="C">Circle B</option>
             <option id="D">Intersection</option>
             <answer>A</answer>
-            <explanation>Visual.</explanation>
+            <explanation>The set difference A - B represents elements in A exclusive of B, visualized in a Venn diagram as circle A minus the overlapping region shared with circle B.</explanation>
             <explanationImage>/question-images/enriched/sets/sets_q117.svg</explanationImage>
         </question>
         <question>
@@ -1270,8 +1309,9 @@
             <option id="A">One-to-one correspondence with N</option>
             <option id="B">Finite</option>
             <option id="C">R is countable</option>
+            <option id="D">Unbounded</option>
             <answer>A</answer>
-            <explanation>Set theory deep.</explanation>
+            <explanation>An infinite set is defined as countable if its elements can be placed in a bijective correspondence with the set of natural numbers N.</explanation>
         </question>
         <question>
             <text>Cardinality of Power set of Power set of {1}?</text>
@@ -1280,7 +1320,7 @@
             <option id="C">16</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>n=1 -&gt; P:2 -&gt; PP:4.</explanation>
+            <explanation>Let X = {1}, so n(X) = 1. The power set P(X) has 2^1 = 2 elements. The power set of the power set P(P(X)) has 2^2 = 4 elements.</explanation>
         </question>
         <question>
             <text>Which of the following sets is uncountable?</text>
@@ -1289,7 +1329,7 @@
             <option id="C">Z (Integers)</option>
             <option id="D">N (Naturals)</option>
             <answer>A</answer>
-            <explanation>Cantor's proof.</explanation>
+            <explanation>By Cantor's diagonal argument, the set of real numbers R cannot be put into one-to-one correspondence with natural numbers, making it strictly uncountable.</explanation>
         </question>
         <question id="gen_math_venn_24">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1299,7 +1339,7 @@
             <option id="C">(A ∩ B ∩ C)'</option>
             <option id="D">A - (B ∪ C)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches A ∩ (B ∪ C).</explanation>
+            <explanation>The shaded region captures set A intersecting the combined area of B and C, which is algebraically represented by A ∩ (B ∪ C).</explanation>
         </question>
         <question id="gen_math_venn_25">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1309,7 +1349,7 @@
             <option id="C">(B ∪ C) - A</option>
             <option id="D">A ∩ B'</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A - B) - C.</explanation>
+            <explanation>Subtracting both set B and set C successively from set A leaves only the portion of A disjoint from B and C, represented as (A - B) - C.</explanation>
         </question>
         <question id="gen_math_venn_26">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1319,7 +1359,7 @@
             <option id="C">A ∪ B ∪ C</option>
             <option id="D">(A ∩ B) - C</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches A ∩ B ∩ C.</explanation>
+            <explanation>The central overlapping region common to all three sets A, B, and C simultaneously is represented by the triple intersection A ∩ B ∩ C.</explanation>
         </question>
         <question id="gen_math_venn_27">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1329,7 +1369,7 @@
             <option id="C">(A ∩ B) - C</option>
             <option id="D">C - (A ∪ B)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A ∪ B) - C.</explanation>
+            <explanation>According to set theory and Venn diagram region analysis, the region representing elements in either A or B but excluding C is given by (A union B) minus C. The union A union B contains all elements of both sets, and subtracting C removes the intersection with C. Other options represent different set operations or intersections which do not match this specific shaded region.</explanation>
         </question>
         <question id="gen_math_venn_28">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1339,7 +1379,7 @@
             <option id="C">(B ∪ C) - A</option>
             <option id="D">B - (A ∪ C)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (B ∩ C) - A.</explanation>
+            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (B ∩ C) - A. This region belongs exclusively to the intersection of sets B and C while excluding all elements present in set A. Other options represent different set-theoretic operations such as total union exclusions or full intersections.</explanation>
         </question>
         <question id="gen_math_venn_29">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1349,7 +1389,7 @@
             <option id="C">A ∪ B ∪ C</option>
             <option id="D">(A ∪ B) - C</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A ∪ B ∪ C)'.</explanation>
+            <explanation>Based on de Morgan's laws and complement operations in set theory, the exterior region covering everything outside sets A, B, and C is represented by the complement of their union, denoted as (A union B union C) prime. The union contains all elements within the three sets, so its complement covers the universal set remainder.</explanation>
         </question>
         <question id="gen_math_venn_30">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1359,7 +1399,7 @@
             <option id="C">(A ∩ B ∩ C)'</option>
             <option id="D">A - (B ∪ C)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches A ∩ (B ∪ C).</explanation>
+            <explanation>From standard set identities and Venn diagram interpretation, the shaded region represents elements belonging to set A that also belong to the union of sets B and C, written as A intersection (B union C). This corresponds to the distributive property of intersection over union.</explanation>
         </question>
         <question id="gen_math_venn_31">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1369,7 +1409,7 @@
             <option id="C">(B ∪ C) - A</option>
             <option id="D">A ∩ B'</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A - B) - C.</explanation>
+            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A - B) - C, which removes all elements of B and C from set A, leaving only the strictly exclusive portion of set A.</explanation>
         </question>
         <question id="gen_math_venn_32">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1379,7 +1419,7 @@
             <option id="C">A ∪ B ∪ C</option>
             <option id="D">(A ∩ B) - C</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches A ∩ B ∩ C.</explanation>
+            <explanation>In a 3-set Venn diagram, the central region where all three circles overlap simultaneously represents the intersection of sets A, B, and C, denoted as A intersection B intersection C. This common region contains elements shared across all categories.</explanation>
         </question>
         <question id="gen_math_venn_33">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1389,7 +1429,7 @@
             <option id="C">(A ∩ B) - C</option>
             <option id="D">C - (A ∪ B)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A ∪ B) - C.</explanation>
+            <explanation>According to set theory principles, the region representing elements in either A or B while excluding C is given by (A union B) minus C. This combines the two sets and correctly subtracts the overlapping portion of C.</explanation>
         </question>
         <question id="gen_math_venn_34">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1399,7 +1439,7 @@
             <option id="C">(B ∪ C) - A</option>
             <option id="D">B - (A ∪ C)</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (B ∩ C) - A.</explanation>
+            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (B ∩ C) - A. This region belongs exclusively to multinomial intersections where set A is subtracted from the overlapping region of B and C. Other choices incorrectly include set A or evaluate unions.</explanation>
         </question>
         <question id="gen_math_venn_35">
             <text>Identify the exact 3-set Boolean expression represented by the shaded area in the Venn diagram shown.</text>
@@ -1409,7 +1449,7 @@
             <option id="C">A ∪ B ∪ C</option>
             <option id="D">(A ∪ B) - C</option>
             <answer>A</answer>
-            <explanation>Verifying all 8 disjoint regions (A, B, C) matches (A ∪ B ∪ C)'.</explanation>
+            <explanation>Based on complement laws, the region outside all three sets A, B, and C is represented by the complement of their union, written as (A union B union C) prime. This covers the universal set space excluding the three circles.</explanation>
         </question>
     </hard>
 </chapter>

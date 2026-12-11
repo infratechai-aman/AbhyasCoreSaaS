@@ -8,7 +8,7 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Standard limit.</explanation>
+            <explanation>The standard trigonometric limit \(\lim_{x \to 0} \frac{\sin x}{x} = 1\) is fundamental in calculus and can be evaluated using L'Hopital's rule or geometric proofs. Assuming zero or undefined ignores the small-angle approximation where \(\sin x \approx x\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q1.svg</explanationImage>
         </question>
         <question>
@@ -18,7 +18,7 @@
             <option id="C">0</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Definition of e.</explanation>
+            <explanation>The limit \(\lim_{x \to 0} (1+x)^{1/x}\) is the standard definition of the mathematical constant \(e\) (Euler's number, approximately \(2.718\)). Confusing it with \(1\) ignores the compounding growth behavior as the exponent approaches infinity.</explanation>
         </question>
         <question>
             <text>Limit of tan(x)/x as x approaches 0 is:</text>
@@ -27,7 +27,7 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Standard limit.</explanation>
+            <explanation>Using the trigonometric identity \(\tan x = \frac{\sin x}{\cos x}\), the limit \(\lim_{x \to 0} \frac{\tan x}{x}\) evaluates to \(1\) since \(\lim_{x \to 0}\frac{\sin x}{x} = 1\) and \(\lim_{x \to 0}\frac{1}{\cos x} = 1\). Zero is a common misconception from incorrect expansion.</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q3.svg</explanationImage>
         </question>
         <question>
@@ -37,7 +37,7 @@
             <option id="C">e</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Standard limit.</explanation>
+            <explanation>By applying L'Hopital's rule to the indeterminate \(\frac{0}{0}\) form of \(\lim_{x \to 0} \frac{e^x - 1}{x}\), we differentiate numerator and denominator to get \(\lim_{x \to 0} \frac{e^x}{1} = 1\). Distractors like \(e\) come from evaluating \(e^x\) at \(x=1\) instead of the limit as \(x \to 0\).</explanation>
         </question>
         <question>
             <text>Limit of ln(1+x)/x as x approaches 0 is:</text>
@@ -46,7 +46,7 @@
             <option id="C">e</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Standard limit.</explanation>
+            <explanation>Using L'Hopital's rule on the logarithmic standard limit \(\lim_{x \to 0} \frac{\ln(1+x)}{x}\), differentiating yields \(\lim_{x \to 0} \frac{1/(1+x)}{1} = 1\). Mistaking it for zero neglects the linear tangent approximation of \(\ln(1+x)\) near zero.</explanation>
         </question>
         <question>
             <text>Derivative of x^n wrt x is:</text>
@@ -55,7 +55,7 @@
             <option id="C">n x^n</option>
             <option id="D">x^n</option>
             <answer>A</answer>
-            <explanation>Power rule.</explanation>
+            <explanation>The power rule of differentiation states that \(\frac{d}{dx}(x^n) = n x^{n-1}\), where the exponent is brought to the front and reduced by one. The alternative form \(x^{n+1}/(n+1)\) represents the power rule for integration (\(\int x^n dx\)), which is a frequent student mix-up.</explanation>
         </question>
         <question>
             <text>Derivative of sin(x) is:</text>
@@ -64,7 +64,7 @@
             <option id="C">sin(x)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The derivative of \(\sin(x)\) with respect to \(x\) is \(\cos(x)\) based on first principles and trigonometric limits. Choosing \(-\cos(x)\) confuses differentiation with integration, where \(\int \sin(x) dx = -\cos(x)\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q7.svg</explanationImage>
         </question>
         <question>
@@ -74,7 +74,7 @@
             <option id="C">cos(x)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The derivative of \(\cos(x)\) with respect to \(x\) is \(-\sin(x)\). A positive \(\sin(x)\) is a sign error or confuses it with the integral of cosine, highlighting the importance of the negative sign in co-function derivatives.</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q8.svg</explanationImage>
         </question>
         <question>
@@ -84,7 +84,7 @@
             <option id="C">cot(x)</option>
             <option id="D">csc^2(x)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>Since \(\tan(x) = \frac{\sin x}{\cos x}\), applying the quotient rule yields \(\frac{d}{dx}(\tan x) = \sec^2(x)\). Options like \(\sec(x)\tan(x)\) belong to the derivative of secant, whereas \(\csc^2(x)\) belongs to cotangent.</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q9.svg</explanationImage>
         </question>
         <question>
@@ -94,15 +94,16 @@
             <option id="C">e</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The exponential function \(e^x\) is unique in calculus because its derivative is equal to itself, i.e., \(\frac{d}{dx}(e^x) = e^x\). Treating it using the power rule like \(x e^{x-1}\) incorrectly applies polynomial rules with constant exponents.</explanation>
         </question>
         <question>
             <text>Derivative of constant c is:</text>
             <option id="A">0</option>
+            <option id="B">Undefined</option>
             <option id="C">1</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Constant rule.</explanation>
+            <explanation>The derivative of any constant \(c\) with respect to \(x\) is zero because a constant has no rate of change or dependence on \(x\). Choosing \(1\) or infinity confuses differentiation with linear identity slopes or vertical asymptotes.</explanation>
         </question>
         <question>
             <text>Derivative of ln(x) is:</text>
@@ -111,7 +112,7 @@
             <option id="C">x</option>
             <option id="D">e^x</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The derivative of the natural logarithm function \(\ln(x)\) for \(x &gt; 0\) is \(\frac{1}{x}\). Confusing it with \(x\) or \(e^x\) mixes up logarithmic differentiation with integration or exponential inverse properties.</explanation>
         </question>
         <question>
             <text>Evaluate lim x-&gt;1 of x^2 - 1 / x - 1:</text>
@@ -120,7 +121,7 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>(x-1)(x+1)/(x-1) -&gt; 1+1=2.</explanation>
+            <explanation>By factoring the numerator as \(\frac{x^2 - 1}{x - 1} = \frac{(x-1)(x+1)}{x-1} = x + 1\), evaluating the limit as \(x \to 1\) gives \(1 + 1 = 2\). Direct substitution initially yields the indeterminate form \(\frac{0}{0}\).</explanation>
         </question>
         <question>
             <text>Evaluate lim x-&gt;2 of x+2:</text>
@@ -129,7 +130,7 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Direct substitution.</explanation>
+            <explanation>For polynomial and continuous expressions like \(x + 2\), the limit as \(x \to 2\) is evaluated using direct substitution: \(2 + 2 = 4\). No indeterminate forms or factorizations are required.</explanation>
         </question>
         <question>
             <text>Derivative of 5x is:</text>
@@ -138,7 +139,7 @@
             <option id="C">x</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>d/dx cx = c.</explanation>
+            <explanation>By the constant multiple rule of differentiation, \(\frac{d}{dx}(cx) = c\), so the derivative of \(5x\) is simply \(5\). Leaving the variable intact as \(5x\) incorrectly resembles integration or unchanged functions.</explanation>
         </question>
         <question>
             <text>Derivative of x is:</text>
@@ -147,23 +148,25 @@
             <option id="C">0</option>
             <option id="D">x^2</option>
             <answer>A</answer>
-            <explanation>d/dx x = 1.</explanation>
+            <explanation>Using the power rule with \(n=1\), \(\frac{d}{dx}(x^1) = 1 \cdot x^{0} = 1\). Choosing zero mistakes the linear slope of \(x\) for a constant, while \(x^2\) confuses it with integration or squaring.</explanation>
         </question>
         <question>
             <text>Product rule d/dx (uv) is:</text>
             <option id="A">u'v + uv'</option>
             <option id="B">u'v - uv'</option>
             <option id="C">u'v'</option>
+            <option id="D">uv + u'v'</option>
             <answer>A</answer>
-            <explanation>Leibniz rule.</explanation>
+            <explanation>Leibniz's product rule states that the derivative of a product of two functions is \(\frac{d}{dx}(uv) = u'v + uv'\) (derivative of the first times second plus first times derivative of the second), whereas using a subtraction sign is erroneous.</explanation>
         </question>
         <question>
             <text>Quotient rule d/dx (u/v) is:</text>
             <option id="A">(vu' - uv')/v^2</option>
             <option id="B">(uv' - vu')/v^2</option>
             <option id="C">u'/v'</option>
+            <option id="D">u'v + uv'</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>According to the quotient rule of differentiation, for two differentiable functions u and v, the derivative \(\frac{d}{dx}\left(\frac{u}{v}\right) = \frac{v \cdot u' - u \cdot v'}{v^2}\). This ensures the correct sign distribution where the denominator is squared and the numerator subtracts the product of the denominator and the derivative of the numerator.</explanation>
         </question>
         <question>
             <text>Derivative of 1/x is:</text>
@@ -172,7 +175,7 @@
             <option id="C">ln(x)</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>x^-1 -&gt; -1 x^-2.</explanation>
+            <explanation>Using the power rule for \(f(x) = x^{-1}\), the derivative is \(-1 \cdot x^{-2} = -\frac{1}{x^2}\). This is a standard NCERT result fundamental for evaluating derivatives of inverse algebraic functions.</explanation>
         </question>
         <question>
             <text>Derivative of sqrt(x) is:</text>
@@ -181,15 +184,16 @@
             <option id="C">1/sqrt(x)</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>x^0.5 -&gt; 0.5 x^-0.5.</explanation>
+            <explanation>By expressing \(\sqrt{x}\) as \(x^{1/2}\) and applying the power rule \(\frac{d}{dx}(x^n) = n x^{n-1}\), we get \(\frac{1}{2} x^{-1/2} = \frac{1}{2\sqrt{x}}\). This is a standard formula frequently used in calculus shortcuts.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 sin(ax)/x:</text>
+            <option id="A">a</option>
             <option id="B">1</option>
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Standard a.</explanation>
+            <explanation>Using standard limits or L'Hôpital's rule on \(\lim_{x \to 0} \frac{\sin(ax)}{x}\), differentiating numerator and denominator gives \(\frac{a \cos(ax)}{1}\), which evaluates to \(a\) as \(x \to 0\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q21.svg</explanationImage>
         </question>
         <question>
@@ -199,7 +203,7 @@
             <option id="C">Undefined</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>By applying trigonometric identities or L'Hôpital's rule, \(\lim_{x \to 0} \frac{1 - \cos x}{x} = \lim_{x \to 0} \frac{\sin x}{1} = 0\). This is an essential standard limit in calculus.</explanation>
         </question>
         <question>
             <text>Derivative of sec(x):</text>
@@ -208,7 +212,7 @@
             <option id="C">tan(x)</option>
             <option id="D">cot(x)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>Since \(\sec x = \frac{1}{\cos x}\), applying the quotient rule yields \(\frac{0 \cdot \cos x - 1 \cdot (-\sin x)}{\cos^2 x} = \frac{\sin x}{\cos^2 x} = \sec x \tan x\). This standard derivative is crucial for trigonometric integrations.</explanation>
         </question>
         <question>
             <text>Derivative of csc(x):</text>
@@ -217,15 +221,16 @@
             <option id="C">-csc^2(x)</option>
             <option id="D">sec(x)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>Since \(\csc x = \frac{1}{\sin x}\), its derivative is obtained via the quotient rule as \(\frac{-\cos x}{\sin^2 x} = -\csc x \cot x\). The negative sign is a signature property of co-function derivatives.</explanation>
         </question>
         <question>
             <text>Derivative of cot(x):</text>
             <option id="A">-csc^2(x)</option>
             <option id="B">csc^2(x)</option>
             <option id="C">sec^2(x)</option>
+            <option id="D">-sec^2(x)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>Since \(\cot x = \frac{\cos x}{\sin x}\), applying the quotient rule gives \(\frac{-\sin^2 x - \cos^2 x}{\sin^2 x} = -\csc^2 x\). This fundamental trigonometric derivative is widely applied in integration by substitution.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;infinity 1/x:</text>
@@ -234,7 +239,7 @@
             <option id="C">1</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Approaches 0.</explanation>
+            <explanation>As \(x\) grows infinitely large (\(x \to \infty\)), the denominator increases without bound while the numerator remains fixed at 1, causing the fraction \(\frac{1}{x}\) to approach 0. This is a foundational limit for improper integrals and sequences.</explanation>
         </question>
         <question>
             <text>Derivative of a^x:</text>
@@ -243,7 +248,7 @@
             <option id="C">x a^(x-1)</option>
             <option id="D">ln(a)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The derivative of exponential function \(a^x\) with respect to \(x\) is given by \(\frac{d}{dx}(a^x) = a^x \ln a\), derived using logarithmic differentiation. This distinguishes general exponentials from natural exponentials \(e^x\).</explanation>
         </question>
         <question>
             <text>Derivative of x^2 + 2x:</text>
@@ -252,7 +257,7 @@
             <option id="C">x+2</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Power sum.</explanation>
+            <explanation>Using the sum rule and power rule, the derivative of \(x^2 + 2x\) is \(\frac{d}{dx}(x^2) + \frac{d}{dx}(2x) = 2x + 2\). Linearity of differentiation allows term-by-term evaluation.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 x/sin x:</text>
@@ -261,7 +266,7 @@
             <option id="C">Undefined</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Reciprocal of 1.</explanation>
+            <explanation>By taking the reciprocal of the standard limit \(\lim_{x \to 0} \frac{\sin x}{x} = 1\), we find \(\lim_{x \to 0} \frac{x}{\sin x} = 1\). This standard limit is extremely useful in resolving indeterminate forms.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;a (x^n-a^n)/(x-a) = ?</text>
@@ -270,7 +275,7 @@
             <option id="C">0</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The standard algebraic limit formula is \(\lim_{x \to a} \frac{x^n - a^n}{x - a} = n a^{n-1}\), proven via binomial expansion or L'Hôpital's rule. It is a cornerstone result for polynomial limits.</explanation>
         </question>
         <question>
             <text>d/dx (k f(x)) = ?</text>
@@ -279,15 +284,16 @@
             <option id="C">0</option>
             <option id="D">k</option>
             <answer>A</answer>
-            <explanation>Constant multiple.</explanation>
+            <explanation>By the constant multiple rule of differentiation, the derivative of a constant times a function is the constant multiplied by the derivative of the function: \(\frac{d}{dx}(k f(x)) = k f'(x)\).</explanation>
         </question>
         <question>
             <text>d/dx (f(x) + g(x)) = ?</text>
             <option id="A">f'(x) + g'(x)</option>
             <option id="B">f'(x) g'(x)</option>
             <option id="C">0</option>
+            <option id="D">f'(x) - g'(x)</option>
             <answer>A</answer>
-            <explanation>Sum rule.</explanation>
+            <explanation>The sum rule of differentiation states that the derivative of a sum of two differentiable functions is the sum of their individual derivatives: \(\frac{d}{dx}(f(x) + g(x)) = f'(x) + g'(x)\).</explanation>
         </question>
         <question>
             <text>Evaluate lim x-&gt;-1 of x^3:</text>
@@ -296,7 +302,7 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Substitution.</explanation>
+            <explanation>For polynomial functions, limits can be evaluated via direct substitution because they are continuous everywhere. Substituting \(x = -1\) into \(x^3\) yields \((-1)^3 = -1\).</explanation>
         </question>
         <question>
             <text>Derivative of sin x + cos x:</text>
@@ -305,7 +311,7 @@
             <option id="C">sin x - cos x</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Sum.</explanation>
+            <explanation>Using the sum rule and standard derivatives, \(\frac{d}{dx}(\sin x + \cos x) = \cos x - \sin x\). The negative sign on sine comes from the derivative of cosine.</explanation>
         </question>
         <question>
             <text>Lim h-&gt;0 (f(x+h)-f(x))/h is:</text>
@@ -314,7 +320,7 @@
             <option id="C">0</option>
             <option id="D">Indeterminate</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The expression \(\lim_{h \to 0} \frac{f(x+h) - f(x)}{h}\) is the fundamental first principles definition of the derivative \(f'(x)\), representing the instantaneous rate of change.</explanation>
         </question>
         <question>
             <text>Derivative of x^3:</text>
@@ -323,7 +329,7 @@
             <option id="C">3x</option>
             <option id="D">x^4/4</option>
             <answer>A</answer>
-            <explanation>Power rule.</explanation>
+            <explanation>Applying the power rule \(\frac{d}{dx}(x^n) = n x^{n-1}\) to \(x^3\) gives \(3x^{3-1} = 3x^2\). This is a foundational rule of polynomial calculus.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;3 of x+3:</text>
@@ -332,15 +338,16 @@
             <option id="C">3</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>Subs.</explanation>
+            <explanation>By direct substitution of \(x = 3\) into the linear polynomial expression \(x + 3\), we obtain \(3 + 3 = 6\). Polynomials are continuous for all real numbers.</explanation>
         </question>
         <question>
             <text>Value of f(x) as x approaches a is limit:</text>
             <option id="A">True</option>
             <option id="B">False</option>
             <option id="C">Only if continuous</option>
+            <option id="D">Depends on degree</option>
             <answer>C</answer>
-            <explanation>Strictly speaking A, but definition is limit.</explanation>
+            <explanation>A function does not need to be continuous at \(x = a\) for its limit as \(x \to a\) to exist; the limit only concerns the behavior of \(f(x)$ as \(x$ approaches \(a\), not the exact value \(f(a)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 of 5:</text>
@@ -349,15 +356,16 @@
             <option id="C">1</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Constant.</explanation>
+            <explanation>The limit of a constant function is the constant itself because the value does not change as \(x\) approaches any value: \(\lim_{x \to 0} 5 = 5\).</explanation>
         </question>
         <question>
             <text>Left Hand Limit notation:</text>
             <option id="A">lim x-&gt;a-</option>
             <option id="B">lim x-&gt;a+</option>
             <option id="C">lim x-&gt;a</option>
+            <option id="D">lim x-&gt;0</option>
             <answer>A</answer>
-            <explanation>Minus sign.</explanation>
+            <explanation>The Left Hand Limit (LHL) of a function as \(x$ approaches \(a\) is conventionally denoted with a minus superscript: \(\lim_{x \to a^-} f(x)\), representing values infinitesimally smaller than \(a\).</explanation>
         </question>
     </easy>
     <medium>
@@ -368,15 +376,16 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Rationalize. (1+x-1)/x(sqrt+1) = 1/(sqrt+1) -&gt; 1/2.</explanation>
+            <explanation>Rationalizing the numerator by multiplying by \((\sqrt{1+x}+1)\) transforms the expression into \(\frac{x}{x(\sqrt{1+x}+1)} = \frac{1}{\sqrt{1+x}+1}\), which evaluates to \(\frac{1}{2}\) as \(x \to 0\).</explanation>
         </question>
         <question>
             <text>Derivative of tan^2(x):</text>
             <option id="A">2tan(x)sec^2(x)</option>
             <option id="B">2tan(x)</option>
             <option id="C">sec^4(x)</option>
+            <option id="D">tan^2(x)sec(x)</option>
             <answer>A</answer>
-            <explanation>Chain rule 2tan * sec^2.</explanation>
+            <explanation>Applying the chain rule for \(\frac{dx}(\tan^2 x)\), we first differentiate the outer power function to get \(2\tan x\), and then multiply by the derivative of \(\tan x\) which is \(\sec^2 x\). This yields the correct derivative \(2\tan x \sec^2 x\).</explanation>
         </question>
         <question>
             <text>Limit of (1 - cos x)/x^2 as x-&gt;0:</text>
@@ -385,7 +394,7 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>2sin^2(x/2)/x^2 -&gt; 2(1/4) = 1/2.</explanation>
+            <explanation>Using the trigonometric identity \(1 - \cos x = 2\sin^2(x/2)\), the limit transforms into \(\lim_{x \to 0} \frac{2\sin^2(x/2)}{x^2}\). Simplifying using the standard limit \(\lim_{\theta \to 0}\frac{\sin \theta}{\theta} = 1\) gives the exact value \(\frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>Derivative of x sin x:</text>
@@ -394,7 +403,7 @@
             <option id="C">sin x</option>
             <option id="D">x cos x</option>
             <answer>A</answer>
-            <explanation>Product rule.</explanation>
+            <explanation>By the product rule of differentiation, \(\frac{d}{dx}[u(x)v(x)] = u'v + uv'\). Substituting \(u = x\) and \(v = \sin x\) gives \((1)(\sin x) + (x)(\cos x)\), which simplifies to \(\sin x + x\cos x\).</explanation>
         </question>
         <question>
             <text>Limit of (3^x - 2^x)/x as x-&gt;0:</text>
@@ -403,15 +412,16 @@
             <option id="C">Both A and B</option>
             <option id="D">0</option>
             <answer>C</answer>
-            <explanation>ln 3 - ln 2 = ln(3/2).</explanation>
+            <explanation>Using the standard limit \(\lim_{x \to 0} \frac{a^x - 1}{x} = \ln a\), the expression splits into \(\frac{3^x - 1}{x} - \frac{2^x - 1}{x}\), evaluating to \(\ln 3 - \ln 2\). By logarithm properties, this equals \(\ln(3/2)\), making both options A and B mathematically identical and correct.</explanation>
         </question>
         <question>
             <text>Check continuity of f(x) = |x| at x=0:</text>
             <option id="A">Continuous</option>
             <option id="B">Discontinuous</option>
             <option id="C">Undefined</option>
+            <option id="D">Differentiable</option>
             <answer>A</answer>
-            <explanation>LHL=RHL=0.</explanation>
+            <explanation>A function \(f(x)\) is continuous at \(x = 0\) if \(\lim_{x \to 0} f(x) = f(0)\). For \(f(x) = |x|\), both the left-hand and right-hand limits as \(x \to 0\) equal \(0\), which matches \(f(0) = 0\), establishing continuity.</explanation>
         </question>
         <question>
             <text>Is f(x) = |x| differentiable at x=0?</text>
@@ -420,7 +430,7 @@
             <option id="C">Maybe</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>Sharp corner.</explanation>
+            <explanation>The function \(f(x) = |x|\) has a sharp corner (vertex) at \(x = 0\), where the left-hand derivative (\(-1\)) is unequal to the right-hand derivative (\(+1\)). Hence, the derivative does not exist at the origin, meaning it is not differentiable.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;infinity (1 + 1/x)^x:</text>
@@ -429,15 +439,16 @@
             <option id="C">0</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>This is a fundamental limit definition of Euler's number \(e\), where \(\lim_{x \to \infty} (1 + \frac{1}{x})^x = e\). Recognizing this standard exponential form is essential for solving indeterminate forms of type \(1^\infty\).</explanation>
         </question>
         <question>
             <text>Derivative of e^(2x):</text>
             <option id="A">2e^(2x)</option>
             <option id="B">e^(2x)</option>
             <option id="C">e^x</option>
+            <option id="D">2xe^(2x)</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>By applying the chain rule, the derivative of \(e^{u(x)}\) is \(e^{u(x)} \cdot u'(x)\). With \(u(x) = 2x\), its derivative is \(2\), yielding \(2e^{2x}\) as the correct differentiation result.</explanation>
         </question>
         <question>
             <text>Derivative of ln(sin x):</text>
@@ -446,7 +457,7 @@
             <option id="C">1/sin x</option>
             <option id="D">sec x</option>
             <answer>A</answer>
-            <explanation>1/sin * cos.</explanation>
+            <explanation>Using the chain rule for logarithmic differentiation, \(\frac{d}{dx}(\ln(\sin x)) = \frac{1}{\sin x} \cdot \frac{d}{dx}(\sin x) = \frac{\cos x}{\sin x}\). Simplifying this quotient trigonometric ratio yields \(\cot x\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;pi/2 tan x:</text>
@@ -455,15 +466,16 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Vertical asymptote.</explanation>
+            <explanation>As \(x\) approaches \(\frac{\pi}{2}\) from the left, \(\sin x \to 1\) and \(\cos x \to 0^+\), causing \(\tan x = \frac{\sin x}{\cos x}\) to grow without bound toward positive infinity. Thus, the limit is undefined in the real number system and approaches infinity.</explanation>
         </question>
         <question>
             <text>Derivative of 1/(1+x):</text>
             <option id="A">-1/(1+x)^2</option>
             <option id="B">1/(1+x)^2</option>
             <option id="C">ln(1+x)</option>
+            <option id="D">-(1+x)^2</option>
             <answer>A</answer>
-            <explanation>Chain/Power.</explanation>
+            <explanation>Rewriting \(\frac{1}{1+x}\) as \((1+x)^{-1}\) and applying the power rule combined with the chain rule gives \(-1(1+x)^{-2} \cdot (1)\), which simplifies to \(-1/(1+x)^2\). The negative sign is a direct result of the exponent decrement.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 x^x:</text>
@@ -472,15 +484,16 @@
             <option id="C">Undefined</option>
             <option id="D">e</option>
             <answer>A</answer>
-            <explanation>Standard result.</explanation>
+            <explanation>Evaluating the indeterminate form \(0^0\) requires rewriting \(x^x\) as \(e^{x \ln x}\). Since \(\lim_{x \to 0} x \ln x = 0\) via L'Hôpital's rule, the expression evaluates to \(e^0 = 1\).</explanation>
         </question>
         <question>
             <text>Derivative of log_a(x):</text>
             <option id="A">1/(x ln a)</option>
             <option id="B">1/x</option>
             <option id="C">ln a / x</option>
+            <option id="D">x / ln a</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>By change of base formula, \(\log_a(x) = \frac{\ln x}{\ln a}\). Differentiating with respect to \(x\), the constant factor \(\frac{1}{\ln a}\) remains while the derivative of \(\ln x\) is \(\frac{1}{x}\), resulting in \(\frac{1}{x \ln a}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (sin 2x)/x:</text>
@@ -489,15 +502,16 @@
             <option id="C">0</option>
             <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>2.</explanation>
+            <explanation>Using the standard limit \(\lim_{\theta \to 0} \frac{\sin \theta}{\theta} = 1\), we multiply and divide the argument by \(2\) to obtain \(\lim_{x \to 0} \frac{\sin 2x}{2x} \cdot 2\). This directly evaluates to \(1 \times 2 = 2\).</explanation>
         </question>
         <question>
             <text>Derivative of sqrt(1+x^2):</text>
             <option id="A">x/sqrt(1+x^2)</option>
             <option id="B">1/2sqrt(1+x^2)</option>
             <option id="C">2x</option>
+            <option id="D">sqrt(1+x^2)</option>
             <answer>A</answer>
-            <explanation>1/2root * 2x.</explanation>
+            <explanation>Applying the chain rule to \((1+x^2)^{1/2}\) gives \(\frac{1}{2}(1+x^2)^{-1/2} \cdot 2x\). The \(2\) in the numerator and denominator cancel out, leaving the simplified expression \(\frac{x}{\sqrt{1+x^2}}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;3 (x^2-9)/(x-3):</text>
@@ -506,7 +520,7 @@
             <option id="C">3</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>x+3 -&gt; 6.</explanation>
+            <explanation>Factoring the numerator as a difference of squares gives \(\frac{(x-3)(x+3)}{x-3}\). Canceling the non-zero common factor \((x-3)\) for \(x \to 3\) leaves \(\lim_{x \to 3} (x+3) = 3 + 3 = 6\).</explanation>
         </question>
         <question>
             <text>Second derivative of x^3:</text>
@@ -515,15 +529,16 @@
             <option id="C">6</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>3x^2 -&gt; 6x.</explanation>
+            <explanation>Differentiating \(x^3\) the first time using the power rule gives \(3x^2\). Differentiating \(3x^2\) a second time yields \(3 \cdot (2x) = 6x\), which is the required second-order derivative.</explanation>
         </question>
         <question>
             <text>If f(x)=c, f'(0)=?</text>
             <option id="A">0</option>
+            <option id="B">c</option>
             <option id="C">1</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Constant deriv 0.</explanation>
+            <explanation>The derivative of any constant function \(f(x) = c\) is identically zero for all real numbers \(x\), including at \(x = 0\). Therefore, \(f'(0) = 0\) because constant functions possess no rate of change.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;infinity (2x+1)/(x+2):</text>
@@ -532,15 +547,16 @@
             <option id="C">0</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Coeff ratio.</explanation>
+            <explanation>For a rational function as \(x \to \infty\), dividing every term by the highest power of \(x\) (\(x\) itself) yields \(\lim_{x \to \infty} \frac{2 + 1/x}{1 + 2/x}\). Since terms with \(1/x\) approach \(0\), the limit evaluates to \(\frac{2}{1} = 2\).</explanation>
         </question>
         <question>
             <text>Derivative of sin(x^2):</text>
             <option id="A">2x cos(x^2)</option>
             <option id="B">cos(x^2)</option>
             <option id="C">2x sin(x^2)</option>
+            <option id="D">-2x cos(x^2)</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>Applying the chain rule to \(\sin(x^2)\), we differentiate the outer sine function to get \(\cos(x^2)\) and multiply by the derivative of the inner function \(x^2\), which is \(2x\). This produces \(2x \cos(x^2)\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q61.svg</explanationImage>
         </question>
         <question>
@@ -550,7 +566,7 @@
             <option id="C">e</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>Using the standard exponential limit \(\lim_{x \to 0} \frac{e^{kx} - 1}{x} = k\), substituting \(k = 3\) directly gives the limit value of \(3\). This can also be verified quickly via L'Hôpital's rule.</explanation>
         </question>
         <question>
             <text>Derivative of cos^2 x - sin^2 x:</text>
@@ -559,7 +575,7 @@
             <option id="C">0</option>
             <option id="D">sin 2x</option>
             <answer>A</answer>
-            <explanation>cos 2x -&gt; -2sin 2x.</explanation>
+            <explanation>By the double angle identity, \(\cos^2 x - \sin^2 x = \cos(2x)\). Differentiating \(\cos(2x)\) with respect to \(x\) gives \(-2\sin(2x)\) by applying the chain rule.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;2 (x^3-8)/(x-2):</text>
@@ -568,15 +584,16 @@
             <option id="C">8</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>3x^2 at 2 -&gt; 12.</explanation>
+            <explanation>Factoring the numerator using the difference of cubes formula \(x^3 - 8 = (x-2)(x^2 + 2x + 4)\) and canceling \((x-2)\), we evaluate \(x^2 + 2x + 4\) at \(x = 2\), yielding \(2^2 + 2(2) + 4 = 12\).</explanation>
         </question>
         <question>
             <text>Derivative of x e^x:</text>
             <option id="A">e^x(x+1)</option>
             <option id="B">e^x</option>
             <option id="C">x e^x</option>
+            <option id="D">xe^x + 1</option>
             <answer>A</answer>
-            <explanation>Product.</explanation>
+            <explanation>Using the product rule \(\frac{d}{dx}[u v] = u'v + uv'\) with \(u = x\) and \(v = e^x\), we get \((1)(e^x) + (x)(e^x)\). Factoring out \(e^x\) yields \(e^x(x+1)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 x^2 sin(1/x):</text>
@@ -585,7 +602,7 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Squeeze theorem.</explanation>
+            <explanation>Using the Squeeze Theorem, since \(-|x|^2 \le x^2 \sin(1/x) \le |x|^2\), as \(x \to 0\), both bounding functions approach \(0\). Thus, the limit is \(0\), resolving the oscillatory term \( \sin(1/x) \).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q66.svg</explanationImage>
         </question>
         <question>
@@ -595,7 +612,7 @@
             <option id="C">-1</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>x/|x|.</explanation>
+            <explanation>For \(x \neq 0\), the absolute value function \(|x|\) is defined piecewise as \(x\) for \(x &gt; 0\) and \(-x\) for \(x &lt; 0\). Its derivative evaluates to \(1\) or \(-1\), which is compactly represented as the signum function \(\operatorname{sgn}(x)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;pi/4 (tan x - 1)/(x - pi/4):</text>
@@ -604,31 +621,34 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Deriv of tan x at pi/4 -&gt; sec^2(pi/4) = 2.</explanation>
+            <explanation>Recognize this limit as the definition of the derivative of \(f(x) = \tan x\) at \(x = \pi/4\). The derivative \(\frac{d}{dx}(\tan x) = \sec^2 x\), and evaluating at \(x = \pi/4\) gives \(\sec^2(\pi/4) = (\sqrt{2})^2 = 2\).</explanation>
         </question>
         <question>
             <text>Derivative of (x-1)/(x+1):</text>
             <option id="A">2/(x+1)^2</option>
             <option id="B">-2/(x+1)^2</option>
             <option id="C">1</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Quotient rule.</explanation>
+            <explanation>Applying the quotient rule \(\frac{d}{dx}\left(\frac{u}{v}\right) = \frac{u'v - uv'}{v^2}\) for \(u = x-1\) and \(v = x+1\) yields \(\frac{1(x+1) - (x-1)(1)}{(x+1)^2} = \frac{2}{(x+1)^2}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;a (x^(-1) - a^(-1))/(x-a):</text>
             <option id="A">-1/a^2</option>
             <option id="B">1/a^2</option>
             <option id="C">0</option>
+            <option id="D">1/a</option>
             <answer>A</answer>
-            <explanation>-x^-2 at a.</explanation>
+            <explanation>This limit is the standard derivative definition for \(f(x) = x^{-1}\) at \(x = a\). Using power rule \(\frac{d}{dx}(x^{-1}) = -x^{-2}\), substituting \(x = a\) yields \(-1/a^2\).</explanation>
         </question>
         <question>
             <text>Derivative of sin^-1(x):</text>
             <option id="A">1/sqrt(1-x^2)</option>
             <option id="B">-1/sqrt(1-x^2)</option>
             <option id="C">1/(1+x^2)</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The derivative of standard inverse trigonometric function \(\sin^{-1}(x)\) is proven via implicit differentiation, yielding the standard standard formula \(\frac{1}{\sqrt{1-x^2}}\) for \(|x| &lt; 1\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 tan x / sin x:</text>
@@ -637,15 +657,16 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>1/cos -&gt; 1.</explanation>
+            <explanation>Rewriting \(\frac{\tan x}{\sin x}\) as \(\frac{1}{\cos x}\) using trigonometric identities, taking the limit as \(x \to 0\) gives \(\frac{1}{\cos 0} = \frac{1}{1} = 1\).</explanation>
         </question>
         <question>
             <text>Derivative of cos(3x):</text>
             <option id="A">-3sin(3x)</option>
             <option id="B">3sin(3x)</option>
             <option id="C">-sin(3x)</option>
+            <option id="D">3cos(3x)</option>
             <answer>A</answer>
-            <explanation>Chain.</explanation>
+            <explanation>By the chain rule, the derivative of \(\cos(f(x))\) is \(-\sin(f(x)) \cdot f'(x)\). Here \(f(x) = 3x\) whose derivative is \(3\), resulting in \(-3\sin(3x)\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q73.svg</explanationImage>
         </question>
         <question>
@@ -655,15 +676,16 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>sin/x * sin = 1 * 0 = 0.</explanation>
+            <explanation>Express \(\frac{\sin^2 x}{x}\) as \(\frac{\sin x}{x} \cdot \sin x\). As \(x \to 0\), the standard limit \(\frac{\sin x}{x} \to 1\) and \(\sin x \to 0\), so their product evaluates to \(1 \cdot 0 = 0\).</explanation>
         </question>
         <question>
             <text>Derivative of f(g(x)) is:</text>
             <option id="A">f'(g(x))g'(x)</option>
             <option id="B">f'(x)g'(x)</option>
             <option id="C">f'(g'(x))</option>
+            <option id="D">f(g'(x))</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>By the fundamental Chain Rule for composite functions, the derivative of \(f(g(x))\) with respect to \(x\) is given by the outer derivative evaluated at the inner function multiplied by the inner derivative: \(f'(g(x))g'(x)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;infinity 1/e^x:</text>
@@ -672,15 +694,16 @@
             <option id="C">1</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Decay.</explanation>
+            <explanation>As \(x \to \infty\), the exponential function \(e^x\) grows without bound toward infinity. Consequently, its reciprocal \(\frac{1}{e^x}\) approaches \(0\), representing exponential decay.</explanation>
         </question>
         <question>
             <text>Derivative of x^x:</text>
             <option id="A">x^x(1+ln x)</option>
             <option id="B">x x^(x-1)</option>
             <option id="C">x^x ln x</option>
+            <option id="D">x \ln x</option>
             <answer>A</answer>
-            <explanation>Log diff.</explanation>
+            <explanation>Using logarithmic differentiation for variable-base expressions \(y = x^x\), taking \(\ln y = x \ln x\) and differentiating gives \(\frac{1}{y}y' = \ln x + 1\), leading to \(y' = x^x(1 + \ln x)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;1 (x-1)/(sqrt(x)-1):</text>
@@ -689,7 +712,7 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>sqrt(x)+1 -&gt; 2.</explanation>
+            <explanation>Rationalize the denominator by multiplying numerator and denominator by \(\sqrt{x} + 1\). The expression \(\frac{x-1}{\sqrt{x}-1}\) simplifies to \(\sqrt{x} + 1\), which evaluated at \(x = 1\) gives \(\sqrt{1} + 1 = 2\).</explanation>
         </question>
         <question>
             <text>Derivative of y=2:</text>
@@ -698,7 +721,7 @@
             <option id="C">1</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Const.</explanation>
+            <explanation>The derivative of any constant function with respect to \(x\) is identically zero because constant values exhibit no rate of change or variation as the independent variable changes.</explanation>
         </question>
         <question>
             <text>Lim theta-&gt;0 (1-cos 4theta)/theta^2:</text>
@@ -707,7 +730,7 @@
             <option id="C">16</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>2 sin^2 2theta / theta^2 -&gt; 2 (2)^2 = 8.</explanation>
+            <explanation>Using the trigonometric identity \(1 - \cos(4\theta) = 2\sin^2(2\theta)\), the limit transforms to \(\frac{2\sin^2(2\theta)}{\theta^2} = 2 \cdot \left(\frac{\sin(2\theta)}{2\theta}\right)^2 \cdot 4\), which evaluates to \(2 \cdot 1^2 \cdot 4 = 8\).</explanation>
         </question>
     </medium>
     <hard>
@@ -718,7 +741,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Derivative definition.</explanation>
+            <explanation>This standard algebraic limit represents the first principle definition of the derivative for \(f(x) = x^n\), which evaluates directly via standard binomial expansion formulas to \(n a^{n-1}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (tan x - sin x)/x^3:</text>
@@ -736,7 +759,7 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Limit (h sin(1/h))/h = sin(1/h) oscillates. Undefined.</explanation>
+            <explanation>Using first principles, the derivative limit at \(0\) is \(\lim_{h \to 0} \frac{h \sin(1/h) - 0}{h} = \lim_{h \to 0} \sin(1/h)\). Since \(\sin(1/h)\) oscillates infinitely between \(-1\) and \(1\), the limit does not exist.</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q84.svg</explanationImage>
         </question>
         <question>
@@ -746,7 +769,7 @@
             <option id="C">2e</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>((1+x)^1/x)^2 -&gt; e^2.</explanation>
+            <explanation>Using the standard exponential limit definition \(\lim_{x \to 0} (1+x)^{1/x} = e\), the expression \((1+x)^{2/x}\) can be rewritten as \(((1+x)^{1/x})^2\), which evaluates directly to \(e^2\).</explanation>
         </question>
         <question>
             <text>nth derivative of x^n:</text>
@@ -755,23 +778,25 @@
             <option id="C">n</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Factorial.</explanation>
+            <explanation>Differentiating \(x^n\) successively \(n\) times reduces the power polynomial progressively via standard power rules: first derivative \(nx^{n-1}\), down to \(n!\) at the \(n\)-th derivative.</explanation>
         </question>
         <question>
             <text>(n+1)th derivative of x^n:</text>
             <option id="A">0</option>
             <option id="B">n!</option>
             <option id="C">1</option>
+            <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Constant deriv 0.</explanation>
+            <explanation>Since the \(n\)-th derivative of a degree-\(n\) polynomial \(x^n\) is the constant value \(n!\), taking one further derivative (\((n+1)\)-th) of this constant yields \(0\).</explanation>
         </question>
         <question>
             <text>Derivative of e^(e^x):</text>
             <option id="A">e^(e^x) e^x</option>
             <option id="B">e^(2x)</option>
             <option id="C">e^(e^x)</option>
+            <option id="D">e^x</option>
             <answer>A</answer>
-            <explanation>Chain.</explanation>
+            <explanation>Applying the chain rule twice to the nested exponential function \(e^{e^x}\) gives the outer derivative \(e^{e^x}\) multiplied by the derivative of the inner function \(e^x\), resulting in \(e^{e^x} e^x\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;inf (x+1)/(x-1) ^ x:</text>
@@ -780,15 +805,16 @@
             <option id="C">1</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>(1+2/(x-1))^x -&gt; e^2.</explanation>
+            <explanation>Rewrite the base as \(\frac{x+1}{x-1} = 1 + \frac{2}{x-1}\). Using the standard exponential limit form for \(1^\infty\), the expression evaluates to \(e^{\lim_{x \to \infty} x (\frac{2}{x-1})} = e^2\).</explanation>
         </question>
         <question>
             <text>Derivative of tan^-1(x):</text>
             <option id="A">1/(1+x^2)</option>
             <option id="B">1/(1-x^2)</option>
             <option id="C">-1/(1+x^2)</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The standard derivative of the inverse trigonometric function \(\tan^{-1}(x)\) is established via implicit differentiation of \(\tan y = x\), yielding the standard algebraic rational derivative formula \(\frac{1}{1+x^2}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (sqrt(a+x)-sqrt(a-x))/x:</text>
@@ -797,7 +823,7 @@
             <option id="C">0</option>
             <option id="D">2sqrt(a)</option>
             <answer>A</answer>
-            <explanation>(a+x-a+x)/x(2sqrt) = 2/2sqrt = 1/sqrt(a).</explanation>
+            <explanation>Rationalize the numerator by multiplying by the conjugate \((\sqrt{a+x} + \sqrt{a-x})\). This simplifies the numerator to \(2x\), which cancels with \(x\) in the denominator to yield \(\frac{2}{2\sqrt{a}} = \frac{1}{\sqrt{a}}\).</explanation>
         </question>
         <question>
             <text>Evaluate Lim x-&gt;0 (e^x - 1 - x)/x^2:</text>
@@ -806,14 +832,16 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Series expansion 1+x+x^2/2... -1-x = x^2/2. limit 1/2.</explanation>
+            <explanation>Using the series expansion \(e^x = 1 + x + \frac{x^2}{2!} + \dots\), the numerator becomes \(\frac{x^2}{2} + o(x^2)\). Dividing by \(x^2\) and taking the limit as \(x \to 0\) yields \(\frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>Differentiate sin x from first principles.</text>
             <option id="A">cos x</option>
             <option id="B">sin x</option>
+            <option id="C">-cos x</option>
+            <option id="D">-\sin x</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>By definition of first principles, \(\lim_{h \to 0} \frac{\sin(x+h) - \sin x}{h} = \lim_{h \to 0} \frac{2\sin(h/2)\cos(x+h/2)}{h}\). Since \(\lim_{h \to 0} \frac{\sin(h/2)}{h/2} = 1\), the derivative evaluates to \(\cos x\).</explanation>
         </question>
         <question>
             <text>Evaluate lim n-&gt;inf (1+2+...+n)/n^2:</text>
@@ -822,7 +850,7 @@
             <option id="C">0</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>n(n+1)/2n^2 -&gt; 1/2.</explanation>
+            <explanation>Using the sum of first \(n\) natural numbers \(\sum k = \frac{n(n+1)}{2}\), the expression becomes \(\frac{n(n+1)}{2n^2} = \frac{1 + 1/n}{2}\). Taking \(n \to \infty\) yields \(\frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>Derivative of ln(tan(pi/4 + x/2)):</text>
@@ -831,7 +859,7 @@
             <option id="C">tan x</option>
             <option id="D">sin x</option>
             <answer>A</answer>
-            <explanation>Standard integral result reverse.</explanation>
+            <explanation>Rewriting \(\tan(\pi/4 + x/2) = \frac{1 + \tan(x/2)}{1 - \tan(x/2)}\) and applying logarithmic properties simplifies the function to \(\ln(\tan(\pi/4 + x/2))\), whose derivative via chain rule is \(\frac{1}{\cos x} = \sec x\).</explanation>
             <explanationImage>/question-images/enriched/limits_and_derivatives/limits_and_derivatives_q96.svg</explanationImage>
         </question>
         <question>
@@ -841,15 +869,16 @@
             <option id="C">0</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Def of deriv of sin.</explanation>
+            <explanation>This is the fundamental first-principles definition of the derivative of \(\sin x\) at \(x = a\). By applying the trigonometric identity for \(\sin x - \sin a\), the limit directly evaluates to \(\cos a\).</explanation>
         </question>
         <question>
             <text>If y = sqrt(x + sqrt(x + ...)), dy/dx:</text>
             <option id="A">1/(2y-1)</option>
             <option id="B">y/(2y-1)</option>
             <option id="C">1/(2y+1)</option>
+            <option id="D">y/(2y+1)</option>
             <answer>A</answer>
-            <explanation>y^2 = x+y. 2y y' = 1 + y'. y'(2y-1)=1.</explanation>
+            <explanation>Let \(y = \sqrt{x + y}\), which squares to \(y^2 = x + y\). Differentiating implicitly with respect to \(x\) gives \(2y \frac{dy}{dx} = 1 + \frac{dy}{dx}\), leading to \(\frac{dy}{dx}(2y - 1) = 1\), so \(\frac{dy}{dx} = \frac{1}{2y-1}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (a^x - b^x)/x:</text>
@@ -858,14 +887,16 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Repeated logic.</explanation>
+            <explanation>Rewrite \(\frac{a^x - b^x}{x}\) as \(\frac{a^x - 1}{x} - \frac{b^x - 1}{x}\). Using the standard limit \(\lim_{x \to 0} \frac{a^x - 1}{x} = \ln a\), the expression evaluates to \(\ln a - \ln b = \ln(a/b)\).</explanation>
         </question>
         <question>
             <text>Derivative of x^sin x:</text>
             <option id="A">x^sin x (sin x/x + cos x ln x)</option>
             <option id="B">Chain</option>
+            <option id="C">x^sin x (\cos x \ln x)</option>
+            <option id="D">\sin x \cdot x^{\sin x - 1}</option>
             <answer>A</answer>
-            <explanation>Log diff.</explanation>
+            <explanation>Using logarithmic differentiation, let \(y = x^{\sin x}\), so \(\ln y = \sin x \ln x\). Differentiating gives \(\frac{1}{y}y' = \cos x \ln x + \sin x \frac{1}{x}\), which yields \(x^{\sin x}(\frac{\sin x}{x} + \cos x \ln x)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (1-cos mx)/(1-cos nx):</text>
@@ -874,7 +905,7 @@
             <option id="C">n^2/m^2</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>(mx/2)^2 / (nx/2)^2.</explanation>
+            <explanation>Using the half-angle identity \(1 - \cos \theta = 2\sin^2(\theta/2)\), the limit becomes \(\lim_{x \to 0} \frac{2\sin^2(mx/2)}{2\sin^2(nx/2)} = \lim_{x \to 0} \left(\frac{\sin(mx/2)}{mx/2} \cdot \frac{nx/2}{\sin(nx/2)} \cdot \frac{m}{n}\right)^2 = \frac{m^2}{n^2}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 x/(sqrt(1+x)-1):</text>
@@ -883,23 +914,25 @@
             <option id="C">0</option>
             <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>Rationalize.</explanation>
+            <explanation>Rationalize the denominator by multiplying numerator and denominator by \((\sqrt{1+x} + 1)\). The denominator becomes \((1+x) - 1 = x\). Canceling \(x\) and substituting \(x \to 0\) yields \(\sqrt{1} + 1 = 2\).</explanation>
         </question>
         <question>
             <text>If f(x) is even, f'(x) is:</text>
             <option id="A">Odd</option>
             <option id="B">Even</option>
             <option id="C">Zero</option>
+            <option id="D">Constant</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>If \(f(x)\) is an even function, \(f(-x) = f(x)\). Differentiating both sides with respect to \(x\) using the chain rule gives \(-f'(-x) = f'(x)\), meaning \(f'(-x) = -f'(x)\), which defines an odd function.</explanation>
         </question>
         <question>
             <text>If f(x) is odd, f'(x) is:</text>
             <option id="A">Even</option>
             <option id="B">Odd</option>
             <option id="C">Zero</option>
+            <option id="D">Constant</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>If \(f(x)\) is an odd function, \(f(-x) = -f(x)\). Differentiating both sides with respect to \(x\) gives \(-f'(-x) = -f'(x)\), meaning \(f'(-x) = f'(x)\), which defines an even function.</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 ln(1+x^3)/sin^3 x:</text>
@@ -908,15 +941,16 @@
             <option id="C">3</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>x^3/x^3 = 1.</explanation>
+            <explanation>Using standard limits \(\lim_{x \to 0} \frac{\ln(1+u)}{u} = 1\) with \(u = x^3\) and \(\frac{\sin x}{x} = 1\), the expression \(\frac{\ln(1+x^3)}{x^3} \cdot \frac{x^3}{\sin^3 x}\) evaluates to \(1 \times 1 = 1\).</explanation>
         </question>
         <question>
             <text>Derivative of cos^-1(x):</text>
             <option id="A">-1/sqrt(1-x^2)</option>
             <option id="B">1/sqrt(1-x^2)</option>
             <option id="C">1/(1+x^2)</option>
+            <option id="D">-1/(1+x^2)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The standard derivative of \(\cos^{-1}(x)\) with respect to \(x\) is derived using inverse trigonometric identities and the chain rule, yielding \(-\frac{1}{\sqrt{1-x^2}}\) for \(-1 &lt; x &lt; 1\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;inf (x^2+x+1)/(x^2-x+1):</text>
@@ -925,7 +959,7 @@
             <option id="C">0</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Leading coeffs.</explanation>
+            <explanation>For rational functions as \(x \to \infty\), divide numerator and denominator by the highest power \(x^2\). The limit is the ratio of the leading coefficients of \(x^2\), which is \(\frac{1}{1} = 1\).</explanation>
         </question>
         <question>
             <text>Is Dirichlet function continuous?</text>
@@ -934,7 +968,7 @@
             <option id="C">At 0</option>
             <option id="D">At 1</option>
             <answer>A</answer>
-            <explanation>Nowhere continuous.</explanation>
+            <explanation>The Dirichlet function takes the value 1 for rational numbers and 0 for irrational numbers. Due to the dense presence of both rationals and irrationals in every neighborhood, it is discontinuous everywhere on \(\mathbb{R}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;inf sin x / x:</text>
@@ -943,14 +977,16 @@
             <option id="C">Undefined</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Bounded/Inf -&gt; 0.</explanation>
+            <explanation>Since \(-1 \le \sin x \le 1\) for all real \(x\), dividing by \(x\) where \(x \to \infty\) gives \(\lim_{x \to \infty} \frac{\sin x}{x} = 0\) by the Squeeze Theorem.</explanation>
         </question>
         <question>
             <text>Derivative of e^x cos x:</text>
             <option id="A">e^x(cos x - sin x)</option>
             <option id="B">e^x sin x</option>
+            <option id="C">e^x(\cos x + \sin x)</option>
+            <option id="D">e^x \sin x</option>
             <answer>A</answer>
-            <explanation>Product.</explanation>
+            <explanation>Applying the product rule \(\frac{d}{dx}[u v] = u'v + uv'\), the derivative of \(e^x \cos x\) is \(e^x \cos x + e^x(-\sin x) = e^x(\cos x - \sin x)\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (e^x - e^-x)/x:</text>
@@ -959,15 +995,16 @@
             <option id="C">0</option>
             <option id="D">e</option>
             <answer>A</answer>
-            <explanation>2sinh x / x -&gt; 2.</explanation>
+            <explanation>Rewrite \(\frac{e^x - e^{-x}}{x}\) as \(\frac{e^x - 1}{x} + \frac{1 - e^{-x}}{x}\). Taking the limit as \(x \to 0\), each term approaches 1, so the sum equals \(1 + 1 = 2\).</explanation>
         </question>
         <question>
             <text>Derivative of ln(ln x):</text>
             <option id="A">1/(x ln x)</option>
             <option id="B">1/ln x</option>
             <option id="C">1/x</option>
+            <option id="D">\ln x</option>
             <answer>A</answer>
-            <explanation>Chain.</explanation>
+            <explanation>Using the chain rule, \(\frac{d}{dx}[\ln(\ln x)] = \frac{1}{\ln x} \cdot \frac{d}{dx}(\ln x) = \frac{1}{\ln x} \cdot \frac{1}{x} = \frac{1}{x \ln x}\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;pi/2 (1-sin x)/(pi/2 - x)^2:</text>
@@ -976,15 +1013,16 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Let h = pi/2 - x. (1-cos h)/h^2 -&gt; 1/2.</explanation>
+            <explanation>Substitute \(h = \frac{\pi}{2} - x\), so \(\sin x = \cos h\). The limit becomes \(\lim_{h \to 0} \frac{1 - \cos h}{h^2}\). Using the half-angle formula \(1 - \cos h = 2\sin^2(h/2)\), this evaluates to \(\frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>Derivative of x|x|:</text>
             <option id="A">2|x|</option>
             <option id="B">2x</option>
             <option id="C">0</option>
+            <option id="D">-2|x|</option>
             <answer>A</answer>
-            <explanation>If x&gt;0 x^2-&gt;2x. If x&lt;0 -x^2-&gt;-2x. Matches 2|x|.</explanation>
+            <explanation>Express \(f(x) = x|x|\) as \(x^2\) for \(x \ge 0\) and \(-x^2\) for \(x &lt; 0\). Its derivative is \(2x\) for \(x &gt; 0\) and \(-2x\) for \(x &lt; 0\), which compactly writes as \(2|x|\).</explanation>
         </question>
         <question>
             <text>Lim n-&gt;inf (1/n^2 + 2/n^2 + ... + (n-1)/n^2):</text>
@@ -993,14 +1031,16 @@
             <option id="C">0</option>
             <option id="D">Inf</option>
             <answer>A</answer>
-            <explanation>Repeated sum.</explanation>
+            <explanation>The sum is \(\frac{1}{n^2} \sum_{k=1}^{n-1} k = \frac{1}{n^2} \frac{(n-1)n}{2} = \frac{n-1}{2n} = \frac{1 - 1/n}{2}\). Taking \(n \to \infty\) yields \(\frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>Derivative of x^3 log x:</text>
             <option id="A">x^2(1+3ln x)</option>
             <option id="B">x^2</option>
+            <option id="C">3x^2 \ln x</option>
+            <option id="D">x^3 / \ln x</option>
             <answer>A</answer>
-            <explanation>Product.</explanation>
+            <explanation>Applying the product rule to \(x^3 \ln x\) gives \(\frac{d}{dx}(x^3) \ln x + x^3 \frac{d}{dx}(\ln x) = 3x^2 \ln x + x^3 \left(\frac{1}{x}\right) = 3x^2 \ln x + x^2 = x^2(1 + 3\ln x)\).</explanation>
         </question>
         <question>
             <text>Evaluate d/dx of sin^2 x wrt cos^2 x:</text>
@@ -1009,7 +1049,7 @@
             <option id="C">tan x</option>
             <option id="D">cot x</option>
             <answer>A</answer>
-            <explanation>u+v=1 -&gt; du/dv = -1.</explanation>
+            <explanation>Let \(u = \sin^2 x\) and \(v = \cos^2 x\). Differentiating with respect to \(x\), \(\frac{du}{dx} = 2\sin x \cos x = \sin 2x\) and \(\frac{dv}{dx} = -2\cos x \sin x = -\sin 2x\). Thus, \(\frac{du}{dv} = \frac{du/dx}{dv/dx} = -1\).</explanation>
         </question>
         <question>
             <text>Lim x-&gt;0 (2^x - 1)/sqrt(1+x)-1:</text>
@@ -1018,7 +1058,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>(2^x-1)/x * x/(sqrt-1) = ln 2 * 2.</explanation>
+            <explanation>Rationalize and use standard limits: \(\lim_{x \to 0} \frac{2^x - 1}{x} = \ln 2\) and \(\lim_{x \to 0} \frac{\sqrt{1+x}-1}{x} = \frac{1}{2}\). Combining these gives \(\frac{\ln 2}{1/2} = 2 \ln 2\).</explanation>
         </question>
         <question>
             <text>Parametric derivative x=a cos t, y= a sin t. dy/dx:</text>
@@ -1027,7 +1067,7 @@
             <option id="C">-tan t</option>
             <option id="D">cot t</option>
             <answer>A</answer>
-            <explanation>dy/dt / dx/dt = a cos t / -a sin t = -cot t.</explanation>
+            <explanation>For parametric equations \(x = a \cos t\) and \(y = a \sin t\), the derivatives are \(\frac{dx}{dt} = -a \sin t\) and \(\frac{dy}{dt} = a \cos t\). Therefore, \(\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{a \cos t}{-a \sin t} = -\cot t\).</explanation>
         </question>
     </hard>
 </chapter>

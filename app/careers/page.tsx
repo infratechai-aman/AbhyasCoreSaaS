@@ -45,11 +45,7 @@ export default function CareersPage() {
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo.png" alt="AbhyasCore Logo" width={180} height={112} className="h-28 w-auto object-contain" />
           </Link>
-          <Link href="/">
-             <button className="flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider">
-               <ArrowLeft className="w-4 h-4" /> Back to Home
-             </button>
-          </Link>
+          <Link href="/" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider"><ArrowLeft className="w-4 h-4" /> Back to Home</Link>
         </div>
       </header>
 
@@ -71,8 +67,9 @@ export default function CareersPage() {
         <div className="bg-white p-4 rounded-[32px] border border-slate-200/60 shadow-[0_8px_30px_rgba(0,0,0,0.04)] mb-12">
            <div className="flex flex-col md:flex-row items-center gap-4 p-2">
               <div className="relative flex-1 w-full">
+                 <label htmlFor="careers-search" className="sr-only">Search job roles</label>
                  <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
-                 <input type="text" placeholder="Search roles (e.g. Engineer, Physics)..." className="w-full pl-12 pr-4 py-4 rounded-2xl bg-slate-50 border-none focus:ring-2 focus:ring-indigo-500/20 transition-all outline-none" />
+                 <input id="careers-search" type="text" placeholder="Search roles (e.g. Engineer, Physics)..." className="w-full pl-12 pr-4 py-4 rounded-2xl bg-slate-50 border-none focus:ring-2 focus:ring-indigo-500/20 transition-all outline-none" />
               </div>
               <button className="w-full md:w-auto px-8 py-4 bg-slate-900 text-white rounded-2xl font-bold hover:bg-indigo-600 transition-colors">
                  Find Jobs

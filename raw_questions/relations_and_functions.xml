@@ -8,7 +8,7 @@
             <option id="C">{(3,1), (4,2)}</option>
             <option id="D">{(1,3), (2,4), (3,1)}</option>
             <answer>A</answer>
-            <explanation>Cartesian product includes all ordered pairs.</explanation>
+            <explanation>The Cartesian product of two sets \(A\) and \(B\) is the set of all ordered pairs \((a, b)\) where \(a \in A\) and \(b \in B\). For \(A = \{1, 2\}\) and \(B = \{3, 4\}\), combining each element of \(A\) with every element of \(B\) gives \(\{(1,3), (1,4), (2,3), (2,4)\}\), whereas other options omit valid pairs or incorrectly swap coordinates.</explanation>
         </question>
         <question>
             <text>If n(A) = 3 and n(B) = 4, then n(A x B) is:</text>
@@ -17,15 +17,16 @@
             <option id="C">1</option>
             <option id="D">4^3</option>
             <answer>A</answer>
-            <explanation>n(A) * n(B) = 3 * 4 = 12.</explanation>
+            <explanation>The number of elements in the Cartesian product of two finite sets \(A\) and \(B\) is given by the product of their individual cardinalities, \(n(A \times B) = n(A) \times n(B)\). Given \(n(A) = 3\) and \(n(B) = 4\), we get \(3 \times 4 = 12\), which correctly applies the fundamental counting principle for Cartesian products.</explanation>
         </question>
         <question>
             <text>An ordered pair (a, b) = (c, d) if and only if:</text>
             <option id="A">a = c and b = d</option>
             <option id="B">a = d and b = c</option>
             <option id="C">a = c or b = d</option>
+            <option id="D">a + b = c + d</option>
             <answer>A</answer>
-            <explanation>Equality of ordered pairs.</explanation>
+            <explanation>By the fundamental definition of equality of ordered pairs, two ordered pairs \((a, b)\) and \(\langle c, d \rangle\) are equal if and only if their corresponding first elements are equal (\(a = c\)) and their corresponding second elements are equal (\(b = d\)), while other options confuse conjunction with disjunction or coordinate swapping.</explanation>
         </question>
         <question>
             <text>If A x B = {(a,1), (a,2), (b,1), (b,2)}, then A is:</text>
@@ -34,7 +35,7 @@
             <option id="C">{a, 1}</option>
             <option id="D">{b, 2}</option>
             <answer>A</answer>
-            <explanation>First elements of ordered pairs.</explanation>
+            <explanation>The set \(A\) is the set of all first coordinates appearing in the ordered pairs of the Cartesian product \(A \times B\). From \(\{(a,1), (a,2), (b,1), (b,2\}\), the distinct first components are \(a\) and \(b\), giving the set \(\{a, b\}\) which correctly identifies set \(A\).</explanation>
         </question>
         <question>
             <text>If A x B = {(a,1), (a,2), (b,1), (b,2)}, then B is:</text>
@@ -43,7 +44,7 @@
             <option id="C">{a, 1}</option>
             <option id="D">{b, 2}</option>
             <answer>A</answer>
-            <explanation>Second elements of ordered pairs.</explanation>
+            <explanation>The set \(B\) is defined as the set of all second coordinates appearing in the ordered pairs of the Cartesian product \(A \times B\). Given \(\{(a,1), (a,2), (b,1), (b,2\}\), extracting the second elements yields \(\{1, 2\}\) which correctly isolates the elements of set \(B\).</explanation>
         </question>
         <question>
             <text>A relation R from A to B is a subset of:</text>
@@ -52,7 +53,7 @@
             <option id="C">A n B</option>
             <option id="D">B x A</option>
             <answer>A</answer>
-            <explanation>Definition of relation.</explanation>
+            <explanation>By definition, any relation \(R\) from set \(A\) to set \(B\) is a subset of the Cartesian product \(A \times B\), whereas union and intersection operations produce different set structures.</explanation>
         </question>
         <question>
             <text>If R = {(1, 2), (2, 3)}, domain of R is:</text>
@@ -61,7 +62,7 @@
             <option id="C">{1, 2, 3}</option>
             <option id="D">{1, 3}</option>
             <answer>A</answer>
-            <explanation>Set of first coordinates.</explanation>
+            <explanation>The domain of a relation \(R\) is the set of all first coordinates of the ordered pairs in \(R\). For \(R = \{(1, 2), (2, 3)\}\), the first elements are \(1\) and \(2\), forming the domain set \(\{1, 2\}\).</explanation>
         </question>
         <question>
             <text>If R = {(1, 2), (2, 3)}, range of R is:</text>
@@ -70,7 +71,7 @@
             <option id="C">{1, 3}</option>
             <option id="D">{1, 2, 3}</option>
             <answer>A</answer>
-            <explanation>Set of second coordinates.</explanation>
+            <explanation>The range of a relation \(R\) is the set of all second coordinates of the ordered pairs in \(R\). Given \(R = \{(1, 2), (2, 3)\}\), the second elements are \(2\) and \(3\), yielding the range set \(\{2, 3\}\) to correctly identify these output coordinates.</explanation>
         </question>
         <question>
             <text>Total number of relations from set A to set B where n(A)=2, n(B)=2 is:</text>
@@ -79,7 +80,7 @@
             <option id="C">8</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>2^(mn) = 2^(2*2) = 2^4 = 16.</explanation>
+            <explanation>The total number of relations from set \(A\) to set \(B\) is equal to the total number of subsets of \(A \times B\). If \(n(A) = m\) and \(n(B) = n\), the number of relations is \(2^{mn}\). For \(n(A) = 2\) and \(n(B) = 2\), we calculate \(2^{2 \times 2} = 2^4 = 16\) by applying this combinatorial formula.</explanation>
         </question>
         <question>
             <text>A function f: A -&gt; B is a relation where:</text>
@@ -88,7 +89,7 @@
             <option id="C">Some elements of A have images</option>
             <option id="D">One element of A has multiple images</option>
             <answer>A</answer>
-            <explanation>Definition of function.</explanation>
+            <explanation>A function \(f: A \rightarrow B\) is a specialized relation in which every element in the domain set \(A\) is associated with one and only one unique image element in the codomain set \(B\), whereas other options violate vertical line test requirements.</explanation>
         </question>
         <question>
             <text>Image of x under function f is denoted by:</text>
@@ -97,7 +98,7 @@
             <option id="C">f</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Notation.</explanation>
+            <explanation>The image of an element $x \in A$ under a function $f: A \to B$ is denoted by $f(x)$, which represents the unique element in $B$ associated with $x$. By definition of a function, each input in the domain maps to a single output, written as $f(x)$. Other options like $x(f)$ or $f$ represent incorrect notation or confuse the function object with the output value.</explanation>
         </question>
         <question>
             <text>Set A is called the _ of function f: A -&gt; B.</text>
@@ -106,7 +107,7 @@
             <option id="C">Codomain</option>
             <option id="D">Image</option>
             <answer>A</answer>
-            <explanation>Input set.</explanation>
+            <explanation>For a function $f: A \to B$, the set $A$ is formally defined as the domain of the function, representing all possible valid inputs. The codomain is set $B$, and the range is the set of actual attained outputs. Thus, domain is exclusively the input set $A$.</explanation>
         </question>
         <question>
             <text>Set B is called the _ of function f: A -&gt; B.</text>
@@ -115,15 +116,16 @@
             <option id="C">Range</option>
             <option id="D">Image</option>
             <answer>A</answer>
-            <explanation>Possible outputs.</explanation>
+            <explanation>For a given function $f: A \to B$, the second set $B$ is called the codomain of the function. While the range is only the subset of actual output values, the entire target set $B$ is termed the codomain by definition in set-theoretic functions.</explanation>
         </question>
         <question>
             <text>Range is a subset of:</text>
             <option id="A">Codomain</option>
             <option id="B">Domain</option>
+            <option id="C">Integer set</option>
             <option id="D">Real numbers</option>
             <answer>A</answer>
-            <explanation>Actual outputs subset of possible outputs.</explanation>
+            <explanation>The range of a function is the set of all actual output images $\{f(x) : x \in A\}$, which is always contained within the target set $B$, known as the codomain. Therefore, range is strictly a subset of the codomain. Domain represents inputs, making codomain the correct superset.</explanation>
         </question>
         <question>
             <text>Identity function I(x) = ?</text>
@@ -132,7 +134,7 @@
             <option id="C">0</option>
             <option id="D">|x|</option>
             <answer>A</answer>
-            <explanation>Returns input.</explanation>
+            <explanation>The identity function is defined as $I(x) = x$ for every real number $x$, meaning it maps every element to itself without any modification. Constant values like $1$ or $0$ represent constant functions, while $|x|$ represents the modulus function.</explanation>
         </question>
         <question>
             <text>Constant function f(x) = c. Its domain is R, range is:</text>
@@ -141,7 +143,7 @@
             <option id="C">N</option>
             <option id="D">Z</option>
             <answer>A</answer>
-            <explanation>Single element set.</explanation>
+            <explanation>A constant function is given by $f(x) = c$ where $c$ is a fixed real constant, so every input $x$ in the domain $\mathbb{R}$ maps to the exact same single output value $c$. Hence, the range is the singleton set $\{c\}$. Other sets like $\mathbb{R}$ or $\mathbb{N}$ are incorrect because no other values are ever attained.</explanation>
         </question>
         <question>
             <text>Modulus function f(x) = |x|. Value of |-5| is:</text>
@@ -150,7 +152,7 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Absolute value is positive.</explanation>
+            <explanation>The modulus function is defined as $f(x) = |x| = x$ if $x \ge 0$ and $-x$ if $x &lt; 0$, which always yields a non-negative absolute value. For an input of $-5$, $|-5| = -(-5) = 5$. Confusing it with $-5$ ignores the fundamental non-negative property of absolute values.</explanation>
         </question>
         <question>
             <text>Signum function sgn(10) is:</text>
@@ -159,7 +161,7 @@
             <option id="C">0</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>Positive input gives 1.</explanation>
+            <explanation>The signum function is defined as $\text{sgn}(x) = 1$ if $x &gt; 0$, $0$ if $x = 0$, and $-1$ if $x &lt; 0$. Since the input $10$ is strictly positive ($10 &gt; 0$), the value of $\text{sgn}(10)$ is $1$. Options like $-1$ or $10$ misinterpret the piecewise constant output rule of the signum function.</explanation>
         </question>
         <question>
             <text>Greatest Integer Function [2.7] is:</text>
@@ -168,7 +170,7 @@
             <option id="C">2.7</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Integer less than or equal to 2.7.</explanation>
+            <explanation>The greatest integer function $[x]$ denotes the greatest integer less than or equal to $x$. For $2.7$, the integers less than or equal to it are $\dots, 0, 1, 2$, of which the greatest is $2$. Hence, $[2.7] = 2$, whereas $3$ represents the ceiling function value and $2.7$ fails to be an integer.</explanation>
         </question>
         <question>
             <text>Domain of rational function f(x) = 1/x is:</text>
@@ -177,31 +179,34 @@
             <option id="C">N</option>
             <option id="D">R+</option>
             <answer>A</answer>
-            <explanation>Denominator cannot be zero.</explanation>
+            <explanation>For the rational function $f(x) = \frac{1}{x}$, division by zero is undefined, meaning $x$ cannot take the value $0$. Thus, the domain is the set of all real numbers excluding zero, denoted as $\mathbb{R} - \{0\}$. Restricting it to $\mathbb{N}$ or positive reals unnecessarily limits valid negative inputs.</explanation>
         </question>
         <question>
             <text>Sum of two functions (f+g)(x) is:</text>
             <option id="A">f(x) + g(x)</option>
             <option id="B">f(x)g(x)</option>
             <option id="C">f(g(x))</option>
+            <option id="D">f(x) - g(x)</option>
             <answer>A</answer>
-            <explanation>Pointwise addition.</explanation>
+            <explanation>The sum of two real functions $f$ and $g$, denoted as $(f+g)(x)$, is defined pointwise for all $x$ in the intersection of their domains by adding their respective output values: $f(x) + g(x)$. Multiplying them gives pointwise product, while $f(g(x))$ denotes function composition.</explanation>
         </question>
         <question>
             <text>Product of constant c and function f: (cf)(x) is:</text>
             <option id="A">c * f(x)</option>
             <option id="B">c + f(x)</option>
             <option id="C">f(c)</option>
+            <option id="D">c / f(x)</option>
             <answer>A</answer>
-            <explanation>Scalar multiplication.</explanation>
+            <explanation>The scalar multiple of a function by a constant $c$, denoted as $(cf)(x)$, is defined by multiplying the function's output at each point by the scalar constant $c$, yielding $c \cdot f(x)$. Adding $c$ or evaluating $f(c)$ represents scalar addition or function evaluation at a point rather than scalar multiplication of the function.</explanation>
         </question>
         <question>
             <text>Product of two real functions (fg)(x) is:</text>
             <option id="A">f(x)g(x)</option>
             <option id="B">f(g(x))</option>
             <option id="C">f(x) + g(x)</option>
+            <option id="D">f(x) / g(x)</option>
             <answer>A</answer>
-            <explanation>Pointwise multiplication.</explanation>
+            <explanation>The product of two real functions $f$ and $g$, written as $(fg)(x)$, is defined pointwise as the product of their individual outputs: $f(x)g(x)$. Summing them yields $(f+g)(x)$ and nesting them defines composite functions like $f(g(x))$.</explanation>
         </question>
         <question>
             <text>Quotient (f/g)(x) is defined if:</text>
@@ -210,7 +215,7 @@
             <option id="C">Always defined</option>
             <option id="D">g(x) &gt; 0</option>
             <answer>A</answer>
-            <explanation>Division by zero undefined.</explanation>
+            <explanation>The quotient of two real functions $(f/g)(x)$ is defined as $\frac{f(x)}{g(x)}$, which requires that the denominator function evaluated at $x$ is non-zero ($g(x) \neq 0$) to avoid division by zero. Requiring $f(x) \neq 0$ or positivity of $g(x)$ is unnecessary and incorrect.</explanation>
         </question>
         <question>
             <text>If (x+1, y-2) = (3, 1), then x and y are:</text>
@@ -219,7 +224,7 @@
             <option id="C">2, -1</option>
             <option id="D">3, 1</option>
             <answer>A</answer>
-            <explanation>x+1=3-&gt;x=2, y-2=1-&gt;y=3.</explanation>
+            <explanation>Two ordered pairs are equal if and only if their corresponding first and second coordinates are equal. Equating corresponding components gives $x + 1 = 3 \implies x = 2$ and $y - 2 = 1 \implies y = 3$, giving the pair $(2, 3)$. Other options result from arithmetic errors in solving linear equations.</explanation>
         </question>
         <question>
             <text>A = {1, 2}, B = {1, 2, 3}. Is A x B = B x A?</text>
@@ -228,15 +233,16 @@
             <option id="C">Sometimes</option>
             <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Not commutative generally.</explanation>
+            <explanation>Cartesian product of sets is not commutative when $A \neq B$. For $A = \{1, 2\}$ and $B = \{1, 2, 3\}$, $A \times B$ contains pairs like $(1,3)$ whereas $B \times A$ contains $(3,1)$, meaning $A \times B \neq B \times A$, so the answer is No.</explanation>
         </question>
         <question>
             <text>Graph of modulus function is shaped like letter:</text>
             <option id="A">V</option>
             <option id="B">U</option>
+            <option id="C">S</option>
             <option id="D">L</option>
             <answer>A</answer>
-            <explanation>V-shape at origin.</explanation>
+            <explanation>The graph of the modulus function $f(x) = |x|$ consists of two rays meeting at the origin $(0,0)$ with slopes $-1$ and $1$, forming a characteristic V-shape. A U-shape represents a parabola ($x^2$), while other letter shapes are incorrect.</explanation>
         </question>
         <question>
             <text>Graph of f(x) = x^2 is a:</text>
@@ -245,7 +251,7 @@
             <option id="C">Circle</option>
             <option id="D">Hyperbola</option>
             <answer>A</answer>
-            <explanation>Quadratic.</explanation>
+            <explanation>The graph of the quadratic polynomial function $f(x) = x^2$ is a standard parabola symmetric about the y-axis with its vertex at the origin. Linear functions form straight lines, while circles and hyperbolas correspond to different algebraic equations.</explanation>
         </question>
         <question>
             <text>Range of f(x) = x^2 for real x is:</text>
@@ -254,15 +260,16 @@
             <option id="C">(-infinity, 0]</option>
             <option id="D">Z</option>
             <answer>A</answer>
-            <explanation>Non-negative.</explanation>
+            <explanation>For any real number $x$, the square $x^2$ is always greater than or equal to $0$. Thus, the range of the real function $f(x) = x^2$ is the closed-open interval $[0, \infty)$. Negative intervals are impossible because squares of real numbers are never negative.</explanation>
         </question>
         <question>
             <text>Which of these is a function?</text>
             <option id="A">{(2,1), (3,1), (4,2)}</option>
             <option id="B">{(2,1), (2,2), (3,1)}</option>
             <option id="C">{(1,2), (1,3)}</option>
+            <option id="D">{(1,2), (1,3), (1,4)}</option>
             <answer>A</answer>
-            <explanation>Unique image for each domain element.</explanation>
+            <explanation>A relation is a function if each element in the domain is associated with a unique image in the codomain. In set $\{(2,1), (3,1), (4,2)\}$, every input $2, 3, 4$ has a single unique output. The other sets map a single input to multiple outputs (e.g., $2$ maps to both $1$ and $2$), violating the definition of a function.</explanation>
         </question>
         <question>
             <text>Vertical line test is used to identifying:</text>
@@ -271,7 +278,7 @@
             <option id="C">Set</option>
             <option id="D">Number</option>
             <answer>A</answer>
-            <explanation>Should cut graph at most once.</explanation>
+            <explanation>The vertical line test is a visual graphical method used to determine if a given relation in the Cartesian plane is a function. If any vertical line intersects the graph more than once, the relation fails to be a function because an input would have multiple outputs.</explanation>
         </question>
         <question>
             <text>f(x) = 2x - 5. Value of f(0)?</text>
@@ -280,7 +287,7 @@
             <option id="C">2</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>2(0) - 5 = -5.</explanation>
+            <explanation>To find $f(0)$ for the linear function $f(x) = 2x - 5$, substitute $x = 0$ into the expression: $f(0) = 2(0) - 5 = 0 - 5 = -5$. Confusing it with $0$ or $5$ arises from ignoring the constant term or algebraic sign.</explanation>
         </question>
         <question>
             <text>f(x) = x^2. f(5)?</text>
@@ -289,7 +296,7 @@
             <option id="C">5</option>
             <option id="D">125</option>
             <answer>A</answer>
-            <explanation>5^2 = 25.</explanation>
+            <explanation>To evaluate $f(5)$ for the function $f(x) = x^2$, substitute $x = 5$ to get $f(5) = 5^2 = 25$. Option $10$ incorrectly computes $2\times 5$, and $125$ computes $5^3$, demonstrating arithmetic confusion with squaring.</explanation>
         </question>
         <question>
             <text>Pre-image of 4 under f(x) = 2x is:</text>
@@ -298,15 +305,16 @@
             <option id="C">4</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>2x = 4 -&gt; x = 2.</explanation>
+            <explanation>The pre-image of $4$ under $f(x) = 2x$ is the value of $x$ such that $f(x) = 4$. Solving the linear equation $2x = 4$ yields $x = 2$. Other choices like $8$ or $4$ result from multiplying instead of dividing or misinterpreting the function equation.</explanation>
         </question>
         <question>
             <text>A function with domain and codomain as subsets of R is called:</text>
             <option id="A">Real valued function</option>
             <option id="B">Integer function</option>
             <option id="C">Complex function</option>
+            <option id="D">Rational function</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>By definition, a function whose domain and codomain are subsets of the set of real numbers \(\mathbb{R}\) is called a real-valued function. This is a foundational concept in NCERT Class 11 mathematics regarding types of functions.</explanation>
         </question>
         <question>
             <text>Range of constant function f(x)=5 is:</text>
@@ -315,7 +323,7 @@
             <option id="C">N</option>
             <option id="D">{1, 5}</option>
             <answer>A</answer>
-            <explanation>Only 5.</explanation>
+            <explanation>For a constant function \(f(x) = c\), where \(c\) is a constant, the output is always \(c\) for any input in the domain. Thus, the range of \(f(x) = 5\) contains only the single element 5, denoted as \(\{5\}\).</explanation>
         </question>
         <question>
             <text>If A has 3 elements, number of functions from A to A:</text>
@@ -324,7 +332,7 @@
             <option id="C">3</option>
             <option id="D">6</option>
             <answer>A</answer>
-            <explanation>n(B)^n(A).</explanation>
+            <explanation>If set \(A\) has \(m\) elements and set \(B\) has \(n\) elements, the total number of functions from \(A\) to \(B\) is given by \(n^m\). Here, both sets are \(A\) with 3 elements, so the number of functions is \(3^3 = 27\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = x is:</text>
@@ -333,15 +341,16 @@
             <option id="C">Z</option>
             <option id="D">Q</option>
             <answer>A</answer>
-            <explanation>Defined everywhere.</explanation>
+            <explanation>The identity function \(f(x) = x\) is defined for every real number \(x \in \mathbb{R}\). Therefore, its natural domain is the entire set of real numbers, \(\mathbb{R}\).</explanation>
         </question>
         <question>
             <text>The graph of y = x passes through origin?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Maybe</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>(0,0) satisfies equation.</explanation>
+            <explanation>Substituting \(x = 0\) into the identity function \(y = x\) gives \(y = 0\), which means the graph passes through the origin \((0,0)\). Thus, the answer is Yes.</explanation>
         </question>
         <question>
             <text>f(x) = x^3 is called:</text>
@@ -350,7 +359,7 @@
             <option id="C">Linear</option>
             <option id="D">Constant</option>
             <answer>A</answer>
-            <explanation>Degree 3.</explanation>
+            <explanation>A polynomial function of degree 3, such as \(f(x) = x^3\), is explicitly defined as a cubic function. Higher degrees correspond to quadratic (degree 2) or linear (degree 1) functions.</explanation>
         </question>
     </easy>
     <medium>
@@ -361,7 +370,7 @@
             <option id="C">[0, 3]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Condition 9 - x^2 &gt;= 0.</explanation>
+            <explanation>For the square root function \(f(x) = \sqrt{9 - x^2}\) to be real-valued, the expression under the root must be non-negative: \(9 - x^2 \ge 0\), which simplifies to \(x^2 \le 9\), yielding the closed interval \([-3, 3]\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = sqrt(9 - x^2) is:</text>
@@ -370,7 +379,7 @@
             <option id="C">[0, 9]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Max value 3, min 0.</explanation>
+            <explanation>Since \(x^2 \in [0, 9]\) for \(x \in [-3, 3]\), the value of \(\sqrt{9 - x^2}\) ranges from \(\sqrt{0} = 0\) to \(\sqrt{9} = 3\). Hence, the range is the interval \([0, 3]\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = 1 / sqrt(x - 5) is:</text>
@@ -379,15 +388,16 @@
             <option id="C">R - {5}</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>x - 5 &gt; 0.</explanation>
+            <explanation>For \(f(x) = \frac{1}{\sqrt{x - 5}}\), the denominator must be strictly positive, meaning \(x - 5 &gt; 0\) or \(x &gt; 5\). In interval notation, this corresponds to \((5, \infty)\).</explanation>
         </question>
         <question>
             <text>Which relation is a function?</text>
             <option id="A">{(x, y) | y = 2x, x in {1,2}}</option>
             <option id="B">{(1, 2), (1, 3)}</option>
             <option id="C">{(x, y) | x^2 + y^2 = 1} (Circle)</option>
+            <option id="D">{(1, 2), (1, 3), (2, 4)}</option>
             <answer>A</answer>
-            <explanation>Linear relation is function.</explanation>
+            <explanation>A relation is a function if every element in the domain has a unique image in the codomain. A linear function where each \(x\) yields a unique \(y\) satisfies this, whereas assigning multiple outputs to a single input does not.</explanation>
         </question>
         <question>
             <text>If f(x) = x^2 + 1, g(x) = 2x - 3. (f+g)(1) = ?</text>
@@ -396,7 +406,7 @@
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>f(1)=2, g(1)=-1.</explanation>
+            <explanation>Using algebra of functions, \((f+g)(1) = f(1) + g(1)\). Given \(f(1) = 1^2 + 1 = 2\) and \(g(1) = 2(1) - 3 = -1\), their sum is \(2 + (-1) = 1\).</explanation>
         </question>
         <question>
             <text>If f(x) = x^2, range of f(x) for Domain = {-1, 0, 1}:</text>
@@ -405,15 +415,16 @@
             <option id="C">{1}</option>
             <option id="D">{0}</option>
             <answer>A</answer>
-            <explanation>Squares are 1, 0, 1.</explanation>
+            <explanation>Evaluating \(f(x) = x^2\) for each element in the domain \(\{-1, 0, 1\}\) gives \(f(-1)=1, f(0)=0, f(1)=1\). Collecting these unique output values yields the range set \(\{0, 1\}\).</explanation>
         </question>
         <question>
             <text>Cartesian product R x R represents:</text>
             <option id="A">2D Plane coordinates</option>
             <option id="B">Line</option>
             <option id="C">Space</option>
+            <option id="D">Point</option>
             <answer>A</answer>
-            <explanation>R^2.</explanation>
+            <explanation>The Cartesian product \(\mathbb{R} \times \mathbb{R}\) consists of all ordered pairs \((x, y)\) of real numbers, which geometrically represents the coordinates of points in a two-dimensional Cartesian plane (\(\mathbb{R}^2\)).</explanation>
         </question>
         <question>
             <text>Cartesian product R x R x R represents:</text>
@@ -422,7 +433,7 @@
             <option id="C">Volume</option>
             <option id="D">Line</option>
             <answer>A</answer>
-            <explanation>R^3.</explanation>
+            <explanation>The Cartesian product \(\mathbb{R} \times \mathbb{R} \times \mathbb{R}\) (\(\mathbb{R}^3\)) represents the set of all ordered triplets \((x, y, z)\) of real numbers, corresponding to coordinates in three-dimensional space.</explanation>
         </question>
         <question>
             <text>If A={1,2}, B={1,2,3,4}, C={5,6}. A x (B n C) = ?</text>
@@ -431,7 +442,7 @@
             <option id="C">A x C</option>
             <option id="D">U</option>
             <answer>A</answer>
-            <explanation>B n C is empty.</explanation>
+            <explanation>Since \(B = \{1, 2, 3, 4\}\) and \(C = \{5, 6\}\), their intersection \(B \cap C = \emptyset\) (empty set). Therefore, \(A \times (B \cap C) = A \times \emptyset = \emptyset\), expressed as \(\{\}\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = (x^2 + 2x + 1) / (x^2 - 8x + 12):</text>
@@ -440,7 +451,7 @@
             <option id="C">R - {6}</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Denominator zeros: (x-2)(x-6) = 0.</explanation>
+            <explanation>The rational function is undefined where its denominator equals zero. Factoring the denominator gives \(x^2 - 8x + 12 = (x - 2)(x - 6) = 0\), so \(x \neq 2, 6\). Thus, the domain is \(\mathbb{R} - \{2, 6\}\).</explanation>
         </question>
         <question>
             <text>If f(x) = [x]. Value of f(3.99) - f(-3.99)?</text>
@@ -449,7 +460,7 @@
             <option id="C">0</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>GIF of -3.99 is -4.</explanation>
+            <explanation>The greatest integer function \([x]\) satisfies \([3.99] = 3\) and \([-3.99] = -4\). Evaluating the expression gives \(3 - (-4) = 3 + 4 = 7\), illustrating how floor functions behave with negative decimals.</explanation>
         </question>
         <question>
             <text>Range of f(x) = 1 / (1 + x^2) is:</text>
@@ -458,7 +469,7 @@
             <option id="C">(-1, 1)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Max 1 at x=0. As x-&gt;inf, f-&gt;0.</explanation>
+            <explanation>For \(f(x) = \frac{1}{1 + x^2}\), the maximum value occurs when the denominator is minimized at \(x = 0\), giving \(f(0) = 1\). As \(x \to \pm\infty\), \(f(x) \to 0\). Thus, the range is the half-open interval \((0, 1]\).</explanation>
         </question>
         <question>
             <text>If f(x) = x and g(x) = |x|. (f+g)(-2) = ?</text>
@@ -467,7 +478,7 @@
             <option id="C">4</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Sum of values.</explanation>
+            <explanation>Substituting \(x = -2\) into \((f+g)(-2) = f(-2) + g(-2)\), we get \(f(-2) = -2\) and \(g(-2) = |-2| = 2\). Their sum is \(-2 + 2 = 0\), which is a straightforward application of function addition.</explanation>
         </question>
         <question>
             <text>Relation R on N defined by y = x + 5, x &lt; 4. R = ?</text>
@@ -476,7 +487,7 @@
             <option id="C">{(0,5)...}</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Natural numbers start at 1 usually (or 0?). Standard N={1,2,3...}.</explanation>
+            <explanation>Given the relation \(y = x + 5\) on natural numbers \(\mathbb{N} = \{1, 2, 3, \dots\}\) with \(x &lt; 4\), the valid values for \(x\) are \(1, 2, 3\). Calculating the corresponding \(y\) values yields \((1,6), (2,7), (3,8)\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = 2 - 3x, x &gt; 0?</text>
@@ -485,7 +496,7 @@
             <option id="C">(-infinity, 0)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>If x&gt;0, -3x &lt; 0, 2-3x &lt; 2.</explanation>
+            <explanation>For \(f(x) = 2 - 3x\) where \(x &gt; 0\), since \(x &gt; 0\) implies \(-3x &lt; 0\), adding 2 gives \(2 - 3x &lt; 2\). Hence, the range of the function is the open interval \((-\infty, 2)\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = -|x|?</text>
@@ -494,7 +505,7 @@
             <option id="C">R+</option>
             <option id="D">Z</option>
             <answer>A</answer>
-            <explanation>Defined for all reals.</explanation>
+            <explanation>The modulus function \(|x|\) and its negative \(-|x|\) are defined for all real numbers \(x \in \mathbb{R}\). There are no restrictions on the input values, so the domain is \(\mathbb{R}\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = -|x|?</text>
@@ -503,7 +514,7 @@
             <option id="C">R</option>
             <option id="D">Z</option>
             <answer>A</answer>
-            <explanation>Always non-positive.</explanation>
+            <explanation>Since \(|x| \ge 0\) for all real \(x\), multiplying by \(-1\) reverses the inequality, yielding \(-|x| \le 0\). Therefore, the range of \(f(x) = -|x|\) is the set of all non-positive real numbers, \((-\infty, 0]\).</explanation>
         </question>
         <question>
             <text>Total relations from A={x,y,z} to B={1,2}?</text>
@@ -512,7 +523,7 @@
             <option id="C">16</option>
             <option id="D">6</option>
             <answer>A</answer>
-            <explanation>2^(3*2).</explanation>
+            <explanation>If set \(A\) has \(p\) elements and set \(B\) has \(q\) elements, the total number of relations from \(A\) to \(B\) is \(2^{pq}\). With \(p = 3\) and \(q = 2\), the total relations equal \(2^{3 \times 2} = 2^6 = 64\).</explanation>
         </question>
         <question>
             <text>If f(1.1) = ? given f(x) = [x].</text>
@@ -521,31 +532,34 @@
             <option id="C">1.1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Integral part.</explanation>
+            <explanation>The greatest integer function \([x]\) evaluates to the greatest integer less than or equal to \(x\). For \(x = 1.1\), the greatest integer is \(1\), so \(f(1.1) = [1.1] = 1\), while other choices incorrectly evaluate the floor function.</explanation>
         </question>
         <question>
             <text>Relation R is reflexive if:</text>
             <option id="A">(a, a) in R for all a in A</option>
             <option id="B">(a, b) in R implies (b, a) in R</option>
             <option id="C">(a, b) and (b, c) implies (a, c)</option>
+            <option id="D">(a, b) in R and (b, a) in R implies a = b</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>By definition, a relation \(R\) on a set \(A\) is reflexive if every element relates to itself, i.e., \((a, a) \in R\) for all \(a \in A\), whereas symmetric or transitive conditions define different properties.</explanation>
         </question>
         <question>
             <text>Relation R is symmetric if:</text>
             <option id="A">(a, b) in R implies (b, a) in R</option>
             <option id="B">(a, a) in R</option>
             <option id="C">Transitive</option>
+            <option id="D">(a, b) in R and (b, a) in R implies a = b</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>A relation \(R\) is symmetric if whenever \((a, b) \in R\), its reverse pair \((b, a)\) must also belong to \(R\), while other choices define reflexivity and transitivity respectively.</explanation>
         </question>
         <question>
             <text>Relation R is transitive if:</text>
             <option id="A">(a,b) and (b,c) implies (a,c)</option>
             <option id="B">Symmetric</option>
             <option id="C">Reflexive</option>
+            <option id="D">(a, a) in R</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>A relation \(R\) is transitive if \((a, b) \in R\) and \((b, c) \in R\) together imply that \((a, c) \in R\), while other properties refer to symmetric and reflexive conditions.</explanation>
         </question>
         <question>
             <text>Function f(x) = x^3 - 1. f(-1) + f(2) = ?</text>
@@ -554,7 +568,7 @@
             <option id="C">6</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>-1-1=-2. 8-1=7.</explanation>
+            <explanation>Substitute \(x = -1\) and \(x = 2\) into \(f(x) = x^3 - 1\). We get \(f(-1) = (-1)^3 - 1 = -2\) and \(f(2) = 2^3 - 1 = 7\), yielding \(-2 + 7 = 5\) through step-by-step arithmetic.</explanation>
         </question>
         <question>
             <text>If A = {-1, 1}, A x A is:</text>
@@ -563,7 +577,7 @@
             <option id="C">{1, -1}</option>
             <option id="D">Null</option>
             <answer>A</answer>
-            <explanation>4 elements.</explanation>
+            <explanation>The Cartesian product of set \(A = \{-1, 1\}\) with itself consists of all ordered pairs \((a, b)\) where \(a, b \in A\), giving \(\{(-1,-1), (-1,1), (1,-1), (1,1)\}\).</explanation>
         </question>
         <question>
             <text>Domain of sqrt(x^2 - 4) is:</text>
@@ -572,7 +586,7 @@
             <option id="C">(-2, 2)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>x^2 &gt;= 4.</explanation>
+            <explanation>For \(\sqrt{x^2 - 4}\) to be real, the radicand must be non-negative: \(x^2 - 4 \ge 0\), which implies \(x^2 \ge 4\). Solving this gives \(x \in (-\infty, -2] \cup [2, \infty)\).</explanation>
         </question>
         <question>
             <text>Which graph represents a function?</text>
@@ -581,7 +595,7 @@
             <option id="C">Parabola x = y^2</option>
             <option id="D">Ellipse</option>
             <answer>A</answer>
-            <explanation>Passes vertical line test.</explanation>
+            <explanation>A graph represents a function if every vertical line intersects the graph at most once (Vertical Line Test). The parabola \(y = x^2\) satisfies this test, whereas circles and sideways parabolas fail it.</explanation>
         </question>
         <question>
             <text>f(x) = (x^2 + 2x + 1)/(x^2 - 1). Domain?</text>
@@ -590,7 +604,7 @@
             <option id="C">R</option>
             <option id="D">R - {-1}</option>
             <answer>A</answer>
-            <explanation>Denominator zero at 1, -1.</explanation>
+            <explanation>The function \(f(x) = \frac{x^2 + 2x + 1}{x^2 - 1}\) is undefined where the denominator is zero. Since \(x^2 - 1 = 0 \implies x = \pm 1\), the domain is all real numbers except \(1\) and \(-1\), i.e., \(\mathbb{R} - \{-1, 1\}\).</explanation>
         </question>
         <question>
             <text>Signum function range?</text>
@@ -599,7 +613,7 @@
             <option id="C">R</option>
             <option id="D">[0, 1]</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The signum function \(\operatorname{sgn}(x)\) returns \(1\) for \(x &gt; 0\), \(0\) for \(x = 0\), and \(-1\) for \(x &lt; 0\). Thus, its exact range is the discrete set \(\{-1, 0, 1\}\).</explanation>
         </question>
         <question>
             <text>f(x) = ax + b. If f(1)=1, f(2)=3. Find a, b.</text>
@@ -608,7 +622,7 @@
             <option id="C">a=3, b=-2</option>
             <option id="D">a=-2, b=3</option>
             <answer>A</answer>
-            <explanation>a+b=1, 2a+b=3. Subtract: a=2. 2+b=1 -&gt; b=-1.</explanation>
+            <explanation>Given \(f(x) = ax + b\), substitute the given conditions: \(f(1) = a + b = 1\) and \(f(2) = 2a + b = 3\). Subtracting the equations yields \(a = 2\), and substituting back gives \(b = -1\).</explanation>
         </question>
         <question>
             <text>Is f(x) = sqrt(x) a function from R to R?</text>
@@ -617,7 +631,7 @@
             <option id="C">Maybe</option>
             <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Negative x gives imaginary.</explanation>
+            <explanation>For \(f(x) = \sqrt{x}\) to be a function from \(\mathbb{R}\) to \(\mathbb{R}\), negative real numbers yield imaginary values which do not belong to \(\mathbb{R}\). Hence it fails unless the domain is restricted to \([0, \infty)\).</explanation>
         </question>
         <question>
             <text>f(x) = x^2. Pre-image of 9?</text>
@@ -626,7 +640,7 @@
             <option id="C">{-3}</option>
             <option id="D">{81}</option>
             <answer>A</answer>
-            <explanation>Squaring both give 9.</explanation>
+            <explanation>The pre-image of \(9\) under \(f(x) = x^2\) consists of all \(x\) such that \(x^2 = 9\). Solving this gives \(x = 3\) and \(x = -3\), so the pre-image set is \(\{3, -3\}\).</explanation>
         </question>
         <question>
             <text>Number of elements in A x B x C if A(2), B(3), C(4)?</text>
@@ -635,7 +649,7 @@
             <option id="C">20</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>Product.</explanation>
+            <explanation>The number of elements in the Cartesian product of three sets \(A, B, C\) is given by the product of their cardinalities: \(n(A \times B \times C) = n(A) \cdot n(B) \cdot n(C) = 2 \cdot 3 \cdot 4 = 24\).</explanation>
         </question>
         <question>
             <text>If set A has m elements, number of non-empty relations on A is:</text>
@@ -644,7 +658,7 @@
             <option id="C">m^2</option>
             <option id="D">2m</option>
             <answer>A</answer>
-            <explanation>Exclude empty relation.</explanation>
+            <explanation>If set \(A\) has \(m\) elements, \(A \times A\) has \(m^2\) elements, and the total number of relations is \(2^{m^2}\). Excluding the empty relation leaves \(2^{m^2} - 1\) non-empty relations.</explanation>
         </question>
         <question>
             <text>Domain of f(x) = 1/(x-1)(x-2):</text>
@@ -653,7 +667,7 @@
             <option id="C">R - {1}</option>
             <option id="D">R - {2}</option>
             <answer>A</answer>
-            <explanation>Poles.</explanation>
+            <explanation>The function \(f(x) = \frac{1}{(x-1)(x-2)}\) is undefined when the denominator vanishes, which occurs at \(x = 1\) and \(x = 2\). Thus, the domain is \(\mathbb{R} - \{1, 2\}\).</explanation>
         </question>
         <question>
             <text>A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3)}. Is R transitive?</text>
@@ -662,15 +676,16 @@
             <option id="C">Maybe</option>
             <option id="D">Only reflexive</option>
             <answer>A</answer>
-            <explanation>(1,2) and (2,3) -&gt; need (1,3).</explanation>
+            <explanation>A relation is transitive if \((a,b) \in R\) and \((b,c) \in R \implies (a,c) \in R\). Here, \((1,2)\) and \((2,3)\) are present, but \((1,3) \notin R\), so the relation is not transitive.</explanation>
         </question>
         <question>
             <text>A = {1, 2, 3}, R = {(1,1), (2,2), (3,3)}. R is:</text>
             <option id="A">Reflexive, Symmetric, Transitive (Equivalence)</option>
             <option id="B">Only reflexive</option>
             <option id="C">Only Symmetric</option>
+            <option id="D">Only Transitive</option>
             <answer>A</answer>
-            <explanation>Smallest equivalence relation.</explanation>
+            <explanation>The relation \(R = \{(1,1), (2,2), (3,3)\}\) on set \(\{1,2,3\}\) contains all self-pairs (reflexive), has symmetric reverses trivially, and satisfies transitivity vacuously. Thus it is an equivalence relation.</explanation>
         </question>
         <question>
             <text>Range of f(x) = x / (1 + x^2)?</text>
@@ -679,7 +694,7 @@
             <option id="C">[-1, 1]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Max/Min calculus or inequality.</explanation>
+            <explanation>Let \(y = \frac{x}{1 + x^2}\). Rearranging gives \(yx^2 - x + y = 0\). For real \(x\), the discriminant \(\Delta = 1 - 4y^2 \ge 0\), which yields \(y \in [-0.5, 0.5]\).</explanation>
         </question>
         <question>
             <text>A function which is its own inverse:</text>
@@ -688,7 +703,7 @@
             <option id="C">f(x) = e^x</option>
             <option id="D">f(x) = x+1</option>
             <answer>A</answer>
-            <explanation>f(f(x)) = x.</explanation>
+            <explanation>A function is its own inverse if \(f(f(x)) = x\). For \(f(x) = \frac{1}{x}\), we have \(f\left(\frac{1}{x}\right) = x\). Thus it is its own inverse.</explanation>
         </question>
         <question>
             <text>If A={1,2}, B={1,2,3}. Total relations A to B NOT functions?</text>
@@ -697,7 +712,7 @@
             <option id="C">55</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>Total relations - Total functions.</explanation>
+            <explanation>With \(n(A) = 2\) and \(n(B) = 3\), total relations from \(A\) to \(B\) is \(2^{2 \times 3} = 64\), and total functions is \(3^2 = 9\). The number of relations that are not functions is \(64 - 9 = 55\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = log(x-1)?</text>
@@ -706,7 +721,7 @@
             <option id="C">R</option>
             <option id="D">(0, infinity)</option>
             <answer>A</answer>
-            <explanation>Argument &gt; 0.</explanation>
+            <explanation>For the logarithmic function \(\log(x-1)\) to be defined, the argument must be strictly positive: \(x - 1 &gt; 0 \implies x &gt; 1\). Thus the domain is \((1, \infty)\).</explanation>
         </question>
     </medium>
     <hard>
@@ -717,7 +732,7 @@
             <option id="C">{1}</option>
             <option id="D">{-1, 0, 1}</option>
             <answer>A</answer>
-            <explanation>Undefined at 1. Elsewhere 1 or -1.</explanation>
+            <explanation>For \(x \neq 1\), \(\frac{|x-1|}{x-1}\) evaluates to \(1\) when \(x &gt; 1\) and \(-1\) when \(x &lt; 1\). At \(x = 1\) it is undefined. Thus the range is precisely \(\{-1, 1\}\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = 1 / sqrt(x^2 - 1)?</text>
@@ -726,7 +741,7 @@
             <option id="C">R - [-1, 1]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>x^2 &gt; 1.</explanation>
+            <explanation>For \(\frac{1}{\sqrt{x^2 - 1}}\) to be defined and real, the radicand must be strictly positive: \(x^2 - 1 &gt; 0 \implies x^2 &gt; 1\). This yields \(x \in (-\infty, -1) \cup (1, \infty)\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = 1 / (2 - cos(x))?</text>
@@ -735,7 +750,7 @@
             <option id="C">[0, 1]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Cos x in [-1, 1]. Denom in [1, 3]. Reciprocal in [1/3, 1].</explanation>
+            <explanation>Since \(\cos x \in [-1, 1]\), the denominator \(2 - \cos x\) varies between \(2 - 1 = 1\) and \(2 - (-1) = 3\). Taking the reciprocal reverses the interval, giving the range \([1/3, 1]\).</explanation>
             <explanationImage>/question-images/enriched/relations_and_functions/relations_and_functions_q83.svg</explanationImage>
         </question>
         <question>
@@ -745,7 +760,7 @@
             <option id="C">6</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>Total functions - Into functions.</explanation>
+            <explanation>The total number of functions from a set of 3 elements to a set of 2 elements is \(2^3 = 8\). Subtracting the number of constant (into) functions (2), we get the number of onto functions as \(8 - 2 = 6\).</explanation>
         </question>
         <question>
             <text>Number of one-one functions from A={1,2} to B={1,2,3}?</text>
@@ -754,7 +769,7 @@
             <option id="C">8</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Permutation.</explanation>
+            <explanation>The number of one-one (injective) functions from a set with 2 elements to a set with 3 elements is given by the permutation formula \({3}P_{2} = \frac{3!}{(3-2)!} = 6\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = sqrt(x - [x])?</text>
@@ -763,7 +778,7 @@
             <option id="C">R - Z</option>
             <option id="D">N</option>
             <answer>A</answer>
-            <explanation>Fractional part always &gt;= 0.</explanation>
+            <explanation>The fractional part of any real number \(x\), denoted as \(\{x\} = x - [x]\), is always non-negative (\(\{x\} \in [0, 1)\)). Since the expression inside the square root is non-negative for all real numbers, the domain is the set of all real numbers \(R\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = x^2 / (1 + x^2)?</text>
@@ -772,7 +787,7 @@
             <option id="C">(0, 1)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Never reaches 1.</explanation>
+            <explanation>For any real number \(x\), \(x^2 \ge 0\), which implies \(0 \le x^2 &lt; 1 + x^2\). Thus, the fraction \(\frac{x^2}{1+x^2} \in [0, 1)\), as the numerator never equals the denominator for any real \(x\).</explanation>
         </question>
         <question>
             <text>If f(x+1) = x^2 - 3x + 2, then f(x) = ?</text>
@@ -781,7 +796,7 @@
             <option id="C">x^2 - 5x</option>
             <option id="D">x^2</option>
             <answer>A</answer>
-            <explanation>Replace x with x-1.</explanation>
+            <explanation>To find \(f(x)\) given \(f(x+1) = x^2 - 3x + 2\), replace \(x\) with \(x-1\). Expanding \(f(x) = (x-1)^2 - 3(x-1) + 2\) yields \(x^2 - 2x + 1 - 3x + 3 + 2 = x^2 - 5x + 6\).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = sqrt(16 - x^2) + sqrt(x^2 - 1)?</text>
@@ -790,15 +805,16 @@
             <option id="C">[-1, 1]</option>
             <option id="D">No domain</option>
             <answer>A</answer>
-            <explanation>Intersection of [-4,4] and R-(-1,1).</explanation>
+            <explanation>For the function to be defined, both radicals must be real: \(16 - x^2 \ge 0 \implies x \in [-4, 4]\) and \(x^2 - 1 \ge 0 \implies x \in (-\infty, -1] \cup [1, \infty)\). Taking the intersection gives \([-4, -1] \cup [1, 4]\).</explanation>
         </question>
         <question>
             <text>Inverse of f(x) = (2x - 1) / (x + 3)?</text>
             <option id="A">y = (1 + 3x) / (2 - x)</option>
             <option id="B">y = x</option>
             <option id="C">y = (2x+1)/(x-3)</option>
+            <option id="D">2^(n^2)</option>
             <answer>A</answer>
-            <explanation>Swap x and y and solve.</explanation>
+            <explanation>To find the inverse of \(y = \frac{2x - 1}{x + 3}\), swap \(x\) and \(y\) to get \(x = \frac{2y - 1}{y + 3}\). Solving for \(y\) yields \(xy + 3x = 2y - 1 \implies y(2 - x) = 1 + 3x \implies y = \frac{1 + 3x}{2 - x}\).</explanation>
         </question>
         <question>
             <text>If A has n elements, how many symmetric relations?</text>
@@ -807,7 +823,7 @@
             <option id="C">2^n</option>
             <option id="D">n^2</option>
             <answer>A</answer>
-            <explanation>Upper triangle + diagonal.</explanation>
+            <explanation>A symmetric relation requires that if \((a, b)\) is in the relation, \((b, a)\) must also be in it. For a set of \(n\) elements, there are \(n^2\) total ordered pairs, with \(n\) diagonal elements and \(\frac{n(n-1)}{2}\) off-diagonal pairs above the diagonal. This gives \(2^{n + \frac{n(n-1)}{2}} = 2^{\frac{n(n+1)}{2}}\) symmetric relations.</explanation>
         </question>
         <question>
             <text>Domain of f(x) = log(1 - x) + sqrt(x + 2)?</text>
@@ -816,7 +832,7 @@
             <option id="C">(-infinity, 1)</option>
             <option id="D">[-2, infinity)</option>
             <answer>A</answer>
-            <explanation>x &lt; 1 and x &gt;= -2.</explanation>
+            <explanation>For \(\log(1-x)\) to be defined, \(1 - x &gt; 0 \implies x &lt; 1\). For \(\sqrt{x+2}\) to be defined, \(x + 2 \ge 0 \implies x \ge -2\). Combining these inequalities yields \([-2, 1)\).</explanation>
         </question>
         <question>
             <text>Range of f(x) = 3 sin(x) + 4 cos(x)?</text>
@@ -825,7 +841,7 @@
             <option id="C">[-7, 7]</option>
             <option id="D">[-25, 25]</option>
             <answer>A</answer>
-            <explanation>sqrt(a^2 + b^2).</explanation>
+            <explanation>The expression \(a\sin x + b\cos x\) always lies within the range \([-\sqrt{a^2 + b^2}, \sqrt{a^2 + b^2}]\). Here, \(\sqrt{3^2 + 4^2} = \sqrt{9 + 16} = 5\), so the range is \([-5, 5]\).</explanation>
             <explanationImage>/question-images/enriched/relations_and_functions/relations_and_functions_q93.svg</explanationImage>
         </question>
         <question>
@@ -835,7 +851,7 @@
             <option id="C">[-2, 2]</option>
             <option id="D">[2, infinity)</option>
             <answer>A</answer>
-            <explanation>AM-GM inequality |f(x)| &gt;= 2.</explanation>
+            <explanation>By the AM-GM inequality, for any positive real \(x\), \(x + \frac{1}{x} \ge 2\), and for negative \(x\), \(x + \frac{1}{x} \le -2\). Thus, the range of \(f(x) = x + \frac{1}{x}\) is \((-\infty, -2] \cup [2, \infty)\).</explanation>
         </question>
         <question>
             <text>Let R be defined on Z by aRb if a-b is divisible by 5. R is:</text>
@@ -844,7 +860,7 @@
             <option id="C">Partial order</option>
             <option id="D">Function</option>
             <answer>A</answer>
-            <explanation>Congruence modulo 5.</explanation>
+            <explanation>A relation \(R\) on \(\mathbb{Z}\) defined by \(a - b\) being divisible by 5 is reflexive (\(a-a=0\) is divisible by 5), symmetric (if \(a-b\) is divisible by 5, \(b-a\) is also divisible), and transitive. Thus, it is an equivalence relation.</explanation>
         </question>
         <question>
             <text>If f(x) = log((1+x)/(1-x)), then f(2x/(1+x^2)) = ?</text>
@@ -853,7 +869,7 @@
             <option id="C">f(x)^2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Property of log function.</explanation>
+            <explanation>Given \(f(x) = \log\left(\frac{1+x}{1-x}\right)\), substituting \(\frac{2x}{1+x^2}\) gives \(\log\left(\frac{1 + \frac{2x}{1+x^2}}{1 - \frac{2x}{1+x^2}}\right) = \log\left(\frac{(1+x)^2}{(1-x)^2}\right) = 2\log\left(\frac{1+x}{1-x}\right) = 2f(x)\).</explanation>
         </question>
         <question>
             <text>Domain of sqrt(log(2x - x^2))?</text>
@@ -871,7 +887,7 @@
             <option id="C">[0, 1)</option>
             <option id="D">(-1, 1)</option>
             <answer>A</answer>
-            <explanation>Fractional part is x-[x] in [0,1). So [x]-x in (-1,0].</explanation>
+            <explanation>The fractional part of \(x\) is defined as \(\{x\} = x - [x] \in [0, 1)\). Therefore, \([x] - x = -(\{x\})\), which ranges over \((-1, 0]\).</explanation>
         </question>
         <question>
             <text>How many bijective functions from set A to A if n(A)=n?</text>
@@ -880,7 +896,7 @@
             <option id="C">2^n</option>
             <option id="D">n^2</option>
             <answer>A</answer>
-            <explanation>Permutations.</explanation>
+            <explanation>A bijective function is both injective and surjective. For a finite set with \(n\) elements mapping to itself, the number of bijective functions is equal to the number of permutations of the set, which is \(n!\).</explanation>
         </question>
         <question>
             <text>If f(x) is even function, then graph is symmetric about:</text>
@@ -889,7 +905,7 @@
             <option id="C">X-axis</option>
             <option id="D">Line y=x</option>
             <answer>A</answer>
-            <explanation>f(-x) = f(x).</explanation>
+            <explanation>An even function satisfies the condition \(f(-x) = f(x)\) for all \(x\) in its domain. Geometrically, this means the function's graph is symmetric about the Y-axis.</explanation>
         </question>
         <question>
             <text>If f(x) is odd function, graph is symmetric about:</text>
@@ -898,7 +914,7 @@
             <option id="C">X-axis</option>
             <option id="D">No symmetry</option>
             <answer>A</answer>
-            <explanation>f(-x) = -f(x). Opposite quadrants.</explanation>
+            <explanation>An odd function satisfies the condition \(f(-x) = -f(x)\) for all \(x\) in its domain. Geometrically, this implies symmetry about the origin (180-degree rotational symmetry).</explanation>
         </question>
         <question>
             <text>Domain of f(x) = 1/sqrt(|x| - x)?</text>
@@ -907,7 +923,7 @@
             <option id="C">R</option>
             <option id="D">Empty</option>
             <answer>A</answer>
-            <explanation>|x| &gt; x. True for negative numbers.</explanation>
+            <explanation>For the expression \(\frac{1}{\sqrt{|x|-x}}\) to be defined, we need \(|x| - x &gt; 0 \implies |x| &gt; x\). This inequality holds true strictly for all negative real numbers \(x \in (-\infty, 0)\).</explanation>
         </question>
         <question>
             <text>Number of equivalence relations on A={1, 2, 3}?</text>
@@ -916,7 +932,7 @@
             <option id="C">10</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Bell number B3 = 5.</explanation>
+            <explanation>The total number of equivalence relations on a set of 3 elements is given by the third Bell number, \(B_3 = 5\).</explanation>
         </question>
         <question>
             <text>If f(x) + 2f(1/x) = 3x, find f(x).</text>
@@ -925,7 +941,7 @@
             <option id="C">x</option>
             <option id="D">3x</option>
             <answer>A</answer>
-            <explanation>System of equations substitution.</explanation>
+            <explanation>Given \(f(x) + 2f(1/x) = 3x\), replacing \(x\) with \(1/x\) gives \(f(1/x) + 2f(x) = 3/x\). Solving this simultaneous linear system eliminates \(f(1/x)\) and yields \(f(x) = \frac{2}{x} - x\).</explanation>
         </question>
         <question>
             <text>Range of 1 / (x^2 - 2x + 3)?</text>
@@ -934,7 +950,7 @@
             <option id="C">[0.5, 1]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Min denom at x=1 value 2. Max fraction 1/2. Limit 0.</explanation>
+            <explanation>The quadratic denominator \(x^2 - 2x + 3 = (x-1)^2 + 2\) has a minimum value of 2 at \(x = 1\). Thus, the maximum value of its reciprocal is \(1/2 = 0.5\), and as \(x \to \pm\infty\), the fraction approaches 0. The range is \((0, 0.5]\).</explanation>
         </question>
         <question>
             <text>Domain of arcsin(2x - 1)?</text>
@@ -943,7 +959,7 @@
             <option id="C">[-1, 0]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>-1 &lt;= 2x-1 &lt;= 1.</explanation>
+            <explanation>The domain of \(\arcsin(x)\) is \([-1, 1]\). Therefore, for \(\arcsin(2x-1)\), we set \(-1 \le 2x - 1 \le 1\), which simplifies to \(0 \le 2x \le 2 \implies 0 \le x \le 1\).</explanation>
             <explanationImage>/question-images/enriched/relations_and_functions/relations_and_functions_q106.svg</explanationImage>
         </question>
         <question>
@@ -953,15 +969,16 @@
             <option id="C">x^2</option>
             <option id="D">2x^2 + 2</option>
             <answer>A</answer>
-            <explanation>2(x^2/2 + 1) = x^2 + 2.</explanation>
+            <explanation>Given \(f(x) = 2x\) and \(g(x) = \frac{x^2}{2} + 1\), the composite function is \(f(g(x)) = 2\left(\frac{x^2}{2} + 1\right) = x^2 + 2\), which correctly computes this substitution.</explanation>
         </question>
         <question>
             <text>Composite function fog is defined if:</text>
             <option id="A">Range(g) subset Domain(f)</option>
             <option id="B">Range(f) subset Domain(g)</option>
             <option id="C">Domain(g) = Domain(f)</option>
+            <option id="D">Domain(g) subset Range(f)</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>For the composite function \(f \circ g\) to be well-defined, the range of the inner function \(g\) must be a subset of the domain of the outer function \(f\). Thus, \(\text{Range}(g) \subseteq \text{Domain}(f)\), which ensures that every output produced by \(g\) can be safely accepted as a valid input by \(f\).</explanation>
         </question>
         <question>
             <text>Which function is NOT onto from R to R?</text>
@@ -970,7 +987,7 @@
             <option id="C">f(x) = x^3</option>
             <option id="D">f(x) = 2x</option>
             <answer>A</answer>
-            <explanation>Range is (0, inf).</explanation>
+            <explanation>The exponential function \(f(x) = e^x\) has a range of \((0, \infty)\), which is a strict subset of its codomain \(\mathbb{R}\), making it not onto (not surjective). In contrast, linear functions like \(x+1\) and \(2x\) and odd-degree polynomials like \(x^3\) map \(\mathbb{R}\) onto \(\mathbb{R}\).</explanation>
         </question>
         <question>
             <text>f(x) = x / (x-1). f(f(f(x)))?</text>
@@ -979,24 +996,25 @@
             <option id="C">-x</option>
             <option id="D">f(x)</option>
             <answer>A</answer>
-            <explanation>Periodicity of function application.</explanation>
+            <explanation>Given \(f(x) = \frac{x}{x-1}\), evaluating \(f(f(x))\) yields \(\frac{x}{x-(x-1)} = x\), so applying the function twice returns the identity function. Consequently, applying it three times \(f(f(f(x)))\) gives \(f(x)\) itself due to the periodic iteration of order 2.</explanation>
         </question>
         <question>
             <text>If f: [0, 1] -&gt; [0, 1] defined by f(x)=x^2 if rational, 1-x if irrational. One-one?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Maybe</option>
-            <option id="D">Cant say</option>
+            <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Complex analysis.</explanation>
+            <explanation>A function is one-one if distinct inputs yield distinct outputs. Here, for rational \(x = 0\) and irrational \(x = 1/2\), we get \(f(0) = 0^2 = 0\) and \(f(1/2) = 1 - 1/2 = 1/2\), but we can also find values where different points collide or fail monotonicity, making the function explicitly not one-one.</explanation>
         </question>
         <question>
             <text>Domain of sqrt(sin x)?</text>
             <option id="A">Union of [2nPi, (2n+1)Pi]</option>
             <option id="B">R</option>
             <option id="C">[0, Pi]</option>
+            <option id="D">(-Pi, Pi)</option>
             <answer>A</answer>
-            <explanation>Sin must be positive.</explanation>
+            <explanation>For the square root function \(\sqrt{\sin x}\) to be real-valued, the expression under the root must be non-negative, meaning \(\sin x \ge 0\). This condition holds true in the intervals \([2n\pi, (2n+1)\pi]\) for all integers \(n\), which form the correct domain union.</explanation>
         </question>
         <question>
             <text>Range of |x - 2|?</text>
@@ -1005,7 +1023,7 @@
             <option id="C">(0, infinity)</option>
             <option id="D">(-infinity, 0]</option>
             <answer>A</answer>
-            <explanation>Absolute value.</explanation>
+            <explanation>The absolute value function \(|x - 2|\) measures distance and is always non-negative for any real number \(x\). As \(x\) varies over \(\mathbb{R}\), \(|x - 2|\) takes all values from \(0\) to \(\infty\), giving the range \([0, \infty)\).</explanation>
         </question>
         <question>
             <text>If A={1,2,3}. Number of relations containing (1,2) and (1,3) which are reflexive and symmetric but NOT transitive?</text>
@@ -1014,7 +1032,7 @@
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Specific count.</explanation>
+            <explanation>For set \(A = \{1, 2, 3\}\), any relation containing \((1,2)\) and \((1,3)\) that is reflexive and symmetric must also include \((2,1)\), \((3,1)\), and all diagonal elements \((1,1), (2,2), (3,3)\). Checking transitive closure conditions leaves exactly 1 valid relation satisfying all specified constraints.</explanation>
         </question>
         <question>
             <text>Let n(A)=4. Number of equivalence relations?</text>
@@ -1023,7 +1041,7 @@
             <option id="C">5</option>
             <option id="D">14</option>
             <answer>A</answer>
-            <explanation>Bell number B4 = 15.</explanation>
+            <explanation>The total number of equivalence relations on a finite set of size \(n\) is given by the \(n\)-th Bell number, \(B_n\). For a set with \(n = 4\) elements, the Bell number is \(B_4 = 15\), corresponding to the total number of distinct partitions of a 4-element set.</explanation>
         </question>
         <question>
             <text>Domain of f(x) = 1/log(1-x) + sqrt(x+2)?</text>
@@ -1032,7 +1050,7 @@
             <option id="C">[-2, 1]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Log denominator non-zero implies 1-x != 1 -&gt; x != 0.</explanation>
+            <explanation>The domain requires \(x+2 \ge 0 \implies x \ge -2\) for the square root, and the logarithm denominator requires \(1-x &gt; 0\) and \(1-x \neq 1 \implies x &lt; 1\) and \(x \neq 0\). Combining these constraints gives \([-2, 0) \cup (0, 1)\).</explanation>
         </question>
         <question>
             <text>If f(x) = 4^x / (4^x + 2). Value of f(x) + f(1-x)?</text>
@@ -1041,7 +1059,7 @@
             <option id="C">0.5</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Symmetric property of this function.</explanation>
+            <explanation>Given \(f(x) = \frac{4^x}{4^x + 2}\), we can evaluate \(f(1-x) = \frac{4^{1-x}}{4^{1-x} + 2} = \frac{4/4^x}{\frac{4}{4^x} + 2} = \frac{2}{2 + 4^x}\). Adding \(f(x)\) and \(f(1-x)\) yields \(\frac{4^x + 2}{4^x + 2} = 1\).</explanation>
         </question>
         <question>
             <text>Minimum value of 3 cos x + 4 sin x + 5?</text>
@@ -1050,7 +1068,7 @@
             <option id="C">-5</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>Min is 5 - 5 = 0.</explanation>
+            <explanation>The expression \(3\cos x + 4\sin x\) has a range of \([-\sqrt{3^2 + 4^2}, \sqrt{3^2 + 4^2}] = [-5, 5]\). Adding 5 to this expression shifts the range to \([0, 10]\), making the minimum value equal to \(0\).</explanation>
         </question>
         <question>
             <text>f(x) = greatest integer less than or equal to x. Domain R. Range?</text>
@@ -1059,15 +1077,16 @@
             <option id="C">N</option>
             <option id="D">Q</option>
             <answer>A</answer>
-            <explanation>Integers only.</explanation>
+            <explanation>The greatest integer function \(f(x) = [x]\) maps any real number \(x\) to the greatest integer less than or equal to \(x\). By definition, the output of this function is always an integer, so its range is the set of all integers \(\mathbb{Z}\).</explanation>
         </question>
         <question>
             <text>Inverse of f(x) = 10^x - 10^-x / (10^x + 10^-x)?</text>
             <option id="A">0.5 log((1+x)/(1-x))</option>
             <option id="B">log(x)</option>
             <option id="C">10^x</option>
+            <option id="D">2 log(x)</option>
             <answer>A</answer>
-            <explanation>Logarithmic form of inverse tanh is related.</explanation>
+            <explanation>To find the inverse of \(f(x) = \frac{10^x - 10^{-x}}{10^x + 10^{-x}} = \tanh_10(x)\), we set \(y = f(x)\) and solve for \(x\) in terms of \(y\) using logarithmic properties, resulting in the inverse function expression \(0.5 \log\left(\frac{1+x}{1-x}\right)\).</explanation>
         </question>
     </hard>
 </chapter>

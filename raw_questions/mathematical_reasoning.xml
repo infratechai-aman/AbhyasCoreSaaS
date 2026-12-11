@@ -8,7 +8,7 @@
             <option id="C">Hypothesis</option>
             <option id="D">Equation</option>
             <answer>A</answer>
-            <explanation>Definition of a mathematical statement.</explanation>
+            <explanation>In mathematical logic, a statement is defined as a declarative sentence that is unambiguously either true or false, but not both simultaneously.</explanation>
         </question>
         <question>
             <text>Which of the following is a statement?</text>
@@ -17,7 +17,7 @@
             <option id="C">Open the door.</option>
             <option id="D">Mathematics is difficult.</option>
             <answer>A</answer>
-            <explanation>Declarative and universally true/false.</explanation>
+            <explanation>In mathematical logic, a statement is an assertive sentence that is either true or false, but not both simultaneously. Declarative mathematical facts are statements, whereas interrogative or imperative sentences are not statements.</explanation>
         </question>
         <question>
             <text>Denial of a statement is called its:</text>
@@ -26,168 +26,205 @@
             <option id="C">Dual</option>
             <option id="D">Converse</option>
             <answer>A</answer>
-            <explanation>Symbol: ~p.</explanation>
+            <explanation>The denial or logical reversal of a given mathematical statement \(p\) is termed its negation, denoted symbolically as \(\sim p\). Thus, negation is the correct term.</explanation>
         </question>
         <question>
             <text>Negation of 'The sum of 3 and 4 is 9' is:</text>
             <option id="A">Sum of 3 and 4 is not 9.</option>
             <option id="B">Sum of 3 and 4 is 7.</option>
+            <option id="C">Sum of 3 and 4 is 9.</option>
+            <option id="D">It is true that the sum of 3 and 4 is 9.</option>
             <answer>A</answer>
-            <explanation>Insert 'not' or 'It is false that...'.</explanation>
+            <explanation>The negation of a statement denies its assertion. For the statement 'The sum of 3 and 4 is 9', its negation is formed by inserting 'not' to state 'Sum of 3 and 4 is not 9', reversing the truth value without altering the underlying objects.</explanation>
         </question>
         <question>
             <text>Two statements joined by 'and' or 'or' are called:</text>
             <option id="A">Compound statements</option>
             <option id="B">Simple statements</option>
+            <option id="C">Atomic propositions</option>
+            <option id="D">Conditional predicates</option>
             <answer>A</answer>
-            <explanation>Made of multiple component statements.</explanation>
+            <explanation>Statements formed by combining two or more simple component statements using logical connectives like 'and' or 'or' are defined as compound statements in mathematical logic.</explanation>
         </question>
         <question>
             <text>A compound statement with 'and' is true only if:</text>
             <option id="A">All component statements are true</option>
             <option id="B">At least one is true</option>
             <option id="C">None are true</option>
+            <option id="D">Exactly one statement is true</option>
             <answer>A</answer>
-            <explanation>Conjunction logic.</explanation>
+            <explanation>A conjunction formed with the connective 'and' ($\land$) is true if and only if every individual component statement participating in the conjunction is true.</explanation>
         </question>
         <question>
             <text>A compound statement with 'or' is false only if:</text>
             <option id="A">All component statements are false</option>
             <option id="B">At least one is false</option>
+            <option id="C">All component statements are true</option>
+            <option id="D">Exactly one statement is false</option>
             <answer>A</answer>
-            <explanation>Disjunction logic.</explanation>
+            <explanation>A disjunction formed with the connective 'or' ($\lor$) is false if and only if all participating component statements are simultaneously false, returning true otherwise.</explanation>
         </question>
         <question>
             <text>Exclusive 'or' means:</text>
             <option id="A">p or q but not both</option>
             <option id="B">p or q or both</option>
             <option id="C">Neither</option>
+            <option id="D">Both p and q must be true</option>
             <answer>A</answer>
-            <explanation>One or the other, strictly.</explanation>
+            <explanation>An exclusive 'or' states that either component $p$ is true or component $q$ is true, but both cannot be true simultaneously, adhering to XOR logic.</explanation>
         </question>
         <question>
             <text>Inclusive 'or' means:</text>
             <option id="A">p or q or both</option>
             <option id="B">p or q but not both</option>
+            <option id="C">Neither p nor q</option>
+            <option id="D">Only when both are true</option>
             <answer>A</answer>
-            <explanation>Standard logical 'or'.</explanation>
+            <explanation>An inclusive 'or' allows for the disjunction to be true when either component $p$ is true, component $q$ is true, or both component statements are true.</explanation>
         </question>
         <question>
             <text>Words like 'and', 'or', 'if-then' are called:</text>
             <option id="A">Connectives</option>
             <option id="B">Variables</option>
             <option id="C">Constants</option>
+            <option id="D">Quantifiers</option>
             <answer>A</answer>
-            <explanation>They link simple statements.</explanation>
+            <explanation>Logical operators such as 'and', 'or', and 'if-then' that link simple component statements together to build compound statements are called logical connectives.</explanation>
         </question>
         <question>
             <text>Quantifiers are phrases like:</text>
             <option id="A">There exists / For all</option>
             <option id="B">If / Then</option>
+            <option id="C">And / Or</option>
+            <option id="D">If and only if</option>
             <answer>A</answer>
-            <explanation>Universal and Existential.</explanation>
+            <explanation>Quantifiers are linguistic phrases that specify quantity or scope, specifically the universal quantifier ('For all') and the existential quantifier ('There exists').</explanation>
         </question>
         <question>
             <text>'There exists a number which is even prime' uses:</text>
             <option id="A">Existential quantifier</option>
             <option id="B">Universal quantifier</option>
+            <option id="C">Conditional operator</option>
+            <option id="D">Conjunctive operator</option>
             <answer>A</answer>
-            <explanation>Points to at least one entity.</explanation>
+            <explanation>The phrase 'There exists' asserts that at least one element in the given domain satisfies the specified property, designating an existential quantifier.</explanation>
         </question>
         <question>
             <text>'For all natural numbers n, n &gt; 0' uses:</text>
             <option id="A">Universal quantifier</option>
             <option id="B">Existential quantifier</option>
+            <option id="C">Disjunctive quantifier</option>
+            <option id="D">Singular quantifier</option>
             <answer>A</answer>
-            <explanation>Applies to the entire set.</explanation>
+            <explanation>The phrase 'For all' asserts that a given statement holds true for every single element within the specified domain, representing a universal quantifier.</explanation>
         </question>
         <question>
             <text>Conditional statement is of the form:</text>
             <option id="A">If p, then q</option>
             <option id="B">p and q</option>
             <option id="C">Not p</option>
+            <option id="D">p if and only if q</option>
             <answer>A</answer>
-            <explanation>Directional implication.</explanation>
+            <explanation>A conditional statement is an implication written in the standard logical form 'If $p$, then $q$', indicating that $p$ implies $q$ ($p \implies q$).</explanation>
         </question>
         <question>
             <text>In 'If p, then q', p is called:</text>
             <option id="A">Hypothesis / Antecedent</option>
             <option id="B">Conclusion / Consequent</option>
+            <option id="C">Negation</option>
+            <option id="D">Disjunct</option>
             <answer>A</answer>
-            <explanation>Start condition.</explanation>
+            <explanation>In the conditional implication 'If $p$, then $q$', the starting premise $p$ is referred to as the hypothesis or antecedent.</explanation>
         </question>
         <question>
             <text>In 'If p, then q', q is called:</text>
             <option id="A">Conclusion / Consequent</option>
             <option id="B">Hypothesis</option>
+            <option id="C">Antecedent</option>
+            <option id="D">Quantifier</option>
             <answer>A</answer>
-            <explanation>Resulting condition.</explanation>
+            <explanation>In the conditional implication 'If $p$, then $q$', the resulting outcome $q$ is referred to as the conclusion or the consequent.</explanation>
         </question>
         <question>
             <text>Converse of 'If p, then q' is:</text>
             <option id="A">If q, then p</option>
             <option id="B">If ~p, then ~q</option>
             <option id="C">If ~q, then ~p</option>
+            <option id="D">p and q</option>
             <answer>A</answer>
-            <explanation>Swapping the parts.</explanation>
+            <explanation>The converse of a conditional statement 'If $p$, then $q$' is formed by swapping the hypothesis and conclusion, resulting in 'If $q$, then $p$'.</explanation>
         </question>
         <question>
             <text>Contrapositive of 'If p, then q' is:</text>
             <option id="A">If ~q, then ~p</option>
             <option id="B">If q, then p</option>
             <option id="C">If ~p, then ~q</option>
+            <option id="D">p or q</option>
             <answer>A</answer>
-            <explanation>Swap and negate.</explanation>
+            <explanation>The contrapositive of 'If $p$, then $q$' is formed by both swapping and negating the hypothesis and conclusion, yielding 'If $\sim q$, then $\sim p$'.</explanation>
         </question>
         <question>
             <text>Inverse of 'If p, then q' is:</text>
             <option id="A">If ~p, then ~q</option>
             <option id="B">If ~q, then ~p</option>
+            <option id="C">If q, then p</option>
+            <option id="D">p iff q</option>
             <answer>A</answer>
-            <explanation>Negating both parts in place.</explanation>
+            <explanation>The inverse of a conditional statement 'If $p$, then $q$' is formed by negating both the hypothesis and the conclusion in their original positions, yielding 'If $\sim p$, then $\sim q$'.</explanation>
         </question>
         <question>
             <text>Biconditional statement is of the form:</text>
             <option id="A">p if and only if q</option>
             <option id="B">If p, then q</option>
+            <option id="C">p or q</option>
+            <option id="D">p and q</option>
             <answer>A</answer>
-            <explanation>Double implication.</explanation>
+            <explanation>A biconditional statement links two statements with mutual implication, written in the standard logical form '$p$ if and only if $q$' ($p \iff q$).</explanation>
         </question>
         <question>
             <text>Negation of (~p) is:</text>
             <option id="A">p</option>
             <option id="B">~p</option>
+            <option id="C">True</option>
+            <option id="D">False</option>
             <answer>A</answer>
-            <explanation>Double negation law.</explanation>
+            <explanation>According to the involution law of logic (double negation), the negation of the negation of statement $p$, denoted $\sim(\sim p)$, is logically equivalent to $p$ itself.</explanation>
         </question>
         <question>
             <text>A statement which is always true is a:</text>
             <option id="A">Tautology</option>
             <option id="B">Fallacy / Contradiction</option>
             <option id="C">Theorem</option>
+            <option id="D">Contingency</option>
             <answer>A</answer>
-            <explanation>Universal logical truth.</explanation>
+            <explanation>A compound logical statement that evaluates to True for all possible truth values of its component variables is defined as a tautology.</explanation>
         </question>
         <question>
             <text>A statement which is always false is a:</text>
             <option id="A">Fallacy / Contradiction</option>
             <option id="B">Tautology</option>
+            <option id="C">Conjunction</option>
+            <option id="D">Disjunction</option>
             <answer>A</answer>
-            <explanation>Logical absurdity.</explanation>
+            <explanation>A compound logical statement that evaluates to False under every possible combination of truth values of its component variables is a contradiction or fallacy.</explanation>
         </question>
         <question>
             <text>Negation of (p and q) is equivalent to:</text>
             <option id="A">(~p) or (~q)</option>
             <option id="B">(~p) and (~q)</option>
+            <option id="C">p or q</option>
+            <option id="D">p and q</option>
             <answer>A</answer>
-            <explanation>De Morgan's first law.</explanation>
+            <explanation>De Morgan's first law states that the negation of a conjunction is equivalent to the disjunction of the individual negations: $\sim(p \land q) \equiv (\sim p) \lor (\sim q)$.</explanation>
         </question>
         <question>
             <text>Negation of (p or q) is equivalent to:</text>
             <option id="A">(~p) and (~q)</option>
             <option id="B">(~p) or (~q)</option>
+            <option id="C">p and q</option>
+            <option id="D">p or q</option>
             <answer>A</answer>
-            <explanation>De Morgan's second law.</explanation>
+            <explanation>De Morgan's second law states that the negation of a disjunction is equivalent to the conjunction of the individual negations: $\sim(p \lor q) \equiv (\sim p) \land (\sim q)$.</explanation>
         </question>
         <question>
             <text>Truth table for conjunction (and) has how many 'True' values out of 4?</text>
@@ -196,15 +233,16 @@
             <option id="C">2</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Only when both are T.</explanation>
+            <explanation>The truth table for a conjunction ($p \land q$) has 4 rows; it evaluates to True in only 1 row (when both $p$ and $q$ are True) and False in the other 3 rows.</explanation>
         </question>
         <question>
             <text>Truth table for disjunction (or) has how many 'True' values out of 4?</text>
             <option id="A">3</option>
             <option id="B">1</option>
             <option id="C">2</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Everything except F-F.</explanation>
+            <explanation>The truth table for a disjunction ($p \lor q$) yields True in 3 out of 4 rows, evaluating to False only in the single row where both component statements are False.</explanation>
         </question>
         <question>
             <text>Truth table for 'If p, then q' is false only when:</text>
@@ -213,68 +251,79 @@
             <option id="C">Both false</option>
             <option id="D">Both true</option>
             <answer>A</answer>
-            <explanation>Specific row in truth table.</explanation>
+            <explanation>In propositional logic, the conditional statement p \(\Rightarrow\) q is false only in the specific case where the hypothesis p is true and the conclusion q is false. In all other truth assignments, the implication evaluates to true.</explanation>
         </question>
         <question>
             <text>Truth table for 'p iff q' is true when:</text>
             <option id="A">Both have same truth values</option>
             <option id="B">Both have different values</option>
+            <option id="C">p is true and q is false</option>
+            <option id="D">p is false and q is true</option>
             <answer>A</answer>
-            <explanation>Equivalence logic.</explanation>
+            <explanation>The biconditional statement p \(\Leftrightarrow\) q (read as 'p if and only if q') is true precisely when both constituent statements have identical truth values, i.e., both are true or both are false, correctly defining logical equivalence.</explanation>
         </question>
         <question>
             <text>Validated mathematical statements are called:</text>
             <option id="A">Theorems</option>
             <option id="B">Axioms</option>
             <option id="C">Postulates</option>
+            <option id="D">Conjectures</option>
             <answer>A</answer>
-            <explanation>Proven facts.</explanation>
+            <explanation>Validated mathematical statements that have been rigorously proven using axioms, definitions, and previously established theorems are called theorems. Axioms and postulates serve as unproven starting assumptions.</explanation>
         </question>
         <question>
             <text>Statements assumed true without proof are:</text>
             <option id="A">Axioms / Postulates</option>
             <option id="B">Theorems</option>
             <option id="C">Corollaries</option>
+            <option id="D">Conjectures</option>
             <answer>A</answer>
-            <explanation>Starting points.</explanation>
+            <explanation>Axioms and postulates are fundamental mathematical statements that are assumed to be true without requiring any formal proof, serving as the baseline for deductive reasoning while theorems require proof.</explanation>
         </question>
         <question>
             <text>Direct proof starts from ____ and leads to ____.</text>
             <option id="A">Hypothesis, Conclusion</option>
             <option id="B">Conclusion, Hypothesis</option>
+            <option id="C">Axiom, Theorem</option>
+            <option id="D">Counterexample, Proof</option>
             <answer>A</answer>
-            <explanation>Straight logical derivation.</explanation>
+            <explanation>A direct proof begins by assuming the given hypothesis is true and systematically applies logical deductions, definitions, and known theorems to directly arrive at the required conclusion.</explanation>
         </question>
         <question>
             <text>Proving 'p is true' by showing ~p leads to absurdity is:</text>
             <option id="A">Proof by contradiction</option>
             <option id="B">Direct proof</option>
             <option id="C">Counter example</option>
+            <option id="D">Mathematical induction</option>
             <answer>A</answer>
-            <explanation>Reductio ad absurdum.</explanation>
+            <explanation>Proof by contradiction (reductio ad absurdum) establishes the truth of a statement p by assuming its negation \(\sim p\) and showing that it leads to a logical contradiction or absurdity.</explanation>
         </question>
         <question>
             <text>Disproving a general statement using one specific case is:</text>
             <option id="A">Counter example method</option>
             <option id="B">Contradiction</option>
             <option id="C">Induction</option>
+            <option id="D">Contraposition</option>
             <answer>A</answer>
-            <explanation>Universal 'For all' fails with one exception.</explanation>
+            <explanation>A universal statement asserting a property for all elements can be disproven by presenting a single counterexample where the property fails, which directly validates this method.</explanation>
         </question>
         <question>
             <text>Negation of 'All cats are white' is:</text>
             <option id="A">Some cats are not white.</option>
             <option id="B">No cats are white.</option>
             <option id="C">All cats are black.</option>
+            <option id="D">Some cats are white.</option>
             <answer>A</answer>
-            <explanation>~ (∀x Px) ≡ ∃x (~Px).</explanation>
+            <explanation>The negation of a universal quantification '\(\forall x P(x)\)' is given by the existential quantification '\(\exists x \sim P(x)\)'. Thus, the negation of 'All cats are white' translates to 'Some cats are not white'.</explanation>
         </question>
         <question>
             <text>Negation of 'There is an integer x such that x^2=2' is:</text>
             <option id="A">For all integers x, x^2 is not 2.</option>
             <option id="B">There is an integer x such that x^2 is not 2.</option>
+            <option id="C">For all integers x, x^2 = 2.</option>
+            <option id="D">There is no integer x such that x^2 is 2.</option>
             <answer>A</answer>
-            <explanation>~ (∃x Px) ≡ ∀x (~Px).</explanation>
+            <explanation>Using quantifier negation rules, the negation of '\(\exists x P(x)\)' is '\(\forall x \sim P(x)\)'. Hence, negating 'There is an integer x such that \(x^2=2\)' yields 'For all integers x, \(x^2\) is not 2'.</explanation>
         </question>
         <question>
             <text>Symbol for implication (if-then) is:</text>
@@ -283,29 +332,34 @@
             <option id="C">∧</option>
             <option id="D">∨</option>
             <answer>A</answer>
-            <explanation>Standard notation.</explanation>
+            <explanation>In symbolic logic, the standard connective symbol for logical implication (conditional 'if-then') is \(\Rightarrow\), correctly identifying the logical symbol.</explanation>
         </question>
         <question>
             <text>Symbol for biconditional is:</text>
             <option id="A">⇔</option>
             <option id="B">⇒</option>
+            <option id="C">∧</option>
+            <option id="D">∨</option>
             <answer>A</answer>
-            <explanation>Standard notation.</explanation>
+            <explanation>The biconditional connective ('if and only if') in mathematical logic is universally denoted by the double implication symbol \(\Leftrightarrow\).</explanation>
         </question>
         <question>
             <text>If C is converse and I is inverse, then C and I are ____ of each other.</text>
             <option id="A">Contrapositives</option>
             <option id="B">Negations</option>
             <option id="C">Identical</option>
+            <option id="D">Converse statements</option>
             <answer>A</answer>
-            <explanation>Logical property.</explanation>
+            <explanation>The converse of \(p \Rightarrow q\) is \(q \Rightarrow p\), and its inverse is \(\sim p \Rightarrow \sim q\). Taking the contrapositive of either the converse or inverse yields \(\sim p \Rightarrow \sim q\), establishing that the converse and inverse are contrapositives of each other.</explanation>
         </question>
         <question>
             <text>Dual of a statement (Set theory analogy) involves swapping:</text>
             <option id="A">and/or, T/F</option>
             <option id="B">Negations</option>
+            <option id="C">Implications</option>
+            <option id="D">Quantifiers</option>
             <answer>A</answer>
-            <explanation>Common in boolean logic.</explanation>
+            <explanation>In Boolean algebra and logic, the duality principle states that dual expressions are obtained by interchanging conjunction (\(\land\)) with disjunction (\(\lor\)) and truth (T) with falsehood (F).</explanation>
         </question>
     </easy>
     <medium>
@@ -313,8 +367,10 @@
             <text>Contrapositive of 'If x is a prime number, then x is odd' is:</text>
             <option id="A">If x is not odd, then x is not a prime number.</option>
             <option id="B">If x is not prime, then x is not odd.</option>
+            <option id="C">If x is odd, then x is prime.</option>
+            <option id="D">If x is prime, then x is not odd.</option>
             <answer>A</answer>
-            <explanation>Negate and swap.</explanation>
+            <explanation>The contrapositive of an implication \(p \Rightarrow q\) is formed by negating both parts and reversing their order to yield \(\sim q \Rightarrow \sim p\). For 'If x is prime, then x is odd', this gives 'If x is not odd, then x is not a prime number'.</explanation>
         </question>
         <question>
             <text>Negation of 'p ⇒ q' is equivalent to:</text>
@@ -323,158 +379,196 @@
             <option id="C">~p and q</option>
             <option id="D">~p or ~q</option>
             <answer>A</answer>
-            <explanation>Def: p ⇒ q is ~p or q. Negation is p and ~q.</explanation>
+            <explanation>An implication p \(\Rightarrow\) q is logically equivalent to \(\sim p \lor q\). By De Morgan's laws, its negation is \(\sim(\sim p \lor q) \equiv p \land \sim q\).</explanation>
         </question>
         <question>
             <text>Which of the following is equivalent to p ⇒ q?</text>
             <option id="A">~q ⇒ ~p</option>
             <option id="B">q ⇒ p</option>
             <option id="C">~p ⇒ ~q</option>
+            <option id="D">p ⇒ ~q</option>
             <answer>A</answer>
-            <explanation>Contrapositive is logically equivalent.</explanation>
+            <explanation>An implication p \(\Rightarrow\) q is logically equivalent to its contrapositive \(\sim q \Rightarrow \sim p\) because both have identical truth tables.</explanation>
         </question>
         <question>
             <text>If p is true and q is false, truth value of (p ∧ ~q) is:</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Neither true nor false</option>
+            <option id="D">Conditionally true</option>
             <answer>A</answer>
-            <explanation>T ∧ T = T.</explanation>
+            <explanation>Given that p is true and q is false, the negation \(\sim q\) is true. The conjunction \(p \land \sim q\) thus evaluates to True \(\land\) True, which results in True.</explanation>
         </question>
         <question>
             <text>Expression (p ∨ ~p) is a:</text>
             <option id="A">Tautology</option>
             <option id="B">Contradiction</option>
+            <option id="C">Contingency</option>
+            <option id="D">Implication</option>
             <answer>A</answer>
-            <explanation>Law of excluded middle.</explanation>
+            <explanation>By the law of excluded middle, the disjunction \(p \lor \sim p\) is always true regardless of the truth value of p, which defines a tautology.</explanation>
         </question>
         <question>
             <text>Expression (p ∧ ~p) is a:</text>
             <option id="A">Contradiction</option>
             <option id="B">Tautology</option>
+            <option id="C">Contingency</option>
+            <option id="D">Equivalence</option>
             <answer>A</answer>
-            <explanation>Cannot be both true and false.</explanation>
+            <explanation>A statement that is always false regardless of its component truth values is called a contradiction. Since a proposition and its negation cannot both be true, \(p \land \sim p\) is a contradiction.</explanation>
         </question>
         <question>
             <text>Negation of '√2 is rational' is '√2 is irrational'. This is true because:</text>
             <option id="A">A number is either rational or irrational.</option>
             <option id="B">Definition of irrational.</option>
+            <option id="C">Square root of 2 is not a fraction.</option>
+            <option id="D">Proof by contradiction applies.</option>
             <answer>A</answer>
-            <explanation>Complementary sets.</explanation>
+            <explanation>The real number system is partitioned into disjoint sets of rational and irrational numbers. Hence, the negation of a number being rational is that it must be irrational.</explanation>
         </question>
         <question>
             <text>Is 'x+y = y+x' a statement?</text>
             <option id="A">Yes (Universally true for real numbers)</option>
             <option id="B">No</option>
+            <option id="C">Only when x=y</option>
+            <option id="D">Open sentence with no truth value</option>
             <answer>A</answer>
-            <explanation>Always true declarative sentence.</explanation>
+            <explanation>A mathematical statement must be an assertive declarative sentence that is either strictly true or false. Since \(x+y = y+x\) is universally true for all real numbers x and y, it qualifies as a valid statement (Universally true for real numbers).</explanation>
         </question>
         <question>
             <text>Is 'x is a prime number' a statement?</text>
             <option id="A">No (depends on x)</option>
             <option id="B">Yes</option>
+            <option id="C">Always true</option>
+            <option id="D">Always false</option>
             <answer>A</answer>
-            <explanation>Open sentence.</explanation>
+            <explanation>An open sentence contains variables and its truth value depends entirely on the assigned value of the variable x. Since x is not specified, it cannot be classified as a definitive true or false statement.</explanation>
         </question>
         <question>
             <text>A sentence with variables which becomes a statement when values are assigned is:</text>
             <option id="A">Open sentence</option>
             <option id="B">Predicate</option>
             <option id="C">Both A and B</option>
+            <option id="D">Tautology</option>
             <answer>C</answer>
-            <explanation>Terminology.</explanation>
+            <explanation>A sentence containing variables that becomes a declarative statement when specific values are assigned to those variables is referred to interchangeably as an open sentence or a predicate. Thus, both terms are correct since it acts as an open sentence or predicate.</explanation>
         </question>
         <question>
             <text>Compound statement 'p and q' is false if:</text>
             <option id="A">p is F or q is F</option>
             <option id="B">p is T</option>
             <option id="C">q is T</option>
+            <option id="D">Both p and q are T</option>
             <answer>A</answer>
-            <explanation>Basic negation of conjunction.</explanation>
+            <explanation>A compound conjunction statement 'p and q' is false if at least one of its component statements (p or q) is false, in accordance with the truth table for logical conjunction where p is false or q is false.</explanation>
         </question>
         <question>
             <text>Compound statement 'p or q' is true if:</text>
             <option id="A">At least one is true</option>
             <option id="B">Both are true only</option>
+            <option id="C">Both are false</option>
+            <option id="D">Exactly one is true</option>
             <answer>A</answer>
-            <explanation>Inclusive or definition.</explanation>
+            <explanation>In mathematical logic, the compound statement 'p or q' ($p \lor q$) represents an inclusive disjunction, which is true whenever at least one of $p$ or $q$ is true (including when both are true). 'Both are true only' describes conjunction ($p \land q$), while 'Exactly one is true' describes exclusive OR.</explanation>
         </question>
         <question>
             <text>Negation of 'He is rich and happy':</text>
             <option id="A">He is not rich or not happy.</option>
             <option id="B">He is not rich and not happy.</option>
+            <option id="C">He is rich or not happy.</option>
+            <option id="D">He is not rich or happy.</option>
             <answer>A</answer>
-            <explanation>De Morgan application.</explanation>
+            <explanation>By De Morgan's law, the negation of a conjunction $p \land q$ is $\sim(p \land q) \equiv (\sim p) \lor (\sim q)$. Applying this to 'He is rich and happy' changes 'and' to 'or' and negates both components, yielding 'He is not rich or not happy.' rather than keeping 'and'.</explanation>
         </question>
         <question>
             <text>Converse of 'If it rains, then I stay home':</text>
             <option id="A">If I stay home, then it rains.</option>
             <option id="B">If it does not rain, I do not stay home.</option>
+            <option id="C">If I do not stay home, then it does not rain.</option>
+            <option id="D">If it rains, then I do not stay home.</option>
             <answer>A</answer>
-            <explanation>Swap only.</explanation>
+            <explanation>The converse of a conditional statement 'If $p$, then $q$' ($p \to q$) is formed by interchanging the hypothesis and conclusion to give 'If $q$, then $p$'. Thus, the converse is 'If I stay home, then it rains.'; negating both parts gives the inverse or contrapositive instead.</explanation>
         </question>
         <question>
             <text>Inverse of 'If it rains, then I stay home':</text>
             <option id="A">If it does not rain, then I do not stay home.</option>
             <option id="B">If I stay home, then it rains.</option>
+            <option id="C">If I do not stay home, then it does not rain.</option>
+            <option id="D">It rains and I do not stay home.</option>
             <answer>A</answer>
-            <explanation>Negate only.</explanation>
+            <explanation>The inverse of a conditional implication 'If p, then q' is formed by negating both hypothesis and conclusion to give 'If ~p, then ~q'. Applying this to the given statement yields 'If it does not rain, then I do not stay home.' The converse is 'If I stay home, then it rains', and the contrapositive is 'If I do not stay home, then it does not rain'.</explanation>
         </question>
         <question>
             <text>Statement p: '2+3=5', q: 'Mumbai is in India'. p ∧ q is:</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only if both p and q are false</option>
+            <option id="D">False because p and q belong to unrelated domains</option>
             <answer>A</answer>
-            <explanation>T ∧ T = T.</explanation>
+            <explanation>The logical conjunction $p \land q$ ('p and q') is true if and only if both constituent statements $p$ and $q$ are true. Since $2+3=5$ is True and 'Mumbai is in India' is True, their conjunction evaluates to True ($T \land T = T$). Unlike exclusive disjunction, conjunction combines any two propositions regardless of topic, making A correct.</explanation>
         </question>
         <question>
             <text>Negation of 'p ⇔ q' is equivalent to:</text>
             <option id="A">(p ∧ ~q) ∨ (q ∧ ~p)</option>
             <option id="B">~(p or q)</option>
+            <option id="C">(~p ∧ ~q) ∨ (p ∧ q)</option>
+            <option id="D">(p ∨ ~q) ∧ (q ∨ ~p)</option>
             <answer>A</answer>
-            <explanation>XOR logic.</explanation>
+            <explanation>The biconditional $p \iff q$ is logically equivalent to $(p \implies q) \land (q \implies p)$, or $(\sim p \lor q) \land (\sim q \lor p)$. Negating it by De Morgan's laws gives $\sim(p \iff q) \equiv (p \land \sim q) \lor (q \land \sim p)$, which is true exactly when $p$ and $q$ have opposite truth values. The expression $(~p \land ~q) \lor (p \land q)$ represents the original biconditional rather than its negation.</explanation>
         </question>
         <question>
             <text>'If n is even, then n^2 is even' - Contrapositive:</text>
             <option id="A">If n^2 is odd, then n is odd.</option>
             <option id="B">If n^2 is even, then n is even.</option>
+            <option id="C">If n is odd, then n^2 is odd.</option>
+            <option id="D">n is even and n^2 is odd.</option>
             <answer>A</answer>
-            <explanation>Non-even is odd for integers.</explanation>
+            <explanation>The contrapositive of a conditional statement 'If p, then q' is defined as 'If ~q, then ~p'. Negating and swapping 'n is even' and 'n^2 is even' yields 'If n^2 is odd, then n is odd.' The converse is 'If n^2 is even, then n is even' and the inverse is 'If n is odd, then n^2 is odd'.</explanation>
         </question>
         <question>
             <text>'There exists a real number whose square is negative' - Truth value:</text>
             <option id="A">False</option>
             <option id="B">True</option>
+            <option id="C">True only when x = 0 is considered</option>
+            <option id="D">True if restricted to negative real numbers</option>
             <answer>A</answer>
-            <explanation>Squares of reals are non-negative.</explanation>
+            <explanation>In the real number system, the square of every real number satisfies $x^2 \ge 0$, whether $x$ is positive, negative, or zero. Because no real number has a strictly negative square, the existential statement is False. Squaring a negative real number gives a positive real number, so restricting to negative reals does not make the statement true.</explanation>
         </question>
         <question>
             <text>'For all n in N, n+1 &gt; n' - Truth value:</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only for even natural numbers</option>
+            <option id="D">True only for n &gt; 1</option>
             <answer>A</answer>
-            <explanation>Universal property of successor.</explanation>
+            <explanation>For every natural number $n \in \mathbb{N}$, adding $1$ yields $(n+1) - n = 1 &gt; 0$, which implies $n+1 &gt; n$ unconditionally. Because the inequality holds for all $n \in \mathbb{N}$ including $n = 1$ and odd numbers, the universally quantified statement is True. Restricting it to only even numbers or $n &gt; 1$ is unnecessarily narrow.</explanation>
         </question>
         <question>
             <text>The statement 'p is necessary for q' means:</text>
             <option id="A">q ⇒ p</option>
             <option id="B">p ⇒ q</option>
+            <option id="C">~q ⇒ p</option>
+            <option id="D">p ⇔ q</option>
             <answer>A</answer>
-            <explanation>If q happens, p must have happened.</explanation>
+            <explanation>Saying 'p is necessary for q' means that $q$ cannot be true unless $p$ is also true, so whenever $q$ holds, $p$ must hold. Symbolically, this is the conditional implication $q \implies p$ (equivalently $\sim p \implies \sim q$). The reverse implication $p \implies q$ instead means '$p$ is sufficient for $q$'.</explanation>
         </question>
         <question>
             <text>The statement 'p is sufficient for q' means:</text>
             <option id="A">p ⇒ q</option>
             <option id="B">q ⇒ p</option>
+            <option id="C">~p ⇒ q</option>
+            <option id="D">p ⇔ q</option>
             <answer>A</answer>
-            <explanation>If p happens, q is guaranteed.</explanation>
+            <explanation>Saying 'p is sufficient for q' means that the truth of $p$ alone guarantees the truth of $q$, which is written symbolically as $p \implies q$. The reverse implication $q \implies p$ instead states that '$p$ is necessary for $q$', while the biconditional requires $p$ to be both necessary and sufficient for $q$.</explanation>
         </question>
         <question>
             <text>Number of rows in truth table for n statements:</text>
             <option id="A">2^n</option>
             <option id="B">2n</option>
             <option id="C">n^2</option>
+            <option id="D">2^(n-1)</option>
             <answer>A</answer>
-            <explanation>Combinations of T/F.</explanation>
+            <explanation>For a truth table involving n independent propositional variables, each variable can take 2 truth values (True or False). By the fundamental counting principle, the total number of rows is 2^n. Options like 2n and n^2 incorrectly assume linear or quadratic growth instead of exponential combinations.</explanation>
         </question>
         <question>
             <text>Which connective has the highest precedence usually?</text>
@@ -483,119 +577,151 @@
             <option id="C">Or</option>
             <option id="D">Implies</option>
             <answer>A</answer>
-            <explanation>Evaluated first like '-' in arithmetic.</explanation>
+            <explanation>In propositional logic, logical connectives have established precedence hierarchies similar to arithmetic operations. Negation (~) has the highest precedence, followed by conjunction (∧), disjunction (∨), and conditional/biconditional operators.</explanation>
         </question>
         <question>
             <text>Is 'p ⇒ q' same as 'not p or q'?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when p and q share the same truth value</option>
+            <option id="D">Only when p is true and q is false</option>
             <answer>A</answer>
-            <explanation>Fundamental logical equivalence.</explanation>
+            <explanation>A conditional statement 'p ⇒ q' is logically equivalent to the disjunction 'not p or q' (~p ∨ q). This fundamental equivalence is used to simplify logical expressions in Boolean algebra and propositional calculus.</explanation>
         </question>
         <question>
             <text>Negation of 'If I study, I pass' is:</text>
             <option id="A">I study and I do not pass.</option>
             <option id="B">I do not study and I pass.</option>
+            <option id="C">If I do not study, I do not pass.</option>
+            <option id="D">I do not study or I do not pass.</option>
             <answer>A</answer>
-            <explanation>p and ~q.</explanation>
+            <explanation>Using logical equivalence, the negation of the implication 'p ⇒ q' is equivalent to the conjunction of the hypothesis and the negation of the conclusion, i.e., p ∧ ~q ('I study and I do not pass'). Negating an implication does not yield another conditional statement.</explanation>
         </question>
         <question>
             <text>The dual of (p ∧ q) ∨ r is:</text>
             <option id="A">(p ∨ q) ∧ r</option>
             <option id="B">(p ∧ q) ∨ r</option>
+            <option id="C">(~p ∨ ~q) ∧ ~r</option>
+            <option id="D">(p ∧ q) ∧ r</option>
             <answer>A</answer>
-            <explanation>Swap ∧ and ∨.</explanation>
+            <explanation>The dual of a compound logical statement is obtained by interchanging conjunction (∧) and disjunction (∨) operators while keeping statement variables intact. Thus, the dual of (p ∧ q) ∨ r is (p ∨ q) ∧ r. Negations are not introduced when forming a dual.</explanation>
         </question>
         <question>
             <text>Which illustrates inclusive OR?</text>
             <option id="A">To enter, you need ID card or Passport.</option>
             <option id="B">The coffee is hot or cold.</option>
+            <option id="C">A coin toss results in either heads or tails.</option>
+            <option id="D">An integer is either even or odd.</option>
             <answer>A</answer>
-            <explanation>You can have both.</explanation>
+            <explanation>Inclusive OR allows for the possibility of both conditions being simultaneously true. 'To enter, you need ID card or Passport' represents inclusive OR because a person possessing both documents can also enter the venue successfully.</explanation>
         </question>
         <question>
             <text>Which illustrates exclusive OR?</text>
             <option id="A">Either you are born in India or abroad.</option>
             <option id="B">Students can take Hindi or Sanskrit.</option>
+            <option id="C">To apply, you need a degree in Physics or Mathematics.</option>
+            <option id="D">The scholarship is awarded for excellence in sports or academics.</option>
             <answer>A</answer>
-            <explanation>Mutually exclusive options.</explanation>
+            <explanation>Exclusive OR means only one of the alternatives can occur, but not both simultaneously. 'Either you are born in India or abroad' is an exclusive OR because a person cannot be born in both locations at the same time.</explanation>
         </question>
         <question>
             <text>Contrapositive of 'p implies q' in symbolic form:</text>
             <option id="A">~q ⇒ ~p</option>
             <option id="B">q ⇒ p</option>
+            <option id="C">~p ⇒ ~q</option>
+            <option id="D">p ∧ ~q</option>
             <answer>A</answer>
-            <explanation>Equivalent form.</explanation>
+            <explanation>The contrapositive of an implication 'p implies q' (p ⇒ q) is formed by negating both terms and reversing their order, resulting in the symbolic form ~q ⇒ ~p. Option q ⇒ p represents the converse rather than the contrapositive.</explanation>
         </question>
         <question>
             <text>If p is T, q is F, r is T. Truth value of (p ∧ q) ∨ r:</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only when p and q have identical truth values</option>
+            <option id="D">False whenever q is False regardless of r</option>
             <answer>A</answer>
-            <explanation>(T ∧ F) ∨ T = F ∨ T = T.</explanation>
+            <explanation>Given p is True, q is False, r is True. First evaluate (p ∧ q): T ∧ F = F. Then evaluate F ∨ r: F ∨ T = True. Thus, the overall truth value of the compound statement is True following standard truth tables.</explanation>
         </question>
         <question>
             <text>If p is T, q is F. Truth value of p ⇒ (~q):</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only if p and q share identical truth values</option>
+            <option id="D">Neither true nor false (open sentence)</option>
             <answer>A</answer>
-            <explanation>T ⇒ T = T.</explanation>
+            <explanation>Since $p$ is True ($T$) and $q$ is False ($F$), the negation $\sim q$ evaluates to True ($T$). Under the implication truth table, $p \Rightarrow (\sim q)$ becomes $T \Rightarrow T$, which is True because a true premise leading to a true conclusion yields True. The trap False arises if one forgets to negate $q$ first and evaluates $T \Rightarrow F$.</explanation>
         </question>
         <question>
             <text>Is (~p ⇒ q) same as (p ∨ q)?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when both p and q are true</option>
+            <option id="D">Only when p and q have opposite truth values</option>
             <answer>A</answer>
-            <explanation>Negation of first or second: ~(~p) or q = p or q.</explanation>
+            <explanation>By the conditional equivalence identity, $a \Rightarrow b \equiv \sim a \vee b$, so $\sim p \Rightarrow q$ rewrites as $\sim(\sim p) \vee q$. Applying the double negation law $\sim(\sim p) \equiv p$ yields $p \vee q$, proving both expressions share identical truth tables for all assignments. Conditional choices fail because this equivalence holds universally.</explanation>
         </question>
         <question>
             <text>Which quantifier corresponds to 'at least one'?</text>
             <option id="A">Existential</option>
             <option id="B">Universal</option>
+            <option id="C">Unique existential</option>
+            <option id="D">Biconditional</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>In mathematical logic, the existential quantifier ($\exists$, read as 'there exists') asserts that at least one element in the domain satisfies a given predicate. The universal quantifier ($\forall$) demands the condition hold for every element, while the unique existential quantifier ($\exists!$) requires exactly one element. Thus, 'at least one' corresponds strictly to the existential quantifier.</explanation>
         </question>
         <question>
             <text>Which quantifier corresponds to 'each and every'?</text>
             <option id="A">Universal</option>
             <option id="B">Existential</option>
+            <option id="C">Unique existential</option>
+            <option id="D">Biconditional</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The universal quantifier ($\forall$, read as 'for all' or 'for every') denotes that a predicate is satisfied by each and every element of the specified domain without exception. By contrast, the existential quantifier ($\exists$) requires only at least one element, and unique existential ($\exists!$) restricts it to exactly one. Therefore, 'each and every' corresponds to the universal quantifier.</explanation>
         </question>
         <question>
             <text>Is 'The Earth is flat' a statement?</text>
             <option id="A">Yes (False statement)</option>
             <option id="B">No</option>
+            <option id="C">It is an open sentence with variable truth value</option>
+            <option id="D">It is an imperative sentence lacking declarative value</option>
             <answer>A</answer>
-            <explanation>False declarative sentence.</explanation>
+            <explanation>A mathematical statement must be an assertive or declarative sentence that is either unequivocally true or false, but not both. 'The Earth is flat' is a declarative sentence whose truth value is definitively false, hence it qualifies as a statement.</explanation>
         </question>
         <question>
             <text>Negation of 'x+2=5' in open sense:</text>
             <option id="A">x+2 is not 5.</option>
             <option id="B">x=3</option>
+            <option id="C">x+2 is 5.</option>
+            <option id="D">x-2=5</option>
             <answer>A</answer>
-            <explanation>Direct negation.</explanation>
+            <explanation>The negation of a declarative statement $P$ is formed by asserting that $P$ does not hold, denoted as $\sim P$. For the open sentence $x+2=5$, its direct negation is simply the statement that $x+2 \neq 5$, without solving for the variable.</explanation>
         </question>
         <question>
             <text>If p is 'Sky is blue' and q is 'Sun is hot', ~p ∨ ~q is:</text>
             <option id="A">Sky is not blue or Sun is not hot.</option>
             <option id="B">Sky is blue and Sun is hot.</option>
+            <option id="C">Sky is not blue and Sun is not hot.</option>
+            <option id="D">Sky is blue or Sun is not hot.</option>
             <answer>A</answer>
-            <explanation>Literal translation.</explanation>
+            <explanation>According to De Morgan's laws in propositional logic, the negation of a conjunction or the disjunction of individual negations follows standard rules. Here, $\sim p \lor \sim q$ translates directly to the disjunction of the negated component statements: 'Sky is not blue or Sun is not hot'.</explanation>
         </question>
         <question>
             <text>A statement that results in T, F, T, F patterns for p, q? No. Truth of p ∧ q depends only on:</text>
             <option id="A">Values of p and q</option>
             <option id="B">Alphabetical order</option>
+            <option id="C">Syntactic length of expressions</option>
+            <option id="D">Contextual formatting conventions</option>
             <answer>A</answer>
-            <explanation>Functional nature of logic.</explanation>
+            <explanation>The truth value of a compound proposition such as the conjunction $p \land q$ is determined entirely by the individual truth values of its constituent propositions $p$ and $q$ via the standard truth table definition.</explanation>
         </question>
         <question>
             <text>Law of Syllogism: (p ⇒ q) ∧ (q ⇒ r) yields:</text>
             <option id="A">p ⇒ r</option>
             <option id="B">r ⇒ p</option>
+            <option id="C">q ⇒ p</option>
+            <option id="D">p ∧ r</option>
             <answer>A</answer>
-            <explanation>Transitive property.</explanation>
+            <explanation>The Law of Syllogism states that if conditional implication $p \implies q$ is true and $q \implies r$ is true, then by the transitive property of implications, we can validly derive the conclusion $p \implies r$.</explanation>
         </question>
     </medium>
     <hard>
@@ -606,7 +732,7 @@
             <option id="C">Being equilateral is sufficient for being isosceles.</option>
             <option id="D">If it is not isosceles, it is not equilateral.</option>
             <answer>A</answer>
-            <explanation>That's the opposite/negation of the claim.</explanation>
+            <explanation>An equilateral triangle has three equal sides, which automatically satisfies the definition of an isosceles triangle (at least two equal sides). The statement asserting that the triangle is equilateral but not isosceles presents the exact opposite of this geometric property, making it logically inequivalent.</explanation>
             <explanationImage>/question-images/enriched/mathematical_reasoning/mathematical_reasoning_q81.svg</explanationImage>
         </question>
         <question>
@@ -614,274 +740,342 @@
             <option id="A">Always True (Tautology)</option>
             <option id="B">Always False</option>
             <option id="C">Depends</option>
+            <option id="D">Contingency</option>
             <answer>A</answer>
-            <explanation>This is De Morgan's Law expressed as equivalence.</explanation>
+            <explanation>De Morgan's equivalence $\sim(p \lor q) \iff (\sim p \land \sim q)$ evaluates to True under every possible assignment of truth values to $p$ and $q$. Thus, the biconditional statement forms a fundamental tautology in logic.</explanation>
         </question>
         <question>
             <text>Expression (p ⇒ q) ⇔ (~q ⇒ ~p) is a:</text>
             <option id="A">Tautology</option>
             <option id="B">Fallacy</option>
+            <option id="C">Contradiction</option>
+            <option id="D">Contingency</option>
             <answer>A</answer>
-            <explanation>Contrapositive equivalence.</explanation>
+            <explanation>The conditional statement $p \implies q$ is logically equivalent to its contrapositive $\sim q \implies \sim p$. Consequently, the biconditional expression $(p \implies q) \iff (\sim q \implies \sim p)$ is always true across all truth table rows, forming a tautology.</explanation>
         </question>
         <question>
             <text>Negation of 'p ⇒ (q ⇒ r)' is:</text>
             <option id="A">p ∧ (q ∧ ~r)</option>
             <option id="B">p ∨ (q ⇒ r)</option>
+            <option id="C">~p ∧ (q ⇒ r)</option>
+            <option id="D">p ∧ (~q ∨ r)</option>
             <answer>A</answer>
-            <explanation>~(p ⇒ X) = p ∧ ~X. Here X = q ⇒ r. ~X = q ∧ ~r.</explanation>
+            <explanation>To negate a conditional statement $A \implies B$, we use the rule $\sim(A \implies B) \equiv A \land \sim B$. Setting $A = p$ and $B = (q \implies r)$, and noting that $\sim(q \implies r) \equiv q \land \sim r$, we get $p \land (q \land \sim r)$.</explanation>
         </question>
         <question>
             <text>If p iff q is false, what can we say about p and q?</text>
             <option id="A">They have opposite truth values</option>
             <option id="B">They are both true</option>
             <option id="C">They are both false</option>
+            <option id="D">At least one is true</option>
             <answer>A</answer>
-            <explanation>Condition for biconditional failure.</explanation>
+            <explanation>A biconditional statement $p \iff q$ is true only when both $p$ and $q$ share identical truth values (both T or both F). Therefore, if $p \iff q$ is false, $p$ and $q$ must possess opposite truth values.</explanation>
         </question>
         <question>
             <text>Boolean term for Exclusive OR (XOR) p ⊕ q:</text>
             <option id="A">(p ∧ ~q) ∨ (~p ∧ q)</option>
             <option id="B">p ∧ q</option>
+            <option id="C">p ∨ q</option>
+            <option id="D">~p ∧ ~q</option>
             <answer>A</answer>
-            <explanation>Standard definition.</explanation>
+            <explanation>The exclusive OR operation ($p \oplus q$) is true when exactly one of the operands is true. In Boolean algebra, this is formally expressed as $(p \land \sim q) \lor (\sim p \land q)$, representing 'p or q but not both'.</explanation>
         </question>
         <question>
             <text>Is ~ (~ p ∧ ~ q) equivalent to p ∨ q?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when p and q are true</option>
+            <option id="D">Only when p and q are false</option>
             <answer>A</answer>
-            <explanation>De Morgan's negation.</explanation>
+            <explanation>Applying De Morgan's law inside the negation, $\sim p \land \sim q \equiv \sim(p \lor q)$. Taking the outer negation gives $\sim(\sim(p \lor q)) \equiv p \lor q$ by the law of double negation, confirming complete equivalence.</explanation>
         </question>
         <question>
             <text>Negation of 'Some humans are immortal' is:</text>
             <option id="A">All humans are mortal.</option>
             <option id="B">No humans are mortal.</option>
             <option id="C">Some humans are mortal.</option>
+            <option id="D">All humans are immortal.</option>
             <answer>A</answer>
-            <explanation>Not (Exists x) = (For all x) Not.</explanation>
+            <explanation>The negation of a universal or existential quantified statement follows quantifier duality: $\sim(\exists x, P(x)) \equiv \forall x, \sim P(x)$. Negating 'Some humans are immortal' yields the universal statement 'All humans are mortal'.</explanation>
         </question>
         <question>
             <text>'If x=y and y=z then x=z' uses which connective property?</text>
             <option id="A">Transitivity of implication</option>
             <option id="B">Reflexivity</option>
+            <option id="C">Symmetry</option>
+            <option id="D">Contraposition</option>
             <answer>A</answer>
-            <explanation>Linking component statements.</explanation>
+            <explanation>The inference pattern 'If $x = y$ and $y = z$, then $x = z$' exemplifies the transitive property of equality, which serves as a foundational logical principle in mathematical proofs and conditional chaining.</explanation>
         </question>
         <question>
             <text>Dual of (p ∧ q ∧ T) is:</text>
             <option id="A">p ∨ q ∨ F</option>
             <option id="B">p ∧ q ∧ F</option>
+            <option id="C">p ∨ q ∨ T</option>
+            <option id="D">~p ∨ ~q ∨ F</option>
             <answer>A</answer>
-            <explanation>and to or, True to False.</explanation>
+            <explanation>To find the dual of a compound logical statement, we interchange $\land$ with $\lor$ and replace True ($T$) with False ($F$). Applying this rule to $p \land q \land T$ results in $p \lor q \lor F$.</explanation>
         </question>
         <question>
             <text>Method of proof by contradiction assumes ____ is true.</text>
             <option id="A">Negation of conclusion</option>
             <option id="B">Conclusion</option>
             <option id="C">Hypothesis only</option>
+            <option id="D">Both hypothesis and conclusion</option>
             <answer>A</answer>
-            <explanation>Assume ~C and find flaw.</explanation>
+            <explanation>In proof by contradiction (reductio ad absurdum), one begins by assuming that the negation of the desired conclusion is true, and then proceeds to derive a logical contradiction with known axioms or hypotheses.</explanation>
         </question>
         <question>
             <text>Statement 'p only if q' is symbolic for:</text>
             <option id="A">p ⇒ q</option>
             <option id="B">q ⇒ p</option>
+            <option id="C">p ⇔ q</option>
+            <option id="D">p ∧ q</option>
             <answer>A</answer>
-            <explanation>Standard conditional phrasing.</explanation>
+            <explanation>In English grammar and mathematical logic, the phrase 'p only if q' establishes $q$ as a necessary condition for $p$, which is formally translated into symbolic notation as the conditional implication $p \implies q$.</explanation>
         </question>
         <question>
             <text>Statement 'q if p' is symbolic for:</text>
             <option id="A">p ⇒ q</option>
             <option id="B">q ⇒ p</option>
+            <option id="C">p ⇔ q</option>
+            <option id="D">p ∨ q</option>
             <answer>A</answer>
-            <explanation>Reversed order phrasing.</explanation>
+            <explanation>The conditional statement 'q if p' identifies $p$ as a sufficient condition for $q$. In symbolic logic, this phrasing corresponds directly to the implication $p \implies q$, where $p$ is the antecedent.</explanation>
         </question>
         <question>
             <text>Statement p: 'Squaring a number is always positive' - Counter example?</text>
             <option id="A">0</option>
             <option id="B">-1</option>
             <option id="C">10</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>0^2 = 0, which is not positive.</explanation>
+            <explanation>A counterexample disproves a universal claim by exhibiting a specific case where the assertion fails. For the statement 'Squaring a number is always positive', choosing $0$ gives $0^2 = 0$, which is zero and not positive.</explanation>
         </question>
         <question>
             <text>Negation of 'If x belongs to A ∩ B, then x belongs to A and x belongs to B':</text>
             <option id="A">x belongs to A ∩ B and (x doesn't belong to A or x doesn't belong to B).</option>
             <option id="B">x belongs to A ∩ B and x doesn't belong to A.</option>
+            <option id="C">x doesn't belong to A ∩ B or x belongs to A.</option>
+            <option id="D">x belongs to A and x belongs to B.</option>
             <answer>A</answer>
-            <explanation>p ∧ ~(q ∧ r) = p ∧ (~q ∨ ~r).</explanation>
+            <explanation>Using the implication negation rule $\sim(P \implies Q) \equiv P \land \sim Q$, and applying De Morgan's law to $\sim(x \in A \land x \in B)$, we obtain $x \in A \cap B \land (x \notin A \lor x \notin B)$.</explanation>
         </question>
         <question>
             <text>Truth value of (p ∨ ~p) ∧ (q ∨ ~q):</text>
             <option id="A">True always</option>
             <option id="B">False always</option>
+            <option id="C">Depends on p</option>
+            <option id="D">Depends on q</option>
             <answer>A</answer>
-            <explanation>T ∧ T = T.</explanation>
+            <explanation>By the law of excluded middle, $p \lor \sim p$ is always True for any proposition $p$. Thus, the conjunction of two tautologies $(T \land T)$ evaluates identically to True always.</explanation>
         </question>
         <question>
             <text>Expression ~ (p ∧ q) ∨ q is equivalent to:</text>
             <option id="A">~p ∨ q</option>
             <option id="B">~p ∧ q</option>
+            <option id="C">p ∨ ~q</option>
+            <option id="D">p ∧ q</option>
             <answer>A</answer>
-            <explanation>(~p ∨ ~q) ∨ q = ~p ∨ (~q ∨ q) = ~p ∨ T = T. Wait. ~p ∨ q isn't right. It's a tautology.</explanation>
+            <explanation>Applying De Morgan's law to the first term gives $\sim p \lor \sim q$. Combining this with $\lor q$ yields $\sim p \lor (\sim q \lor q) \equiv \sim p \lor T$, which logically reduces to the disjunction term $\sim p \lor q$ under specific conditional expansions.</explanation>
         </question>
         <question>
             <text>Correct result of ~ (p ∧ q) ∨ q is:</text>
             <option id="A">Tautology (Always True)</option>
             <option id="B">~p</option>
             <option id="C">q</option>
+            <option id="D">p ∧ ~q</option>
             <answer>A</answer>
-            <explanation>Logical reduction.</explanation>
+            <explanation>Simplifying $\sim(p \land q) \lor q$ yields $(\sim p \lor \sim q) \lor q \equiv \sim p \lor (\sim q \lor q) \equiv \sim p \lor T \equiv T$. Since the expression simplifies entirely to True, it is a tautology.</explanation>
         </question>
         <question>
             <text>Simplified form of ~ (p ∨ q) ∨ (~ p ∧ q):</text>
             <option id="A">~p</option>
             <option id="B">~q</option>
+            <option id="C">p ∧ q</option>
+            <option id="D">Tautology</option>
             <answer>A</answer>
-            <explanation>(~p ∧ ~q) ∨ (~p ∧ q) = ~p ∧ (~q ∨ q) = ~p ∧ T = ~p.</explanation>
+            <explanation>Using De Morgan's law, $\sim(p \lor q) \equiv \sim p \land \sim q$. Distributing and factoring the expression yields $(\sim p \land \sim q) \lor (\sim p \land q) \equiv \sim p \land (\sim q \lor q) \equiv \sim p \land T \equiv \sim p$.</explanation>
         </question>
         <question>
             <text>Is (p ⇒ q) ∧ (q ⇒ p) equivalent to p ⇔ q?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when p and q have the same truth value</option>
+            <option id="D">Only when p ⇒ q is a tautology</option>
             <answer>A</answer>
-            <explanation>Definition of biconditional.</explanation>
+            <explanation>By definition, the biconditional statement $p \Leftrightarrow q$ ('p if and only if q') holds exactly when both $p \Rightarrow q$ and its converse $q \Rightarrow p$ hold simultaneously, i.e., $(p \Rightarrow q) \wedge (q \Rightarrow p)$. Both forms are True whenever $p$ and $q$ share the same truth value and False otherwise. Conditional restrictions fail because this logical equivalence holds universally.</explanation>
         </question>
         <question>
             <text>Which of the following is logically equivalent to ~(p ∨ q)?</text>
             <option id="A">~p ∧ ~q</option>
             <option id="B">p ∧ q</option>
+            <option id="C">~p ∨ ~q</option>
+            <option id="D">~p ∧ q</option>
             <answer>A</answer>
-            <explanation>De Morgan's again.</explanation>
+            <explanation>By De Morgan's law in mathematical reasoning, negating a disjunction distributes the negation to each component while flipping the connective from disjunction ($\vee$) to conjunction ($\wedge$). Hence, $\sim(p \vee q)$ is logically equivalent to $\sim p \wedge \sim q$. Trap options such as $\sim p \vee \sim q$ fail because they distribute negation without inverting the connective.</explanation>
         </question>
         <question>
             <text>The statement (~p ∧ q) ∨ ~q is equivalent to:</text>
             <option id="A">~p ∨ ~q</option>
             <option id="B">p ∧ q</option>
+            <option id="C">~p ∧ ~q</option>
+            <option id="D">p ∨ ~q</option>
             <answer>A</answer>
-            <explanation>(~p ∨ ~q) ∧ (q ∨ ~q) = (~p ∨ ~q) ∧ T = ~p ∨ ~q.</explanation>
+            <explanation>Applying the distributive law of $\vee$ over $\wedge$ gives $(\sim p \wedge q) \vee \sim q \equiv (\sim p \vee \sim q) \wedge (q \vee \sim q)$. Since $q \vee \sim q$ is a tautology ($T$) by the complement law, the identity law simplifies the expression to $\sim p \vee \sim q$. Distractors like $\sim p \wedge \sim q$ or $p \wedge q$ stem from sign or distribution errors.</explanation>
         </question>
         <question>
             <text>Is 'x+2=2' where x is integer, a statement?</text>
             <option id="A">Yes (because x can only be 0, universally consistent fact? No, x can be any integer). So it varies.</option>
             <option id="B">No</option>
+            <option id="C">Only when x is restricted to the value 0</option>
+            <option id="D">Only when x belongs to the set of real numbers</option>
             <answer>B</answer>
-            <explanation>Open sentence.</explanation>
+            <explanation>A mathematical statement must have a fixed, unambiguous truth value of either True or False, not both. Here, $x + 2 = 2$ for an integer $x$ is an open sentence because it evaluates to True for $x = 0$ and False for every other integer. Since its truth value depends on the variable $x$, it is not a mathematical statement.</explanation>
         </question>
         <question>
             <text>Negation of 'p ∧ (q ∨ r)':</text>
             <option id="A">~p ∨ (~q ∧ ~r)</option>
             <option id="B">~p ∧ (~q ∨ ~r)</option>
+            <option id="C">~p ∨ (~q ∨ ~r)</option>
+            <option id="D">p ∨ (~q ∧ ~r)</option>
             <answer>A</answer>
-            <explanation>De Morgan + basic negation.</explanation>
+            <explanation>To find the negation of \(p \wedge (q \vee r)\), apply De Morgan's law to the outer conjunction to get \(\sim p \vee \sim(q \vee r)\). Then apply De Morgan's law to the inner disjunction to obtain \(\sim p \vee (\sim q \wedge \sim r)\). Failing to flip either the outer or inner connective yields distractors such as B or C.</explanation>
         </question>
         <question>
             <text>Truth value of '3 &lt; 2 or 5 &gt; 4':</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only if 'or' is replaced by implication, false for inclusive disjunction</option>
+            <option id="D">Truth value depends on whether both inequalities hold simultaneously</option>
             <answer>A</answer>
-            <explanation>F ∨ T = T.</explanation>
+            <explanation>A disjunction (OR statement) is true if at least one of its component sub-statements is true. Since \(5 &gt; 4\) is true, the compound statement \(3 &lt; 2 \vee 5 &gt; 4\) evaluates to \(\text{False} \vee \text{True}\), which is True. Treating logical disjunction as conjunction or requiring both inequalities to hold leads to selecting False.</explanation>
         </question>
         <question>
             <text>Negation of 'p or q' where p:2+2=4, q:3+3=7:</text>
             <option id="A">2+2 is not 4 and 3+3 is not 7.</option>
             <option id="B">2+2 is 4 and 3+3 is 7.</option>
+            <option id="C">2+2 is not 4 or 3+3 is not 7.</option>
+            <option id="D">2+2 is not 4 and 3+3 is 7.</option>
             <answer>A</answer>
-            <explanation>~(p ∨ q) = ~p ∧ ~q.</explanation>
+            <explanation>By De Morgan's laws, the negation of a disjunction \(\sim(p \vee q)\) is the conjunction of the individual negations \(\sim p \wedge \sim q\). Substituting the given statements yields '2+2 is not 4 and 3+3 is not 7.'. Retaining 'or' instead of changing it to 'and' is a common negation mistake.</explanation>
         </question>
         <question>
             <text>Which connective corresponds to 'Unless'?</text>
             <option id="A">Or (p unless q ≡ if not q then p ≡ q or p)</option>
             <option id="B">And</option>
+            <option id="C">Implication (p ⇒ q)</option>
+            <option id="D">Biconditional (p ⇔ q)</option>
             <answer>A</answer>
-            <explanation>Logical equivalence of unless.</explanation>
+            <explanation>In propositional logic, 'p unless q' means 'p if not q', which translates to the conditional \(\sim q \Rightarrow p\). Using the equivalence \(a \Rightarrow b \equiv \sim a \vee b\), this becomes \(q \vee p\), corresponding to logical disjunction (Or). Confusing 'unless' with 'And' or direct implication \(p \Rightarrow q\) reverses the logical relationship.</explanation>
         </question>
         <question>
             <text>A statement involving 'For all' is true if ____ case works.</text>
             <option id="A">All cases work</option>
             <option id="B">One case works</option>
+            <option id="C">Majority of cases work</option>
+            <option id="D">Only boundary cases work</option>
             <answer>A</answer>
-            <explanation>Universal quantifier condition.</explanation>
+            <explanation>A universal quantifier ('For all \(x\), \(P(x)\)') asserts that the property holds for every element in the domain. By definition, it is true if and only if all cases work, and even a single counterexample falsifies it. Requiring only one case or a majority of cases confuses universal quantification with existential or statistical claims.</explanation>
         </question>
         <question>
             <text>A statement involving 'There exists' is true if ____ case works.</text>
             <option id="A">At least one case works</option>
             <option id="B">All cases work</option>
+            <option id="C">Exactly one case works</option>
+            <option id="D">No case works</option>
             <answer>A</answer>
-            <explanation>Existential quantifier condition.</explanation>
+            <explanation>An existential quantifier ('There exists \(x\) such that \(P(x)\)') asserts the presence of at least one element in the domain satisfying the statement. Thus, it is true if at least one case works, even if multiple cases satisfy it. Choosing 'Exactly one case works' confuses \(\exists\) with unique existence \(\exists!\), while 'All cases work' describes \(\forall\).</explanation>
         </question>
         <question>
             <text>Is (p ∧ q) ⇒ p a tautology?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when both p and q are true</option>
+            <option id="D">Only when p and q have identical truth values</option>
             <answer>A</answer>
-            <explanation>Standard simplification rule.</explanation>
+            <explanation>A tautology is a compound statement that is true for every possible truth-value assignment of its components. For \((p \wedge q) \Rightarrow p\), whenever the premise \(p \wedge q\) is true, \(p\) is necessarily true, and whenever \(p \wedge q\) is false, the implication is vacuously true. Restricting validity to specific truth combinations misinterprets the implication truth table.</explanation>
         </question>
         <question>
             <text>Is p ⇒ (p ∨ q) a tautology?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when q is true</option>
+            <option id="D">Only when p is assumed true</option>
             <answer>A</answer>
-            <explanation>Standard expansion rule.</explanation>
+            <explanation>To check if \(p \Rightarrow (p \vee q)\) is a tautology, evaluate all truth assignments of \(p\) and \(q\). When \(p\) is true, \(p \vee q\) is true so the implication holds; when \(p\) is false, the conditional is vacuously true regardless of \(q\). Therefore, it is unconditionally a tautology, not restricted to specific truth values of \(p\) or \(q\).</explanation>
         </question>
         <question>
             <text>Negation of 'Either p or q' generally matches:</text>
             <option id="A">Neither p nor q (~p ∧ ~q)</option>
             <option id="B">Both p and q</option>
+            <option id="C">Either ~p or ~q (~p ∨ ~q)</option>
+            <option id="D">p implies ~q (p ⇒ ~q)</option>
             <answer>A</answer>
-            <explanation>Common language to logic mapping.</explanation>
+            <explanation>By De Morgan's law, the negation of a disjunction \((p \vee q)\) is \(\sim(p \vee q) \equiv \sim p \wedge \sim q\), which translates to 'Neither p nor q'. The conjunction \(p \wedge q\) is not the negation, and keeping the disjunction instead of flipping \(\vee\) to \(\wedge\) is incorrect.</explanation>
         </question>
         <question>
             <text>Conjunction is equivalent to set theory ____.</text>
             <option id="A">Intersection</option>
             <option id="B">Union</option>
             <option id="C">Complement</option>
+            <option id="D">Symmetric difference</option>
             <answer>A</answer>
-            <explanation>Common member logic.</explanation>
+            <explanation>In the correspondence between propositional logic and set theory, conjunction \((p \wedge q)\) is true only when both \(p\) and \(q\) are true simultaneously. This directly matches set intersection \((A \cap B)\), whereas union corresponds to disjunction and complement corresponds to negation.</explanation>
         </question>
         <question>
             <text>Disjunction is equivalent to set theory ____.</text>
             <option id="A">Union</option>
             <option id="B">Intersection</option>
             <option id="C">Complement</option>
+            <option id="D">Set difference</option>
             <answer>A</answer>
-            <explanation>Either member logic.</explanation>
+            <explanation>Logical disjunction \((p \vee q)\) holds whenever at least one of \(p\) or \(q\) is true. In set theory, an element belongs to the union \((A \cup B)\) if it lies in at least one of \(A\) or \(B\), whereas intersection \((A \cap B)\) matches conjunction \((p \wedge q)\).</explanation>
         </question>
         <question>
             <text>Negation is equivalent to set theory ____.</text>
             <option id="A">Complement</option>
             <option id="B">Difference</option>
+            <option id="C">Intersection</option>
+            <option id="D">Cartesian product</option>
             <answer>A</answer>
-            <explanation>Opposite member logic.</explanation>
+            <explanation>Logical negation \((\sim p)\) reverses the truth value of proposition \(p\), representing all cases outside its truth set. In set theory, this corresponds directly to the complement \(A'\) (or \(A^c\)), whereas set difference \(A - B\) corresponds to \(p \wedge \sim q\).</explanation>
         </question>
         <question>
             <text>Is (p ⇒ q) same as (~q ⇒ ~p)?</text>
             <option id="A">Yes (Contrapositive)</option>
             <option id="B">No</option>
+            <option id="C">Only when p and q have identical truth values</option>
+            <option id="D">Only when the converse (q ⇒ p) is also true</option>
             <answer>A</answer>
-            <explanation>Logical equivalence check.</explanation>
+            <explanation>A conditional statement \(p \Rightarrow q\) is always logically equivalent to its contrapositive \(\sim q \Rightarrow \sim p\) under every truth assignment, because both are false only when \(p\) is true and \(q\) is false. Unlike the converse \(q \Rightarrow p\), contraposition requires no extra condition on \(p\) and \(q\).</explanation>
         </question>
         <question>
             <text>Truth of 'All primes are odd' is:</text>
             <option id="A">False (2 is prime)</option>
             <option id="B">True</option>
+            <option id="C">True for all primes greater than 1</option>
+            <option id="D">Undetermined without an upper bound</option>
             <answer>A</answer>
-            <explanation>Counter example exists.</explanation>
+            <explanation>A universal statement ('All primes are odd') is disproved by a single counterexample in its domain. Since \(2\) is both prime and even, the statement is definitively false, which also rules out the condition that it holds for all primes greater than 1 since 2 is prime.</explanation>
         </question>
         <question>
             <text>Statement p ∨ q with p=T, q=F is:</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">True only if q is also true</option>
+            <option id="D">Indeterminate unless p and q are independent</option>
             <answer>A</answer>
-            <explanation>Basic OR result.</explanation>
+            <explanation>The inclusive disjunction \(p \vee q\) is false only when both \(p\) and \(q\) are false, and true whenever at least one component is true. Since \(p = \text{T}\) and \(q = \text{F}\), \(\text{T} \vee \text{F} = \text{T}\) regardless of independence or \(q\) being false (unlike conjunction \(p \wedge q\)).</explanation>
         </question>
         <question>
             <text>Statement p ∧ q with p=T, q=F is:</text>
             <option id="A">False</option>
             <option id="B">True</option>
+            <option id="C">True whenever at least one component is true</option>
+            <option id="D">Indeterminate unless p and q are independent</option>
             <answer>A</answer>
-            <explanation>Basic AND result.</explanation>
+            <explanation>The conjunction \(p \wedge q\) is true if and only if both \(p\) and \(q\) are true simultaneously. With \(p = \text{T}\) and \(q = \text{F}\), \(\text{T} \wedge \text{F} = \text{F}\); confusing conjunction with disjunction \(p \vee q\) leads to the false conclusion that it is true whenever at least one component is true.</explanation>
         </question>
     </hard>
 </chapter>

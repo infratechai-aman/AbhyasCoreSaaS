@@ -242,10 +242,7 @@ So when a piece of iron is heated, λₘ decreases i.e. with rise in temperature
             <option id="C">(1+γ)/(1-γ)</option>
             <option id="D">R/((γ-1))</option>
             <answer>D</answer>
-            <explanation>In case of ideal gas
-Cₚ – Cᵥ = R
-but γ = Cₚ/Cᵥ
-So, Cᵥ=R/(γ-1)</explanation>
+            <explanation>For an ideal gas, Mayer's relation gives \(C_p - C_v = R\). Given the ratio of heat capacities \(\gamma = C_p / C_v\), substituting \(C_p = \gamma C_v\) leads to \(C_v (\gamma - 1) = R\), which simplifies to \(C_v = \frac{R}{\gamma - 1}\).</explanation>
         </question>
         <question id="neet_2013_q16_e">
             <subject>Chemistry</subject>
@@ -296,7 +293,7 @@ n = 3, l = 1 and m = - 1</text>
             <option id="C">The negative sign in equation simply means that the energy of electron bound to the nucleus is lower than it would be if the electrons were at the infinite distance from the nucleus.</option>
             <option id="D">Larger the value of n, the larger is the orbit radius.</option>
             <answer>B</answer>
-            <explanation>The electron is more tightly bound in the smallest allowed orbit.</explanation>
+            <explanation>The energy expression \(E = -2.178 \times 10^{-18} \left(\frac{Z^2}{n^2}\right)\text{ J}\) gives more negative energy for smaller \(n\), meaning the electron is more tightly bound (not loosely bound) in the closest orbit (\(n=1\)) due to closer proximity to the nucleus.</explanation>
         </question>
         <question id="neet_2013_q20_e">
             <subject>Chemistry</subject>
@@ -306,9 +303,7 @@ n = 3, l = 1 and m = - 1</text>
             <option id="C">10</option>
             <option id="D">25</option>
             <answer>A</answer>
-            <explanation>c = νλ
-λ = c/ν
-= (3×10¹⁷)/(6×10¹⁵) = 50 nm</explanation>
+            <explanation>Using the wave relation \(\lambda = \frac{c}{\nu}\), where \(c = 3 \times 10^{17} \text{ nm s}^{-1}\) and \(\nu = 6 \times 10^{15} \text{ s}^{-1}\), the calculated wavelength is \(\frac{3 \times 10^{17}}{6 \times 10^{15}} = 50 \text{ nm}\).</explanation>
         </question>
         <question id="neet_2013_q21_e">
             <subject>Chemistry</subject>
@@ -400,7 +395,7 @@ case</explanation>
             <option id="C">2.080%</option>
             <option id="D">20.800%</option>
             <answer>A</answer>
-            <explanation>Degree of dissociation( α ) = (9.54)/238 = 0.04008 = 4.008%</explanation>
+            <explanation>The degree of ionization is given by \(\alpha = \frac{\Lambda_m}{\Lambda_m^\infty} = \frac{9.54}{238} \approx 0.04008\), which corresponds to \(4.008\%\). This calculated percentage is 4.008%.</explanation>
         </question>
         <question id="neet_2013_q26_e">
             <subject>Chemistry</subject>
@@ -484,8 +479,7 @@ d = ZM/(N_Aa³)
             <option id="C">4</option>
             <option id="D">8</option>
             <answer>D</answer>
-            <explanation>Total number of carbon atoms per unit cell
-= 8×1/8+6×1/2+4 = 8</explanation>
+            <explanation>In a diamond unit cell, carbon atoms occupy all corner positions, face-centered positions, and exactly half of the tetrahedral voids. The total number of carbon atoms per unit cell is \(8 \times \frac{1}{8} + 6 \times \frac{1}{2} + 4 = 8\).</explanation>
         </question>
         <question id="neet_2013_q31_e">
             <subject>Biology</subject>
@@ -605,7 +599,7 @@ How many of the above statements are correct?</text>
 (C) Correct: sexual reproduction in Fucus , Volvox and Albugo is oogamous.
 (D) Incorrect: the sporophyte in mosses is more elaborate than that in liverworts.
 (E) Incorrect: Pinus is monoecious, while Marchantia is dioecious.
-So, three statements are correct, and the correct answer is option A.</explanation>
+So, three statements are correct, and the correct answer is Three.</explanation>
         </question>
         <question id="neet_2013_q38_e">
             <subject>Biology</subject>
@@ -996,9 +990,7 @@ A → B → C → A, as shown. What is the net work done by the gas?</text>
             <option id="C">2000 J</option>
             <option id="D">1000 J</option>
             <answer>D</answer>
-            <explanation>Wₙₑₜ = Area of triangle ABC
-=1/2AC×BC
-=1/2×5×10⁻³×4×10⁵=1000J</explanation>
+            <explanation>The net work done in a cyclic process \(A \to B \to C \to A\) equals the area enclosed by the cycle on the \(P-V\) diagram, which is the area of triangle \(ABC\). Using \(W_{\text{net}} = \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 5 \times 10^{-3} \text{ m}^3 \times 4 \times 10^5 \text{ Pa} = 1000 \text{ J}\).</explanation>
         </question>
         <question id="neet_2013_q3_m">
             <subject>Physics</subject>
@@ -1033,7 +1025,7 @@ So, γ/(γ-1)=3⇒γ=3/2
             <option id="C">Open end will be antinode.</option>
             <option id="D">Odd harmonics of the fundamental frequency will be generated.</option>
             <answer>B</answer>
-            <explanation>Pressure change will be minimum at both ends.</explanation>
+            <explanation>For a pipe open at both ends, displacement antinodes and pressure nodes occur at both open ends. Therefore, the statement that pressure change will be maximum at both ends is incorrect since pressure fluctuations are minimum at open ends. The correct answer is - 2000 J.</explanation>
         </question>
         <question id="neet_2013_q6_m">
             <subject>Physics</subject>
@@ -1211,7 +1203,7 @@ state.</explanation>
             <option id="C">TeF₂</option>
             <option id="D">ICl₂⁻</option>
             <answer>D</answer>
-            <explanation>Official Answer: Option D.</explanation>
+            <explanation>Both \(\text{XeF}_2\) and \(\text{ICl}_2^-\) possess a steric number of 5 with 3 lone pairs and 2 bond pairs on the central atom, giving them a linear geometry and making them isostructural.</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q62_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q18_m">
@@ -1237,7 +1229,7 @@ Hence, it is a polar molecule.</explanation>
             <option id="C">CO</option>
             <option id="D">O₂⁻</option>
             <answer>D</answer>
-            <explanation>O⁻₂ superoxide has one unpaired electron.</explanation>
+            <explanation>According to Molecular Orbital Theory, \(\text{O}_2^-\) has 17 electrons with an unpaired electron in its antibonding \(\pi^*2p\) orbital, making it paramagnetic. Species like \(\text{CN}^-\), \(\text{NO}^+\), and \(\text{CO}\) have even numbers of electrons and are diamagnetic.</explanation>
         </question>
         <question id="neet_2013_q20_m">
             <subject>Chemistry</subject>
@@ -1315,7 +1307,7 @@ silicon polymer. It can form only dimer.</explanation>
             <option id="C">SiO⁻</option>
             <option id="D">SiO ⁴⁻₄</option>
             <answer>D</answer>
-            <explanation>SiO ⁴⁻₄ orthosilicate is basic unit of silicates.</explanation>
+            <explanation>The basic structural unit of all silicates is the orthosilicate anion, \(\text{SiO}_4^{4-}\), in which a silicon atom is tetrahedrally surrounded by four oxygen atoms. The correct chemical formula is SiO ⁴⁻₄.</explanation>
         </question>
         <question id="neet_2013_q26_m">
             <subject>Chemistry</subject>
@@ -1335,7 +1327,7 @@ silicon polymer. It can form only dimer.</explanation>
             <option id="C">CO₂</option>
             <option id="D">H₂O</option>
             <answer>D</answer>
-            <explanation>H₂O does not contain any π -bond.</explanation>
+            <explanation>Water (\(\text{H}_2\text{O}\)) has only single covalent \(\text{O-H}\) sigma bonds with no double or triple bonds, hence it contains no \(\pi\) bonds. Molecules like \(\text{SO}_2\), \(\text{NO}_2\), and \(\text{CO}_2\) all contain multiple bonds with \(\pi\) character.</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q72_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q28_m">
@@ -1364,8 +1356,7 @@ O₂</explanation>
             <option id="C">The retain metallic conductivity.</option>
             <option id="D">They are chemically reactive.</option>
             <answer>D</answer>
-            <explanation>Interstitial compounds are generally
-chemically inert.</explanation>
+            <explanation>Interstitial compounds are formed when small atoms like H, C, or N are trapped in the crystal lattices of transition metals, making them hard and increasing their melting points while retaining metallic conductivity. However, they are typically chemically inert rather than reactive, making they are chemically reactive incorrect and thus the right choice here.</explanation>
         </question>
         <question id="neet_2013_q30_m">
             <subject>Chemistry</subject>
@@ -1412,7 +1403,7 @@ absence of pollinators.</explanation>
             <explanation>Megasporangium is equivalent to an ovule.
 The ovule is the structure in seed plants that contains the female gametophyte and the megasporangium, which is the structure that produces megaspores. Megaspores are the precursor cells that develop into female gametophytes, which produce the egg cells that are fertilized by sperm cells to form the zygote and ultimately the embryo.
 The nucellus is the central part of the ovule that surrounds the megasporangium and the female gametophyte. The embryo sac is the female gametophyte itself, and the fruit is the mature ovary of a flowering plant that contains seeds.
-So, option B, "ovule," is the correct answer.</explanation>
+So, ovule is the correct answer.</explanation>
         </question>
         <question id="neet_2013_q33_m">
             <subject>Biology</subject>
@@ -1555,8 +1546,7 @@ and red coat colour.</explanation>
             <option id="C">If the genes are present on the same chromosome, they undergo more than one crossovers in every meiosis.</option>
             <option id="D">The genes may be on different chromosomes</option>
             <answer>A</answer>
-            <explanation>Tightly linked genes show more linkage
-then crossing over.</explanation>
+            <explanation>Two genes showing a 50% recombination frequency either assort independently because they are on different chromosomes or are located far apart on the same chromosome. They are definitely not tightly linked, making The genes are tightly linked the incorrect statement and therefore the correct answer.</explanation>
         </question>
         <question id="neet_2013_q41_m">
             <subject>Biology</subject>
@@ -1878,8 +1868,7 @@ air pollutant.</explanation>
             <option id="C">Flying fish, cuttlefish, silverfish-Pisces</option>
             <option id="D">Centipede, millipede, spider, scorpion-Insecta</option>
             <answer>A</answer>
-            <explanation>House fly, butterfly, tsetse fly, silverfish
-all belong to insecta</explanation>
+            <explanation>House fly, butterfly, tsetse fly, and silverfish all belong to the phylum Arthropoda and class Insecta. The other options erroneously group animals from different phyla or classes together.</explanation>
         </question>
     </medium>
     <hard>
@@ -2098,8 +2087,7 @@ charge carriers and pentavalent atoms are dopants.</explanation>
             <option id="C">X = A.B</option>
             <option id="D">X = A.B</option>
             <answer>A</answer>
-            <explanation>The output of the given logic circuit is
-X = A.B = A.B</explanation>
+            <explanation>The given logic gate circuit combines inputs using an AND operation followed by negation or direct representation, simplifying to the standard Boolean expression \(X = A \cdot B\). This logical output corresponds to X = A . B.</explanation>
         </question>
         <question id="neet_2013_q16_h">
             <subject>Chemistry</subject>
@@ -2156,7 +2144,7 @@ aromaticity.</explanation>
             <option id="C" image="/question-images/pyq/neet_2013/q79_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2013/q79_opt4.png">Figure (4)</option>
             <answer>C</answer>
-            <explanation>Official Answer: Option C.</explanation>
+            <explanation>Correct answer: Figure (3).</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q79_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q20_h">
@@ -2167,8 +2155,7 @@ aromaticity.</explanation>
             <option id="C" image="/question-images/pyq/neet_2013/q80_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2013/q80_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>IUPAC name of the structure is
-3-Ethyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid</explanation>
+            <explanation>Following IUPAC nomenclature rules for numbering principal functional groups and substituents with lowest locants, the correct structural representation for 3-Ethyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid corresponds to Figure (4).</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q80_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q21_h">
@@ -2179,7 +2166,7 @@ aromaticity.</explanation>
             <option id="C">- C ≡ N</option>
             <option id="D">- SO₃H</option>
             <answer>B</answer>
-            <explanation>- NO₂ is most deactivating due to -I ans -M effect.</explanation>
+            <explanation>The nitro group (\(-\text{NO}_2\)) is a strongly deactivating meta-directing group due to both strong negative inductive (\(-I\)) and negative resonance (\(-M\)) effects, surpassing \(-\text{COOH}\), \(-\text{CN}\), and \(-\text{SO}_3\text{H}\).</explanation>
         </question>
         <question id="neet_2013_q22_h">
             <subject>Chemistry</subject>
@@ -2199,7 +2186,7 @@ aromaticity.</explanation>
             <option id="C" image="/question-images/pyq/neet_2013/q83_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2013/q83_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Official Answer: Option A.</explanation>
+            <explanation>Correct answer: Figure (1).</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q83_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q24_h">
@@ -2210,7 +2197,7 @@ aromaticity.</explanation>
             <option id="C" image="/question-images/pyq/neet_2013/q84_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2013/q84_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Official Answer: Option B.</explanation>
+            <explanation>Correct answer: Figure (2).</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q84_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q25_h">
@@ -2243,7 +2230,7 @@ Hence the correct answer is III &gt; II &gt; I</explanation>
             <option id="C">1, 2-Dinitrobenzene</option>
             <option id="D">1, 3-Dinitrobenzene</option>
             <answer>D</answer>
-            <explanation>Official Answer: Option D.</explanation>
+            <explanation>Nitration of nitrobenzene with a mixture of conc. \(\text{HNO}_3\) and \(\text{H}_2\text{SO}_4\) at elevated temperatures (\(80-100^\circ\text{C}\)) introduces a second nitro group primarily at the meta position, yielding 1,3-dinitrobenzene as the major product.</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q86_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q27_h">
@@ -2256,7 +2243,7 @@ A is</text>
             <option id="C">HgSO₄/H₂SO₄</option>
             <option id="D">Cu₂Cl₂</option>
             <answer>A</answer>
-            <explanation>H₃PO₂ and H₂O works as a reducing agent.</explanation>
+            <explanation>Hypophosphorous acid (\(\text{H}_3\text{PO}_2\)) and water act as a mild reducing agent that replaces the diazonium group (\(-\text{N}_2^+\)) with a hydrogen atom in aromatic conversions, making H₃PO₂ and H₂O the correct reagent.</explanation>
         </question>
         <question id="neet_2013_q28_h">
             <subject>Chemistry</subject>
@@ -2266,7 +2253,7 @@ A is</text>
             <option id="C">polyester</option>
             <option id="D">polysaccharide.</option>
             <answer>A</answer>
-            <explanation>Nylon is a polyamide.</explanation>
+            <explanation>Nylon polymers are synthesized via condensation polymerization between diamines and dicarboxylic acids, featuring repeating amide linkages (\(-\text{CONH}-\)), thus classifying them as polyamides, which is the correct choice.</explanation>
         </question>
         <question id="neet_2013_q29_h">
             <subject>Chemistry</subject>
@@ -2276,7 +2263,7 @@ A is</text>
             <option id="C" image="/question-images/pyq/neet_2013/q89_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2013/q89_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Chloroprene is the monomer of neoprene.</explanation>
+            <explanation>Neoprene is a synthetic rubber formed by the free-radical polymerization of chloroprene (2-chlorobut-1,3-diene), which is represented in Figure (1).</explanation>
             <explanationImage>/question-images/pyq/neet_2013/q89_sol.png</explanationImage>
         </question>
         <question id="neet_2013_q30_h">
@@ -2287,8 +2274,7 @@ A is</text>
             <option id="C">A 0.2% solution of phenol is an antiseptic while 1% solution acts as a disinfectant.</option>
             <option id="D">Chlorine and iodine are used as strong disinfectants.</option>
             <answer>A</answer>
-            <explanation>Dilute solutions of boric acid and hydrogen
-peroxide are weak antiseptics.</explanation>
+            <explanation>Dilute solutions of boric acid and hydrogen peroxide are weak antiseptics, not strong ones, making statement A incorrect and therefore the right choice. Disinfectants are harmful to living tissues, and phenol solutions exhibit concentration-dependent roles.</explanation>
         </question>
         <question id="neet_2013_q31_h">
             <subject>Biology</subject>
@@ -2703,7 +2689,7 @@ Abstaining from coitus from day 10 to 17 of the cycle (periodic abstinence) is a
             <option id="D">Interspecific competition</option>
             <answer>D</answer>
             <explanation>According to NCERT, when Darwin spoke of the struggle for existence and survival of the fittest in nature, he was convinced that interspecific competition is a potent force in organic evolution.
-So, the correct answer is Option D.</explanation>
+So, the correct answer involves interspecific competition.</explanation>
         </question>
         <question id="neet_2013_q55_h">
             <subject>Biology</subject>

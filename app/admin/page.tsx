@@ -374,7 +374,7 @@ export default function SuperAdminDashboard() {
                 </div>
                 <div className="hidden flex-col md:flex">
                   <span className="text-[12px] font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">Aman Thalukdar</span>
-                  <span className="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">CEO</span>
+                  <span className="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">CEO</span>
                 </div>
                 <ChevronDown className="h-4 w-4 text-slate-400" />
               </div>
@@ -431,13 +431,13 @@ export default function SuperAdminDashboard() {
                   <div className={`flex h-11 w-11 items-center justify-center rounded-xl ${stat.bg} ${stat.color}`}>
                     <Icon className="h-5 w-5" />
                   </div>
-                  <div className="flex items-center gap-1 rounded-full bg-slate-50 border border-slate-200 px-2 py-0.5 text-[10px] font-bold text-slate-500">
+                  <div className="flex items-center gap-1 rounded-full bg-slate-50 border border-slate-200 px-2 py-0.5 text-[11px] font-bold text-slate-500">
                     LIVE
                   </div>
                 </div>
 
                 <div className="mt-4 relative z-10">
-                  <h3 className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{stat.label}</h3>
+                  <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-400">{stat.label}</h3>
                   <span className="mt-1 block font-display text-[26px] font-bold tracking-tight text-slate-900">
                     {stat.value}
                   </span>
@@ -468,22 +468,22 @@ export default function SuperAdminDashboard() {
            {promoMode === "create" ? (
              <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-4 max-w-5xl">
                 <div>
-                   <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Creator Name</label>
+                   <label className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Creator Name</label>
                    <input type="text" value={createName} onChange={e => setCreateName(e.target.value)} placeholder="Physics Wallah" className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-500 outline-none text-[13px] font-medium" />
                 </div>
                 <div>
-                   <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Email Address</label>
+                   <label className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Email Address</label>
                    <input type="email" value={emailQuery} onChange={e => setEmailQuery(e.target.value)} placeholder="creator@youtube.com" className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-500 outline-none text-[13px] font-medium" />
                 </div>
                 <div>
-                   <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Target Exam</label>
+                   <label className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Target Exam</label>
                    <div className="flex bg-white border border-slate-200 rounded-xl p-1 gap-1 h-[42px]">
                       <button onClick={() => setCreateTargetExam("JEE")} className={`flex-1 text-[12px] font-bold rounded-lg transition-all ${createTargetExam === "JEE" ? "bg-indigo-600 text-white" : "text-slate-500 hover:bg-slate-50"}`}>JEE</button>
                       <button onClick={() => setCreateTargetExam("NEET")} className={`flex-1 text-[12px] font-bold rounded-lg transition-all ${createTargetExam === "NEET" ? "bg-emerald-600 text-white" : "text-slate-500 hover:bg-slate-50"}`}>NEET</button>
                    </div>
                 </div>
                 <div>
-                   <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Custom Password</label>
+                   <label className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1 block">Custom Password</label>
                    <div className="flex gap-2">
                       <input type="text" value={createPassword} onChange={e => setCreatePassword(e.target.value)} placeholder="SecretPass123!" className="w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-500 outline-none text-[13px] font-medium" />
                       <button onClick={handleCreatePromoAccount} disabled={promoLoading || !createPassword || !emailQuery || !createName} className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-[13px] font-bold rounded-xl disabled:opacity-50 transition-colors shrink-0 whitespace-nowrap">
@@ -530,7 +530,7 @@ export default function SuperAdminDashboard() {
                    <div>
                       <div className="font-bold text-[14px] text-slate-900 leading-tight">{foundUser.name || "Unknown"}</div>
                       <div className="text-[11px] text-slate-500">{foundUser.email}</div>
-                      <div className="text-[10px] mt-1 font-bold text-indigo-600 border border-indigo-100 bg-indigo-50 px-2 py-0.5 rounded-full inline-block">
+                      <div className="text-[11px] mt-1 font-bold text-indigo-600 border border-indigo-100 bg-indigo-50 px-2 py-0.5 rounded-full inline-block">
                          {foundUser.subscription?.plan || "Free"}
                       </div>
                    </div>
@@ -601,7 +601,7 @@ export default function SuperAdminDashboard() {
            {promoCodeLink && (
               <div className="p-3 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-700 font-bold text-[13px] flex items-center justify-between max-w-2xl mt-4">
                  <span className="truncate">{promoCodeLink}</span>
-                 <div className="uppercase tracking-widest text-[9px] px-2 py-1 bg-white rounded-md shadow-sm ml-4 border border-indigo-100 shrink-0">Copied!</div>
+                 <div className="uppercase tracking-widest text-[11px] px-2 py-1 bg-white rounded-md shadow-sm ml-4 border border-indigo-100 shrink-0">Copied!</div>
               </div>
            )}
         </motion.div>
@@ -680,7 +680,7 @@ export default function SuperAdminDashboard() {
                 <h2 className="text-[16px] font-bold text-slate-900">User Growth (Live)</h2>
                 <p className="text-[12px] text-slate-400 mt-0.5 font-medium">New signups per month from Firestore</p>
               </div>
-              <div className="flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-100 px-2.5 py-1 text-[10px] font-bold text-emerald-600">
+              <div className="flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-100 px-2.5 py-1 text-[11px] font-bold text-emerald-600">
                 <Activity className="h-3 w-3" /> LIVE
               </div>
             </div>
@@ -758,7 +758,7 @@ export default function SuperAdminDashboard() {
                         <span className="text-[12px] font-semibold text-slate-600 group-hover:text-indigo-600 transition-colors uppercase tracking-wider">{code}</span>
                       </div>
                       <div className="flex items-center gap-3">
-                         <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">{data.total} signups</span>
+                         <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">{data.total} signups</span>
                          <span className="text-[12px] font-bold text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded-md">{data.paid} paid</span>
                       </div>
                     </div>
@@ -825,7 +825,7 @@ export default function SuperAdminDashboard() {
                   </div>
                   <div className="text-right">
                     <div className="text-[13px] font-bold text-indigo-600">{formatINR(getUserRevenue(user))}</div>
-                    <div className="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">
+                    <div className="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">
                       {user.createdAt ? new Date(user.createdAt).toLocaleDateString() : "N/A"}
                     </div>
                   </div>
@@ -867,7 +867,7 @@ export default function SuperAdminDashboard() {
                   </div>
                   <div className="text-right">
                     <div className="text-[13px] font-bold text-amber-600">{formatINR(getUserRevenue(user))}</div>
-                    <div className="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">
+                    <div className="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">
                       {user.createdAt ? new Date(user.createdAt).toLocaleDateString() : "N/A"}
                     </div>
                   </div>
@@ -921,7 +921,7 @@ export default function SuperAdminDashboard() {
                     </td>
                     <td className="px-6 py-4">
                       <span
-                        className={`inline-flex items-center rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider
+                        className={`inline-flex items-center rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider
                         ${
                           user.subscription?.status === "active"
                             ? user.subscription?.plan?.includes("Pro")

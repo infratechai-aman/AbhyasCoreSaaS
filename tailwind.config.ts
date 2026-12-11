@@ -29,7 +29,9 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-body)", "Outfit", "ui-sans-serif", "system-ui"],
-        display: ["var(--font-display)", "Space Grotesk", "ui-sans-serif", "system-ui"]
+        display: ["var(--font-display)", "Space Grotesk", "ui-sans-serif", "system-ui"],
+        landing: ["var(--font-landing)", "var(--font-display)", "ui-sans-serif", "system-ui"],
+        accent: ["var(--font-accent)", "Georgia", "serif"]
       }
     }
   },

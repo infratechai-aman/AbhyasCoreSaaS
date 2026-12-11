@@ -20,43 +20,70 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
+import {
+  resolveCreatorDashboardViewState,
+  type CreatorDashboardData,
+} from "@/lib/creator-dashboard";
 
 export default function AffiliateHubPage() {
-  const { user, logout } = useAuth();
+  const { user, loading: authLoading, logout } = useAuth();
   const [loading, setLoading] = useState(true);
-  const [data, setData] = useState<any>(null);
+  const [redirecting, setRedirecting] = useState(false);
+  const [data, setData] = useState<CreatorDashboardData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    if (!user) return;
-    
+    if (authLoading) return;
+    if (!user) {
+      setRedirecting(true);
+      setLoading(false);
+      return;
+    }
+
+    let cancelled = false;
+    let isRedirecting = false;
+    setLoading(true);
+
     authenticatedFetch("/api/creator/referrals")
       .then(async (res) => {
-        const json = await res.json();
+        if (cancelled) return;
+        const json = await res.json().catch(() => ({}));
+        if (cancelled) return;
         if (!res.ok) {
           if (res.status === 404) {
-             setError("NOT_CREATOR");
+            setError("NOT_CREATOR");
           } else if (res.status === 401) {
-             try {
-                await logout();
-             } catch (e) {}
-             window.location.href = "/creator/login";
+            isRedirecting = true;
+            setRedirecting(true);
+            try {
+              await logout();
+            } catch {}
+            if (typeof window !== "undefined") {
+              window.location.replace("/creator/login");
+            }
           } else {
-             setError(json.error || "Failed to load data.");
+            setError(json.error || "Failed to load data.");
           }
         } else {
-          setData(json.data);
+          setData(json.data ?? null);
         }
       })
       .catch((err) => {
+        if (cancelled || isRedirecting) return;
         console.error(err);
         setError("Network error. Please try again.");
       })
       .finally(() => {
-        setLoading(false);
+        if (!cancelled && !isRedirecting) {
+          setLoading(false);
+        }
       });
-  }, [user]);
+
+    return () => {
+      cancelled = true;
+    };
+  }, [user, authLoading, logout]);
 
   const handleCopy = () => {
     if (!data?.codeId) return;
@@ -65,16 +92,28 @@ export default function AffiliateHubPage() {
     setTimeout(() => setCopied(false), 2000);
   };
 
-  if (loading) {
+  const viewState = resolveCreatorDashboardViewState({
+    authLoading,
+    loading,
+    redirecting,
+    hasUser: Boolean(user),
+    error,
+    data,
+  });
+
+  if (viewState === "loading" || viewState === "redirecting") {
     return (
-      <div className="flex h-[60vh] w-full items-center justify-center">
+      <div className="flex h-[60vh] w-full flex-col items-center justify-center gap-3">
         <div className="h-10 w-10 animate-spin rounded-full border-4 border-indigo-100 border-t-indigo-600"></div>
+        {viewState === "redirecting" && (
+          <p className="text-[13px] font-medium text-slate-500">Redirecting to Creator Login...</p>
+        )}
       </div>
     );
   }
 
   // Not a creator state
-  if (error === "NOT_CREATOR") {
+  if (viewState === "not_creator") {
     return (
       <div className="flex h-[70vh] flex-col items-center justify-center text-center px-4">
         <div className="flex h-24 w-24 items-center justify-center rounded-[32px] bg-gradient-to-br from-slate-100 to-slate-50 border border-slate-200 shadow-sm mb-6">
@@ -96,7 +135,7 @@ export default function AffiliateHubPage() {
     );
   }
 
-  if (error) {
+  if (viewState === "error" || error) {
     return (
       <div className="flex h-[50vh] flex-col items-center justify-center text-center px-4">
         <ShieldAlert className="h-12 w-12 text-rose-500 mb-4" />
@@ -104,6 +143,10 @@ export default function AffiliateHubPage() {
         <p className="text-slate-500 mt-2">{error}</p>
       </div>
     );
+  }
+
+  if (!data) {
+    return null;
   }
 
   return (
@@ -142,11 +185,13 @@ export default function AffiliateHubPage() {
             
             <div className="flex items-center gap-3 bg-white p-2 pl-4 rounded-2xl border border-indigo-100 shadow-sm max-w-md w-full sm:w-auto">
                <span className="text-[14px] font-bold text-slate-700 truncate w-full sm:w-64 select-all">
-                 https://abhyascore.com/register?ref={data.codeId}
+                 https://abhyascore.com/register?ref={data?.codeId ?? ""}
                </span>
                <button 
+                  type="button"
                   onClick={handleCopy}
-                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-all ${copied ? 'bg-emerald-500 text-white' : 'bg-indigo-50 text-indigo-600 hover:bg-indigo-100'}`}
+                  aria-label="Copy referral link"
+                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-all ${copied ? 'bg-emerald-500 text-white' : 'bg-indigo-50 text-indigo-600 hover:bg-indigo-100'}`}
                >
                  {copied ? <CheckCircle2 className="h-5 w-5" /> : <Copy className="h-4 w-4" />}
                </button>
@@ -173,21 +218,21 @@ export default function AffiliateHubPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 relative z-10">
           <div className="rounded-2xl bg-white border border-emerald-100 p-5 shadow-sm">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">Total Revenue Generated</p>
+            <p className="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-1">Total Revenue Generated</p>
             <div className="flex items-baseline gap-1">
-              <span className="text-[11px] font-bold text-slate-400">₹</span>
-              <span className="font-display text-[36px] font-bold tracking-tight text-slate-900">{data.totalRevenue?.toLocaleString("en-IN") || 0}</span>
+              <span className="text-[11px] font-bold text-slate-500">₹</span>
+              <span className="font-display text-[36px] font-bold tracking-tight text-slate-900">{data?.totalRevenue?.toLocaleString("en-IN") || 0}</span>
             </div>
-            <p className="text-[11px] text-slate-400 mt-1 font-medium">From {data.paidConversions} paid conversions</p>
+            <p className="text-[11px] text-slate-500 mt-1 font-medium">From {data?.paidConversions ?? 0} paid conversions</p>
           </div>
 
           <div className="rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 p-5 shadow-lg shadow-emerald-500/20 text-white">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-emerald-100/80 mb-1">Your Earnings (40%)</p>
+            <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-100/90 mb-1">Your Earnings (40%)</p>
             <div className="flex items-baseline gap-1">
-              <span className="text-[11px] font-bold text-emerald-200">₹</span>
-              <span className="font-display text-[36px] font-bold tracking-tight">{data.creatorEarnings?.toLocaleString("en-IN") || 0}</span>
+              <span className="text-[11px] font-bold text-emerald-100">₹</span>
+              <span className="font-display text-[36px] font-bold tracking-tight">{data?.creatorEarnings?.toLocaleString("en-IN") || 0}</span>
             </div>
-            <p className="text-[11px] text-emerald-100/70 mt-1 font-medium">Commission rate: 40%</p>
+            <p className="text-[11px] text-emerald-100/80 mt-1 font-medium">Commission rate: 40%</p>
           </div>
         </div>
       </motion.div>
@@ -195,9 +240,9 @@ export default function AffiliateHubPage() {
       {/* ═══════ TIME-BASED REFERRAL CARDS ═══════ */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 mb-8">
         {[
-          { label: "Today", value: data.signupsToday ?? 0, icon: CalendarDays, color: "text-sky-600", bg: "bg-sky-50", border: "border-sky-100", gradient: "from-sky-500 to-blue-500" },
-          { label: "This Week", value: data.signupsThisWeek ?? 0, icon: CalendarRange, color: "text-violet-600", bg: "bg-violet-50", border: "border-violet-100", gradient: "from-violet-500 to-purple-500" },
-          { label: "This Month", value: data.signupsThisMonth ?? 0, icon: Calendar, color: "text-amber-600", bg: "bg-amber-50", border: "border-amber-100", gradient: "from-amber-500 to-orange-500" },
+          { label: "Today", value: data?.signupsToday ?? 0, icon: CalendarDays, color: "text-sky-600", bg: "bg-sky-50", border: "border-sky-100", gradient: "from-sky-500 to-blue-500" },
+          { label: "This Week", value: data?.signupsThisWeek ?? 0, icon: CalendarRange, color: "text-violet-600", bg: "bg-violet-50", border: "border-violet-100", gradient: "from-violet-500 to-purple-500" },
+          { label: "This Month", value: data?.signupsThisMonth ?? 0, icon: Calendar, color: "text-amber-600", bg: "bg-amber-50", border: "border-amber-100", gradient: "from-amber-500 to-orange-500" },
         ].map((stat, i) => {
           const Icon = stat.icon;
           return (
@@ -214,7 +259,7 @@ export default function AffiliateHubPage() {
                 </div>
               </div>
               <div className="mt-5 relative z-10">
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Referrals {stat.label}</h3>
+                <h3 className="text-[11px] font-bold uppercase tracking-widest text-slate-500">Referrals {stat.label}</h3>
                 <span className="mt-1 block font-display text-[32px] font-bold tracking-tight text-slate-900">
                   {stat.value}
                 </span>
@@ -227,9 +272,9 @@ export default function AffiliateHubPage() {
       {/* ═══════ OVERVIEW METRICS ═══════ */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 mb-8">
         {[
-          { label: "Total Signups", value: data.totalSignups, icon: Users, color: "text-indigo-600", bg: "bg-indigo-50", border: "border-indigo-100" },
-          { label: "Pro Conversions", value: data.paidConversions, icon: CreditCard, color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-100" },
-          { label: "Conversion Rate", value: `${data.conversionRate}%`, icon: TrendingUp, color: "text-violet-600", bg: "bg-violet-50", border: "border-violet-100" },
+          { label: "Total Signups", value: data?.totalSignups ?? 0, icon: Users, color: "text-indigo-600", bg: "bg-indigo-50", border: "border-indigo-100" },
+          { label: "Pro Conversions", value: data?.paidConversions ?? 0, icon: CreditCard, color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-100" },
+          { label: "Conversion Rate", value: `${data?.conversionRate ?? 0}%`, icon: TrendingUp, color: "text-violet-600", bg: "bg-violet-50", border: "border-violet-100" },
         ].map((stat, i) => {
           const Icon = stat.icon;
           return (
@@ -273,7 +318,7 @@ export default function AffiliateHubPage() {
           </div>
         </div>
         
-        {data.recentSignups?.length === 0 ? (
+        {(data?.recentSignups?.length ?? 0) === 0 ? (
            <div className="p-12 text-center flex flex-col items-center">
               <div className="h-16 w-16 bg-slate-50 rounded-full flex items-center justify-center mb-4">
                  <Users className="h-6 w-6 text-slate-300" />
@@ -284,7 +329,7 @@ export default function AffiliateHubPage() {
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-[13px]">
-              <thead className="bg-slate-50/50 text-[10px] font-bold uppercase tracking-widest text-slate-400">
+              <thead className="bg-slate-50/50 text-[11px] font-bold uppercase tracking-widest text-slate-500">
                 <tr>
                   <th className="px-6 py-4 font-bold">User</th>
                   <th className="px-6 py-4 font-bold">Date Joined</th>
@@ -292,21 +337,21 @@ export default function AffiliateHubPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
-                {data.recentSignups.map((user: any) => (
-                  <tr key={user.id} className="hover:bg-slate-50/50 transition-colors">
+                {(data?.recentSignups ?? []).map((signup: any) => (
+                  <tr key={signup.id} className="hover:bg-slate-50/50 transition-colors">
                     <td className="px-6 py-4 whitespace-nowrap font-medium text-slate-700">
-                      {user.maskedEmail}
+                      {signup.maskedEmail}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap text-slate-500">
-                      {new Date(user.createdAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                      {new Date(signup.createdAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap text-right">
-                      {user.isPaid ? (
-                         <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-3 py-1 text-[10px] font-bold text-white shadow-sm">
+                      {signup.isPaid ? (
+                         <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-3 py-1 text-[11px] font-bold text-white shadow-sm">
                             <Sparkles className="h-3 w-3" /> PRO
                          </span>
                       ) : (
-                         <span className="inline-flex rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold text-slate-500">
+                         <span className="inline-flex rounded-full bg-slate-100 px-3 py-1 text-[11px] font-bold text-slate-500">
                             FREE
                          </span>
                       )}

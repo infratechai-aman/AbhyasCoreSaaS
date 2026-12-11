@@ -53,14 +53,14 @@ export default function TestsPage() {
 
   return (
     <DashboardShell>
-      <div className="flex flex-col h-full bg-[#fafafc] p-4 md:p-8">
+      <div className="flex flex-col h-full bg-[var(--app-bg)] md:bg-[#fafafc] px-4 pt-2 pb-4 md:p-8">
         
         {/* Header */}
-        <div className="mb-10 max-w-2xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+        <div className="mb-6 md:mb-10 max-w-2xl">
+          <div className="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
              <Target className="w-3.5 h-3.5" /> Official Exam Patterns
           </div>
-          <h2 className="text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">Test Library</h2>
+          <h1 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-tight md:leading-none mb-2 md:mb-3">Test Library</h1>
           <p className="text-slate-500 text-[14px]">
             Simulate the actual examination environment. Mocks are generated using historical data and proper marking schemes.
           </p>
@@ -101,10 +101,10 @@ export default function TestsPage() {
                      </div>
                      
                      <div className="flex items-center justify-between border-t border-white/10 pt-4">
-                        <span className="text-[10px] font-medium text-slate-400">Marking: +4 (Correct), -1 (Incorrect)</span>
-                        <button className="flex items-center justify-center w-8 h-8 rounded-full bg-white text-slate-900 hover:scale-110 transition-transform">
+                        <span className="text-[11px] font-medium text-slate-400">Marking: +4 (Correct), -1 (Incorrect)</span>
+                        <span aria-hidden="true" className="flex items-center justify-center w-8 h-8 rounded-full bg-white text-slate-900 hover:scale-110 transition-transform">
                           <ChevronRight className="w-4 h-4" />
-                        </button>
+                        </span>
                      </div>
                   </div>
                 </div>
@@ -135,10 +135,10 @@ export default function TestsPage() {
                      </div>
                      
                      <div className="flex items-center justify-between border-t border-white/10 pt-4">
-                        <span className="text-[10px] font-medium text-slate-400">Marking: +4 (Correct), -1 (Incorrect), Attempt 180</span>
-                        <button className="flex items-center justify-center w-8 h-8 rounded-full bg-white text-slate-900 hover:scale-110 transition-transform">
+                        <span className="text-[11px] font-medium text-slate-400">Marking: +4 (Correct), -1 (Incorrect), Attempt 180</span>
+                        <span aria-hidden="true" className="flex items-center justify-center w-8 h-8 rounded-full bg-white text-slate-900 hover:scale-110 transition-transform">
                           <ChevronRight className="w-4 h-4" />
-                        </button>
+                        </span>
                      </div>
                   </div>
                 </div>
@@ -172,7 +172,7 @@ export default function TestsPage() {
                           <div className={`absolute -right-10 -top-10 w-24 h-24 ${mock.glow} rounded-full blur-[40px] ${isUniverse ? 'opacity-25 group-hover:opacity-40' : 'opacity-10 group-hover:opacity-20'} transition-all pointer-events-none`} />
                           
                           <div className="flex justify-between items-start mb-3 relative z-10">
-                             <div className={`px-2.5 py-1 rounded-md text-[10px] font-bold tracking-wider uppercase border ${isUniverse ? 'border-amber-400/30 bg-amber-500/20 text-amber-300' : `border-white/50 ${mock.badge}`}`}>
+                             <div className={`px-2.5 py-1 rounded-md text-[11px] font-bold tracking-wider uppercase border ${isUniverse ? 'border-amber-400/30 bg-amber-500/20 text-amber-300' : `border-white/50 ${mock.badge}`}`}>
                                {mock.difficulty}
                              </div>
                              <div className={`w-7 h-7 rounded-md flex items-center justify-center text-[12px] font-bold ${isUniverse ? 'bg-white/10 border border-white/20 text-amber-300' : `bg-slate-50 border border-slate-100 text-slate-400 ${!isLocked ? 'group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-colors' : ''}`}`}>
@@ -187,13 +187,13 @@ export default function TestsPage() {
                              </p>
                              
                              <div className={`flex items-center justify-between border-t pt-3 mt-4 ${isUniverse ? 'border-white/10' : 'border-slate-100'}`}>
-                                <div className={`flex items-center gap-3 text-[10px] font-bold ${isUniverse ? 'text-indigo-200' : 'text-slate-400'}`}>
+                                <div className={`flex items-center gap-3 text-[11px] font-bold ${isUniverse ? 'text-indigo-200' : 'text-slate-400'}`}>
                                    <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {isUniverse ? '100+ Qs' : '180M'}</span>
                                    <span className="flex items-center gap-1"><Target className="w-3 h-3" /> {isUniverse ? '3 Modes' : (targetExam === "NEET" ? "720" : "300")}</span>
                                 </div>
-                                <button className={`flex items-center justify-center w-6 h-6 rounded-full transition-all shadow-sm ${isUniverse ? 'bg-amber-400 text-slate-950 group-hover:scale-110' : isLocked ? 'bg-slate-100 text-slate-400' : 'bg-slate-50 text-slate-400 group-hover:bg-indigo-600 group-hover:text-white'}`}>
+                                <span aria-hidden="true" className={`flex items-center justify-center w-6 h-6 rounded-full transition-all shadow-sm ${isUniverse ? 'bg-amber-400 text-slate-950 group-hover:scale-110' : isLocked ? 'bg-slate-100 text-slate-400' : 'bg-slate-50 text-slate-400 group-hover:bg-indigo-600 group-hover:text-white'}`}>
                                   <ChevronRight className="w-3 h-3" />
-                                </button>
+                                </span>
                              </div>
                           </div>
                         </div>
@@ -214,7 +214,7 @@ export default function TestsPage() {
                     
                     <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
                        <div>
-                         <div className="bg-rose-500 text-white px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase mb-4 inline-block shadow-[0_0_15px_rgba(244,63,94,0.4)] animate-pulse">
+                         <div className="bg-rose-500 text-white px-3 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase mb-4 inline-block shadow-[0_0_15px_rgba(244,63,94,0.4)] animate-pulse">
                            Beta Feature
                          </div>
                          <h4 className="text-[24px] md:text-[28px] font-display font-bold mb-3 tracking-tight">Custom Exam Builder</h4>
@@ -240,7 +240,7 @@ export default function TestsPage() {
               <div>
                 <h3 className="font-display text-[20px] font-bold text-slate-900 mb-1 flex flex-wrap items-center gap-2">
                    <Bookmark className="w-5 h-5 text-indigo-600" /> Chapter-wise Mocks
-                   <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70 uppercase tracking-wider">
+                   <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70 uppercase tracking-wider">
                      Easy · Medium · Hard · Mixed
                    </span>
                 </h3>
@@ -256,7 +256,7 @@ export default function TestsPage() {
                     <button
                       key={cls}
                       onClick={() => setActiveClass(cls as any)}
-                      className={`px-6 py-2 rounded-xl text-[12px] font-bold transition-all ${
+                      className={`min-h-[44px] px-6 py-2 rounded-xl text-[12px] font-bold transition-all ${
                         activeClass === cls 
                           ? 'bg-indigo-600 text-white shadow-md' 
                           : 'text-slate-500 hover:text-slate-900 hover:bg-slate-50'
@@ -285,7 +285,7 @@ export default function TestsPage() {
                      <button
                         key={sub}
                         onClick={() => setActiveSubject(sub)}
-                        className={`px-6 py-2.5 rounded-xl text-[13px] font-bold transition-all duration-300 flex items-center gap-2 ${
+                        className={`min-h-[44px] px-6 py-2.5 rounded-xl text-[13px] font-bold transition-all duration-300 flex items-center gap-2 ${
                           activeSubject === sub 
                             ? `${config.activeColor} text-white shadow-md` 
                             : 'text-slate-500 hover:text-slate-900 hover:bg-slate-50'
@@ -323,11 +323,11 @@ export default function TestsPage() {
                     )}
                     
                     <div className="flex justify-between items-start mb-4">
-                      <div className="text-[10px] font-bold uppercase tracking-[0.15em] text-slate-400">
+                      <div className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400">
                         Ch {chapter.chapterNumber}
                       </div>
                       {isAvailable && (
-                        <div className="text-[10px] font-semibold text-slate-400">
+                        <div className="text-[11px] font-semibold text-slate-400">
                           {modeQ} Qs/mode
                         </div>
                       )}
@@ -346,25 +346,25 @@ export default function TestsPage() {
                         <div className="grid grid-cols-3 gap-1.5">
                           <Link
                             href={`/test-console/${slug}?mode=easy`}
-                            className="text-center py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white text-[11px] font-bold border border-emerald-200/70 transition-colors"
+                            className="min-h-[44px] inline-flex items-center justify-center py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white text-[11px] font-bold border border-emerald-200/70 transition-colors"
                           >
                             Easy
                           </Link>
                           <Link
                             href={`/test-console/${slug}?mode=medium`}
-                            className="text-center py-1.5 rounded-lg bg-sky-50 hover:bg-sky-600 text-sky-700 hover:text-white text-[11px] font-bold border border-sky-200/70 transition-colors"
+                            className="min-h-[44px] inline-flex items-center justify-center py-1.5 rounded-lg bg-sky-50 hover:bg-sky-600 text-sky-700 hover:text-white text-[11px] font-bold border border-sky-200/70 transition-colors"
                           >
                             Medium
                           </Link>
                           <Link
                             href={`/test-console/${slug}?mode=hard`}
-                            className="text-center py-1.5 rounded-lg bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white text-[11px] font-bold border border-rose-200/70 transition-colors"
+                            className="min-h-[44px] inline-flex items-center justify-center py-1.5 rounded-lg bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white text-[11px] font-bold border border-rose-200/70 transition-colors"
                           >
                             Hard
                           </Link>
                         </div>
                         <Link href={`/test-console/${slug}?mode=mixed`} className="block w-full">
-                          <button className="flex items-center justify-between w-full py-2.5 px-4 bg-indigo-50/50 text-indigo-700 group-hover:bg-indigo-600 group-hover:text-white transition-colors font-bold text-[12px] rounded-xl cursor-pointer">
+                          <button className="flex items-center justify-between w-full min-h-[44px] py-2.5 px-4 bg-indigo-50/50 text-indigo-700 group-hover:bg-indigo-600 group-hover:text-white transition-colors font-bold text-[12px] rounded-xl cursor-pointer">
                              <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" /> Mixed ({timeMins}m)</span>
                              <ChevronRight className="w-4 h-4" />
                           </button>
@@ -395,7 +395,7 @@ export default function TestsPage() {
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-bold uppercase tracking-wider mb-2">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-bold uppercase tracking-wider mb-2">
                   <Sparkles className="w-3.5 h-3.5" /> Tier #11 • PYQs Universe
                 </div>
                 <h3 className="text-[22px] font-display font-bold text-slate-900">
@@ -407,8 +407,9 @@ export default function TestsPage() {
               </div>
               <button
                 type="button"
+                aria-label="Close modal"
                 onClick={() => setShowUniverseModal(false)}
-                className="p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors shrink-0"
               >
                 <X className="w-4 h-4" />
               </button>

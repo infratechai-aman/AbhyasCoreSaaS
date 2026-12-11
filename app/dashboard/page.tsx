@@ -24,7 +24,13 @@ import {
   Shield,
   Check,
   Star,
-  Rocket
+  Rocket,
+  Play,
+  Target,
+  BookOpen,
+  BrainCircuit,
+  Gamepad2,
+  SlidersHorizontal
 } from "lucide-react";
 
 function DashboardContent() {
@@ -307,295 +313,390 @@ function DashboardContent() {
 
   if (!user || !userData) {
     return (
-      <div className="h-screen w-screen flex items-center justify-center bg-[#fafafc]">
+      <div className="h-[100dvh] w-full flex items-center justify-center bg-[var(--app-bg)]">
+        <h1 className="sr-only">Student Dashboard Overview</h1>
         <div className="w-10 h-10 border-4 border-indigo-100 border-t-indigo-600 rounded-full animate-spin" />
       </div>
     );
   }
 
+  const examTarget = userData?.targetExam || "JEE";
+  const streak = Number(userData?.streak || 0);
+  const weekBubbles = Array.from({ length: 7 }, (_, i) => i < Math.min(streak, 7));
+  const subjects = (Object.keys(Syllabus.Class11) as Array<keyof typeof Syllabus.Class11>).filter((sub) => {
+    if (examTarget === "JEE" && sub === "Biology") return false;
+    if (examTarget === "NEET" && sub === "Mathematics") return false;
+    return true;
+  });
+  const statCards = [
+    { label: "Mocks completed", value: String(userData?.mocksCompleted || 0), icon: FileText, tint: "text-indigo-600 bg-indigo-50" },
+    { label: "Questions solved", value: String(userData?.questionsSolved || 0), icon: Database, tint: "text-emerald-600 bg-emerald-50" },
+    { label: "Performance index", value: String(userData?.performanceIndex || "0.0"), icon: Clock, tint: "text-orange-600 bg-orange-50" },
+    { label: "Active streak", value: `${streak} ${streak === 1 ? "day" : "days"}`, icon: Flame, tint: "text-fuchsia-600 bg-fuchsia-50" },
+  ];
+  const shortcuts = [
+    { label: "Daily target", href: "/dashboard/daily-target", icon: Target, tint: "bg-rose-50 text-rose-600" },
+    { label: "Mock tests", href: "/dashboard/mock-tests", icon: FileText, tint: "bg-indigo-50 text-indigo-600" },
+    { label: "Custom test", href: "/dashboard/custom-test", icon: SlidersHorizontal, tint: "bg-sky-50 text-sky-600" },
+    { label: "PYQs", href: "/dashboard/pyq-archive", icon: BookOpen, tint: "bg-amber-50 text-amber-600" },
+    { label: "AI Tutor", href: "/dashboard/ai-tutor", icon: BrainCircuit, tint: "bg-violet-50 text-violet-600" },
+    { label: "Arcade", href: "/dashboard/games", icon: Gamepad2, tint: "bg-emerald-50 text-emerald-600" },
+  ];
+  const currentYear = new Date().getFullYear();
+  const examYear = new Date().getMonth() > 4 ? currentYear + 1 : currentYear;
+  const examDates = examTarget === "NEET" ? [
+    { month: "Jan", day: "15", title: `NEET ${examYear} Registration Opens`, desc: "Application Window • nta.ac.in", color: "bg-blue-500" },
+    { month: "Apr", day: "25", title: `NEET ${examYear} Admit Card`, desc: "Download from exams.nta.ac.in", color: "bg-orange-500" },
+    { month: "May", day: "03", title: `NEET UG ${examYear} Exam`, desc: "2:00 PM – 5:00 PM IST • Offline", color: "bg-emerald-500" },
+  ] : [
+    { month: "Jan", day: "21", title: `JEE Main ${examYear} Session 1`, desc: "Jan 21 – 30 • B.E./B.Tech", color: "bg-blue-500" },
+    { month: "Apr", day: "02", title: `JEE Main ${examYear} Session 2`, desc: "Apr 2 – 8 • B.E./B.Tech", color: "bg-orange-500" },
+    { month: "May", day: "17", title: `JEE Advanced ${examYear}`, desc: "Paper 1 & 2 • IIT Exam", color: "bg-emerald-500" },
+  ];
+
+  const sectionTitle = "text-[16px] md:text-[15px] font-semibold text-slate-900 tracking-tight";
+  const linkLabel = "tap inline-flex min-h-[44px] items-center gap-0.5 text-[13px] font-medium text-indigo-600 hover:text-indigo-700 -mr-1 px-1 py-1 rounded-md";
+
   return (
     <>
     <DashboardShell quickTestHandler={() => setQuickTestOpen(true)}>
-      <div className="flex flex-col lg:flex-row h-full overflow-y-auto lg:overflow-hidden bg-[#fafafc]">
-        {/* Central Content */}
-        <div className="flex-1 p-5 md:p-8 shrink-0 lg:overflow-y-auto">
-          {/* Top Toggle */}
-          <div className="inline-flex p-1 bg-white border border-slate-200/80 rounded-[10px] shadow-sm mb-6 md:mb-10 w-full sm:w-auto">
-            <button className="flex-1 sm:flex-none flex items-center justify-center gap-2 px-5 py-2 rounded-md bg-indigo-600 text-white text-[13px] font-medium shadow-[0_2px_8px_rgba(79,70,229,0.25)]">
+      <h1 className="sr-only">Student Dashboard Overview</h1>
+      <div className="flex flex-col lg:flex-row lg:h-full lg:overflow-hidden bg-[var(--app-bg)] md:bg-[#fafafc]">
+        {/* ─────────── Central content ─────────── */}
+        <div className="flex-1 min-w-0 px-4 pt-3 md:p-8 lg:overflow-y-auto">
+          {/* Segmented control · desktop/tablet */}
+          <div className="hidden md:inline-flex p-1 bg-white border border-slate-200/80 rounded-[10px] shadow-sm mb-8">
+            <button aria-current="page" className="flex items-center justify-center gap-2 px-5 h-9 rounded-md bg-indigo-600 text-white text-[13px] font-medium">
               <LayoutDashboard className="h-4 w-4" />
               Overview
             </button>
-            <button onClick={() => router.push('/dashboard/practice')} className="flex-1 sm:flex-none flex items-center justify-center gap-2 px-5 py-2 rounded-md text-slate-500 hover:text-slate-800 text-[13px] font-medium transition-colors">
+            <button onClick={() => router.push('/dashboard/practice')} className="flex items-center justify-center gap-2 px-5 h-9 rounded-md text-slate-500 hover:text-slate-800 text-[13px] font-medium transition-colors">
               <Sparkles className="h-4 w-4 shrink-0" />
               Practice Hub
             </button>
           </div>
 
-          <div className="mb-8 md:mb-10">
-            <h2 className="text-[24px] md:text-[28px] font-semibold text-slate-900 tracking-tight leading-[1.1] mb-2">Welcome back, {userData?.name || "Aspirant"}!</h2>
-            <p className="text-slate-500 text-[13px] md:text-[14px]">Here's your {userData?.subscription?.plan || "standard"} dashboard overview.</p>
+          <div className="hidden md:block mb-8">
+            <h2 className="text-[28px] font-semibold text-slate-900 tracking-tight leading-[1.1] mb-2">Welcome back, {userData?.name || "Aspirant"}</h2>
+            <p className="text-slate-500 text-[14px]">Here&apos;s your {userData?.subscription?.plan || "standard"} dashboard overview.</p>
           </div>
 
-          {/* Stats Cards - Dynamic Integration */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-5 mb-10 md:mb-12">
-             <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
-                <div className="h-8 w-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
-                  <FileText className="h-4 w-4" />
+          {/* Today card · the one rich moment on the screen */}
+          <section className="relative overflow-hidden rounded-[24px] bg-[#1e1e2f] text-white p-5 md:p-6 mb-6 md:mb-10">
+            <div className="absolute -right-10 -top-16 h-48 w-48 rounded-full border border-white/[0.06]" aria-hidden />
+            <div className="absolute -right-2 -top-6 h-28 w-28 rounded-full border border-white/[0.06]" aria-hidden />
+            <div className="relative flex items-start justify-between gap-4">
+              <div className="min-w-0">
+                <div className="text-[13px] text-slate-400 mb-1">{examTarget} {examYear} · Today</div>
+                <div className="flex items-baseline gap-2">
+                  <span className="text-[40px] md:text-[44px] font-semibold leading-none tracking-tight tabular">{streak}</span>
+                  <span className="text-[15px] text-slate-300">day streak</span>
                 </div>
-                <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Mocks Completed</div>
-                <div className="text-[28px] font-bold text-slate-900 leading-none">{userData?.mocksCompleted || 0}</div>
-             </div>
-             <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
-                <div className="h-8 w-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
-                  <Database className="h-4 w-4" />
-                </div>
-                <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Questions Solved</div>
-                <div className="text-[28px] font-bold text-slate-900 leading-none">{userData?.questionsSolved || 0}</div>
-             </div>
-             <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
-                <div className="h-8 w-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center mb-4">
-                  <Clock className="h-4 w-4" />
-                </div>
-                <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Performance Index</div>
-                <div className="text-[28px] font-bold text-slate-900 leading-none">{userData?.performanceIndex || "0.0"}</div>
-             </div>
-             <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
-                <div className="h-8 w-8 rounded-lg bg-fuchsia-50 text-fuchsia-600 flex items-center justify-center mb-4">
-                  <Flame className="h-4 w-4" />
-                </div>
-                <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Active Streak</div>
-                <div className="text-[28px] font-bold text-slate-900 leading-none">{userData?.streak || 0} Days</div>
-             </div>
-          </div>
-
-          {/* Current Subjects - Dynamic Syllabus Integration */}
-          <div className="mb-10 md:mb-12">
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-[14px] md:text-[15px] font-bold text-slate-900">Current Subjects <span className="text-slate-400 font-medium text-[12px] md:text-[13px] ml-1 md:ml-2">(Class 11)</span></h3>
-              <button onClick={() => router.push('/dashboard/practice')} className="text-[10px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors hidden sm:block">View Full Curriculum</button>
+              </div>
+              <div className="h-11 w-11 shrink-0 rounded-2xl bg-white/[0.08] flex items-center justify-center">
+                <Flame className="h-5 w-5 text-orange-400" />
+              </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
-              {((Object.keys(Syllabus.Class11) as Array<keyof typeof Syllabus.Class11>).filter(sub => {
-                const exam = userData?.targetExam || "JEE";
-                if (exam === "JEE" && sub === "Biology") return false;
-                if (exam === "NEET" && sub === "Mathematics") return false;
-                return true;
-              })).map((sub) => {
+
+            {/* Signature: OMR bubbles for the week */}
+            <div className="relative mt-4 flex items-center gap-2" aria-label={`${Math.min(streak, 7)} of 7 days this week`}>
+              {weekBubbles.map((on, i) => (
+                <span
+                  key={i}
+                  className={`h-[18px] w-[18px] rounded-full border-[1.5px] ${on ? "bg-indigo-400 border-indigo-400" : "border-white/25"}`}
+                />
+              ))}
+              <span className="ml-1 text-[12px] text-slate-400">{streak >= 7 ? "Full week" : `${7 - Math.min(streak, 7)} to a full week`}</span>
+            </div>
+
+            <div className="relative mt-5 grid grid-cols-2 gap-2.5 md:flex md:gap-3">
+              <button
+                onClick={() => setQuickTestOpen(true)}
+                className="tap h-12 md:h-11 md:px-6 rounded-[14px] bg-white text-slate-900 text-[15px] md:text-[14px] font-semibold flex items-center justify-center gap-2 active:bg-slate-100"
+              >
+                <Play className="h-4 w-4 fill-current" /> Quick test
+              </button>
+              <button
+                onClick={() => router.push('/dashboard/practice')}
+                className="tap h-12 md:h-11 md:px-6 rounded-[14px] bg-white/[0.08] border border-white/10 text-white text-[15px] md:text-[14px] font-semibold flex items-center justify-center gap-2 active:bg-white/[0.12]"
+              >
+                <Sparkles className="h-4 w-4" /> Practice
+              </button>
+            </div>
+          </section>
+
+          {/* Stats */}
+          <section aria-label="Your stats" className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-5 mb-8 md:mb-12">
+            {statCards.map((s) => {
+              const Icon = s.icon;
+              return (
+                <div key={s.label} className="bg-white rounded-[18px] p-4 md:p-5 border border-slate-200/70">
+                  <div className={`h-8 w-8 rounded-[10px] flex items-center justify-center mb-3 md:mb-4 ${s.tint}`}>
+                    <Icon className="h-4 w-4" />
+                  </div>
+                  <div className="text-[24px] md:text-[28px] font-semibold text-slate-900 leading-none tabular truncate">{s.value}</div>
+                  <div className="text-[12px] md:text-[13px] text-slate-500 mt-1.5">{s.label}</div>
+                </div>
+              );
+            })}
+          </section>
+
+          {/* Shortcuts · phone */}
+          <section className="md:hidden mb-8">
+            <h3 className={`${sectionTitle} mb-3`}>Jump back in</h3>
+            <div className="grid grid-cols-3 gap-3">
+              {shortcuts.map((s) => {
+                const Icon = s.icon;
+                return (
+                  <button
+                    key={s.href}
+                    onClick={() => router.push(s.href)}
+                    className="tap flex flex-col items-center justify-center gap-2 h-[88px] rounded-[18px] bg-white border border-slate-200/70 active:bg-slate-50"
+                  >
+                    <span className={`h-10 w-10 rounded-[12px] flex items-center justify-center ${s.tint}`}>
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <span className="text-[12px] font-medium text-slate-700">{s.label}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Subjects */}
+          <section className="mb-8 md:mb-12">
+            <div className="flex items-center justify-between mb-3 md:mb-4">
+              <h3 className={sectionTitle}>
+                Current subjects <span className="text-slate-400 font-normal text-[13px] ml-1">Class 11</span>
+              </h3>
+              <button onClick={() => router.push('/dashboard/practice')} className={linkLabel}>
+                Curriculum <ChevronRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+            <div className="snap-row -mx-4 px-4 scroll-px-4 sm:mx-0 sm:px-0 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-4 sm:overflow-visible">
+              {subjects.map((sub) => {
                 const chapters = Syllabus.Class11[sub];
                 const total = chapters.length;
                 const ready = chapters.filter(c => c.hasData).length;
                 const percent = Math.round((ready / total) * 100);
                 return (
-                  <div key={sub} onClick={() => router.push('/dashboard/practice')} className="bg-white rounded-[16px] border border-slate-200/60 p-5 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:border-indigo-200 transition-colors group cursor-pointer relative overflow-hidden">
-                     <div className="text-[14px] font-bold text-slate-900 mb-1">{sub}</div>
-                     <div className="text-[11px] font-medium text-slate-500 mb-4">{ready} of {total} Chapters Ready</div>
-                     <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
-                       <div className="h-full bg-indigo-500 rounded-full transition-all group-hover:bg-indigo-600" style={{ width: `${percent}%` }} />
-                     </div>
-                  </div>
+                  <button
+                    key={sub}
+                    onClick={() => router.push('/dashboard/practice')}
+                    className="tap w-[72%] sm:w-auto text-left bg-white rounded-[18px] border border-slate-200/70 p-4 md:p-5 hover:border-indigo-200 active:bg-slate-50"
+                  >
+                    <div className="flex items-center justify-between mb-1">
+                      <span className="text-[15px] md:text-[14px] font-semibold text-slate-900">{sub}</span>
+                      <span className="text-[12px] font-medium text-indigo-600 tabular">{percent}%</span>
+                    </div>
+                    <div className="text-[12px] text-slate-500 mb-4">{ready} of {total} chapters ready</div>
+                    <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+                      <div className="h-full bg-indigo-500 rounded-full" style={{ width: `${percent}%` }} />
+                    </div>
+                  </button>
                 );
               })}
             </div>
-          </div>
+          </section>
 
-          {/* Recently Built Papers -> Recent Test Attempts */}
-          <div>
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-[15px] font-bold text-slate-900">Recent Test Attempts</h3>
-              <button onClick={() => router.push('/dashboard/repository')} className="text-[10px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors flex items-center gap-1">
-                Access Vault <ChevronRight className="h-3 w-3" />
+          {/* Recent attempts */}
+          <section>
+            <div className="flex items-center justify-between mb-3 md:mb-4">
+              <h3 className={sectionTitle}>Recent test attempts</h3>
+              <button onClick={() => router.push('/dashboard/repository')} className={linkLabel}>
+                Access vault <ChevronRight className="h-3.5 w-3.5" />
               </button>
             </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {recentMocks.length > 0 ? recentMocks.slice(0, 4).map((paper: any, i: number) => {
-                const isJEE = userData?.targetExam === "JEE";
-                return (
-                <div key={i} className="flex items-center justify-between p-5 bg-white rounded-[16px] border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:border-indigo-100 hover:shadow-md transition-all cursor-pointer group">
-                  <div className="flex items-start gap-4">
-                    <div className="h-10 w-10 shrink-0 rounded-xl bg-indigo-50 border border-indigo-100/50 text-indigo-600 flex items-center justify-center group-hover:bg-indigo-600 group-hover:text-white transition-colors">
-                      <FileText className="h-4 w-4" />
-                    </div>
-                    <div>
-                      <div className="text-[13px] font-bold text-slate-900 mb-0.5">{paper.chapterName || paper.subject}</div>
-                      <div className="text-[12px] text-slate-500 mb-2">{isJEE ? "JEE Pattern" : "NEET Pattern"} &bull; Score: {paper.totalScore}/{paper.maxScore}</div>
-                      <div className="flex items-center gap-2">
-                         <span className="px-2 py-0.5 rounded bg-slate-100 text-[9px] font-bold text-slate-500 tracking-[0.1em] uppercase">Accuracy {Math.round(paper.accuracy || 0)}%</span>
-                         <span className="text-[11px] font-medium text-slate-400">
-                           {paper.timestamp?.seconds ? new Date(paper.timestamp.seconds * 1000).toLocaleDateString() : "Just now"}
-                         </span>
+
+            {recentMocks.length > 0 ? (
+              <ul className="rounded-[18px] bg-white border border-slate-200/70 overflow-hidden divide-y divide-slate-100 md:divide-y-0 md:bg-transparent md:border-0 md:rounded-none md:grid md:grid-cols-2 md:gap-4">
+                {recentMocks.slice(0, 4).map((paper: any, i: number) => {
+                  const isJEE = userData?.targetExam === "JEE";
+                  const acc = Math.round(paper.accuracy || 0);
+                  return (
+                    <li key={i} className="md:bg-white md:rounded-[16px] md:border md:border-slate-200/70">
+                      <div className="flex items-center gap-3 md:gap-4 px-4 py-3.5 md:p-5">
+                        <div className="h-10 w-10 shrink-0 rounded-[12px] bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                          <FileText className="h-4 w-4" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="text-[15px] md:text-[14px] font-semibold text-slate-900 truncate">{paper.chapterName || paper.subject}</div>
+                          <div className="text-[12px] text-slate-500 truncate">
+                            {isJEE ? "JEE pattern" : "NEET pattern"} · {paper.timestamp?.seconds ? new Date(paper.timestamp.seconds * 1000).toLocaleDateString() : "Just now"}
+                          </div>
+                        </div>
+                        <div className="text-right shrink-0">
+                          <div className="text-[15px] font-semibold text-slate-900 tabular">{paper.totalScore}/{paper.maxScore}</div>
+                          <div className={`text-[12px] font-medium tabular ${acc >= 70 ? "text-emerald-600" : acc >= 40 ? "text-amber-600" : "text-rose-600"}`}>{acc}% acc.</div>
+                        </div>
                       </div>
-                    </div>
-                  </div>
-                  <div className="text-slate-300 group-hover:text-indigo-600 transition-colors mr-2">
-                    <ChevronRight className="h-4 w-4" />
-                  </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <div className="py-10 px-6 flex flex-col items-center justify-center text-center bg-white md:bg-slate-50 rounded-[18px] border border-slate-200/70 border-dashed">
+                <div className="h-12 w-12 rounded-2xl bg-slate-100 flex items-center justify-center mb-3">
+                  <FileText className="w-5 h-5 text-slate-400" />
                 </div>
-              )}) : (
-                <div className="col-span-full py-10 flex flex-col items-center justify-center bg-slate-50 rounded-[16px] border border-slate-200/60 border-dashed">
-                  <FileText className="w-8 h-8 text-slate-300 mb-3" />
-                  <p className="text-slate-500 text-[13px] font-medium">No tests attempted yet. Start a quick mock or chapter drill.</p>
-                </div>
-              )}
-            </div>
-          </div>
-          
-          <div className="h-6 md:h-12"></div>
+                <p className="text-slate-900 text-[15px] font-semibold">No tests yet</p>
+                <p className="text-slate-500 text-[13px] mt-1 max-w-[260px]">Start a quick mock or a chapter drill and your attempts show up here.</p>
+                <button onClick={() => setQuickTestOpen(true)} className="tap mt-4 min-h-[44px] h-11 px-5 rounded-full bg-indigo-600 text-white text-[14px] font-semibold active:bg-indigo-700">
+                  Start a quick test
+                </button>
+              </div>
+            )}
+          </section>
+
+          <div className="h-6 md:h-12" />
         </div>
 
-        {/* Right Info Sidebar - EXACTLY matching ScorePrepPro style */}
-        <div className="w-full lg:w-[300px] bg-white border-t lg:border-t-0 lg:border-l border-slate-200 p-5 md:p-6 flex flex-col shrink-0 lg:overflow-y-auto">
-          {/* Plan Status */}
-          <div className="bg-white border border-slate-200/80 rounded-[16px] p-6 shadow-[0_4px_24px_rgba(0,0,0,0.03)] mb-8 flex flex-col text-center">
-            <div className="h-12 w-12 rounded-xl bg-indigo-50 flex items-center justify-center mx-auto mb-4 text-indigo-600">
-              <Crown className="h-6 w-6" />
+        {/* ─────────── Right rail (stacks below on phones) ─────────── */}
+        <aside className="w-full lg:w-[300px] lg:bg-white lg:border-l border-slate-200 px-4 pb-2 md:p-6 flex flex-col gap-6 md:gap-8 shrink-0 lg:overflow-y-auto">
+          {/* Plan status */}
+          <div className="bg-white border border-slate-200/70 rounded-[18px] p-5 md:p-6 flex flex-col">
+            <div className="flex items-center gap-3 mb-3 lg:flex-col lg:text-center lg:gap-0">
+              <div className="h-11 w-11 rounded-[14px] bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0 lg:mx-auto lg:mb-3 lg:h-12 lg:w-12">
+                <Crown className="h-5 w-5 lg:h-6 lg:w-6" />
+              </div>
+              <div className="min-w-0">
+                <div className="text-[12px] text-slate-500 lg:mb-0.5">Plan status</div>
+                <div className="text-[16px] lg:text-[15px] font-semibold text-slate-900">{isPremium ? userData?.subscription?.plan : "Free Tier"}</div>
+              </div>
             </div>
-            <div className="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold mb-1">Plan Status</div>
-            <div className="text-[15px] font-bold text-slate-900 mb-2">{isPremium ? userData?.subscription?.plan : "Free Tier"}</div>
-            <p className="text-[12px] leading-relaxed text-slate-500 mb-5 px-1">
+            <p className="text-[13px] lg:text-[12px] leading-relaxed text-slate-500 mb-4 lg:text-center">
               {isPremium ? "Your subscription is currently active." : "You are missing out on AI insight drills and unlimited mocks."}
             </p>
             {!isPremium ? (
-               <div className="flex flex-col gap-2 w-full">
-                 {!userData?.weeklyPassUsed && (
-                   <button onClick={handleWeeklyPass} disabled={isProcessingPayment} className="w-full py-2.5 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 disabled:opacity-50 text-white text-[12px] font-bold tracking-wide transition-all shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
-                     <Timer className="w-3.5 h-3.5" /> ₹7 for 7 Days
-                     <span className="text-[9px] opacity-80 font-semibold">(one-time)</span>
-                   </button>
-                 )}
-                 <button onClick={() => handleCheckout("monthly", true)} disabled={isProcessingPayment} className="w-full py-2 rounded-lg border border-indigo-200 text-indigo-700 text-[12px] font-bold tracking-wide hover:bg-indigo-50 disabled:opacity-50 transition-colors flex items-center justify-center gap-2">
-                   <Zap className="w-3.5 h-3.5" /> Pro (₹{PRICING.MONTHLY}/mo)
-                 </button>
-                 <button onClick={() => handleCheckout("yearly", true)} disabled={isProcessingPayment} className="w-full py-2 rounded-lg bg-indigo-600 text-white text-[12px] font-bold tracking-wide hover:bg-indigo-700 disabled:opacity-50 transition-colors flex items-center justify-center gap-2">
-                   <Crown className="w-3.5 h-3.5" /> Pro (₹{yearlyPrice}/yr){isReferredUser ? " · Referral" : ""}
-                 </button>
-               </div>
+              <div className="flex flex-col gap-2 w-full">
+                {!userData?.weeklyPassUsed && (
+                  <button onClick={handleWeeklyPass} disabled={isProcessingPayment} className="tap w-full h-12 lg:h-10 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 disabled:opacity-50 text-white text-[14px] lg:text-[12px] font-semibold flex items-center justify-center gap-2">
+                    <Timer className="w-4 h-4 lg:w-3.5 lg:h-3.5" /> ₹7 for 7 Days
+                    <span className="text-[11px] opacity-80 font-medium">(one-time)</span>
+                  </button>
+                )}
+                <div className="grid grid-cols-2 lg:grid-cols-1 gap-2">
+                  <button onClick={() => handleCheckout("monthly", true)} disabled={isProcessingPayment} className="tap w-full h-11 lg:h-9 rounded-xl border border-indigo-200 text-indigo-700 text-[13px] lg:text-[12px] font-semibold hover:bg-indigo-50 disabled:opacity-50 flex items-center justify-center gap-1.5">
+                    <Zap className="w-3.5 h-3.5" /> ₹{PRICING.MONTHLY}/mo
+                  </button>
+                  <button onClick={() => handleCheckout("yearly", true)} disabled={isProcessingPayment} className="tap w-full h-11 lg:h-9 rounded-xl bg-indigo-600 text-white text-[13px] lg:text-[12px] font-semibold hover:bg-indigo-700 disabled:opacity-50 flex items-center justify-center gap-1.5">
+                    <Crown className="w-3.5 h-3.5" /> ₹{yearlyPrice}/yr{isReferredUser ? " · Referral" : ""}
+                  </button>
+                </div>
+              </div>
             ) : (
-              <button onClick={() => router.push('/dashboard/settings')} className="w-full py-2 rounded-lg border border-indigo-200 text-indigo-600 text-[12px] font-bold tracking-wide hover:bg-indigo-50 transition-colors">
-                Manage Billing
+              <button onClick={() => router.push('/dashboard/settings')} className="tap w-full h-11 lg:h-9 rounded-xl border border-indigo-200 text-indigo-600 text-[13px] lg:text-[12px] font-semibold hover:bg-indigo-50">
+                Manage billing
               </button>
             )}
           </div>
 
-          {/* Exam Calendar */}
-          <div className="mb-8 flex-1">
-             <div className="flex items-center justify-between mb-5">
-               <h3 className="text-[13px] font-bold text-slate-900">{userData?.targetExam === "NEET" ? "NEET Exam Updates" : "JEE Exam Updates"}</h3>
-               <button onClick={() => setToast({ message: "Full calendar schedule is coming soon!", type: "success" })} className="text-[9px] uppercase tracking-[0.1em] font-bold text-indigo-600 hover:text-indigo-700">Full Schedule</button>
-             </div>
+          {/* Exam calendar */}
+          <div className="lg:flex-1">
+            <div className="flex items-center justify-between mb-3 lg:mb-5">
+              <h3 className={sectionTitle}>{examTarget === "NEET" ? "NEET exam updates" : "JEE exam updates"}</h3>
+              <button onClick={() => setToast({ message: "Full calendar schedule is coming soon.", type: "success" })} className={linkLabel}>Full schedule</button>
+            </div>
 
-              <div className="space-y-4">
-                {(() => {
-                  const currentYear = new Date().getFullYear();
-                  const examYear = new Date().getMonth() > 4 ? currentYear + 1 : currentYear;
-                  
-                  return userData?.targetExam === "NEET" ? [
-                    { month: "Jan", day: "15", title: `NEET ${examYear} Registration Opens`, desc: "Application Window • nta.ac.in", color: "bg-blue-500" },
-                    { month: "Apr", day: "25", title: `NEET ${examYear} Admit Card`, desc: "Download from exams.nta.ac.in", color: "bg-orange-500" },
-                    { month: "May", day: "03", title: `NEET UG ${examYear} Exam`, desc: "2:00 PM – 5:00 PM IST • Offline", color: "bg-emerald-500" }
-                  ] : [
-                    { month: "Jan", day: "21", title: `JEE Main ${examYear} Session 1`, desc: "Jan 21 – 30 • B.E./B.Tech", color: "bg-blue-500" },
-                    { month: "Apr", day: "02", title: `JEE Main ${examYear} Session 2`, desc: "Apr 2 – 8 • B.E./B.Tech", color: "bg-orange-500" },
-                    { month: "May", day: "17", title: `JEE Advanced ${examYear}`, desc: "Paper 1 & 2 • IIT Exam", color: "bg-emerald-500" }
-                  ];
-                })().map((ev, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <div className="flex flex-col items-center justify-center bg-white border border-slate-200 shadow-sm rounded-lg py-1.5 min-w-[48px]">
-                      <span className="text-[9px] uppercase font-bold text-slate-400 mb-0.5 tracking-wider">{ev.month}</span>
-                      <span className="text-[14px] font-bold text-slate-900 leading-none">{ev.day}</span>
-                    </div>
-                    <div className="flex-1 flex justify-between items-start pt-0.5">
-                       <div>
-                         <div className="text-[12px] font-bold text-slate-900 mb-0.5">{ev.title}</div>
-                         <div className="text-[11px] text-slate-500">{ev.desc}</div>
-                       </div>
-                       <div className={`h-1.5 w-1.5 rounded-full ${ev.color} mt-1`} />
-                    </div>
+            <ul className="rounded-[18px] bg-white border border-slate-200/70 divide-y divide-slate-100 lg:bg-transparent lg:border-0 lg:divide-y-0 lg:space-y-4">
+              {examDates.map((ev, i) => (
+                <li key={i} className="flex items-center lg:items-start gap-3 px-4 py-3 lg:p-0">
+                  <div className="flex flex-col items-center justify-center bg-white border border-slate-200 rounded-[10px] py-1.5 min-w-[48px]">
+                    <span className="text-[11px] font-medium text-slate-400 mb-0.5">{ev.month}</span>
+                    <span className="text-[15px] font-semibold text-slate-900 leading-none tabular">{ev.day}</span>
                   </div>
-                ))}
-             </div>
+                  <div className="flex-1 min-w-0">
+                    <div className="text-[14px] lg:text-[12px] font-semibold text-slate-900 mb-0.5">{ev.title}</div>
+                    <div className="text-[12px] lg:text-[11px] text-slate-500">{ev.desc}</div>
+                  </div>
+                  <span className={`h-2 w-2 rounded-full ${ev.color} shrink-0`} />
+                </li>
+              ))}
+            </ul>
 
-             <button onClick={() => setToast({ message: "Custom dates feature is coming soon!", type: "success" })} className="mt-6 text-[11px] font-semibold text-slate-400 hover:text-indigo-600 transition-colors flex items-center">
-               + Add Important Date
-             </button>
-          </div>
-
-          {/* Pro Tip */}
-          <div className="mt-auto bg-[#1a1c29] rounded-[16px] p-5 relative overflow-hidden shadow-xl shadow-slate-900/10">
-            <div className="absolute top-0 right-0 p-3 opacity-10 text-white">
-              <Sparkles className="w-16 h-16" />
-            </div>
-            <div className="flex items-center gap-2 mb-2 relative z-10">
-              <Zap className="h-3.5 w-3.5 text-yellow-500 fill-yellow-500" />
-              <span className="text-[13px] font-bold text-white tracking-wide">Pro Tip</span>
-            </div>
-            <p className="text-[12px] leading-[1.6] text-slate-300 mb-4 relative z-10">
-              Analyzing your mock tests right after attempting them boosts retention by 40%. Don't skip the post-mock AI review.
-            </p>
-            <button onClick={() => router.push('/dashboard/help-support')} className="text-[10px] font-bold uppercase tracking-[0.1em] text-indigo-400 hover:text-indigo-300 transition-colors relative z-10">
-              Learn More &gt;
+            <button onClick={() => setToast({ message: "Custom dates feature is coming soon.", type: "success" })} className="mt-3 lg:mt-6 min-h-[44px] inline-flex items-center text-[13px] lg:text-[12px] font-medium text-slate-500 hover:text-indigo-600 transition-colors">
+              + Add important date
             </button>
           </div>
-        </div>
+
+          {/* Pro tip */}
+          <div className="bg-white lg:bg-[#1a1c29] border border-slate-200/70 lg:border-0 rounded-[18px] p-5 relative overflow-hidden">
+            <div className="flex items-center gap-2 mb-2">
+              <Zap className="h-4 w-4 text-amber-500 fill-amber-500" />
+              <span className="text-[14px] lg:text-[13px] font-semibold text-slate-900 lg:text-white">Pro tip</span>
+            </div>
+            <p className="text-[13px] lg:text-[12px] leading-[1.6] text-slate-600 lg:text-slate-300 mb-3">
+              Analyzing your mock tests right after attempting them boosts retention by 40%. Don&apos;t skip the post-mock AI review.
+            </p>
+            <button onClick={() => router.push('/dashboard/help-support')} className="min-h-[44px] text-[13px] lg:text-[12px] font-medium text-indigo-600 lg:text-indigo-300 hover:text-indigo-500 inline-flex items-center gap-0.5">
+              Learn more <ChevronRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        </aside>
       </div>
     </DashboardShell>
-    
+
+    {/* ─────────── Quick test · bottom sheet on phones, dialog on desktop ─────────── */}
     {quickTestOpen && (
-      <div className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-900/40 backdrop-blur-sm px-4">
-         <div className="bg-white rounded-[24px] w-full max-w-md shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-200">
-            <div className="px-6 py-5 border-b border-slate-100 flex items-center justify-between">
-               <h3 className="font-display font-bold text-slate-900 text-lg">Quick Generate Test</h3>
-               <button onClick={() => setQuickTestOpen(false)} className="text-slate-400 hover:text-slate-600 bg-slate-50 p-1.5 rounded-full transition-colors">
-                  <X className="w-4 h-4" />
-               </button>
-            </div>
-            
-            <div className="p-6">
-               {generating ? (
-                 <div className="py-8 flex flex-col items-center text-center">
-                    <div className="w-12 h-12 border-4 border-indigo-100 border-t-indigo-600 rounded-full animate-spin mb-4" />
-                    <div className="font-bold text-slate-900">Assembling via AI...</div>
-                    <div className="text-[12px] text-slate-500 mt-2">Pulling weak topics from Recent Attempts.</div>
-                 </div>
-               ) : (
-                 <>
-                   <div className="mb-5">
-                      <label className="text-[12px] font-bold uppercase tracking-wider text-slate-500 block mb-2">Subject Selection</label>
-                      <select value={quickSubject} onChange={(e) => setQuickSubject(e.target.value)} className="w-full h-12 bg-slate-50 border border-slate-200 rounded-xl px-4 text-[14px] outline-none">
-                         <option>Full PCMB Syllabus (JEE/NEET)</option>
-                         <option>Physics Only</option>
-                         <option>Chemistry Only</option>
-                         <option>Mathematics Only</option>
-                      </select>
-                   </div>
-                   
-                   <div className="mb-6">
-                      <label className="text-[12px] font-bold uppercase tracking-wider text-slate-500 block mb-2">Difficulty Curve</label>
-                      <div className="flex gap-2">
-                         {["Standard", "Adaptive", "Hardcore"].map(d => (
-                           <button key={d} onClick={() => setDifficulty(d)} className={`flex-1 py-2.5 rounded-xl border font-bold text-[13px] transition-colors ${difficulty === d ? 'border-indigo-600 bg-indigo-50 text-indigo-700' : 'border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100'}`}>{d}</button>
-                         ))}
-                      </div>
-                   </div>
-                   
-                   <button onClick={startTest} className="w-full py-4 bg-indigo-600 text-white rounded-xl font-bold hover:bg-indigo-700 shadow-md transition-colors flex items-center justify-center gap-2">
-                      <Sparkles className="w-4 h-4" /> Start Quick Mock
-                   </button>
-                 </>
-               )}
-            </div>
-         </div>
+      <div className="fixed inset-0 z-[100] flex items-end md:items-center justify-center md:px-4" role="dialog" aria-modal="true" aria-labelledby="quick-test-title">
+        <div className="absolute inset-0 bg-slate-950/40 animate-fade-in" onClick={() => !generating && setQuickTestOpen(false)} />
+        <div className="relative bg-white w-full md:max-w-md rounded-t-[28px] md:rounded-[24px] shadow-2xl overflow-hidden animate-sheet-up md:animate-rise-in">
+          <div className="md:hidden pt-2.5 flex justify-center"><span className="h-1.5 w-10 rounded-full bg-slate-300" /></div>
+          <div className="px-6 pt-4 pb-4 md:py-5 md:border-b border-slate-100 flex items-center justify-between">
+            <h3 id="quick-test-title" className="font-display font-bold text-slate-900 text-[20px] md:text-lg">Quick generate test</h3>
+            <button onClick={() => setQuickTestOpen(false)} aria-label="Close" className="tap h-9 w-9 flex items-center justify-center text-slate-500 hover:text-slate-700 bg-slate-100 rounded-full">
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div className="px-6 pb-[calc(env(safe-area-inset-bottom,0px)+24px)] md:p-6">
+            {generating ? (
+              <div className="py-8 flex flex-col items-center text-center">
+                <div className="w-12 h-12 border-4 border-indigo-100 border-t-indigo-600 rounded-full animate-spin mb-4" />
+                <div className="font-semibold text-slate-900">Assembling via AI…</div>
+                <div className="text-[13px] text-slate-500 mt-2">Pulling weak topics from recent attempts.</div>
+              </div>
+            ) : (
+              <>
+                <div className="mb-5">
+                  <label htmlFor="quick-subject" className="text-[13px] font-medium text-slate-600 block mb-2">Subject</label>
+                  <select id="quick-subject" value={quickSubject} onChange={(e) => setQuickSubject(e.target.value)} className="w-full h-12 bg-slate-50 border border-slate-200 rounded-xl px-4 text-[15px] outline-none focus:border-indigo-500">
+                    <option>Full PCMB Syllabus (JEE/NEET)</option>
+                    <option>Physics Only</option>
+                    <option>Chemistry Only</option>
+                    <option>Mathematics Only</option>
+                  </select>
+                </div>
+
+                <div className="mb-6">
+                  <div className="text-[13px] font-medium text-slate-600 mb-2">Difficulty curve</div>
+                  <div className="grid grid-cols-3 gap-1 p-1 bg-slate-100 rounded-xl" role="radiogroup" aria-label="Difficulty curve">
+                    {["Standard", "Adaptive", "Hardcore"].map(d => (
+                      <button key={d} role="radio" aria-checked={difficulty === d} onClick={() => setDifficulty(d)} className={`h-10 rounded-[10px] font-semibold text-[14px] transition-colors ${difficulty === d ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>{d}</button>
+                    ))}
+                  </div>
+                </div>
+
+                <button onClick={startTest} className="tap w-full h-14 md:h-12 bg-indigo-600 text-white rounded-2xl md:rounded-xl font-semibold text-[16px] md:text-[15px] hover:bg-indigo-700 flex items-center justify-center gap-2">
+                  <Sparkles className="w-4 h-4" /> Start quick mock
+                </button>
+              </>
+            )}
+          </div>
+        </div>
       </div>
     )}
 
     {/* ═══════════════ PRO UPGRADE MODAL (for referred users) ═══════════════ */}
     {showProModal && (
-      <div className="fixed inset-0 z-[200] flex items-center justify-center bg-slate-900/60 backdrop-blur-md p-4">
-        <div className="bg-white rounded-[24px] md:rounded-[32px] w-full max-w-md shadow-2xl overflow-y-auto max-h-[90vh] flex flex-col animate-in zoom-in-95 duration-300 relative scrollbar-hide" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+      <div className="fixed inset-0 z-[200] flex items-end md:items-center justify-center md:p-4" role="dialog" aria-modal="true">
+        <div className="absolute inset-0 bg-slate-950/50 animate-fade-in" onClick={() => setShowProModal(false)} />
+        <div className="bg-white rounded-t-[28px] md:rounded-[32px] w-full md:max-w-md shadow-2xl overflow-y-auto overscroll-contain max-h-[92dvh] md:max-h-[90vh] flex flex-col animate-sheet-up md:animate-rise-in relative scrollbar-hide pb-[env(safe-area-inset-bottom,0px)]">
           {/* Close button */}
           <button 
             onClick={() => setShowProModal(false)}
-            className="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-400 hover:text-slate-600 transition-colors"
+            aria-label="Close"
+            className="tap absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-400 hover:text-slate-600 transition-colors"
           >
             <X className="w-4 h-4" />
           </button>
@@ -609,12 +710,12 @@ function DashboardContent() {
               </div>
             </div>
 
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[9px] font-bold tracking-[0.2em] uppercase mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-3">
               <Star className="w-3 h-3 fill-indigo-500" /> Exclusive Invite
             </div>
 
             <h2 className="text-[22px] md:text-[26px] font-display font-bold text-slate-900 leading-tight mb-1">
-              🚀 Unlock <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-600">AbhyasCore Pro</span>
+              Unlock <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-600">AbhyasCore Pro</span>
             </h2>
             <p className="text-slate-500 text-[13px] mb-5 max-w-sm mx-auto">
               You&apos;ve been invited! Get unlimited access to every premium feature.
@@ -630,7 +731,7 @@ function DashboardContent() {
                     : "border-slate-200 bg-white hover:border-slate-300"
                 }`}
               >
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Monthly</div>
+                <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Monthly</div>
                 <div className="flex items-baseline gap-1">
                   <span className={`text-[20px] font-black ${selectedProPlan === "monthly" ? "text-indigo-700" : "text-slate-800"}`}>₹{PRICING.MONTHLY}</span>
                   <span className="text-[11px] text-slate-400 font-semibold">/month</span>
@@ -649,8 +750,8 @@ function DashboardContent() {
                     : "border-slate-200 bg-white hover:border-slate-300"
                 }`}
               >
-                <div className="absolute -top-2 right-2.5 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[8px] font-bold tracking-wider">SAVE {yearlySavingsPercent}%</div>
-                <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Yearly</div>
+                <div className="absolute -top-2 right-2.5 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[11px] font-bold tracking-wider">SAVE {yearlySavingsPercent}%</div>
+                <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Yearly</div>
                 <div className="flex items-baseline gap-1.5 flex-wrap">
                   <span className={`text-[20px] font-black ${selectedProPlan === "yearly" ? "text-indigo-700" : "text-slate-800"}`}>₹{yearlyPrice}</span>
                   {isReferredUser && (
@@ -668,7 +769,7 @@ function DashboardContent() {
 
             {/* Pro features list */}
             <div className="bg-slate-50 rounded-xl border border-slate-200/60 p-4 mb-4 text-left w-full">
-              <div className="text-[10px] font-bold text-slate-400 uppercase tracking-[0.15em] mb-3">Everything You Get with Pro</div>
+              <div className="text-[11px] font-bold text-slate-400 uppercase tracking-[0.15em] mb-3">Everything You Get with Pro</div>
               <div className="space-y-2">
                 {[
                   "Unlimited mock tests with repeats",
@@ -711,7 +812,7 @@ function DashboardContent() {
             </div>
 
             {/* Trust badge */}
-            <div className="mt-3 flex items-center justify-center gap-2 text-[9px] text-slate-400 font-bold">
+            <div className="mt-3 flex items-center justify-center gap-2 text-[11px] text-slate-400 font-bold">
               <Shield className="w-3 h-3" /> Secure checkout • Cancel anytime • Instant activation
             </div>
           </div>
@@ -721,8 +822,8 @@ function DashboardContent() {
 
     {/* Styled Toast Notification */}
     {toast && (
-      <div className={`fixed z-[200] flex items-center gap-3 rounded-2xl shadow-2xl border backdrop-blur-xl max-w-md
-        bottom-20 left-4 right-4 px-4 py-3
+      <div role="status" aria-live="polite" className={`fixed z-[200] flex items-center gap-3 rounded-2xl shadow-2xl border backdrop-blur-xl max-w-md animate-rise-in
+        bottom-[calc(env(safe-area-inset-bottom,0px)+86px)] left-4 right-4 px-4 py-3
         md:bottom-auto md:top-6 md:left-auto md:right-6 md:px-5 md:py-4
         ${
         toast.type === "success"
@@ -735,7 +836,7 @@ function DashboardContent() {
           <AlertTriangle className="w-5 h-5 text-red-600 shrink-0" />
         )}
         <p className="text-[13px] font-semibold leading-snug flex-1">{toast.message}</p>
-        <button onClick={() => setToast(null)} className="shrink-0 text-slate-400 hover:text-slate-600">
+        <button onClick={() => setToast(null)} aria-label="Dismiss" className="shrink-0 h-8 w-8 -mr-1 flex items-center justify-center rounded-full text-slate-400 hover:text-slate-600">
           <X className="w-4 h-4" />
         </button>
       </div>
@@ -747,7 +848,7 @@ function DashboardContent() {
 export default function DashboardPage() {
   return (
     <Suspense fallback={
-      <div className="h-screen w-screen flex items-center justify-center bg-[#fafafc]">
+      <div className="h-[100dvh] w-full flex items-center justify-center bg-[var(--app-bg)]">
         <div className="w-10 h-10 border-4 border-indigo-100 border-t-indigo-600 rounded-full animate-spin" />
       </div>
     }>

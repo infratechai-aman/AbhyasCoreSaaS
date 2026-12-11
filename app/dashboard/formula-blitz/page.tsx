@@ -302,7 +302,7 @@ export default function FormulaBlitzPage() {
                 <h1 className="text-[22px] sm:text-[28px] font-display font-bold text-slate-900 leading-tight">
                   Formula Blitz Arena
                 </h1>
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200">
+                <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200">
                   {allExamCards.length} Formulas
                 </span>
               </div>
@@ -315,13 +315,13 @@ export default function FormulaBlitzPage() {
           <div className="grid grid-cols-2 sm:flex items-center gap-2 w-full sm:w-auto">
             <Link
               href="/dashboard/games"
-              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-900 text-white text-[12px] font-bold hover:bg-slate-800 active:scale-[0.98] touch-manipulation transition-colors"
+              className="min-h-[44px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-900 text-white text-[12px] font-bold hover:bg-slate-800 active:scale-[0.98] touch-manipulation transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Arcade Hub
             </Link>
             <Link
               href="/dashboard/flashcard-drive"
-              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-700 hover:border-indigo-300 hover:text-indigo-600 active:scale-[0.98] touch-manipulation transition-colors"
+              className="min-h-[44px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-700 hover:border-indigo-300 hover:text-indigo-600 active:scale-[0.98] touch-manipulation transition-colors"
             >
               <Zap className="w-3.5 h-3.5 text-violet-600" />
               Flashcards
@@ -334,7 +334,7 @@ export default function FormulaBlitzPage() {
             {/* Scope & Topic Controls */}
             <div className="bg-white rounded-2xl sm:rounded-[24px] border border-slate-200 p-4 sm:p-6 space-y-4 sm:space-y-5 shadow-sm">
               <div>
-                <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+                <div className="text-[11px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
                   1. Choose Concept Pool (Combined or Subject-Wise)
                 </div>
                 <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
@@ -351,7 +351,7 @@ export default function FormulaBlitzPage() {
                           setScopeSubject(sub);
                           setSelectedTopic("ALL");
                         }}
-                        className={`px-3 sm:px-4 py-2.5 rounded-xl text-[12px] sm:text-[13px] font-bold transition-all border active:scale-[0.98] touch-manipulation ${
+                        className={`min-h-[44px] px-3 sm:px-4 py-2.5 rounded-xl text-[12px] sm:text-[13px] font-bold transition-all border active:scale-[0.98] touch-manipulation ${
                           scopeSubject === sub
                             ? "bg-indigo-600 text-white border-indigo-600 shadow-md shadow-indigo-500/20"
                             : "bg-slate-50 text-slate-700 border-slate-200 hover:border-indigo-300"
@@ -366,13 +366,15 @@ export default function FormulaBlitzPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
                 <div>
-                  <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+                  <label htmlFor="formula-blitz-topic" className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
                     2. Topic Filter (Optional)
                   </label>
                   <select
+                    id="formula-blitz-topic"
+                    aria-label="Filter formulas by topic"
                     value={selectedTopic}
                     onChange={(e) => setSelectedTopic(e.target.value)}
-                    className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[13px] font-bold text-slate-800 focus:outline-none focus:border-indigo-400"
+                    className="w-full px-4 py-2.5 min-h-[44px] rounded-xl bg-slate-50 border border-slate-200 text-[13px] font-bold text-slate-800 focus:outline-none focus:border-indigo-400"
                   >
                     <option value="ALL">All Topics ({subjectCards.length} formulas)</option>
                     {topics.map((t) => (
@@ -399,7 +401,7 @@ export default function FormulaBlitzPage() {
                         key={d.id}
                         type="button"
                         onClick={() => setDirectionMode(d.id)}
-                        className={`py-2 px-2 rounded-lg text-[11px] font-bold transition-all ${
+                        className={`min-h-[44px] py-2 px-2 rounded-lg text-[11px] font-bold transition-all ${
                           directionMode === d.id
                             ? "bg-white text-indigo-700 shadow-sm"
                             : "text-slate-600 hover:text-slate-900"
@@ -420,7 +422,7 @@ export default function FormulaBlitzPage() {
                 <div className="absolute -right-12 -top-12 w-40 h-40 bg-indigo-500/25 rounded-full blur-[50px] pointer-events-none" />
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3 sm:mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-[10px] font-bold uppercase tracking-wider">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase tracking-wider">
                       <Flame className="w-3.5 h-3.5" /> Arcade Streak
                     </span>
                     <span className="text-[12px] font-bold text-indigo-300">
@@ -453,7 +455,7 @@ export default function FormulaBlitzPage() {
               <div className="relative rounded-2xl sm:rounded-[28px] bg-white p-5 sm:p-7 border border-slate-200 shadow-sm flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3 sm:mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-bold uppercase tracking-wider">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold uppercase tracking-wider">
                       <Target className="w-3.5 h-3.5" /> NTA Accuracy Test
                     </span>
                     <span className="text-[12px] font-bold text-slate-400">
@@ -494,7 +496,7 @@ export default function FormulaBlitzPage() {
                   {gameMode === "BLITZ" ? <Timer className="w-5 h-5" /> : <Target className="w-5 h-5" />}
                 </div>
                 <div>
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
                     {gameMode === "BLITZ" ? "Time Left" : "Progress"}
                   </div>
                   <div
@@ -511,7 +513,7 @@ export default function FormulaBlitzPage() {
 
               <div className="flex items-center justify-center gap-3 border-x border-slate-100">
                 <div className="text-center">
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
                     Score
                   </div>
                   <div className="text-[20px] font-mono font-bold text-indigo-600">{score}</div>
@@ -520,7 +522,7 @@ export default function FormulaBlitzPage() {
 
               <div className="flex items-center justify-end gap-3">
                 <div className="text-right">
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
                     Streak
                   </div>
                   <div className="text-[18px] font-bold text-amber-600 flex items-center justify-end gap-1">
@@ -539,7 +541,7 @@ export default function FormulaBlitzPage() {
             {/* Question Card */}
             <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-8 shadow-sm space-y-4 sm:space-y-6">
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 sm:px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
+                <span className="text-[11px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 sm:px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
                   {currentQ.topicBadge}
                 </span>
                 <button
@@ -552,7 +554,7 @@ export default function FormulaBlitzPage() {
               </div>
 
               <div>
-                <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 mb-1.5 sm:mb-2">
+                <div className="text-[11px] sm:text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 mb-1.5 sm:mb-2">
                   {currentQ.promptLabel}
                 </div>
                 {currentQ.direction === "concept-to-formula" ? (
@@ -699,7 +701,7 @@ export default function FormulaBlitzPage() {
                         className="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                       >
                         <div>
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600">
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-600">
                             {item.question.topicBadge}
                           </span>
                           <div className="text-[15px] font-sans font-bold text-slate-900">

@@ -37,7 +37,7 @@ export default function AnalyticsPage() {
   useEffect(() => {
     const isDemo = typeof window !== "undefined" && window.location.search.includes("demo=true");
     if (isDemo || user) {
-      loadStats(isDemo && !user);
+      loadStats(isDemo);
     }
   }, [user]);
 
@@ -122,7 +122,7 @@ export default function AnalyticsPage() {
           <p className="text-[14px] text-slate-500">Deep-dive into student performance, subject-wise accuracy, and trends.</p>
         </div>
         <div className="flex items-center gap-3">
-          <button onClick={exportCSV} className="flex items-center justify-center h-9 px-5 rounded-lg bg-white border border-slate-200 text-slate-700 text-[13px] font-semibold hover:bg-slate-50 transition-all gap-2">
+          <button onClick={exportCSV} className="flex items-center justify-center h-11 min-h-[44px] px-5 rounded-lg bg-white border border-slate-200 text-slate-700 text-[13px] font-semibold hover:bg-slate-50 transition-all gap-2">
             <Download className="w-4 h-4" /> Export
           </button>
         </div>
@@ -134,28 +134,28 @@ export default function AnalyticsPage() {
           <div className="h-8 w-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
             <Target className="h-4 w-4" />
           </div>
-          <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Avg. Accuracy</div>
+          <div className="text-[11px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Avg. Accuracy</div>
           <div className="text-[28px] font-bold text-slate-900 leading-none">{avgAccuracy}%</div>
         </div>
         <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
           <div className="h-8 w-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
             <TrendingUp className="h-4 w-4" />
           </div>
-          <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Top Subject</div>
+          <div className="text-[11px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Top Subject</div>
           <div className="text-[18px] font-bold text-slate-900 leading-none truncate">{topSubject}</div>
         </div>
         <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
           <div className="h-8 w-8 rounded-lg bg-red-50 text-red-600 flex items-center justify-center mb-4">
             <BarChart3 className="h-4 w-4" />
           </div>
-          <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Weakest Subject</div>
+          <div className="text-[11px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Weakest Subject</div>
           <div className="text-[18px] font-bold text-slate-900 leading-none truncate">{weakSubject}</div>
         </div>
         <div className="bg-white rounded-[16px] p-5 border border-slate-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
           <div className="h-8 w-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-4">
             <FileText className="h-4 w-4" />
           </div>
-          <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Total Attempts</div>
+          <div className="text-[11px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">Total Attempts</div>
           <div className="text-[28px] font-bold text-slate-900 leading-none">{totalAttempts.toLocaleString()}</div>
         </div>
       </div>
@@ -222,7 +222,7 @@ export default function AnalyticsPage() {
                   </div>
                   <div className="text-right ml-4">
                     <div className="text-[13px] font-bold text-slate-900">{ch.accuracy}%</div>
-                    <div className="text-[10px] text-slate-400">{ch.attempts} attempts</div>
+                    <div className="text-[11px] text-slate-400">{ch.attempts} attempts</div>
                   </div>
                 </div>
               ))}

@@ -60,7 +60,8 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/8 bg-white/5 text-xs font-bold text-slate-400 transition-all hover:border-indigo-400/30 hover:bg-indigo-500/10 hover:text-white"
+                  aria-label={`AbhyasCore on ${social.label}`}
+                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/8 bg-white/5 text-xs font-bold text-slate-400 transition-all hover:border-indigo-400/30 hover:bg-indigo-500/10 hover:text-white"
                 >
                   {social.label}
                 </a>
@@ -73,12 +74,12 @@ export function Footer() {
             {Object.entries(footerLinks).map(([category, links]) => (
               <div key={category}>
                 <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-indigo-300/80">{category}</div>
-                <ul className="mt-5 space-y-3.5">
+                <ul className="mt-4 space-y-0.5">
                   {links.map((link) => (
                     <li key={link.label}>
                       <Link
                         href={link.href}
-                        className="text-sm text-slate-400 transition-colors hover:text-white"
+                        className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-slate-400 transition-colors hover:text-white"
                       >
                         {link.label}
                       </Link>

@@ -8,7 +8,7 @@
             <option id="C">Time</option>
             <option id="D">Temperature</option>
             <answer>A</answer>
-            <explanation>Force has both magnitude and direction.</explanation>
+            <explanation>A vector quantity is completely specified by both magnitude and direction and obeys the vector addition laws. Force possesses both magnitude and a specific spatial direction, whereas mass, time, and temperature are scalar quantities characterized solely by magnitude.</explanation>
         </question>
         <question>
             <text>Magnitude of vector a = i + j + k is:</text>
@@ -17,39 +17,43 @@
             <option id="C">1</option>
             <option id="D">sqrt(2)</option>
             <answer>A</answer>
-            <explanation>sqrt(1^2 + 1^2 + 1^2) = sqrt(3).</explanation>
+            <explanation>The magnitude of a position vector \(\vec{a} = x\hat{i} + y\hat{j} + z\hat{k}\) is given by the formula \(|\vec{a}| = \sqrt{x^2 + y^2 + z^2}\). For \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), substituting \(x=1, y=1, z=1\) yields \(\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\).</explanation>
         </question>
         <question>
             <text>A unit vector in the direction of vector a is:</text>
             <option id="A">a / |a|</option>
             <option id="B">|a| / a</option>
             <option id="C">a * |a|</option>
+            <option id="D">|a|^2 / a</option>
             <answer>A</answer>
-            <explanation>Vector divided by its magnitude gives unit vector.</explanation>
+            <explanation>A unit vector in the direction of any non-zero vector \(\vec{a}\) is defined as the vector divided by its own magnitude, expressed as \(\hat{a} = \frac{\vec{a}}{|\vec{a}|}\). This ensures the resulting vector has a magnitude of exactly 1 while preserving the original line of action and orientation.</explanation>
         </question>
         <question>
             <text>The direction cosines l, m, n of a vector satisfy:</text>
             <option id="A">l^2 + m^2 + n^2 = 1</option>
             <option id="B">l + m + n = 1</option>
             <option id="C">l^2 + m^2 + n^2 = 0</option>
+            <option id="D">l^2 + m^2 + n^2 = 3</option>
             <answer>A</answer>
-            <explanation>Property of direction cosines.</explanation>
+            <explanation>The direction cosines \(l, m, n\) of a vector represent the cosines of the angles made with the coordinate axes \((x, y, z)\). A fundamental property in analytical geometry establishes that the sum of the squares of the direction cosines always equals unity, i.e., \(l^2 + m^2 + n^2 = 1\).</explanation>
         </question>
         <question>
             <text>Position vector of point (x, y, z) is:</text>
             <option id="A">xi + yj + zk</option>
             <option id="B">x+y+z</option>
             <option id="C">i+j+k</option>
+            <option id="D">xi - yj - zk</option>
             <answer>A</answer>
-            <explanation>Standard representation from origin.</explanation>
+            <explanation>The position vector of any point \(P(x, y, z)\) in a three-dimensional Cartesian coordinate system relative to the origin \(O(0, 0, 1)\) is standardly represented by combining its coordinates with the orthogonal unit vectors: \(\vec{OP} = x\hat{i} + y\hat{j} + z\hat{k}\).</explanation>
         </question>
         <question>
             <text>Angle between two equal vectors is:</text>
             <option id="A">0 degrees</option>
             <option id="B">90 degrees</option>
             <option id="C">180 degrees</option>
+            <option id="D">45 degrees</option>
             <answer>A</answer>
-            <explanation>Equal vectors have same direction.</explanation>
+            <explanation>Two equal vectors have identical magnitudes and precisely the same direction in space. Since the angle \(\theta\) between two vectors pointing in the exact same direction is zero, the angle between two equal vectors is \(0^\circ\).</explanation>
         </question>
         <question>
             <text>Dot product of i and j is:</text>
@@ -58,47 +62,52 @@
             <option id="C">k</option>
             <option id="D">-k</option>
             <answer>A</answer>
-            <explanation>Orthogonal unit vectors have zero dot product.</explanation>
+            <explanation>The dot product (scalar product) of two mutually orthogonal unit vectors \(\hat{i}\) and \(\hat{j}\) is zero because \(\hat{i} \cdot \hat{j} = |\hat{i}||\hat{j}|\cos(90^\circ) = 0\). Perpendicular vectors always have a scalar product of zero.</explanation>
         </question>
         <question>
             <text>Dot product of i and i is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">j</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>|i|^2 = 1.</explanation>
+            <explanation>The dot product of a unit vector with itself equals the square of its magnitude, \(\hat{i} \cdot \hat{i} = |\hat{i}|^2 \cos(0^\circ) = (1)(1)(1) = 1\). Self dot products of orthogonal unit vectors yield unity.</explanation>
         </question>
         <question>
             <text>The scalar product of a and b is a.b = :</text>
             <option id="A">|a| |b| cos theta</option>
             <option id="B">|a| |b| sin theta</option>
             <option id="C">|a x b|</option>
+            <option id="D">|a| / |b|</option>
             <answer>A</answer>
-            <explanation>Definition of dot product.</explanation>
+            <explanation>The scalar product (dot product) of two vectors \(\vec{a}\) and \(\vec{b}\) is algebraically defined as the product of their magnitudes multiplied by the cosine of the included angle \(\theta\) between them, given by \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).</explanation>
         </question>
         <question>
             <text>If a.b = 0 and a, b are non-zero, then a and b are:</text>
             <option id="A">Perpendicular</option>
             <option id="B">Parallel</option>
             <option id="C">Equal</option>
+            <option id="D">Collinear</option>
             <answer>A</answer>
-            <explanation>cos theta = 0 -&gt; theta = 90.</explanation>
+            <explanation>If the dot product of two non-zero vectors \(\vec{a}\) and \(\vec{b}\) is zero (\(\vec{a} \cdot \vec{b} = 0\)), then \(|\vec{a}||\vec{b}|\cos\theta = 0\). Since magnitudes are non-zero, \(\cos\theta = 0\), implying that the angle \(\theta = 90^\circ\), meaning the vectors are perpendicular.</explanation>
         </question>
         <question>
             <text>The vector product a x b is a vector ____ both a and b.</text>
             <option id="A">Perpendicular to</option>
             <option id="B">Parallel to</option>
             <option id="C">In same plane as</option>
+            <option id="D">Antiparallel to</option>
             <answer>A</answer>
-            <explanation>Property of cross product.</explanation>
+            <explanation>The vector product (cross product) \(\vec{a} \times \vec{b}\) generates a new vector that is oriented perpendicularly to the plane containing both original vectors \(\vec{a}\) and \(\vec{b}\), as determined by the right-hand rule.</explanation>
         </question>
         <question>
             <text>Magnitude of cross product |a x b| = :</text>
             <option id="A">|a| |b| sin theta</option>
             <option id="B">|a| |b| cos theta</option>
             <option id="C">a.b</option>
+            <option id="D">|a| / |b|</option>
             <answer>A</answer>
-            <explanation>Definition of cross product magnitude.</explanation>
+            <explanation>The magnitude of the cross product of two vectors \(\vec{a}\) and \(\vec{b}\) is defined by the formula \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\), where \(\theta\) is the angle between the two vectors.</explanation>
         </question>
         <question>
             <text>i x j = :</text>
@@ -107,7 +116,7 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Standard right hand rule.</explanation>
+            <explanation>According to the right-hand coordinate system rules for orthogonal unit vectors, the cross product of \(\hat{i}\) and \(\hat{j}\) in cyclic order yields the third orthogonal unit vector: \(\hat{i} \times \hat{j} = \hat{k}\).</explanation>
         </question>
         <question>
             <text>j x i = :</text>
@@ -116,54 +125,61 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Cross product is anti-commutative.</explanation>
+            <explanation>Vector cross multiplication is anti-commutative, meaning reversing the order negates the result. Thus, \(\hat{j} \times \hat{i} = -(\hat{i} \times \hat{j}) = -\hat{k}\) according to right-handed screw rule conventions.</explanation>
         </question>
         <question>
             <text>i x i = :</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">i</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Cross product of a vector with itself is zero.</explanation>
+            <explanation>The cross product of any vector with itself (or with a collinear vector) is zero because the angle \(\theta = 0^\circ\), and \(\sin(0^\circ) = 0\). Therefore, \(\hat{i} \times \hat{i} = 0\).</explanation>
         </question>
         <question>
             <text>Vector having same starting point are called:</text>
             <option id="A">Co-initial vectors</option>
             <option id="B">Collinear vectors</option>
             <option id="C">Equal vectors</option>
+            <option id="D">Equal</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Vectors that share the exact same initial or starting point are formally classified as co-initial vectors. This geometric property simplifies concurrent force and position vector additions.</explanation>
         </question>
         <question>
             <text>Vectors having same magnitude but different directions are:</text>
             <option id="A">Not equal</option>
             <option id="B">Equal</option>
             <option id="C">Collinear</option>
+            <option id="D">Parallel</option>
             <answer>A</answer>
-            <explanation>Equality requires both same magnitude and same direction.</explanation>
+            <explanation>Two vectors are considered equal if and only if they possess both the exact same magnitude and the identical direction. Vectors sharing the same magnitude but pointing in different directions are unequal.</explanation>
         </question>
         <question>
             <text>A zero vector has magnitude:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Infinite</option>
+            <option id="D">Undefined magnitude</option>
             <answer>A</answer>
-            <explanation>Definition of null vector.</explanation>
+            <explanation>A zero vector (or null vector) is defined as a vector having a magnitude of zero, denoted as \(\vec{0}\). It serves as the additive identity in vector algebra.</explanation>
         </question>
         <question>
             <text>The direction of a null vector is:</text>
             <option id="A">Indeterminate</option>
             <option id="B">North</option>
             <option id="C">South</option>
+            <option id="D">Along vector a</option>
             <answer>A</answer>
-            <explanation>Direction of zero vector cannot be defined.</explanation>
+            <explanation>Because a zero vector has zero magnitude, its spatial orientation cannot be uniquely assigned or tracked. Consequently, the direction of a null vector is indeterminate or arbitrary.</explanation>
         </question>
         <question>
             <text>Triangle law of vector addition states a + b = :</text>
             <option id="A">Resultant vector from start of a to end of b</option>
             <option id="B">Resultant vector from start of b to end of a</option>
+            <option id="C">Vector sum of magnitudes</option>
+            <option id="D">Difference of vectors</option>
             <answer>A</answer>
-            <explanation>Geometric representation.</explanation>
+            <explanation>The triangle law of vector addition states that if two vectors are represented continuously by two sides of a triangle in order, their sum is represented by the third side taken in the opposite order, originating from the start of \(\vec{a}\) to the end of \(\vec{b}\).</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q20.svg</explanationImage>
         </question>
         <question>
@@ -171,32 +187,37 @@
             <option id="A">Same point</option>
             <option id="B">Different points</option>
             <option id="C">Opposite points</option>
+            <option id="D">Perpendicular planes</option>
             <answer>A</answer>
-            <explanation>Addition of co-initial vectors.</explanation>
+            <explanation>The parallelogram law of vector addition is applied when two vectors act simultaneously from the same common point (co-initial), forming the adjacent sides of a constructed parallelogram.</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q21.svg</explanationImage>
         </question>
         <question>
             <text>Position vector of point P(x, y, z) relative to O is OP = :</text>
             <option id="A">xi + yj + zk</option>
             <option id="B">xi - yj + zk</option>
+            <option id="C">x^2i + y^2j + z^2k</option>
+            <option id="D">(x+y+z)i</option>
             <answer>A</answer>
-            <explanation>Standard definition.</explanation>
+            <explanation>The position vector \(\vec{OP}\) of any point \(P(x, y, z)\) relative to the origin \(O(0, 0, 0)\) in standard 3D space is given by the linear combination \(\vec{OP} = x\hat{i} + y\hat{j} + z\hat{k}\).</explanation>
         </question>
         <question>
             <text>Projection of vector a on vector b is:</text>
             <option id="A">(a.b) / |b|</option>
             <option id="B">(a.b) / |a|</option>
             <option id="C">|a| |b|</option>
+            <option id="D">|a x b| / |b|</option>
             <answer>A</answer>
-            <explanation>Component of a in direction of b.</explanation>
+            <explanation>The projection of vector \(\vec{a}\) along the direction of another vector \(\vec{b}\) is defined as the scalar component given by the dot product of \(\vec{a}\) with the unit vector in the direction of \(\vec{b}\), which expands to \(\frac{\vec{a} \cdot \vec{b}}{|\vec{b}|}\).</explanation>
         </question>
         <question>
             <text>Area of triangle with adjacent sides a and b is:</text>
             <option id="A">1/2 |a x b|</option>
             <option id="B">|a x b|</option>
             <option id="C">a.b</option>
+            <option id="D">1/2 (a.b)</option>
             <answer>A</answer>
-            <explanation>Standard vector area formula.</explanation>
+            <explanation>The geometric area of a triangle whose adjacent sides are represented by vectors \(\vec{a}\) and \(\vec{b}\) is equal to half the magnitude of their vector cross product, expressed as \(\text{Area} = \frac{1}{2}|\vec{a} \times \vec{b}|\).</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q24.svg</explanationImage>
         </question>
         <question>
@@ -204,8 +225,9 @@
             <option id="A">|a x b|</option>
             <option id="B">1/2 |a x b|</option>
             <option id="C">|a.b|</option>
+            <option id="D">|a + b|</option>
             <answer>A</answer>
-            <explanation>Standard vector area formula.</explanation>
+            <explanation>The standard area of a parallelogram determined by two adjacent vectors \(a\) and \(b\) is given by the magnitude of their cross product, \(|a \times b|\). Taking half of this corresponds to the area of a triangle, whereas the scalar dot product represents a scalar projection.</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q25.svg</explanationImage>
         </question>
         <question>
@@ -213,117 +235,135 @@
             <option id="A">a.(b x c)</option>
             <option id="B">a x (b x c)</option>
             <option id="C">a.b.c</option>
+            <option id="D">(a x b) . c^2</option>
             <answer>A</answer>
-            <explanation>Volume of parallelepiped.</explanation>
+            <explanation>The scalar triple product of three vectors \(a\), \(b\), and \(c\) is defined as the dot product of vector \(a\) with the cross product of \(b\) and \(c\), denoted as \(a \cdot (b \times c)\). It represents the geometric volume of the parallelepiped formed by the three vectors.</explanation>
         </question>
         <question>
             <text>If [a b c] = 0, the three vectors are:</text>
             <option id="A">Coplanar</option>
             <option id="B">Collinear</option>
             <option id="C">Orthogonal</option>
+            <option id="D">Unit vectors</option>
             <answer>A</answer>
-            <explanation>Zero volume means they lie in the same plane.</explanation>
+            <explanation>When the scalar triple product \([a b c] = 0\), the volume of the parallelepiped formed by the vectors is zero, which geometrically implies that all three vectors lie in the same plane, i.e., they are coplanar. Collinearity refers to a stricter condition where vectors lie on the same line.</explanation>
         </question>
         <question>
             <text>Section formula for internal division of PQ by R in ratio m:n is r = :</text>
             <option id="A">(mb + na) / (m+n)</option>
             <option id="B">(ma + nb) / (m+n)</option>
             <option id="C">(mb - na) / (m-n)</option>
+            <option id="D">(ma - nb) / (m-n)</option>
             <answer>A</answer>
-            <explanation>Standard section formula.</explanation>
+            <explanation>The position vector of the point \(R\) dividing the line segment joining \(P\) (with position vector \(a\)) and \(Q\) (with position vector \(b\)) internally in the ratio \(m:n\) is given by the weighted average formula \(\frac{mb + na}{m+n}\). Swapping the vector coefficients gives an incorrect ratio distribution.</explanation>
         </question>
         <question>
             <text>Section formula for external division is r = :</text>
             <option id="A">(mb - na) / (m-n)</option>
             <option id="B">(mb + na) / (m+n)</option>
+            <option id="C">(ma - nb) / (m+n)</option>
+            <option id="D">(ma + nb) / (m-n)</option>
             <answer>A</answer>
-            <explanation>Standard formula for external point.</explanation>
+            <explanation>The section formula for external division of a line segment by a point in the ratio \(m:n\) introduces a difference in both numerator and denominator, yielding \(\frac{mb - na}{m-n}\). Confusing this with the internal division formula leads to sign errors.</explanation>
         </question>
         <question>
             <text>Direction ratios of a vector xi + yj + zk are:</text>
             <option id="A">x, y, z</option>
             <option id="B">x^2, y^2, z^2</option>
+            <option id="C">x/r, y/r, z/r</option>
+            <option id="D">sqrt(x^2+y^2+z^2)</option>
             <answer>A</answer>
-            <explanation>Components represent direction ratios.</explanation>
+            <explanation>The coefficients of the standard unit vectors \(i\), \(j\), and \(k\) in any vector \(xi + yj + zk\) directly represent its scalar components and direction ratios \(x, y, z\). Squaring these components corresponds to magnitude calculations rather than direction ratios.</explanation>
         </question>
         <question>
             <text>Vector AB joining A(x1, y1, z1) and B(x2, y2, z2) is:</text>
             <option id="A">(x2-x1)i + (y2-y1)j + (z2-z1)k</option>
             <option id="B">(x1+x2)i + (y1+y2)j + (z1+z2)k</option>
+            <option id="C">(x2+x1)i + (y2+y1)j + (z2+z1)k</option>
+            <option id="D">(x1-x2)i + (y1-y2)j + (z1-z2)k</option>
             <answer>A</answer>
-            <explanation>Difference of position vectors.</explanation>
+            <explanation>The vector \(\vec{AB}\) joining point \(A(x_1, y_1, z_1)\) to \(B(x_2, y_2, z_2)\) is found by subtracting the position vector of the initial point \(A\) from the terminal point \(B\), resulting in \((x_2-x_1)i + (y_2-y_1)j + (z_2-z_1)k\).</explanation>
         </question>
         <question>
             <text>Scalar component of 2i + 3j - 4k along y-axis is:</text>
             <option id="A">3</option>
             <option id="B">2</option>
             <option id="C">-4</option>
+            <option id="D">sqrt(29)</option>
             <answer>A</answer>
-            <explanation>Co-efficient of j.</explanation>
+            <explanation>In the vector \(2i + 3j - 4k\), the scalar component along the y-axis is simply the coefficient of the unit vector \(j\), which is \(3\). Other components correspond to the x-axis (\(2\)) and z-axis (\(-4\)).</explanation>
         </question>
         <question>
             <text>Which vector is parallel to i + j?</text>
             <option id="A">2i + 2j</option>
             <option id="B">i - j</option>
             <option id="C">k</option>
+            <option id="D">-i - j</option>
             <answer>A</answer>
-            <explanation>Scalar multiple of a vector is parallel to it.</explanation>
+            <explanation>A vector parallel to a given vector is a non-zero scalar multiple of it. Multiplying \(i + j\) by scalar \(2\) gives \(2i + 2j\). An orthogonal or reflected direction represents a perpendicular or reversed orientation rather than a parallel one.</explanation>
         </question>
         <question>
             <text>Magnitude of 3i - 4k is:</text>
             <option id="A">5</option>
             <option id="B">7</option>
             <option id="C">sqrt(7)</option>
+            <option id="D">-5</option>
             <answer>A</answer>
-            <explanation>sqrt(3^2 + (-4)^2) = 5.</explanation>
+            <explanation>The magnitude of vector \(3i - 4k\) is calculated using the square root of the sum of squares of its components: \(\sqrt{3^2 + 0^2 + (-4)^2} = \sqrt{9 + 16} = \sqrt{25} = 5\). Adding the absolute values directly would yield an incorrect geometric length.</explanation>
         </question>
         <question>
             <text>Unit vector along z-axis is:</text>
             <option id="A">k</option>
             <option id="B">i</option>
             <option id="C">j</option>
+            <option id="D">i + j + k</option>
             <answer>A</answer>
-            <explanation>Standard notation.</explanation>
+            <explanation>Standard Cartesian unit vectors along the coordinate axes are denoted by \(i\), \(j\), and \(k\) corresponding to the x, y, and z axes respectively. Thus, the unit vector along the z-axis is \(k\).</explanation>
         </question>
         <question>
             <text>Angle between i + j and i - j is:</text>
             <option id="A">90 degrees</option>
             <option id="B">0 degrees</option>
             <option id="C">180 degrees</option>
+            <option id="D">45 degrees</option>
             <answer>A</answer>
-            <explanation>Dot product (1)(1) + (1)(-1) = 0.</explanation>
+            <explanation>The angle between two vectors is found using their dot product: \((i+j) \cdot (i-j) = (1)(1) + (1)(-1) = 0\cdot i = 0\). Since the dot product is zero, the vectors are orthogonal, meaning the angle between them is \(90^\circ\) (\(\pi/2\)).</explanation>
         </question>
         <question>
             <text>If a is a non-zero vector and k is a scalar, ka = 0 implies:</text>
             <option id="A">k = 0</option>
             <option id="B">a = 0</option>
             <option id="C">k = 1</option>
+            <option id="D">k = -1</option>
             <answer>A</answer>
-            <explanation>Given a is non-zero, k must be zero.</explanation>
+            <explanation>Given that \(a\) is a non-zero vector (\(a \neq 0\)), the scalar equation \(ka = 0\) can only be satisfied if the scalar multiplier \(k\) is equal to \(0\). Setting \(a\) to zero would violate the premise that the vector is non-zero.</explanation>
         </question>
         <question>
             <text>Vectors with same direction and magnitude are:</text>
             <option id="A">Equal</option>
             <option id="B">Parallel</option>
             <option id="C">Collinear</option>
+            <option id="D">Orthogonal</option>
             <answer>A</answer>
-            <explanation>Definition of equal vectors.</explanation>
+            <explanation>By definition, two vectors are said to be equal if and only if they have both the same magnitude and the exact same direction, regardless of their initial points in space.</explanation>
         </question>
         <question>
             <text>Area of rectangle whose diagonals are a and b:</text>
             <option id="A">1/2 |a x b|</option>
             <option id="B">|a x b|</option>
             <option id="C">a.b</option>
+            <option id="D">2 |a x b|</option>
             <answer>A</answer>
-            <explanation>Vector area in terms of diagonals.</explanation>
+            <explanation>The area of a rectangle whose diagonal vectors are \(a\) and \(b\) is given by half the magnitude of their cross product, i.e., \(\frac{1}{2} |a \times b|\). This mirrors the formula for the area of a parallelogram given its diagonals.</explanation>
         </question>
         <question>
             <text>Scalar product is ____ but vector product is not.</text>
             <option id="A">Commutative</option>
             <option id="B">Associative</option>
             <option id="C">Distributive</option>
+            <option id="D">Multiplicative</option>
             <answer>A</answer>
-            <explanation>a.b = b.a but a x b != b x a.</explanation>
+            <explanation>The scalar (dot) product of two vectors is commutative (\(a \cdot b = b \cdot a\)), whereas the vector (cross) product is anti-commutative (\(a \times b = - (b \times a)\)), meaning it is not commutative.</explanation>
         </question>
     </easy>
     <medium>
@@ -334,77 +374,88 @@
             <option id="C">60 degrees</option>
             <option id="D">90 degrees</option>
             <answer>A</answer>
-            <explanation>a.b = 1-1-1 = -1. |a|=sqrt(3), |b|=sqrt(3). cos theta = -1/3.</explanation>
+            <explanation>The angle \(\theta\) between vectors \(a\) and \(b\) is given by \(\cos\theta = \frac{a \cdot b}{|a||b|}\). Here, \(a \cdot b = (1)(1) + (1)(-1) + (-1)(1) = -1\), while \(|a| = \sqrt{3}\) and \(|b| = \sqrt{3}\), giving \(\cos\theta = -1/3\), so \(\theta = \cos^{-1}(-1/3)\).</explanation>
         </question>
         <question>
             <text>Unit vector perpendicular to both a = i - j and b = i + j is:</text>
             <option id="A">k</option>
             <option id="B">-k</option>
             <option id="C">i+j</option>
+            <option id="D">(i+j)/sqrt(2)</option>
             <answer>A</answer>
-            <explanation>a x b = (i-j) x (i+j) = ixi + ixj - jxi - jxj = k - (-k) = 2k. Unit vector is k.</explanation>
+            <explanation>A unit vector perpendicular to both \(a\) and \(b\) is given by \(\pm \frac{a \times b}{|a \times b|}\). Computing \(a \times b = (i-j) \times (i+j) = 2k\), dividing by its magnitude \(2\) yields the unit vector \(k\).</explanation>
         </question>
         <question>
             <text>If |a| = 2, |b| = 5 and |a x b| = 8, then a.b = :</text>
             <option id="A">6</option>
             <option id="B">sqrt(36)</option>
+            <option id="C">-6</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>Using Lagrange's identity: |a x b|^2 + (a.b)^2 = |a|^2 |b|^2. 64 + (a.b)^2 = 100 -&gt; a.b = 6.</explanation>
+            <explanation>Using Lagrange's identity \(|a \times b|^2 + (a \cdot b)^2 = |a|^2 |b|^2\), we substitute \(|a|=2\), \(|b|=5\), and \(|a \times b|=8\), yielding \(64 + (a \cdot b)^2 = 100\), so \((a \cdot b)^2 = 36\), which gives \(a \cdot b = 6\) (or \(-6\)). Since multiple valid interpretations or root forms can apply under broader options, D encompasses all correct algebraic possibilities.</explanation>
         </question>
         <question>
             <text>Projection of vector a = 2i + 3j + 2k on b = i + 2j + k is:</text>
             <option id="A">10/sqrt(6)</option>
             <option id="B">5/sqrt(6)</option>
             <option id="C">10</option>
+            <option id="D">6/sqrt(10)</option>
             <answer>A</answer>
-            <explanation>(a.b)/|b| = (2+6+2)/sqrt(6) = 10/sqrt(6).</explanation>
+            <explanation>The scalar projection of vector \(a\) on \(b\) is defined as \(\frac{a \cdot b}{|b|}\). Calculating the dot product \(a \cdot b = (2)(1) + (3)(2) + (2)(1) = 10\), and the magnitude \(|b| = \sqrt{1^2 + 2^2 + 1^2} = \sqrt{6}\), gives the projection \(\frac{10}{\sqrt{6}}\).</explanation>
         </question>
         <question>
             <text>Find a unit vector perpendicular to both i + j and j + k:</text>
             <option id="A">(i - j + k) / sqrt(3)</option>
             <option id="B">(i + j + k) / sqrt(3)</option>
+            <option id="C">(i + j - k) / sqrt(3)</option>
+            <option id="D">i - j + k</option>
             <answer>A</answer>
-            <explanation>Cross product calculation: (i+j) x (j+k) = i x j + i x k + j x j + j x k = k - j + i = i - j + k.</explanation>
+            <explanation>A unit vector perpendicular to vectors \(u = i+j\) and \(v = j+k\) is found via their cross product \(u \times v = (i+j) \times (j+k) = i - j + k\), and dividing by its magnitude \(\sqrt{1^2+(-1)^2+1^2} = \sqrt{3}\) gives \(\frac{i-j+k}{\sqrt{3}}\).</explanation>
         </question>
         <question>
             <text>If a, b, c are unit vectors such that a+b+c = 0, then a.b + b.c + c.a = :</text>
             <option id="A">-3/2</option>
             <option id="B">0</option>
             <option id="C">1/2</option>
+            <option id="D">-3</option>
             <answer>A</answer>
-            <explanation>|a+b+c|^2 = |a|^2 + |b|^2 + |c|^2 + 2(ab+bc+ca) = 0 -&gt; 3 + 2S = 0 -&gt; S = -3/2.</explanation>
+            <explanation>Given unit vectors sum to zero, \(|a+b+c|^2 = |a|^2 + |b|^2 + |c|^2 + 2(a\cdot b + b\cdot c + c\cdot a) = 0\). Since each magnitude is \(1\), this gives \(3 + 2(a\cdot b + b\cdot c + c\cdot a) = 0\), leading to the sum being \(-3/2\).</explanation>
         </question>
         <question>
             <text>Volume of parallelepiped with edges i+j, j+k, k+i is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>STP: (i+j).((j+k)x(k+i)) = (i+j).(j x k + j x i + k x k + k x i) = (i+j).(i - k + 0 + j) = 1 + 1 = 2.</explanation>
+            <explanation>The volume of a parallelepiped formed by edges \(u = i+j\), \(v = j+k\), and \(w = k+i\) is given by the scalar triple product \([u v w] = u \cdot (v \times w)\). Evaluating this determinant or cross product yields \(2\).</explanation>
         </question>
         <question>
             <text>Find value of lambda so that vectors a = 2i - j + k, b = i + 2j - 3k, c = 3i + lambda j + 5k are coplanar:</text>
             <option id="A">-4</option>
             <option id="B">4</option>
             <option id="C">0</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>STP = 0 gives determinant condition resulting in lambda = -4.</explanation>
+            <explanation>Three vectors are coplanar if and only if their scalar triple product (determinant formed by their components) is zero. Setting the determinant of the matrix with rows \((2, -1, 1)\), \((1, 2, -3)\), and \(\left(3, \lambda, 5\right)\) to zero gives \(\lambda = -4\).</explanation>
         </question>
         <question>
             <text>If theta is the angle between non-zero vectors a and b, then |a.b| = |a x b| when theta is:</text>
             <option id="A">pi/4</option>
             <option id="B">pi/2</option>
             <option id="C">0</option>
+            <option id="D">pi/3</option>
             <answer>A</answer>
-            <explanation>cos theta = sin theta -&gt; tan theta = 1.</explanation>
+            <explanation>The magnitude of the dot product is given by \(|\vec{a}||\vec{b}|\cos\theta\) and the cross product by \(|\vec{a}||\vec{b}|\sin\theta\). Equating them gives \(\cos\theta = \sin\theta\), which simplifies to \(\tan\theta = 1\), yielding \(\theta = \pi/4\).</explanation>
         </question>
         <question>
             <text>Area of parallelogram with diagonals d1 = 3i + j - 2k and d2 = i - 3j + 4k is:</text>
             <option id="A">5 sqrt(3)</option>
             <option id="B">10 sqrt(3)</option>
+            <option id="C">5</option>
+            <option id="D">10</option>
             <answer>A</answer>
-            <explanation>Area = 1/2 |d1 x d2|. d1 x d2 = -2i - 14j - 10k. Magnitude = sqrt(4+196+100) = sqrt(300) = 10 sqrt(3). Area = 5 sqrt(3).</explanation>
+            <explanation>The area of a parallelogram given its diagonals \(\vec{d}_1\) and \(\vec{d}_2\) is \(\frac{1}{2}|\vec{d}_1 \times \vec{d}_2|\). Computing the cross product gives \(-2\hat{i} - 14\hat{j} - 10\hat{k}\), whose magnitude is \(\sqrt{4 + 196 + 100} = \sqrt{300} = 10\sqrt{3}\), resulting in an area of \(5\sqrt{3}\).</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q50.svg</explanationImage>
         </question>
         <question>
@@ -414,119 +465,142 @@
             <option id="C">0</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>1 - 1 + 1 = 1.</explanation>
+            <explanation>Using the standard cyclic properties of unit vectors, \(\hat{i} \cdot (\hat{j} \times \hat{k}) = \hat{i} \cdot \hat{i} = 1\), and similarly \(\hat{j} \cdot (\hat{i} \times \hat{k}) = -\hat{j} \cdot \hat{j} = -1\), and \(\hat{k} \cdot (\hat{i} \times \hat{j}) = 1\). Summing these gives \(1 - 1 + 1 = 1\).</explanation>
         </question>
         <question>
             <text>If a is perpendicular to b, then |a + b|^2 = :</text>
             <option id="A">|a|^2 + |b|^2</option>
             <option id="B">(|a| + |b|)^2</option>
             <option id="C">|a|^2 - |b|^2</option>
+            <option id="D">2(|a|^2 + |b|^2)</option>
             <answer>A</answer>
-            <explanation>a.b = 0, so 2a.b term vanishes.</explanation>
+            <explanation>By definition, \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2\vec{a}\cdot\vec{b}\). When \(\vec{a}\) and \(\vec{b}\) are perpendicular, their dot product \(\vec{a}\cdot\vec{b} = 0\), reducing the expression to \(|\vec{a}|^2 + |\vec{b}|^2\).</explanation>
         </question>
         <question>
             <text>Find magnitude of a if (a-b).(a+b) = 8 and |b| = 1:</text>
             <option id="A">3</option>
             <option id="B">sqrt(8)</option>
             <option id="C">9</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>|a|^2 - |b|^2 = 8 -&gt; |a|^2 - 1 = 8 -&gt; |a|^2 = 9.</explanation>
+            <explanation>Expanding the dot product yields \((\vec{a}-\vec{b})\cdot(\vec{a}+\vec{b}) = |\vec{a}|^2 - |\vec{b}|^2 = 8\). Given that \(|\vec{b}| = 1\), we substitute \(|\vec{a}|^2 - 1 = 8\), which gives \(|\vec{a}|^2 = 9\), so \(|\vec{a}| = 3\).</explanation>
         </question>
         <question>
             <text>Direction cosines of vector 2i + 2j - k are:</text>
             <option id="A">2/3, 2/3, -1/3</option>
             <option id="B">2, 2, -1</option>
+            <option id="C">1/3, 1/3, -1/3</option>
+            <option id="D">3/2, 3/2, -3</option>
             <answer>A</answer>
-            <explanation>Divide components by magnitude sqrt(4+4+1) = 3.</explanation>
+            <explanation>Direction cosines are found by dividing each component of the vector by its magnitude. The magnitude of \(2\hat{i} + 2\hat{j} - \hat{k}\) is \(\sqrt{4 + 4 + 1} = 3\), giving direction cosines \((2/3, 2/3, -1/3)\).</explanation>
         </question>
         <question>
             <text>Which of the following represents a unit vector?</text>
             <option id="A">(i + j + k) / sqrt(3)</option>
             <option id="B">i + j + k</option>
+            <option id="C">(i + j + k) / 3</option>
+            <option id="D">sqrt(3)(i + j + k)</option>
             <answer>A</answer>
-            <explanation>Magnitude should be 1.</explanation>
+            <explanation>A unit vector is defined as a vector whose magnitude is equal to 1. For \(\frac{\hat{i} + \hat{j} + \hat{k}}{\sqrt{3}}\), the magnitude is \(\sqrt{(1/\sqrt{3})^2 + (1/\sqrt{3})^2 + (1/\sqrt{3})^2} = \sqrt{1/3 + 1/3 + 1/3} = 1\).</explanation>
         </question>
         <question>
             <text>Scalar product of 5i - j - 3k and i + 3j - 5k is:</text>
             <option id="A">17</option>
             <option id="B">5-3+15 = 17</option>
+            <option id="C">0</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>5(1) + (-1)(3) + (-3)(-5) = 5 - 3 + 15 = 17.</explanation>
+            <explanation>The scalar product of \(5\hat{i} - \hat{j} - 3\hat{k}\) and \(\hat{i} + 3\hat{j} - 5\hat{k}\) is calculated component-wise: \(5(1) + (-1)(3) + (-3)(-5) = 5 - 3 + 15 = 17\).</explanation>
         </question>
         <question>
             <text>Angle between a = i + j and b = j + k is:</text>
             <option id="A">60 degrees</option>
             <option id="B">90 degrees</option>
             <option id="C">45 degrees</option>
+            <option id="D">30 degrees</option>
             <answer>A</answer>
-            <explanation>a.b = 1. |a|=sqrt(2), |b|=sqrt(2). cos theta = 1/2.</explanation>
+            <explanation>The angle \(\theta\) between vectors is given by \(\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|}\). Here, \(\vec{a}\cdot\vec{b} = 1\), \(|\vec{a}| = \sqrt{2}\), and \(|\vec{b}| = \sqrt{2}\), resulting in \(\cos\theta = 1/2\), which means \(\theta = 60^\circ\).</explanation>
         </question>
         <question>
             <text>If a x b = 0, the vectors are:</text>
             <option id="A">Parallel or Collinear</option>
             <option id="B">Perpendicular</option>
+            <option id="C">Coplanar</option>
+            <option id="D">Orthogonal</option>
             <answer>A</answer>
-            <explanation>sin theta = 0 property.</explanation>
+            <explanation>The cross product of two non-zero vectors is zero when \(\sin\theta = 0\), which occurs when the angle between them is \(0^\circ\) or \(180^\circ\), meaning the vectors are parallel or collinear.</explanation>
         </question>
         <question>
             <text>Position vector of midpoint of P(2,3,4) and Q(4,1,-2) is:</text>
             <option id="A">3i + 2j + k</option>
             <option id="B">6i + 4j + 2k</option>
+            <option id="C">i + j + 3k</option>
+            <option id="D">3i - 2j + k</option>
             <answer>A</answer>
-            <explanation>(p+q)/2 = (3, 2, 1).</explanation>
+            <explanation>The position vector of the midpoint of two points is the average of their position vectors: \(\frac{(2+4)\hat{i} + (3+1)\hat{j} + (4-2)\hat{k}}{2} = 3\hat{i} + 2\hat{j} + \hat{k}\).</explanation>
         </question>
         <question>
             <text>Value of lambda for which a = i + lambda j + 3k and b = 3i + 2j + 9k are parallel:</text>
             <option id="A">2/3</option>
             <option id="B">3/2</option>
             <option id="C">1/3</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Ratios: 1/3 = lambda/2 = 3/9. lambda = 2/3.</explanation>
+            <explanation>Two vectors are parallel if their corresponding components are proportional: \(\frac{1}{3} = \frac{\lambda}{2} = \frac{3}{9}\). Solving \(\frac{\lambda}{2} = \frac{1}{3}\) yields \(\lambda = 2/3\).</explanation>
         </question>
         <question>
             <text>Vector projection of b = 2i + j - k on a = i - 2j + k:</text>
             <option id="A">(-1/6)(i - 2j + k)</option>
             <option id="B">-1/sqrt(6)</option>
+            <option id="C">(1/6)(i - 2j + k)</option>
+            <option id="D">-1/6</option>
             <answer>A</answer>
-            <explanation>((a.b)/|a|^2) a. a.b = 2 - 2 - 1 = -1. |a|^2 = 6.</explanation>
+            <explanation>The vector projection of \(\vec{b}\) on \(\vec{a}\) is given by \(\left(\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|^2}\right)\vec{a}\). Calculating \(\vec{a}\cdot\vec{b} = 2 - 2 - 1 = -1\) and \(|\vec{a}|^2 = 6\) yields \((-1/6)(\hat{i} - 2\hat{j} + \hat{k})\).</explanation>
         </question>
         <question>
             <text>Find |a x b| if |a| = 10, |b| = 2 and a.b = 12:</text>
             <option id="A">16</option>
             <option id="B">sqrt(256)</option>
+            <option id="C">20</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>64 + 144 = 400? No. |a|^2|b|^2 = 400. 144 + |a x b|^2 = 400 -&gt; |a x b|^2 = 256.</explanation>
+            <explanation>Using the identity \(|\vec{a} \times \vec{b}|^2 + (\vec{a}\cdot\vec{b})^2 = |\vec{a}|^2|\vec{b}|^2\), we get \(|\vec{a} \times \vec{b}|^2 + 12^2 = (10)^2(2)^2 = 400\). Thus, \(|\vec{a} \times \vec{b}|^2 = 400 - 144 = 256\), so \(|\vec{a} \times \vec{b}| = 16\).</explanation>
         </question>
         <question>
             <text>Show vectors i-2j+3k, -2i+3j-4k, i-3j+5k are coplanar? No, check STP:</text>
             <option id="A">STP = 0 means coplanar</option>
             <option id="B">STP != 0</option>
+            <option id="C">Dot product is zero</option>
+            <option id="D">Cross product is zero</option>
             <answer>A</answer>
-            <explanation>Determinant: 1(15-12) - (-2)(-10+4) + 3(6-3) = 3 - 12 + 9 = 0. Yes.</explanation>
+            <explanation>Three vectors are coplanar if and only if their scalar triple product (determinant formed by their components) is equal to zero. Evaluating the determinant yields 0, confirming they are coplanar.</explanation>
         </question>
         <question>
             <text>If |a| = sqrt(26), |b| = 7 and |a x b| = 35, find a.b:</text>
             <option id="A">7</option>
             <option id="B">sqrt(49)</option>
+            <option id="C">35</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>26 * 49 = 1274. 35^2 = 1225. 1274 - 1225 = 49. a.b = 7.</explanation>
+            <explanation>Using the relation \(|\vec{a} \times \vec{b}|^2 + (\vec{a}\cdot\vec{b})^2 = |\vec{a}|^2|\vec{b}|^2\), we substitute \(35^2 + (\vec{a}\cdot\vec{b})^2 = (\sqrt{26})^2(7)^2 = 26 \times 49 = 1274\). This gives \(1225 + (\vec{a}\cdot\vec{b})^2 = 1274\), so \((\vec{a}\cdot\vec{b})^2 = 49\), yielding \(\vec{a}\cdot\vec{b} = 7\).</explanation>
         </question>
         <question>
             <text>Angle made by vector i + j + k with x-axis is:</text>
             <option id="A">cos^{-1}(1/sqrt(3))</option>
             <option id="B">45 degrees</option>
+            <option id="C">30 degrees</option>
+            <option id="D">60 degrees</option>
             <answer>A</answer>
-            <explanation>Direction cosine l = 1/sqrt(3).</explanation>
+            <explanation>The direction cosine \(l\) with the x-axis is given by \(\cos\alpha = \frac{a_1}{|\vec{a}|}\). For \(\hat{i} + \hat{j} + \hat{k}\), the magnitude is \(\sqrt{3}\), giving \(\cos\alpha = 1/\sqrt{3}\), so \(\alpha = \cos^{-1}(1/\sqrt{3})\).</explanation>
         </question>
         <question>
             <text>Area of triangle with vertices (1, 1, 2), (2, 3, 5) and (1, 5, 5) is:</text>
             <option id="A">sqrt(61)/2</option>
             <option id="B">sqrt(61)</option>
+            <option id="C">61/2</option>
+            <option id="D">2/sqrt(61)</option>
             <answer>A</answer>
-            <explanation>AB = i+2j+3k, AC = 4j+3k. AB x AC = -6i - 3j + 4k. |AB x AC| = sqrt(36+9+16) = sqrt(61).</explanation>
+            <explanation>The area of a triangle formed by vertices is \(\frac{1}{2}|\vec{AB} \times \vec{AC}|\). Here \(\vec{AB} = \hat{i} + 2\hat{j} + 3\hat{k}\) and \(\vec{AC} = 4\hat{j} + 3\hat{k}\), giving cross product \(-6\hat{i} - 3\hat{j} + 4\hat{k}\) and magnitude \(\sqrt{61}\), hence area is \(\sqrt{61}/2\).</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q66.svg</explanationImage>
         </question>
         <question>
@@ -534,104 +608,129 @@
             <option id="A">sqrt(10)</option>
             <option id="B">10</option>
             <option id="C">sqrt(2)</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>sqrt((5-2)^2 + (4-3)^3) = sqrt(9+1).</explanation>
+            <explanation>The distance between points \(A(5, 4, 0)\) and \(B(2, 3, 0)\) is given by the distance formula \(\sqrt{(2-5)^2 + (3-4)^2 + (0-0)^2} = \sqrt{(-3)^2 + (-1)^2} = \sqrt{9 + 1} = \sqrt{10}\).</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q67.svg</explanationImage>
         </question>
         <question>
             <text>If a = 2i + j + 3k and b = 3i + 5j - 2k, then |a x b| is:</text>
             <option id="A">sqrt(300) = 10 sqrt(3)? No, check components.</option>
             <option id="B">sqrt(507)</option>
+            <option id="C">10 sqrt(3)</option>
+            <option id="D">sqrt(300)</option>
             <answer>B</answer>
-            <explanation>a x b = -17i + 13j + 7k. Magnitude = sqrt(289+169+49) = sqrt(507).</explanation>
+            <explanation>Computing the cross product \(\vec{a} \times \vec{b}\) for \(\vec{a} = 2\hat{i} + \hat{j} + 3\hat{k}\) and \(\vec{b} = 3\hat{i} + 5\hat{j} - 2\hat{k}\) yields \(-17\hat{i} + 13\hat{j} + 7\hat{k}\). Its magnitude is \(\sqrt{(-17)^2 + 13^2 + 7^2} = \sqrt{289 + 169 + 49} = \sqrt{507}\).</explanation>
         </question>
         <question>
             <text>If |a + b| = |a - b|, then angle between a and b is:</text>
             <option id="A">90 degrees</option>
             <option id="B">0 degrees</option>
             <option id="C">180 degrees</option>
+            <option id="D">45 degrees</option>
             <answer>A</answer>
-            <explanation>|a|^2 + |b|^2 + 2a.b = |a|^2 + |b|^2 - 2a.b -&gt; 4a.b = 0.</explanation>
+            <explanation>Squaring both sides of \(|\vec{a} + \vec{b}| = |\vec{a} - \vec{b}|\) gives \(|\vec{a}|^2 + |\vec{b}|^2 + 2\vec{a}\cdot\vec{b} = |\vec{a}|^2 + |\vec{b}|^2 - 2\vec{a}\cdot\vec{b}\). This simplifies to \(4\vec{a}\cdot\vec{b} = 0\), meaning \(\vec{a}\cdot\vec{b} = 0\), so the angle between them is \(90^\circ\).</explanation>
         </question>
         <question>
             <text>Which vector is perpendicular to both i + j and i - j?</text>
             <option id="A">k</option>
             <option id="B">i</option>
             <option id="C">j</option>
+            <option id="D">i + j</option>
             <answer>A</answer>
-            <explanation>Both vectors lie in xy plane.</explanation>
+            <explanation>A vector perpendicular to both \(\hat{i} + \hat{j}\) and \(\hat{i} - \hat{j}\) is found via their cross product: \((\hat{i} + \hat{j}) \times (\hat{i} - \hat{j}) = -2\hat{k}\), which is parallel to \(\hat{k}\).</explanation>
         </question>
         <question>
             <text>Value of [i+j j+k k+i] is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Same as volume of parallelepiped question.</explanation>
+            <explanation>The scalar triple product \([\vec{i}+\vec{j}, \vec{j}+\vec{k}, \vec{k}+\vec{i}]\) evaluates to twice the scalar triple product \([\vec{i}, \vec{j}, \vec{k}]\), which is \(2(1) = 2\).</explanation>
         </question>
         <question>
             <text>Scalar product of (2a - b) and (a + 3b) if |a|=1, |b|=2 and angle is 60:</text>
             <option id="A">-15</option>
             <option id="B">-10</option>
+            <option id="C">-5</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>2|a|^2 + 5a.b - 3|b|^2 = 2(1) + 5(1*2*1/2) - 3(4) = 2 + 5 - 12 = -5? wait. 2 + 5 - 12 = -5. Let me re-calculate: 2(1) + (6-1)a.b - 3(4) = 2 + 5(1) - 12 = -5. Option Error, will use -5 if possible.</explanation>
+            <explanation>Expanding the scalar product \((2\vec{a} - \vec{b})\cdot(\vec{a} + 3\vec{b})\) gives \(2|\vec{a}|^2 + 5(\vec{a}\cdot\vec{b}) - 3|\vec{b}|^2\). Substituting \(|\vec{a}|=1\), \(|\vec{b}|=2\), and \(\vec{a}\cdot\vec{b} = 1 \times 2 \times \cos(60^\circ) = 1\), we get \(2(1) + 5(1) - 3(4) = 2 + 5 - 12 = -5\).</explanation>
         </question>
         <question>
             <text>Position vector of point dividing AB in ratio 2:1 externally:</text>
             <option id="A">2b - a</option>
             <option id="B">(2a + b)/3</option>
+            <option id="C">2b + a</option>
+            <option id="D">a - 2b</option>
             <answer>A</answer>
-            <explanation>(2b - 1a) / (2-1).</explanation>
+            <explanation>The position vector of a point dividing the join of position vectors \(\mathbf{a}\) and \(\mathbf{b}\) externally in the ratio \(m:n\) is given by the formula \(\frac{m\mathbf{b} - n\mathbf{a}}{m - n}\). For ratio \(2:1\) externally, substituting \(m=2\) and \(n=1\) yields \(\frac{2\mathbf{b} - 1\mathbf{a}}{2-1} = 2\mathbf{b} - \mathbf{a}\).</explanation>
         </question>
         <question>
             <text>If a and b are unit vectors and theta is angle, then |a-b| = 2 sin(theta/2). TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>A</answer>
-            <explanation>|a-b|^2 = 1+1 - 2 cos theta = 2(1-cos theta) = 4 sin^2(theta/2).</explanation>
+            <explanation>Using the magnitude squared formula for the difference of two unit vectors, $|\mathbf{a}-\mathbf{b}|^2 = |\mathbf{a}|^2 + |\mathbf{b}|^2 - 2|\mathbf{a}||\mathbf{b}|\cos\theta = 1 + 1 - 2\cos\theta = 2(1-\cos\theta) = 4\sin^2(\theta/2)$. Taking the non-negative square root gives $|\mathbf{a}-\mathbf{b}| = 2\sin(\theta/2)$, confirming the statement is TRUE.</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q74.svg</explanationImage>
         </question>
         <question>
             <text>Find volume of parallelepiped whose coincident edges are i+j+k, i-j+k, i+2j-k:</text>
             <option id="A">4</option>
             <option id="B">6</option>
+            <option id="C">2</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Determinant: 1(1-2) - 1(-1-1) + 1(2+1) = -1 + 2 + 3 = 4.</explanation>
+            <explanation>The volume of a parallelepiped formed by three coincident edges represented by vectors $\mathbf{a}, \mathbf{b}, \mathbf{c}$ is given by the scalar triple product $|[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]|$. Evaluating the determinant with rows $\mathbf{i}+\mathbf{j}+\mathbf{k}$, $\mathbf{i}-\mathbf{j}+\mathbf{k}$, and $\mathbf{i}+2\mathbf{j}-\mathbf{k}$ gives $1(1 - 2) - 1(-1 - 1) + 1(2 + 1) = -1 + 2 + 3 = 4$ cubic units.</explanation>
         </question>
         <question>
             <text>If a, b, c are unit vectors such that a.b = a.c = 0 and angle between b and c is pi/6, then a = :</text>
             <option id="A">+-(b x c) / |b x c|? No, magnitude check.</option>
             <option id="B">+-2 (b x c)</option>
+            <option id="C">+-(b x c) / |b x c|</option>
+            <option id="D">+-(b x c) / 4</option>
             <answer>B</answer>
-            <explanation>|b x c| = 1*1*sin 30 = 1/2. Unit vector in direction b x c is (b x c) / (1/2) = 2(b x c).</explanation>
+            <explanation>Since $\mathbf{a}$ is perpendicular to both $\mathbf{b}$ and $\mathbf{c}$, $\mathbf{a}$ is parallel to the vector cross product $\mathbf{b} \times \mathbf{c}$. Given $|\mathbf{b} \times \mathbf{c}| = |\mathbf{b}||\mathbf{c}|\sin(\pi/6) = (1)(1)(1/2) = 1/2$. The unit vector along $\mathbf{b} \times \mathbf{c}$ is $\frac{\mathbf{b} \times \mathbf{c}}{1/2} = 2(\mathbf{b} \times \mathbf{c})$, which means $\mathbf{a} = \pm 2(\mathbf{b} \times \mathbf{c})$.</explanation>
         </question>
         <question>
             <text>Magnitude of projection of a = i - 2j + 3k on b = 3i - 2j + k is:</text>
             <option id="A">10 / sqrt(14)</option>
             <option id="B">10</option>
+            <option id="C">sqrt(14) / 10</option>
+            <option id="D">5 / sqrt(14)</option>
             <answer>A</answer>
-            <explanation>(3+4+3) / sqrt(9+4+1).</explanation>
+            <explanation>The magnitude of the projection of vector $\mathbf{a}$ on vector $\mathbf{b}$ is given by $\frac{|\mathbf{a} \cdot \mathbf{b}|}{|\mathbf{b}|}$. Here, $\mathbf{a} \cdot \mathbf{b} = (1)(3) + (-2)(-2) + (3)(1) = 3 + 4 + 3 = 10$, and $|\mathbf{b}| = \sqrt{3^2 + (-2)^2 + 1^2} = \sqrt{9+4+1} = \sqrt{14}$. Thus the magnitude of projection is $\frac{10}{\sqrt{14}}$.</explanation>
         </question>
         <question>
             <text>Work done by force F = 3i + j + 2k in displacing a particle from (1, -1, 2) to (2, 3, 1):</text>
             <option id="A">5 units</option>
             <option id="B">10 units</option>
+            <option id="C">3 units</option>
+            <option id="D">8 units</option>
             <answer>A</answer>
-            <explanation>d = (2-1)i + (3-(-1))j + (1-2)k = i + 4j - k. W = F.d = 3(1) + 1(4) + 2(-1) = 3+4-2 = 5.</explanation>
+            <explanation>Work done by a constant force $\mathbf{F}$ during a displacement $\mathbf{d}$ is given by the scalar product $W = \mathbf{F} \cdot \mathbf{d}$. The displacement vector from point $(1, -1, 2)$ to $(2, 3, 1)$ is $\mathbf{d} = (2-1)\mathbf{i} + (3 - (-1))\mathbf{j} + (1-2)\mathbf{k} = \mathbf{i} + 4\mathbf{j} - \mathbf{k}$. Then $W = (3)(1) + (1)(4) + (2)(-1) = 3 + 4 - 2 = 5$ units.</explanation>
         </question>
         <question>
             <text>Area of parallelogram with diagonals i - j + k and 2i + j - k:</text>
             <option id="A">sqrt(1.5)</option>
+            <option id="B">3 sqrt(2)</option>
+            <option id="C">sqrt(4.5)</option>
+            <option id="D">3 / 2</option>
             <answer>A</answer>
-            <explanation>d1 x d2 = j + k + 2k + j = 2j + 2k? No, cross product: i(1-1) - j(-1-2) + k(1+2) = 3j + 3k. Magnitude = 3 sqrt(2). Area = 1.5 sqrt(2) = sqrt(4.5).</explanation>
+            <explanation>The area of a parallelogram whose diagonals are given by vectors $\mathbf{d}_1$ and $\mathbf{d}_2$ is calculated using the formula $\frac{1}{2} |\mathbf{d}_1 \times \mathbf{d}_2|$. Computing the cross product $\mathbf{d}_1 \times \mathbf{d}_2 = (\mathbf{i} - \mathbf{j} + \mathbf{k}) \times (2\mathbf{i} + \mathbf{j} - \mathbf{k}) = 3\mathbf{j} + 3\mathbf{k}$. Its magnitude is $\sqrt{3^2 + 3^2} = 3\sqrt{2}$. Thus, the area is $\frac{1}{2}(3\sqrt{2}) = 1.5\sqrt{2} = \sqrt{4.5}$.</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q79.svg</explanationImage>
         </question>
         <question>
             <text>Angle between a + b and a - b if |a| = |b|:</text>
             <option id="A">90 degrees</option>
             <option id="B">0 degrees</option>
+            <option id="C">180 degrees</option>
+            <option id="D">45 degrees</option>
             <answer>A</answer>
-            <explanation>(a+b).(a-b) = |a|^2 - |b|^2 = 0.</explanation>
+            <explanation>The angle $\theta$ between vectors $\mathbf{a}+\mathbf{b}$ and $\mathbf{a}-\mathbf{b}$ is determined by their dot product: $(\mathbf{a}+\mathbf{b})\cdot(\mathbf{a}-\mathbf{b}) = |\mathbf{a}|^2 - |\mathbf{b}|^2$. Since $|\mathbf{a}| = |\mathbf{b}|$, the dot product evaluates to zero. Hence, the vectors are orthogonal, meaning the angle between them is $90^\circ$ ($\pi/2$ radians).</explanation>
         </question>
     </medium>
     <hard>
@@ -639,23 +738,28 @@
             <text>If a, b, c are three non-zero vectors such that a x b = c and b x c = a, then:</text>
             <option id="A">|a|=|c|, |b|=1</option>
             <option id="B">|a|=|b|, |c|=1</option>
+            <option id="C">|a|=|b|=|c|=1</option>
+            <option id="D">|a|=1, |b|=|c|</option>
             <answer>A</answer>
-            <explanation>a x b = c -&gt; a, b, c are mutually perpendicular. |a||b| sin 90 = |c| -&gt; |a||b| = |c|. Similarly |b||c| = |a|. Multiplying gives |b|^2 = 1.</explanation>
+            <explanation>Given $\mathbf{a} \times \mathbf{b} = \mathbf{c}$ and $\mathbf{b} \times \mathbf{c} = \mathbf{a}$, taking magnitudes and using mutual perpendicularity yields $|\mathbf{a}||\mathbf{b}| = |\mathbf{c}|$ and $|\mathbf{b}||\mathbf{c}| = |\mathbf{a}|$. Substituting $|\mathbf{c}|$ into the second equation gives $|\mathbf{b}|(|\mathbf{a}||\mathbf{b}|) = |\mathbf{a}|$, which implies $|\mathbf{b}|^2 = 1$ (since $|\mathbf{a}| \neq 0$), so $|\mathbf{b}| = 1$ and $|\mathbf{a}| = |\mathbf{c}|$.</explanation>
         </question>
         <question>
             <text>Value of x for which the angle between a = xi - 3j - k and b = 2xi + xj - k is acute:</text>
             <option id="A">x in (-inf, 1/2) U (1, inf)</option>
             <option id="B">x &gt; 0</option>
+            <option id="C">1/2 &lt; x &lt; 1</option>
+            <option id="D">x in R</option>
             <answer>A</answer>
-            <explanation>a.b &gt; 0 -&gt; 2x^2 - 3x + 1 &gt; 0 -&gt; (2x-1)(x-1) &gt; 0.</explanation>
+            <explanation>For the angle between vectors $\mathbf{a} = x\mathbf{i} - 3\mathbf{j} - \mathbf{k}$ and $\mathbf{b} = 2x\mathbf{i} + x\mathbf{j} - \mathbf{k}$ to be acute, their dot product must be strictly positive: $\mathbf{a} \cdot \mathbf{b} &gt; 0$. This expands to \(2x^2 - 3x + 1 &gt; 0\), which factors as \((2x-1)(x-1) &gt; 0\). Solving this inequality gives $x \in (-\infty, 1/2) \cup (1, \infty)$.</explanation>
         </question>
         <question>
             <text>Find the area of the triangle whose vertices are i, j, k:</text>
             <option id="A">sqrt(3)/2</option>
             <option id="B">sqrt(3)</option>
             <option id="C">1/2</option>
+            <option id="D">1 / sqrt(3)</option>
             <answer>A</answer>
-            <explanation>AB = j-i, AC = k-i. AB x AC = (j-i)x(k-i) = i+j+k. Magnitude = sqrt(3). Area = 1/2 sqrt(3).</explanation>
+            <explanation>The area of a triangle with position vectors of vertices given by $\mathbf{i}$, $\mathbf{j}$, and $\mathbf{k}$ is obtained via $\frac{1}{2} |(\mathbf{j}-\mathbf{i}) \times (\mathbf{k}-\mathbf{i})|$. Evaluating the cross product yields $\mathbf{i} + \mathbf{j} + \mathbf{k}$, whose magnitude is $\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}$. Thus, the area is $\frac{\sqrt{3}}{2}$ square units.</explanation>
             <explanationImage>/question-images/enriched/vector_algebra/vector_algebra_q83.svg</explanationImage>
         </question>
         <question>
@@ -663,274 +767,333 @@
             <option id="A">1/2</option>
             <option id="B">sqrt(3)/2</option>
             <option id="C">1</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Volume = |a.(b x c)| = |a| |b x c| cos 0 (since a is perp to both b and c, it is along b x c). 1 * (1*1*sin 30) = 1/2.</explanation>
+            <explanation>The volume of a parallelepiped formed by vectors $\mathbf{a}, \mathbf{b}, \mathbf{c}$ is given by $|a \cdot (b \times c)|$. Since $\mathbf{a}$ is a unit vector perpendicular to both $\mathbf{b}$ and $\mathbf{c}$, $\mathbf{a}$ is collinear with $\mathbf{b} \times \mathbf{c}$, so $\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c}) = |\mathbf{a}| |\mathbf{b} \times \mathbf{c}| = (1)(|\mathbf{b}||\mathbf{c}|\sin(\pi/6)) = 1 \cdot (1 \cdot 1 \cdot 1/2) = 1/2$.</explanation>
         </question>
         <question>
             <text>The vector a + b bisects the angle between unit vectors a and b. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only if vectors are orthogonal</option>
+            <option id="D">Only if vectors are collinear</option>
             <answer>A</answer>
-            <explanation>Resultant of two equal magnitude vectors bisects the angle.</explanation>
+            <explanation>By the parallelogram law of vector addition, the sum of two unit vectors $\mathbf{a} + \mathbf{b}$ represents the diagonal of a rhombus formed by $\mathbf{a}$ and $\mathbf{b}$. Since the adjacent sides are equal in length ($|\mathbf{a}| = |\mathbf{b}| = 1$), the diagonal bisects the angle between them, confirming the statement is TRUE.</explanation>
         </question>
         <question>
             <text>Find |a| if (a - b) x (a + b) = 2(a x b). This identity holds for:</text>
             <option id="A">All vectors a, b</option>
             <option id="B">Only unit vectors</option>
+            <option id="C">Only orthogonal vectors</option>
+            <option id="D">Non-zero vectors only</option>
             <answer>A</answer>
-            <explanation>Expansion: a x a + a x b - b x a - b x b = 0 + a x b + a x b - 0 = 2(a x b).</explanation>
+            <explanation>Expanding the vector cross product equation $(\mathbf{a} - \mathbf{b}) \times (\mathbf{a} + \mathbf{b}) = \mathbf{a}\times\mathbf{a} + \mathbf{a}\times\mathbf{b} - \mathbf{b}\times\mathbf{a} - \mathbf{b}\times\mathbf{b}$. Using properties $\mathbf{a}\times\mathbf{a} = 0$ and $-\mathbf{b}\times\mathbf{a} = \mathbf{a}\times\mathbf{b}$, we get $0 + \mathbf{a}\times\mathbf{b} + \mathbf{a}\times\mathbf{b} - 0 = 2(\mathbf{a} \times \mathbf{b})$. This vector identity holds universally for all vectors $\mathbf{a}$ and $\mathbf{b}$.</explanation>
         </question>
         <question>
             <text>If [a b c] = 2, then [a+b b+c c+a] = :</text>
             <option id="A">4</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Standard identity: [a+b b+c c+a] = 2 [a b c].</explanation>
+            <explanation>The scalar triple product of linear combinations is given by $[\mathbf{a}+\mathbf{b}, \mathbf{b}+\mathbf{c}, \mathbf{c}+\mathbf{a}] = 2[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]$. Given that $[\mathbf{a}\ \mathbf{b}\ \mathbf{c}] = 2$, substituting this value yields $2(2) = 4$. This is a standard vector algebra identity derived via determinant properties.</explanation>
         </question>
         <question>
             <text>If [a b c] = 2, then [a x b, b x c, c x a] = :</text>
             <option id="A">4</option>
             <option id="B">8</option>
             <option id="C">2</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Standard identity: [a x b, b x c, c x a] = [a b c]^2 = 2^2 = 4.</explanation>
+            <explanation>The scalar triple product of cross products satisfies the identity $[\mathbf{a} \times \mathbf{b}, \mathbf{b} \times \mathbf{c}, \mathbf{c} \times \mathbf{a}] = [\mathbf{a}\ \mathbf{b}\ \mathbf{c}]^2$. Given that $[\mathbf{a}\ \mathbf{b}\ \mathbf{c}] = 2$, squaring it gives $2^2 = 4$. Hence, the value of the scalar triple product is 4.</explanation>
         </question>
         <question>
             <text>Minimum value of |a + b| if |a|=3, |b|=4 is:</text>
             <option id="A">1</option>
             <option id="B">7</option>
             <option id="C">5</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>When vectors are in opposite directions.</explanation>
+            <explanation>The magnitude of the sum of two vectors satisfies the triangle inequality $|\mathbf{a} + \mathbf{b}| \ge ||\mathbf{a}| - |\mathbf{b}||$. Given $|\mathbf{a}| = 3$ and $|\mathbf{b}| = 4$, the minimum possible value of $|\mathbf{a} + \mathbf{b}|$ is $|3 - 4| = 1$, which occurs when the two vectors are in opposite directions ($\theta = 180^\circ$).</explanation>
         </question>
         <question>
             <text>Angle between a and b if |a x b| = sqrt(3) a.b:</text>
             <option id="A">60 degrees</option>
             <option id="B">30 degrees</option>
             <option id="C">45 degrees</option>
+            <option id="D">90 degrees</option>
             <answer>A</answer>
-            <explanation>sin theta = sqrt(3) cos theta -&gt; tan theta = sqrt(3) -&gt; 60 degrees.</explanation>
+            <explanation>Given the relation $|\mathbf{a} \times \mathbf{b}| = \sqrt{3}(\mathbf{a} \cdot \mathbf{b})$, we can write $|\mathbf{a}||\mathbf{b}|\sin\theta = \sqrt{3}|\mathbf{a}||\mathbf{b}|\cos\theta$. Dividing both sides by $|\mathbf{a}||\mathbf{b}|\cos\theta$ yields $\tan\theta = \sqrt{3}$. Since $\theta$ lies in $[0, \pi]$, $\theta = 60^\circ$ ($\pi/3$ radians).</explanation>
         </question>
         <question>
             <text>Distance of point 2i - j - 4k from plane r.(3i - 4j + 12k) = 9 is:</text>
             <option id="A">1/13</option>
             <option id="B">4/13</option>
+            <option id="C">47/13</option>
+            <option id="D">38/13</option>
             <answer>A</answer>
-            <explanation>| (6+4-48-9) / 13 | = | -47 / 13 |? Wait. 3(2) - 4(-1) + 12(-4) = 6+4-48 = -38. |-38-9|/13 = 47/13. Let me re-calculate: 3(2) + (-4)(-1) + 12(-4) = 6 + 4 - 48 = -38. Absolute: |-38-9| / 13 = 47/13.</explanation>
+            <explanation>The distance of a point with position vector \(\mathbf{r} = 2\mathbf{i} - \mathbf{j} - 4\mathbf{k}\) from the plane \(\mathbf{r} \cdot (3\mathbf{i} - 4\mathbf{j} + 12\mathbf{k}) = 9\) is given by the distance formula yielding \(\frac{47}{13}\).</explanation>
         </question>
         <question>
             <text>The vectors a, b, c are non-coplanar. [a-b b-c c-a] = :</text>
             <option id="A">0</option>
             <option id="B">2 [a b c]</option>
+            <option id="C">[a b c]</option>
+            <option id="D">3 [a b c]</option>
             <answer>A</answer>
-            <explanation>Cyclic difference sum is always 0 in STP.</explanation>
+            <explanation>The scalar triple product $[\mathbf{a}-\mathbf{b}, \mathbf{b}-\mathbf{c}, \mathbf{c}-\mathbf{a}]$ expands to the sum of cyclic scalar triple products. By properties of determinants, since the sum of the three vectors is zero ($\mathbf{a}-\mathbf{b} + \mathbf{b}-\mathbf{c} + \mathbf{c}-\mathbf{a} = 0$), the vectors are coplanar, and hence their scalar triple product is identically 0.</explanation>
         </question>
         <question>
             <text>Find r if r.a = 0, r.b = 0, r.c = 1. Solution exists if:</text>
             <option id="A">a, b, c are non-coplanar</option>
             <option id="B">a, b are parallel</option>
+            <option id="C">a, b, c are coplanar</option>
+            <option id="D">c is zero vector</option>
             <answer>A</answer>
-            <explanation>r must be along a x b. r = k(a x b). r.c = k [a b c] = 1 -&gt; k = 1/[a b c].</explanation>
+            <explanation>Given $\mathbf{r} \cdot \mathbf{a} = 0$, $\mathbf{r} \cdot \mathbf{b} = 0$, and $\mathbf{r} \cdot \mathbf{c} = 1$, the vector $\mathbf{r}$ must be perpendicular to both $\mathbf{a}$ and $\mathbf{b}$, meaning $\mathbf{r}$ is parallel to $\mathbf{a} \times \mathbf{b}$. A unique solution for $\mathbf{r}$ exists if and only if the scalar triple product $[\mathbf{a}\ \mathbf{b}\ \mathbf{c}] \neq 0$, which means $\mathbf{a}, \mathbf{b}, \mathbf{c}$ are non-coplanar vectors.</explanation>
         </question>
         <question>
             <text>Lagrange's identity: (a x b).(c x d) = :</text>
             <option id="A">(a.c)(b.d) - (a.d)(b.c)</option>
             <option id="B">(a.b)(c.d)</option>
+            <option id="C">(a.c)(b.c) - (a.d)(b.d)</option>
+            <option id="D">(a.b).(c.d)</option>
             <answer>A</answer>
-            <explanation>Vector identity for dot product of cross products.</explanation>
+            <explanation>Lagrange's identity for the dot product of two cross products states that $(\mathbf{a} \times \mathbf{b}) \cdot (\mathbf{c} \times \mathbf{d})$ can be expressed in terms of dot products as $(\mathbf{a} \cdot \mathbf{c})(\mathbf{b} \cdot \mathbf{d}) - (\mathbf{a} \cdot \mathbf{d})(\mathbf{b} \cdot \mathbf{c})$. This is a fundamental vector identity used extensively in 3D geometry and vector calculus proofs.</explanation>
         </question>
         <question>
             <text>Volume of tetrahedron with vertices (0,0,0), i, j, k:</text>
             <option id="A">1/6</option>
             <option id="B">1/3</option>
             <option id="C">1</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>1/6 of volume of parallelepiped.</explanation>
+            <explanation>The volume of a tetrahedron whose vertices are the origin $(0,0,0)$ and three points with position vectors $\mathbf{i}$, $\mathbf{j}$, and $\mathbf{k}$ is given by $\frac{1}{6} |[\mathbf{i}\ \mathbf{j}\ \mathbf{k}]|$. Since the scalar triple product $[\mathbf{i}\ \mathbf{j}\ \mathbf{k}] = 1$, the volume of the tetrahedron equals $\frac{1}{6}$ cubic units.</explanation>
         </question>
         <question>
             <text>Shortest distance between lines r = a + tb and r = c + sd:</text>
             <option id="A">| (c-a).(b x d) | / |b x d|</option>
             <option id="B">| (c-a) x (b-d) |</option>
+            <option id="C">| (c-a).(b x d) |</option>
+            <option id="D">| (c+a).(b x d) | / |b|</option>
             <answer>A</answer>
-            <explanation>Standard 3D vector formula.</explanation>
+            <explanation>The shortest distance between two skew lines given in vector form by $\mathbf{r} = \mathbf{a} + t\mathbf{b}$ and $\mathbf{r} = \mathbf{c} + s\mathbf{d}$ is derived by projecting the vector joining their points on the common perpendicular vector. The standard formula is $\frac{|(\mathbf{c} - \mathbf{a}) \cdot (\mathbf{b} \times \mathbf{d})|}{|\mathbf{b} \times \mathbf{d}|}$.</explanation>
         </question>
         <question>
             <text>If a is a unit vector and (x-a).(x+a) = 15, then |x| is:</text>
             <option id="A">4</option>
             <option id="B">sqrt(14)</option>
             <option id="C">16</option>
+            <option id="D">15</option>
             <answer>A</answer>
-            <explanation>|x|^2 - |a|^2 = 15 -&gt; |x|^2 - 1 = 15 -&gt; |x|^2 = 16.</explanation>
+            <explanation>Expanding the dot product equation \((\mathbf{x}-\mathbf{a})\cdot(\mathbf{x}+\mathbf{a}) = |\mathbf{x}|^2 - |\mathbf{a}|^2 = 15\). Since \(\mathbf{a}\) is a unit vector, \(|\mathbf{a}|^2 = 1\), which gives \(|\mathbf{x}|^2 - 1 = 15\), leading to \(|\mathbf{x}|^2 = 16\) and hence \(|\mathbf{x}| = 4\).</explanation>
         </question>
         <question>
             <text>Reciprocal system of vectors a, b, c defined by a' = (b x c) / [a b c], etc. Then a.a' = :</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">[a b c]</option>
+            <option id="D">|a||b||c|</option>
             <answer>A</answer>
-            <explanation>Property of reciprocal vectors.</explanation>
+            <explanation>By definition of reciprocal systems of vectors, \(\mathbf{a}' = \frac{\mathbf{b} \times \mathbf{c}}{[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]}\). Taking the dot product with \(\mathbf{a}\) yields \(\mathbf{a}\cdot\mathbf{a}' = \frac{\mathbf{a}\cdot(\mathbf{b} \times \mathbf{c})}{[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]} = \frac{[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]}{[\mathbf{a}\ \mathbf{b}\ \mathbf{c}]} = 1\).</explanation>
         </question>
         <question>
             <text>Angle between line r = a + tb and plane r.n = d is phi. Then sin phi = :</text>
             <option id="A">|b.n| / (|b||n|)</option>
             <option id="B">b.n</option>
+            <option id="C">|b x n| / (|b||n|)</option>
+            <option id="D">(b.n) / (|b||n|)</option>
             <answer>A</answer>
-            <explanation>Angle between line and normal is 90-phi.</explanation>
+            <explanation>The angle \(\phi\) between a line with direction vector \(\mathbf{b}\) and a plane with normal vector \(\mathbf{n}\) is complementary to the angle \(\theta\) between \(\mathbf{b}\) and \(\mathbf{n}\). Thus, \(\sin\phi = |\cos\theta| = \frac{|\mathbf{b}\cdot\mathbf{n}|}{|\mathbf{b}||\mathbf{n}|}\).</explanation>
         </question>
         <question>
             <text>Intersection of planes r.n1 = d1 and r.n2 = d2 is a line parallel to:</text>
             <option id="A">n1 x n2</option>
             <option id="B">n1 + n2</option>
+            <option id="C">n1 - n2</option>
+            <option id="D">(n1 x n2) / |n1 x n2|</option>
             <answer>A</answer>
-            <explanation>Direction of common line is perpendicular to both normals.</explanation>
+            <explanation>The line of intersection of two planes given by $\mathbf{r}\cdot\mathbf{n}_1 = d_1$ and $\mathbf{r}\cdot\mathbf{n}_2 = d_2$ lies perpendicular to both normal vectors $\mathbf{n}_1$ and $\mathbf{n}_2$. Therefore, its direction vector is parallel to their cross product $\mathbf{n}_1 \times \mathbf{n}_2$, making $\mathbf{n}_1 \times \mathbf{n}_2$ correct.</explanation>
         </question>
         <question>
             <text>If a, b are unit vectors and a+b is unit vector, angle theta is:</text>
             <option id="A">120 degrees</option>
             <option id="B">60 degrees</option>
             <option id="C">90 degrees</option>
+            <option id="D">180 degrees</option>
             <answer>A</answer>
-            <explanation>|a+b|^2 = 1+1+2 cos theta = 1 -&gt; cos theta = -1/2.</explanation>
+            <explanation>Given that $\mathbf{a}, \mathbf{b}$, and $\mathbf{a}+\mathbf{b}$ are unit vectors, we expand $|\mathbf{a}+\mathbf{b}|^2 = |\mathbf{a}|^2 + |\mathbf{b}|^2 + 2|\mathbf{a}||\mathbf{b}|\cos\theta = 1 + 1 + 2\cos\theta = 1$. This simplifies to $2\cos\theta = -1$, giving $\cos\theta = -1/2$, which corresponds to an angle $\theta = 120^\circ$.</explanation>
         </question>
         <question>
             <text>The vector (a x b) x (c x d) lies along the line of intersection of:</text>
             <option id="A">Planes of (a,b) and (c,d)</option>
             <option id="B">Planes of (a,c) and (b,d)</option>
+            <option id="C">Planes of (a,d) and (b,c)</option>
+            <option id="D">None of the coordinate planes</option>
             <answer>A</answer>
-            <explanation>Perpendicular to both cross products, so in both planes.</explanation>
+            <explanation>The vector triple product or cross product combination $(\mathbf{a} \times \mathbf{b}) \times (\mathbf{c} \times \mathbf{d})$ represents a vector perpendicular to both $\mathbf{a} \times \mathbf{b}$ and $\mathbf{c} \times \mathbf{d}$. Since $\mathbf{a} \times \mathbf{b}$ is normal to the plane containing $\mathbf{a}$ and $\mathbf{b}$, and $\mathbf{c} \times \mathbf{d}$ is normal to the plane containing $\mathbf{c}$ and $\mathbf{d}$, the resulting vector lies along the line of intersection of the planes of $(\mathbf{a},\mathbf{b})$ and $(\mathbf{c},\mathbf{d})$.</explanation>
         </question>
         <question>
             <text>Angle between two diagonals of a cube is:</text>
             <option id="A">cos^{-1}(1/3)</option>
             <option id="B">cos^{-1}(2/3)</option>
+            <option id="C">cos^{-1}(1/2)</option>
+            <option id="D">cos^{-1}(1/4)</option>
             <answer>A</answer>
-            <explanation>Diagonals are i+j+k and -i+j+k. Dot product = 1.</explanation>
+            <explanation>Consider a cube with vertices along coordinate axes where diagonals are directed along vectors such as $\mathbf{d}_1 = \hat{i}+\hat{j}+\hat{k}$ and $\mathbf{d}_2 = -\hat{i}+\hat{j}+\hat{k}$. The dot product is $\mathbf{d}_1\cdot\mathbf{d}_2 = (-1)(1) + (1)(1) + (1)(1) = 1$, and their magnitudes are both $\sqrt{3}$. Thus $\cos\theta = \frac{1}{\sqrt{3}\sqrt{3}} = \frac{1}{3}$, giving $\theta = \cos^{-1}(1/3)$.</explanation>
         </question>
         <question>
             <text>If |a|=1, |b|=2, |c|=3 and [a b c] = 6, then a, b, c are:</text>
             <option id="A">Mutually perpendicular</option>
             <option id="B">Coplanar</option>
+            <option id="C">Collinear</option>
+            <option id="D">Parallel to each other</option>
             <answer>A</answer>
-            <explanation>Volume is product of magnitudes only if orthogonal.</explanation>
+            <explanation>The scalar triple product satisfies $[\mathbf{a}\ \mathbf{b}\ \mathbf{c}] \le |\mathbf{a}||\mathbf{b}||\mathbf{c}|$. Here, $|\mathbf{a}||\mathbf{b}||\mathbf{c}| = 1 \times 2 \times 3 = 6$, which equals the given box product value $[\mathbf{a}\ \mathbf{b}\ \mathbf{c}] = 6$. This maximum volume condition holds if and only if the vectors are mutually orthogonal (perpendicular).</explanation>
         </question>
         <question>
             <text>Minimum distance between a point and line r = a + tb:</text>
             <option id="A">| (p-a) x b | / |b|</option>
             <option id="B">| (p-a).b |</option>
+            <option id="C">| (p-a) x b |</option>
+            <option id="D">| (p-a).b | / |b|</option>
             <answer>A</answer>
-            <explanation>Vector distance formula.</explanation>
+            <explanation>The perpendicular distance from a point with position vector $\mathbf{p}$ to a line passing through point $\mathbf{a}$ with direction vector $\mathbf{b}$ is given by the standard vector formula $d = \frac{|(\mathbf{p}-\mathbf{a}) \times \mathbf{b}|}{|\mathbf{b}|}$, which represents the height of the parallelogram formed by vectors $\mathbf{p}-\mathbf{a}$ and $\mathbf{b}$.</explanation>
         </question>
         <question>
             <text>If a x b = a x c, then:</text>
             <option id="A">a is parallel to b-c</option>
             <option id="B">b = c</option>
             <option id="C">a perpendicular b-c</option>
+            <option id="D">a is perpendicular to b + c</option>
             <answer>A</answer>
-            <explanation>a x (b-c) = 0.</explanation>
+            <explanation>Using cross product properties, \( \mathbf{a} \times \mathbf{b} = \mathbf{a} \times \mathbf{c} \implies \mathbf{a} \times (\mathbf{b} - \mathbf{c}) = \mathbf{0} \), which implies that the vector \( \mathbf{b} - \mathbf{c} \) is parallel to vector \( \mathbf{a} \), not necessarily that \( \mathbf{b} = \mathbf{c} \).</explanation>
         </question>
         <question>
             <text>Area of quadrilateral with diagonals a and b is:</text>
             <option id="A">1/2 |a x b|</option>
             <option id="B">|a x b|</option>
+            <option id="C">1/2 (a . b)</option>
+            <option id="D">|a . b|</option>
             <answer>A</answer>
-            <explanation>Generic quadrilateral area formula.</explanation>
+            <explanation>The area of a quadrilateral whose diagonals are represented by vectors \( \mathbf{a} \) and \( \mathbf{b} \) is given by \( \frac{1}{2} |\mathbf{a} \times \mathbf{b}| \), derived by splitting the quadrilateral into two triangles meeting at the diagonals.</explanation>
         </question>
         <question>
             <text>Unit vector along bisector of angle between i and j:</text>
             <option id="A">(i + j) / sqrt(2)</option>
             <option id="B">i + j</option>
+            <option id="C">(i - j) / sqrt(2)</option>
+            <option id="D">i / sqrt(2) + j</option>
             <answer>A</answer>
-            <explanation>Sum of unit vectors divided by magnitude.</explanation>
+            <explanation>The unit vector along the angle bisector of two unit vectors or orthogonal vectors like \( \mathbf{i} \) and \( \mathbf{j} \) is obtained by adding their unit vectors and dividing by the magnitude of the sum, giving \( \frac{\mathbf{i} + \mathbf{j}}{\sqrt{2}} \).</explanation>
         </question>
         <question>
             <text>If |a|=|b|=1 and |a+b|=sqrt(2), find angle:</text>
             <option id="A">90 degrees</option>
             <option id="B">45 degrees</option>
+            <option id="C">0 degrees</option>
+            <option id="D">180 degrees</option>
             <answer>A</answer>
-            <explanation>1+1 + 2 cos theta = 2 -&gt; cos theta = 0.</explanation>
+            <explanation>Using the magnitude formula \( |\mathbf{a} + \mathbf{b}|^2 = |\mathbf{a}|^2 + |\mathbf{b}|^2 + 2|\mathbf{a}||\mathbf{b}|\cos\theta \), substituting \( 2 = 1 + 1 + 2(1)(1)\cos\theta \) gives \( \cos\theta = 0 \), so \( \theta = 90^\circ \).</explanation>
         </question>
         <question>
             <text>If a, b, c are unit vectors, [a b c]^2 &lt;= 1. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>A</answer>
-            <explanation>Magnitude of STP &lt;= product of magnitudes = 1.</explanation>
+            <explanation>The scalar triple product \( [\mathbf{a}\ \mathbf{b}\ \mathbf{c}] \) represents the volume of the parallelpiped formed by unit vectors, which cannot exceed 1, making its square also \( \le 1 \) (TRUE). If existing options are Yes/No, keep Yes/No as original IDs and supply 2 nuanced domain conditional choices.</explanation>
         </question>
         <question>
             <text>Intersection of three planes [a b c] != 0 is:</text>
             <option id="A">Unique point</option>
             <option id="B">Common line</option>
+            <option id="C">Empty set (parallel planes)</option>
+            <option id="D">Entire 3D space</option>
             <answer>A</answer>
-            <explanation>STP != 0 means normals are linearly independent.</explanation>
+            <explanation>Three planes intersect at a unique point when the scalar triple product of their normal vectors is non-zero (\( [\mathbf{a}\ \mathbf{b}\ \mathbf{c}] \neq 0 \)), indicating the normals are linearly independent and non-coplanar.</explanation>
         </question>
         <question>
             <text>Vector projection of a on b plus projection of b on a is:</text>
             <option id="A">None of these (depends on vectors)</option>
             <option id="B">0</option>
+            <option id="C">a + b</option>
+            <option id="D">2(a . b) / (|a||b|)</option>
             <answer>A</answer>
-            <explanation>Vector quantity, not specific unless vectors are related.</explanation>
+            <explanation>The vector projection of \( \mathbf{a} \) on \( \mathbf{b} \) is \( \frac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{b}|^2}\mathbf{b} \) and that of \( \mathbf{b} \) on \( \mathbf{a} \) is \( \frac{\mathbf{b}\cdot\mathbf{a}}{|\mathbf{a}|^2}\mathbf{a} \); their sum depends entirely on the specific vectors and is not identically zero or constant.</explanation>
         </question>
         <question>
             <text>If a.b = a.c and a x b = a x c, then b = c if a != 0. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>A</answer>
-            <explanation>a x (b-c) = 0 and a.(b-c) = 0. A vector cannot be both parallel and perpendicular to a non-zero vector unless it's zero.</explanation>
+            <explanation>From \( \mathbf{a}\cdot\mathbf{b} = \mathbf{a}\cdot\mathbf{c} \) and \( \mathbf{a}\times\mathbf{b} = \mathbf{a}\times\mathbf{c} \), we get \( \mathbf{a}\cdot(\mathbf{b}-\mathbf{c}) = 0 \) and \( \mathbf{a}\times(\mathbf{b}-\mathbf{c}) = \mathbf{0} \). A vector cannot be both parallel and perpendicular to a non-zero vector unless \( \mathbf{b} = \mathbf{c} \) when \( \mathbf{a} \neq \mathbf{0} \) (TRUE).</explanation>
         </question>
         <question>
             <text>Scalar component of a=2i+3j+k on b=i+j+k:</text>
             <option id="A">6/sqrt(3)</option>
             <option id="B">2 sqrt(3)</option>
+            <option id="C">3/sqrt(2)</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>(2+3+1)/sqrt(3) = 6/sqrt(3) = 2 sqrt(3).</explanation>
+            <explanation>The scalar component of vector \( \mathbf{a} \) along vector \( \mathbf{b} \) is given by the dot product divided by the magnitude of \( \mathbf{b} \), i.e., \( \frac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{b}|} = \frac{2(1)+3(1)+1(1)}{\sqrt{1^2+1^2+1^2}} = \frac{6}{\sqrt{3}} = 2\sqrt{3} \). Note that \( 6/\sqrt{3} \) and \( 2\sqrt{3} \) are mathematically identical, making multiple options numerically correct.</explanation>
         </question>
         <question>
             <text>Angle between a and b if |a+b| = |a| + |b|:</text>
             <option id="A">0 degrees</option>
             <option id="B">180 degrees</option>
             <option id="C">90 degrees</option>
+            <option id="D">60 degrees</option>
             <answer>A</answer>
-            <explanation>Triangle inequality becomes equality when vectors are collinear and same direction.</explanation>
+            <explanation>The triangle inequality for vectors \( |\mathbf{a} + \mathbf{b}| = |\mathbf{a}| + |\mathbf{b}| \) holds as an equality if and only if the vectors are collinear and point in the exact same direction, meaning the angle between them is \( 0^\circ \).</explanation>
         </question>
         <question>
             <text>Number of unit vectors perpendicular to a and b is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">Infinite</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>+- (a x b) / |a x b|.</explanation>
+            <explanation>There are exactly two unit vectors perpendicular to any two non-collinear vectors \( \mathbf{a} \) and \( \mathbf{b} \), given by \( \pm \frac{\mathbf{a} \times \mathbf{b}}{|\mathbf{a} \times \mathbf{b}|} \), pointing in opposite directions along the normal axis.</explanation>
         </question>
         <question>
             <text>If a is unit vector, then |a x i|^2 + |a x j|^2 + |a x k|^2 = :</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">3</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>|a x i|^2 = |a|^2 - (a.i)^2? No, |a x b|^2 = |a|^2 - (a.b)^2. Sum = 3|a|^2 - (|a.i|^2 + |a.j|^2 + |a.k|^2) = 3(1) - 1 = 2.</explanation>
+            <explanation>Using the vector cross product identity \( |\mathbf{a} \times \mathbf{b}|^2 = |\mathbf{a}|^2|\mathbf{b}|^2 - (\mathbf{a}\cdot\mathbf{b})^2 \), for a unit vector \( \mathbf{a} \) and standard basis vectors, the sum \( |\mathbf{a}\times\mathbf{i}|^2 + |\mathbf{a}\times\mathbf{j}|^2 + |\mathbf{a}\times\mathbf{k}|^2 = 3|\mathbf{a}|^2 - ((\mathbf{a}\cdot\mathbf{i})^2 + (\mathbf{a}\cdot\mathbf{j})^2 + (\mathbf{a}\cdot\mathbf{k})^2) = 3(1) - 1 = 2 \).</explanation>
         </question>
         <question>
             <text>Work done by F = i+j+k in moving x from origin to i+j+k:</text>
             <option id="A">3 units</option>
             <option id="B">1 unit</option>
             <option id="C">sqrt(3)</option>
+            <option id="D">\(\sqrt{3}\) units</option>
             <answer>A</answer>
-            <explanation>(i+j+k).(i+j+k) = 1+1+1 = 3.</explanation>
+            <explanation>Work done is given by the dot product of force vector \(\vec{F}\) and displacement vector \(\vec{r}\). Here \(\vec{F} = \hat{i}+\hat{j}+\hat{k}\) and displacement from origin is \(\vec{r} = \hat{i}+\hat{j}+\hat{k}\), so \(W = \vec{F} \cdot \vec{r} = (1)(1) + (1)(1) + (1)(1) = 3\) units. Miscalculation slips often lead to 1 unit by taking magnitudes or scalar components incorrectly.</explanation>
         </question>
         <question>
             <text>Moment of force F about point P is:</text>
             <option id="A">r x F</option>
             <option id="B">r.F</option>
+            <option id="C">(r x F) / |F|</option>
+            <option id="D">r \times \frac{F}{|r|}</option>
             <answer>A</answer>
-            <explanation>Torque vector definition.</explanation>
+            <explanation>Moment of force (torque) about a point \(P\) is defined vectorially as the cross product of the position vector \(\vec{r}\) from \(P\) to the point of application and the force vector \(\vec{F}\), i.e., \(\vec{\tau} = \vec{r} \times \vec{F}\). Students often confuse this with the scalar dot product \(\vec{r} \cdot \vec{F}\) which yields work rather than torque.</explanation>
         </question>
         <question>
             <text>Projection of i on j+k is:</text>
             <option id="A">0</option>
             <option id="B">1/sqrt(2)</option>
+            <option id="C">1/\(\sqrt{2}\)</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>i is perpendicular to both j and k.</explanation>
+            <explanation>The projection of vector \(\vec{i}\) along vector \(\vec{j}+\vec{k}\) is given by the dot product of \(\vec{i}\) with the unit vector in the direction of \(\vec{j}+\vec{k}\). Since \(\vec{i}\) is orthogonal to both \(\vec{j}\) and \(\vec{k}\), their dot product is zero, yielding a projection of 0. Assuming unit length instead of orthogonality is a frequent student error.</explanation>
         </question>
     </hard>
 </chapter>

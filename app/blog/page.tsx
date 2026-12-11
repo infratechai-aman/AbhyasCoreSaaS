@@ -45,11 +45,7 @@ export default function BlogPage() {
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo.png" alt="AbhyasCore Logo" width={180} height={112} className="h-28 w-auto object-contain" />
           </Link>
-          <Link href="/">
-             <button className="flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider">
-               <ArrowLeft className="w-4 h-4" /> Back to Home
-             </button>
-          </Link>
+          <Link href="/" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider"><ArrowLeft className="w-4 h-4" /> Back to Home</Link>
         </div>
       </header>
 
@@ -78,7 +74,7 @@ export default function BlogPage() {
                 </div>
                 <div className="md:w-2/3 p-8 md:p-10 flex flex-col justify-center">
                    <div className="flex items-center gap-4 mb-4">
-                      <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-bold uppercase tracking-widest">{post.category}</span>
+                      <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold uppercase tracking-widest">{post.category}</span>
                       <div className="flex items-center gap-1.5 text-slate-400 text-xs font-bold">
                          <Calendar className="w-3 h-3" />
                          {post.date}
@@ -90,7 +86,7 @@ export default function BlogPage() {
                    </p>
                    <div className="flex items-center justify-between border-t border-slate-100 pt-6">
                       <div className="flex items-center gap-3">
-                         <div className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-[10px] font-bold text-white">
+                         <div className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-[11px] font-bold text-white">
                             {post.author[0]}
                          </div>
                          <span className="text-sm font-bold text-slate-700">{post.author}</span>

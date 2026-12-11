@@ -5,295 +5,375 @@
             <text>An alternating current is one which ____ with time.</text>
             <option id="A">Changes magnitude and direction periodically</option>
             <option id="B">Remains constant</option>
+            <option id="C">Changes magnitude only while keeping direction fixed</option>
+            <option id="D">Reverses direction randomly without a fixed time period</option>
             <answer>A</answer>
-            <explanation>Standard definition of AC.</explanation>
+            <explanation>An alternating current (AC) is defined as an electric current whose magnitude varies continuously with time and whose direction reverses periodically at regular intervals. Unlike unidirectional direct current or pulsating DC, both periodic magnitude variation and direction reversal are essential.</explanation>
         </question>
         <question>
             <text>The frequency of AC supply in India is ____ Hz.</text>
             <option id="A">50</option>
             <option id="B">60</option>
+            <option id="C">100</option>
+            <option id="D">220</option>
             <answer>A</answer>
-            <explanation>Standard utility frequency.</explanation>
+            <explanation>The standard frequency of domestic and commercial alternating current (AC) power supply in India is \(50\text{ Hz}\), corresponding to a complete waveform time period of \(T = 0.02\text{ s}\). The \(60\text{ Hz}\) standard applies to regions like North America, while \(220\text{ V}\) represents the domestic RMS voltage rather than frequency.</explanation>
         </question>
         <question>
             <text>The RMS value of AC is also known as ____ value.</text>
             <option id="A">Effective</option>
             <option id="B">Average</option>
+            <option id="C">Peak</option>
+            <option id="D">Instantaneous</option>
             <answer>A</answer>
-            <explanation>Produces same heating as equivalent DC.</explanation>
+            <explanation>The Root Mean Square (RMS) value of an AC current is also known as its effective value because it produces identical Joule heating (\(I_{\text{rms}}^2 R t\)) in a given resistor as a steady DC of the same numerical magnitude. The average value over a full cycle is zero, whereas the peak value represents only the maximum amplitude.</explanation>
         </question>
         <question>
             <text>Relation between peak current I₀ and RMS current I_rms is I_rms = ____.</text>
             <option id="A">I₀ / √2</option>
             <option id="B">I₀ / 2</option>
+            <option id="C">√2 I₀</option>
+            <option id="D">2 I₀ / π</option>
             <answer>A</answer>
-            <explanation>Derived for sinusoidal wave.</explanation>
+            <explanation>For a sinusoidal alternating current, the RMS current \(I_{\text{rms}}\) is related to the peak current \(I_0\) by \(I_{\text{rms}} = \frac{I_0}{\sqrt{2}}\), derived by averaging \(I_0^2 \sin^2(\omega t)\) over one full period and taking the square root. Selecting \(\frac{I_0}{2}\) is a common slip that forgets the square-root step after averaging \(\sin^2(\omega t) = \frac{1}{2}\).</explanation>
         </question>
         <question>
             <text>The average value of AC over a full cycle is ____.</text>
             <option id="A">Zero</option>
             <option id="B">I₀</option>
+            <option id="C">2I₀ / π</option>
+            <option id="D">I₀ / √2</option>
             <answer>A</answer>
-            <explanation>Equal positive and negative areas.</explanation>
+            <explanation>The average value of a purely sinusoidal alternating current \(I = I_0 \sin(\omega t)\) over one complete cycle is zero because the positive half-cycle area exactly cancels the symmetrical negative half-cycle area. Non-zero values such as \(\frac{2I_0}{\pi}\) apply only over a half-cycle, while \(\frac{I_0}{\sqrt{2}}\) is the RMS value and \(I_0\) is the peak amplitude.</explanation>
         </question>
         <question>
             <text>The average value of AC over a half cycle is I_avg = ____.</text>
             <option id="A">2 I₀ / π</option>
             <option id="B">I₀ / π</option>
+            <option id="C">I₀ / 2π</option>
+            <option id="D">4 I₀ / π</option>
             <answer>A</answer>
-            <explanation>Integration of sin θ from 0 to π.</explanation>
+            <explanation>The average value of an alternating current over a complete cycle is zero, but over a positive half-cycle, integration of \(I_0 \sin\theta\) from \(0\) to \(\pi\) yields \(I_{avg} = \frac{2I_0}{\pi}\). This fundamental result is frequently tested in JEE/NEET physics examinations for alternating current basics.</explanation>
         </question>
         <question>
             <text>Reactance of a pure capacitor C to AC of frequency f is Xc = ____.</text>
             <option id="A">1 / (2π f C)</option>
             <option id="B">2π f C</option>
+            <option id="C">1 / (\pi f C)</option>
+            <option id="D">2π f / C</option>
             <answer>A</answer>
-            <explanation>Inverse relation with frequency.</explanation>
+            <explanation>The capacitive reactance \(X_C\) offered by a pure capacitor \(C\) to an alternating voltage of frequency \(f\) is given by \(X_C = \frac{1}{2\pi f C}\). It is inversely proportional to both frequency and capacitance, blocking direct current entirely where \(f = 0\).</explanation>
         </question>
         <question>
             <text>Reactance of a pure inductor L to AC of frequency f is Xl = ____.</text>
             <option id="A">2π f L</option>
             <option id="B">1 / (2π f L)</option>
+            <option id="C">\pi f L</option>
+            <option id="D">1 / (\pi f L)</option>
             <answer>A</answer>
-            <explanation>Direct relation with frequency.</explanation>
+            <explanation>The inductive reactance \(X_L\) offered by a pure inductor \(L\) to an AC signal of frequency \(f\) is given by \(X_L = 2\pi f L\). It varies directly with frequency, meaning inductors offer high impedance to high-frequency signals and low impedance to low frequencies.</explanation>
         </question>
         <question>
             <text>The SI unit of Reactance and Impedance is ____.</text>
             <option id="A">Ohm (Ω)</option>
             <option id="B">Henry (H)</option>
+            <option id="C">Farad (F)</option>
+            <option id="D">Siemens (S)</option>
             <answer>A</answer>
-            <explanation>They act as AC resistance.</explanation>
+            <explanation>Both reactance and impedance represent the opposition to the flow of alternating current in circuits and share the SI unit of Ohm (\(\Omega\)). Henry is the unit of inductance, while Farad measures capacitance.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q9.svg</explanationImage>
         </question>
         <question>
             <text>In a purely resistive circuit, the phase difference between V and I is ____.</text>
             <option id="A">Zero</option>
             <option id="B">90°</option>
+            <option id="C">45°</option>
+            <option id="D">180°</option>
             <answer>A</answer>
-            <explanation>V and I are in phase.</explanation>
+            <explanation>In a purely resistive AC circuit, the alternating voltage and current vectors reverse their polarities simultaneously, resulting in a zero phase difference between them (\(\phi = 0\)). Consequently, power factor is unity.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q10.svg</explanationImage>
         </question>
         <question>
             <text>In a purely inductive circuit, current ____ the voltage by 90°.</text>
             <option id="A">Lags</option>
             <option id="B">Leads</option>
+            <option id="C">Is in phase with</option>
+            <option id="D">Opposes</option>
             <answer>A</answer>
-            <explanation>Inductor opposes change in current.</explanation>
+            <explanation>In a purely inductive circuit, the induced back-EMF opposes any change in current, causing the alternating current to lag behind the applied voltage by a phase angle of exactly \(90^\circ\) or \(\frac{\pi}{2}\) radians.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q11.svg</explanationImage>
         </question>
         <question>
             <text>In a purely capacitive circuit, current ____ the voltage by 90°.</text>
             <option id="A">Leads</option>
             <option id="B">Lags</option>
+            <option id="C">Is in phase with</option>
+            <option id="D">Opposes</option>
             <answer>A</answer>
-            <explanation>Capacitor charges with voltage delay.</explanation>
+            <explanation>In a purely capacitive circuit, the current is proportional to the rate of change of voltage (\(i = C \frac{dv}{dt}\)), which causes the alternating current to lead the applied voltage by a phase angle of \(90^\circ\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q12.svg</explanationImage>
         </question>
         <question>
             <text>The power factor of a purely resistive circuit is ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
+            <option id="C">0.5</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>cos 0 = 1.</explanation>
+            <explanation>The power factor of an AC circuit is defined as \(\cos\phi\), where \(\phi\) is the phase difference between voltage and current. For a purely resistive circuit, \(\phi = 0^\circ\), yielding a maximum power factor of \(\cos(0^\circ) = 1\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q13.svg</explanationImage>
         </question>
         <question>
             <text>The power factor of purely inductive or purely capacitive circuit is ____.</text>
             <option id="A">0 (Wattless current)</option>
             <option id="B">1</option>
+            <option id="C">0.5</option>
+            <option id="D">\frac{1}{\sqrt{2}}</option>
             <answer>A</answer>
-            <explanation>cos 90 = 0.</explanation>
+            <explanation>In a purely inductive or purely capacitive circuit, the phase difference between voltage and current is \(90^\circ\), making the power factor \(\cos(90^\circ) = 0\). This results in zero average power consumption, known as wattless current.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q14.svg</explanationImage>
         </question>
         <question>
             <text>The average power dissipated in an AC circuit is P_avg = ____.</text>
             <option id="A">V_rms I_rms cos φ</option>
             <option id="B">V₀ I₀</option>
+            <option id="C">V_rms I_rms sin φ</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>φ is the phase angle.</explanation>
+            <explanation>The average power dissipated in any general AC circuit is given by \(P_{avg} = V_{rms} I_{rms} \cos\phi\), where \(\cos\phi\) is the power factor accounting for the phase lag or lead between RMS voltage and current.</explanation>
         </question>
         <question>
             <text>What is Wattless current?</text>
             <option id="A">Current with zero average power consumption</option>
             <option id="B">Current with zero magnitude</option>
+            <option id="C">Maximum possible AC current</option>
+            <option id="D">Direct current flowing through a capacitor</option>
             <answer>A</answer>
-            <explanation>Occurs when phase diff is 90°.</explanation>
+            <explanation>Wattless current refers to the reactive component of current flowing in a purely inductive or capacitive circuit where the phase difference is \(90^\circ\), resulting in zero net power consumption over a full cycle.</explanation>
         </question>
         <question>
             <text>The condition for resonance in a series LCR circuit is ____.</text>
             <option id="A">Xl = Xc</option>
             <option id="B">Xl = R</option>
+            <option id="C">Xc = R</option>
+            <option id="D">Z = 0</option>
             <answer>A</answer>
-            <explanation>Net reactance is zero.</explanation>
+            <explanation>Resonance in a series LCR circuit occurs when the inductive reactance equals the capacitive reactance (\(X_L = X_C\)), cancelling out the reactive part of impedance and leaving only pure resistance in the circuit.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q17.svg</explanationImage>
         </question>
         <question>
             <text>The resonant frequency f₀ of an LCR circuit is f₀ = ____.</text>
             <option id="A">1 / (2π √(LC))</option>
             <option id="B">√(LC)</option>
+            <option id="C">2π / √(LC)</option>
+            <option id="D">1 / (π √(LC))</option>
             <answer>A</answer>
-            <explanation>ω₀ = 1 / √(LC).</explanation>
+            <explanation>The resonant frequency \(f_0\) of a series LCR circuit is derived by setting \(X_L = X_C\), which gives \(2\pi f_0 L = \frac{1}{2\pi f_0 C}\), resulting in the standard formula \(f_0 = \frac{1}{2\pi \sqrt{LC}}\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q18.svg</explanationImage>
         </question>
         <question>
             <text>At resonance, the impedance Z of a series LCR circuit is ____.</text>
             <option id="A">Minimum (Z = R)</option>
             <option id="B">Maximum</option>
+            <option id="C">Zero</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Only resistance remains.</explanation>
+            <explanation>At electrical resonance, inductive and capacitive reactances cancel each other out (\(X_L = X_C\)), minimizing the total impedance of the series LCR circuit to its lowest possible value, \(Z = R\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q19.svg</explanationImage>
         </question>
         <question>
             <text>At resonance, the current in a series LCR circuit is ____.</text>
             <option id="A">Maximum</option>
             <option id="B">Minimum</option>
+            <option id="C">Zero</option>
+            <option id="D">Independent of frequency</option>
             <answer>A</answer>
-            <explanation>Since Z is minimum.</explanation>
+            <explanation>Since the total impedance \(Z\) of a series LCR circuit reaches its minimum value equal to the ohmic resistance \(R\) at resonance (\(Z = R\), Ohm's law dictates that the circuit current reaches its maximum possible value.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q20.svg</explanationImage>
         </question>
         <question>
             <text>Quality factor (Q) represents ____ of resonance.</text>
             <option id="A">Sharpness</option>
             <option id="B">Magnitude only</option>
+            <option id="C">Total impedance</option>
+            <option id="D">Power factor</option>
             <answer>A</answer>
-            <explanation>Higher Q means narrower peak.</explanation>
+            <explanation>The quality factor (\(Q\)-factor) of a resonant circuit represents the sharpness of its resonance peak, defined as the ratio of resonant frequency to bandwidth (\(\frac{\omega_0}{\Delta\omega}\)). A higher \(Q\)-factor indicates a sharper, more selective resonance curve.</explanation>
         </question>
         <question>
             <text>Formula for Q-factor is Q = ____.</text>
             <option id="A">(1/R) √(L/C)</option>
             <option id="B">R √(L/C)</option>
+            <option id="C">(1/L) √(R/C)</option>
+            <option id="D">C √(L/R)</option>
             <answer>A</answer>
-            <explanation>Ratio of resonant frequency to bandwidth.</explanation>
+            <explanation>The formula for the quality factor (\(Q\)-factor) in a series LCR circuit is given by \(Q = \frac{1}{R}\sqrt{\frac{L}{C}}\), which measures the ratio of voltage across either inductor or capacitor to the supply voltage at resonance.</explanation>
         </question>
         <question>
             <text>A transformer works on the principle of ____.</text>
             <option id="A">Mutual induction</option>
             <option id="B">Self induction only</option>
+            <option id="C">Eddy current heating</option>
+            <option id="D">Electrostatic induction</option>
             <answer>A</answer>
-            <explanation>Transfer of energy between coils.</explanation>
+            <explanation>A transformer operates entirely on the principle of mutual induction between two magnetically coupled coils, where a changing current in the primary coil induces an alternating electromotive force in the secondary coil.</explanation>
         </question>
         <question>
             <text>Hot wire ammeter measures ____ value of AC.</text>
             <option id="A">RMS</option>
             <option id="B">Peak</option>
+            <option id="C">Average</option>
+            <option id="D">Instantaneous</option>
             <answer>A</answer>
-            <explanation>Based on heating effect (I^2 R).</explanation>
+            <explanation>Hot-wire instruments operate on the thermal heating effect of electric current (\(H \propto I^2\)), which depends quadratically on current and thus directly measures the Root Mean Square (RMS) value of alternating current.</explanation>
         </question>
         <question>
             <text>Which of the following describes a step-up transformer?</text>
             <option id="A">Vs &gt; Vp and Is &lt; Ip</option>
             <option id="B">Vs &lt; Vp</option>
+            <option id="C">Vs = Vp</option>
+            <option id="D">Vs &gt; Vp and Is &gt; Ip</option>
             <answer>A</answer>
-            <explanation>Voltage increases, current decreases.</explanation>
+            <explanation>In a step-up transformer, the secondary voltage is greater than the primary voltage (\(V_s &gt; V_p\)). By conservation of energy and neglecting losses, the secondary current is correspondingly smaller than the primary current (\(I_s &lt; I_p\)).</explanation>
         </question>
         <question>
             <text>Choke coil is used in series with fluorescent tube to reduce ____.</text>
             <option id="A">Current without power loss</option>
             <option id="B">Voltage</option>
+            <option id="C">Frequency</option>
+            <option id="D">Resistance</option>
             <answer>A</answer>
-            <explanation>Uses high L and low R.</explanation>
+            <explanation>A choke coil consists of a high-inductance and low-resistance inductor placed in series with fluorescent tubes to limit current effectively without wasting electrical energy as heat (since \(\cos\phi \approx 0\)).</explanation>
         </question>
         <question>
             <text>Does AC flow through a capacitor?</text>
             <option id="A">Yes (Continuous charging/discharging)</option>
             <option id="B">No</option>
+            <option id="C">Only at infinite frequency</option>
+            <option id="D">Only through dielectric breakdown</option>
             <answer>A</answer>
-            <explanation>Appears to flow as displacement current.</explanation>
+            <explanation>AC flows through a capacitor via continuous charging and discharging displacement currents across the dielectric gap, maintaining an alternating conduction current flow in the external connecting wires.</explanation>
         </question>
         <question>
             <text>Does DC flow through a capacitor in steady state?</text>
             <option id="A">No (Infinity reactance)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, with zero resistance</option>
+            <option id="D">Yes, with maximum current</option>
             <answer>A</answer>
-            <explanation>Xc = 1/ωC = infinity for DC (ω=0).</explanation>
+            <explanation>In steady-state direct current conditions, frequency \(f = 0\), making the capacitive reactance \(X_C = \frac{1}{2\pi f C} = \infty\). Thus, a capacitor blocks DC entirely in steady state.</explanation>
         </question>
         <question>
             <text>In a purely capacitive circuit, the power dissipated is ____.</text>
             <option id="A">Zero</option>
             <option id="B">V_rms I_rms</option>
+            <option id="C">V_rms I_rms / 2</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>φ = 90°, cos φ = 0.</explanation>
+            <explanation>In a purely capacitive circuit, the phase angle between voltage and current is \(\phi = 90^\circ\). The power factor \(\cos(90^\circ) = 0\), resulting in zero average power dissipated over a complete AC cycle.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q29.svg</explanationImage>
         </question>
         <question>
             <text>A series LCR circuit behaves as purely resistive when f = ____.</text>
             <option id="A">f₀ (Resonant frequency)</option>
             <option id="B">0</option>
+            <option id="C">2 f₀</option>
+            <option id="D">f₀ / 2</option>
             <answer>A</answer>
-            <explanation>Reactances cancel out.</explanation>
+            <explanation>At resonance in a series LCR circuit, inductive reactance equals capacitive reactance (\(X_L = X_C\)), causing their effects to cancel out. Consequently, the net impedance becomes purely resistive (\(Z = R\)), which occurs at the resonant frequency \(f = f_0 = \frac{1}{2\pi\sqrt{LC}}\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q30.svg</explanationImage>
         </question>
         <question>
             <text>The ratio of peak voltage V₀ to peak current I₀ in LCR circuit is ____.</text>
             <option id="A">Impedance (Z)</option>
             <option id="B">Resistance (R)</option>
+            <option id="C">Reactance (X)</option>
+            <option id="D">Power Factor</option>
             <answer>A</answer>
-            <explanation>General AC resistance.</explanation>
+            <explanation>The ratio of peak voltage \(V_0\) to peak current \(I_0\) in any alternating current circuit (such as an LCR circuit) defines the total effective opposition to current flow, known as impedance (\(Z\)). Unlike pure resistance, impedance accounts for both resistive and reactive components.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q31.svg</explanationImage>
         </question>
         <question>
             <text>Phasor diagram is used to represent ____ relationships in AC.</text>
             <option id="A">Phase and Magnitude</option>
             <option id="B">Distance</option>
+            <option id="C">Velocity and Acceleration</option>
+            <option id="D">Mass and Charge</option>
             <answer>A</answer>
-            <explanation>Rotating vectors.</explanation>
+            <explanation>A phasor diagram uses rotating vectors (phasors) to graphically represent both the magnitude and phase relationships between alternating voltages and currents. The angle between phasors indicates the phase difference \(\phi\) in the AC circuit.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q32.svg</explanationImage>
         </question>
         <question>
             <text>Angular frequency ω is related to frequency f by ω = ____.</text>
             <option id="A">2π f</option>
             <option id="B">f / 2π</option>
+            <option id="C">π f</option>
+            <option id="D">f / \(\pi\)</option>
             <answer>A</answer>
-            <explanation>Standard radian relation.</explanation>
+            <explanation>Angular frequency \(\omega\) represents the rate of change of phase angle with respect to time and is related to the ordinary linear frequency \(f\) by the standard definition \(\omega = 2\pi f\). This conversion factor arises because one complete cycle corresponds to an angle of \(2\pi\) radians.</explanation>
         </question>
         <question>
             <text>Unit of 1/ωC is ____.</text>
             <option id="A">Ohm (Ω)</option>
             <option id="B">Farad</option>
+            <option id="C">Henry</option>
+            <option id="D">Siemens</option>
             <answer>A</answer>
-            <explanation>Capacitive Reactance.</explanation>
+            <explanation>The quantity \(\frac{1}{\omega C}\) represents capacitive reactance (\(X_C\)), which measures the opposition offered by a capacitor to alternating current. Like resistance, its SI unit is the ohm (\(\Omega\)).</explanation>
         </question>
         <question>
             <text>Unit of ωL is ____.</text>
             <option id="A">Ohm (Ω)</option>
             <option id="B">Henry</option>
+            <option id="C">Farad</option>
+            <option id="D">Weber</option>
             <answer>A</answer>
-            <explanation>Inductive Reactance.</explanation>
+            <explanation>The product \(\omega L\) represents inductive reactance (\(X_L\)), which measures the opposition offered by an inductor to alternating current. Like resistance, its SI unit is the ohm (\(\Omega\)).</explanation>
         </question>
         <question>
             <text>Energy resides in ____ field in an inductor.</text>
             <option id="A">Magnetic</option>
             <option id="B">Electric</option>
+            <option id="C">Gravitational</option>
+            <option id="D">Thermal</option>
             <answer>A</answer>
-            <explanation>Concentrated in the core/coils.</explanation>
+            <explanation>In an inductor, energy is stored in the surrounding magnetic field created by the current passing through its coils (\(U = \frac{1}{2}LI^2\)). This contrasts with capacitors, which store energy electrostatically.</explanation>
         </question>
         <question>
             <text>Energy resides in ____ field in a capacitor.</text>
             <option id="A">Electric</option>
             <option id="B">Magnetic</option>
+            <option id="C">Gravitational</option>
+            <option id="D">Nuclear</option>
             <answer>A</answer>
-            <explanation>Between the plates.</explanation>
+            <explanation>In a capacitor, electrical energy is stored in the electrostatic field maintained between its charged conductive plates (\(U = \frac{1}{2}CV^2\)). This energy is continuously exchanged with the magnetic field of an inductor in LC oscillations.</explanation>
         </question>
         <question>
             <text>Does an ideal transformer dissipate energy?</text>
             <option id="A">No (η = 100%)</option>
             <option id="B">Yes</option>
+            <option id="C">Only at high frequencies</option>
+            <option id="D">Only at zero frequency</option>
             <answer>A</answer>
-            <explanation>Ideal assumption.</explanation>
+            <explanation>An ideal transformer is assumed to have zero core losses, zero winding resistance, and 100% efficiency (\(\eta = 100%\)), meaning input power equals output power without any energy dissipation. Real transformers experience minor copper and iron losses.</explanation>
         </question>
         <question>
             <text>LC oscillations occur when a charged capacitor is connected to a ____.</text>
             <option id="A">Inductor</option>
             <option id="B">Resistor only</option>
+            <option id="C">Battery</option>
+            <option id="D">Open switch</option>
             <answer>A</answer>
-            <explanation>Exchange of e-field and b-field energy.</explanation>
+            <explanation>LC oscillations occur when a fully charged capacitor is connected across an inductor, causing electromagnetic energy to continuously oscillate back and forth between the electric field of the capacitor and the magnetic field of the inductor.</explanation>
         </question>
         <question>
             <text>Power factor of a circuit having R=0 is ____.</text>
             <option id="A">Zero</option>
             <option id="B">One</option>
+            <option id="C">Infinity</option>
+            <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>φ = 90°.</explanation>
+            <explanation>The power factor of an AC circuit is given by \(\cos\phi = \frac{R}{Z}\). For a purely reactive circuit where resistance \(R = 0\), the phase angle \(\phi = 90^\circ\), resulting in a power factor of zero (\(\cos 90^\circ = 0\)).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_0">
             <text>From the series LCR impedance diagram shown (R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω), find the total impedance Z.</text>
@@ -303,7 +383,7 @@
             <option id="C">70 Ω</option>
             <option id="D">40 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(30² + 40²) = 50 Ω.</explanation>
+            <explanation>The total impedance of a series LCR circuit is given by \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). Substituting \(R = 30\,\Omega\), \(X_L = 80\,\Omega\), and \(X_C = 40\,\Omega\), we get \(Z = \sqrt{30^2 + (80 - 40)^2} = \sqrt{30^2 + 40^2} = 50\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_2">
             <text>From the series LCR impedance diagram shown (R = 40 Ω, X_L = 70 Ω, X_C = 40 Ω), find the total impedance Z.</text>
@@ -313,7 +393,7 @@
             <option id="C">70 Ω</option>
             <option id="D">30 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(40² + 30²) = 50 Ω.</explanation>
+            <explanation>The total impedance of a series LCR circuit is calculated using \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). With \(R = 40\,\Omega\), \(X_L = 70\,\Omega\), and \(X_C = 40\,\Omega\), the net reactance is \(30\,\Omega\), yielding \(Z = \sqrt{40^2 + 30^2} = 50\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_4">
             <text>From the series LCR impedance diagram shown (R = 50 Ω, X_L = 170 Ω, X_C = 50 Ω), find the total impedance Z.</text>
@@ -323,7 +403,7 @@
             <option id="C">170 Ω</option>
             <option id="D">120 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(50² + 120²) = 130 Ω.</explanation>
+            <explanation>Using the impedance formula \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), substitute \(R = 50\,\Omega\), \(X_L = 170\,\Omega\), and \(X_C = 50\,\Omega\). The net reactance is \(120\,\Omega\), which gives \(Z = \sqrt{50^2 + 120^2} = 130\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_6">
             <text>From the series LCR impedance diagram shown (R = 60 Ω, X_L = 120 Ω, X_C = 40 Ω), find the total impedance Z.</text>
@@ -333,7 +413,7 @@
             <option id="C">140 Ω</option>
             <option id="D">80 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(60² + 80²) = 100 Ω.</explanation>
+            <explanation>The impedance formula is \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). Given \(R = 60\,\Omega\), \(X_L = 120\,\Omega\), and \(X_C = 40\,\Omega\), the net reactance is \(80\,\Omega\), resulting in \(Z = \sqrt{60^2 + 80^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_8">
             <text>From the series LCR impedance diagram shown (R = 80 Ω, X_L = 100 Ω, X_C = 40 Ω), find the total impedance Z.</text>
@@ -343,7 +423,7 @@
             <option id="C">140 Ω</option>
             <option id="D">60 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(80² + 60²) = 100 Ω.</explanation>
+            <explanation>Applying the impedance formula \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 80\,\Omega\), \(X_L = 100\,\Omega\), and \(X_C = 40\,\Omega\), the net reactance is \(60\,\Omega\), giving \(Z = \sqrt{80^2 + 60^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_10">
             <text>From the series LCR impedance diagram shown (R = 60 Ω, X_L = 160 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -353,7 +433,7 @@
             <option id="C">140 Ω</option>
             <option id="D">80 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(60² + 80²) = 100 Ω.</explanation>
+            <explanation>Using the formula \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 60\,\Omega\), \(X_L = 160\,\Omega\), and \(X_C = 80\,\Omega\), the net reactance is \(80\,\Omega\), leading to \(Z = \sqrt{60^2 + 80^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_12">
             <text>From the series LCR impedance diagram shown (R = 80 Ω, X_L = 140 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -363,7 +443,7 @@
             <option id="C">140 Ω</option>
             <option id="D">60 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(80² + 60²) = 100 Ω.</explanation>
+            <explanation>Substitute the values into \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 80\,\Omega\), \(X_L = 140\,\Omega\), and \(X_C = 80\,\Omega\). The net reactance is \(60\,\Omega\), yielding \(Z = \sqrt{80^2 + 60^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_14">
             <text>From the series LCR impedance diagram shown (R = 100 Ω, X_L = 340 Ω, X_C = 100 Ω), find the total impedance Z.</text>
@@ -373,7 +453,7 @@
             <option id="C">340 Ω</option>
             <option id="D">240 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(100² + 240²) = 260 Ω.</explanation>
+            <explanation>Using the series LCR impedance relation \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), with \(R = 100\,\Omega\), \(X_L = 340\,\Omega\), and \(X_C = 100\,\Omega\), the net reactance is \(240\,\Omega\), giving \(Z = \sqrt{100^2 + 240^2} = 260\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_16">
             <text>From the series LCR impedance diagram shown (R = 120 Ω, X_L = 240 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -383,7 +463,7 @@
             <option id="C">280 Ω</option>
             <option id="D">160 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(120² + 160²) = 200 Ω.</explanation>
+            <explanation>Applying the formula \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 120\,\Omega\), \(X_L = 240\,\Omega\), and \(X_C = 80\,\Omega\), the net reactance is \(160\,\Omega\), resulting in \(Z = \sqrt{120^2 + 160^2} = 200\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_18">
             <text>From the series LCR impedance diagram shown (R = 160 Ω, X_L = 200 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -393,7 +473,7 @@
             <option id="C">280 Ω</option>
             <option id="D">120 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(160² + 120²) = 200 Ω.</explanation>
+            <explanation>Substitute \(R = 160\,\Omega\), \(X_L = 200\,\Omega\), and \(X_C = 80\,\Omega\) into \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). The net reactance is \(120\,\Omega\), giving \(Z = \sqrt{160^2 + 120^2} = 200\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_20">
             <text>From the series LCR impedance diagram shown (R = 60 Ω, X_L = 160 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -403,7 +483,7 @@
             <option id="C">140 Ω</option>
             <option id="D">80 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(60² + 80²) = 100 Ω.</explanation>
+            <explanation>Using the formula \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 60\,\Omega\), \(X_L = 160\,\Omega\), and \(X_C = 80\,\Omega\), the net reactance is \(80\,\Omega\), leading to \(Z = \sqrt{60^2 + 80^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_22">
             <text>From the series LCR impedance diagram shown (R = 80 Ω, X_L = 140 Ω, X_C = 80 Ω), find the total impedance Z.</text>
@@ -413,7 +493,7 @@
             <option id="C">140 Ω</option>
             <option id="D">60 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(80² + 60²) = 100 Ω.</explanation>
+            <explanation>Substitute the values into \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) with \(R = 80\,\Omega\), \(X_L = 140\,\Omega\), and \(X_C = 80\,\Omega\). The net reactance is \(60\,\Omega\), yielding \(Z = \sqrt{80^2 + 60^2} = 100\,\Omega\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_24">
             <text>From the series LCR impedance diagram shown (R = 100 Ω, X_L = 340 Ω, X_C = 100 Ω), find the total impedance Z.</text>
@@ -423,7 +503,7 @@
             <option id="C">340 Ω</option>
             <option id="D">240 Ω</option>
             <answer>A</answer>
-            <explanation>Z = √(R² + (X_L - X_C)²) = √(100² + 240²) = 260 Ω.</explanation>
+            <explanation>Using the series LCR impedance relation \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), with \(R = 100\,\Omega\), \(X_L = 340\,\Omega\), and \(X_C = 100\,\Omega\), the net reactance is \(240\,\Omega\), giving \(Z = \sqrt{100^2 + 240^2} = 260\,\Omega\).</explanation>
         </question>
     </easy>
     <medium>
@@ -431,291 +511,371 @@
             <text>Phase difference between V and I in series LCR is given by tan φ = ____.</text>
             <option id="A">(Xl - Xc) / R</option>
             <option id="B">R / Z</option>
+            <option id="C">(Xc - Xl) / R</option>
+            <option id="D">R / (Xl - Xc)</option>
             <answer>A</answer>
-            <explanation>Ratio of imaginary part to real part of impedance.</explanation>
+            <explanation>In a series LCR circuit, the phase angle \(\phi\) between voltage and current is determined by the net reactance divided by resistance. Specifically, \(\tan \phi = (X_L - X_C) / R\), representing the ratio of imaginary to real impedance components directly matching the standard phasor diagram derivation.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q41.svg</explanationImage>
         </question>
         <question>
             <text>Power factor of series LCR circuit is cos φ = ____.</text>
             <option id="A">R / Z</option>
             <option id="B">Z / R</option>
+            <option id="C">X_L / R</option>
+            <option id="D">R / X_C</option>
             <answer>A</answer>
-            <explanation>Real Power / Apparent Power.</explanation>
+            <explanation>The power factor of a series LCR circuit is defined as the ratio of true power to apparent power, which simplifies to \(\cos \phi = R / Z\), where \(R\) is the resistance and \(Z\) is the total impedance of the circuit.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q42.svg</explanationImage>
         </question>
         <question>
             <text>Bandwidth of resonance in LCR is Δω = ____.</text>
             <option id="A">R / L</option>
             <option id="B">L / R</option>
+            <option id="C">1 / (LC)</option>
+            <option id="D">R C</option>
             <answer>A</answer>
-            <explanation>Freq range where power is half of maximum.</explanation>
+            <explanation>The bandwidth of resonance in a series LCR circuit is given by \(\Delta \omega = R / L\), representing the frequency range where power drops to half of its maximum, being directly proportional to resistance and inversely proportional to inductance.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q43.svg</explanationImage>
         </question>
         <question>
             <text>Relation between Q-factor and Bandwidth: Q = ____.</text>
             <option id="A">ω₀ / Δω</option>
             <option id="B">Δω / ω₀</option>
+            <option id="C">\(\omega_0 \Delta \omega\)</option>
+            <option id="D">\(1 / (\omega_0 \Delta \omega)\)</option>
             <answer>A</answer>
-            <explanation>Sharpness definition.</explanation>
+            <explanation>The Quality factor (\(Q\)-factor) measures the sharpness of resonance and is defined as the ratio of resonant angular frequency to bandwidth, namely \(Q = \omega_0 / \Delta \omega\), where a narrow bandwidth yields a high \(Q\)-factor.</explanation>
         </question>
         <question>
             <text>Energy stored in capacitor C at voltage V is U_C = ____.</text>
             <option id="A">1/2 C V^2</option>
             <option id="B">C V^2</option>
+            <option id="C">1/2 Q^2 C</option>
+            <option id="D">CV</option>
             <answer>A</answer>
-            <explanation>Standard electrostatic storage.</explanation>
+            <explanation>The electrostatic energy stored in a capacitor of capacitance \(C\) maintained at potential difference \(V\) is given by the standard formula \(U_C = \frac{1}{2} C V^2\), derived from integrating \(q/C\) during charging.</explanation>
         </question>
         <question>
             <text>At resonance, if R is decreased, sharpness of peak ____.</text>
             <option id="A">Increases</option>
             <option id="B">Decreases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>Q ∝ 1/R.</explanation>
+            <explanation>At resonance, the sharpness of the resonance peak is quantified by the \(Q\)-factor, which is inversely proportional to resistance (\(Q = \omega_0 L / R\)). Therefore, if resistance \(R\) is decreased, the sharpness of the peak increases significantly.</explanation>
         </question>
         <question>
             <text>In LC oscillations, total energy remains constant as ____.</text>
             <option id="A">1/2 CV^2 + 1/2 LI^2</option>
             <option id="B">1/2 CV^2</option>
+            <option id="C">1/2 LI^2</option>
+            <option id="D">CV^2 + LI^2</option>
             <answer>A</answer>
-            <explanation>Energy swaps between E-field and B-field.</explanation>
+            <explanation>In ideal LC oscillations, total electromagnetic energy is conserved and continuously exchanges between the electric field energy in the capacitor and magnetic field energy in the inductor, expressed as \(U = \frac{1}{2}CV^2 + \frac{1}{2}LI^2\).</explanation>
         </question>
         <question>
             <text>Transformer efficiency η = ____.</text>
             <option id="A">P_out / P_in</option>
             <option id="B">P_in / P_out</option>
+            <option id="C">P_loss / P_in</option>
+            <option id="D">P_in / P_loss</option>
             <answer>A</answer>
-            <explanation>Ratio of output power to input power.</explanation>
+            <explanation>Transformer efficiency \(\eta\) is defined as the ratio of useful output power to total input power, expressed as \(\eta = P_{\text{out}} / P_{\text{in}}\), representing the fraction of energy successfully transferred without losses.</explanation>
         </question>
         <question>
             <text>Eddy current loss in transformer is minimized by using ____.</text>
             <option id="A">Laminated core</option>
             <option id="B">Thick wires</option>
+            <option id="C">Copper windings</option>
+            <option id="D">Air core</option>
             <answer>A</answer>
-            <explanation>Breaks the large circulating paths.</explanation>
+            <explanation>Eddy current losses in transformer iron cores are minimized by using thin insulated laminations, which break up the large continuous circulating paths of induced currents by increasing core electrical resistance.</explanation>
         </question>
         <question>
             <text>Hysteresis loss in transformer is minimized by using ____.</text>
             <option id="A">Soft iron core</option>
             <option id="B">Lamination</option>
+            <option id="C">High resistance wire</option>
+            <option id="D">Solid steel core</option>
             <answer>A</answer>
-            <explanation>Soft iron has small hysteresis loop area.</explanation>
+            <explanation>Hysteresis loss in a transformer core is minimized by utilizing soft iron or specialized alloy materials that possess a narrow B-H curve and small hysteresis loop area, requiring minimal energy dissipation per magnetization cycle.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q50.svg</explanationImage>
         </question>
         <question>
             <text>Copper loss in transformer is due to ____ heating.</text>
             <option id="A">Joule (I^2 R)</option>
             <option id="B">Magnetic</option>
+            <option id="C">Dielectric</option>
+            <option id="D">Radiative</option>
             <answer>A</answer>
-            <explanation>Resistance of windings.</explanation>
+            <explanation>Copper loss in transformer windings is caused by Joule heating due to the finite electrical resistance of the copper wire, quantified by the power dissipation formula \(I^2 R\).</explanation>
         </question>
         <question>
             <text>Apparent power in AC circuit is ____.</text>
             <option id="A">V_rms * I_rms</option>
             <option id="B">V_peak * I_peak</option>
+            <option id="C">V_rms I_rms cos φ</option>
+            <option id="D">1/2 V_peak I_peak</option>
             <answer>A</answer>
-            <explanation>Volt-Ampere rating.</explanation>
+            <explanation>Apparent power in an AC circuit is the total power rating obtained simply by multiplying root-mean-square voltage by root-mean-square current, i.e., \(S = V_{\text{rms}} I_{\text{rms}}\), measured in Volt-Amperes.</explanation>
         </question>
         <question>
             <text>True power in AC circuit is ____.</text>
             <option id="A">V_rms I_rms cos φ</option>
             <option id="B">V_rms I_rms</option>
+            <option id="C">V_peak I_peak sin φ</option>
+            <option id="D">V_rms I_rms sin φ</option>
             <answer>A</answer>
-            <explanation>Actual power consumed (W).</explanation>
+            <explanation>True (or real) power consumed in an AC circuit accounts for the phase difference between voltage and current, given by \(P = V_{\text{rms}} I_{\text{rms}} \cos \phi\), because only the in-phase component does actual work.</explanation>
         </question>
         <question>
             <text>If alternating current is I = sin(100πt), its frequency is ____ Hz.</text>
             <option id="A">50</option>
             <option id="B">100</option>
+            <option id="C">25</option>
+            <option id="D">200</option>
             <answer>A</answer>
-            <explanation>ω = 100π = 2πf.</explanation>
+            <explanation>Comparing the given current equation \(I = \sin(100\pi t)\) with the standard form \(I = I_0 \sin(\omega t)\), we find angular frequency \(\omega = 100\pi\). Since \(\omega = 2\pi f\), frequency \(f = 100\pi / (2\pi) = 50\text{ Hz}\).</explanation>
         </question>
         <question>
             <text>If frequency of AC is doubled, inductive reactance Xl ____.</text>
             <option id="A">Doubles</option>
             <option id="B">Halves</option>
+            <option id="C">Remains same</option>
+            <option id="D">Quadruples</option>
             <answer>A</answer>
-            <explanation>Xl ∝ f.</explanation>
+            <explanation>Inductive reactance is given by \(X_L = \omega L = 2\pi f L\), meaning it is directly proportional to frequency \(f\). Therefore, if the frequency of the AC source is doubled, the inductive reactance \(X_L\) also doubles.</explanation>
         </question>
         <question>
             <text>If frequency of AC is doubled, capacitive reactance Xc ____.</text>
             <option id="A">Halves</option>
             <option id="B">Doubles</option>
+            <option id="C">Remains same</option>
+            <option id="D">Quadruples</option>
             <answer>A</answer>
-            <explanation>Xc ∝ 1/f.</explanation>
+            <explanation>Capacitive reactance is given by \(X_C = 1 / (\omega C) = 1 / (2\pi f C)\), showing it is inversely proportional to frequency \(f\). Thus, when the AC frequency is doubled, the capacitive reactance \(X_C\) is halved.</explanation>
         </question>
         <question>
             <text>Impedance Z of series RC circuit is ____.</text>
             <option id="A">√(R^2 + Xc^2)</option>
             <option id="B">R + Xc</option>
+            <option id="C">R - Xc</option>
+            <option id="D">\(\sqrt{R^2 - X_C^2}\)</option>
             <answer>A</answer>
-            <explanation>Pythagorean sum in phasor diagram.</explanation>
+            <explanation>In a series RC circuit, resistance and capacitive reactance are perpendicular in the phasor impedance diagram, so total impedance is obtained by Pythagorean addition: \(Z = \sqrt{R^2 + X_C^2}\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q57.svg</explanationImage>
         </question>
         <question>
             <text>Impedance Z of series RL circuit is ____.</text>
             <option id="A">√(R^2 + Xl^2)</option>
             <option id="B">R + Xl</option>
+            <option id="C">\(\sqrt{X_L^2 - R^2}\)</option>
+            <option id="D">R - Xl</option>
             <answer>A</answer>
-            <explanation>Phasor summation.</explanation>
+            <explanation>In a series RL circuit, resistance and inductive reactance form perpendicular components in the impedance phasor diagram, yielding total impedance \(Z = \sqrt{R^2 + X_L^2}\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q58.svg</explanationImage>
         </question>
         <question>
             <text>A virtual current of 4A flows in a circuit. Peak current is ____ A.</text>
             <option id="A">4√2</option>
             <option id="B">4</option>
+            <option id="C">2√2</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>I_rms (virtual) = I₀ / √2.</explanation>
+            <explanation>The virtual (RMS) current is related to the peak current by \(I_{\text{rms}} = I_0 / \sqrt{2}\). Given \(I_{\text{rms}} = 4\text{ A}\), the peak current is \(I_0 = 4\sqrt{2}\text{ A}\).</explanation>
         </question>
         <question>
             <text>Can a choking coil be used to control DC current?</text>
             <option id="A">No (acts as simple resistor)</option>
             <option id="B">Yes</option>
+            <option id="C">Only at high voltage</option>
+            <option id="D">Yes, by blocking current</option>
             <answer>A</answer>
-            <explanation>Reactance Xl = 0 for DC.</explanation>
+            <explanation>A choking coil (inductor) has inductive reactance \(X_L = 2\pi f L\). For direct current (DC), frequency \(f = 0\), making \(X_L = 0\), so an ideal inductor acts as a simple zero-resistance conductor rather than blocking DC.</explanation>
         </question>
         <question>
             <text>DC ammeter reads ____ for an AC current.</text>
             <option id="A">Zero</option>
             <option id="B">RMS value</option>
+            <option id="C">Peak value</option>
+            <option id="D">Average rect value</option>
             <answer>A</answer>
-            <explanation>Average value over full cycle is zero.</explanation>
+            <explanation>A standard moving-coil DC ammeter responds to the average value of current over a full cycle. Since a symmetrical sinusoidal alternating current has a zero average value over a complete period, the DC ammeter reads zero.</explanation>
         </question>
         <question>
             <text>Is it possible for RMS current to be greater than Peak current?</text>
             <option id="A">No (always smaller)</option>
             <option id="B">Yes</option>
+            <option id="C">Only at resonance</option>
+            <option id="D">Equal at high frequency</option>
             <answer>A</answer>
-            <explanation>I_rms = 0.707 I₀.</explanation>
+            <explanation>The root-mean-square (RMS) current is defined as \(I_{\text{rms}} = I_0 / \sqrt{2} \approx 0.707 I_0\), which is always strictly smaller than the peak current \(I_0\).</explanation>
         </question>
         <question>
             <text>Phasor for voltage across inductor is ____ of current phasor.</text>
             <option id="A">90° ahead</option>
             <option id="B">90° behind</option>
+            <option id="C">In phase</option>
+            <option id="D">180° out of phase</option>
             <answer>A</answer>
-            <explanation>ELI: Voltage leads current in inductor.</explanation>
+            <explanation>In an inductive AC circuit, the voltage phasor leads the current phasor by a phase angle of \(90^\circ\), famously remembered by the mnemonic ELI.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q63.svg</explanationImage>
         </question>
         <question>
             <text>Phasor for voltage across capacitor is ____ of current phasor.</text>
             <option id="A">90° behind</option>
             <option id="B">90° ahead</option>
+            <option id="C">In phase</option>
+            <option id="D">180° out of phase</option>
             <answer>A</answer>
-            <explanation>ICE: Current leads voltage in capacitor.</explanation>
+            <explanation>In a capacitive AC circuit, the current phasor leads the voltage phasor by \(90^\circ\), which equivalently means the voltage phasor lags behind the current phasor by \(90^\circ\) (mnemonic ICE).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q64.svg</explanationImage>
         </question>
         <question>
             <text>Reactance of an inductor to steady DC is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Infinity</option>
+            <option id="C">\(\omega L\)</option>
+            <option id="D">\(\frac{1}{\omega C}\)</option>
             <answer>A</answer>
-            <explanation>ω = 0 implies Xl = 0.</explanation>
+            <explanation>For steady DC, frequency \(f = 0\), so angular frequency \(\omega = 0\). The inductive reactance is given by \(X_L = \omega L\), which evaluates to zero, allowing DC to pass without opposition.</explanation>
         </question>
         <question>
             <text>Reactance of a capacitor to steady DC is ____.</text>
             <option id="A">Infinity</option>
             <option id="B">Zero</option>
+            <option id="C">\(\omega C\)</option>
+            <option id="D">\(\frac{1}{\omega L}\)</option>
             <answer>A</answer>
-            <explanation>Acts as an open circuit.</explanation>
+            <explanation>For steady DC, frequency \(f = 0\), so angular frequency \(\omega = 0\). The capacitive reactance is \(X_C = \frac{1}{\omega C}\), which becomes infinite, acting as an open circuit that blocks DC completely.</explanation>
         </question>
         <question>
             <text>Does resonance occur in parallel LCR?</text>
             <option id="A">Yes (Rejector circuit)</option>
             <option id="B">No</option>
+            <option id="C">Yes (Acceptor circuit)</option>
+            <option id="D">Only with DC source</option>
             <answer>A</answer>
-            <explanation>Impedance is maximum at resonance.</explanation>
+            <explanation>Yes, parallel LCR circuits exhibit resonance, acting as a rejector circuit (or current resonance circuit) where the impedance is maximum and the current from the source is minimum at resonance.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q67.svg</explanationImage>
         </question>
         <question>
             <text>Series resonance circuit is called ____ circuit.</text>
             <option id="A">Acceptor</option>
             <option id="B">Rejector</option>
+            <option id="C">Oscillator</option>
+            <option id="D">Rectifier</option>
             <answer>A</answer>
-            <explanation>Passes maximum current at resonant frequency.</explanation>
+            <explanation>A series resonance circuit is called an acceptor circuit because it offers minimum impedance and accepts/passes maximum current at the resonant frequency \(f_r = \frac{1}{2\pi\sqrt{LC}}\).</explanation>
         </question>
         <question>
             <text>In LC oscillations, frequency of energy swap is ____.</text>
             <option id="A">2f (f is current frequency)</option>
             <option id="B">f</option>
+            <option id="C">\(\frac{f}{2}\)</option>
+            <option id="D">4f</option>
             <answer>A</answer>
-            <explanation>Energy reaches peak twice per current cycle.</explanation>
+            <explanation>In LC oscillations, electrical energy in the capacitor and magnetic energy in the inductor swap back and forth twice during each full cycle of the alternating current, making the frequency of energy exchange \(2f\).</explanation>
         </question>
         <question>
             <text>Value of Vs/Vp for step-down transformer is ____.</text>
             <option id="A">&lt; 1</option>
             <option id="B">&gt; 1</option>
+            <option id="C">Equal to 1</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Secondary voltage is lower.</explanation>
+            <explanation>For a step-down transformer, the secondary voltage \(V_s\) is less than the primary voltage \(V_p\), as the number of turns in the secondary coil is smaller than in the primary coil, giving \(\frac{V_s}{V_p} &lt; 1\).</explanation>
         </question>
         <question>
             <text>Unit of time constant τ = RC is ____.</text>
             <option id="A">Second (s)</option>
             <option id="B">Inverse Second</option>
+            <option id="C">Ohm-Farad</option>
+            <option id="D">Second per ohm</option>
             <answer>A</answer>
-            <explanation>Standard decay parameter.</explanation>
+            <explanation>The time constant of an RC circuit is given by \(\tau = RC\), where resistance \(R\) is in ohms and capacitance \(C\) is in farads, dimensionally reducing to seconds (\(s\)), representing the exponential decay time.</explanation>
         </question>
         <question>
             <text>Unit of factor ωL / R is ____.</text>
             <option id="A">Dimensionless</option>
             <option id="B">Second</option>
+            <option id="C">Ohm</option>
+            <option id="D">Henry</option>
             <answer>A</answer>
-            <explanation>Ratio of two impedances.</explanation>
+            <explanation>The term \(\omega L\) is inductive reactance (measured in ohms) and \(R\) is resistance (measured in ohms). Their ratio \(\frac{\omega L}{R}\) is the ratio of two like physical quantities, making it completely dimensionless.</explanation>
         </question>
         <question>
             <text>Alternating EMF produced by inductor is V = ____.</text>
             <option id="A">- L (dI/dt)</option>
             <option id="B">- L I</option>
+            <option id="C">- L \(\int I dt\)</option>
+            <option id="D">- L \(\frac{d^2I}{dt^2}\)</option>
             <answer>A</answer>
-            <explanation>Standard back-EMF formula.</explanation>
+            <explanation>According to Faraday's law of electromagnetic induction, the self-induced back-EMF produced in an inductor carrying a changing current is given by the standard formula \(V = -L\frac{dI}{dt}\).</explanation>
         </question>
         <question>
             <text>Current in a purely resistive circuit V=V₀sin(ωt) is I = ____.</text>
             <option id="A">(V₀/R) sin(ωt)</option>
             <option id="B">(V₀/R) cos(ωt)</option>
+            <option id="C">\((V_0/R)\sin(\omega t + \pi/2)\)</option>
+            <option id="D">\(V_0 R \sin(\omega t)\)</option>
             <answer>A</answer>
-            <explanation>Ohm's law for AC.</explanation>
+            <explanation>In a purely resistive AC circuit, the alternating voltage \(V = V_0\sin(\omega t)\) and current are in same phase. Applying Ohm's law, the instantaneous current is \(I = \frac{V_0}{R}\sin(\omega t)\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q74.svg</explanationImage>
         </question>
         <question>
             <text>A capacitor of 1 F is huge. For Xc=1Ω at 50Hz, C must be ____.</text>
             <option id="A">3.18 mF</option>
             <option id="B">1 mF</option>
+            <option id="C">6.36 mF</option>
+            <option id="D">31.8 mF</option>
             <answer>A</answer>
-            <explanation>C = 1 / (2π * 50 * 1).</explanation>
+            <explanation>Using the capacitive reactance formula \(X_C = \frac{1}{2\pi f C}\), for \(X_C = 1\,\Omega\) and \(f = 50\,\text{Hz}\), we get \(C = \frac{1}{2\pi \times 50 \times 1} \approx 3.18 \times 10^{-3}\,\text{F} = 3.18\,\text{mF}\).</explanation>
         </question>
         <question>
             <text>Inductor is used to reduce ____ component of a signal.</text>
             <option id="A">AC (High frequency)</option>
             <option id="B">DC</option>
+            <option id="C">Low frequency AC</option>
+            <option id="D">All frequencies equally</option>
             <answer>A</answer>
-            <explanation>Reactance increases with frequency.</explanation>
+            <explanation>An inductor offers high reactance \(X_L = \omega L\) at high frequencies because its opposition increases directly with frequency, making it ideal for blocking or reducing high-frequency AC components.</explanation>
         </question>
         <question>
             <text>Capacitor is used to reduce ____ component of a signal.</text>
             <option id="A">DC (Blocking)</option>
             <option id="B">AC</option>
+            <option id="C">High frequency AC</option>
+            <option id="D">Eddy current losses</option>
             <answer>A</answer>
-            <explanation>Passes AC, blocks DC.</explanation>
+            <explanation>A capacitor offers infinite reactance at zero frequency (\(f = 0\) for DC) and low reactance at high frequencies, effectively acting as a DC block while passing AC signals.</explanation>
         </question>
         <question>
             <text>Energy loss in transformer core as humming sound is due to ____.</text>
             <option id="A">Magnetostriction</option>
             <option id="B">Copper heating</option>
+            <option id="C">Eddy currents</option>
+            <option id="D">Hysteresis loss</option>
             <answer>A</answer>
-            <explanation>Vibration of core material in magnetic field.</explanation>
+            <explanation>The humming sound in a transformer core is caused by magnetostriction, a phenomenon where the magnetic core physically expands and contracts periodically under the alternating magnetic field.</explanation>
         </question>
         <question>
             <text>Flux leakage in transformer is reduced by ____ coils.</text>
             <option id="A">Winding one over another</option>
             <option id="B">Increasing air gap</option>
+            <option id="C">Using laminated core</option>
+            <option id="D">Using thick copper wires</option>
             <answer>A</answer>
-            <explanation>Maximizes the mutual inductance M.</explanation>
+            <explanation>Flux leakage in a transformer is minimized by winding the secondary coil directly over the primary coil (or sandwiching them), which ensures maximum magnetic linkage and mutual inductance \(M\).</explanation>
         </question>
         <question>
             <text>Inductor resists current ____.</text>
             <option id="A">Changes (Transient)</option>
             <option id="B">Flow (Steady)</option>
+            <option id="C">High frequencies only</option>
+            <option id="D">Constant AC magnitude</option>
             <answer>A</answer>
-            <explanation>Lenz's law in circuit form.</explanation>
+            <explanation>By Lenz's law, an inductor generates a back-EMF that opposes any change in current with respect to time (transient changes), while offering negligible resistance to steady DC flow.</explanation>
         </question>
         <question id="gen_phy_ac_lcr_1">
             <text>For the series LCR phasor diagram shown (R = 60 Ω, X_L = 120 Ω, X_C = 40 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -725,7 +885,7 @@
             <option id="C">0.38</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 80 Ω, Z = √(60² + 80²) = 100 Ω. cos φ = R/Z = 0.6.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |120 - 40| = 80\,\Omega\). Impedance \(Z = \sqrt{R^2 + (X_L - X_C)^2} = \sqrt{60^2 + 80^2} = 100\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{60}{100} = 0.6\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_3">
             <text>For the series LCR phasor diagram shown (R = 80 Ω, X_L = 100 Ω, X_C = 40 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -735,7 +895,7 @@
             <option id="C">0.57</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 60 Ω, Z = √(80² + 60²) = 100 Ω. cos φ = R/Z = 0.8.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |100 - 40| = 60\,\Omega\). Impedance \(Z = \sqrt{80^2 + 60^2} = 100\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{80}{100} = 0.8\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_5">
             <text>For the series LCR phasor diagram shown (R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -745,7 +905,7 @@
             <option id="C">0.25</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 40 Ω, Z = √(30² + 40²) = 50 Ω. cos φ = R/Z = 0.6.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |80 - 40| = 40\,\Omega\). Impedance \(Z = \sqrt{30^2 + 40^2} = 50\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{30}{50} = 0.6\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_7">
             <text>For the series LCR phasor diagram shown (R = 40 Ω, X_L = 70 Ω, X_C = 40 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -755,7 +915,7 @@
             <option id="C">0.36</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 30 Ω, Z = √(40² + 30²) = 50 Ω. cos φ = R/Z = 0.8.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |70 - 40| = 30\,\Omega\). Impedance \(Z = \sqrt{40^2 + 30^2} = 50\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{40}{50} = 0.8\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_9">
             <text>For the series LCR phasor diagram shown (R = 50 Ω, X_L = 170 Ω, X_C = 50 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -795,7 +955,7 @@
             <option id="C">0.25</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 80 Ω, Z = √(60² + 80²) = 100 Ω. cos φ = R/Z = 0.6.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |160 - 80| = 80\,\Omega\). Impedance \(Z = \sqrt{60^2 + 80^2} = 100\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{60}{100} = 0.6\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_17">
             <text>For the series LCR phasor diagram shown (R = 80 Ω, X_L = 140 Ω, X_C = 80 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -805,7 +965,7 @@
             <option id="C">0.36</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Net reactance |X_L - X_C| = 60 Ω, Z = √(80² + 60²) = 100 Ω. cos φ = R/Z = 0.8.</explanation>
+            <explanation>For the given series LCR circuit, net reactance \(|X_L - X_C| = |140 - 80| = 60\,\Omega\). Impedance \(Z = \sqrt{80^2 + 60^2} = 100\,\Omega\). The power factor is \(\cos\phi = \frac{R}{Z} = \frac{80}{100} = 0.8\).</explanation>
         </question>
         <question id="gen_phy_ac_lcr_19">
             <text>For the series LCR phasor diagram shown (R = 100 Ω, X_L = 340 Ω, X_C = 100 Ω), calculate the power factor cos φ of the circuit.</text>
@@ -843,274 +1003,350 @@
             <text>In an LCR circuit, the voltage across L, C and R are 40V, 10V and 40V respectively. The RMS voltage of the source is ____ V.</text>
             <option id="A">50</option>
             <option id="B">90</option>
+            <option id="C">40</option>
+            <option id="D">30</option>
             <answer>A</answer>
-            <explanation>V = √[Vr^2 + (Vl-Vc)^2] = √[40^2 + (40-10)^2] = √[1600 + 900] = 50 V.</explanation>
+            <explanation>The source RMS voltage in a series LCR circuit is given by \(V = \sqrt{V_R^2 + (V_L - V_C)^2}\). Substituting \(V_R = 40\,\text{V}\), \(V_L = 40\,\text{V}\), and \(V_C = 10\,\text{V}\) gives \(V = \sqrt{40^2 + (40-10)^2} = \sqrt{1600 + 900} = 50\,\text{V}\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q81.svg</explanationImage>
         </question>
         <question>
             <text>At resonance, the phase difference between current and source voltage in LCR is ____.</text>
             <option id="A">0°</option>
             <option id="B">90°</option>
+            <option id="C">180°</option>
+            <option id="D">45°</option>
             <answer>A</answer>
-            <explanation>Net reactance is zero, circuit is purely resistive.</explanation>
+            <explanation>At electrical resonance in an LCR circuit, inductive reactance equals capacitive reactance (\(X_L = X_C\)), so net reactance is zero and the phase difference between current and source voltage is \(0^\circ\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q82.svg</explanationImage>
         </question>
         <question>
             <text>A 200V, 50Hz AC source is connected to a 100Ω resistor. The peak voltage is ____ V.</text>
             <option id="A">282.8</option>
             <option id="B">200</option>
+            <option id="C">141.4</option>
+            <option id="D">400</option>
             <answer>A</answer>
-            <explanation>V₀ = V_rms * √2 = 200 * 1.414 = 282.8 V.</explanation>
+            <explanation>The peak voltage in an AC circuit is related to the RMS voltage by the relation \(V_0 = V_{\text{rms}} \sqrt{2}\). Substituting \(V_{\text{rms}} = 200\text{ V}\), we get \(V_0 = 200 \times 1.414 = 282.8\text{ V}\). This fundamental relation stems from the root-mean-square definition of sinusoidal waveforms.</explanation>
         </question>
         <question>
             <text>An AC voltage V = 100 sin(100t) is applied to an inductor L=1H. The peak current is ____ A.</text>
             <option id="A">1</option>
             <option id="B">100</option>
+            <option id="C">0.01</option>
+            <option id="D">1.414</option>
             <answer>A</answer>
-            <explanation>I₀ = V₀ / ωL = 100 / (100 * 1) = 1 A.</explanation>
+            <explanation>In a purely inductive AC circuit, the peak current is given by \(I_0 = \frac{V_0}{\omega L}\). Given \(V_0 = 100\text{ V}\), \(\omega = 100\text{ rad/s}\), and \(L = 1\text{ H}\), the peak current evaluates to \(I_0 = \frac{100}{100 \times 1} = 1\text{ A}\). Inductive reactance \(X_L = \omega L\) impedes current flow in the inductor.</explanation>
         </question>
         <question>
             <text>In an LCR circuit, R=10Ω, Xl=100Ω, Xc=100Ω. The impedance is ____ Ω.</text>
             <option id="A">10</option>
             <option id="B">210</option>
+            <option id="C">141.4</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Resonance condition: Z = R.</explanation>
+            <explanation>The impedance of a series LCR circuit is given by \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). At resonance, inductive reactance equals capacitive reactance (\(X_L = X_C\)), which makes the reactive term zero, simplifying the impedance directly to \(Z = R = 10\ \Omega\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q85.svg</explanationImage>
         </question>
         <question>
             <text>The instantaneous power in an AC circuit is ____ over time.</text>
             <option id="A">Fluctuating</option>
             <option id="B">Constant</option>
+            <option id="C">Zero always</option>
+            <option id="D">Linearly increasing</option>
             <answer>A</answer>
-            <explanation>P(t) = V(t)I(t) varies sinusoidally at twice the frequency.</explanation>
+            <explanation>The instantaneous power in an AC circuit is given by \(P(t) = V(t)I(t)\), which fluctuates over time and varies sinusoidally at twice the supply frequency due to the product of sine waves. The average power over a complete cycle, however, depends on the phase angle.</explanation>
         </question>
         <question>
             <text>A transformer has Np=50 and Ns=1000. If Vp=200V, then Vs = ____ V.</text>
             <option id="A">4000</option>
             <option id="B">400</option>
+            <option id="C">10000</option>
+            <option id="D">100</option>
             <answer>A</answer>
-            <explanation>Vs = Vp * (Ns/Np) = 200 * (1000/50) = 4000 V.</explanation>
+            <explanation>In an ideal transformer, the voltage ratio is directly proportional to the turns ratio: \(\frac{V_s}{V_p} = \frac{N_s}{N_p}\). Substituting \(V_p = 200\text{ V}\), \(N_p = 50\), and \(N_s = 1000\), we get \(V_s = 200 \times \left(\frac{1000}{50}\right) = 4000\text{ V}\).</explanation>
         </question>
         <question>
             <text>Does the power factor of a circuit depend on frequency of the source?</text>
             <option id="A">Yes (through Xl and Xc)</option>
             <option id="B">No</option>
+            <option id="C">Only in purely resistive circuits</option>
+            <option id="D">Only at zero frequency</option>
             <answer>A</answer>
-            <explanation>cos φ = R / √[R^2 + (ωL - 1/ωC)^2].</explanation>
+            <explanation>The power factor of an AC circuit is given by \(\cos \phi = \frac{R}{Z} = \frac{R}{\sqrt{R^2 + (\omega L - 1/\omega C)^2}}\). Since both inductive reactance \(X_L = \omega L\) and capacitive reactance \(X_C = \frac{1}{\omega C}\) depend directly on the angular frequency \(\omega\), the power factor inherently depends on the source frequency.</explanation>
         </question>
         <question>
             <text>In an ideal LC circuit, what is the frequency of energy oscillation?</text>
             <option id="A">1 / [2π √(LC)]</option>
             <option id="B">√(LC) / 2π</option>
+            <option id="C">2π √(LC)</option>
+            <option id="D">1 / [√(LC)]</option>
             <answer>A</answer>
-            <explanation>Derived from conservation of energy and dU/dt = 0.</explanation>
+            <explanation>In an ideal LC circuit, electrical and magnetic energies oscillate back and forth without dissipation. The angular frequency of this oscillation is derived from energy conservation and differential equations as \(\omega = \frac{1}{\sqrt{LC}}\), giving the frequency \(f = \frac{1}{2\pi \sqrt{LC}}\).</explanation>
         </question>
         <question>
             <text>Unit of 1 / √(μ₀ε₀) is same as ____.</text>
             <option id="A">Velocity (m/s)</option>
             <option id="B">Acceleration</option>
+            <option id="C">Electric field intensity</option>
+            <option id="D">Magnetic flux density</option>
             <answer>A</answer>
-            <explanation>Represents speed of light in vacuum.</explanation>
+            <explanation>According to Maxwell's equations and electromagnetic wave theory, the speed of light in vacuum is given by \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\). Thus, the unit of \(\frac{1}{\sqrt{\mu_0 \varepsilon_0}}\) is identical to velocity or speed, measured in meters per second (m/s).</explanation>
         </question>
         <question>
             <text>Sharpness of resonance in LCR circuit is increased by ____ R.</text>
             <option id="A">Decreasing</option>
             <option id="B">Increasing</option>
+            <option id="C">Doubling inductance</option>
+            <option id="D">Removing capacitance</option>
             <answer>A</answer>
-            <explanation>Q = (1/R)√(L/C).</explanation>
+            <explanation>The sharpness of resonance, measured by the quality factor \(Q\), is given by \(Q = \frac{1}{R}\sqrt{\frac{L}{C}}\) or \(\frac{\omega_0 L}{R}\). Decreasing the resistance \(R\) decreases damping in the circuit, which makes the resonance curve narrower and sharper, thereby increasing the selectivity.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q91.svg</explanationImage>
         </question>
         <question>
             <text>Can we use a transformer to step up the frequency of AC?</text>
             <option id="A">No (frequency remains same)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, if turns ratio exceeds unity</option>
+            <option id="D">Only for step-down transformers</option>
             <answer>A</answer>
-            <explanation>Frequency is determined by the source.</explanation>
+            <explanation>A transformer works on the principle of electromagnetic induction and changes voltage and current levels via mutual induction, but it cannot alter the frequency of the alternating current. The output frequency is entirely determined by the AC source frequency.</explanation>
         </question>
         <question>
             <text>The voltage in AC circuit is V = 20 sin(ωt + π/6). Current is I = 10 sin(ωt - π/6). Power factor is ____.</text>
             <option id="A">0.5</option>
             <option id="B">0.866</option>
+            <option id="C">1.0</option>
+            <option id="D">0.0</option>
             <answer>A</answer>
-            <explanation>φ = (π/6) - (-π/6) = π/3 = 60°. cos 60 = 0.5.</explanation>
+            <explanation>The phase difference \(\phi\) between the voltage \(V = V_0 \sin(\omega t + \pi/6)\) and current \(I = I_0 \sin(\omega t - \pi/6)\) is \(\Delta \phi = (\pi/6) - (-\pi/6) = \pi/3\). The power factor is \(\cos(\pi/3) = \cos(60^\circ) = 0.5\).</explanation>
         </question>
         <question>
             <text>An AC generator produces voltage V₀. If speed of rotation is doubled, new peak voltage is ____.</text>
             <option id="A">2 V₀</option>
             <option id="B">V₀</option>
+            <option id="C">4 V₀</option>
+            <option id="D">0.5 V₀</option>
             <answer>A</answer>
-            <explanation>e₀ = NBAω. ω is doubled.</explanation>
+            <explanation>The induced peak voltage in an AC generator is given by \(e_0 = NBA\omega\), where \(\omega\) is the angular speed of rotation. If the rotational speed is doubled (\(\omega' = 2\omega\)), the new peak voltage becomes directly proportional, resulting in \(2V_0\).</explanation>
         </question>
         <question>
             <text>A 110V AC supply has a peak voltage of approx ____ V.</text>
             <option id="A">155</option>
             <option id="B">110</option>
+            <option id="C">78</option>
+            <option id="D">220</option>
             <answer>A</answer>
-            <explanation>110 * √2 ≈ 155.5 V.</explanation>
+            <explanation>The peak voltage of an AC supply is related to its RMS voltage by \(V_0 = V_{\text{rms}} \sqrt{2}\). For a \(110\text{ V}\) RMS supply, \(V_0 = 110 \times 1.414 \approx 155.5\text{ V}\), which rounds to approximately \(155\text{ V}\). Dividing by \(\sqrt{2}\) gives the trap value \(78\text{ V}\), while doubling gives \(220\text{ V}\).</explanation>
         </question>
         <question>
             <text>Displacement current Id leads to ____ around the plates of charging capacitor.</text>
             <option id="A">Magnetic field</option>
             <option id="B">Gravitational field</option>
+            <option id="C">Electrostatic field</option>
+            <option id="D">Thermal radiation</option>
             <answer>A</answer>
-            <explanation>Maxwell's addition to Ampere's Law.</explanation>
+            <explanation>Displacement current \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) arises from a time-varying electric flux between the plates of a charging capacitor. By the Ampere-Maxwell law \(\oint \vec{B}\cdot d\vec{l} = \mu_0(I_c + I_d)\), this changing flux produces a magnetic field around the capacitor just like a conduction current. It does not generate an electrostatic field or thermal radiation.</explanation>
         </question>
         <question>
             <text>Is it possible for a LCR circuit to have current leading voltage?</text>
             <option id="A">Yes (if Xc &gt; Xl)</option>
             <option id="B">No</option>
+            <option id="C">Only at resonance (when Xc = Xl)</option>
+            <option id="D">Only if inductive reactance dominates (Xl &gt; Xc)</option>
             <answer>A</answer>
-            <explanation>Circuit becomes capacitive in nature.</explanation>
+            <explanation>In a series LCR circuit, the phase angle between voltage and current is given by \(\tan\phi = \frac{X_L - X_C}{R}\). When capacitive reactance exceeds inductive reactance (\(X_C &gt; X_L\)), the circuit behaves capacitively and the current leads the voltage. At resonance (\(X_L = X_C\)) they are in phase, while for \(X_L &gt; X_C\) the current lags.</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q97.svg</explanationImage>
         </question>
         <question>
             <text>The unit of reactance is same as the unit of ____.</text>
             <option id="A">Resistance</option>
             <option id="B">Capacitance</option>
+            <option id="C">Inductance</option>
+            <option id="D">Conductance</option>
             <answer>A</answer>
-            <explanation>Both measured in Ohms.</explanation>
+            <explanation>Inductive reactance (\(X_L = \omega L\)) and capacitive reactance (\(X_C = \frac{1}{\omega C}\)) both measure opposition to alternating current via \(V_{\text{rms}} = I_{\text{rms}} X\). Therefore, reactance has the same SI unit as resistance, namely the ohm (\(\Omega\)). Capacitance is measured in farads, inductance in henrys, and conductance in siemens.</explanation>
         </question>
         <question>
             <text>Power factor is maximum for ____ circuit.</text>
             <option id="A">Purely resistive</option>
             <option id="B">Purely inductive</option>
+            <option id="C">Purely capacitive</option>
+            <option id="D">Series RL</option>
             <answer>A</answer>
-            <explanation>cos φ = 1.</explanation>
+            <explanation>The power factor of an AC circuit is \(\cos\phi = \frac{R}{Z}\), where \(\phi\) is the phase angle between voltage and current. In a purely resistive circuit, voltage and current are in phase (\(\phi = 0^\circ\)), yielding the maximum possible value \(\cos 0^\circ = 1\). Purely inductive and capacitive circuits have \(\cos\phi = 0\), while a series RL circuit has \(0 &lt; \cos\phi &lt; 1\).</explanation>
         </question>
         <question>
             <text>Unit of LC is ____.</text>
             <option id="A">Second^2</option>
             <option id="B">Second</option>
+            <option id="C">Second^-1</option>
+            <option id="D">Second^-2</option>
             <answer>A</answer>
-            <explanation>From ω = 1/√(LC).</explanation>
+            <explanation>The angular frequency of an LC oscillator is \(\omega = \frac{1}{\sqrt{LC}}\), so \(\sqrt{LC} = \frac{1}{\omega} = \frac{T}{2\pi}\) has dimensions of time (second). Squaring both sides gives \(LC = \frac{1}{\omega^2}\), whose SI unit is \(\text{second}^2\). Confusing \(LC\) with \(\sqrt{LC}\) gives \(\text{second}\), while inverting it gives \(\text{second}^{-2}\).</explanation>
         </question>
         <question>
             <text>A step-up transformer has 100% efficiency. If Vp=10V, Ip=2A and Vs=20V, then Is = ____ A.</text>
             <option id="A">1</option>
             <option id="B">4</option>
+            <option id="C">2</option>
+            <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>P_in = P_out. 10*2 = 20*Is.</explanation>
+            <explanation>For an ideal transformer with \(100\%\) efficiency, input power equals output power: \(V_p I_p = V_s I_s\). Substituting \(V_p = 10\text{ V}\), \(I_p = 2\text{ A}\), and \(V_s = 20\text{ V}\) gives \(10 \times 2 = 20 \times I_s\), yielding \(I_s = 1\text{ A}\). Incorrectly assuming \(I_s \propto V_s\) produces the trap option \(4\text{ A}\).</explanation>
         </question>
         <question>
             <text>Does an capacitor allow AC but block DC?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when the applied AC frequency is zero</option>
+            <option id="D">Only if the dielectric medium conducts steady DC</option>
             <answer>A</answer>
-            <explanation>High Xc for low f (DC), Low Xc for high f (AC).</explanation>
+            <explanation>Capacitive reactance is given by \(X_C = \frac{1}{2\pi f C}\). For steady direct current (DC), frequency \(f = 0\), making \(X_C = \infty\) so an ideal capacitor blocks steady DC. For alternating current (AC) with \(f &gt; 0\), \(X_C\) is finite, allowing AC to pass through the circuit.</explanation>
         </question>
         <question>
             <text>All questions follow 6-line XML schema.</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for numerical-type questions without options</option>
+            <option id="D">Only when metadata tags are omitted</option>
             <answer>A</answer>
-            <explanation>Schema compliance confirmed.</explanation>
+            <explanation>Standardized curriculum question banks enforce a uniform 6-line XML schema across all items to guarantee reliable parsing, validation, and rendering across delivery platforms. Partial or conditional application only for numerical items or omitted tags would break automated schema validation.</explanation>
         </question>
         <question>
             <text>Does the phase of current change in an AC circuit as it travels?</text>
             <option id="A">No (not significantly at these scales)</option>
             <option id="B">Yes</option>
+            <option id="C">Only across series resistors at low 50 Hz frequencies</option>
+            <option id="D">Only when peak current exceeds the RMS value</option>
             <answer>A</answer>
-            <explanation>Lumped element model assumption.</explanation>
+            <explanation>Under the lumped-element approximation used in standard AC circuits, physical wire lengths are negligible compared to the electromagnetic wavelength ($l \ll \lambda$), so current phase does not vary significantly along the circuit. At 50 Hz or typical lab scales, spatial phase variation is negligible regardless of peak-to-RMS ratios.</explanation>
         </question>
         <question>
             <text>Phase difference between Vr and source voltage at resonance is ____.</text>
             <option id="A">0</option>
             <option id="B">90</option>
+            <option id="C">180</option>
+            <option id="D">45</option>
             <answer>A</answer>
-            <explanation>Vr = V_source at resonance.</explanation>
+            <explanation>At resonance in a series LCR circuit, $X_L = X_C$, so the net reactance is zero and the source voltage equals the resistor voltage $V_R$. Because $V_R$ is in phase with current and total impedance is purely resistive, the phase difference is $0^\circ$. Traps like $90^\circ$ or $180^\circ$ apply to reactive voltages $V_L$ and $V_C$, not $V_R$.</explanation>
         </question>
         <question>
             <text>Unit of ω is ____.</text>
             <option id="A">rad / s</option>
             <option id="B">Hertz</option>
+            <option id="C">s</option>
+            <option id="D">rad</option>
             <answer>A</answer>
-            <explanation>Angular frequency.</explanation>
+            <explanation>Angular frequency $\omega = 2\pi f = \Delta\theta / \Delta t$ measures the rate of change of phase angle per unit time, giving the SI unit $\text{rad / s}$. Hertz ($\text{s}^{-1}$) is the unit of linear frequency $f$, while $\text{s}$ and $\text{rad}$ correspond to time period $T$ and phase angle $\theta$ respectively.</explanation>
         </question>
         <question>
             <text>Is it possible for a series LCR circuit to have Z &lt; R?</text>
             <option id="A">No (Z is always &gt;= R)</option>
             <option id="B">Yes</option>
+            <option id="C">Only when resonant</option>
+            <option id="D">Depends on frequency</option>
             <answer>A</answer>
-            <explanation>Z = √[R^2 + X_net^2].</explanation>
+            <explanation>In a series LCR circuit, the impedance is given by \(Z = \sqrt{R^2 + (X_L - X_C)^2}\). Since the reactance term \((X_L - X_C)^2\) is always non-negative, \(Z\) is always greater than or equal to \(R\), becoming equal to \(R\) only at resonance when \(X_L = X_C\).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q108.svg</explanationImage>
         </question>
         <question>
             <text>The instantaneous value of current is I = I₀ sin(ωt). What is I at t = T/4?</text>
             <option id="A">I₀</option>
             <option id="B">0</option>
+            <option id="C">I₀ / 2</option>
+            <option id="D">\(\sqrt{2} I_0\)</option>
             <answer>A</answer>
-            <explanation>ω(T/4) = (2π/T)(T/4) = π/2. sin(π/2) = 1.</explanation>
+            <explanation>Given the instantaneous current \(I = I_0 \sin(\omega t)\), at \(t = T/4\), the phase angle \(\omega t = \left(\frac{2\pi}{T}\right)\left(\frac{T}{4}\right) = \frac{\pi}{2}\). Substituting this gives \(I = I_0 \sin\left(\frac{\pi}{2}\right) = I_0\).</explanation>
         </question>
         <question>
             <text>Total power dissipation in LC oscillations is ideally ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Equal to IR</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>No resistance in ideal LC circuit.</explanation>
+            <explanation>An ideal LC circuit contains no resistive components to dissipate electrical energy as heat. Energy oscillates entirely between the electric field of the capacitor and the magnetic field of the inductor without any net power loss, making total power dissipation zero.</explanation>
         </question>
         <question>
             <text>Transformer cannot work on battery because battery provides ____.</text>
             <option id="A">Direct Current (DC)</option>
             <option id="B">High Voltage</option>
+            <option id="C">Alternating Current</option>
+            <option id="D">Low Frequency</option>
             <answer>A</answer>
-            <explanation>Need changing current for induction.</explanation>
+            <explanation>A transformer relies on electromagnetic induction, which requires a changing magnetic flux to induce an electromotive force in the secondary coil. A battery provides steady Direct Current (DC), producing a constant magnetic flux that cannot induce currents.</explanation>
         </question>
         <question>
             <text>Core of transformer is made of soft iron due to ____ retentivity.</text>
             <option id="A">High</option>
             <option id="B">Low</option>
+            <option id="C">Zero</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Easy to magnetize/demagnetize.</explanation>
+            <explanation>The core of a transformer is constructed from soft iron because it possesses high magnetic permeability and low retentivity. Low retentivity ensures that the core easily loses its magnetization when the alternating field reverses, minimizing hysteresis energy losses.</explanation>
         </question>
         <question>
             <text>Choke coil is purely ____ in ideal case.</text>
             <option id="A">Inductive</option>
             <option id="B">Resistive</option>
+            <option id="C">Capacitive</option>
+            <option id="D">Resonant</option>
             <answer>A</answer>
-            <explanation>To minimize power loss (RI^2).</explanation>
+            <explanation>An ideal choke coil has high inductance and negligible resistance, making it purely inductive. This ensures that the phase difference between voltage and current is nearly \(90^\circ\), keeping the power factor close to zero and minimizing power dissipation.</explanation>
         </question>
         <question>
             <text>Alternating Current frequency in USA is ____ Hz.</text>
             <option id="A">60</option>
             <option id="B">50</option>
+            <option id="C">100</option>
+            <option id="D">120</option>
             <answer>A</answer>
-            <explanation>Different global standard.</explanation>
+            <explanation>Electrical power standards vary globally based on historical grid setups; while Europe and much of the world operate at \(50\text{ Hz}\), the standard electrical grid frequency used across the United States is \(60\text{ Hz}\).</explanation>
         </question>
         <question>
             <text>Hot-wire instruments can be used for ____.</text>
             <option id="A">Both AC and DC</option>
             <option id="B">AC only</option>
+            <option id="C">DC only</option>
+            <option id="D">High frequency only</option>
             <answer>A</answer>
-            <explanation>Heating effect is independent of current direction.</explanation>
+            <explanation>Hot-wire instruments operate on the thermal heating effect of current (\(H = I^2 R t\)). Since the heat produced depends on the square of the current, it is independent of the direction of current flow, allowing accurate measurement of both AC and DC.</explanation>
         </question>
         <question>
             <text>Reactance of an inductor is ____ proportional to frequency.</text>
             <option id="A">Directly</option>
             <option id="B">Inversely</option>
+            <option id="C">Independent of</option>
+            <option id="D">Exponentially</option>
             <answer>A</answer>
-            <explanation>Xl = 2π f L.</explanation>
+            <explanation>The inductive reactance of an inductor is given by \(X_L = 2\pi f L\). Since \(X_L\) is directly proportional to the frequency \(f\), an increase in frequency causes a linear increase in the opposition offered by the inductor.</explanation>
         </question>
         <question>
             <text>Reactance of a capacitor is ____ proportional to frequency.</text>
             <option id="A">Inversely</option>
             <option id="B">Directly</option>
+            <option id="C">Independent of</option>
+            <option id="D">Linearly</option>
             <answer>A</answer>
-            <explanation>Xc = 1 / (2π f C).</explanation>
+            <explanation>The capacitive reactance of a capacitor is given by \(X_C = \frac{1}{2\pi f C}\). Since \(X_C\) is inversely proportional to the frequency \(f\), higher frequencies result in lower opposition to current flow through the capacitor.</explanation>
         </question>
         <question>
             <text>In LCR, at f = f₀, Vl and Vc are ____.</text>
             <option id="A">Equal and opposite (108° phase diff)</option>
             <option id="B">Equal and in phase</option>
+            <option id="C">Zero and in phase</option>
+            <option id="D">Unequal and quadrature</option>
             <answer>A</answer>
-            <explanation>Vl lags I by -90, Vc leads I by +90? No, ELI ICE. Vl leads by 90, Vc lags by 90. Diff is 180.</explanation>
+            <explanation>At the resonant frequency of an LCR circuit, the inductive reactance equals capacitive reactance (\(X_L = X_C\)), making the potential difference across the inductor and capacitor equal in magnitude but opposite in phase (\(180^\circ\) phase difference).</explanation>
             <explanationImage>/question-images/enriched/alternating_current/alternating_current_q118.svg</explanationImage>
         </question>
         <question>
             <text>At resonance, the circuit current is in phase with ____.</text>
             <option id="A">Source Voltage</option>
             <option id="B">Inductor Voltage</option>
+            <option id="C">Capacitor Voltage</option>
+            <option id="D">Reactance voltage</option>
             <answer>A</answer>
-            <explanation>Net reactance is zero.</explanation>
+            <explanation>At electrical resonance in an LCR circuit, the net reactance \(X_L - X_C\) becomes zero, leaving only the pure resistance \(R\). Consequently, the total impedance is purely resistive, and the circuit current is completely in phase with the source voltage.</explanation>
         </question>
     </hard>
 </chapter>

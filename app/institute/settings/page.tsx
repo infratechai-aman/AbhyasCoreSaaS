@@ -33,20 +33,21 @@ export default function InstituteSettingsPage() {
           </div>
           <div className="p-6 space-y-5">
             <div>
-              <label className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Institute Name</label>
-              <input type="text" defaultValue="" placeholder="Your Institute Name" className="w-full h-11 px-4 bg-slate-50 border border-slate-200 rounded-xl text-[13px] outline-none focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/5 transition-all" />
+              <label htmlFor="inst-setting-name" className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Institute Name</label>
+              <input id="inst-setting-name" type="text" defaultValue="" placeholder="Your Institute Name" className="w-full h-11 px-4 bg-slate-50 border border-slate-200 rounded-xl text-[13px] outline-none focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/5 transition-all" />
             </div>
             <div>
-              <label className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Email</label>
-              <input type="email" defaultValue={user?.email || ""} disabled className="w-full h-11 px-4 bg-slate-100 border border-slate-200 rounded-xl text-[13px] text-slate-400 outline-none cursor-not-allowed" />
+              <label htmlFor="inst-setting-email" className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Email</label>
+              <input id="inst-setting-email" type="email" defaultValue={user?.email || ""} disabled className="w-full h-11 px-4 bg-slate-100 border border-slate-200 rounded-xl text-[13px] text-slate-500 outline-none cursor-not-allowed" />
             </div>
             <div>
-              <label className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Phone / WhatsApp</label>
-              <input type="tel" defaultValue="" placeholder="+91 98765 43210" className="w-full h-11 px-4 bg-slate-50 border border-slate-200 rounded-xl text-[13px] outline-none focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/5 transition-all" />
+              <label htmlFor="inst-setting-phone" className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-2 block">Phone / WhatsApp</label>
+              <input id="inst-setting-phone" type="tel" defaultValue="" placeholder="+91 98765 43210" className="w-full h-11 px-4 bg-slate-50 border border-slate-200 rounded-xl text-[13px] outline-none focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/5 transition-all" />
             </div>
             <button
+              type="button"
               disabled={saving}
-              className="flex items-center justify-center gap-2 h-10 px-5 bg-indigo-600 text-white rounded-xl text-[13px] font-semibold shadow-[0_2px_8px_rgba(79,70,229,0.25)] hover:bg-indigo-700 transition-all disabled:opacity-50"
+              className="flex items-center justify-center gap-2 min-h-[44px] h-11 px-5 bg-indigo-600 text-white rounded-xl text-[13px] font-semibold shadow-[0_2px_8px_rgba(79,70,229,0.25)] hover:bg-indigo-700 transition-all disabled:opacity-50"
             >
               <Save className="w-4 h-4" />
               {saving ? "Saving..." : "Save Changes"}
@@ -65,12 +66,13 @@ export default function InstituteSettingsPage() {
             </div>
             <div className="p-6 space-y-4">
               <div className="p-4 bg-slate-50 border border-slate-100 rounded-xl">
-                <div className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-400 mb-1">Logged in as</div>
+                <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500 mb-1">Logged in as</div>
                 <div className="text-[13px] font-bold text-slate-900">{user?.email || "dev@demo.com"}</div>
               </div>
               <button
+                type="button"
                 onClick={handleLogout}
-                className="w-full flex items-center justify-center gap-2 py-3 border border-red-200 text-red-600 rounded-xl text-[13px] font-semibold hover:bg-red-50 transition-colors"
+                className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 border border-red-200 text-red-600 rounded-xl text-[13px] font-semibold hover:bg-red-50 transition-colors"
               >
                 <LogOut className="w-4 h-4" /> Sign Out
               </button>
@@ -90,8 +92,16 @@ export default function InstituteSettingsPage() {
                   <div className="text-[13px] font-medium text-slate-900">Email Notifications</div>
                   <div className="text-[12px] text-slate-500 mt-0.5">Get notified when students complete exams</div>
                 </div>
-                <button className="relative w-10 h-5 rounded-full bg-indigo-600 transition-all cursor-pointer">
-                  <span className="absolute top-0.5 left-[22px] w-4 h-4 rounded-full bg-white shadow-sm transition-all" />
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={true}
+                  aria-label="Toggle email notifications"
+                  className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center cursor-pointer"
+                >
+                  <span className="relative block w-11 h-6 rounded-full bg-indigo-600 transition-all">
+                    <span className="absolute top-1 left-[24px] w-4 h-4 rounded-full bg-white shadow-sm transition-all" />
+                  </span>
                 </button>
               </div>
             </div>

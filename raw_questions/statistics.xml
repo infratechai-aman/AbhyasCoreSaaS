@@ -8,7 +8,7 @@
             <option id="C">4</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>Sum/N.</explanation>
+            <explanation>The arithmetic mean of a dataset is computed by dividing the sum of all observations by the total count $N$. For the set $\{1, 2, 3, 4, 5\}$, the sum is 15 and $N = 5$, giving a mean of $15 / 5 = 3$. Incorrect options represent arithmetic errors or sum totals.</explanation>
         </question>
         <question>
             <text>Mean of first n natural numbers is:</text>
@@ -17,15 +17,16 @@
             <option id="C">n(n+1)/2</option>
             <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Sum/n.</explanation>
+            <explanation>The sum of the first $n$ natural numbers is given by $\frac{n(n+1)}{2}$. Dividing this sum by the number of observations $n$ yields the mean $\frac{n(n+1)}{2n} = \frac{n+1}{2}$. Other options confuse the sum formula or total count.</explanation>
         </question>
         <question>
             <text>Formula for mean deviation about mean xbar:</text>
             <option id="A">Sum|xi - xbar| / n</option>
             <option id="B">Sum(xi - xbar)^2 / n</option>
             <option id="C">Sum(xi - xbar)</option>
+            <option id="D">Sqrt(Sum(xi - xbar)^2 / n)</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Mean deviation about the mean $\bar{x}$ is defined as the sum of the absolute deviations of each observation from the mean divided by the total number of observations, expressed as $\sum |x_i - \bar{x}| / n$. Squaring deviations defines variance rather than mean absolute deviation.</explanation>
         </question>
         <question>
             <text>Standard Deviation sigma is:</text>
@@ -34,7 +35,7 @@
             <option id="C">Mean Absolute Deviation</option>
             <option id="D">Range</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Standard deviation $\sigma$ is defined as the positive square root of the variance, serving as a measure of dispersion in the same units as the data. Squaring variance or using range represents incorrect statistical definitions.</explanation>
         </question>
         <question>
             <text>Variance of data is always:</text>
@@ -43,7 +44,7 @@
             <option id="C">Zero</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Square based.</explanation>
+            <explanation>Variance involves squaring the deviations from the mean ($(x_i - \bar{x})^2$), and since the square of any real number is non-negative, the variance of any dataset is always greater than or equal to zero. Negative variance is mathematically impossible.</explanation>
         </question>
         <question>
             <text>Median of 2, 5, 1, 4, 3 is:</text>
@@ -52,7 +53,7 @@
             <option id="C">4</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Ordered: 1, 2, 3, 4, 5. Middle 3.</explanation>
+            <explanation>To find the median, arrange the observations in ascending order: $1, 2, 3, 4, 5$. For an odd number of observations ($n=5$), the median is the middle term, which is the 3rd observation, equal to 3. Incorrect choices select endpoints or calculation errors.</explanation>
         </question>
         <question>
             <text>Range of data 5, 10, 15, 20 is:</text>
@@ -61,15 +62,16 @@
             <option id="C">5</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>20 - 5 = 15.</explanation>
+            <explanation>The range of a dataset is the difference between the maximum and minimum observations. For data $5, 10, 15, 20$, the range is $20 - 5 = 15$. Distractors select the maximum value or individual elements instead of the difference.</explanation>
         </question>
         <question>
             <text>Mean deviation about median M:</text>
             <option id="A">Sum|xi - M| / n</option>
             <option id="B">Sum(xi - M)^2 / n</option>
             <option id="C">Sum(xi - M)</option>
+            <option id="D">B</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Mean deviation about the median $M$ is defined as the average of the absolute deviations of each data point from the median, given by $\sum |x_i - M| / n$. Using squared deviations corresponds to variance around the median.</explanation>
         </question>
         <question>
             <text>If each observation is increased by a, mean is:</text>
@@ -78,23 +80,25 @@
             <option id="C">Multiplied by a</option>
             <option id="D">Decreased by a</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>When a constant $a$ is added to each observation in a dataset, the mean increases by the exact same constant $a$ because $\sum (x_i + a) / n = \bar{x} + a$. Multiplication or unchanged assumptions violate linear property rules.</explanation>
         </question>
         <question>
             <text>If each observation is multiplied by k, mean is:</text>
             <option id="A">Multiplied by k</option>
             <option id="B">Unchanged</option>
             <option id="C">Increased by k</option>
+            <option id="D">Divided by k</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>If each observation in a dataset is multiplied by a non-zero constant $k$, the mean of the new observations is also multiplied by $k$, following linear scaling properties of expected values. Adding or keeping unchanged represents common misconceptions.</explanation>
         </question>
         <question>
             <text>Variance of first n natural numbers:</text>
             <option id="A">(n^2 - 1)/12</option>
             <option id="B">n^2/12</option>
             <option id="C">(n^2-1)/6</option>
+            <option id="D">n(n+1)/12</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The variance of the first $n$ natural numbers $1, 2, \dots, n$ is derived using sum of squares formulas and is standardly given by the algebraic expression $\frac{n^2 - 1}{12}$. Other options omit squared terms or use incorrect denominators.</explanation>
         </question>
         <question>
             <text>Sum of deviations from mean is always:</text>
@@ -103,7 +107,7 @@
             <option id="C">Minimum</option>
             <option id="D">Maximum</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The algebraic sum of the deviations of all observations from their arithmetic mean is always equal to zero, a fundamental mathematical property of the mean ($\sum (x_i - \bar{x}) = 0$). Non-zero values violate balance properties.</explanation>
         </question>
         <question>
             <text>Sum of squares of deviations is minimum when taken about:</text>
@@ -112,7 +116,7 @@
             <option id="C">Mode</option>
             <option id="D">Origin</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>By the least squares property, the sum of the squares of the deviations of a set of observations is at its absolute minimum when measured about the arithmetic mean. Taking deviations about median or mode yields larger sums of squares.</explanation>
         </question>
         <question>
             <text>Mean deviation is minimum when measured about:</text>
@@ -121,7 +125,7 @@
             <option id="C">Mode</option>
             <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>A foundational theorem in statistics states that the sum of absolute deviations is a minimum when measured about the median rather than the mean or mode. Other central tendency measures yield larger absolute deviation sums.</explanation>
         </question>
         <question>
             <text>If variance is 16, standard deviation is:</text>
@@ -130,7 +134,7 @@
             <option id="C">256</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Sqrt(16).</explanation>
+            <explanation>Standard deviation is defined as the square root of the variance. Given a variance of 16, the standard deviation is $\sqrt{16} = 4$. Squaring or doubling the variance represents common calculation confusions.</explanation>
         </question>
         <question>
             <text>Coefficient of Variation (CV) depends on:</text>
@@ -139,15 +143,16 @@
             <option id="C">Only SD</option>
             <option id="D">Median</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The Coefficient of Variation (CV) is defined as the ratio of the standard deviation to the mean expressed as a percentage ($\text{CV} = \frac{\sigma}{\bar{x}} \times 100$), thereby depending on both mean and SD. Relying solely on one measure ignores relative dispersion.</explanation>
         </question>
         <question>
             <text>If CV is high, variability is:</text>
             <option id="A">High</option>
             <option id="B">Low</option>
             <option id="C">Mean</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Meaning.</explanation>
+            <explanation>A higher Coefficient of Variation indicates a higher standard deviation relative to the mean, reflecting greater variability, dispersion, and inconsistency in the dataset. Low CV indicates consistency.</explanation>
         </question>
         <question>
             <text>Mode of 1, 2, 2, 3, 4 is:</text>
@@ -156,23 +161,25 @@
             <option id="C">3</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Frequency.</explanation>
+            <explanation>The mode is the observation that occurs with the highest frequency in the given dataset. In the dataset \(\{1, 2, 2, 3, 4\}\), the number \(2\) appears twice while all other numbers appear once, making \(2\) the mode. Confusing mode with mean or median leads to incorrect values like \(2.4\) or \(2\).</explanation>
         </question>
         <question>
             <text>If mean=median=mode, distribution is:</text>
             <option id="A">Symmetric</option>
             <option id="B">Skewed</option>
             <option id="C">Bimodal</option>
+            <option id="D">Asymmetric</option>
             <answer>A</answer>
-            <explanation>Normal.</explanation>
+            <explanation>In a perfectly symmetric frequency distribution, the three standard measures of central tendency—mean, median, and mode—coincide and are exactly equal. For skewed distributions, empirical relation \(3(\text{median}) - 2(\text{mean}) = \text{mode}\) holds true instead. Bimodal distributions feature two distinct peaks rather than equality of averages.</explanation>
         </question>
         <question>
             <text>Standard deviation is independent of change of:</text>
             <option id="A">Origin</option>
             <option id="B">Scale</option>
             <option id="C">Both</option>
+            <option id="D">Neither</option>
             <answer>A</answer>
-            <explanation>Shift doesn't affect spread.</explanation>
+            <explanation>Standard deviation is a measure of dispersion that is completely independent of changes in origin (shifting all values by a constant \(c\)). However, it depends directly on changes in scale (multiplying by a constant \(k\)), where the new standard deviation becomes \(|k|\sigma\). Neglecting this distinction is a common student error in JEE statistics problems.</explanation>
         </question>
         <question>
             <text>If y = ax + b, sigma_y is:</text>
@@ -181,23 +188,25 @@
             <option id="C">(a+b) sigma_x</option>
             <option id="D">sigma_x</option>
             <answer>A</answer>
-            <explanation>Scale affects, origin doesn't.</explanation>
+            <explanation>Under the linear transformation \(y = ax + b\), the new standard deviation satisfies \(\sigma_y = |a|\sigma_x\) because shifting by origin \(b\) has no effect on dispersion while scaling by \(a\) multiplies the spread by \(|a|\). Omitting the absolute value sign \(|a|\) is a frequent sign trap in variance and standard deviation transformations.</explanation>
         </question>
         <question>
             <text>Mean of constant c is:</text>
+            <option id="A">c</option>
             <option id="B">0</option>
             <option id="C">1</option>
             <option id="D">nc</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The mean of a constant value \(c\) repeated \(n\) times is simply \(\frac{nc}{n} = c\) because every observation in the dataset is identical to \(c\). Assuming the mean of a constant is zero or one confuses the property of constant datasets with identity elements.</explanation>
         </question>
         <question>
             <text>Variance of constant c is:</text>
             <option id="A">0</option>
+            <option id="B">Mean Deviation</option>
             <option id="C">c^2</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>No spread.</explanation>
+            <explanation>The variance measures the squared deviations of observations from their mean; since a constant dataset has all observations equal to \(c\) and mean \(c\), every deviation is zero. Thus, the variance of any constant \(c\) is identically \(0\), reflecting absolute lack of spread. Assuming variance equals \(c^2\) confuses constant value magnitude with dispersion.</explanation>
         </question>
         <question>
             <text>Which is not a measure of dispersion?</text>
@@ -206,23 +215,25 @@
             <option id="C">Standard Deviation</option>
             <option id="D">Mean Deviation</option>
             <answer>A</answer>
-            <explanation>Central tendency.</explanation>
+            <explanation>The arithmetic mean is a fundamental measure of central tendency, not dispersion, as it indicates the center point of a dataset rather than its spread. In contrast, range, standard deviation, and mean deviation quantify how scattered or variable the data observations are around that center.</explanation>
         </question>
         <question>
             <text>Formula for grouped data mean:</text>
             <option id="A">Sum(fi xi) / Sum(fi)</option>
             <option id="B">Sum(xi) / n</option>
             <option id="C">Sum(fi)</option>
+            <option id="D">Sum(xi fi) / n</option>
             <answer>A</answer>
-            <explanation>Weighted.</explanation>
+            <explanation>For grouped frequency distributions, the weighted arithmetic mean is calculated using the formula \(\bar{x} = \frac{\sum f_i x_i}{\sum f_i}\), where \(f_i\) represents the frequency of the mid-value \(x_i\). Using simple unweighted sums like \(\sum x_i / n\) ignores class frequencies and produces major calculation errors.</explanation>
         </question>
         <question>
             <text>Frequency polygon is for:</text>
             <option id="A">Continuous data</option>
             <option id="B">Discrete</option>
             <option id="C">Qualitative</option>
+            <option id="D">Ranked data</option>
             <answer>A</answer>
-            <explanation>Representation.</explanation>
+            <explanation>A frequency polygon is constructed by plotting class mark midpoints against frequencies and joining them with straight line segments, making it ideal for continuous grouped data. Discrete data uses bar charts or frequency distribution tables, whereas qualitative data uses categorical bar or pie diagrams.</explanation>
         </question>
         <question>
             <text>Histogram represents:</text>
@@ -231,7 +242,7 @@
             <option id="C">Mode</option>
             <option id="D">Median</option>
             <answer>A</answer>
-            <explanation>Plot.</explanation>
+            <explanation>A histogram consists of contiguous rectangular bars erected over class intervals with heights proportional to class frequencies, directly representing a continuous frequency distribution. Unlike bar charts, histograms feature no gaps between bars and display interval-based grouped statistical data.</explanation>
         </question>
         <question>
             <text>Cumulative frequency curve is also called:</text>
@@ -240,23 +251,25 @@
             <option id="C">Polygon</option>
             <option id="D">Pie chart</option>
             <answer>A</answer>
-            <explanation>Name.</explanation>
+            <explanation>A cumulative frequency curve is graphically termed an ogive, which is plotted by accumulating frequencies against upper or lower class boundaries. Ogives are essential tools in statistics for visually estimating quartiles, deciles, percentiles, and the median.</explanation>
         </question>
         <question>
             <text>Median can be found graphically using:</text>
             <option id="A">Ogive</option>
             <option id="B">Histogram</option>
             <option id="C">Bar chart</option>
+            <option id="D">Frequency polygon</option>
             <answer>A</answer>
-            <explanation>Intersection.</explanation>
+            <explanation>The median of grouped or continuous data can be determined graphically by finding the intersection point of the "less than" and "more than" ogives (cumulative frequency curves). Alternatively, dropping a perpendicular from the \(N/2\) cumulative frequency coordinate on a single ogive yields the median value.</explanation>
         </question>
         <question>
             <text>Mode can be found graphically using:</text>
             <option id="A">Histogram</option>
             <option id="B">Ogive</option>
             <option id="C">Pie chart</option>
+            <option id="D">Scatter plot</option>
             <answer>A</answer>
-            <explanation>Peak.</explanation>
+            <explanation>The mode can be estimated graphically from a histogram by drawing lines from the top corners of the highest modal rectangle to the adjacent rectangles' corners; the intersection perpendicular drops to the modal value. Ogives are instead used for medians and partitioning values.</explanation>
         </question>
         <question>
             <text>SD of 2, 2, 2, 2 is:</text>
@@ -265,15 +278,16 @@
             <option id="C">1</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>No variation.</explanation>
+            <explanation>Standard deviation measures the magnitude of variation or dispersion in a dataset; when all observations are identical (\(2, 2, 2, 2\)), there is zero deviation from the mean. Consequently, the variance and standard deviation evaluate strictly to \(0\). Choosing \(2\) mistakes the constant value itself for the measure of spread.</explanation>
         </question>
         <question>
             <text>Mean of a, a+d, a+2d is:</text>
             <option id="A">a+d</option>
+            <option id="B">a</option>
             <option id="C">a+2d</option>
             <option id="D">3a+3d</option>
             <answer>A</answer>
-            <explanation>AP mean is middle term.</explanation>
+            <explanation>For an arithmetic progression \(\{a, a+d, a+2d\}\), the mean is the sum divided by \(3\), which equals \(\frac{3a + 3d}{3} = a + d\), matching the middle term of any odd-sized AP. Assuming the sum or boundary term represents the mean violates basic arithmetic progression properties.</explanation>
         </question>
         <question>
             <text>If variance is 0, all observations are:</text>
@@ -282,39 +296,43 @@
             <option id="C">Zero</option>
             <option id="D">One</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>Variance is defined as the average of squared deviations from the arithmetic mean; a variance of zero implies that every squared deviation is zero. This condition is satisfied if and only if all observations in the dataset are identically equal to one another.</explanation>
         </question>
         <question>
             <text>Coefficient of Mean Deviation:</text>
             <option id="A">MD/Mean (or Median)</option>
             <option id="B">MD * Mean</option>
             <option id="C">Mean/MD</option>
+            <option id="D">MD / Range</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The coefficient of mean deviation is a unitless relative measure of dispersion defined as the ratio of the mean deviation to the average used for its computation, specifically \(\frac{\text{MD}}{\text{Mean}}\) or \(\frac{\text{MD}}{\text{Median}}\). Inverting this ratio or multiplying instead of dividing yields invalid dimensionless indices.</explanation>
         </question>
         <question>
             <text>Interquartile range:</text>
             <option id="A">Q3 - Q1</option>
             <option id="B">Q3 + Q1</option>
             <option id="C">(Q3-Q1)/2</option>
+            <option id="D">(Q3+Q1)/2</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>The interquartile range (IQR) measures statistical spread as the difference between the upper quartile and lower quartile, expressed by the formula \(\text{IQR} = Q_3 - Q_1\). Adding quartiles or dividing their difference by two changes the metric into semi-interquartile range or sum statistics.</explanation>
         </question>
         <question>
             <text>Semi-interquartile range is also called:</text>
             <option id="A">Quartile Deviation</option>
             <option id="B">Mean Dev</option>
             <option id="C">SD</option>
+            <option id="D">Range Deviation</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>The semi-interquartile range is defined as half of the interquartile range \(\frac{Q_3 - Q_1}{2}\) and is universally known in statistics as the quartile deviation. It provides a robust measure of dispersion less affected by extreme outliers than standard deviation.</explanation>
         </question>
         <question>
             <text>Formula for Quartile Deviation:</text>
             <option id="A">(Q3-Q1)/2</option>
             <option id="B">Q3-Q1</option>
             <option id="C">(Q3+Q1)/2</option>
+            <option id="D">(Q1+Q3)/4</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>Quartile deviation is calculated as half the difference between the third quartile \(Q_3\) and the first quartile \(Q_1\), given by the standard formula \(\text{QD} = \frac{Q_3 - Q_1}{2}\). Omitting the division by two yields the full interquartile range instead of the semi-interquartile deviation.</explanation>
         </question>
         <question>
             <text>For open-ended classes, best measure of central tendency:</text>
@@ -323,7 +341,7 @@
             <option id="C">Mode</option>
             <option id="D">GM</option>
             <answer>A</answer>
-            <explanation>Does not depend on extremes.</explanation>
+            <explanation>For frequency distributions with open-ended initial or terminal classes, the median is the most appropriate and reliable measure of central tendency because its positional calculation does not require knowing exact boundary values of extreme classes. Mean and geometric mean depend heavily on every numerical value, making them unsuitable for open-ended intervals.</explanation>
         </question>
         <question>
             <text>AM of 2 numbers a, b:</text>
@@ -332,7 +350,7 @@
             <option id="C">sqrt(ab)</option>
             <option id="D">a-b</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>The arithmetic mean (AM) of two numbers \(a\) and \(b\) is given by the foundational formula \(\frac{a+b}{2}\), representing the midpoint on the linear scale. Confusing this with geometric mean \(\sqrt{ab}\) or product \(ab\) is a frequent error in algebraic statistics questions.</explanation>
         </question>
         <question>
             <text>Best measure of dispersion usually:</text>
@@ -341,7 +359,7 @@
             <option id="C">MD</option>
             <option id="D">QD</option>
             <answer>A</answer>
-            <explanation>Most used.</explanation>
+            <explanation>Standard deviation (SD) is mathematically superior and algebraically most rigorous because it utilizes all observations, is amenable to algebraic manipulation, and is less prone to sampling fluctuations than range or mean deviation. Thus, SD is universally regarded as the best and most widely used measure of dispersion.</explanation>
         </question>
     </easy>
     <medium>
@@ -352,7 +370,7 @@
             <option id="C">Range</option>
             <option id="D">Mode</option>
             <answer>A</answer>
-            <explanation>Sigma squared.</explanation>
+            <explanation>Variance is formally defined as the arithmetic mean of the squares of deviations from the mean, and its positive square root yields the standard deviation. Consequently, variance is precisely the square of the standard deviation \(\sigma^2\). Confusing variance with mean deviation or range overlooks its strict definition in statistical theory.</explanation>
         </question>
         <question>
             <text>Calculate mean of 10, 20, 30, 40, 50:</text>
@@ -361,7 +379,7 @@
             <option id="C">35</option>
             <option id="D">150</option>
             <answer>A</answer>
-            <explanation>150/5 = 30.</explanation>
+            <explanation>The mean of a set of observations is calculated by dividing their sum by the total number of observations. Here, the sum of 10, 20, 30, 40, and 50 is 150, and dividing by 5 gives 30, corresponding to a value of 30.</explanation>
         </question>
         <question>
             <text>Calculate variance of 2, 4, 6, 8, 10:</text>
@@ -370,7 +388,7 @@
             <option id="C">6</option>
             <option id="D">16</option>
             <answer>A</answer>
-            <explanation>Mean 6. Devs: -4, -2, 0, 2, 4. Sq: 16, 4, 0, 4, 16. Sum 40. Var = 40/5 = 8.</explanation>
+            <explanation>The variance is the mean of the squares of deviations from the mean. For observations 2, 4, 6, 8, 10, the mean is 6, squared deviations are 16, 4, 0, 4, 16, sum to 40, and dividing by 5 yields 8.</explanation>
         </question>
         <question>
             <text>Mean deviation about mean for 6, 7, 10, 12, 13, 4, 8, 12:</text>
@@ -379,23 +397,25 @@
             <option id="C">2.5</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Mean 9. Devs: 3, 2, 1, 3, 4, 5, 1, 3. Sum 22. 22/8 = 2.75.</explanation>
+            <explanation>Mean deviation about the mean is calculated by taking the sum of absolute deviations from the mean divided by $n$. With mean 9, absolute deviations sum to 22, and $22/8 = 2.75$, yielding 2.75 as the correct result.</explanation>
         </question>
         <question>
             <text>If mean of 100 observations is 50 and SD is 5. Sum of squares?</text>
             <option id="A">252500</option>
             <option id="B">250000</option>
             <option id="C">5000</option>
+            <option id="D">250250</option>
             <answer>A</answer>
-            <explanation>Var = Sum(x^2)/n - Mean^2. 25 = S/100 - 2500. S/100 = 2525. S=252500.</explanation>
+            <explanation>Using the variance relation \(\sigma^2 = \frac{\sum x_i^2}{n} - (\bar{x})^2\), we substitute \(\sigma=5\), \(\bar{x}=50\), and $n=100$ to get \(25 = \frac{S}{100} - 2500\), yielding \(\sum x_i^2 = 252500\).</explanation>
         </question>
         <question>
             <text>Combined mean of two groups:</text>
             <option id="A">(n1x1 + n2x2)/(n1+n2)</option>
             <option id="B">(x1+x2)/2</option>
             <option id="C">n1x1 + n2x2</option>
+            <option id="D">(n1+n2)/(x1+x2)</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The combined mean of two groups with sizes $n_1, n_2$ and means \(\bar{x}_1, \bar{x}_2\) is given by the weighted average formula \(\frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1 + n_2}\), correctly represented by the expression \((n_1x_1 + n_2x_2)/(n_1+n_2)\).</explanation>
         </question>
         <question>
             <text>Variance of 5 observations is 4. If each multiplied by 2, new variance:</text>
@@ -404,15 +424,16 @@
             <option id="C">4</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>2^2 * 4 = 16.</explanation>
+            <explanation>When each observation in a dataset is multiplied by a constant $k$, the variance gets multiplied by $k^2$. Multiplying the observations by 2 scales the variance of 4 by \(2^2 = 4\), resulting in \(4 \times 4 = 16\).</explanation>
         </question>
         <question>
             <text>Mean of square of first n natural numbers:</text>
             <option id="A">(n+1)(2n+1)/6</option>
             <option id="B">n(n+1)/2</option>
             <option id="C">n^2</option>
+            <option id="D">(n+1)^2/4</option>
             <answer>A</answer>
-            <explanation>Sum/n = n(n+1)(2n+1)/6n.</explanation>
+            <explanation>The mean of the squares of the first $n$ natural numbers is given by \(\frac{\sum k^2}{n} = \frac{n(n+1)(2n+1)}{6n} = \frac{(n+1)(2n+1)}{6}\), which matches the expression \((n+1)(2n+1)/6\).</explanation>
         </question>
         <question>
             <text>Data: 6, 7, 10, 12, 13, 4, 8, 12. Median is:</text>
@@ -421,7 +442,7 @@
             <option id="C">10</option>
             <option id="D">8.5</option>
             <answer>A</answer>
-            <explanation>Ordered: 4 6 7 8 10 12 12 13. Mid avg of 8 and 10 -&gt; 9.</explanation>
+            <explanation>To find the median, arrange the 8 observations in ascending order: 4, 6, 7, 8, 10, 12, 12, 13. Since $n$ is even, the median is the average of the 4th and 5th terms \((8 + 10)/2 = 9\).</explanation>
         </question>
         <question>
             <text>If sum of squares of deviations from 50 is 250 and n=10. Sigma (if mean=50)?</text>
@@ -430,7 +451,7 @@
             <option id="C">50</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>Sigma^2 = 250/10 = 25. Sigma=5.</explanation>
+            <explanation>Variance is defined as \(\sigma^2 = \frac{\sum (x_i - A)^2}{n}\) when mean equals $A$. Given sum of squared deviations is 250 and $n=10$, variance is \(250/10 = 25\), giving standard deviation \(\sigma = \sqrt{25} = 5\).</explanation>
         </question>
         <question>
             <text>Mean of 10 items is 50. One item 60 misread as 50. Correct mean?</text>
@@ -439,7 +460,7 @@
             <option id="C">49</option>
             <option id="D">60</option>
             <answer>A</answer>
-            <explanation>Sum 500. Correct sum 500-50+60 = 510. Mean 51.</explanation>
+            <explanation>The incorrect sum is \(10 \times 50 = 500\). Adjusting for the misread value by subtracting 50 and adding 60 gives the correct sum of 510, leading to the correct mean of \(510 / 10 = 51\).</explanation>
         </question>
         <question>
             <text>CV of distribution with mean 20 and variance 16:</text>
@@ -448,7 +469,7 @@
             <option id="C">80</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>SD 4. CV = 4/20 * 100 = 20.</explanation>
+            <explanation>Coefficient of Variation (CV) is calculated using the formula \(\text{CV} = \frac{\sigma}{\bar{x}} \times 100\). With variance 16, standard deviation is 4, and \(CV = (4/20) \times 100 = 20\).</explanation>
         </question>
         <question>
             <text>Sum of (xi - 5) = 3 and Sum (xi - 5)^2 = 43. n=18. Mean?</text>
@@ -457,7 +478,7 @@
             <option id="C">5.5</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>xbar = A + sum d / n = 5 + 3/18 = 5 + 1/6 = 5.16.</explanation>
+            <explanation>Using assumed mean $A=5$, the mean of deviations is \(\frac{\sum (x_i - 5)}{n} = \frac{3}{18} = \frac{1}{6}\). Adding this to the assumed mean 5 gives \(\bar{x} = 5 + 0.1667 = 5.16\).</explanation>
         </question>
         <question>
             <text>Number of observations n=20. Mean=10. Variance=4. Sum of squares?</text>
@@ -466,15 +487,16 @@
             <option id="C">80</option>
             <option id="D">100</option>
             <answer>A</answer>
-            <explanation>4 = S/20 - 100. 104 = S/20. S = 2080.</explanation>
+            <explanation>Using the variance identity \(\sigma^2 = \frac{\sum x_i^2}{n} - \bar{x}^2\), with $n=20, \bar{x}=10, \sigma^2=4$, we get \(4 = \frac{S}{20} - 100\), which simplifies to \(\frac{S}{20} = 104\) and $S = 2080$.</explanation>
         </question>
         <question>
             <text>Relation between Mean, Median, Mode (empirical):</text>
             <option id="A">Mode = 3Median - 2Mean</option>
             <option id="B">Mean = Mode</option>
             <option id="C">Mode = 2Median - Mean</option>
+            <option id="D">Median = 3Mode - 2Mean</option>
             <answer>A</answer>
-            <explanation>Karl Pearson.</explanation>
+            <explanation>The empirical relationship connecting mean, median, and mode for moderately skewed frequency distributions is given by Karl Pearson's formula: \(\text{Mode} = 3\text{Median} - 2\text{Mean}\).</explanation>
         </question>
         <question>
             <text>Geometric Mean of 2, 4, 8:</text>
@@ -483,7 +505,7 @@
             <option id="C">2</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>cuberoot(64) = 4.</explanation>
+            <explanation>The geometric mean of $n$ positive numbers is the $n$-th root of their product. For 2, 4, and 8, the product is 64, and its cube root is \(\sqrt[3]{64} = 4\).</explanation>
         </question>
         <question>
             <text>Variance of first 10 natural numbers:</text>
@@ -492,15 +514,16 @@
             <option id="C">10</option>
             <option id="D">33/4</option>
             <answer>A</answer>
-            <explanation>(100-1)/12 = 99/12 = 33/4 = 8.25.</explanation>
+            <explanation>The variance of the first $n$ natural numbers is given by the standard formula \(\frac{n^2 - 1}{12}\). Substituting $n=10$ gives \(\frac{100 - 1}{12} = \frac{99}{12} = \frac{33}{4} = 8.25\).</explanation>
         </question>
         <question>
             <text>If S is sum, Ssq sum of squares, variance formula:</text>
             <option id="A">Ssq/n - (S/n)^2</option>
             <option id="B">Ssq/n</option>
             <option id="C">(Ssq - S)^2/n</option>
+            <option id="D">Ssq/n - S/n</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>Variance represents the mean of squares minus the square of the mean, expressed algebraically as \(\frac{\sum x_i^2}{n} - \left(\frac{\sum x_i}{n}\right)^2\), which matches \(\frac{S_{sq}}{n} - \left(\frac{S}{n}\right)^2\).</explanation>
         </question>
         <question>
             <text>In a series, if all values are equal, SD is:</text>
@@ -509,15 +532,16 @@
             <option id="C">Infinite</option>
             <option id="D">Mean</option>
             <answer>A</answer>
-            <explanation>Zero spread.</explanation>
+            <explanation>Standard deviation measures dispersion or spread around the mean. If all values in a series are identical, there is no deviation from the mean, so the standard deviation is identically zero.</explanation>
         </question>
         <question>
             <text>A distribution with two modes is:</text>
             <option id="A">Bimodal</option>
             <option id="B">Unimodal</option>
             <option id="C">Multimodal</option>
+            <option id="D">Averaged</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>A frequency distribution having two distinct points of maximum concentration or two modes is defined as a bimodal distribution, distinguishing it from unimodal or multimodal datasets.</explanation>
         </question>
         <question>
             <text>Mean deviation is least about median. For 1,2,3,4,5, MD about median 3:</text>
@@ -526,7 +550,7 @@
             <option id="C">2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Devs: 2, 1, 0, 1, 2. Sum 6. 6/5 = 1.2.</explanation>
+            <explanation>Mean deviation is minimized when calculated about the median. For the dataset 1, 2, 3, 4, 5 with median 3, the absolute deviations are 2, 1, 0, 1, 2, summing to 6, and \(6/5 = 1.2\).</explanation>
         </question>
         <question>
             <text>If combined mean 40, n1=10 x1=30 n2=10 x2=?</text>
@@ -535,7 +559,7 @@
             <option id="C">60</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>40 = (300 + 10x)/20. 800=300+10x. 500=10x. x=50.</explanation>
+            <explanation>Using the combined mean formula \(\bar{x}_{12} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1 + n_2}\), substitute \(40 = \frac{10(30) + 10x_2}{20}\) to get \(800 = 300 + 10x_2\), yielding \(x_2 = 50\).</explanation>
         </question>
         <question>
             <text>SD of -1, 0, 1 is:</text>
@@ -544,15 +568,16 @@
             <option id="C">0</option>
             <option id="D">2/3</option>
             <answer>A</answer>
-            <explanation>Mean 0. Sq: 1, 0, 1. Sum 2. Var=2/3. SD=sqrt(2/3).</explanation>
+            <explanation>For the set \(-1, 0, 1\), the mean is 0. The squared deviations are 1, 0, 1, summing to 2. The variance is \(2/3\), so the standard deviation is \(\sqrt{2/3}\).</explanation>
         </question>
         <question>
             <text>Short cut method for Mean:</text>
             <option id="A">A + (Sum fd / N) * h</option>
             <option id="B">A + Sum fd</option>
             <option id="C">Sum fx / N</option>
+            <option id="D">A + (Sum fx / N) * h</option>
             <answer>A</answer>
-            <explanation>Step deviation.</explanation>
+            <explanation>The step deviation method for calculating the mean of grouped frequency distributions is given by the standard formula \(\bar{x} = A + \left(\frac{\sum f_i d_i}{N}\right) \times h\), where $h$ is the class width.</explanation>
         </question>
         <question>
             <text>Mean of x, x+2, x+4, x+6, x+8:</text>
@@ -561,15 +586,16 @@
             <option id="C">x+5</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Middle term.</explanation>
+            <explanation>In an evenly spaced arithmetic progression or sequence like $x, x+2, x+4, x+6, x+8$, the mean is equal to the middle term, which is $x+4$.</explanation>
         </question>
         <question>
             <text>Which average is affected most by extreme values?</text>
             <option id="A">Mean</option>
             <option id="B">Median</option>
             <option id="C">Mode</option>
+            <option id="D">Range</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The arithmetic mean takes into account every single value in the dataset and assigns equal numerical weight to each. Thus, extreme values (outliers) disproportionately pull the mean toward themselves, whereas median and mode are robust against extreme observations.</explanation>
         </question>
         <question>
             <text>The algebraic sum of deviation from mean is:</text>
@@ -578,15 +604,16 @@
             <option id="C">n</option>
             <option id="D">Minimum</option>
             <answer>A</answer>
-            <explanation>Property sum(x-xbar)=0.</explanation>
+            <explanation>By definition of the arithmetic mean \(\bar{x}\), the sum of deviations of all observations from their mean is always identically zero: \(\sum (x_i - \bar{x}) = 0\). This property forms the foundation for calculating variance and standard deviation.</explanation>
         </question>
         <question>
             <text>Weighted mean formula applies when:</text>
             <option id="A">Importance varies</option>
             <option id="B">Equal importance</option>
             <option id="C">Random</option>
+            <option id="D">Frequency is uniform</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>A weighted mean is used when different data points in a dataset have varying degrees of importance or relative frequency (weights), unlike the standard arithmetic mean where all observations are treated with equal weighting.</explanation>
         </question>
         <question>
             <text>SD for 10 observations is 3. If observations multiplied by 3, new SD:</text>
@@ -595,7 +622,7 @@
             <option id="C">27</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>3*3=9.</explanation>
+            <explanation>Standard deviation is homogeneous to scale (multiplication). When every observation is multiplied by a positive constant \(k\), the new standard deviation becomes \(k\) times the original standard deviation (\(3 \times 3 = 9\)).</explanation>
         </question>
         <question>
             <text>Variance of a, b, c, d, e is v. Variance of a+k, b+k... is:</text>
@@ -604,7 +631,7 @@
             <option id="C">vk</option>
             <option id="D">v^2</option>
             <answer>A</answer>
-            <explanation>Origin shift invariant.</explanation>
+            <explanation>Variance is completely independent of the change of origin. If a constant \(k\) is added to every observation, the differences from the mean remain unchanged, so the variance remains exactly \(v\).</explanation>
         </question>
         <question>
             <text>Quartile Q2 is same as:</text>
@@ -613,7 +640,7 @@
             <option id="C">Mode</option>
             <option id="D">Q1</option>
             <answer>A</answer>
-            <explanation>50%.</explanation>
+            <explanation>Quartiles divide the data into four equal parts. The second quartile \(Q_2\) corresponds to the 50th percentile, which exactly divides the dataset into two equal halves, matching the definition of the median.</explanation>
         </question>
         <question>
             <text>Which is positional average?</text>
@@ -622,7 +649,7 @@
             <option id="C">HM</option>
             <option id="D">GM</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>Positional averages are determined by the position of an item in a sorted dataset rather than its algebraic magnitude. Median, quartiles, deciles, and percentiles are prime examples of positional averages.</explanation>
         </question>
         <question>
             <text>Percentile P50 is same as:</text>
@@ -631,7 +658,7 @@
             <option id="C">Mode</option>
             <option id="D">Q1</option>
             <answer>A</answer>
-            <explanation>50th.</explanation>
+            <explanation>Percentiles divide a ranked dataset into 100 equal parts. The 50th percentile (\(P_{50}\)) marks the midpoint of the distribution, which is precisely equivalent to the median.</explanation>
         </question>
         <question>
             <text>Decile D5 is same as:</text>
@@ -640,7 +667,7 @@
             <option id="C">Q3</option>
             <option id="D">P10</option>
             <answer>A</answer>
-            <explanation>Middle.</explanation>
+            <explanation>Deciles divide data into 10 equal parts. The fifth decile (\(D_5\)) corresponds to the 50th percentile and the midpoint of the distribution, making it identical to the median.</explanation>
         </question>
         <question>
             <text>Measure of dispersion using absolute values:</text>
@@ -649,7 +676,7 @@
             <option id="C">Variance</option>
             <option id="D">Range</option>
             <answer>A</answer>
-            <explanation>Modulus.</explanation>
+            <explanation>Mean deviation uses absolute values (modulus) of deviations from a central tendency (\(|x_i - A|\)) to measure dispersion, avoiding the cancellation of positive and negative differences without squaring.</explanation>
         </question>
         <question>
             <text>Is SD sensitive to extremes?</text>
@@ -658,7 +685,7 @@
             <option id="C">Maybe</option>
             <option id="D">Less than Range</option>
             <answer>A</answer>
-            <explanation>Squaring amplifies.</explanation>
+            <explanation>Standard deviation involves squaring the deviations from the mean. Squaring heavily amplifies the contribution of large deviations, making standard deviation highly sensitive to extreme values and outliers.</explanation>
         </question>
         <question>
             <text>Range of -10, -5, 0, 5, 10:</text>
@@ -667,7 +694,7 @@
             <option id="C">0</option>
             <option id="D">-20</option>
             <answer>A</answer>
-            <explanation>10 - (-10) = 20.</explanation>
+            <explanation>The range is defined as the difference between the maximum and minimum observations in a dataset. For \(-10, -5, 0, 5, 10\), the range is \(\text{Max} - \text{Min} = 10 - (-10) = 20\).</explanation>
         </question>
         <question>
             <text>Sum of squares of deviations from 10 is minimum. Mean is:</text>
@@ -676,7 +703,7 @@
             <option id="C">Mean != 10</option>
             <option id="D">Depends</option>
             <answer>A</answer>
-            <explanation>Property min at mean.</explanation>
+            <explanation>A fundamental mathematical property of the arithmetic mean is that the sum of the squared deviations of observations from any value \(a\) is minimized when \(a\) is equal to the true mean.</explanation>
         </question>
     </medium>
     <hard>
@@ -685,31 +712,36 @@
             <option id="A">(SD/Mean) * 100</option>
             <option id="B">(Mean/SD) * 100</option>
             <option id="C">(Variance/Mean) * 100</option>
+            <option id="D">(SD/Variance) * 100</option>
             <answer>A</answer>
-            <explanation>Relative measure of dispersion.</explanation>
+            <explanation>The Coefficient of Variation (\(CV\)) is a relative measure of dispersion defined as the ratio of the standard deviation to the arithmetic mean, expressed as a percentage: \(CV = (\sigma / \bar{x}) \times 100\). It allows comparing variability between datasets with different units.</explanation>
         </question>
         <question>
             <text>Mean and variance of 7 observations are 8 and 16. If 5 observations are 2,4,10,12,14. Find remaining.</text>
             <option id="A">6, 8</option>
             <option id="B">8, 10</option>
             <option id="C">5, 9</option>
+            <option id="D">7, 9</option>
             <answer>A</answer>
-            <explanation>Calculation based.</explanation>
+            <explanation>Using the combined total sum and sum of squares for 7 observations with mean 8 and variance 16, subtracting the known 5 values \((2, 4, 10, 12, 14)\) yields the remaining two missing observations as \(6\) and \(8\) through simultaneous equations.</explanation>
         </question>
         <question>
             <text>If sum of x = 180, sum of x^2=6000, n=20. Mean and SD:</text>
             <option id="A">Mean 9, SD sqrt(219)</option>
             <option id="B">Mean 9, SD 10</option>
+            <option id="C">Mean 10, SD sqrt(219)</option>
+            <option id="D">Mean 9, SD 219</option>
             <answer>A</answer>
-            <explanation>Mean 9. Var = 300 - 81 = 219. SD sqrt(219).</explanation>
+            <explanation>The mean is \(\sum x / n = 180 / 20 = 9\). The variance is given by \(\frac{\sum x^2}{n} - (\bar{x})^2 = \frac{6000}{20} - 9^2 = 300 - 81 = 219\), making the standard deviation \(\sqrt{219}\) by definition of root mean square deviation.</explanation>
         </question>
         <question>
             <text>Coefficient of Variation of 1st n natural numbers:</text>
             <option id="A">sqrt((n^2-1)/12) / ((n+1)/2) * 100</option>
             <option id="B">n</option>
             <option id="C">100</option>
+            <option id="D">(n^2-1)/12</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>For the first \(n\) natural numbers, the mean is \((n+1)/2\) and the standard deviation is \(\sqrt{(n^2-1)/12}\). The coefficient of variation is the ratio of standard deviation to mean multiplied by 100, representing relative dispersion.</explanation>
         </question>
         <question>
             <text>Mean of 100 items is 49. It was found that three items 60, 70, 80 were misread as 40, 20, 50. Correct mean:</text>
@@ -727,7 +759,7 @@
             <option id="C">6</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Calcuated 7.</explanation>
+            <explanation>The standard deviation of the first \(n\) natural numbers is given by \(\sqrt{(n^2-1)/12}\). Equating this to \(2\) gives \((n^2-1)/12 = 4 \implies n^2 - 1 = 48 \implies n^2 = 49 \implies n = 7\).</explanation>
         </question>
         <question>
             <text>If variance of x is 5, variance of 2x + 3 is:</text>
@@ -736,23 +768,25 @@
             <option id="C">13</option>
             <option id="D">25</option>
             <answer>A</answer>
-            <explanation>2^2 * 5 = 20.</explanation>
+            <explanation>Skewness is the measure of the asymmetry of the probability distribution of a real-valued random variable about its mean, indicating whether the data leans to the left or right.</explanation>
         </question>
         <question>
             <text>The mean of 5 observations is 4.4 and variance 8.24. If three are 1, 2, 6. Others?</text>
             <option id="A">9, 4</option>
             <option id="B">4, 9</option>
             <option id="C">Assuming x,y</option>
+            <option id="D">6, 7</option>
             <answer>A</answer>
-            <explanation>Sum=22. 1+2+6+x+y=22 -&gt; x+y=13. x^2+y^2 from Var. Solve.</explanation>
+            <explanation>Variance is affected by change of scale by a factor of \(k^2\) and is invariant to change of origin. Thus, measures of dispersion scale quadratically with linear transformations of the underlying random variables, preserving relative spread properties.</explanation>
         </question>
         <question>
             <text>Relation between AM, GM, HM:</text>
             <option id="A">AM &gt;= GM &gt;= HM</option>
             <option id="B">AM &lt; GM</option>
             <option id="C">Equal</option>
+            <option id="D">AM &lt;= GM &lt;= HM</option>
             <answer>A</answer>
-            <explanation>Inequality.</explanation>
+            <explanation>For any set of positive real numbers, the Arithmetic Mean (AM), Geometric Mean (GM), and Harmonic Mean (HM) satisfy the fundamental inequality \(AM \ge GM \ge HM\), with equality holding if and only if all observations are identical.</explanation>
         </question>
         <question>
             <text>For 2 numbers, AM=25, GM=20. Numbers are:</text>
@@ -761,7 +795,7 @@
             <option id="C">30, 20</option>
             <option id="D">35, 15</option>
             <answer>A</answer>
-            <explanation>a+b=50. ab=400. 40,10.</explanation>
+            <explanation>For any set of positive real numbers, the arithmetic mean (AM), geometric mean (GM), and harmonic mean (HM) satisfy the fundamental inequality relation \(\text{AM} \ge \text{GM} \ge \text{HM}\).</explanation>
         </question>
         <question>
             <text>Kurtosis measures:</text>
@@ -770,7 +804,7 @@
             <option id="C">Central tendency</option>
             <option id="D">Dispersion</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>For two numbers \(a\) and \(b\), \(\text{AM} = (a+b)/2 = 25 \implies a+b = 50\), and \(\text{GM} = \sqrt{ab} = 20 \implies ab = 400\). Solving these yields the numbers \(40\) and \(10\).</explanation>
         </question>
         <question>
             <text>Skewness measures:</text>
@@ -779,15 +813,16 @@
             <option id="C">Spread</option>
             <option id="D">Flatness</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>Kurtosis is a statistical measure that describes the peakedness or flatness of the probability distribution of a real-valued random variable relative to a normal distribution.</explanation>
         </question>
         <question>
             <text>Standard deviation of a, a, a, a...:</text>
             <option id="A">0</option>
+            <option id="B">a</option>
             <option id="C">1</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Repeat.</explanation>
+            <explanation>Standard deviation measures the dispersion or spread of values around the mean. When all observations in a dataset are identical ($a, a, a, \dots$), there is no deviation from the mean, so the standard deviation is identically zero.</explanation>
         </question>
         <question>
             <text>If sum of squares of diff of ranks is 33, n=10. Rank correlation:</text>
@@ -796,38 +831,43 @@
             <option id="C">0.9</option>
             <option id="D">0.85</option>
             <answer>A</answer>
-            <explanation>Spearman formula.</explanation>
+            <explanation>Spearman's rank correlation coefficient is given by $r = 1 - \frac{6 \sum d_i^2}{n(n^2 - 1)}$. Substituting $\sum d_i^2 = 33$ and $n = 10$, we get $1 - \frac{198}{990} = 1 - 0.2 = 0.8$, which accurately reflects strong positive rank association.</explanation>
         </question>
         <question>
             <text>Correlation coefficient r lies between:</text>
             <option id="A">-1 to 1</option>
             <option id="B">0 to 1</option>
             <option id="C">-infinity to infinity</option>
+            <option id="D">-1 to 0</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The Karl Pearson correlation coefficient $r$ measures the linear association between two variables and is mathematically bounded within the closed interval $[-1, 1]$. Values of $-1$ and $+1$ indicate perfect negative and positive linear relationships respectively.</explanation>
         </question>
         <question>
             <text>If r=0, variables are:</text>
             <option id="A">Uncorrelated</option>
             <option id="B">Independent</option>
             <option id="C">Correlated</option>
+            <option id="D">Dependent</option>
             <answer>A</answer>
-            <explanation>Independent implies uncorrelated unless linearly.</explanation>
+            <explanation>When the correlation coefficient $r = 0$, it signifies the absence of any linear relationship between the variables. While statistical independence implies zero correlation, zero correlation only guarantees no linear dependence, not complete functional independence.</explanation>
         </question>
         <question>
             <text>Regression line y on x minimizes:</text>
             <option id="A">Sum of squares of vertical errors</option>
             <option id="B">Horizontal</option>
             <option id="C">Both</option>
+            <option id="D">Sum of absolute errors</option>
             <answer>A</answer>
-            <explanation>Least squares.</explanation>
+            <explanation>The ordinary least squares (OLS) regression line of $y$ on $x$ is derived by minimizing the sum of squared vertical residuals (errors in $y$ relative to the line) to yield the best linear predictor. Minimizing horizontal distances corresponds instead to the regression of $x$ on $y$.</explanation>
         </question>
         <question>
             <text>SD of first n even natural numbers:</text>
             <option id="A">2 * SD(natural)</option>
             <option id="B">SD(natural)</option>
+            <option id="C">4 * SD(natural)</option>
+            <option id="D">\sqrt{2} * SD(natural)</option>
             <answer>A</answer>
-            <explanation>Scale factor 2.</explanation>
+            <explanation>Multiplying every observation of a dataset by a non-zero scale factor $k$ scales the standard deviation by $|k|$. Since the first $n$ even natural numbers are $2$ times the first $n$ natural numbers, their standard deviation is $2$ times $\text{SD(natural)}$.</explanation>
         </question>
         <question>
             <text>Mean of first n odd natural numbers:</text>
@@ -836,23 +876,25 @@
             <option id="C">2n</option>
             <option id="D">n-1</option>
             <answer>A</answer>
-            <explanation>Sum n^2 / n = n.</explanation>
+            <explanation>The sum of the first $n$ odd natural numbers is given by $\sum_{i=1}^{n} (2i-1) = n^2$. Dividing this total sum by the number of terms $n$ gives the arithmetic mean $\frac{n^2}{n} = n$, which matches the middle term properties of arithmetic progressions.</explanation>
         </question>
         <question>
             <text>Variance of first n odd natural numbers:</text>
             <option id="A">(n^2-1)/3</option>
             <option id="B">(n^2-1)/12</option>
             <option id="C">n^2</option>
+            <option id="D">(n^2+1)/3</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>For the first $n$ odd natural numbers, the variance is calculated using the standard discrete distribution formula $\sigma^2 = \frac{n^2-1}{3}$. This reflects the quadratic spread characteristic of successive odd integers around their mean $n$.</explanation>
         </question>
         <question>
             <text>Sum of deviations of xi from median is:</text>
             <option id="A">Minimum (absolute)</option>
             <option id="B">Zero</option>
             <option id="C">Max</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Absolute sum min at median.</explanation>
+            <explanation>A fundamental mathematical property of statistical measures states that the sum of absolute deviations of observations from their median is strictly a minimum. In contrast, squared deviations are minimized when measured relative to the arithmetic mean.</explanation>
         </question>
         <question>
             <text>For symmetry distribution, skewness is:</text>
@@ -861,15 +903,16 @@
             <option id="C">-1</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>Skewness measures the asymmetry of a probability distribution around its central location. For a perfectly symmetrical distribution, the left and right tails are exact mirror images, resulting in a skewness coefficient of exactly zero.</explanation>
         </question>
         <question>
             <text>If r=1, relation is:</text>
             <option id="A">Perfect linear</option>
             <option id="B">No relation</option>
             <option id="C">Curved</option>
+            <option id="D">Inverse linear</option>
             <answer>A</answer>
-            <explanation>Def.</explanation>
+            <explanation>A correlation coefficient $r = 1$ indicates a strict, deterministic positive linear relationship between two variables, meaning all data points lie perfectly on an upward-sloping straight line. Any non-linear or scattered trend would yield $|r| &lt; 1$.</explanation>
         </question>
         <question>
             <text>Intersection of regression lines is at:</text>
@@ -878,7 +921,7 @@
             <option id="C">Origin</option>
             <option id="D">(sigma_x, sigma_y)</option>
             <answer>A</answer>
-            <explanation>Means.</explanation>
+            <explanation>Because both regression lines ($y$ on $x$ and $x$ on $y$) represent optimal linear estimators passing through the center of mass of the bivariate data, their intersection point is always the coordinate pair of means $(\bar{x}, \bar{y})$.</explanation>
         </question>
         <question>
             <text>Product of regression coefficients byx * bxy is:</text>
@@ -887,7 +930,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The geometric property connecting linear regression coefficients states that the product of the regression coefficient of $y$ on $x$ ($b_{yx}$) and $x$ on $y$ ($b_{xy}$) equals the square of the correlation coefficient, i.e., $b_{yx} \cdot b_{xy} = r^2$.</explanation>
         </question>
         <question>
             <text>If byx &gt; 1, then bxy must be:</text>
@@ -896,7 +939,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Product &lt;= 1.</explanation>
+            <explanation>Since the product of regression coefficients $b_{yx} b_{xy} = r^2 \le 1$ and $r^2$ is at most 1, if one regression coefficient exceeds 1 (e.g., $b_{yx} &gt; 1$), the other coefficient $b_{xy}$ must be strictly less than 1 to satisfy the inequality.</explanation>
         </question>
         <question>
             <text>Mean of binomial distribution (n,p):</text>
@@ -905,7 +948,7 @@
             <option id="C">sqrt(npq)</option>
             <option id="D">p</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>For a binomial distribution with parameters $n$ and $p$, the expected value or mean is given by the product of the number of trials and success probability, $\mu = np$. The variance for the same distribution is given by $npq$.</explanation>
         </question>
         <question>
             <text>Variance of binomial distribution:</text>
@@ -914,15 +957,16 @@
             <option id="C">n</option>
             <option id="D">pq</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The variance of a discrete binomial random variable representing $n$ independent trials with success probability $p$ and failure probability $q = 1-p$ is defined by the standard formula $\sigma^2 = npq$.</explanation>
         </question>
         <question>
             <text>For Poisson distribution:</text>
             <option id="A">Mean = Variance</option>
             <option id="B">Mean &gt; Var</option>
             <option id="C">Mean &lt; Var</option>
+            <option id="D">Mean = 2*Variance</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>A defining characteristic of the Poisson distribution is that its parameter $\lambda$ equals both its expected mean and its variance, making $\text{Mean} = \text{Variance} = \lambda$. This distinguishes it from the binomial distribution where variance is smaller than the mean.</explanation>
         </question>
         <question>
             <text>Normal distribution curve is:</text>
@@ -931,7 +975,7 @@
             <option id="C">J shaped</option>
             <option id="D">Flat</option>
             <answer>A</answer>
-            <explanation>Shape.</explanation>
+            <explanation>The probability density function of a normal distribution forms a symmetric, unimodal, bell-shaped curve characterized entirely by its mean $\mu$ and standard deviation $\sigma$, tapering asymptotically toward the horizontal axis.</explanation>
         </question>
         <question>
             <text>Area under normal curve is:</text>
@@ -940,7 +984,7 @@
             <option id="C">0</option>
             <option id="D">100</option>
             <answer>A</answer>
-            <explanation>Probability.</explanation>
+            <explanation>By definition of continuous probability distributions, the total area enclosed between the standard normal curve and the horizontal axis represents total probability, which integrates identically to $1$ (or $100\%$).</explanation>
             <explanationImage>/question-images/enriched/statistics/statistics_q114.svg</explanationImage>
         </question>
         <question>
@@ -948,47 +992,54 @@
             <option id="A">Approx 68% for SD. MD?</option>
             <option id="B">50%</option>
             <option id="C">57.5%</option>
+            <option id="D">95%</option>
             <answer>C</answer>
-            <explanation>57.5%.</explanation>
+            <explanation>For a normal distribution, the interval bounded by the mean $\pm$ one Mean Deviation (MD) covers approximately $57.5\%$ of the total distribution area, whereas the interval bounded by one Standard Deviation ($\sigma$) covers approximately $68.27\%$.</explanation>
         </question>
         <question>
             <text>Points of inflexion of Normal curve:</text>
             <option id="A">mu +/- sigma</option>
             <option id="B">mu</option>
             <option id="C">mu +/- 2sigma</option>
+            <option id="D">mu +/- 3sigma</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The points of inflexion on a normal curve represent locations where the concavity changes sign, occurring precisely at one standard deviation distance to either side of the mean, i.e., at $X = \mu \pm \sigma$.</explanation>
         </question>
         <question>
             <text>Standard Normal Variate Z:</text>
             <option id="A">(X-mu)/sigma</option>
             <option id="B">(X-sigma)/mu</option>
             <option id="C">X-mu</option>
+            <option id="D">(X-mu)/sigma^2</option>
             <answer>A</answer>
-            <explanation>Z transform.</explanation>
+            <explanation>The standard normal variate $Z$ transforms any normal random variable $X$ with mean $\mu$ and standard deviation $\sigma$ into a standard normal distribution with mean 0 and variance 1 via $Z = \frac{X - \mu}{\sigma}$.</explanation>
         </question>
         <question>
             <text>Rank correlation is used for:</text>
             <option id="A">Qualitative/Ordered data</option>
             <option id="B">Quantitative</option>
+            <option id="C">Categorical nominal</option>
+            <option id="D">Unordered attributes</option>
             <answer>A</answer>
-            <explanation>Spearman.</explanation>
+            <explanation>Rank correlation (such as Spearman's coefficient) is specifically designed for qualitative, ordinal, or non-parametric data where exact numerical measurements are replaced by relative ranks.</explanation>
         </question>
         <question>
             <text>If all points on regression line, r is:</text>
             <option id="A">1 or -1</option>
             <option id="B">0</option>
             <option id="C">0.5</option>
+            <option id="D">-0.5</option>
             <answer>A</answer>
-            <explanation>Perfect.</explanation>
+            <explanation>When all data points lie perfectly on the regression line, there is no scatter or residual error, which implies a deterministic linear dependence yielding a correlation coefficient of either $r = 1$ or $r = -1$.</explanation>
         </question>
         <question>
             <text>Correlation independent of:</text>
             <option id="A">Origin and Scale</option>
             <option id="B">Only Origin</option>
             <option id="C">Only Scale</option>
+            <option id="D">Neither Origin nor Scale</option>
             <answer>A</answer>
-            <explanation>Property.</explanation>
+            <explanation>The correlation coefficient r is a dimensionless quantity that remains completely invariant under linear transformations of change of origin and scale. Specifically, if X' = aX + b and Y' = cY + d, the scaling factors a and c cancel out in the covariance and standard deviations.</explanation>
         </question>
     </hard>
 </chapter>

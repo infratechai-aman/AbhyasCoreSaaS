@@ -112,7 +112,7 @@ export default function DailyTargetPage() {
               {questions.map((q, i) => (
                 <div key={i} className="flex flex-col items-center justify-center rounded-xl bg-slate-50 border border-slate-100 p-3 gap-1">
                   <span className="text-[11px] font-bold text-slate-500">Q{i + 1}</span>
-                  <span className={`text-[9px] uppercase font-bold px-1.5 py-0.5 rounded-full ${
+                  <span className={`text-[11px] uppercase font-bold px-1.5 py-0.5 rounded-full ${
                     q.difficulty === "hard"   ? "bg-red-100 text-red-600"    :
                     q.difficulty === "medium" ? "bg-amber-100 text-amber-600" :
                                                "bg-emerald-100 text-emerald-600"

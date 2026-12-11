@@ -95,8 +95,9 @@ export function OnboardingModal() {
   const progress = (step / 4) * 100;
 
   return (
-    <div className="fixed inset-0 z-[200] flex items-center justify-center bg-slate-900/60 backdrop-blur-md p-4">
-      <div className="bg-white rounded-[32px] w-full max-w-xl shadow-2xl overflow-hidden flex flex-col animate-in zoom-in-95 duration-300 relative">
+    <div className="fixed inset-0 z-[200] flex items-end md:items-center justify-center bg-slate-950/50 md:backdrop-blur-md md:p-4 animate-fade-in" role="dialog" aria-modal="true">
+      <div className="bg-white rounded-t-[28px] md:rounded-[32px] w-full md:max-w-xl max-h-[94dvh] overflow-y-auto overscroll-contain shadow-2xl flex flex-col animate-sheet-up md:animate-rise-in relative pb-[env(safe-area-inset-bottom,0px)]">
+        <div className="md:hidden pt-2.5 flex justify-center shrink-0"><span className="h-1.5 w-10 rounded-full bg-slate-300" /></div>
 
         {/* Progress Bar */}
         <div className="absolute top-0 left-0 w-full h-1.5 bg-slate-100">
@@ -117,9 +118,11 @@ export function OnboardingModal() {
               <p className="text-slate-500 text-[14px] mb-8">What should we call you on the leaderboard?</p>
 
               <div className="text-left w-full mb-8">
-                <label className="text-[12px] font-bold uppercase tracking-wider text-slate-500 block mb-2 px-1">Full Name</label>
+                <label htmlFor="onboarding-full-name" className="text-[12px] font-bold uppercase tracking-wider text-slate-500 block mb-2 px-1">Full Name</label>
                 <input
+                  id="onboarding-full-name"
                   type="text"
+                  aria-label="Enter your name"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   placeholder="Enter your name"
@@ -263,7 +266,7 @@ export function OnboardingModal() {
                 </div>
               </div>
 
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4">
                 <Star className="w-3.5 h-3.5 fill-amber-500" /> Welcome Gift
               </div>
 
@@ -316,7 +319,7 @@ export function OnboardingModal() {
               </div>
 
               {/* Trust badge */}
-              <div className="mt-5 flex items-center justify-center gap-2 text-[10px] text-slate-400 font-bold">
+              <div className="mt-5 flex items-center justify-center gap-2 text-[11px] text-slate-400 font-bold">
                 <Shield className="w-3 h-3" /> Secure checkout • Auto-renews after 7 days • Cancel anytime
               </div>
 

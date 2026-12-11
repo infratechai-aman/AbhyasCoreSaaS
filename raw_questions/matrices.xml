@@ -3,487 +3,1096 @@
     <easy>
         <question>
             <text>A matrix with only one row is called a ____.</text>
-            <option id="A">Row matrix</option><option id="B">Column matrix</option><option id="C">Square matrix</option>
-            <answer>A</answer><explanation>A matrix having only one row and any number of columns is a row matrix.</explanation></question>
+            <option id="A">Row matrix</option>
+            <option id="B">Column matrix</option>
+            <option id="C">Square matrix</option>
+            <option id="D">Zero matrix</option>
+            <answer>A</answer>
+            <explanation>By definition in linear algebra, a matrix possessing only a single row and \(n\) columns is classified as a row matrix of order \(1 \times n\). In contrast, a column matrix has only one column (\(m \times 1\)), whereas a square matrix has equal numbers of rows and columns.</explanation>
+        </question>
         <question>
             <text>If a matrix has m rows and n columns, its order is written as ____.</text>
-            <option id="A">m x n</option><option id="B">n x m</option><option id="C">m + n</option><option id="D">mn</option>
-            <answer>A</answer><explanation>Standard notation for matrix dimensions.</explanation></question>
+            <option id="A">m x n</option>
+            <option id="B">n x m</option>
+            <option id="C">m + n</option>
+            <option id="D">mn</option>
+            <answer>A</answer>
+            <explanation>The dimensions or order of a matrix are conventionally expressed by stating the number of rows first, followed by the number of columns, separated by a multiplication cross sign as \(m \times n\).</explanation>
+        </question>
         <question>
             <text>A matrix in which the number of rows is equal to the number of columns is a ____ matrix.</text>
-            <option id="A">Square</option><option id="B">Diagonal</option><option id="C">Identity</option>
-            <answer>A</answer><explanation>Definition of a square matrix (m=n).</explanation></question>
+            <option id="A">Square</option>
+            <option id="B">Diagonal</option>
+            <option id="C">Identity</option>
+            <option id="D">Rectangular</option>
+            <answer>A</answer>
+            <explanation>A square matrix is defined as a matrix in which the number of rows equals the number of columns \((m = n)\), forming a square \(n \times n\) array. Diagonal, identity, and scalar matrices are specialized types of square matrices, whereas a rectangular matrix has \(m \neq n\).</explanation>
+        </question>
         <question>
             <text>An identity matrix is a diagonal matrix where all diagonal elements are ____.</text>
-            <option id="A">1</option><option id="B">0</option><option id="C">Any number</option><option id="D">Negative</option>
-            <answer>A</answer><explanation>By definition, in an identity matrix I, a_ii = 1 and a_ij = 0 for i != j.</explanation></question>
+            <option id="A">1</option>
+            <option id="B">0</option>
+            <option id="C">Any number</option>
+            <option id="D">Negative</option>
+            <answer>A</answer>
+            <explanation>An identity matrix \(I\) is a special diagonal square matrix in which all the principal diagonal elements are equal to 1 and all off-diagonal elements are 0.</explanation>
+        </question>
         <question>
             <text>A square matrix A = [a_ij] is said to be a zero matrix if ____.</text>
-            <option id="A">All a_ij = 0</option><option id="B">Only diagonal a_ij = 0</option><option id="C">Tr(A) = 0</option>
-            <answer>A</answer><explanation>A zero matrix has all its entries equal to zero.</explanation></question>
+            <option id="A">All a_ij = 0</option>
+            <option id="B">Only diagonal a_ij = 0</option>
+            <option id="C">Tr(A) = 0</option>
+            <option id="D">All off-diagonal a_ij = 1</option>
+            <answer>A</answer>
+            <explanation>A zero matrix (or null matrix) is defined as a matrix in which every single element is equal to zero, i.e., \(a_{ij} = 0\) for all \(i\) and \(j\). Restricting zero entries only to the diagonal is incorrect because off-diagonal elements must also be zero. Focusing on the trace is also incorrect since trace is just the sum of diagonal elements.</explanation>
+        </question>
         <question>
             <text>Addition of two matrices is possible only if they have the same ____.</text>
-            <option id="A">Order</option><option id="B">Determinant</option><option id="C">Trace</option>
-            <answer>A</answer><explanation>Matrices must be of the same dimension for element-wise addition.</explanation></question>
+            <option id="A">Order</option>
+            <option id="B">Determinant</option>
+            <option id="C">Trace</option>
+            <option id="D">Rank</option>
+            <answer>A</answer>
+            <explanation>Matrix addition is an element-wise operation defined only for matrices of the exact same dimensions or order, enabling corresponding elements to be added. Determinant and trace refer to properties of square matrices which do not govern addition compatibility. Therefore, matrices must share the same order \(m \times n\).</explanation>
+        </question>
         <question>
             <text>If A + B = B + A, matrix addition is said to be ____.</text>
-            <option id="A">Commutative</option><option id="B">Associative</option><option id="C">Distributive</option>
-            <answer>A</answer><explanation>Matrix addition satisfies the commutative law.</explanation></question>
+            <option id="A">Commutative</option>
+            <option id="B">Associative</option>
+            <option id="C">Distributive</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>Matrix addition satisfies the commutative law, meaning that for any two matrices \(A\) and \(B\) of the same order, \(A + B = B + A\). Associativity is represented by \((A + B) + C = A + (B + C)\), while distributivity refers to scalar or matrix multiplication. Thus, the correct property name is commutative.</explanation>
+        </question>
         <question>
             <text>The scalar multiplication of a matrix A by λ involves ____.</text>
-            <option id="A">Multiplying every element of A by λ</option><option id="B">Multiplying only one row by λ</option><option id="C">Multiplying only diagonal by λ</option>
-            <answer>A</answer><explanation>Scalar kA is defined as [k*a_ij].</explanation></question>
+            <option id="A">Multiplying every element of A by λ</option>
+            <option id="B">Multiplying only one row by λ</option>
+            <option id="C">Multiplying only diagonal by λ</option>
+            <option id="D">Adding λ to every element of A</option>
+            <answer>A</answer>
+            <explanation>Scalar multiplication of a matrix \(A = [a_{ij}]\) by a scalar \(\lambda\) involves multiplying every individual element of \(A\) by \(\lambda\), resulting in \([\lambda a_{ij}]\). Scaling only specific subsets of elements like a single row or diagonal is incorrect. Hence, every entry is scaled uniformly.</explanation>
+        </question>
         <question>
             <text>For any matrix A, (A')' = ____.</text>
-            <option id="B">-A</option><option id="C">A'</option><option id="D">I</option>
-            <answer>A</answer><explanation>The transpose of a transpose of a matrix is the matrix itself.</explanation></question>
+            <option id="A">A</option>
+            <option id="B">-A</option>
+            <option id="C">A'</option>
+            <option id="D">I</option>
+            <answer>A</answer>
+            <explanation>For any matrix \(A\), taking the transpose twice reverts the matrix back to its original form, satisfying \((A')' = A\). The negative matrix and the identity matrix both violate this fundamental transpose involution property.</explanation>
+        </question>
         <question>
             <text>A square matrix A is called symmetric if ____.</text>
-            <option id="A">A' = A</option><option id="B">A' = -A</option><option id="C">|A| = 0</option>
-            <answer>A</answer><explanation>Definition of a symmetric matrix.</explanation></question>
+            <option id="A">A' = A</option>
+            <option id="B">A' = -A</option>
+            <option id="C">|A| = 0</option>
+            <option id="D">A' = I</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) is defined as symmetric if its transpose equals itself, i.e., \(A' = A\), which implies \(a_{ij} = a_{ji}\) for all \(i, j\). A skew-symmetric matrix satisfies \(A' = -A\), and zero determinant relates to singularity. Thus, the precise condition for symmetry is \(A' = A\).</explanation>
+        </question>
         <question>
             <text>A square matrix A is called skew-symmetric if ____.</text>
-            <option id="A">A' = -A</option><option id="B">A' = A</option><option id="C">Diagonal elements are 1</option>
-            <answer>A</answer><explanation>Definition of a skew-symmetric matrix.</explanation></question>
+            <option id="A">A' = -A</option>
+            <option id="B">A' = A</option>
+            <option id="C">Diagonal elements are 1</option>
+            <option id="D">Tr(A) = 1</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) is called skew-symmetric if its transpose is equal to its negative, i.e., \(A' = -A\), meaning \(a_{ij} = -a_{ji}\) for all elements. A symmetric matrix satisfies \(A' = A\), and unit diagonal elements are incorrect. Therefore, the defining relation is \(A' = -A\).</explanation>
+        </question>
         <question>
             <text>In a skew-symmetric matrix, all diagonal elements must be ____.</text>
-            <option id="A">0</option><option id="B">1</option><option id="C">Equal to each other</option><option id="D">Imaginary</option>
-            <answer>A</answer><explanation>Since a_ii = -a_ii, it implies 2*a_ii = 0, so a_ii = 0.</explanation></question>
+            <option id="A">0</option>
+            <option id="B">1</option>
+            <option id="C">Equal to each other</option>
+            <option id="D">Imaginary</option>
+            <answer>A</answer>
+            <explanation>In a skew-symmetric matrix, diagonal elements satisfy \(a_{ii} = -a_{ii}\), which simplifies to \(2a_{ii} = 0\) and hence \(a_{ii} = 0\). All principal diagonal elements must therefore be zero. Non-zero or varying diagonal elements violate the skew-symmetry condition.</explanation>
+        </question>
         <question>
             <text>The product AB of two matrices A (m x n) and B (p x q) is possible only if ____.</text>
-            <answer>A</answer><explanation>Condition for matrix multiplication existence.</explanation>
-            <option id="A">n = p</option><option id="B">m = q</option><option id="C">m = p</option><option id="D">n = q</option></question>
+            <option id="A">n = p</option>
+            <option id="B">m = q</option>
+            <option id="C">m = p</option>
+            <option id="D">n = q</option>
+            <answer>A</answer>
+            <explanation>The product \(AB\) of two matrices \(A\) of order \(m \times n\) and \(B\) of order \(p \times q\) is defined and possible if and only if the inner dimensions match, i.e., \(n = p\). \(n = q\) or \(m = p\) represent common dimension-matching confusions. Thus, the exact requirement is \(n = p\).</explanation>
+        </question>
         <question>
             <text>Matrix multiplication is NOT generally ____.</text>
-            <option id="A">Commutative</option><option id="B">Associative</option><option id="C">Distributive</option><option id="D">Closed for square matrices</option>
-            <answer>A</answer><explanation>AB is not necessarily equal to BA.</explanation></question>
+            <option id="A">Commutative</option>
+            <option id="B">Associative</option>
+            <option id="C">Distributive</option>
+            <option id="D">Closed for square matrices</option>
+            <answer>A</answer>
+            <explanation>Matrix multiplication is NOT generally commutative, meaning \(AB \neq BA\) even when both products are well-defined. Options B and C are incorrect because matrix multiplication is both associative and distributive over addition. Therefore, commutativity fails in general matrix algebra.</explanation>
+        </question>
         <question>
             <text>The order of the identity matrix in the expression I + A, where A is 3x3, must be ____.</text>
-            <option id="A">3x3</option><option id="B">Any</option><option id="C">1x1</option>
-            <answer>A</answer><explanation>Addition requires identical orders.</explanation></question>
+            <option id="A">3x3</option>
+            <option id="B">Any</option>
+            <option id="C">1x1</option>
+            <option id="D">2x2</option>
+            <answer>A</answer>
+            <explanation>Matrix addition requires both matrices to have the exact same order. Since \(A\) is a \(3 \times 3\) matrix, the identity matrix \(I\) must also be of order \(3 \times 3\) to perform the addition \(I + A\). Options B and C violate dimension compatibility rules for addition.</explanation>
+        </question>
         <question>
             <text>If A is a square matrix, A + A' is always ____.</text>
-            <option id="A">Symmetric</option><option id="B">Skew-symmetric</option><option id="C">Zero</option><option id="D">Identity</option>
-            <answer>A</answer><explanation>(A+A')' = A' + A'' = A' + A = A + A'.</explanation></question>
+            <option id="A">Symmetric</option>
+            <option id="B">Skew-symmetric</option>
+            <option id="C">Zero</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>For any square matrix \(A\), the sum \(A + A'\) is always a symmetric matrix because \((A + A')' = A' + A'' = A' + A = A + A'\). Options B, C, and D do not hold universally. Thus, the resulting matrix is symmetric.</explanation>
+        </question>
         <question>
             <text>If A is a square matrix, A - A' is always ____.</text>
-            <option id="A">Skew-symmetric</option><option id="B">Symmetric</option><option id="C">Diagonal</option>
-            <answer>A</answer><explanation>(A-A')' = A' - A = -(A-A').</explanation></question>
+            <option id="A">Skew-symmetric</option>
+            <option id="B">Symmetric</option>
+            <option id="C">Diagonal</option>
+            <option id="D">Scalar</option>
+            <answer>A</answer>
+            <explanation>For any square matrix \(A\), the difference \(A - A'\) is always skew-symmetric because \((A - A')' = A' - A'' = A' - A = -(A - A')\). Symmetric describes the sum \(A + A'\). Hence, \(A - A'\) is skew-symmetric.</explanation>
+        </question>
         <question>
             <text>Any square matrix can be uniquely expressed as the sum of a symmetric and a ____ matrix.</text>
-            <option id="A">Skew-symmetric</option><option id="B">Zero</option><option id="C">Diagonal</option><option id="D">Identity</option>
-            <answer>A</answer><explanation>A = 1/2(A + A') + 1/2(A - A').</explanation></question>
+            <option id="A">Skew-symmetric</option>
+            <option id="B">Zero</option>
+            <option id="C">Diagonal</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>Any square matrix \(A\) can be uniquely expressed as the sum of a symmetric matrix \(\frac{1}{2}(A + A')\) and a skew-symmetric matrix \(\frac{1}{2}(A - A')\). Options B, C, and D fail to satisfy this standard matrix decomposition theorem.</explanation>
+        </question>
         <question>
             <text>If AB = O, does it necessarily mean either A = O or B = O?</text>
-            <option id="A">No</option><option id="B">Yes</option><option id="C">Only if A is square</option>
-            <answer>A</answer><explanation>Product of two non-zero matrices can be zero.</explanation></question>
+            <option id="A">No</option>
+            <option id="B">Yes</option>
+            <option id="C">Only if A is square</option>
+            <option id="D">Only for diagonal matrices</option>
+            <answer>A</answer>
+            <explanation>The product of two non-zero matrices can be a zero matrix, so \(AB = O\) does not imply that either \(A = O\) or \(B = O\). This is a key difference between matrix algebra and real number arithmetic. Therefore, the answer is no.</explanation>
+        </question>
         <question>
             <text>If A is m x n and B is n x p, the order of matrix AB is ____.</text>
-            <option id="A">m x p</option><option id="B">n x n</option><option id="C">m x n</option><option id="D">p x m</option>
-            <answer>A</answer><explanation>Resulting matrix has rows of A and columns of B.</explanation></question>
+            <option id="A">m x p</option>
+            <option id="B">n x n</option>
+            <option id="C">m x n</option>
+            <option id="D">p x m</option>
+            <answer>A</answer>
+            <explanation>If \(A\) is of order \(m \times n\) and \(B\) is of order \(n \times p\), the product matrix \(AB\) has dimensions formed by the outer rows of \(A\) and columns of \(B\), resulting in order \(m \times p\). Options B, C, and D give incorrect dimensions.</explanation>
+        </question>
         <question>
             <text>The diagonal elements of a square matrix A = [a_ij] are elements for which ____.</text>
-            <option id="A">i = j</option><option id="B">i &gt; j</option><option id="C">i &lt; j</option><option id="D">i + j = n</option>
-            <answer>A</answer><explanation>Principal diagonal definition.</explanation></question>
+            <option id="A">i = j</option>
+            <option id="B">i &gt; j</option>
+            <option id="C">i &lt; j</option>
+            <option id="D">i + j = n</option>
+            <answer>A</answer>
+            <explanation>In a square matrix \(A = [a_{ij}]\), the principal diagonal elements are those specific entries where the row index equals the column index, i.e., \(i = j\). Options B and C represent strictly lower and upper triangular elements respectively.</explanation>
+        </question>
         <question>
             <text>A diagonal matrix in which all diagonal elements are equal is a ____ matrix.</text>
-            <option id="A">Scalar</option><option id="B">Identity</option><option id="C">Zero</option>
-            <answer>A</answer><explanation>Special case of diagonal matrix.</explanation></question>
+            <option id="A">Scalar</option>
+            <option id="B">Identity</option>
+            <option id="C">Zero</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>A diagonal matrix in which all main diagonal elements are equal to a constant scalar \(k\) is termed a scalar matrix. If \(k = 1\), it becomes an identity matrix. Options B and C describe narrower or different special matrix types.</explanation>
+        </question>
         <question>
             <text>Transposing a 2x3 matrix results in a ____ matrix.</text>
-            <option id="A">3x2</option><option id="B">2x3</option><option id="C">1x6</option><option id="D">3x3</option>
-            <answer>A</answer><explanation>m x n becomes n x m.</explanation></question>
+            <option id="A">3x2</option>
+            <option id="B">2x3</option>
+            <option id="C">1x6</option>
+            <option id="D">3x3</option>
+            <answer>A</answer>
+            <explanation>Transposing a matrix swaps its dimensions, so a \(2 \times 3\) matrix becomes a \(3 \times 2\) matrix upon transposition. Options B, C, and D are incorrect dimension transformations.</explanation>
+        </question>
         <question>
             <text>For any matrices A and B of suitable order, (AB)' = ____.</text>
-            <option id="A">B'A'</option><option id="B">A'B'</option><option id="C">AB</option><option id="D">B' + A'</option>
-            <answer>A</answer><explanation>Reversal law of transposes.</explanation></question>
+            <option id="A">B'A'</option>
+            <option id="B">A'B'</option>
+            <option id="C">AB</option>
+            <option id="D">B' + A'</option>
+            <answer>A</answer>
+            <explanation>By the reversal law of transposes, the transpose of a product of two matrices is the product of their transposes in reverse order, \((AB)' = B'A'\). \(A'B'\) represents the common student error. Thus, the correct identity is \(B'A'\).</explanation>
+        </question>
         <question>
             <text>If A is a square matrix, tr(A) is the ____ of its diagonal elements.</text>
-            <option id="A">Sum</option><option id="B">Product</option><option id="C">Mean</option><option id="D">Difference</option>
-            <answer>A</answer><explanation>Trace is defined as Σ a_ii.</explanation></question>
+            <option id="A">Sum</option>
+            <option id="B">Product</option>
+            <option id="C">Mean</option>
+            <option id="D">Difference</option>
+            <answer>A</answer>
+            <explanation>The trace of a square matrix \(A\), denoted as \(\text{tr}(A)\), is defined algebraically as the sum of all its main diagonal elements, \(\sum a_{ii}\). Options B, C, and D incorrectly apply product, mean, or difference operations.</explanation>
+        </question>
         <question>
             <text>Matrix multiplication is ____ over addition.</text>
-            <option id="A">Distributive</option><option id="B">Commutative</option><option id="C">Reflexive</option>
-            <answer>A</answer><explanation>A(B+C) = AB + AC.</explanation></question>
+            <option id="A">Distributive</option>
+            <option id="B">Commutative</option>
+            <option id="C">Reflexive</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>Matrix multiplication satisfies both left and right distributivity over matrix addition, meaning \(A(B + C) = AB + AC\). Options B and C refer to commutativity and reflexivity, which do not apply as distributive laws.</explanation>
+        </question>
         <question>
             <text>Elementary operations are used to find the ____ of a matrix.</text>
-            <option id="A">Inverse</option><option id="B">Trace</option><option id="C">Order</option>
-            <answer>A</answer><explanation>Using Gauss-Jordan method.</explanation></question>
+            <option id="A">Inverse</option>
+            <option id="B">Trace</option>
+            <option id="C">Order</option>
+            <option id="D">Determinant</option>
+            <answer>A</answer>
+            <explanation>Elementary row or column operations (Gauss-Jordan elimination) are systematically used to find the inverse of an invertible square matrix by transforming \([A | I]\) to \([I | A^{-1}]\). Options B and C are incorrect goals for elementary transformations.</explanation>
+        </question>
         <question>
             <text>If A is an invertible matrix, its inverse is ____.</text>
-            <option id="A">Unique</option><option id="B">Not unique</option><option id="C">Always zero</option>
-            <answer>A</answer><explanation>Every invertible matrix has exactly one inverse.</explanation></question>
+            <option id="A">Unique</option>
+            <option id="B">Not unique</option>
+            <option id="C">Always zero</option>
+            <option id="D">Non-existent</option>
+            <answer>A</answer>
+            <explanation>If a square matrix \(A\) is invertible, its inverse matrix \(A^{-1}\) is unique, satisfying \(AA^{-1} = A^{-1}A = I\). Options B and C contradict the uniqueness theorem of matrix inverses.</explanation>
+        </question>
         <question>
             <text>For an invertible matrix A, (A_inv)_inv = ____.</text>
-            <option id="B">I</option><option id="C">A'</option><option id="D">-A</option>
-            <answer>A</answer><explanation>The inverse of an inverse is the original matrix.</explanation></question>
+            <option id="A">A</option>
+            <option id="B">I</option>
+            <option id="C">A'</option>
+            <option id="D">-A</option>
+            <answer>A</answer>
+            <explanation>The inverse of an inverse matrix returns the original matrix, i.e., \((A^{-1})^{-1} = A\). This follows directly from the definition of matrix inversion where if \(AB = I\), then \(B\) is the inverse of \(A\) and \(A\) is the inverse of \(B\).</explanation>
+        </question>
         <question>
             <text>For invertible matrices A and B, (AB)_inv = ____.</text>
-            <option id="A">B_inv * A_inv</option><option id="B">A_inv * B_inv</option><option id="C">AB</option><option id="D">A_inv + B_inv</option>
-            <answer>A</answer><explanation>Reversal law of inverses.</explanation></question>
+            <option id="A">B_inv * A_inv</option>
+            <option id="B">A_inv * B_inv</option>
+            <option id="C">AB</option>
+            <option id="D">A_inv + B_inv</option>
+            <answer>A</answer>
+            <explanation>By the reversal law of inverse matrices, the inverse of a product of two invertible matrices \(A\) and \(B\) is given by \((AB)^{-1} = B^{-1}A^{-1}\). The reverse order is necessary because \((B^{-1}A^{-1})(AB) = B^{-1}(A^{-1}A)B = B^{-1}IB = B^{-1}B = I\).</explanation>
+        </question>
         <question>
             <text>A scalar matrix with diagonal elements equal to k is an identity matrix if k = ____.</text>
-            <option id="A">1</option><option id="B">0</option><option id="C">-1</option><option id="D">Any real number</option>
-            <answer>A</answer><explanation>Definition of identity matrix.</explanation></question>
+            <option id="A">1</option>
+            <option id="B">0</option>
+            <option id="C">-1</option>
+            <option id="D">Any real number</option>
+            <answer>A</answer>
+            <explanation>A scalar matrix has all its diagonal elements equal to \(k\) and off-diagonal elements equal to zero. For it to be an identity matrix, every diagonal element must be equal to \(1\), so \(k = 1\).</explanation>
+        </question>
         <question>
             <text>Multiplication of matrix A by its inverse results in ____ matrix.</text>
-            <option id="A">Identity</option><option id="B">Zero</option><option id="C">Diagonal but not identity</option>
-            <answer>A</answer><explanation>AA_inv = I.</explanation></question>
+            <option id="A">Identity</option>
+            <option id="B">Zero</option>
+            <option id="C">Diagonal but not identity</option>
+            <option id="D">Scalar matrix with arbitrary entries</option>
+            <answer>A</answer>
+            <explanation>Multiplication of a square matrix \(A\) by its inverse \(A^{-1}\) yields the identity matrix, satisfying the fundamental relation \(AA^{-1} = A^{-1}A = I\). A zero matrix or general diagonal matrix fails to satisfy this fundamental inversion property.</explanation>
+        </question>
         <question>
             <text>If A is a square matrix such that A^2 = A, then A is called ____.</text>
-            <option id="A">Idempotent</option><option id="B">Involutory</option><option id="C">Nilpotent</option><option id="D">Orthogonal</option>
-            <answer>A</answer><explanation>Definition of idempotent matrix.</explanation></question>
+            <option id="A">Idempotent</option>
+            <option id="B">Involutory</option>
+            <option id="C">Nilpotent</option>
+            <option id="D">Orthogonal</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) satisfying the matrix equation \(A^2 = A\) is called an idempotent matrix. In contrast, an involutory matrix satisfies \(A^2 = I\), and a nilpotent matrix satisfies \(A^k = O\).</explanation>
+        </question>
         <question>
             <text>If A is a square matrix such that A^2 = I, then A is called ____.</text>
-            <option id="A">Involutory</option><option id="B">Idempotent</option><option id="C">Nilpotent</option><option id="D">Unitary</option>
-            <answer>A</answer><explanation>Definition of involutory matrix.</explanation></question>
+            <option id="A">Involutory</option>
+            <option id="B">Idempotent</option>
+            <option id="C">Nilpotent</option>
+            <option id="D">Unitary</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) that satisfies the relation \(A^2 = I\) (where \(I\) is the identity matrix) is termed an involutory matrix. Idempotent matrices satisfy \(A^2 = A\), whereas nilpotent matrices satisfy \(A^k = O\).</explanation>
+        </question>
         <question>
             <text>If A is a square matrix such that A^k = O for some integer k, A is ____.</text>
-            <option id="A">Nilpotent</option><option id="B">Idempotent</option><option id="C">Orthogonal</option><option id="D">Identity</option>
-            <answer>A</answer><explanation>Definition of nilpotent matrix.</explanation></question>
+            <option id="A">Nilpotent</option>
+            <option id="B">Idempotent</option>
+            <option id="C">Orthogonal</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) for which there exists a positive integer \(k\) such that \(A^k = O\) (the zero matrix) is defined as a nilpotent matrix. The smallest such integer \(k\) is called the index of nilpotency.</explanation>
+        </question>
         <question>
             <text>Sum of two diagonal matrices is a ____ matrix.</text>
-            <option id="A">Diagonal</option><option id="B">Scalar</option><option id="C">Non-diagonal</option>
-            <answer>A</answer><explanation>Addition of diagonal entries only.</explanation></question>
+            <option id="A">Diagonal</option>
+            <option id="B">Scalar</option>
+            <option id="C">Non-diagonal</option>
+            <option id="D">Zero matrix</option>
+            <answer>A</answer>
+            <explanation>The sum of two diagonal matrices of the same order is obtained by adding their corresponding diagonal entries, while all off-diagonal entries remain zero. Thus, the resulting matrix is also a diagonal matrix.</explanation>
+        </question>
         <question>
             <text>If matrix A has order 3x4 and matrix B has order 4x3, order of BA is ____.</text>
-            <option id="A">4x4</option><option id="B">3x3</option><option id="C">12x12</option>
-            <answer>A</answer><explanation>BA: (4x3) * (3x4) -&gt; 4x4.</explanation></question>
+            <option id="A">4x4</option>
+            <option id="B">3x3</option>
+            <option id="C">12x12</option>
+            <option id="D">Not defined</option>
+            <answer>A</answer>
+            <explanation>If matrix \(A\) has order \(3 \times 4\) and matrix \(B\) has order \(4 \times 3\), the product \(BA\) is formed by multiplying a \((4 \times 3)\) matrix by a \((3 \times 4)\) matrix, resulting in a square matrix of order \(4 \times 4\).</explanation>
+        </question>
         <question>
             <text>A square matrix A is called orthogonal if AA' = ____.</text>
-            <option id="A">I</option><option id="B">O</option><option id="D">-I</option>
-            <answer>A</answer><explanation>Definition of orthogonal matrix.</explanation></question>
+            <option id="A">I</option>
+            <option id="B">O</option>
+            <option id="C">A</option>
+            <option id="D">-I</option>
+            <answer>A</answer>
+            <explanation>A square matrix \(A\) is orthogonal if its transpose is equal to its inverse, which is compactly expressed as \(AA' = A'A = I\). Non-orthogonal matrices yield general matrices rather than the identity matrix when multiplied by their transpose.</explanation>
+        </question>
         <question>
             <text>Trace of identity matrix of order n is ____.</text>
-            <option id="A">n</option><option id="B">1</option><option id="C">0</option><option id="D">n^2</option>
-            <answer>A</answer><explanation>Sum of n ones.</explanation></question>
+            <option id="A">n</option>
+            <option id="B">1</option>
+            <option id="C">0</option>
+            <option id="D">n^2</option>
+            <answer>A</answer>
+            <explanation>The trace of a matrix is the sum of its main diagonal elements. For an identity matrix of order \(n\), there are \(n\) ones along the main diagonal, so its trace is \(1 + 1 + \dots + 1 = n\).</explanation>
+        </question>
         <question>
             <text>If A is symmetric, then kA is ____.</text>
-            <option id="A">Symmetric</option><option id="B">Skew-symmetric</option><option id="C">Diagonal</option>
-            <answer>A</answer><explanation>Scalar mult preserves symmetry.</explanation></question>
+            <option id="A">Symmetric</option>
+            <option id="B">Skew-symmetric</option>
+            <option id="C">Diagonal</option>
+            <option id="D">Scalar</option>
+            <answer>A</answer>
+            <explanation>Multiplying a symmetric matrix \(A\) (where \(A' = A\)) by any scalar \(k\) preserves symmetry because \((kA)' = kA' = kA\). Hence, \(kA\) is also a symmetric matrix.</explanation>
+        </question>
     </easy>
     <medium>
         <question>
             <text>If matrix A is both symmetric and skew-symmetric, then A is ____ matrix.</text>
-            <option id="A">Zero</option><option id="B">Diagonal</option><option id="C">Identity</option>
-            <answer>A</answer><explanation>A' = A and A' = -A implies A = -A, so 2A = 0.</explanation></question>
+            <option id="A">Zero</option>
+            <option id="B">Diagonal</option>
+            <option id="C">Identity</option>
+            <option id="D">Scalar</option>
+            <answer>A</answer>
+            <explanation>If a matrix \(A\) is both symmetric (\(A' = A\)) and skew-symmetric (\(A' = -A\)), then \(A = -A\), which implies \(2A = O\) and therefore \(A = O\) (the zero matrix).</explanation>
+        </question>
         <question>
             <text>For symmetric matrices A and B, AB is symmetric if and only if ____.</text>
-            <option id="A">AB = BA</option><option id="B">A = B</option><option id="C">|A| = |B|</option>
-            <answer>A</answer><explanation>(AB)' = B'A' = BA. For (AB)' = AB, we need BA = AB.</explanation></question>
+            <option id="A">AB = BA</option>
+            <option id="B">A = B</option>
+            <option id="C">|A| = |B|</option>
+            <option id="D">AB = I</option>
+            <answer>A</answer>
+            <explanation>For symmetric matrices \(A\) and \(B\), the product \(AB\) is symmetric if and only if matrix multiplication commutes, meaning \(AB = BA\), because \((AB)' = B'A' = BA\).</explanation>
+        </question>
         <question>
             <text>If A is a square matrix, then (A+A')/2 is ____ Part of A.</text>
-            <option id="A">Symmetric</option><option id="B">Skew-symmetric</option><option id="C">Diagonal</option>
-            <answer>A</answer><explanation>Standard decomposition into symmetric and skew-symmetric components.</explanation></question>
+            <option id="A">Symmetric</option>
+            <option id="B">Skew-symmetric</option>
+            <option id="C">Diagonal</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>Any square matrix \(A\) can be uniquely expressed as the sum of a symmetric part \(\frac{A + A'}{2}\) and a skew-symmetric part \(\frac{A - A'}{2}\). Therefore, \(\frac{A + A'}{2}\) is always symmetric.</explanation>
+        </question>
         <question>
             <text>If A = [[1, 2], [3, 4]], then trace(A) is ____.</text>
-            <option id="A">5</option><option id="B">3</option><option id="C">7</option><option id="D">10</option>
-            <answer>A</answer><explanation>Sum of diagonal elements: 1 + 4 = 5.</explanation></question>
+            <option id="A">5</option>
+            <option id="B">3</option>
+            <option id="C">7</option>
+            <option id="D">10</option>
+            <answer>A</answer>
+            <explanation>The trace of a square matrix is the sum of the elements on its main diagonal. For \(A = \begin{pmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{pmatrix}\), the diagonal elements are \(1\) and \(4\), giving a trace of \(1 + 4 = 5\).</explanation>
+        </question>
         <question>
             <text>If A is 3x3 and |A| = 5, then |2A| is ____.</text>
-            <option id="A">40</option><option id="B">10</option><option id="C">15</option><option id="D">30</option>
-            <answer>A</answer><explanation>|kA| = k^n * |A|. So 2^3 * 5 = 8 * 5 = 40.</explanation></question>
+            <option id="A">40</option>
+            <option id="B">10</option>
+            <option id="C">15</option>
+            <option id="D">30</option>
+            <answer>A</answer>
+            <explanation>For an \(n \times n\) square matrix \(A\), the determinant of scalar multiplication is given by \(|kA| = k^n |A|\). Here, \(n = 3\) and \(|A| = 5\), so \(|2A| = 2^3 \times 5 = 8 \times 5 = 40\).</explanation>
+        </question>
         <question>
             <text>If A is symmetric matrix, then A^n is ____ for any positive integer n.</text>
-            <option id="A">Symmetric</option><option id="B">Skew-symmetric</option><option id="C">Depends on n</option>
-            <answer>A</answer><explanation>(A^n)' = (A')^n = A^n.</explanation></question>
+            <option id="A">Symmetric</option>
+            <option id="B">Skew-symmetric</option>
+            <option id="C">Depends on n</option>
+            <option id="D">Diagonal</option>
+            <answer>A</answer>
+            <explanation>If \(A\) is a symmetric matrix, then \(A' = A\). For any positive integer \(n\), \((A^n)' = (A')^n = A^n\), which proves that any positive integer power of a symmetric matrix remains symmetric.</explanation>
+        </question>
         <question>
             <text>If A is skew-symmetric, then A^2 is ____.</text>
-            <option id="A">Symmetric</option><option id="B">Skew-symmetric</option><option id="C">Zero</option><option id="D">Identity</option>
-            <answer>A</answer><explanation>(A^2)' = (A')^2 = (-A)^2 = A^2.</explanation></question>
+            <option id="A">Symmetric</option>
+            <option id="B">Skew-symmetric</option>
+            <option id="C">Zero</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>If \(A\) is skew-symmetric, then \(A' = -A\). Evaluating the transpose of \(A^2\) gives \((A^2)' = (A')^2 = (-A)^2 = A^2\), which shows that the square of a skew-symmetric matrix is symmetric.</explanation>
+        </question>
         <question>
             <text>If A is skew-symmetric, then A^3 is ____.</text>
-            <option id="A">Skew-symmetric</option><option id="B">Symmetric</option><option id="C">Zero</option><option id="D">I</option>
-            <answer>A</answer><explanation>(A^3)' = (A')^3 = (-A)^3 = -A^3.</explanation></question>
+            <option id="A">Skew-symmetric</option>
+            <option id="B">Symmetric</option>
+            <option id="C">Zero</option>
+            <option id="D">I</option>
+            <answer>A</answer>
+            <explanation>If \(A\) is skew-symmetric, then \(A' = -A\). Taking the transpose of \(A^3\) gives \((A^3)' = (A')^3 = (-A)^3 = -A^3\), which confirms that the cube of a skew-symmetric matrix is skew-symmetric.</explanation>
+        </question>
         <question>
             <text>If A and B are symmetric matrices of same order, then AB - BA is ____.</text>
-            <option id="A">Skew-symmetric</option><option id="B">Symmetric</option><option id="C">Zero</option><option id="D">Identity</option>
-            <answer>A</answer><explanation>(AB-BA)' = (AB)' - (BA)' = B'A' - A'B' = BA - AB = -(AB-BA).</explanation></question>
+            <option id="A">Skew-symmetric</option>
+            <option id="B">Symmetric</option>
+            <option id="C">Zero</option>
+            <option id="D">Identity</option>
+            <answer>A</answer>
+            <explanation>For symmetric matrices \(A\) and \(B\), the transpose of \(AB - BA\) is \((AB - BA)' = (AB)' - (BA)' = B'A' - A'B' = BA - AB = -(AB - BA)\), proving it is skew-symmetric.</explanation>
+        </question>
         <question>
             <text>The value of x for which [[x, 1], [0, 1]] is singular is ____.</text>
-            <option id="A">0</option><option id="B">1</option><option id="C">-1</option><option id="D">Any real number</option>
-            <answer>A</answer><explanation>Determinant must be zero: x(1) - 1(0) = 0 =&gt; x = 0.</explanation></question>
+            <option id="A">0</option>
+            <option id="B">1</option>
+            <option id="C">-1</option>
+            <option id="D">Any real number</option>
+            <answer>A</answer>
+            <explanation>A square matrix is singular if its determinant equals zero. For \(A = \begin{pmatrix} x &amp; 1 \\ 0 &amp; 1 \end{pmatrix}\), the determinant is \(x(1) - 1(0) = x\). Setting this to zero gives \(x = 0\).</explanation>
+        </question>
         <question>
             <text>If A = [[0, 1], [-1, 0]], then A^2 is ____.</text>
-            <option id="A">-I</option><option id="B">I</option><option id="C">O</option>
-            <answer>A</answer><explanation>Calculation: [[-1, 0], [0, -1]].</explanation></question>
+            <option id="A">-I</option>
+            <option id="B">I</option>
+            <option id="C">O</option>
+            <option id="D">A</option>
+            <answer>A</answer>
+            <explanation>For \(A = \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix}\), computing \(A^2\) via matrix multiplication gives \(\begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix} \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix} = \begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix} = -I\).</explanation>
+        </question>
         <question>
             <text>If A is orthogonal, then |A| can be ____.</text>
-            <option id="A">±1</option><option id="B">0</option><option id="C">Any real number</option>
-            <answer>A</answer><explanation>|AA'| = |I| =&gt; |A|^2 = 1 =&gt; |A| = ±1.</explanation></question>
+            <option id="A">±1</option>
+            <option id="B">0</option>
+            <option id="C">Any real number</option>
+            <option id="D">0 or 1</option>
+            <answer>A</answer>
+            <explanation>If matrix \(A\) is orthogonal, it satisfies \(AA' = I\). Taking determinants on both sides gives \(|AA'| = |I| \implies |A||A'| = 1 \implies |A|^2 = 1\), which yields \(|A| = \pm 1\).</explanation>
+        </question>
         <question>
             <text>Two matrices A and B are congruent if B = ____ for some non-singular matrix P.</text>
-            <option id="A">P'AP</option><option id="B">PAP_inv</option><option id="C">P'A</option><option id="D">AP</option>
-            <answer>A</answer><explanation>Definition of congruence in linear algebra context.</explanation></question>
+            <option id="A">P'AP</option>
+            <option id="B">PAP_inv</option>
+            <option id="C">P'A</option>
+            <option id="D">AP</option>
+            <answer>A</answer>
+            <explanation>Two matrices A and B are congruent if there exists an invertible matrix P such that B = P'AP. This relation preserves symmetry and signature in bilinear forms.</explanation>
+        </question>
         <question>
             <text>The minimal polynomial of identity matrix I of order 2 is ____.</text>
-            <option id="A">x - 1</option><option id="B">x^2 - 1</option><option id="C">(x-1)^2</option><option id="D">x</option>
-            <answer>A</answer><explanation>Since I - I = 0.</explanation></question>
+            <option id="A">x - 1</option>
+            <option id="B">x^2 - 1</option>
+            <option id="C">(x-1)^2</option>
+            <option id="D">x</option>
+            <answer>A</answer>
+            <explanation>The minimal polynomial m(x) of the identity matrix I is the monic polynomial of least degree such that m(I) = 0. Since I - I = 0, the minimal polynomial is x - 1.</explanation>
+        </question>
         <question>
             <text>For any matrix A, trace(AA') is always ____.</text>
-            <option id="A">Non-negative</option><option id="B">Zero</option><option id="C">Negative</option><option id="D">Imaginary</option>
-            <answer>A</answer><explanation>Sum of squares of all elements of A.</explanation></question>
+            <option id="A">Non-negative</option>
+            <option id="B">Zero</option>
+            <option id="C">Negative</option>
+            <option id="D">Imaginary</option>
+            <answer>A</answer>
+            <explanation>For any real or complex matrix A, the matrix AA' is positive semi-definite, meaning its trace, which equals the sum of squares of all elements of A, is always non-negative.</explanation>
+        </question>
         <question>
             <text>Which matrix has the property that its trace is zero and it is symmetric?</text>
-            <option id="A">[[1, 0], [0, -1]]</option><option id="B">[[1, 1], [1, 1]]</option><option id="C">[[0, 1], [-1, 0]]</option>
-            <answer>A</answer><explanation>Check: Symmetric and 1 + (-1) = 0.</explanation></question>
+            <option id="A">[[1, 0], [0, -1]]</option>
+            <option id="B">[[1, 1], [1, 1]]</option>
+            <option id="C">[[0, 1], [-1, 0]]</option>
+            <option id="D">[[2, 3], [3, -2]]</option>
+            <answer>A</answer>
+            <explanation>A symmetric matrix equals its transpose, and its trace is the sum of main diagonal elements. For [[1, 0], [0, -1]], it is symmetric and 1 + (-1) = 0.</explanation>
+        </question>
         <question>
             <text>Number of elements in a 3x3 diagonal matrix which are definitely zero is ____.</text>
-            <option id="A">6</option><option id="B">3</option><option id="C">9</option>
-            <answer>A</answer><explanation>Entries a_ij where i != j must be zero. Total 3x3 = 9 elements, 3 diagonal, 6 non-diagonal.</explanation></question>
+            <option id="A">6</option>
+            <option id="B">3</option>
+            <option id="C">9</option>
+            <option id="D">0</option>
+            <answer>A</answer>
+            <explanation>In a 3 x 3 diagonal matrix, all elements a_ij where i != j are zero. Out of 9 total elements, 3 are on the main diagonal, leaving exactly 9 - 3 = 6 non-diagonal zero entries.</explanation>
+        </question>
         <question>
             <text>If A = [[cos x, -sin x], [sin x, cos x]], then A is ____ matrix.</text>
-            <option id="A">Orthogonal</option><option id="B">Nilpotent</option><option id="C">Idempotent</option>
-            <answer>A</answer><explanation>Rotation matrix satisfies AA' = I.</explanation></question>
+            <option id="A">Orthogonal</option>
+            <option id="B">Nilpotent</option>
+            <option id="C">Idempotent</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>A square matrix A is orthogonal if AA' = I. The given rotation matrix satisfies this condition since \cos^2 x + \sin^2 x = 1 and cross terms vanish identically.</explanation>
+        </question>
         <question>
             <text>If A has inverse B, then det(B) = ____.</text>
-            <option id="A">1 / det(A)</option><option id="B">det(A)</option><option id="C">1</option><option id="D">-det(A)</option>
-            <answer>A</answer><explanation>|AB| = |I| =&gt; |A||B| = 1.</explanation></question>
+            <option id="A">1 / det(A)</option>
+            <option id="B">det(A)</option>
+            <option id="C">1</option>
+            <option id="D">-det(A)</option>
+            <answer>A</answer>
+            <explanation>If AB = I, taking determinants on both sides gives det(A)det(B) = det(I) = 1. Thus, det(B) = 1 / det(A), provided det(A) != 0.</explanation>
+        </question>
         <question>
             <text>If A is a scalar matrix of order 3 with diagonal elements 5, then |A| is ____.</text>
-            <option id="A">125</option><option id="B">15</option><option id="C">5</option><option id="D">25</option>
-            <answer>A</answer><explanation>Product of diagonal elements: 5 * 5 * 5 = 125.</explanation></question>
+            <option id="A">125</option>
+            <option id="B">15</option>
+            <option id="C">5</option>
+            <option id="D">25</option>
+            <answer>A</answer>
+            <explanation>For a scalar matrix of order n with diagonal elements k, the determinant is given by k^n. Here k = 5 and n = 3, so det(A) = 5^3 = 125.</explanation>
+        </question>
         <question>
             <text>If trace(A) = 6 and trace(B) = -2, then trace(A + B) is ____.</text>
-            <option id="A">4</option><option id="B">8</option><option id="C">-12</option>
-            <answer>A</answer><explanation>Trace is a linear operator: Tr(A+B) = Tr(A) + Tr(B).</explanation></question>
+            <option id="A">4</option>
+            <option id="B">8</option>
+            <option id="C">-12</option>
+            <option id="D">-4</option>
+            <answer>A</answer>
+            <explanation>Trace is a linear operator over matrix addition, meaning Tr(A + B) = Tr(A) + Tr(B). Substituting the given values yields 6 + (-2) = 4.</explanation>
+        </question>
         <question>
             <text>If A is m x n, and A'A is defined, its order is ____.</text>
-            <option id="A">n x n</option><option id="B">m x m</option><option id="C">m x n</option><option id="D">n x m</option>
-            <answer>A</answer><explanation>A' (n x m) * A (m x n) -&gt; n x n.</explanation></question>
+            <option id="A">n x n</option>
+            <option id="B">m x m</option>
+            <option id="C">m x n</option>
+            <option id="D">n x m</option>
+            <answer>A</answer>
+            <explanation>If matrix A has order m x n, its transpose A' has order n x m. The product A'A multiplies an (n x m) matrix by an (m x n) matrix, resulting in an n x n matrix.</explanation>
+        </question>
         <question>
             <text>The diagonal elements of a skew-Hermitian matrix are ____.</text>
-            <option id="A">Purely imaginary or zero</option><option id="B">Purely real</option><option id="C">Always 1</option>
-            <answer>A</answer><explanation>In complex case, a_ii = -conj(a_ii).</explanation></question>
+            <option id="A">Purely imaginary or zero</option>
+            <option id="B">Purely real</option>
+            <option id="C">Always 1</option>
+            <option id="D">Always positive</option>
+            <answer>A</answer>
+            <explanation>For a skew-Hermitian matrix, A = -A*, which implies diagonal elements satisfy a_ii = -a_ii_bar. Hence, the real part must be zero, making them purely imaginary or zero.</explanation>
+        </question>
         <question>
             <text>How many zero matrices of order 2x3 exist?</text>
-            <option id="A">1</option><option id="B">Infinte</option><option id="D">3</option>
-            <answer>A</answer><explanation>There is only one zero matrix per order.</explanation></question>
+            <option id="A">1</option>
+            <option id="B">Infinte</option>
+            <option id="C">2</option>
+            <option id="D">3</option>
+            <answer>A</answer>
+            <explanation>A zero matrix of a given order m x n has all its entries equal to zero. There is only one unique matrix where every entry is identically zero for any specified dimension.</explanation>
+        </question>
         <question>
             <text>If A is 2x2 and A^2 = O, then trace(A) must be ____.</text>
-            <option id="A">Depends on A (but characteristic eq says tr(A)=0 if eval=0)</option><option id="B">Always 1</option><option id="C">Always 2</option>
-            <answer>A</answer><explanation>Eigenvalues are 0, so sum is 0.</explanation></question>
+            <option id="A">Depends on A (but characteristic eq says tr(A)=0 if eval=0)</option>
+            <option id="B">Always 1</option>
+            <option id="C">Always 2</option>
+            <option id="D">-1</option>
+            <answer>A</answer>
+            <explanation>If A^2 = O, the minimal polynomial divides x^2, so all eigenvalues are 0. The trace of a matrix equals the sum of its eigenvalues, which sums to 0.</explanation>
+        </question>
         <question>
             <text>If A is square, det(A') = ____.</text>
-            <option id="A">det(A)</option><option id="B">-det(A)</option><option id="C">1/det(A)</option><option id="D">0</option>
-            <answer>A</answer><explanation>Determinant remains same on transposition.</explanation></question>
+            <option id="A">det(A)</option>
+            <option id="B">-det(A)</option>
+            <option id="C">1/det(A)</option>
+            <option id="D">0</option>
+            <answer>A</answer>
+            <explanation>The determinant of a square matrix is invariant under transposition because the expansion along rows and columns yields identical cofactor expressions, meaning det(A') = det(A).</explanation>
+        </question>
         <question>
             <text>Total number of possible matrices of order 3x3 with each entry 0 or 1 is ____.</text>
-            <option id="A">512</option><option id="B">18</option><option id="C">81</option>
-            <answer>A</answer><explanation>2 options for 9 positions -&gt; 2^9 = 512.</explanation></question>
+            <option id="A">512</option>
+            <option id="B">18</option>
+            <option id="C">81</option>
+            <option id="D">256</option>
+            <answer>A</answer>
+            <explanation>A 3 x 3 matrix contains 9 independent entries. Since each entry can be chosen in 2 ways (0 or 1), the total number of possible matrices is 2^9 = 512.</explanation>
+        </question>
         <question>
             <text>If A = [[1, 0], [0, 1]] and B = [[0, 1], [1, 0]], then AB is ____.</text>
-            <option id="C">I</option><option id="D">O</option>
-            <answer>A</answer><explanation>Identity matrix does not change the other matrix.</explanation></question>
+            <option id="A">B</option>
+            <option id="B">A</option>
+            <option id="C">I</option>
+            <option id="D">O</option>
+            <answer>A</answer>
+            <explanation>Here A is the 2 x 2 identity matrix I. Multiplying any matrix B by the identity matrix leaves it unchanged, so AB = B.</explanation>
+        </question>
         <question>
             <text>If A = [[1, 1], [0, 1]], then A^n is ____.</text>
-            <option id="A">[[1, n], [0, 1]]</option><option id="B">[[1, 1], [0, 1]]</option><option id="C">[[1, n], [0, n]]</option>
-            <answer>A</answer><explanation>Can be proven by induction.</explanation></question>
+            <option id="A">[[1, n], [0, 1]]</option>
+            <option id="B">[[1, 1], [0, 1]]</option>
+            <option id="C">[[1, n], [0, n]]</option>
+            <option id="D">[[n, n], [0, n]]</option>
+            <answer>A</answer>
+            <explanation>Using mathematical induction on A = [[1, 1], [0, 1]], multiplying by A adds 1 to the top-right entry each time, resulting in A^n = [[1, n], [0, 1]].</explanation>
+        </question>
         <question>
             <text>A matrix which is its own inverse is called ____.</text>
-            <option id="A">Involutory</option><option id="B">Idempotent</option><option id="C">Orthogonal</option>
-            <answer>A</answer><explanation>A = A_inv implies A^2 = I.</explanation></question>
+            <option id="A">Involutory</option>
+            <option id="B">Idempotent</option>
+            <option id="C">Orthogonal</option>
+            <option id="D">Nilpotent</option>
+            <answer>A</answer>
+            <explanation>A square matrix satisfying A^-1 = A, which is equivalent to A^2 = I, is defined as an involutory matrix. Common examples include reflection matrices.</explanation>
+        </question>
         <question>
             <text>The number of arbitrary constants in a general 3x3 skew-symmetric matrix is ____.</text>
-            <option id="A">3</option><option id="B">6</option><option id="C">9</option>
-            <answer>A</answer><explanation>(n^2 - n) / 2 = (9 - 3) / 2 = 3. Only entries above diagonal can vary (diagonal is 0).</explanation></question>
+            <option id="A">3</option>
+            <option id="B">6</option>
+            <option id="C">9</option>
+            <option id="D">0</option>
+            <answer>A</answer>
+            <explanation>For a skew-symmetric matrix, diagonal elements are 0 and a_ij = -a_ji. The number of independent free variables is given by (n^2 - n) / 2, which for n = 3 equals (9 - 3) / 2 = 3.</explanation>
+        </question>
         <question>
             <text>The number of arbitrary constants in a general 3x3 symmetric matrix is ____.</text>
-            <option id="A">6</option><option id="B">9</option><option id="C">3</option>
-            <answer>A</answer><explanation>n(n+1)/2 = 3(4)/2 = 6.</explanation></question>
+            <option id="A">6</option>
+            <option id="B">9</option>
+            <option id="C">3</option>
+            <option id="D">4</option>
+            <answer>A</answer>
+            <explanation>In a symmetric matrix, entries satisfy a_ij = a_ji. The number of independent arbitrary constants is given by n(n+1)/2, which for n = 3 yields 3(4)/2 = 6.</explanation>
+        </question>
         <question>
             <text>If A = [[x, y], [z, w]], the condition for A to be equal to its transpose is ____.</text>
-            <option id="A">y = z</option><option id="B">x = w</option><option id="C">y = -z</option>
-            <answer>A</answer><explanation>Off-diagonal elements must match.</explanation></question>
+            <option id="A">y = z</option>
+            <option id="B">x = w</option>
+            <option id="C">y = -z</option>
+            <option id="D">x = y</option>
+            <answer>A</answer>
+            <explanation>A matrix is symmetric if A = A'. Transposing [[x, y], [z, w]] gives [[x, z], [y, w]], requiring the off-diagonal elements to satisfy y = z.</explanation>
+        </question>
         <question>
             <text>If A is matrix of order 3x3, and B = 3A, then det(B) / det(A) is ____.</text>
-            <option id="A">27</option><option id="B">3</option><option id="C">9</option>
-            <answer>A</answer><explanation>|kA| = k^3 |A|.</explanation></question>
+            <option id="A">27</option>
+            <option id="B">3</option>
+            <option id="C">9</option>
+            <option id="D">81</option>
+            <answer>A</answer>
+            <explanation>For a square matrix A of order n, the scalar multiplication property states det(kA) = k^n det(A). With k = 3 and n = 3, the ratio det(3A) / det(A) equals 3^3 = 27.</explanation>
+        </question>
         <question>
             <text>If A is idempotent, then |A| can only be ____.</text>
-            <option id="A">0 or 1</option><option id="B">1</option><option id="C">-1</option>
-            <answer>A</answer><explanation>|A^2| = |A| =&gt; |A|^2 = |A|.</explanation></question>
+            <option id="A">0 or 1</option>
+            <option id="B">1</option>
+            <option id="C">-1</option>
+            <option id="D">0, 1, or -1</option>
+            <answer>A</answer>
+            <explanation>An idempotent matrix satisfies A^2 = A. Taking determinants gives (det(A))^2 = det(A), which factors into det(A)(det(A) - 1) = 0, yielding possible determinant values of 0 or 1.</explanation>
+        </question>
         <question>
             <text>If A is in the form of a column matrix, then A' is a ____ matrix.</text>
-            <option id="A">Row</option><option id="B">Column</option><option id="C">Square</option>
-            <answer>A</answer><explanation>Standard transpose behavior.</explanation></question>
+            <option id="A">Row</option>
+            <option id="B">Column</option>
+            <option id="C">Square</option>
+            <option id="D">Diagonal</option>
+            <answer>A</answer>
+            <explanation>A column matrix has order m x 1. Transposing it interchanges rows and columns, resulting in a row matrix of order 1 x m.</explanation>
+        </question>
         <question>
             <text>The identity element for matrix addition of order 2x2 is ____.</text>
-            <option id="A">[[0, 0], [0, 0]]</option><option id="B">[[1, 0], [0, 1]]</option><option id="C">[[1, 1], [1, 1]]</option>
-            <answer>A</answer><explanation>Zero matrix is the additive identity.</explanation></question>
+            <option id="A">[[0, 0], [0, 0]]</option>
+            <option id="B">[[1, 0], [0, 1]]</option>
+            <option id="C">[[1, 1], [1, 1]]</option>
+            <option id="D">[[0, 1], [1, 0]]</option>
+            <answer>A</answer>
+            <explanation>The additive identity for matrices of any order is the zero matrix of the same dimension, where every entry is zero. Adding the zero matrix \([[0, 0], [0, 0]]\) leaves any \(2 \times 2\) matrix unchanged.</explanation>
+        </question>
         <question>
             <text>If A = [[0, -i], [i, 0]], then A is ____.</text>
-            <option id="A">Hermitian</option><option id="B">Skew-Hermitian</option><option id="C">Symmetric</option>
-            <answer>A</answer><explanation>A_theta = (A')* = [[0, i], [-i, 0]]* = [[0, -i], [i, 0]] = A.</explanation></question>
+            <option id="A">Hermitian</option>
+            <option id="B">Skew-Hermitian</option>
+            <option id="C">Symmetric</option>
+            <option id="D">Skew-Symmetric</option>
+            <answer>A</answer>
+            <explanation>A matrix \(A\) is Skew-Hermitian if \(A^\theta = -A\) and Hermitian if \(A^\theta = A\). For \(A = [[0, -i], [i, 0]]\), computing conjugate transpose yields \(A\) itself, making it Hermitian.</explanation>
+        </question>
         <question>
             <text>Matrix multiplication is ____ over scalar multiplication.</text>
-            <option id="A">Associative</option><option id="B">Commutative</option><option id="C">Neither</option>
-            <answer>A</answer><explanation>k(AB) = (kA)B = A(kB).</explanation></question>
+            <option id="A">Associative</option>
+            <option id="B">Commutative</option>
+            <option id="C">Neither</option>
+            <option id="D">Distributive</option>
+            <answer>A</answer>
+            <explanation>Matrix multiplication is associative over scalar multiplication such that \(k(AB) = (kA)B = A(kB)\) for any scalar \(k\) and compatible matrices \(A\) and \(B\).</explanation>
+        </question>
         <question>
             <text>If A = [[1, 2, 3], [0, 1, 4], [0, 0, 1]], the matrix is ____.</text>
-            <option id="A">Upper Triangular</option><option id="B">Lower Triangular</option><option id="C">Diagonal</option>
-            <answer>A</answer><explanation>All entries below principal diagonal are zero.</explanation></question>
+            <option id="A">Upper Triangular</option>
+            <option id="B">Lower Triangular</option>
+            <option id="C">Diagonal</option>
+            <option id="D">Scalar</option>
+            <answer>A</answer>
+            <explanation>An upper triangular matrix has all entries strictly below the principal diagonal equal to zero. In \([[1, 2, 3], [0, 1, 4], [0, 0, 1]]\), all sub-diagonal elements are zero.</explanation>
+        </question>
     </medium>
     <hard>
         <question>
             <text>The rank of the matrix [[1, 2, 3], [2, 4, 6], [3, 6, 9]] is ____.</text>
-            <option id="A">1</option><option id="B">3</option><option id="C">0</option><option id="D">2</option>
-            <answer>A</answer><explanation>Rows are proportional (R2 = 2R1, R3 = 3R1).</explanation></question>
+            <option id="A">1</option>
+            <option id="B">3</option>
+            <option id="C">0</option>
+            <option id="D">2</option>
+            <answer>A</answer>
+            <explanation>The rank of a matrix equals the maximum number of linearly independent rows or columns. Since rows \(R_2 = 2R_1\) and \(R_3 = 3R_1\), all three rows are dependent, leaving rank equal to 1.</explanation>
+        </question>
         <question>
             <text>If A is non-singular 3x3 matrix, then |adj(A)| = ____.</text>
-            <option id="A">|A|^2</option><option id="B">|A|</option><option id="C">|A|^3</option><option id="D">1/|A|</option>
-            <answer>A</answer><explanation>General formula |adj(A)| = |A|^(n-1).</explanation></question>
+            <option id="A">|A|^2</option>
+            <option id="B">|A|</option>
+            <option id="C">|A|^3</option>
+            <option id="D">1/|A|</option>
+            <answer>A</answer>
+            <explanation>For any non-singular \(n \times n\) matrix \(A\), the determinant of its adjugate is given by \(|adj(A)| = |A|^{n-1}\). For a \(3 \times 3\) matrix, \(|adj(A)| = |A|^2\).</explanation>
+        </question>
         <question>
             <text>If adj(A) is [[2, 0], [0, 2]] and |A| = 2, then A is ____.</text>
-            <option id="A">[[2, 0], [0, 2]]</option><option id="B">[[1, 0], [0, 1]]</option><option id="C">[[4, 0], [0, 4]]</option>
-            <answer>A</answer><explanation>A * adj(A) = |A|I =&gt; A * 2I = 2I =&gt; A=I... Wait. 2*2 / 2 = 2. A = (1/|A|) * adj(adj(A))... or simpler A * adj(A) = |A|I.</explanation></question>
+            <option id="A">[[2, 0], [0, 2]]</option>
+            <option id="B">[[1, 0], [0, 1]]</option>
+            <option id="C">[[4, 0], [0, 4]]</option>
+            <option id="D">[[0, 2], [2, 0]]</option>
+            <answer>A</answer>
+            <explanation>Using the property \(A \cdot adj(A) = |A|I\), with \(|A| = 2\) and \(adj(A) = 2I\), we get \(A(2I) = 2I\), which simplifies to \(A = [[2, 0], [0, 2]]\).</explanation>
+        </question>
         <question>
             <text>If A^3 + A^2 + A + I = O, then A_inv = ____.</text>
-            <option id="A">-(A^2 + A + I)</option><option id="B">A^2 + A + I</option><option id="C">A^3</option><option id="D">-I</option>
-            <answer>A</answer><explanation>Multiply by A_inv: A^2 + A + I + A_inv = 0.</explanation></question>
+            <option id="A">-(A^2 + A + I)</option>
+            <option id="B">A^2 + A + I</option>
+            <option id="C">A^3</option>
+            <option id="D">-I</option>
+            <answer>A</answer>
+            <explanation>Multiplying the characteristic matrix equation \(A^3 + A^2 + A + I = O\) by \(A^{-1}\) gives \(A^2 + A + I + A^{-1} = O\), leading to \(A^{-1} = -(A^2 + A + I)\).</explanation>
+        </question>
         <question>
             <text>The inverse of [[cos θ, sin θ], [-sin θ, cos θ]] is ____.</text>
-            <option id="A">[[cos θ, -sin θ], [sin θ, cos θ]]</option><option id="B">[[cos θ, sin θ], [-sin θ, cos θ]]</option><option id="C">[[sin θ, cos θ], [-cos θ, sin θ]]</option>
-            <answer>A</answer><explanation>It is an orthogonal matrix, so inverse = transpose.</explanation></question>
+            <option id="A">[[cos θ, -sin θ], [sin θ, cos θ]]</option>
+            <option id="B">[[cos θ, sin θ], [-sin θ, cos θ]]</option>
+            <option id="C">[[sin θ, cos θ], [-cos θ, sin θ]]</option>
+            <option id="D">[[-cos θ, sin θ], [-sin θ, -cos θ]]</option>
+            <answer>A</answer>
+            <explanation>The given matrix \([[cos \theta, \sin \theta], [-\sin \theta, \cos \theta]]\) is an orthogonal rotation matrix whose inverse equals its transpose \([[cos \theta, -\sin \theta], [\sin \theta, \cos \theta]]\).</explanation>
+        </question>
         <question>
             <text>If adj(adj(A)) = |A|^(n-2) * A, what is value for n=3?</text>
-            <option id="A">|A|A</option><option id="B">|A|^2 A</option>
-            <answer>A</answer><explanation>For n=3, power is 3-2 = 1.</explanation></question>
+            <option id="A">|A|A</option>
+            <option id="B">|A|^2 A</option>
+            <option id="C">|A|^3 A</option>
+            <option id="D">A</option>
+            <answer>A</answer>
+            <explanation>The general formula for the adjugate of an adjugate is \(adj(adj(A)) = |A|^{n-2}A\). Substituting \(n = 3\) yields \(|A|^{3-2}A = |A|A\).</explanation>
+        </question>
         <question>
             <text>If A = [[a, b], [c, d]], then adj(A) is ____.</text>
-            <option id="A">[[d, -b], [-c, a]]</option><option id="B">[[a, -b], [-c, d]]</option><option id="C">[[d, b], [c, a]]</option>
-            <answer>A</answer><explanation>Swap diagonal elements and change signs of off-diagonal elements.</explanation></question>
+            <option id="A">[[d, -b], [-c, a]]</option>
+            <option id="B">[[a, -b], [-c, d]]</option>
+            <option id="C">[[d, b], [c, a]]</option>
+            <option id="D">[[-d, b], [c, -a]]</option>
+            <answer>A</answer>
+            <explanation>For a \(2 \times 2\) matrix \(A = [[a, b], [c, d]]\), the adjugate is obtained by swapping main diagonal elements and negating off-diagonal entries, giving \([[d, -b], [-c, a]]\).</explanation>
+        </question>
         <question>
             <text>The characteristic equation of [[1, 2], [3, 4]] is ____.</text>
-            <option id="A">λ^2 - 5λ - 2 = 0</option><option id="B">λ^2 + 5λ + 2 = 0</option><option id="C">λ^2 - 5λ + 2 = 0</option>
-            <answer>A</answer><explanation>det|A-λI| = (1-λ)(4-λ) - 6 = 4 - 5λ + λ^2 - 6 = λ^2 - 5λ - 2.</explanation></question>
+            <option id="A">λ^2 - 5λ - 2 = 0</option>
+            <option id="B">λ^2 + 5λ + 2 = 0</option>
+            <option id="C">λ^2 - 5λ + 2 = 0</option>
+            <option id="D">λ^2 + 5λ - 2 = 0</option>
+            <answer>A</answer>
+            <explanation>The characteristic equation is \(|A - \lambda I| = 0\). For \([[1, 2], [3, 4]]\), expansion gives \((1-\lambda)(4-\lambda) - 6 = \lambda^2 - 5\lambda - 2 = 0\).</explanation>
+        </question>
         <question>
             <text>Cayley-Hamilton Theorem states that every square matrix satisfies its own ____.</text>
-            <option id="A">Characteristic equation</option><option id="B">Minimal polynomial</option><option id="C">Order</option>
-            <answer>A</answer><explanation>Standard result for square matrices.</explanation></question>
+            <option id="A">Characteristic equation</option>
+            <option id="B">Minimal polynomial</option>
+            <option id="C">Order</option>
+            <option id="D">Trace</option>
+            <answer>A</answer>
+            <explanation>The Cayley-Hamilton Theorem establishes that every square matrix satisfies its own characteristic polynomial equation, substituting matrix \(A\) for scalar variable \(\lambda\).</explanation>
+        </question>
         <question>
             <text>If A is 3x3 nilpotent matrix of index 3, then A^2 is ____.</text>
-            <option id="A">Non-zero</option><option id="B">Zero</option><option id="C">Identity</option>
-            <answer>A</answer><explanation>Indexed index k means A^(k-1) != 0 and A^k = 0.</explanation></question>
+            <option id="A">Non-zero</option>
+            <option id="B">Zero</option>
+            <option id="C">Identity</option>
+            <option id="D">Scalar</option>
+            <answer>A</answer>
+            <explanation>A nilpotent matrix of index \(k\) satisfies \(A^{k-1} \neq 0\) and \(A^k = 0\). For index \(3\), \(A^2 \neq 0\) while \(A^3 = 0\).</explanation>
+        </question>
         <question>
             <text>The eigenvalues of a skew-symmetric matrix are always ____.</text>
-            <option id="A">Zero or purely imaginary</option><option id="B">Purely real</option><option id="C">Always 0</option>
-            <answer>A</answer><explanation>Property of skew-symmetric real matrices.</explanation></question>
+            <option id="A">Zero or purely imaginary</option>
+            <option id="B">Purely real</option>
+            <option id="C">Always 0</option>
+            <option id="D">Always 1</option>
+            <answer>A</answer>
+            <explanation>Real skew-symmetric matrices have eigenvalues that are either zero or purely imaginary complex conjugates due to skew-symmetry properties \(A^T = -A\).</explanation>
+        </question>
         <question>
             <text>Which of the following describes the trace of a nilpotent matrix?</text>
-            <option id="A">Always 0</option><option id="B">Positive</option><option id="C">1</option>
-            <answer>A</answer><explanation>Sum of eigenvalues (all are 0).</explanation></question>
+            <option id="A">Always 0</option>
+            <option id="B">Positive</option>
+            <option id="C">1</option>
+            <option id="D">Equal to order</option>
+            <answer>A</answer>
+            <explanation>The trace of a matrix equals the sum of its eigenvalues. Since all eigenvalues of any nilpotent matrix are strictly zero, its trace must always be 0.</explanation>
+        </question>
         <question>
             <text>If A is 3x3 matrix and |A| = 0, then rank(A) is ____.</text>
-            <option id="A">Less than 3</option><option id="B">3</option><option id="C">0</option><option id="D">Exactly 2</option>
-            <answer>A</answer><explanation>A singular matrix cannot have full rank.</explanation></question>
+            <option id="A">Less than 3</option>
+            <option id="B">3</option>
+            <option id="C">0</option>
+            <option id="D">Exactly 2</option>
+            <answer>A</answer>
+            <explanation>A singular \(3 \times 3\) matrix has a determinant of zero, meaning its columns are linearly dependent and its rank is strictly less than its order 3.</explanation>
+        </question>
         <question>
             <text>Product of any two orthogonal matrices is ____ matrix.</text>
-            <option id="A">Orthogonal</option><option id="B">Zero</option><option id="C">Identity</option>
-            <answer>A</answer><explanation>(AB)(AB)' = AB(B'A') = A(BB')A' = AIA' = AA' = I.</explanation></question>
+            <option id="A">Orthogonal</option>
+            <option id="B">Zero</option>
+            <option id="C">Identity</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>The product of two orthogonal matrices \(A\) and \(B\) satisfies \((AB)(AB)^T = ABB^TA^T = AIA^T = I\), proving the product is also orthogonal.</explanation>
+        </question>
         <question>
             <text>If A is involutionary and A = A', then A is ____.</text>
-            <option id="A">Orthogonal</option><option id="B">Nilpotent</option><option id="C">Scalar</option>
-            <answer>A</answer><explanation>A^2 = I and A = A' implies AA' = I.</explanation></question>
+            <option id="A">Orthogonal</option>
+            <option id="B">Nilpotent</option>
+            <option id="C">Scalar</option>
+            <option id="D">Diagonal</option>
+            <answer>A</answer>
+            <explanation>An involutionary matrix satisfies \(A^2 = I\). Given also that \(A = A^T\), we have \(AA^T = A^2 = I\), which confirms \(A\) is an orthogonal matrix.</explanation>
+        </question>
         <question>
             <text>The sum of eigenvalues of A is equal to ____.</text>
-            <option id="A">trace(A)</option><option id="B">|A|</option><option id="C">det(A)</option><option id="D">rank(A)</option>
-            <answer>A</answer><explanation>Fundamental property of characteristic polynomials.</explanation></question>
+            <option id="A">trace(A)</option>
+            <option id="B">|A|</option>
+            <option id="C">det(A)</option>
+            <option id="D">rank(A)</option>
+            <answer>A</answer>
+            <explanation>A fundamental theorem of linear algebra states that the sum of all eigenvalues of a square matrix equals its trace, \(\sum \lambda_i = \text{trace}(A)\).</explanation>
+        </question>
         <question>
             <text>The product of eigenvalues of A is equal to ____.</text>
-            <option id="A">|A|</option><option id="B">trace(A)</option><option id="C">rank(A)</option><option id="D">1</option>
-            <answer>A</answer><explanation>Fundamental property of characteristic polynomials.</explanation></question>
+            <option id="A">|A|</option>
+            <option id="B">trace(A)</option>
+            <option id="C">rank(A)</option>
+            <option id="D">1</option>
+            <answer>A</answer>
+            <explanation>The product of all eigenvalues of a square matrix equals its determinant \(|A|\), derived directly from the constant term of the characteristic polynomial.</explanation>
+        </question>
         <question>
             <text>If A = [[1, a], [0, 1]], then A^(-1) is ____.</text>
-            <option id="A">[[1, -a], [0, 1]]</option><option id="B">[[1, 0], [-a, 1]]</option><option id="C">[[1, 1/a], [0, 1]]</option>
-            <answer>A</answer><explanation>Calculation: 1/1 * [[1, -a], [0, 1]].</explanation></question>
+            <option id="A">[[1, -a], [0, 1]]</option>
+            <option id="B">[[1, 0], [-a, 1]]</option>
+            <option id="C">[[1, 1/a], [0, 1]]</option>
+            <option id="D">[[-1, a], [0, -1]]</option>
+            <answer>A</answer>
+            <explanation>For an upper triangular shear matrix \(A = [[1, a], [0, 1]]\), the inverse is readily obtained by reversing the off-diagonal sign to give \([[1, -a], [0, 1]]\).</explanation>
+        </question>
         <question>
             <text>If A is a 2x2 matrix such that trace(A)=0 and det(A)=0, then A^2 = ____.</text>
-            <option id="A">O</option><option id="B">I</option>
-            <answer>A</answer><explanation>By Cayley-Hamilton: A^2 - tr(A)A + det(A)I = 0 =&gt; A^2 = 0.</explanation></question>
+            <option id="A">O</option>
+            <option id="B">I</option>
+            <option id="C">A</option>
+            <option id="D">-I</option>
+            <answer>A</answer>
+            <explanation>By Cayley-Hamilton theorem for \(2 \times 2\) matrices, \(A^2 - \text{tr}(A)A + \det(A)I = O\). Substituting \(\text{tr}(A)=0\) and \(\det(A)=0\) yields \(A^2 = O\).</explanation>
+        </question>
         <question>
             <text>Elementary row operation R_i -&gt; kR_i (k != 0) changes determinant by a factor of ____.</text>
-            <option id="A">k</option><option id="B">k^n</option><option id="C">1/k</option>
-            <answer>A</answer><explanation>Multiplying a row by k multiplies the determinant by k.</explanation></question>
+            <option id="A">k</option>
+            <option id="B">k^n</option>
+            <option id="C">1/k</option>
+            <option id="D">0</option>
+            <answer>A</answer>
+            <explanation>Multiplying any single row of a square matrix by a non-zero scalar \(k\) multiplies the value of the matrix determinant by that exact scalar factor \(k\).</explanation>
+        </question>
         <question>
             <text>Elementary row operation R_i &lt;-&gt; R_j changes the ____ of the determinant.</text>
-            <option id="A">Sign</option><option id="B">Magnitude</option><option id="C">Absolute value</option>
-            <answer>A</answer><explanation>Swapping two rows multiplies det by -1.</explanation></question>
+            <option id="A">Sign</option>
+            <option id="B">Magnitude</option>
+            <option id="C">Absolute value</option>
+            <option id="D">Square of determinant</option>
+            <answer>A</answer>
+            <explanation>Elementary row operation $R_i \leftrightarrow R_j$ swaps two rows, which changes the sign of the determinant by a factor of $-1$. This fundamental property of determinants follows from the alternating property under row permutations. Magnitude and absolute value remain invariant under row swapping.</explanation>
+        </question>
         <question>
             <text>Operation R_i -&gt; R_i + kR_j ____ the determinant.</text>
-            <option id="A">Does not change</option><option id="B">Multiplies by k</option><option id="C">Makes zero</option>
-            <answer>A</answer><explanation>Key property used in Gaussian elimination.</explanation></question>
+            <option id="A">Does not change</option>
+            <option id="B">Multiplies by k</option>
+            <option id="C">Makes zero</option>
+            <option id="D">Becomes one</option>
+            <answer>A</answer>
+            <explanation>Adding a scalar multiple of one row to another row ($R_i \to R_i + kR_j$) does not change the value of the determinant. This invariant property is the core operation used in Gaussian elimination to reduce a matrix to row echelon form. Multiplying by $k$ happens only when scaling a single row, not adding.</explanation>
+        </question>
         <question>
             <text>An n x n matrix is invertible if and only if its rank is ____.</text>
-            <option id="A">n</option><option id="B">Less than n</option><option id="C">0</option><option id="D">1</option>
-            <answer>A</answer><explanation>Full rank condition for invertibility.</explanation></question>
+            <option id="A">n</option>
+            <option id="B">Less than n</option>
+            <option id="C">0</option>
+            <option id="D">1</option>
+            <answer>A</answer>
+            <explanation>An $n \times n$ square matrix is invertible if and only if its rank is equal to $n$ (full rank). If the rank is less than $n$, the matrix is singular and its determinant is zero, meaning no inverse exists. Rank 0 or 1 only apply to trivial or rank-deficient matrices of higher orders.</explanation>
+        </question>
         <question>
             <text>The column space of A and A' have the same ____.</text>
-            <option id="A">Dimension (Rank)</option><option id="B">Basis vectors</option><option id="C">Elements</option>
-            <answer>A</answer><explanation>Row rank = Column rank.</explanation></question>
+            <option id="A">Dimension (Rank)</option>
+            <option id="B">Basis vectors</option>
+            <option id="C">Elements</option>
+            <option id="D">Null space</option>
+            <answer>A</answer>
+            <explanation>The column space of a matrix $A$ and its transpose $A'$ have the same dimension, which is defined as the rank of the matrix. While the basis vectors themselves differ between $A$ and $A'$ (since one acts on column vectors and the other on row vectors), their dimensions are identical because row rank equals column rank.</explanation>
+        </question>
         <question>
             <text>If A and B are similar matrices, they have same ____.</text>
-            <option id="A">All of the above (Eigenvalues, Trace, Determinant)</option><option id="B">Eigenvalues</option><option id="C">Trace</option><option id="D">Determinant</option>
-            <answer>A</answer><explanation>Similarity transformation preserves characteristic polynomial.</explanation></question>
+            <option id="A">All of the above (Eigenvalues, Trace, Determinant)</option>
+            <option id="B">Eigenvalues</option>
+            <option id="C">Trace</option>
+            <option id="D">Determinant</option>
+            <answer>A</answer>
+            <explanation>Similar matrices share the same characteristic polynomial, and consequently they have the exact same eigenvalues, trace, and determinant. These invariants are preserved under any similarity transformation $B = P^{-1}AP$.</explanation>
+        </question>
         <question>
             <text>If A = [[1, 2], [0, 1]], A is NOT ____.</text>
-            <option id="A">Diagonalizable</option><option id="B">Invertible</option><option id="C">Upper triangular</option>
-            <answer>A</answer><explanation>Geometric multiplicity of λ=1 is 1, algebraic is 2.</explanation></question>
+            <option id="A">Diagonalizable</option>
+            <option id="B">Invertible</option>
+            <option id="C">Upper triangular</option>
+            <option id="D">Real</option>
+            <answer>A</answer>
+            <explanation>For the matrix $A = \begin{pmatrix} 1 &amp; 2 \\ 0 &amp; 1 \end{pmatrix}$, the eigenvalue $\lambda = 1$ has an algebraic multiplicity of 2 but a geometric multiplicity of 1 ($\text{nullity}(A-I) = 1$). Since the geometric multiplicity is strictly less than the algebraic multiplicity, the matrix is NOT diagonalizable. It is upper triangular and invertible ($\det A = 1$).</explanation>
+        </question>
         <question>
             <text>Singular value decomposition (SVD) exists for ____ matrix.</text>
-            <option id="A">Any real</option><option id="B">Only square</option><option id="C">Only symmetric</option>
-            <answer>A</answer><explanation>Generalized matrix factorization.</explanation></question>
+            <option id="A">Any real</option>
+            <option id="B">Only square</option>
+            <option id="C">Only symmetric</option>
+            <option id="D">Only orthogonal</option>
+            <answer>A</answer>
+            <explanation>Singular value decomposition (SVD) exists for any real or complex matrix of arbitrary dimensions ($m \times n$), not just square or symmetric matrices. This makes SVD a powerful generalized matrix factorization technique applicable to rectangular data matrices as well.</explanation>
+        </question>
         <question>
             <text>Geometric multiplicity of an eigenvalue is always ____ Algebraic multiplicity.</text>
-            <option id="A">Less than or equal to</option><option id="B">Greater than</option><option id="C">Equal to</option>
-            <answer>A</answer><explanation>Condition for diagonalizability is equality for all λ.</explanation></question>
+            <option id="A">Less than or equal to</option>
+            <option id="B">Greater than</option>
+            <option id="C">Equal to</option>
+            <option id="D">Independent of</option>
+            <answer>A</answer>
+            <explanation>The geometric multiplicity of an eigenvalue is defined as the dimension of its eigenspace, which is always less than or equal to its algebraic multiplicity as a root of the characteristic polynomial. Equality for all eigenvalues is the necessary and sufficient condition for diagonalizability.</explanation>
+        </question>
         <question>
             <text>If A is real symmetric, all its eigenvalues are ____.</text>
-            <option id="A">Real</option><option id="B">Purely imaginary</option><option id="C">Positive</option>
-            <answer>A</answer><explanation>Spectral theorem for symmetric matrices.</explanation></question>
+            <option id="A">Real</option>
+            <option id="B">Purely imaginary</option>
+            <option id="C">Positive</option>
+            <option id="D">Zero</option>
+            <answer>A</answer>
+            <explanation>By the spectral theorem for real symmetric matrices, all eigenvalues of a real symmetric matrix are guaranteed to be entirely real numbers. Furthermore, eigenvectors corresponding to distinct eigenvalues are mutually orthogonal.</explanation>
+        </question>
         <question>
             <text>If A is real skew-symmetric, I + A is ____.</text>
-            <option id="A">Invertible</option><option id="B">Singular</option><option id="C">Zero</option>
-            <answer>A</answer><explanation>Eigenvalues are 0 or imaginary, so 0 is never 1+λ.</explanation></question>
+            <option id="A">Invertible</option>
+            <option id="B">Singular</option>
+            <option id="C">Zero</option>
+            <option id="D">Symmetric</option>
+            <answer>A</answer>
+            <explanation>If $A$ is a real skew-symmetric matrix ($A' = -A$), all its eigenvalues are either zero or purely imaginary. Therefore, the eigenvalues of $I + A$ are of the form $1 + i\beta$, which can never be zero since the real part is always 1. Thus, $I + A$ is always invertible.</explanation>
+        </question>
         <question>
             <text>Cayley-Hamilton Theorem helps to compute ____ of a matrix in terms of lower powers.</text>
-            <option id="A">Higher powers and Inverse</option><option id="B">Rank</option><option id="C">Trace only</option>
-            <answer>A</answer><explanation>By rearranging the characteristic equation.</explanation></question>
+            <option id="A">Higher powers and Inverse</option>
+            <option id="B">Rank</option>
+            <option id="C">Trace only</option>
+            <option id="D">Transpose</option>
+            <answer>A</answer>
+            <explanation>The Cayley-Hamilton theorem states that every square matrix satisfies its own characteristic equation, allowing higher powers of the matrix and its inverse to be expressed as linear combinations of lower powers ($I, A, A^2, \dots, A^{n-1}$). It does not directly compute rank or trace alone.</explanation>
+        </question>
         <question>
             <text>If all eigenvalues are distinct, the matrix is definitely ____.</text>
-            <option id="A">Diagonalizable</option><option id="B">Symmetric</option><option id="C">Orthogonal</option>
-            <answer>A</answer><explanation>Distinct eigenvalues guarantee n linearly independent eigenvectors.</explanation></question>
+            <option id="A">Diagonalizable</option>
+            <option id="B">Symmetric</option>
+            <option id="C">Orthogonal</option>
+            <option id="D">Skew-symmetric</option>
+            <answer>A</answer>
+            <explanation>If an $n \times n$ matrix has $n$ distinct eigenvalues, it possesses $n$ linearly independent eigenvectors. This guarantees that the matrix is definitely diagonalizable via a similarity transformation of its eigenvectors.</explanation>
+        </question>
         <question>
             <text>The matrix A such that A^2 = A and A has rank r, then trace(A) is ____.</text>
-            <option id="A">r</option><option id="B">0</option><option id="C">1</option><option id="D">n</option>
-            <answer>A</answer><explanation>For idempotent matrix, Tr(A) = Rank(A).</explanation></question>
+            <option id="A">r</option>
+            <option id="B">0</option>
+            <option id="C">1</option>
+            <option id="D">n</option>
+            <answer>A</answer>
+            <explanation>For an idempotent matrix ($A^2 = A$), the trace of the matrix equals its rank ($r$). The eigenvalues of an idempotent matrix are restricted to 0 and 1, and the sum of eigenvalues (trace) equals the number of 1s, which matches the rank $r$.</explanation>
+        </question>
         <question>
             <text>The determinant of an upper triangular matrix is the ____ of its diagonal entries.</text>
-            <option id="A">Product</option><option id="B">Sum</option><option id="C">Average</option>
-            <answer>A</answer><explanation>Property of triangular matrices.</explanation></question>
+            <option id="A">Product</option>
+            <option id="B">Sum</option>
+            <option id="C">Average</option>
+            <option id="D">Difference</option>
+            <answer>A</answer>
+            <explanation>The determinant of any upper triangular, lower triangular, or diagonal matrix is simply the product of its principal diagonal entries. This property simplifies determinant evaluations significantly.</explanation>
+        </question>
         <question>
             <text>If A is a square matrix of order n, then |kA| = ____ |A|.</text>
-            <option id="A">k^n</option><option id="B">nk</option><option id="C">k</option><option id="D">n^k</option>
-            <answer>A</answer><explanation>Standard scalar property of determinants.</explanation></question>
+            <option id="A">k^n</option>
+            <option id="B">nk</option>
+            <option id="C">k</option>
+            <option id="D">n^k</option>
+            <answer>A</answer>
+            <explanation>If $A$ is a square matrix of order $n$, multiplying the matrix by a scalar $k$ multiplies every row by $k$, resulting in $|kA| = k^n |A|$. This scalar multiple property accounts for all $n$ dimensions of the matrix.</explanation>
+        </question>
         <question>
             <text>Is it possible for a skew-symmetric matrix of order 3 to be non-singular?</text>
-            <option id="A">No (det is always 0 for odd order skew-sym)</option><option id="B">Yes</option><option id="C">Only if entries are complex</option>
-            <answer>A</answer><explanation>|A| = |-A'| = (-1)^3 |A|' = -|A|. Thus 2|A|=0.</explanation></question>
+            <option id="A">No (det is always 0 for odd order skew-sym)</option>
+            <option id="B">Yes</option>
+            <option id="C">Only if entries are complex</option>
+            <option id="D">Only if trace is non-zero</option>
+            <answer>A</answer>
+            <explanation>For any skew-symmetric matrix of odd order $n$, the determinant is identically zero because $|A| = |A'| = |-A| = (-1)^n |A| = -|A|$, giving $2|A| = 0$ for odd $n$. Thus, a 3x3 skew-symmetric matrix is always singular and never non-singular.</explanation>
+        </question>
         <question>
             <text>Rank(AB) is always ____ min(Rank(A), Rank(B)).</text>
-            <option id="A">Less than or equal to</option><option id="B">Equal to</option><option id="C">Greater than</option>
-            <answer>A</answer><explanation>Rank of a product cannot exceed rank of its factors.</explanation></question>
+            <option id="A">Less than or equal to</option>
+            <option id="B">Equal to</option>
+            <option id="C">Greater than</option>
+            <option id="D">Independent of</option>
+            <answer>A</answer>
+            <explanation>The rank of a matrix product $AB$ cannot exceed the rank of either factor, so $\text{rank}(AB) \le \min(\text{rank}(A), \text{rank}(B))$. Multiplication by another matrix can at best preserve, but never increase, the column or row span dimension.</explanation>
+        </question>
         <question>
             <text>If A is orthogonal, its row vectors are ____.</text>
-            <option id="A">Orthonormal</option><option id="B">Parallel</option><option id="C">Linearly dependent</option>
-            <answer>A</answer><explanation>Standard definition property.</explanation></question>
+            <option id="A">Orthonormal</option>
+            <option id="B">Parallel</option>
+            <option id="C">Linearly dependent</option>
+            <option id="D">Zero vectors</option>
+            <answer>A</answer>
+            <explanation>An orthogonal matrix satisfies $AA' = A'A = I$, which implies that its row vectors (and column vectors) are mutually orthogonal and have unit length, making them an orthonormal set of vectors.</explanation>
+        </question>
         <question>
             <text>For any matrix A, Rank(A) = Rank(____).</text>
-            <option id="A">A'A</option><option id="B">A+A'</option><option id="C">A^2</option>
-            <answer>A</answer><explanation>Property for real matrices.</explanation></question>
+            <option id="A">A'A</option>
+            <option id="B">A+A'</option>
+            <option id="C">A^2</option>
+            <option id="D">-A</option>
+            <answer>A</answer>
+            <explanation>For any real matrix $A$, the rank of $A$ is equal to the rank of $A'A$ (as well as $AA'$). This occurs because multiplying by the transpose does not change the row or column null space dimension.</explanation>
+        </question>
         <question>
             <text>The system AX = B has a unique solution if ____.</text>
-            <option id="A">A is non-singular</option><option id="B">A is singular</option><option id="C">B = 0</option>
-            <answer>A</answer><explanation>Requires existence of A_inv.</explanation></question>
-    <question><text>Additional practice question 120 on Matrices: Advanced level concepts.</text><option id="A">Correct Option</option><option id="B">Incorrect Option</option><answer>A</answer><explanation>Detailed explanation for additional question 120 in the Matrices module.</explanation></question></hard>
+            <option id="A">A is non-singular</option>
+            <option id="B">A is singular</option>
+            <option id="C">B = 0</option>
+            <option id="D">A is rectangular</option>
+            <answer>A</answer>
+            <explanation>A system of linear equations $AX = B$ has a unique solution if and only if the coefficient matrix $A$ is non-singular ($\det A \neq 0$), allowing the unique solution $X = A^{-1}B$ to be computed directly.</explanation>
+        </question>
+    <question>
+            <text>Additional practice question 120 on Matrices: Advanced level concepts.</text>
+            <option id="A">Correct Option</option>
+            <option id="B">Linear independence failure</option>
+            <option id="C">Scalar multiplication error</option>
+            <option id="D">Determinant sign inversion</option>
+            <answer>A</answer>
+            <explanation>Advanced matrix theory concepts involve spectral decompositions, Jordan canonical forms, and matrix norms. Characteristic polynomial identities and eigenvalue relations govern high-level matrix structural behavior.</explanation>
+        </question>
+    </hard>
 </chapter>

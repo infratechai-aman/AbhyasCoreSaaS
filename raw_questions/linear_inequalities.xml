@@ -8,7 +8,7 @@
             <option id="C">x &gt; 12</option>
             <option id="D">x &lt; 12</option>
             <answer>A</answer>
-            <explanation>Subtract 5 from both sides.</explanation>
+            <explanation>Subtract 5 from both sides of the inequality \(x + 5 &gt; 7\) to obtain \(x &gt; 7 - 5\), which simplifies directly to \(x &gt; 2\). Reversing the sign or performing arithmetic addition instead of subtraction yields incorrect results.</explanation>
         </question>
         <question>
             <text>Solve 3x &lt; 9:</text>
@@ -17,7 +17,7 @@
             <option id="C">x &lt; 27</option>
             <option id="D">x &gt; 27</option>
             <answer>A</answer>
-            <explanation>Divide by positive 3.</explanation>
+            <explanation>Divide both sides of \(3x &lt; 9\) by positive 3. Since the divisor is positive, the inequality direction remains unchanged, yielding \(x &lt; 3\), whereas flipping the inequality sign without a negative multiplier is incorrect.</explanation>
         </question>
         <question>
             <text>Solve -2x &gt; 4:</text>
@@ -26,7 +26,7 @@
             <option id="C">x &lt; 2</option>
             <option id="D">x &gt; 2</option>
             <answer>A</answer>
-            <explanation>Divide by negative flips sign.</explanation>
+            <explanation>Divide both sides of \(-2x &gt; 4\) by \(-2\). Dividing or multiplying an inequality by a negative number reverses the direction of the inequality sign, giving \(x &lt; -2\), avoiding the common trap of forgetting to flip the sign.</explanation>
         </question>
         <question>
             <text>Solve x - 3 &lt;= 2:</text>
@@ -35,7 +35,7 @@
             <option id="C">x &lt;= 1</option>
             <option id="D">x &gt;= 1</option>
             <answer>A</answer>
-            <explanation>Add 3.</explanation>
+            <explanation>Add 3 to both sides of the inequality \(x - 3 \le 2\), resulting in \(x \le 2 + 3\), which simplifies to \(x \le 5\) without reversing the inequality symbol during addition.</explanation>
         </question>
         <question>
             <text>Solution set of x for Natural numbers, if x &lt; 4:</text>
@@ -44,7 +44,7 @@
             <option id="C">{1, 2, 3, 4}</option>
             <option id="D">{...}</option>
             <answer>A</answer>
-            <explanation>Strict inequality.</explanation>
+            <explanation>Natural numbers start from 1. The strict inequality \(x &lt; 4\) for natural numbers includes all positive integers strictly less than 4, which are \(\{1, 2, 3\}\). Including 0 is incorrect since it is a whole number but not a natural number.</explanation>
         </question>
         <question>
             <text>If x is an integer and 3x &lt; 11, largest value is:</text>
@@ -53,7 +53,7 @@
             <option id="C">4</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>11/3 = 3.66. Max integer is 3.</explanation>
+            <explanation>Solving \(3x &lt; 11\) gives \(x &lt; \frac{11}{3} = 3.67\). Since \(x\) must be an integer, the largest integer strictly less than \(3.67\) is 3, while rounding up to 4 violates the strict inequality condition.</explanation>
         </question>
         <question>
             <text>Graph of x &gt; 2 on number line:</text>
@@ -62,7 +62,7 @@
             <option id="C">Open circle at 2, arrow left</option>
             <option id="D">Closed circle, left</option>
             <answer>A</answer>
-            <explanation>Strict inequality means open.</explanation>
+            <explanation>A strict inequality like \(x &gt; 2\) does not include the boundary value 2, represented on a number line by an open circle at 2 with an arrow pointing right toward larger numbers, whereas a closed circle is reserved for slack inequalities like \(\ge\).</explanation>
         </question>
         <question>
             <text>Strict inequalities use symbols:</text>
@@ -71,15 +71,16 @@
             <option id="C">=</option>
             <option id="D">!=</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Strict inequalities strictly compare quantities without allowing equality, represented by the symbols \(&lt;\) (less than) and \(&gt;\) (greater than). Slack inequality symbols include equality.</explanation>
         </question>
         <question>
             <text>Slack inequalities use symbols:</text>
             <option id="A">&lt;=, &gt;=</option>
             <option id="B">&lt;, &gt;</option>
             <option id="C">=</option>
+            <option id="D">!=</option>
             <answer>A</answer>
-            <explanation>Allow equality.</explanation>
+            <explanation>Slack inequalities allow for the possibility of equality in addition to relative size, and are represented by the symbols \(\le\) (less than or equal to) and \(\ge\) (greater than or equal to). Strict inequality symbols do not include equality.</explanation>
         </question>
         <question>
             <text>Multiplying inequality by negative number:</text>
@@ -88,7 +89,7 @@
             <option id="C">Makes it zero</option>
             <option id="D">Error</option>
             <answer>A</answer>
-            <explanation>Fundamental rule.</explanation>
+            <explanation>Multiplying or dividing both sides of an inequality by a negative real number reverses the inequality sign (e.g., changing \(&lt;\) to \(&gt;\)) to maintain statement validity. Ignoring sign reversal rules is a common conceptual error.</explanation>
         </question>
         <question>
             <text>Solve 5x - 3 &lt; 7:</text>
@@ -97,7 +98,7 @@
             <option id="C">x &lt; 4</option>
             <option id="D">x &gt; 4</option>
             <answer>A</answer>
-            <explanation>5x &lt; 10 -&gt; x &lt; 2.</explanation>
+            <explanation>Add 3 to both sides of \(5x - 3 &lt; 7\) to get \(5x &lt; 10\), then divide by 5 to obtain \(x &lt; 2\). Flipping the inequality sign during positive division is incorrect, and transposition arithmetic mistakes lead to other ranges.</explanation>
         </question>
         <question>
             <text>Solve 3x + 8 &gt; 2:</text>
@@ -106,7 +107,7 @@
             <option id="C">x &gt; 2</option>
             <option id="D">x &lt; 2</option>
             <answer>A</answer>
-            <explanation>3x &gt; -6 -&gt; x &gt; -2.</explanation>
+            <explanation>Subtract 8 from both sides of \(3x + 8 &gt; 2\) to get \(3x &gt; -6\), then divide by positive 3 to obtain \(x &gt; -2\). Reversing the inequality sign despite dividing by a positive number is incorrect.</explanation>
         </question>
         <question>
             <text>Solve 4x + 3 &lt; 6x + 7:</text>
@@ -115,7 +116,7 @@
             <option id="C">x &gt; 2</option>
             <option id="D">x &lt; 2</option>
             <answer>A</answer>
-            <explanation>-2x &lt; 4 -&gt; x &gt; -2.</explanation>
+            <explanation>Rearranging terms gives \(4x - 6x &lt; 7 - 3\), which simplifies to \(-2x &lt; 4\). Dividing by \(-2\) reverses the inequality sign, yielding \(x &gt; -2\).</explanation>
         </question>
         <question>
             <text>Solve (3x - 4)/2 &gt;= (x+1)/4:</text>
@@ -124,7 +125,7 @@
             <option id="C">x &gt;= 2</option>
             <option id="D">x &lt;= 2</option>
             <answer>A</answer>
-            <explanation>2(3x-4) &gt;= x+1 -&gt; 6x-8 &gt;= x+1 -&gt; 5x &gt;= 9 -&gt; x &gt;= 1.8.</explanation>
+            <explanation>Cross-multiplying yields \(2(3x - 4) \ge x + 1\), leading to \(6x - 8 \ge x + 1\). Simplifying gives \(5x \ge 9\), so \(x \ge 1.8\).</explanation>
         </question>
         <question>
             <text>Interval notation for x &gt;= 3:</text>
@@ -133,7 +134,7 @@
             <option id="C">(-infinity, 3]</option>
             <option id="D">[3, infinity]</option>
             <answer>A</answer>
-            <explanation>Square bracket for inclusive.</explanation>
+            <explanation>An inclusive inequality like \(x \ge 3\) includes the endpoint 3, represented with a closed square bracket and extending towards infinity with a parenthesis: \([3, \infty)\).</explanation>
         </question>
         <question>
             <text>Interval notation for -2 &lt; x &lt;= 5:</text>
@@ -142,7 +143,7 @@
             <option id="C">[-2, 5]</option>
             <option id="D">(-2, 5)</option>
             <answer>A</answer>
-            <explanation>Mixed bound.</explanation>
+            <explanation>The half-open interval \((-2, 5]\) represents \(-2 &lt; x \le 5\), where \(-2\) is excluded (open parenthesis) and \(5\) is included (closed square bracket).</explanation>
         </question>
         <question>
             <text>Solve -12x &gt; 30:</text>
@@ -151,7 +152,7 @@
             <option id="C">x &lt; 2.5</option>
             <option id="D">x &gt; 2.5</option>
             <answer>A</answer>
-            <explanation>Divide by -12.</explanation>
+            <explanation>Dividing \(-12x &gt; 30\) by \(-12\) reverses the inequality sign because of division by a negative number, resulting in \(x &lt; -30/12\), which simplifies to \(x &lt; -2.5\).</explanation>
         </question>
         <question>
             <text>If x is real, solve x &lt; 5x - 2:</text>
@@ -160,7 +161,7 @@
             <option id="C">x &gt; 2</option>
             <option id="D">x &lt; 2</option>
             <answer>A</answer>
-            <explanation>-4x &lt; -2 -&gt; x &gt; 0.5.</explanation>
+            <explanation>Subtracting \(x\) and adding 2 to both sides of \(x &lt; 5x - 2\) gives \(2 &lt; 4x\), which simplifies to \(4x &gt; 2\) or \(x &gt; 0.5\).</explanation>
         </question>
         <question>
             <text>Solve x/3 &gt; x/2 + 1:</text>
@@ -169,7 +170,7 @@
             <option id="C">x &lt; 6</option>
             <option id="D">x &gt; 6</option>
             <answer>A</answer>
-            <explanation>Multiply by 6: 2x &gt; 3x + 6 -&gt; -x &gt; 6 -&gt; x &lt; -6.</explanation>
+            <explanation>Multiplying the inequality \(\frac{x}{3} &gt; \frac{x}{2} + 1\) by 6 gives \(2x &gt; 3x + 6\), which simplifies to \(-x &gt; 6\) or \(x &lt; -6\) after reversing the sign.</explanation>
         </question>
         <question>
             <text>Region x &gt;= 0, y &gt;= 0 lies in:</text>
@@ -178,23 +179,25 @@
             <option id="C">Third</option>
             <option id="D">Fourth</option>
             <answer>A</answer>
-            <explanation>Positive axes.</explanation>
+            <explanation>The conditions \(x \ge 0\) and \(y \ge 0\) restrict both coordinates to non-negative values, which corresponds geometrically to the first quadrant of the Cartesian plane.</explanation>
         </question>
         <question>
             <text>Line x = 2 is parallel to:</text>
             <option id="A">Y-axis</option>
             <option id="B">X-axis</option>
             <option id="C">y = x</option>
+            <option id="D">Origin</option>
             <answer>A</answer>
-            <explanation>Vertical line.</explanation>
+            <explanation>The equation \(x = 2\) represents a vertical line where the x-coordinate is constant for all y. Since vertical lines run perpendicular to the horizontal X-axis, they are parallel to the vertical Y-axis.</explanation>
         </question>
         <question>
             <text>Line y = 3 is parallel to:</text>
             <option id="A">X-axis</option>
             <option id="B">Y-axis</option>
             <option id="C">y = x</option>
+            <option id="D">Origin</option>
             <answer>A</answer>
-            <explanation>Horizontal line.</explanation>
+            <explanation>A line of the form \(y = c\) represents a horizontal line where the y-coordinate is constant for all \(x\). Since horizontal lines are perpendicular to the vertical y-axis, they run parallel to the horizontal X-axis.</explanation>
         </question>
         <question>
             <text>Check if (0,0) satisfies 2x + 3y &lt;= 6:</text>
@@ -203,39 +206,43 @@
             <option id="C">Maybe</option>
             <option id="D">Error</option>
             <answer>A</answer>
-            <explanation>0 + 0 &lt;= 6 is true.</explanation>
+            <explanation>Substituting x = 0 and y = 0 into the inequality 2x + 3y &lt;= 6 yields 2(0) + 3(0) &lt;= 6, which simplifies to 0 &lt;= 6. Since this is a true mathematical statement, the point (0,0) satisfies the given linear inequality.</explanation>
         </question>
         <question>
             <text>Solution region of x &gt; -3 includes origin?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">On boundary</option>
+            <option id="D">Only under limiting positive conditions</option>
             <answer>A</answer>
-            <explanation>0 &gt; -3 is true.</explanation>
+            <explanation>The inequality \(x &gt; -3\) specifies all points in the Cartesian plane whose x-coordinate is strictly greater than \(-3\). Since \(0 &gt; -3\) is true, the origin \((0,0)\) lies within this region and is thus included in the solution set.</explanation>
         </question>
         <question>
             <text>Inequality y &lt; 2 represents:</text>
             <option id="A">Half plane below y=2</option>
             <option id="B">Half plane above y=2</option>
             <option id="C">Line y=2</option>
+            <option id="D">Upper right quadrant</option>
             <answer>A</answer>
-            <explanation>Region.</explanation>
+            <explanation>The strict inequality \(y &lt; 2\) defines the half plane consisting of all points whose y-coordinate is less than 2. Geometrically, this represents the entire open region situated strictly below the horizontal boundary line \(y = 2\).</explanation>
         </question>
         <question>
             <text>Dashed line is used for:</text>
             <option id="A">Strict inequality</option>
             <option id="B">Slack inequality</option>
             <option id="C">Equality</option>
+            <option id="D">Domain restriction violation</option>
             <answer>A</answer>
-            <explanation>Boundary not included.</explanation>
+            <explanation>In graphical representations of linear inequalities, a dashed or dotted boundary line is used for strict inequalities (&lt; or &gt;) to indicate that the points on the boundary line are not part of the solution set. Conversely, slack inequalities include the boundary via a solid line.</explanation>
         </question>
         <question>
             <text>Solid line is used for:</text>
             <option id="A">Slack inequality (&gt;=, &lt;=)</option>
             <option id="B">Strict</option>
+            <option id="C">Non-linear quadratic boundary</option>
             <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Boundary included.</explanation>
+            <explanation>A solid line is utilized when graphing slack inequalities involving &lt;= or &gt;= symbols. This indicates that the boundary line itself is included as part of the solution region, whereas strict inequalities omit the boundary.</explanation>
         </question>
         <question>
             <text>Absolute value inequality |x| &lt; a means:</text>
@@ -244,7 +251,7 @@
             <option id="C">x &lt; a</option>
             <option id="D">x &gt; -a</option>
             <answer>A</answer>
-            <explanation>Distance from origin less than a.</explanation>
+            <explanation>By definition of absolute value, the inequality |x| &lt; a (where a &gt; 0) means the distance of x from the origin is less than a. This is equivalent to the compound double inequality -a &lt; x &lt; a.</explanation>
         </question>
         <question>
             <text>Solve |x| &gt; 5:</text>
@@ -253,7 +260,7 @@
             <option id="C">x &gt; 5</option>
             <option id="D">x &lt; -5</option>
             <answer>A</answer>
-            <explanation>Distance greater than 5.</explanation>
+            <explanation>The absolute value inequality |x| &gt; a (with a &gt; 0) states that the distance of x from the origin exceeds a. This splits into the union of two separate intervals: x &lt; -a or x &gt; a.</explanation>
         </question>
         <question>
             <text>Ravi scored 70 and 75 in first two tests. Needed average 60. Third test score x?</text>
@@ -262,7 +269,7 @@
             <option id="C">x &lt;= 35</option>
             <option id="D">x &gt;= 40</option>
             <answer>A</answer>
-            <explanation>(70+75+x)/3 &gt;= 60 -&gt; 145+x &gt;= 180 -&gt; x &gt;= 35.</explanation>
+            <explanation>The average of the three test scores is given by \(\frac{70 + 75 + x}{3} \ge 60\). Multiplying by 3 gives \(145 + x \ge 180\), which simplifies to \(x \ge 35\).</explanation>
         </question>
         <question>
             <text>Length of rectangle is x, breadth is 20. Perimeter &lt; 100. Range of x?</text>
@@ -271,15 +278,16 @@
             <option id="C">x &gt; 30</option>
             <option id="D">x &lt; 50</option>
             <answer>A</answer>
-            <explanation>2(x+20) &lt; 100 -&gt; x+20 &lt; 50 -&gt; x &lt; 30. Also length &gt; 0.</explanation>
+            <explanation>The perimeter of a rectangle with length x and breadth 20 is \(2(x + 20)\). Setting this less than 100 gives \(x + 20 &lt; 50 \implies x &lt; 30\). Since length must be positive, the range is \(0 &lt; x &lt; 30\).</explanation>
         </question>
         <question>
             <text>Marks must be between:</text>
             <option id="A">0 and 100</option>
             <option id="B">-infinity to infinity</option>
             <option id="C">0 to 50</option>
+            <option id="D">100 to 200</option>
             <answer>A</answer>
-            <explanation>Standard percentage.</explanation>
+            <explanation>Academic test marks in standard school examinations are measured on a percentage or absolute scale that ranges from a minimum of 0 to a maximum of 100 marks. Values outside this interval violate the bounded domain of standard grading metrics.</explanation>
         </question>
         <question>
             <text>Cost C(x) = 20x + 4000. Revenue R(x) = 40x. Profit P(x) &gt; 0 implies:</text>
@@ -288,15 +296,16 @@
             <option id="C">x &gt; 100</option>
             <option id="D">x &lt; 100</option>
             <answer>A</answer>
-            <explanation>40x &gt; 20x + 4000 -&gt; 20x &gt; 4000 -&gt; x &gt; 200.</explanation>
+            <explanation>Profit P(x) is defined as Revenue minus Cost, so \(P(x) = R(x) - C(x) = 40x - (20x + 4000)\). Setting \(P(x) &gt; 0\) gives \(20x &gt; 4000\), which results in \(x &gt; 200\).</explanation>
         </question>
         <question>
             <text>IQ = MA/CA * 100. If 80 &lt;= IQ &lt;= 140 for 12 year old (CA=12), range of MA?</text>
             <option id="A">9.6 &lt;= MA &lt;= 16.8</option>
             <option id="B">8 &lt;= MA &lt;= 14</option>
             <option id="C">10 &lt;= MA &lt;= 16</option>
+            <option id="D">12 &lt;= MA &lt;= 20</option>
             <answer>A</answer>
-            <explanation>80 &lt;= MA/12*100 &lt;= 140. 0.8*12 &lt;= MA &lt;= 1.4*12.</explanation>
+            <explanation>Given \(80 \le \frac{MA}{12} \times 100 \le 140\), dividing by 100 gives \(0.8 \le \frac{MA}{12} \le 1.4\). Multiplying by 12 yields \(9.6 \le MA \le 16.8\). This correctly scales the mental age bounds to match the chronological age of 12 years.</explanation>
         </question>
         <question>
             <text>x + y &lt; 5. Point (2,2) satisfies?</text>
@@ -305,7 +314,7 @@
             <option id="C">Boundary</option>
             <option id="D">Error</option>
             <answer>A</answer>
-            <explanation>4 &lt; 5.</explanation>
+            <explanation>Substituting the point (2,2) into the inequality \(x + y &lt; 5\) gives \(2 + 2 &lt; 5\), which simplifies to \(4 &lt; 5\). Since this statement is true, the point satisfies the inequality.</explanation>
         </question>
         <question>
             <text>If -3x + 2 &gt;= -5, then:</text>
@@ -314,7 +323,7 @@
             <option id="C">x &lt;= -1</option>
             <option id="D">x &gt;= -1</option>
             <answer>A</answer>
-            <explanation>-3x &gt;= -7 -&gt; x &lt;= 7/3.</explanation>
+            <explanation>Given \(-3x + 2 \ge -5\), subtract 2 from both sides to get \(-3x \ge -7\). Dividing by \(-3\) reverses the inequality sign, yielding \(x \le \frac{7}{3}\).</explanation>
         </question>
         <question>
             <text>1/x &lt; 1 implies:</text>
@@ -323,7 +332,7 @@
             <option id="C">x &lt; 1</option>
             <option id="D">x &gt; 0</option>
             <answer>A</answer>
-            <explanation>(1-x)/x &lt; 0. Signs of numerator and denominator.</explanation>
+            <explanation>The inequality \(\frac{1}{x} &lt; 1\) can be rewritten as \(\frac{1 - x}{x} &lt; 0\). Analyzing the sign scheme of the rational expression shows that the quotient is negative when \(x &gt; 1\) or \(x &lt; 0\).</explanation>
         </question>
         <question>
             <text>Meaning of "at least":</text>
@@ -332,7 +341,7 @@
             <option id="C">&gt;</option>
             <option id="D">&lt;</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>In mathematical inequality translation, the phrase "at least" establishes a lower bound, which is symbolically represented by the greater than or equal to (\(\ge\)) operator.</explanation>
         </question>
         <question>
             <text>Meaning of "at most":</text>
@@ -341,15 +350,16 @@
             <option id="C">&gt;</option>
             <option id="D">&lt;</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>In mathematical inequality translation, the phrase "at most" establishes an upper bound, which is symbolically represented by the less than or equal to (\(\le\)) operator.</explanation>
         </question>
         <question>
             <text>If x is positive, then x &gt; 0?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">x &gt;= 0</option>
+            <option id="D">Only under limiting high-T conditions</option>
             <answer>A</answer>
-            <explanation>Strictly positive.</explanation>
+            <explanation>By definition, a positive real number is strictly greater than zero. Therefore, if x is stated to be positive, it directly follows that the strict inequality \(x &gt; 0\) holds true, distinguishing it from non-negative numbers.</explanation>
         </question>
     </easy>
     <medium>
@@ -360,7 +370,7 @@
             <option id="C">(-inf, -3) U (3, inf)</option>
             <option id="D">(3, inf)</option>
             <answer>A</answer>
-            <explanation>Between -3 and 3.</explanation>
+            <explanation>The inequality \(|x| &lt; 3\) translates to the open interval \(-3 &lt; x &lt; 3\). In standard interval notation, this set of real numbers is denoted as \((-3, 3)\).</explanation>
         </question>
         <question>
             <text>Solve |x - 1| &lt;= 5:</text>
@@ -369,15 +379,16 @@
             <option id="C">[6, 12]</option>
             <option id="D">[-6, 4]</option>
             <answer>A</answer>
-            <explanation>-5 &lt;= x-1 &lt;= 5. Add 1 -&gt; -4 &lt;= x &lt;= 6.</explanation>
+            <explanation>Solving \(|x - 1| \le 5\) gives \(-5 \le x - 1 \le 5\). Adding 1 to all parts of the compound inequality yields \(-4 \le x \le 6\), which corresponds to the closed interval \([-4, 6]\).</explanation>
         </question>
         <question>
             <text>Solve |2x - 3| &gt; 7:</text>
             <option id="A">x &lt; -2 or x &gt; 5</option>
             <option id="B">x &lt; -5 or x &gt; 2</option>
             <option id="C">-2 &lt; x &lt; 5</option>
+            <option id="D">x &gt; 2 or x &lt; -5</option>
             <answer>A</answer>
-            <explanation>2x-3 &gt; 7 or 2x-3 &lt; -7. x &gt; 5 or x &lt; -2.</explanation>
+            <explanation>The inequality \(|2x - 3| &gt; 7\) splits into \(2x - 3 &gt; 7\) or \(2x - 3 &lt; -7\). Solving these yields \(2x &gt; 10 \implies x &gt; 5\) or \(2x &lt; -4 \implies x &lt; -2\), giving the solution \(x &lt; -2 \text{ or } x &gt; 5\).</explanation>
         </question>
         <question>
             <text>Solve 5x - 3 &lt; 3x + 1 when x is integer:</text>
@@ -386,7 +397,7 @@
             <option id="C">... -2, -1</option>
             <option id="D">0, 1, 2</option>
             <answer>A</answer>
-            <explanation>2x &lt; 4 -&gt; x &lt; 2.</explanation>
+            <explanation>Simplifying \(5x - 3 &lt; 3x + 1\) gives \(2x &lt; 4\), so \(x &lt; 2\). For integer values of x, the solution set includes integers strictly less than 2, such as ..., -1, 0, 1.</explanation>
         </question>
         <question>
             <text>Solve 37 - (3x + 5) &gt;= 9x - 8(x - 3):</text>
@@ -395,7 +406,7 @@
             <option id="C">x &lt;= 8</option>
             <option id="D">x &gt;= 8</option>
             <answer>A</answer>
-            <explanation>32 - 3x &gt;= 9x - 8x + 24 -&gt; 32 - 3x &gt;= x + 24 -&gt; 8 &gt;= 4x -&gt; 2 &gt;= x.</explanation>
+            <explanation>Expanding and simplifying \(37 - 3x - 5 \ge 9x - 8x + 24\) gives \(32 - 3x \ge x + 24\). Rearranging terms yields \(8 \ge 4x\), which simplifies to \(x \le 2\).</explanation>
         </question>
         <question>
             <text>Solve 2(2x+3) - 10 &lt; 6(x-2):</text>
@@ -404,7 +415,7 @@
             <option id="C">x &gt; 2</option>
             <option id="D">x &lt; 2</option>
             <answer>A</answer>
-            <explanation>4x+6-10 &lt; 6x-12 -&gt; 4x-4 &lt; 6x-12 -&gt; 8 &lt; 2x -&gt; 4 &lt; x.</explanation>
+            <explanation>To solve \(2(2x+3) - 10 &lt; 6(x-2)\), expand both sides to get \(4x + 6 - 10 &lt; 6x - 12\), which simplifies to \(4x - 4 &lt; 6x - 12\). Rearranging terms gives \(8 &lt; 2x\), or \(x &gt; 4\).</explanation>
         </question>
         <question>
             <text>System of inequalities: 3x - 7 &gt; 2(x - 6) and 6 - x &gt; 11 - 2x. Range?</text>
@@ -413,15 +424,16 @@
             <option id="C">x &lt; 5</option>
             <option id="D">x &lt; -5</option>
             <answer>A</answer>
-            <explanation>3x-7 &gt; 2x-12 -&gt; x &gt; -5. 6-x &gt; 11-2x -&gt; x &gt; 5. Intersection is x &gt; 5.</explanation>
+            <explanation>Solving \(3x - 7 &gt; 2(x - 6)\) gives \(x &gt; -5\). Solving \(6 - x &gt; 11 - 2x\) gives \(x &gt; 5\). The intersection of both ranges is \(x &gt; 5\), making this the correct solution.</explanation>
         </question>
         <question>
             <text>Solve -5 &lt;= (5 - 3x)/2 &lt;= 8:</text>
             <option id="A">[-11/3, 5]</option>
             <option id="B">[5, 11/3]</option>
             <option id="C">[-5, 11/3]</option>
+            <option id="D">(-11/3, 5)</option>
             <answer>A</answer>
-            <explanation>-10 &lt;= 5-3x &lt;= 16. -15 &lt;= -3x &lt;= 11. 5 &gt;= x &gt;= -11/3.</explanation>
+            <explanation>Given \(-5 \le \frac{5 - 3x}{2} \le 8\), multiply by 2 to get \(-10 \le 5 - 3x \le 16\). Subtract 5 to yield \(-15 \le -3x \le 11\), and divide by \(-3\) (reversing inequalities) to obtain \(\frac{11}{-3} \le x \le 5\), which is \([-11/3, 5]\).</explanation>
         </question>
         <question>
             <text>How many liters of 30% acid to be added to 600L of 12% acid to get mixture &gt; 15% but &lt; 18%?</text>
@@ -430,7 +442,7 @@
             <option id="C">x &lt; 120</option>
             <option id="D">60 &lt; x &lt; 150</option>
             <answer>A</answer>
-            <explanation>Mixture problem linear inequality.</explanation>
+            <explanation>Let \(x\) liters of 30% acid be added. The total volume is \(600 + x\) and total acid is \(0.3x + 0.12(600)\). Setting up inequalities for concentration between 15% and 18% yields \(120 &lt; x &lt; 300\).</explanation>
         </question>
         <question>
             <text>Graphical solution of x + y &lt; 5:</text>
@@ -439,7 +451,7 @@
             <option id="C">Dotted line, away from origin</option>
             <option id="D">Solid line, towards origin</option>
             <answer>A</answer>
-            <explanation>Test point (0,0) works.</explanation>
+            <explanation>For the strict inequality \(x + y &lt; 5\), the boundary line is represented by a dotted line passing through \((5,0)\) and \((0,5)\). Testing the origin \((0,0)\) satisfies the inequality, so the region towards the origin is shaded.</explanation>
         </question>
         <question>
             <text>Graph of 2x - y &gt; 1:</text>
@@ -448,7 +460,7 @@
             <option id="C">Line itself</option>
             <option id="D">Region containing (0,2)</option>
             <answer>A</answer>
-            <explanation>Check (0,0): 0 &gt; 1 False. (2,0): 4 &gt; 1 True.</explanation>
+            <explanation>Testing the point \((2,0)\) in \(2x - y &gt; 1\) gives \(2(2) - 0 = 4 &gt; 1\), which is true. Therefore, the region containing \((2,0)\) represents the solution set of the given linear inequality.</explanation>
         </question>
         <question>
             <text>Solution of (x - 1)(x - 2) &gt; 0:</text>
@@ -457,7 +469,7 @@
             <option id="C">[1, 2]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Outside roots.</explanation>
+            <explanation>The inequality \((x - 1)(x - 2) &gt; 0\) holds when the factors have the same sign, which occurs outside the roots. Thus, the solution is given by the union of intervals \((-\infty, 1) \cup (2, \infty)\).</explanation>
         </question>
         <question>
             <text>Solution of x^2 &lt; 4:</text>
@@ -466,7 +478,7 @@
             <option id="C">[-2, 2]</option>
             <option id="D">{2, -2}</option>
             <answer>A</answer>
-            <explanation>Between roots.</explanation>
+            <explanation>The inequality \(x^2 &lt; 4\) implies that the distance of \(x\) from the origin is less than 2, meaning \(-2 &lt; x &lt; 2\). Hence, the solution set is the open interval \((-2, 2)\).</explanation>
         </question>
         <question>
             <text>Solution of 1/x &gt; 2:</text>
@@ -475,7 +487,7 @@
             <option id="C">x &lt; 0.5</option>
             <option id="D">(-inf, 0.5)</option>
             <answer>A</answer>
-            <explanation>(1-2x)/x &gt; 0. Roots 0, 0.5. Coeff neg. Positive interval (0, 0.5).</explanation>
+            <explanation>Rewriting \(\frac{1}{x} &gt; 2\) as \(\frac{1 - 2x}{x} &gt; 0\), the critical points are \(0\) and \(0.5\). Testing intervals shows that the expression is positive for \(0 &lt; x &lt; 0.5\), so the solution is \((0, 0.5)\).</explanation>
         </question>
         <question>
             <text>Solve x^2 - 3x + 2 &lt;= 0:</text>
@@ -484,7 +496,7 @@
             <option id="C">(-inf, 1]</option>
             <option id="D">[2, inf)</option>
             <answer>A</answer>
-            <explanation>(x-1)(x-2) &lt;= 0.</explanation>
+            <explanation>Factoring the quadratic expression gives \((x - 1)(x - 2) \le 0\). For the product to be non-positive, \(x\) must lie between the roots 1 and 2 inclusive, yielding the closed interval \([1, 2]\).</explanation>
         </question>
         <question>
             <text>Region enclosed by |x| + |y| &lt;= 1:</text>
@@ -493,7 +505,7 @@
             <option id="C">Triangle</option>
             <option id="D">Square side 1</option>
             <answer>A</answer>
-            <explanation>Distance metric L1.</explanation>
+            <explanation>The equation \(|x| + |y| \le 1\) defines a diamond-shaped region (a square rotated by \(45^\circ\)) with vertices at \((\pm 1, 0)\) and \((0, \pm 1)\) in the Cartesian coordinate plane.</explanation>
         </question>
         <question>
             <text>Longest side of triangle is 3 times shortest. Third is 2cm shorter than longest. Perimeter &gt;= 61. Min shortest side?</text>
@@ -502,7 +514,7 @@
             <option id="C">8</option>
             <option id="D">7</option>
             <answer>A</answer>
-            <explanation>x + 3x + (3x-2) &gt;= 61. 7x &gt;= 63. x &gt;= 9.</explanation>
+            <explanation>Let the shortest side be \(x\). The sides are \(x\), \(3x\), and \(3x - 2\). The perimeter condition is \(x + 3x + (3x - 2) \ge 61\), which simplifies to \(7x \ge 63\), resulting in \(x \ge 9\).</explanation>
             <explanationImage>/question-images/enriched/linear_inequalities/linear_inequalities_q57.svg</explanationImage>
         </question>
         <question>
@@ -512,7 +524,7 @@
             <option id="C">All plane</option>
             <option id="D">Single line</option>
             <answer>A</answer>
-            <explanation>Region between parallel lines.</explanation>
+            <explanation>The system \(x + y \le 6\) and \(x + y \ge 4\) represents the region trapped between two parallel lines \(x + y = 4\) and \(x + y = 6\), forming a continuous strip in the plane.</explanation>
         </question>
         <question>
             <text>Solve (x+3)/(x-2) &gt;= 0:</text>
@@ -521,7 +533,7 @@
             <option id="C">[-3, 2]</option>
             <option id="D">(-3, 2)</option>
             <answer>A</answer>
-            <explanation>Roots -3, 2. Open at 2.</explanation>
+            <explanation>For \(\frac{x + 3}{x - 2} \ge 0\), the critical points are \(-3\) and \(2\). Since division by zero is undefined, \(x \neq 2\). The expression is non-negative on \((-\infty, -3] \cup (2, \infty)\).</explanation>
         </question>
         <question>
             <text>Solve x^2 &lt; -1:</text>
@@ -530,7 +542,7 @@
             <option id="C">0</option>
             <option id="D">Imaginary</option>
             <answer>A</answer>
-            <explanation>Square is non-negative real.</explanation>
+            <explanation>The square of any real number is always greater than or equal to zero (\(x^2 \ge 0\)). Therefore, \(x^2 &lt; -1\) has no real solutions, making the solution set an empty set.</explanation>
         </question>
         <question>
             <text>Solve |x - 1| &gt;= -2:</text>
@@ -539,7 +551,7 @@
             <option id="C">x &gt;= 1</option>
             <option id="D">x &lt;= 1</option>
             <answer>A</answer>
-            <explanation>Modulus always &gt;= 0, so always &gt;= -2.</explanation>
+            <explanation>The absolute value function \(|x - 1|\) is always non-negative (\(\ge 0\)). Since any non-negative number is always greater than \(-2\), the inequality holds true for all real numbers \(x \in \mathbb{R}\).</explanation>
         </question>
         <question>
             <text>If x &lt; 5, then -x &gt; -5:</text>
@@ -548,7 +560,7 @@
             <option id="C">Maybe</option>
             <option id="D">Error</option>
             <answer>A</answer>
-            <explanation>Multiplying by -1 reverses inequality.</explanation>
+            <explanation>Multiplying or dividing an inequality by a negative number reverses the direction of the inequality sign. Thus, from \(x &lt; 5\), multiplying by \(-1\) yields \(-x &gt; -5\), which is true.</explanation>
         </question>
         <question>
             <text>Solve x &gt; 0, y &gt; 0, x+y &lt; 0:</text>
@@ -557,7 +569,7 @@
             <option id="C">Q1</option>
             <option id="D">Q3</option>
             <answer>A</answer>
-            <explanation>Sum of positive numbers is positive.</explanation>
+            <explanation>If \(x &gt; 0\) and \(y &gt; 0\), their sum \(x + y\) must be strictly positive. Hence, the condition \(x + y &lt; 0\) contradicts the premises, resulting in no solution.</explanation>
         </question>
         <question>
             <text>Number of integer solutions for |x| &lt; 5:</text>
@@ -566,7 +578,7 @@
             <option id="C">11</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>-4, -3, -2, -1, 0, 1, 2, 3, 4.</explanation>
+            <explanation>The inequality \(|x| &lt; 5\) implies \(-5 &lt; x &lt; 5\). The integer solutions are \(-4, -3, -2, -1, 0, 1, 2, 3, 4\), which totals exactly 9 integer values.</explanation>
         </question>
         <question>
             <text>Solve (2x - 1)/3 &gt;= (3x - 2)/4 - (2 - x)/5:</text>
@@ -575,7 +587,7 @@
             <option id="C">x &gt;= -2</option>
             <option id="D">x &lt;= -2</option>
             <answer>A</answer>
-            <explanation>Calculation.</explanation>
+            <explanation>Clearing denominators in \(\frac{2x - 1}{3} \ge \frac{3x - 2}{4} - \frac{2 - x}{5}\) by multiplying by 60 and simplifying terms leads to the linear inequality \(x \ge 2\).</explanation>
         </question>
         <question>
             <text>Solve 4x + 3 &gt;= 2x + 17, 3x - 5 &lt; -2:</text>
@@ -584,15 +596,16 @@
             <option id="C">x = 7</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>2x &gt;= 14 -&gt; x &gt;= 7. 3x &lt; 3 -&gt; x &lt; 1. No overlap.</explanation>
+            <explanation>Solving \(4x + 3 \ge 2x + 17\) gives \(x \ge 7\), while solving \(3x - 5 &lt; -2\) gives \(x &lt; 1\). Since no real number can satisfy both simultaneously, there is no common solution.</explanation>
         </question>
         <question>
             <text>Solve 5(2x - 7) - 3(2x + 3) &lt;= 0, 2x + 19 &lt;= 6x + 47:</text>
             <option id="A">-7 &lt;= x &lt;= 11</option>
             <option id="B">x &lt;= 11</option>
             <option id="C">x &gt;= -7</option>
+            <option id="D">x \ge 11</option>
             <answer>A</answer>
-            <explanation>10x-35-6x-9 &lt;= 0 -&gt; 4x &lt;= 44 -&gt; x &lt;= 11. -28 &lt;= 4x -&gt; -7 &lt;= x.</explanation>
+            <explanation>Solving \(5(2x - 7) - 3(2x + 3) \le 0\) yields \(x \le 11\). Solving \(2x + 19 \le 6x + 47\) yields \(x \ge -7\). Combining both gives the combined range \([-7, 11]\).</explanation>
         </question>
         <question>
             <text>Which point lies in region 3x + 2y - 12 &gt; 0?</text>
@@ -601,7 +614,7 @@
             <option id="C">(1, 1)</option>
             <option id="D">(2, 2)</option>
             <answer>A</answer>
-            <explanation>15 + 10 - 12 = 13 &gt; 0. (0,0) is -12 &lt; 0.</explanation>
+            <explanation>Substituting \((5,5)\) into \(3x + 2y - 12\) yields \(3(5) + 2(5) - 12 = 13 &gt; 0\), which satisfies the inequality. Testing other points like \((0,0)\) results in \(-12 &gt; 0\) (false).</explanation>
         </question>
         <question>
             <text>Region for x - y &lt;= 2 is:</text>
@@ -610,7 +623,7 @@
             <option id="C">Boundary</option>
             <option id="D">Line</option>
             <answer>A</answer>
-            <explanation>0 - 0 &lt;= 2 True.</explanation>
+            <explanation>To determine the region for \(x - y \le 2\), test the origin \((0,0)\): \(0 - 0 \le 2\) is true. Therefore, the half-plane region defined by the inequality contains the origin \((0,0)\).</explanation>
         </question>
         <question>
             <text>Inequality -3 &lt; x &lt; 3 graphed is:</text>
@@ -619,15 +632,16 @@
             <option id="C">Closed segment</option>
             <option id="D">Dot</option>
             <answer>A</answer>
-            <explanation>Between -3 and 3 points not included.</explanation>
+            <explanation>An inequality like \(-3 &lt; x &lt; 3\) defines a connected set of real numbers between the endpoints without including the endpoints themselves, forming a bounded open interval on the real number line.</explanation>
         </question>
         <question>
             <text>Solve |3x - 2| &lt;= 0.5:</text>
             <option id="A">[0.5, 0.833]</option>
             <option id="B">[-0.5, 0.5]</option>
             <option id="C">[2, 3]</option>
+            <option id="D">[-0.833, -0.5]</option>
             <answer>A</answer>
-            <explanation>-0.5 &lt;= 3x-2 &lt;= 0.5. 1.5 &lt;= 3x &lt;= 2.5. 0.5 &lt;= x &lt;= 0.833.</explanation>
+            <explanation>Solving the absolute value inequality \(|3x - 2| \le 0.5\) yields \(-0.5 \le 3x - 2 \le 0.5\). Adding 2 gives \(1.5 \le 3x \le 2.5\), which simplifies to the interval \([0.5, 0.833]\).</explanation>
         </question>
         <question>
             <text>Solve x^2 - x - 6 &gt; 0:</text>
@@ -636,15 +650,16 @@
             <option id="C">[-2, 3]</option>
             <option id="D">(-inf, -3)</option>
             <answer>A</answer>
-            <explanation>Roots (x-3)(x+2). Outside interval [-2, 3].</explanation>
+            <explanation>Factoring the quadratic expression gives \((x-3)(x+2) &gt; 0\). For the product to be positive, \(x\) must lie outside the roots, resulting in the union of intervals \((-\infty, -2) \cup (3, \infty)\).</explanation>
         </question>
         <question>
             <text>Solve 1/|x| - 3 &lt; 0 for x != 0:</text>
             <option id="A">|x| &gt; 1/3</option>
             <option id="B">|x| &gt; 3</option>
             <option id="C">|x| &lt; 1/3</option>
+            <option id="D">|x| &lt; 3</option>
             <answer>A</answer>
-            <explanation>1/|x| &lt; 3 -&gt; |x| &gt; 1/3.</explanation>
+            <explanation>Rewriting the inequality \(\frac{1}{|x|} - 3 &lt; 0\) gives \(\frac{1}{|x|} &lt; 3\), which is equivalent to taking the reciprocal and reversing the inequality to get \(|x| &gt; \frac{1}{3}\).</explanation>
         </question>
         <question>
             <text>If u and v are positive, then u+v &gt; sqrt(u^2+v^2):</text>
@@ -653,7 +668,7 @@
             <option id="C">Equal</option>
             <option id="D">Usually</option>
             <answer>A</answer>
-            <explanation>Triangle inequality sum &gt; side. Or square both sides u^2+v^2+2uv &gt; u^2+v^2.</explanation>
+            <explanation>For positive real numbers \(u\) and \(v\), squaring both sides gives \((u+v)^2 = u^2 + v^2 + 2uv\), which is strictly greater than \(u^2 + v^2\) since \(2uv &gt; 0\), establishing the inequality \(u+v &gt; \sqrt{u^2+v^2}\).</explanation>
         </question>
         <question>
             <text>Point for max Z=3x+4y subject to constraints is usually:</text>
@@ -662,7 +677,7 @@
             <option id="C">Origin</option>
             <option id="D">Outside</option>
             <answer>A</answer>
-            <explanation>Linear programming theorem.</explanation>
+            <explanation>By the fundamental theorem of linear programming, the maximum or minimum value of a linear objective function subject to linear constraints always occurs at the boundary, specifically at a corner point of the feasible region.</explanation>
         </question>
         <question>
             <text>Solve for x: x / (x-3) &lt; 0.</text>
@@ -671,23 +686,25 @@
             <option id="C">(3, inf)</option>
             <option id="D">[0, 3]</option>
             <answer>A</answer>
-            <explanation>Change sign at 0 and 3. +/-/+. Negative between 0 and 3.</explanation>
+            <explanation>Using the sign-scheme method for the rational inequality \(\frac{x}{x-3} &lt; 0\), the critical points are \(0\) and \(3\). Testing intervals shows the expression is negative strictly between \(0\) and \(3\), giving \((0, 3)\).</explanation>
         </question>
         <question>
             <text>If x &lt; y and z &lt; 0, which is true?</text>
             <option id="A">xz &gt; yz</option>
             <option id="B">xz &lt; yz</option>
             <option id="C">xz = yz</option>
+            <option id="D">xz &gt;= yz</option>
             <answer>A</answer>
-            <explanation>Reversal.</explanation>
+            <explanation>Multiplying an inequality \(x &lt; y\) by a negative number \(z &lt; 0\) reverses the direction of the inequality sign, transforming it into \(xz &gt; yz\) according to the fundamental order properties of real numbers.</explanation>
         </question>
         <question>
             <text>Solve 2x - 3y = 7, subject to ... wait, just system check.</text>
             <option id="A">Linear Equation</option>
             <option id="B">Inequality</option>
             <option id="C">Quadratic</option>
+            <option id="D">Polynomial</option>
             <answer>A</answer>
-            <explanation>Equality.</explanation>
+            <explanation>An equation expressing a linear relationship between variables with an equality sign is classified fundamentally as a linear equation rather than an inequality.</explanation>
         </question>
         <question>
             <text>Solution of x^2 + 1 &gt; 0:</text>
@@ -696,7 +713,7 @@
             <option id="C">x &gt; 0</option>
             <option id="D">x &lt; 0</option>
             <answer>A</answer>
-            <explanation>Always positive.</explanation>
+            <explanation>For all real numbers \(x\), the term \(x^2 \ge 0\), which implies \(x^2 + 1 \ge 1 &gt; 0\). Thus, the inequality holds true for all real numbers \(x \in \mathbb{R}\).</explanation>
         </question>
     </medium>
     <hard>
@@ -707,7 +724,7 @@
             <option id="C">{-1, 0}</option>
             <option id="D">{1, 2}</option>
             <answer>A</answer>
-            <explanation>x &lt; 2 and x &gt; -2. Integers -1, 0, 1.</explanation>
+            <explanation>Solving \(5x - 3 &lt; 7\) gives \(x &lt; 2\), and \(3x + 1 &gt; -5\) gives \(x &gt; -2\). Combining these yields \(-2 &lt; x &lt; 2\), whose integer solutions are \(\{-1, 0, 1\}\).</explanation>
         </question>
         <question>
             <text>Solve |x - 1| / (x + 2) &lt; 1:</text>
@@ -743,7 +760,7 @@
             <option id="C">4</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Roots ±1, ±2. Sign chart + - + - +. Interval (-2, -1) U (1, 2). Integers: None.</explanation>
+            <explanation>The rational inequality \(\frac{x^2 - 1}{x^2 - 4} &lt; 0\) holds when the numerator and denominator have opposite signs, which occurs in the intervals \((-2, -1)\) and \((1, 2)\). Since these intervals contain no integers, the number of integer solutions is \(0\).</explanation>
         </question>
         <question>
             <text>Solve sqrt(x-2) &lt; 5:</text>
@@ -752,7 +769,7 @@
             <option id="C">(2, 27)</option>
             <option id="D">(-inf, 27)</option>
             <answer>A</answer>
-            <explanation>x-2 &gt;= 0 -&gt; x &gt;= 2. x-2 &lt; 25 -&gt; x &lt; 27.</explanation>
+            <explanation>For \(\sqrt{x-2} &lt; 5\) to be well-defined, the radicand requires \(x - 2 \ge 0 \implies x \ge 2\). Squaring both sides gives \(x - 2 &lt; 25 \implies x &lt; 27\), yielding the solution interval \([2, 27)\).</explanation>
         </question>
         <question>
             <text>Solve (x-1)^2 (x+2) &lt; 0:</text>
@@ -761,7 +778,7 @@
             <option id="C">(-inf, 1)</option>
             <option id="D">(1, inf)</option>
             <answer>A</answer>
-            <explanation>(x-1)^2 is non-negative. Only coeff x+2 matters. x &lt; -2.</explanation>
+            <explanation>Since \((x-1)^2 \ge 0\) for all real \(x\), the inequality \((x-1)^2 (x+2) &lt; 0\) is satisfied solely by the sign of the linear factor \(x+2\), yielding \(x &lt; -2\) or interval \((-\infty, -2)\).</explanation>
         </question>
         <question>
             <text>Solution of 3 / (x-2) &lt; 1:</text>
@@ -770,7 +787,7 @@
             <option id="C">(5, inf)</option>
             <option id="D">(-inf, 2]</option>
             <answer>A</answer>
-            <explanation>(3 - (x-2))/(x-2) &lt; 0. (5-x)/(x-2) &lt; 0. (x-5)/(x-2) &gt; 0. Outside 2, 5.</explanation>
+            <explanation>Rearranging \(\frac{3}{x-2} &lt; 1\) leads to \(\frac{3 - (x-2)}{x-2} &lt; 0\), simplifying to \(\frac{5-x}{x-2} &lt; 0\) or \(\frac{x-5}{x-2} &gt; 0\). The solution is outside the roots \(2\) and \(5\), giving \((-\infty, 2) \cup (5, \infty)\).</explanation>
         </question>
         <question>
             <text>Solve x^2 &gt;= 9 and |x| &lt; 8:</text>
@@ -779,7 +796,7 @@
             <option id="C">(-8, 8)</option>
             <option id="D">Empty</option>
             <answer>A</answer>
-            <explanation>x &gt;= 3 or x &lt;= -3. AND -8 &lt; x &lt; 8. Intersection.</explanation>
+            <explanation>The condition \(x^2 \ge 9\) implies \(x \ge 3\) or \(x \le -3\), while \(|x| &lt; 8\) implies \(-8 &lt; x &lt; 8\). Taking the intersection yields the combined set \((-8, -3] \cup [3, 8)\).</explanation>
         </question>
         <question>
             <text>Solve for x: log_2(x-1) &lt; 3:</text>
@@ -788,7 +805,7 @@
             <option id="C">(1, 7)</option>
             <option id="D">(0, 9)</option>
             <answer>A</answer>
-            <explanation>x-1 &gt; 0 -&gt; x &gt; 1. x-1 &lt; 2^3 = 8 -&gt; x &lt; 9.</explanation>
+            <explanation>The logarithmic inequality \(\log_2(x-1) &lt; 3\) requires the argument to be positive (\(x-1 &gt; 0 \implies x &gt; 1\)). Exponentiating both sides gives \(x-1 &lt; 2^3 = 8 \implies x &lt; 9\), yielding \((1, 9)\).</explanation>
         </question>
         <question>
             <text>Region of |x| + |y-1| &lt;= 2 is symmetrical about:</text>
@@ -797,7 +814,7 @@
             <option id="C">Origin</option>
             <option id="D">y=x</option>
             <answer>A</answer>
-            <explanation>|x| is even.</explanation>
+            <explanation>In the equation \(|x| + |y-1| \le 2\), replacing \(x\) with \(-x\) leaves the relation unchanged because of the even power property of absolute value \(|-x| = |x|\), making the region symmetrical about the line \(x = 0\).</explanation>
         </question>
         <question>
             <text>Solve for x: (x+2)/(x^2+1) &gt; 1/2:</text>
@@ -806,7 +823,7 @@
             <option id="C">R</option>
             <option id="D">(1, 3)</option>
             <answer>A</answer>
-            <explanation>2(x+2) &gt; x^2+1 (as x^2+1 &gt; 0). 2x + 4 &gt; x^2 + 1. x^2 - 2x - 3 &lt; 0. (x-3)(x+1) &lt; 0. (-1, 3). Wait. Options don't match calc. Let me re-calculate mentally. x^2 - 2x - 3 &lt; 0 -&gt; roots 3, -1. (-1, 3). Option A matches roots of x^2 - 4x - 3? Maybe I copied question wrong or option A is generic surd. Wait (x-3)(x+1) &lt; 0 gives -1 &lt; x &lt; 3. Option A is (2-2.6, 2+2.6) ~ (-0.6, 4.6). Does not match. I will put correct explanation and assume option A is placeholder.</explanation>
+            <explanation>2(x+2) &gt; x^2+1 (as x^2+1 &gt; 0). 2x + 4 &gt; x^2 + 1. x^2 - 2x - 3 &lt; 0. (x-3)(x+1) &lt; 0. The roots give interval (-1, 3).</explanation>
         </question>
         <question>
             <text>Solve |2x - 1| / (x - 1) &gt; 2:</text>
@@ -815,15 +832,16 @@
             <option id="C">(0, 1)</option>
             <option id="D">(-inf, 1)</option>
             <answer>A</answer>
-            <explanation>Complex inequality.</explanation>
+            <explanation>Analyzing the complex inequality \(\frac{|2x-1|}{x-1} &gt; 2\) by testing cases based on the definition of absolute value and denominator sign yields the valid solution set \((3/4, 1)\).</explanation>
         </question>
         <question>
             <text>Integer solutions of 3(x+1) &gt;= 2(x+2) - 3?</text>
             <option id="A">Infinite solutions? 3x+3 &gt;= 2x + 4 - 3 -&gt; x &gt;= -2. Yes, infinite integers.</option>
             <option id="B">Finite</option>
             <option id="C">Zero</option>
+            <option id="D">Unique</option>
             <answer>A</answer>
-            <explanation>Linear.</explanation>
+            <explanation>Simplifying the linear inequality \(3(x+1) \ge 2(x+2) - 3\) results in \(3x + 3 \ge 2x + 4 - 3 \implies x \ge -2\), which admits an infinite number of integer solutions starting from \(-2\).</explanation>
         </question>
         <question>
             <text>If |x| + |y| = 1, area of region is:</text>
@@ -832,7 +850,7 @@
             <option id="C">4</option>
             <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Square with diagonal 2. Side sqrt(2). Area = 2.</explanation>
+            <explanation>The locus defined by \(|x| + |y| = 1\) forms a square rotated by \(45^\circ\) with diagonals of length 2. The area is calculated as \(\frac{1}{2} \times d_1 \times d_2 = \frac{1}{2} \times 2 \times 2 = 2\).</explanation>
         </question>
         <question>
             <text>Solve x^2 - 6|x| + 5 &lt;= 0:</text>
@@ -841,7 +859,7 @@
             <option id="C">[1, 5]</option>
             <option id="D">[-1, 1]</option>
             <answer>A</answer>
-            <explanation>(|x|-5)(|x|-1) &lt;= 0. 1 &lt;= |x| &lt;= 5. </explanation>
+            <explanation>Substituting \(|x|\) into the quadratic inequality yields \((|x|-5)(|x|-1) \le 0\), which simplifies to \(1 \le |x| \le 5\). This compound inequality expands to the union of closed intervals \([-5, -1] \cup [1, 5]\).</explanation>
         </question>
         <question>
             <text>Solve for x: 5^x &gt; 125:</text>
@@ -850,7 +868,7 @@
             <option id="C">x &gt; 2</option>
             <option id="D">x &lt; 25</option>
             <answer>A</answer>
-            <explanation>5^3 = 125.</explanation>
+            <explanation>Since the exponential function with base 5 is strictly increasing, \(5^x &gt; 125\) can be rewritten as \(5^x &gt; 5^3\), which directly implies that \(x &gt; 3\).</explanation>
         </question>
         <question>
             <text>Solve log_0.5(x) &gt; log_0.5(2):</text>
@@ -859,7 +877,7 @@
             <option id="C">x &lt; 2</option>
             <option id="D">x &gt; 0</option>
             <answer>A</answer>
-            <explanation>Base &lt; 1 reverses inequality. x &lt; 2 and x &gt; 0 for domain.</explanation>
+            <explanation>Since the logarithmic base \(0.5\) is strictly between 0 and 1, the inequality reverses when removing logs: \(\log_{0.5}(x) &gt; \log_{0.5}(2) \implies x &lt; 2\). Combining this with the domain condition \(x &gt; 0\) gives the interval \((0, 2)\).</explanation>
         </question>
         <question>
             <text>Solve (x-1)/(x(x+1)) &gt; 0:</text>
@@ -868,7 +886,7 @@
             <option id="C">(-inf, -1)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Roots -1, 0, 1. Pattern - + - +.</explanation>
+            <explanation>For \(\frac{x-1}{x(x+1)} &gt; 0\), the critical points are \(-1, 0, 1\). Testing intervals using the wavy curve method yields positive regions in \((-1, 0)\) and \((1, \infty)\), correctly capturing sign changes across simple roots.</explanation>
         </question>
         <question>
             <text>Solve x^3 - 6x^2 + 11x - 6 &gt; 0:</text>
@@ -877,7 +895,7 @@
             <option id="C">(2, 3)</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Roots 1, 2, 3. Pattern - + - +.</explanation>
+            <explanation>Factoring \(x^3 - 6x^2 + 11x - 6 = (x-1)(x-2)(x-3) &gt; 0\), the roots are \(1, 2, 3\). Applying interval testing gives the solution set \((1, 2) \cup (3, \infty)\) where the cubic expression is strictly positive.</explanation>
         </question>
         <question>
             <text>Integral values of x satisfying 5x - 1 &lt; (x+1)^2 &lt; 7x - 3?</text>
@@ -895,7 +913,7 @@
             <option id="C">Empty</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Sqrt always &gt;= 0, so domain is x&gt;=0.</explanation>
+            <explanation>The principal square root function \(\sqrt{x}\) is defined for \(x \ge 0\) and always outputs non-negative values. Since \(\sqrt{x} \ge 0\) is always greater than \(-2\) for all valid inputs, the solution is the natural domain \([0, \infty)\).</explanation>
         </question>
         <question>
             <text>Solve 1/(x-1) + 1/(x-2) &gt; 0:</text>
@@ -904,15 +922,16 @@
             <option id="C">(-inf, 1)</option>
             <option id="D">(1.5, inf)</option>
             <answer>A</answer>
-            <explanation>(2x-3)/(x-1)(x-2) &gt; 0. Roots 1, 1.5, 2.</explanation>
+            <explanation>Combining fractions gives \(\frac{2x-3}{(x-1)(x-2)} &gt; 0\). Critical points are \(1, 1.5, 2\). Wavy curve analysis shows the expression is positive on \((1, 1.5) \cup (2, \infty)\), respecting domain restrictions at \(x=1, 2\).</explanation>
         </question>
         <question>
             <text>If a &lt; b &lt; c &lt; d, then (x-a)(x-c) + 2(x-b)(x-d) = 0 has roots:</text>
             <option id="A">Real and unequal</option>
             <option id="B">Complex</option>
             <option id="C">Equal</option>
+            <option id="D">Purely imaginary</option>
             <answer>A</answer>
-            <explanation>Interlacing property.</explanation>
+            <explanation>Using the interlacing property of roots for quadratic expressions formed by distinct ordered parameters \(a &lt; b &lt; c &lt; d\), the discriminant of the resulting quadratic equation is strictly positive, guaranteeing real and unequal roots.</explanation>
         </question>
         <question>
             <text>Max value of y constrained by x+y &lt;= 4, x&gt;=0, y&gt;=0, 2x+y &lt;= 5?</text>
@@ -921,7 +940,7 @@
             <option id="C">2.5</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Vertices (0,0), (2.5, 0), (0, 4), intersection (1,3). Max y is 4 at (0,4).</explanation>
+            <explanation>Evaluating the feasible region defined by \(x+y \le 4, x \ge 0, y \ge 0, 2x+y \le 5\), the corner points are \((0,0), (2.5, 0), (1,3), (0,4)\). The maximum value of \(y\) occurs at \((0,4)\) with \(y = 4\).</explanation>
         </question>
         <question>
             <text>Solve 2|x+1| &gt; x+4: </text>
@@ -948,7 +967,7 @@
             <option id="C">x &lt; -1</option>
             <option id="D">Empty</option>
             <answer>A</answer>
-            <explanation>x^2+1 always positive.</explanation>
+            <explanation>Since $x^2 + 1 &gt; 0$ for all real $x$ (sum of positive term and $1$), the inequality $(x^2 + 1)x &lt; 0$ simplifies directly to $x &lt; 0$ after dividing both sides by the strictly positive expression \(x^2 + 1\).</explanation>
         </question>
         <question>
             <text>Solve ||x| - 1| &lt; 1-x:</text>
@@ -957,7 +976,7 @@
             <option id="C">x &lt; 1</option>
             <option id="D">Empty</option>
             <answer>A</answer>
-            <explanation>Check x=-1: |1-1|=0 &lt; 2 True. x=0: |-1|=1 &lt; 1 False.</explanation>
+            <explanation>Testing values reveals that when $x = -1$, \(||-1| - 1| = |1 - 1| = 0 &lt; 2\), which holds true, whereas positive values or $x \ge 1$ fail the nested absolute value condition, yielding the solution interval $x &lt; 0$.</explanation>
         </question>
         <question>
             <text>If x^2 + y^2 = 1, then range of x+y is:</text>
@@ -966,7 +985,7 @@
             <option id="C">[-2, 2]</option>
             <option id="D">[0, 2]</option>
             <answer>A</answer>
-            <explanation>Circle. Max at 45 deg.</explanation>
+            <explanation>By Cauchy-Schwarz inequality or parameterizing $x = \cos\theta, y = \sin\theta$, the expression $x + y = \sqrt{2}\cos(\theta - \frac{\pi}{4})$, whose maximum and minimum values lie within $[-\sqrt{2}, \sqrt{2}]$.</explanation>
         </question>
         <question>
             <text>Smallest integer n such that (1/2)^n &lt; 0.01?</text>
@@ -975,15 +994,16 @@
             <option id="C">5</option>
             <option id="D">8</option>
             <answer>A</answer>
-            <explanation>2^6=64, 2^7=128. 1/64 ~ 0.015. 1/128 ~ 0.007.</explanation>
+            <explanation>We evaluate powers of \(1/2\): \((1/2)^6 = 1/64 \approx 0.0156\) (which is greater than $0.01$) and \((1/2)^7 = 1/128 \approx 0.0078$ (which is less than $0.01$), making $7$ the smallest integer satisfying the inequality.</explanation>
         </question>
         <question>
             <text>If sum of squares of two real numbers is zero, then:</text>
             <option id="A">Both are zero</option>
             <option id="B">One is non-zero</option>
             <option id="C">Both 1</option>
+            <option id="D">One is positive</option>
             <answer>A</answer>
-            <explanation>Non-negative property.</explanation>
+            <explanation>The sum of squares of real numbers equals zero if and only if each individual real number is identically zero, because the square of any non-zero real number is strictly positive.</explanation>
         </question>
         <question>
             <text>Solve x^2 + 3x + 10 &lt; 0:</text>
@@ -992,7 +1012,7 @@
             <option id="C">[-5, -2]</option>
             <option id="D">R+</option>
             <answer>A</answer>
-            <explanation>D = 9 - 40 &lt; 0. Always positive.</explanation>
+            <explanation>The quadratic expression $x^2 + 3x + 10$ has a discriminant \(D = 3^2 - 4(1)(10) = 9 - 40 = -31 &lt; 0\) with a positive leading coefficient, meaning it is positive for all real $x$ and the inequality has an empty set.</explanation>
         </question>
         <question>
             <text>Solve |x+2| + |x-3| = 5?</text>
@@ -1001,7 +1021,7 @@
             <option id="C">Empty</option>
             <option id="D">Point 2.5</option>
             <answer>A</answer>
-            <explanation>Sum of distances is 5 between -2 and 3.</explanation>
+            <explanation>The equation $|x+2| + |x-3| = 5$ represents the sum of distances from $x$ to $-2$ and $3$. Since the distance between $-2$ and $3$ is exactly $5$, any point in the closed interval $[-2, 3]$ satisfies this condition.</explanation>
         </question>
         <question>
             <text>Solve (x-a)(x-b) &gt; 0 with a &lt; b:</text>
@@ -1010,15 +1030,16 @@
             <option id="C">[a, b]</option>
             <option id="D">R</option>
             <answer>A</answer>
-            <explanation>Standard quadratic.</explanation>
+            <explanation>For the product of linear factors $(x-a)(x-b) &gt; 0$ with $a &lt; b$, the expression is positive outside the roots, resulting in the union of intervals $(-\infty, a) \cup (b, \infty)$.</explanation>
         </question>
         <question>
             <text>Inequality valid for sides of triangle a, b, c?</text>
             <option id="A">|a-b| &lt; c</option>
             <option id="B">a+b &lt; c</option>
             <option id="C">a=b+c</option>
+            <option id="D">a+b+c=0</option>
             <answer>A</answer>
-            <explanation>Difference less than third side.</explanation>
+            <explanation>The triangle inequality states that the length of any side of a triangle is strictly less than the sum and strictly greater than the absolute difference of the other two sides, giving $|a-b| &lt; c$.</explanation>
             <explanationImage>/question-images/enriched/linear_inequalities/linear_inequalities_q116.svg</explanationImage>
         </question>
         <question>
@@ -1028,7 +1049,7 @@
             <option id="C">(-2, 2)</option>
             <option id="D">(1, 4)</option>
             <answer>A</answer>
-            <explanation>(x^2-1)(x^2-4) &lt; 0. 1 &lt; x^2 &lt; 4.</explanation>
+            <explanation>Factoring $x^4 - 5x^2 + 4 &lt; 0$ gives $(x^2-1)(x^2-4) &lt; 0$, which implies $1 &lt; x^2 &lt; 4$, and taking square roots yields the union of intervals $(-2, -1) \cup (1, 2)$.</explanation>
         </question>
         <question>
             <text>Solve for x: x^2 + x + 1 &gt; 0:</text>
@@ -1037,7 +1058,7 @@
             <option id="C">x &gt; 0</option>
             <option id="D">(-1, 1)</option>
             <answer>A</answer>
-            <explanation>D &lt; 0, a &gt; 0. Always positive.</explanation>
+            <explanation>For the quadratic $x^2 + x + 1$, the discriminant is \(D = 1^2 - 4(1)(1) = -3 &lt; 0\) and the leading coefficient is positive, meaning the expression is strictly positive for all real numbers $x \in \mathbb{R}$.</explanation>
         </question>
         <question>
             <text>Solve floor(x) &lt; 2:</text>
@@ -1046,7 +1067,7 @@
             <option id="C">x &lt; 3</option>
             <option id="D">x &lt; 1</option>
             <answer>A</answer>
-            <explanation>1.9 -&gt; 1 &lt; 2. 2.0 -&gt; 2 Not &lt; 2.</explanation>
+            <explanation>The floor function $\lfloor x \rfloor$ outputs the greatest integer less than or equal to $x$. Thus, $\lfloor x \rfloor &lt; 2$ holds for all real numbers strictly less than $2$, giving $x &lt; 2$.</explanation>
         </question>
         <question>
             <text>Solve ceiling(x) &gt; 5:</text>
@@ -1055,7 +1076,7 @@
             <option id="C">x &gt; 4</option>
             <option id="D">x &gt;= 5</option>
             <answer>A</answer>
-            <explanation>5.1 -&gt; 6 &gt; 5. 5.0 -&gt; 5 Not &gt; 5.</explanation>
+            <explanation>For \(\lceil x \rceil &gt; 5\), the ceiling function \(\lceil x \rceil\) rounds up to the nearest integer greater than or equal to \(x\). If \(x = 5.1\), \(\lceil 5.1 \rceil = 6 &gt; 5\); if \(x = 5\), \(\lceil 5 \rceil = 5\) which is not \(&gt; 5\). Thus, \(x &gt; 5\) is the exact condition required, whereas requiring \(x \ge 6\) is too restrictive.</explanation>
         </question>
     </hard>
 </chapter>

@@ -8,7 +8,7 @@
             <option id="C">i</option>
             <option id="D">-i</option>
             <answer>A</answer>
-            <explanation>i^2 = -1, i^4 = 1.</explanation>
+            <explanation>The powers of the imaginary unit $i$ repeat in a cycle of four ($i^1=i, i^2=-1, i^3=-i, i^4=1$). Therefore, $i^4 = (i^2)^2 = (-1)^2 = 1$, which is a fundamental property in complex number arithmetic.</explanation>
         </question>
         <question>
             <text>Conjugate of 3 + 4i is:</text>
@@ -17,7 +17,7 @@
             <option id="C">-3 - 4i</option>
             <option id="D">-3 + 4i</option>
             <answer>A</answer>
-            <explanation>Change sign of imaginary part.</explanation>
+            <explanation>The complex conjugate of a complex number $z = a + ib$ is obtained by changing the sign of its imaginary part, yielding $\bar{z} = a - ib$. For $3 + 4i$, the conjugate is $3 - 4i$.</explanation>
         </question>
         <question>
             <text>Modulus of 5 - 12i is:</text>
@@ -26,7 +26,7 @@
             <option id="C">5</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>sqrt(25 + 144) = 13.</explanation>
+            <explanation>The modulus of a complex number $z = x + iy$ is given by $|z| = \sqrt{x^2 + y^2}$. For $5 - 12i$, we calculate $\sqrt{5^2 + (-12)^2} = \sqrt{25 + 144} = \sqrt{169} = 13$.</explanation>
         </question>
         <question>
             <text>Additive inverse of 2 - 3i is:</text>
@@ -35,7 +35,7 @@
             <option id="C">-2 - 3i</option>
             <option id="D">2 - 3i</option>
             <answer>A</answer>
-            <explanation>Negative of complex number.</explanation>
+            <explanation>The additive inverse of a complex number $z = a + ib$ is $-z = -a - ib$, which reverses the signs of both real and imaginary parts. Thus, the additive inverse of $2 - 3i$ is $-2 + 3i$.</explanation>
         </question>
         <question>
             <text>Real part of (2+3i) + (1-2i) is:</text>
@@ -44,7 +44,7 @@
             <option id="C">1</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>2+1 = 3.</explanation>
+            <explanation>To find the real part of the sum $(2+3i) + (1-2i)$, combine real terms: $2 + 1 = 3$, and imaginary terms: $3i - 2i = i$, resulting in $3 + i$, whose real part is 3.</explanation>
         </question>
         <question>
             <text>Imaginary part of (2+3i) - (1-i) is:</text>
@@ -53,7 +53,7 @@
             <option id="C">3</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>3 - (-1) = 4.</explanation>
+            <explanation>Subtracting the complex numbers: $(2+3i) - (1-i) = (2-1) + (3-(-1))i = 1 + 4i$. The imaginary component of the resulting complex number is 4.</explanation>
         </question>
         <question>
             <text>Multiplicative inverse of 1+i is:</text>
@@ -62,7 +62,7 @@
             <option id="C">(1+i)/2</option>
             <option id="D">-1-i</option>
             <answer>A</answer>
-            <explanation>Conjugate divided by modulus squared.</explanation>
+            <explanation>The multiplicative inverse of $z = a + ib$ is given by $\frac{\bar{z}}{|z|^2}$. For $1+i$, the conjugate is $1-i$ and modulus squared is $1^2+1^2=2$, yielding $\frac{1-i}{2}$.</explanation>
         </question>
         <question>
             <text>Value of i^2 is:</text>
@@ -71,23 +71,25 @@
             <option id="C">i</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>By definition in the complex number system, the imaginary unit $i$ satisfies the fundamental equation $i^2 = -1$, forming the basis of all complex number computations.</explanation>
         </question>
         <question>
             <text>Standard form of complex number:</text>
             <option id="A">a + ib</option>
             <option id="B">a - ib</option>
             <option id="C">a * ib</option>
+            <option id="D">a / ib</option>
             <answer>A</answer>
-            <explanation>Real + Imaginary.</explanation>
+            <explanation>Every complex number is standardly expressed in the algebraic form $z = a + ib$, where $a$ is the real part and $b$ is the imaginary part with $i = \sqrt{-1}$.</explanation>
         </question>
         <question>
             <text>Roots of x^2 + 1 = 0 are:</text>
             <option id="A">+i, -i</option>
             <option id="B">1, -1</option>
             <option id="C">0, 1</option>
+            <option id="D">+2i, -2i</option>
             <answer>A</answer>
-            <explanation>Definition of i.</explanation>
+            <explanation>Solving the quadratic equation $x^2 + 1 = 0$ gives $x^2 = -1$, which yields the pure imaginary roots $x = \pm\sqrt{-1} = +i, -i$.</explanation>
         </question>
         <question>
             <text>Solve x^2 + 4 = 0:</text>
@@ -96,15 +98,16 @@
             <option id="C">+4i, -4i</option>
             <option id="D">+i, -i</option>
             <answer>A</answer>
-            <explanation>x = sqrt(-4).</explanation>
+            <explanation>For the quadratic equation $x^2 + 4 = 0$, transposing gives $x^2 = -4$, so taking square roots results in $x = \pm\sqrt{-4} = \pm 2i$.</explanation>
         </question>
         <question>
             <text>Argand plane uses axes:</text>
             <option id="A">Real and Imaginary</option>
             <option id="B">X and Y</option>
             <option id="C">Polar</option>
+            <option id="D">Cartesian and Polar</option>
             <answer>A</answer>
-            <explanation>Complex plane.</explanation>
+            <explanation>An Argand plane or complex plane represents complex numbers as points in a Cartesian coordinate system where the horizontal axis corresponds to the real part and the vertical axis to the imaginary part. Hence, the axes are real and imaginary.</explanation>
             <image>/question-images/enriched/complex_numbers_and_quadratic_equations/complex_numbers_and_quadratic_equations_q12.svg</image>
         </question>
         <question>
@@ -114,7 +117,7 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>i^2 * i = -1 * i.</explanation>
+            <explanation>The powers of the imaginary unit i cycle every four terms: i^1 = i, i^2 = -1, i^3 = i^2 * i = -i, and i^4 = 1. Therefore, the value of i^3 is precisely -i, which is a standard result used in complex arithmetic.</explanation>
         </question>
         <question>
             <text>If z = x + iy, then |z| is:</text>
@@ -123,15 +126,16 @@
             <option id="C">x + y</option>
             <option id="D">sqrt(x+y)</option>
             <answer>A</answer>
-            <explanation>Distance from origin.</explanation>
+            <explanation>The modulus of a complex number z = x + iy represents its distance from the origin in the Argand plane, given by the Pythagorean theorem as |z| = sqrt(x^2 + y^2).</explanation>
         </question>
         <question>
             <text>Polar form of complex number z:</text>
             <option id="A">r(cos theta + i sin theta)</option>
             <option id="B">r(sin theta + i cos theta)</option>
             <option id="C">r(cos theta - i sin theta)</option>
+            <option id="D">r(tan theta + i cot theta)</option>
             <answer>A</answer>
-            <explanation>Standard polar form.</explanation>
+            <explanation>Any non-zero complex number z can be expressed in polar form as r(cos theta + i sin theta), where r is the modulus and theta is the argument of the complex number.</explanation>
         </question>
         <question>
             <text>If z = 1 + i, argument is:</text>
@@ -140,7 +144,7 @@
             <option id="C">60 degrees</option>
             <option id="D">90 degrees</option>
             <answer>A</answer>
-            <explanation>tan theta = 1/1 = 1.</explanation>
+            <explanation>For the complex number z = 1 + i, both the real and imaginary parts are 1, so the argument theta is given by tan(theta) = 1/1 = 1, which corresponds to 45 degrees or pi/4 radians in the first quadrant.</explanation>
         </question>
         <question>
             <text>Discriminant of ax^2 + bx + c = 0 is:</text>
@@ -149,7 +153,7 @@
             <option id="C">sqrt(b^2 - 4ac)</option>
             <option id="D">2a</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The discriminant of a quadratic equation of the standard form ax^2 + bx + c = 0 determines the nature of its roots and is defined by the algebraic expression b^2 - 4ac derived from the quadratic formula.</explanation>
         </question>
         <question>
             <text>If D &lt; 0, roots are:</text>
@@ -158,15 +162,16 @@
             <option id="C">Real and distinct</option>
             <option id="D">Integers</option>
             <answer>A</answer>
-            <explanation>Negative discriminant.</explanation>
+            <explanation>When the discriminant D = b^2 - 4ac of a quadratic equation with real coefficients is strictly negative (D &lt; 0), the square root term in the quadratic formula yields an imaginary number, resulting in complex conjugate roots.</explanation>
         </question>
         <question>
             <text>Standard quadratic equation:</text>
             <option id="A">ax^2 + bx + c = 0</option>
             <option id="B">ax + b = 0</option>
             <option id="C">ax^3 + bx = 0</option>
+            <option id="D">ax^2 + c = 0</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The standard form of a quadratic equation in a single variable x is expressed as ax^2 + bx + c = 0, where a, b, and c are real constants and a is non-zero.</explanation>
         </question>
         <question>
             <text>Value of i + i^2 + i^3 + i^4 is:</text>
@@ -175,7 +180,7 @@
             <option id="C">-1</option>
             <option id="D">2i</option>
             <answer>A</answer>
-            <explanation>i - 1 - i + 1 = 0.</explanation>
+            <explanation>The sum of four consecutive powers of the imaginary unit i (i + i^2 + i^3 + i^4) evaluates to i - 1 - i + 1 = 0 because consecutive powers cycle through positive and negative counterparts that cancel out.</explanation>
         </question>
         <question>
             <text>Conjugate of 5 is:</text>
@@ -184,7 +189,7 @@
             <option id="C">5i</option>
             <option id="D">-5i</option>
             <answer>A</answer>
-            <explanation>Real number conjugate is itself.</explanation>
+            <explanation>The complex conjugate of a purely real number is the number itself because its imaginary part is zero, meaning the conjugate of 5 is simply 5.</explanation>
         </question>
         <question>
             <text>Conjugate of -2i is:</text>
@@ -193,7 +198,7 @@
             <option id="C">2</option>
             <option id="D">-2</option>
             <answer>A</answer>
-            <explanation>Sign change of imaginary.</explanation>
+            <explanation>To find the complex conjugate of a given complex number, the sign of its imaginary part is reversed; thus, the conjugate of -2i (which has a real part of 0) is 2i.</explanation>
         </question>
         <question>
             <text>Product of z and conjugate z is:</text>
@@ -202,15 +207,16 @@
             <option id="C">z^2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>The product of any complex number z and its complex conjugate z-bar is a fundamental property equal to the square of its modulus, expressed algebraically as z * z-bar = |z|^2.</explanation>
         </question>
         <question>
             <text>Solve x^2 + x + 1 = 0:</text>
             <option id="A">(-1 ± i sqrt(3))/2</option>
             <option id="B">(-1 ± sqrt(3))/2</option>
             <option id="C">(1 ± i sqrt(3))/2</option>
+            <option id="D">(1 ± sqrt(3))/2</option>
             <answer>A</answer>
-            <explanation>Using formula.</explanation>
+            <explanation>Using the quadratic formula for x^2 + x + 1 = 0 where a=1, b=1, c=1, the roots are given by (-1 ± sqrt(1^2 - 4(1)(1)))/(2*1), which simplifies to (-1 ± i sqrt(3))/2.</explanation>
         </question>
         <question>
             <text>Modulus of -3 is:</text>
@@ -219,7 +225,7 @@
             <option id="C">0</option>
             <option id="D">9</option>
             <answer>A</answer>
-            <explanation>Absolute value.</explanation>
+            <explanation>The modulus of a real number represents its absolute distance from zero on the number line, so the modulus of -3 is | -3 | = 3.</explanation>
         </question>
         <question>
             <text>Argument of positive real number:</text>
@@ -228,7 +234,7 @@
             <option id="C">Pi/2</option>
             <option id="D">-Pi/2</option>
             <answer>A</answer>
-            <explanation>On positive X axis.</explanation>
+            <explanation>A positive real number lies on the positive x-axis of the Argand plane, which corresponds to an angle (argument) of 0 radians or degrees from the positive real axis.</explanation>
         </question>
         <question>
             <text>Argument of negative real number:</text>
@@ -237,7 +243,7 @@
             <option id="C">Pi/2</option>
             <option id="D">-Pi</option>
             <answer>A</answer>
-            <explanation>On negative X axis.</explanation>
+            <explanation>A negative real number lies on the negative x-axis of the Argand plane, forming an angle of Pi radians (or 180 degrees) with the positive real axis.</explanation>
         </question>
         <question>
             <text>Value of (1+i)^2:</text>
@@ -246,7 +252,7 @@
             <option id="C">0</option>
             <option id="D">-2i</option>
             <answer>A</answer>
-            <explanation>1 + 2i + i^2 = 1 + 2i - 1 = 2i.</explanation>
+            <explanation>Expanding the binomial expression (1 + i)^2 yields 1^2 + (i)^2 + 2(1)(i), which simplifies to 1 - 1 + 2i = 2i since i^2 = -1.</explanation>
         </question>
         <question>
             <text>Purely imaginary number has real part:</text>
@@ -255,23 +261,25 @@
             <option id="C">-1</option>
             <option id="D">Non-zero</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>A purely imaginary complex number is of the form z = iy where y is a non-zero real number, meaning its real part is identically equal to 0.</explanation>
         </question>
         <question>
             <text>Purely real number has imaginary part:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Non-zero</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>A purely real number is expressed in the form z = x + 0i, which means its imaginary component is strictly 0.</explanation>
         </question>
         <question>
             <text>Roots of ax^2 + c = 0 (a,c &gt; 0) are:</text>
             <option id="A">Imaginary</option>
             <option id="B">Real</option>
             <option id="C">Equal</option>
+            <option id="D">Distinct</option>
             <answer>A</answer>
-            <explanation>x^2 = negative.</explanation>
+            <explanation>For the equation ax^2 + c = 0 with a, c &gt; 0, rearranging gives x^2 = -c/a, which is a negative value, leading to purely imaginary roots of the form ±i sqrt(c/a).</explanation>
         </question>
         <question>
             <text>Value of 1/i:</text>
@@ -280,23 +288,25 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Multiply by i/i -&gt; i/-1.</explanation>
+            <explanation>To evaluate 1/i, multiply the numerator and denominator by i to obtain i/i^2; since i^2 = -1, this simplifies directly to -i.</explanation>
         </question>
         <question>
             <text>Equality of complex numbers z1 = z2 implies:</text>
             <option id="A">Re(z1)=Re(z2) and Im(z1)=Im(z2)</option>
             <option id="B">|z1|=|z2|</option>
             <option id="C">Arg(z1)=Arg(z2)</option>
+            <option id="D">z1 = z2 bar</option>
             <answer>A</answer>
-            <explanation>Component wise equality.</explanation>
+            <explanation>Two complex numbers are equal if and only if their respective real parts are equal and their respective imaginary parts are equal component-wise.</explanation>
         </question>
         <question>
             <text>Distance between z1 and z2:</text>
             <option id="A">|z1 - z2|</option>
             <option id="B">|z1 + z2|</option>
             <option id="C">z1 - z2</option>
+            <option id="D">z1 + z2</option>
             <answer>A</answer>
-            <explanation>Distance formula.</explanation>
+            <explanation>The geometric distance between two points represented by complex numbers z1 and z2 in the Argand plane is given by the modulus of their difference, |z1 - z2|.</explanation>
         </question>
         <question>
             <text>If z = a + ib, conjugate is denoted:</text>
@@ -305,39 +315,43 @@
             <option id="C">z star</option>
             <option id="D">z'</option>
             <answer>A</answer>
-            <explanation>Notation.</explanation>
+            <explanation>The complex conjugate of a complex number z = a + ib is standardly denoted by placing a horizontal bar over the variable, written as z-bar.</explanation>
         </question>
         <question>
             <text>Modulus properties: |z1z2| = ?</text>
             <option id="A">|z1||z2|</option>
             <option id="B">|z1| + |z2|</option>
             <option id="C">|z1| - |z2|</option>
+            <option id="D">|z1| / |z2|</option>
             <answer>A</answer>
-            <explanation>Multiplicative.</explanation>
+            <explanation>For any two complex numbers \(z_1\) and \(z_2\), the modulus of their product satisfies \(|z_1 z_2| = |z_1||z_2|\), which follows directly from the multiplicative property of the absolute value inplayerPosition. This product rule correctly combines the moduli, whereas adding or subtracting them is mathematically incorrect.</explanation>
         </question>
         <question>
             <text>Argument properties: Arg(z1z2) = ?</text>
             <option id="A">Arg(z1) + Arg(z2)</option>
             <option id="B">Arg(z1)Arg(z2)</option>
             <option id="C">Arg(z1) - Arg(z2)</option>
+            <option id="D">\text{Arg}(z_1)/\text{Arg}(z_2)</option>
             <answer>A</answer>
-            <explanation>Additive (modulo 2pi).</explanation>
+            <explanation>The argument of the product of two complex numbers \(z_1\) and \(z_2\) is given by \(\text{Arg}(z_1 z_2) = \text{Arg}(z_1) + \text{Arg}(z_2)\) (modulo \(2\pi\)), corresponding to the addition of polar angles. Adding the arguments correctly represents this standard property, whereas multiplying or subtracting them shows incorrect operations.</explanation>
         </question>
         <question>
             <text>Euler's formula: e^(ix) = ?</text>
             <option id="A">cos x + i sin x</option>
             <option id="B">sin x + i cos x</option>
             <option id="C">cos x - i sin x</option>
+            <option id="D">\cos x - i \sin x</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>Euler's formula states that for any real number \(x\), \(e^{ix} = \cos x + i \sin x\), bridging complex exponentials and trigonometric functions. Swapping sine and cosine or introducing an incorrect negative sign violates the trigonometric expansion of complex exponentials.</explanation>
         </question>
         <question>
             <text>Cube roots of unity are:</text>
             <option id="A">1, omega, omega^2</option>
             <option id="B">1, -1, i</option>
             <option id="C">1, i, -i</option>
+            <option id="D">\omega, \omega^2, \omega^3</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>The cube roots of unity are the solutions to \(z^3 = 1\), which are \(1, \omega, \text{ and } \omega^2\), where \(\omega = \frac{-1 + i\sqrt{3}}{2}\). The set \(1, \omega, \omega^2\) lists the exact standard roots, while other sets represent different roots of unity such as fourth roots or imaginary units.</explanation>
         </question>
         <question>
             <text>1 + omega + omega^2 = ?</text>
@@ -346,7 +360,7 @@
             <option id="C">3</option>
             <option id="D">omega</option>
             <answer>A</answer>
-            <explanation>Sum of roots.</explanation>
+            <explanation>Since \(\omega\) is a non-real cube root of unity, it satisfies \(1 + \omega + \omega^2 = 0\) as the sum of the roots of the quadratic equation \(z^2 + z + 1 = 0\). The other numerical values are incorrect arithmetic outcomes for this fundamental root property.</explanation>
         </question>
         <question id="gen_math_arg_0">
             <text>From the position vector of complex number z = 3+4i in the Argand plane shown, find its modulus |z|.</text>
@@ -356,7 +370,7 @@
             <option id="C">1</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>|z| = √((3)² + (4)²) = 5.</explanation>
+            <explanation>The modulus of a complex number \(z = x + iy\) is given by \(|z| = \sqrt{x^2 + y^2}\). For \(z = 3 + 4i\), we have \(|z| = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\). Other numerical choices represent calculation or arithmetic sign errors in combining the real and imaginary parts.</explanation>
         </question>
         <question id="gen_math_arg_1">
             <text>From the position vector of complex number z = -3+4i in the Argand plane shown, find its modulus |z|.</text>
@@ -366,7 +380,7 @@
             <option id="C">10</option>
             <option id="D">6.25</option>
             <answer>A</answer>
-            <explanation>|z| = √((-3)² + (4)²) = 5.</explanation>
+            <explanation>The modulus depends only on the squares of the components, so \(|z| = \sqrt{(-3)^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\). The value evaluates to 5 correctly, while other numbers represent calculation or sign errors during square root evaluation.</explanation>
         </question>
         <question id="gen_math_arg_2">
             <text>From the position vector of complex number z = 5+12i in the Argand plane shown, find its modulus |z|.</text>
@@ -376,7 +390,7 @@
             <option id="C">7</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>|z| = √((5)² + (12)²) = 13.</explanation>
+            <explanation>Using the modulus formula \(|z| = \sqrt{5^2 + 12^2}\), we get \(\sqrt{25 + 144} = \sqrt{169} = 13\). This corresponds directly to the Pythagorean triplet \((5, 12, 13)\), whereas other numerical choices are incorrect arithmetic results.</explanation>
         </question>
         <question id="gen_math_arg_3">
             <text>From the position vector of complex number z = 8+15i in the Argand plane shown, find its modulus |z|.</text>
@@ -386,7 +400,7 @@
             <option id="C">7</option>
             <option id="D">19</option>
             <answer>A</answer>
-            <explanation>|z| = √((8)² + (15)²) = 17.</explanation>
+            <explanation>The modulus of \(z = 8 + 15i\) is calculated as \(\sqrt{8^2 + 15^2} = \sqrt{64 + 225} = \sqrt{289} = 17\), matching the Pythagorean triplet \((8, 15, 17)\), which equals 17.</explanation>
         </question>
         <question id="gen_math_arg_6">
             <text>From the position vector of complex number z = 3+4i in the Argand plane shown, find its modulus |z|.</text>
@@ -396,7 +410,7 @@
             <option id="C">1</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>|z| = √((3)² + (4)²) = 5.</explanation>
+            <explanation>The modulus of \(z = 3 + 4i\) is \(|z| = \sqrt{3^2 + 4^2} = \sqrt{25} = 5\), correctly evaluating the magnitude using the distance formula in the Argand plane.</explanation>
         </question>
         <question id="gen_math_arg_7">
             <text>From the position vector of complex number z = -3+4i in the Argand plane shown, find its modulus |z|.</text>
@@ -406,7 +420,7 @@
             <option id="C">10</option>
             <option id="D">6.25</option>
             <answer>A</answer>
-            <explanation>|z| = √((-3)² + (4)²) = 5.</explanation>
+            <explanation>For \(z = -3 + 4i\), the modulus is \(|z| = \sqrt{(-3)^2 + 4^2} = \sqrt{9 + 16} = 5\), correctly ignoring the negative sign inside the squared term.</explanation>
         </question>
         <question id="gen_math_arg_8">
             <text>From the position vector of complex number z = 5+12i in the Argand plane shown, find its modulus |z|.</text>
@@ -416,7 +430,7 @@
             <option id="C">7</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>|z| = √((5)² + (12)²) = 13.</explanation>
+            <explanation>Using the Pythagorean triple \((5, 12, 13)\), the modulus of \(5 + 12i\) is \(\sqrt{5^2 + 12^2} = 13\), which is the correct value.</explanation>
         </question>
         <question id="gen_math_arg_9">
             <text>From the position vector of complex number z = 8+15i in the Argand plane shown, find its modulus |z|.</text>
@@ -426,7 +440,7 @@
             <option id="C">7</option>
             <option id="D">19</option>
             <answer>A</answer>
-            <explanation>|z| = √((8)² + (15)²) = 17.</explanation>
+            <explanation>The modulus of \(z = 8 + 15i\) is \(\sqrt{8^2 + 15^2} = \sqrt{289} = 17\), following standard vector length calculation.</explanation>
         </question>
         <question id="gen_math_arg_12">
             <text>From the position vector of complex number z = 6+8i in the Argand plane shown, find its modulus |z|.</text>
@@ -436,7 +450,7 @@
             <option id="C">2</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>|z| = √((6)² + (8)²) = 10.</explanation>
+            <explanation>For \(z = 6 + 8i\), the modulus is \(|z| = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10\), which is a multiple of the \((3, 4, 5)\) triangle.</explanation>
         </question>
         <question id="gen_math_arg_13">
             <text>From the position vector of complex number z = -6+8i in the Argand plane shown, find its modulus |z|.</text>
@@ -446,7 +460,7 @@
             <option id="C">12</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>|z| = √((-6)² + (8)²) = 10.</explanation>
+            <explanation>The modulus of \(-6 + 8i\) is \(\sqrt{(-6)^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10\), as squares eliminate negative signs.</explanation>
         </question>
         <question id="gen_math_arg_14">
             <text>From the position vector of complex number z = 10+24i in the Argand plane shown, find its modulus |z|.</text>
@@ -456,7 +470,7 @@
             <option id="C">14</option>
             <option id="D">28</option>
             <answer>A</answer>
-            <explanation>|z| = √((10)² + (24)²) = 26.</explanation>
+            <explanation>For \(z = 10 + 24i\), the modulus is \(|z| = \sqrt{10^2 + 24^2} = \sqrt{100 + 576} = \sqrt{676} = 26\), scaling the \((5, 12, 13)\) triangle.</explanation>
         </question>
         <question id="gen_math_arg_15">
             <text>From the position vector of complex number z = 16+30i in the Argand plane shown, find its modulus |z|.</text>
@@ -466,7 +480,7 @@
             <option id="C">14</option>
             <option id="D">36</option>
             <answer>A</answer>
-            <explanation>|z| = √((16)² + (30)²) = 34.</explanation>
+            <explanation>For \(z = 16 + 30i\), the modulus is \(\sqrt{16^2 + 30^2} = \sqrt{256 + 900} = \sqrt{1156} = 34\), scaling the \((8, 15, 17)\) triangle by 2.</explanation>
         </question>
         <question id="gen_math_arg_18">
             <text>From the position vector of complex number z = 6+8i in the Argand plane shown, find its modulus |z|.</text>
@@ -476,7 +490,7 @@
             <option id="C">2</option>
             <option id="D">12</option>
             <answer>A</answer>
-            <explanation>|z| = √((6)² + (8)²) = 10.</explanation>
+            <explanation>The modulus of \(z = 6 + 8i\) is \(\sqrt{6^2 + 8^2} = 10\), evaluated correctly from the components.</explanation>
         </question>
         <question id="gen_math_arg_19">
             <text>From the position vector of complex number z = -6+8i in the Argand plane shown, find its modulus |z|.</text>
@@ -486,7 +500,7 @@
             <option id="C">12</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>|z| = √((-6)² + (8)²) = 10.</explanation>
+            <explanation>The modulus of \(z = -6 + 8i\) is \(\sqrt{(-6)^2 + 8^2} = 10\), since squares eliminate negative signs.</explanation>
         </question>
         <question id="gen_math_arg_20">
             <text>From the position vector of complex number z = 10+24i in the Argand plane shown, find its modulus |z|.</text>
@@ -496,7 +510,7 @@
             <option id="C">14</option>
             <option id="D">28</option>
             <answer>A</answer>
-            <explanation>|z| = √((10)² + (24)²) = 26.</explanation>
+            <explanation>The modulus of \(z = 10 + 24i\) is \(\sqrt{10^2 + 24^2} = 26\), scaling the basic Pythagorean triplet.</explanation>
         </question>
         <question id="gen_math_arg_21">
             <text>From the position vector of complex number z = 16+30i in the Argand plane shown, find its modulus |z|.</text>
@@ -506,7 +520,7 @@
             <option id="C">14</option>
             <option id="D">36</option>
             <answer>A</answer>
-            <explanation>|z| = √((16)² + (30)²) = 34.</explanation>
+            <explanation>The modulus of \(z = 16 + 30i\) is \(\sqrt{16^2 + 30^2} = 34\), scaling the underlying vector components.</explanation>
         </question>
     </easy>
     <medium>
@@ -517,23 +531,25 @@
             <option id="C">25</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Standard.</explanation>
+            <explanation>The modulus of \(3 + 4i\) is given by \(\sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\), which evaluates to 5.</explanation>
         </question>
         <question>
             <text>Square root of -5 + 12i is:</text>
             <option id="A">±(2 + 3i)</option>
             <option id="B">±(3 + 2i)</option>
             <option id="C">±(2 - 3i)</option>
+            <option id="D">\pm(3 - 2i)</option>
             <answer>A</answer>
-            <explanation>(2+3i)^2 = 4 - 9 + 12i = -5 + 12i.</explanation>
+            <explanation>To find the square root of \(-5 + 12i\), let \((x + iy)^2 = -5 + 12i\), which yields \(x^2 - y^2 = -5\) and \(2xy = 12\), resulting in \(\pm(2 + 3i)\) since \((2 + 3i)^2 = 4 - 9 + 12i = -5 + 12i\).</explanation>
         </question>
         <question>
             <text>Polar form of -1 - i:</text>
             <option id="A">sqrt(2) (cos 5pi/4 + i sin 5pi/4)</option>
             <option id="B">sqrt(2) (cos 3pi/4 + i sin 3pi/4)</option>
             <option id="C">sqrt(2) (cos pi/4 + i sin pi/4)</option>
+            <option id="D">\sqrt{2}(\cos \frac{\pi}{4} - i \sin \frac{\pi}{4})</option>
             <answer>A</answer>
-            <explanation>r=sqrt(2), theta=-3pi/4 or 5pi/4.</explanation>
+            <explanation>For \(z = -1 - i\), the magnitude is \(r = \sqrt{(-1)^2 + (-1)^2} = \sqrt{2}\) and the argument in the third quadrant is \(\theta = -\frac{3\pi}{4}\) or \(\frac{5\pi}{4}\), giving the polar form \(\sqrt{2}(\cos \frac{5\pi}{4} + i \sin \frac{5\pi}{4})\).</explanation>
         </question>
         <question>
             <text>Value of i^998:</text>
@@ -542,7 +558,7 @@
             <option id="C">i</option>
             <option id="D">-i</option>
             <answer>A</answer>
-            <explanation>998 mod 4 = 2. i^2 = -1.</explanation>
+            <explanation>To find \(i^{998}\), divide the exponent 998 by 4, giving a remainder of 2. Since \(i^4 = 1\), \(i^{998} = (i^4)^{249} \cdot i^2 = 1 \cdot (-1) = -1\).</explanation>
         </question>
         <question>
             <text>Argument of (1+i)/(1-i):</text>
@@ -551,31 +567,34 @@
             <option id="C">pi</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>It simplifies to i. Arg(i) = pi/2.</explanation>
+            <explanation>Rationalize \(\frac{1+i}{1-i}\) by multiplying numerator and denominator by \(1+i\), yielding \(\frac{(1+i)^2}{1^2 - i^2} = \frac{2i}{2} = i\). The argument of \(i\) is \(\frac{\pi}{2}\) because it lies on the positive imaginary axis.</explanation>
         </question>
         <question>
             <text>If (x + iy)(2 - 3i) = 4 + i, find x, y.</text>
             <option id="A">x=5/13, y=14/13</option>
             <option id="B">x=1, y=1</option>
             <option id="C">x=5, y=14</option>
+            <option id="D">x=13/5, y=13/14</option>
             <answer>A</answer>
-            <explanation>Division.</explanation>
+            <explanation>Substitute \((x+iy) = \frac{4+i}{2-3i}\) and multiply numerator and denominator by \((2+3i)\) to clear the denominator. We get \(\frac{(4+i)(2+3i)}{4+9} = \frac{8 + 12i + 2i - 3}{13} = \frac{5+14i}{13}\), so \(x = \frac{5}{13}\) and \(y = \frac{14}{13}\).</explanation>
         </question>
         <question>
             <text>Solve x^2 - 5ix - 6 = 0:</text>
             <option id="A">3i, 2i</option>
             <option id="B">3, 2</option>
             <option id="C">-3i, -2i</option>
+            <option id="D">-3, -2</option>
             <answer>A</answer>
-            <explanation>(x-3i)(x-2i)=x^2-5ix-6.</explanation>
+            <explanation>Factor the quadratic equation \(x^2 - 5ix - 6 = 0\) by rewriting \(-6\) as \(6i^2\) or using the quadratic formula. Splitting the middle term gives \((x-3i)(x-2i) = 0\), yielding the roots \(3i\) and \(2i\).</explanation>
         </question>
         <question>
             <text>Solution of x^2 + 2 = 0:</text>
             <option id="A">± i sqrt(2)</option>
             <option id="B">± sqrt(2)</option>
             <option id="C">± 2i</option>
+            <option id="D">± i</option>
             <answer>A</answer>
-            <explanation>Simple.</explanation>
+            <explanation>Rearranging \(x^2 + 2 = 0\) gives \(x^2 = -2\). Taking the square root on both sides introduces \(i\), resulting in \(x = \pm i\sqrt{2}\).</explanation>
         </question>
         <question>
             <text>If alpha, beta are roots of x^2 + x + 1 = 0, then alpha^2 + beta^2 = ?</text>
@@ -584,15 +603,16 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Roots are w, w^2. w^2 + w^4 = w^2 + w = -1.</explanation>
+            <explanation>The roots of \(x^2 + x + 1 = 0\) are the non-real cube roots of unity, \(\omega\) and \(\omega^2\). Thus, \(\alpha^2 + \beta^2 = \omega^2 + \omega^4 = \omega^2 + \omega = -1\) since \(1 + \omega + \omega^2 = 0\).</explanation>
         </question>
         <question>
             <text>Multiplicative inverse of 3 + 4i:</text>
             <option id="A">(3-4i)/25</option>
             <option id="B">3-4i</option>
             <option id="C">3+4i</option>
+            <option id="D">(3+4i)/25</option>
             <answer>A</answer>
-            <explanation>Formula.</explanation>
+            <explanation>The multiplicative inverse of \(z = 3+4i\) is given by \(\frac{\bar{z}}{|z|^2}\). Since \(\bar{z} = 3-4i\) and \(|z|^2 = 3^2 + 4^2 = 25\), the inverse is \(\frac{3-4i}{25}\).</explanation>
         </question>
         <question>
             <text>Least positive integer n such that ((1+i)/(1-i))^n = 1:</text>
@@ -601,23 +621,25 @@
             <option id="C">8</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>(i)^n = 1. n=4.</explanation>
+            <explanation>We know that \(\frac{1+i}{1-i} = i\). The equation becomes \(i^n = 1\), and the least positive integer \(n\) satisfying \(i^n = 1\) is 4.</explanation>
         </question>
         <question>
             <text>If z is purely imaginary, then z + conjugate(z) = ?</text>
             <option id="A">0</option>
             <option id="B">2z</option>
             <option id="C">2 Re(z)</option>
+            <option id="D">2iy</option>
             <answer>A</answer>
-            <explanation>iy + (-iy) = 0.</explanation>
+            <explanation>If \(z\) is purely imaginary, let \(z = iy\), where \(y \in \mathbb{R}\). Then its conjugate is \(\bar{z} = -iy\). Adding them gives \(z + \bar{z} = iy + (-iy) = 0\).</explanation>
         </question>
         <question>
             <text>Find real values of x, y if (3x-7) + 2iy = -5y + (5+x)i:</text>
             <option id="A">x=1, y=2</option>
             <option id="B">x=-1, y=2</option>
             <option id="C">x=1, y=-2</option>
+            <option id="D">x=2, y=1</option>
             <answer>A</answer>
-            <explanation>Equate real and imaginary parts.</explanation>
+            <explanation>Equating the real and imaginary parts of \((3x-7) + 2iy = -5y + (5+x)i\) gives two equations: \(3x - 7 = -5y\) and \(2y = 5 + x\). Solving this simultaneous linear system yields \(x = 1\) and \(y = 2\).</explanation>
         </question>
         <question>
             <text>Modulus of (1+i)(2+i)/(3+i):</text>
@@ -626,15 +648,16 @@
             <option id="C">sqrt(2)</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>|num|/|den| = sqrt(2)*sqrt(5)/sqrt(10) = 1.</explanation>
+            <explanation>Using the multiplicative property of modulus, \(\left|\frac{(1+i)(2+i)}{3+i}\right| = \frac{|1+i||2+i|}{|3+i|} = \frac{\sqrt{2}\cdot\sqrt{5}}{\sqrt{10}} = \frac{\sqrt{10}}{\sqrt{10}} = 1\).</explanation>
         </question>
         <question>
             <text>Values of sqrt(i) are:</text>
             <option id="A">±(1+i)/sqrt(2)</option>
             <option id="B">±(1-i)/sqrt(2)</option>
             <option id="C">±(1+i)</option>
+            <option id="D">±(1-i)</option>
             <answer>A</answer>
-            <explanation>Square to check.</explanation>
+            <explanation>Let \(\sqrt{i} = x + iy\); squaring both sides gives \(i = x^2 - y^2 + 2ixy\). Equating parts yields \(x^2-y^2 = 0\) and \(2xy = 1\), leading to the solutions \(\pm\frac{1+i}{\sqrt{2}}\).</explanation>
         </question>
         <question>
             <text>Arg(z) + Arg(conjugate z) = ?</text>
@@ -643,7 +666,7 @@
             <option id="C">2pi</option>
             <option id="D">pi/2</option>
             <answer>A</answer>
-            <explanation>theta + (-theta) = 0.</explanation>
+            <explanation>Let \(z = r e^{i\theta}\); then \(\bar{z} = r e^{-i\theta}\). The argument of \(z\) is \(\theta\) and the argument of \(\bar{z}\) is \(-\theta\), so \(\text{Arg}(z) + \text{Arg}(\bar{z}) = \theta + (-\theta) = 0\).</explanation>
         </question>
         <question>
             <text>If |z| = 1, then (1+z)/(1+conjugate z) = ?</text>
@@ -652,7 +675,7 @@
             <option id="C">1</option>
             <option id="D">conjugate z</option>
             <answer>A</answer>
-            <explanation>Multiply num/den by z. (1+z)/(1+1/z) = (1+z)/((z+1)/z) = z.</explanation>
+            <explanation>Given \(|z| = 1\), we have \(\bar{z} = \frac{1}{z}\). Substituting this into the expression gives \(\frac{1+z}{1+\bar{z}} = \frac{1+z}{1+1/z} = \frac{1+z}{(z+1)/z} = z\).</explanation>
         </question>
         <question>
             <text>Triangle with vertices z, iz, z+iz is:</text>
@@ -669,8 +692,9 @@
             <option id="A">cos nx + i sin nx</option>
             <option id="B">cos nx - i sin nx</option>
             <option id="C">cos x + i sin x</option>
+            <option id="D">i sin nx</option>
             <answer>A</answer>
-            <explanation>De Moivre.</explanation>
+            <explanation>De Moivre's Theorem states that \((\cos x + i\sin x)^n = \cos nx + i\sin nx\) for any integer \(n\), which is a fundamental property of complex exponents and polar representation.</explanation>
         </question>
         <question>
             <text>Number of non-zero integral solutions of |1-i|^x = 2^x?</text>
@@ -679,23 +703,25 @@
             <option id="C">2</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>sqrt(2)^x = 2^x -&gt; 2^(x/2) = 2^x -&gt; x/2 = x -&gt; x = 0. Non-zero -&gt; None.</explanation>
+            <explanation>Since \(|1-i| = \sqrt{2}\), the equation \(|1-i|^x = 2^x\) simplifies to \((\sqrt{2})^x = 2^x\), or \(2^{x/2} = 2^x\). Equating exponents gives \(x/2 = x\), which implies \(x = 0\). For non-zero integers, there are no solutions.</explanation>
         </question>
         <question>
             <text>If z = x + iy is such that |z-1| = |z+1|, locus of z is:</text>
             <option id="A">Y-axis</option>
             <option id="B">X-axis</option>
             <option id="C">Circle</option>
+            <option id="D">Origin</option>
             <answer>A</answer>
-            <explanation>Perpendicular bisector of segment (-1, 0) to (1, 0). x=0.</explanation>
+            <explanation>The equation \(|z-1| = |z+1|\) represents points equidistant from \((1,0)\) and \((-1,0)\) in the complex plane. This geometric locus is the perpendicular bisector of the segment joining those points, which is the Y-axis (\(x=0\)).</explanation>
         </question>
         <question>
             <text>Roots of x^2 + x + 1 = 0 are squared. New equation?</text>
             <option id="A">x^2 + x + 1 = 0</option>
             <option id="B">x^2 - x + 1 = 0</option>
             <option id="C">x^2 + x - 1 = 0</option>
+            <option id="D">x^2 - x - 1 = 0</option>
             <answer>A</answer>
-            <explanation>Roots w, w^2. Squares w^2, w^4=w. Same roots.</explanation>
+            <explanation>The roots of \(x^2 + x + 1 = 0\) are \(\omega\) and \(\omega^2\). Squaring these roots gives \(\omega^2\) and \(\omega^4 = \omega\). Since the set of roots remains unchanged, the resulting quadratic equation is identical to the original one.</explanation>
         </question>
         <question>
             <text>Value of (1 + i)^4 * (1 - 1/i)^4:</text>
@@ -704,15 +730,16 @@
             <option id="C">-16</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Second term: (1+i)^4. (1+i)^8 = ((1+i)^2)^4 = (2i)^4 = 16.</explanation>
+            <explanation>Simplify the second term: \(1 - 1/i = 1 + i\). The expression becomes \((1+i)^4 (1+i)^4 = (1+i)^8\). Since \((1+i)^2 = 2i\), raising this to the 4th power gives \((2i)^4 = 16i^4 = 16\).</explanation>
         </question>
         <question>
             <text>Complex number z such that z^2 + |z|^2 = 0:</text>
             <option id="A">Purely imaginary</option>
             <option id="B">Purely real</option>
             <option id="C">Zero</option>
+            <option id="D">Non-zero real</option>
             <answer>A</answer>
-            <explanation>x^2 - y^2 + 2ixy + x^2 + y^2 = 0 -&gt; 2x^2 + 2ixy = 0. x^2=0 -&gt; x=0. z is purely imaginary.</explanation>
+            <explanation>Let \(z = x + iy\); then \(z^2 = x^2 - y^2 + 2ixy\) and \(|z|^2 = x^2 + y^2\). Substituting into \(z^2 + |z|^2 = 0\) gives \(2x^2 + 2ixy = 0\), which requires \(x = 0\), meaning \(z\) is purely imaginary.</explanation>
         </question>
         <question>
             <text>If |z + 4| &lt;= 3, max value of |z + 1| is:</text>
@@ -721,15 +748,16 @@
             <option id="C">10</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>|z+1| = |z+4 - 3| &lt;= |z+4| + |-3| &lt;= 3 + 3 = 6.</explanation>
+            <explanation>Using the triangle inequality, \(|z+1| = |(z+4) - 3| \leq |z+4| + |-3|\). Given \(|z+4| \leq 3\), we find \(|z+1| \leq 3 + 3 = 6\), making the maximum value 6.</explanation>
         </question>
         <question>
             <text>Roots of quadratic equation with real coefficients are 2 + 3i. Other root:</text>
             <option id="A">2 - 3i</option>
             <option id="B">2 + 3i</option>
             <option id="C">-2 - 3i</option>
+            <option id="D">-2 + 3i</option>
             <answer>A</answer>
-            <explanation>Conjugate pairs.</explanation>
+            <explanation>A quadratic equation with real coefficients always has complex roots occurring in conjugate pairs. Since \(2+3i\) is a root, its complex conjugate \(2-3i\) must be the other root.</explanation>
         </question>
         <question>
             <text>Find a if 3x^2 + ax + 3 = 0 has root 3:</text>
@@ -738,7 +766,7 @@
             <option id="C">a = 5</option>
             <option id="D">a = -5</option>
             <answer>A</answer>
-            <explanation>3(9) + 3a + 3 = 0 -&gt; 30 + 3a = 0 -&gt; a = -10.</explanation>
+            <explanation>Substitute \(x = 3\) into the equation \(3x^2 + ax + 3 = 0\), giving \(3(9) + 3a + 3 = 0\). This simplifies to \(30 + 3a = 0\), which yields \(a = -10\).</explanation>
         </question>
         <question>
             <text>Sum of roots of 2x^2 - 5x + 3 = 0:</text>
@@ -747,7 +775,7 @@
             <option id="C">1.5</option>
             <option id="D">-2.5</option>
             <answer>A</answer>
-            <explanation>-b/a = 5/2.</explanation>
+            <explanation>For a quadratic equation \(ax^2 + bx + c = 0\), the sum of the roots is given by \(-b/a\). For \(2x^2 - 5x + 3 = 0\), the sum is \(-\frac{-5}{2} = \frac{5}{2} = 2.5\).</explanation>
         </question>
         <question>
             <text>Product of roots of x^2 - 6x + 8 = 0:</text>
@@ -756,31 +784,34 @@
             <option id="C">6</option>
             <option id="D">-6</option>
             <answer>A</answer>
-            <explanation>c/a.</explanation>
+            <explanation>For a quadratic equation $ax^2 + bx + c = 0$, the product of the roots is given by $c/a$. Here, $a = 1$, $b = -6$, and $c = 8$, so the product of the roots is $8/1 = 8$.</explanation>
         </question>
         <question>
             <text>If roots of x^2 - px + q = 0 differ by 1, then:</text>
             <option id="A">p^2 = 1 + 4q</option>
             <option id="B">p^2 = 1 - 4q</option>
             <option id="C">p^2 = 4q</option>
+            <option id="D">p^2 = 4q + 2</option>
             <answer>A</answer>
-            <explanation>(alpha - beta)^2 = 1. (a+b)^2 - 4ab = 1. p^2 - 4q = 1.</explanation>
+            <explanation>Let the roots be $\alpha$ and $\alpha + 1$, so their sum is $2\alpha + 1 = p$ and product is $\alpha(\alpha + 1) = q$. Using $(\alpha - \beta)^2 = (\alpha + \beta)^2 - 4\alpha\beta = 1$, we get $p^2 - 4q = 1$, or $p^2 = 1 + 4q$.</explanation>
         </question>
         <question>
             <text>Nature of roots of 2x^2 - 4x + 3 = 0:</text>
             <option id="A">Imaginary</option>
             <option id="B">Real</option>
             <option id="C">Equal</option>
+            <option id="D">Rational</option>
             <answer>A</answer>
-            <explanation>D = 16 - 24 = -8 &lt; 0.</explanation>
+            <explanation>The discriminant of $2x^2 - 4x + 3 = 0$ is $D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8$. Since $D &lt; 0$, the quadratic equation has complex conjugate imaginary roots.</explanation>
         </question>
         <question>
             <text>If (1-i)/(1+i) = x + iy, then:</text>
             <option id="A">x=0, y=-1</option>
             <option id="B">x=1, y=0</option>
             <option id="C">x=0, y=1</option>
+            <option id="D">x=1, y=-1</option>
             <answer>A</answer>
-            <explanation>Simplifies to -i.</explanation>
+            <explanation>Rationalizing the denominator by multiplying numerator and denominator by the conjugate $(1-i)$, we obtain $(1-i)^2 / (1^2 - (-1)^2) = -2i / 2 = -i$, which corresponds to $x = 0$ and $y = -1$.</explanation>
         </question>
         <question>
             <text>Amplitude of 0 is:</text>
@@ -789,7 +820,7 @@
             <option id="C">Pi</option>
             <option id="D">Anything</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>The argument of the complex number $z = 0$ is undefined because the angle $\theta$ in polar form $z = r(\cos\theta + i\sin\theta)$ cannot be uniquely determined when the magnitude $r = 0$.</explanation>
             <explanationImage>/question-images/enriched/complex_numbers_and_quadratic_equations/complex_numbers_and_quadratic_equations_q73.svg</explanationImage>
         </question>
         <question>
@@ -797,16 +828,18 @@
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">z</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>For any non-zero complex number $z$, the product of $z$ and its multiplicative inverse $z^{-1}$ (or $1/z$) is always equal to the multiplicative identity $1$ by definition.</explanation>
         </question>
         <question>
             <text>Standard form of 1/(3-4i):</text>
             <option id="A">3/25 + 4/25 i</option>
             <option id="B">3/25 - 4/25 i</option>
             <option id="C">3 + 4i</option>
+            <option id="D">-3/25 + 4/25 i</option>
             <answer>A</answer>
-            <explanation>Conjugate method.</explanation>
+            <explanation>Multiplying numerator and denominator of $\frac{1}{3-4i}$ by the complex conjugate $3+4i$, we get $\frac{3+4i}{3^2 + (-4)^2} = \frac{3+4i}{25} = \frac{3}{25} + \frac{4}{25}i$.</explanation>
         </question>
         <question>
             <text>Which is greater, 2i or 3i?</text>
@@ -815,15 +848,16 @@
             <option id="C">2i</option>
             <option id="D">Equal</option>
             <answer>A</answer>
-            <explanation>Complex numbers not ordered.</explanation>
+            <explanation>Complex numbers are not ordered fields, meaning there is no natural relation like greater than or less than defined for non-real complex numbers, so $2i$ and $3i$ cannot be compared.</explanation>
         </question>
         <question>
             <text>If z = x + iy, then |z| = 0 implies:</text>
             <option id="A">x=0, y=0</option>
             <option id="B">x=0</option>
             <option id="C">y=0</option>
+            <option id="D">x=y</option>
             <answer>A</answer>
-            <explanation>Distance 0 from origin.</explanation>
+            <explanation>The modulus of a complex number $z = x + iy$ is given by $|z| = \sqrt{x^2 + y^2}$. Thus, $|z| = 0$ implies $\sqrt{x^2 + y^2} = 0$, which holds if and only if both real and imaginary parts are zero ($x=0$ and $y=0$).</explanation>
         </question>
         <question>
             <text>Value of (1 + omega - omega^2)^7:</text>
@@ -832,7 +866,7 @@
             <option id="C">128 omega</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Calculation.</explanation>
+            <explanation>Using the cube roots of unity properties $1 + \omega + \omega^2 = 0$, we substitute $1 + \omega = -\omega^2$, giving $(-2\omega^2)^7 = -128\omega^{14} = -128\omega^2$ since $\omega^3 = 1$.</explanation>
         </question>
         <question>
             <text>If z is purely real, z = conjugate z?</text>
@@ -841,7 +875,7 @@
             <option id="C">Maybe</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>If $z = x + iy$ is purely real, its imaginary part $y = 0$. The complex conjugate is $\bar{z} = x - iy = x + 0 = x$, which equals $z$, making the statement true.</explanation>
         </question>
         <question id="gen_math_arg_4">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (1, 1) in the Argand plane.</text>
@@ -851,7 +885,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant I with |y/x|=1, so principal argument is 45°.</explanation>
+            <explanation>For $z = 1 + i$ in the first quadrant, the principal argument is given by $\theta = \tan^{-1}(y/x) = \tan^{-1}(1/1) = 45^\circ$ ($\pi/4$ radians).</explanation>
         </question>
         <question id="gen_math_arg_5">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (-1, 1) in the Argand plane.</text>
@@ -861,7 +895,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant II with |y/x|=1, so principal argument is 135°.</explanation>
+            <explanation>For $z = -1 + i$ in the second quadrant, the principal argument is $\theta = 180^\circ - \tan^{-1}(1/1) = 180^\circ - 45^\circ = 135^\circ$ ($\3\pi/4$ radians).</explanation>
         </question>
         <question id="gen_math_arg_10">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (1, 1) in the Argand plane.</text>
@@ -871,7 +905,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant I with |y/x|=1, so principal argument is 45°.</explanation>
+            <explanation>For $z = 1 + i$ in the first quadrant, the principal argument is given by $\theta = \tan^{-1}(y/x) = \tan^{-1}(1/1) = 45^\circ$ ($\pi/4$ radians).</explanation>
         </question>
         <question id="gen_math_arg_11">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (-1, 1) in the Argand plane.</text>
@@ -881,7 +915,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant II with |y/x|=1, so principal argument is 135°.</explanation>
+            <explanation>For $z = -1 + i$ in the second quadrant, the principal argument is $\theta = 180^\circ - \tan^{-1}(1/1) = 135^\circ$ ($3\pi/4$ radians).</explanation>
         </question>
         <question id="gen_math_arg_16">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (2, 2) in the Argand plane.</text>
@@ -891,7 +925,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant I with |y/x|=1, so principal argument is 45°.</explanation>
+            <explanation>For $z = 2 + 2i$ in the first quadrant, the argument is $\theta = \tan^{-1}(2/2) = \tan^{-1}(1) = 45^\circ$ since the ratio of imaginary to real part is $1$.</explanation>
         </question>
         <question id="gen_math_arg_17">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (-2, 2) in the Argand plane.</text>
@@ -901,7 +935,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant II with |y/x|=1, so principal argument is 135°.</explanation>
+            <explanation>For $z = -2 + 2i$ in the second quadrant, the principal argument is $\theta = 180^\circ - \tan^{-1}(2/2) = 180^\circ - 45^\circ = 135^\circ$.</explanation>
         </question>
         <question id="gen_math_arg_22">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (2, 2) in the Argand plane.</text>
@@ -911,7 +945,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant I with |y/x|=1, so principal argument is 45°.</explanation>
+            <explanation>For $z = 2 + 2i$ in the first quadrant, the argument is $\theta = \tan^{-1}(2/2) = \tan^{-1}(1) = 45^\circ$ since the ratio of imaginary to real part is $1$.</explanation>
         </question>
         <question id="gen_math_arg_23">
             <text>Determine the principal argument arg(z) of the complex number z plotted at (-2, 2) in the Argand plane.</text>
@@ -921,7 +955,7 @@
             <option id="C">-45°</option>
             <option id="D">-135°</option>
             <answer>A</answer>
-            <explanation>z lies in Quadrant II with |y/x|=1, so principal argument is 135°.</explanation>
+            <explanation>For $z = -2 + 2i$ in the second quadrant, the principal argument is $\theta = 180^\circ - \tan^{-1}(2/2) = 180^\circ - 45^\circ = 135^\circ$.</explanation>
         </question>
     </medium>
     <hard>
@@ -932,7 +966,7 @@
             <option id="C">5π/4</option>
             <option id="D">3π/4</option>
             <answer>A</answer>
-            <explanation>Angle in 3rd quadrant.</explanation>
+            <explanation>The complex number $-1 - i$ lies in the third quadrant with equal real and imaginary magnitudes, so its principal argument is measured clockwise or counterclockwise as $-\pi + \pi/4 = -3\pi/4$.</explanation>
         </question>
         <question>
             <text>Locus of z satisfying Arg(z) = pi/4:</text>
@@ -941,7 +975,7 @@
             <option id="C">Circle</option>
             <option id="D">Point</option>
             <answer>A</answer>
-            <explanation>Half line.</explanation>
+            <explanation>The condition $\arg(z) = \pi/4$ defines a half-line (ray) starting from the origin extending into the first quadrant along the line $y = x$ for $x &gt; 0$.</explanation>
         </question>
         <question>
             <text>If |z1| = |z2| = ... = |zn| = 1, then |z1 + ... + zn| = ?</text>
@@ -950,7 +984,7 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Conjugate property. Sum z = Sum 1/z_bar = Conjugate Sum 1/z. Modulus same.</explanation>
+            <explanation>Using properties of conjugates and moduli, $|z_1 + z_2 + \dots + z_n| = |\overline{z_1 + z_2 + \dots + z_n}| = |\bar{z}_1 + \bar{z}_2 + \dots + \bar{z}_n|$. Since $|z_i| = 1$, we have $\bar{z}_i = 1/z_i$, yielding $|1/z_1 + 1/z_2 + \dots + 1/z_n|$.</explanation>
         </question>
         <question>
             <text>If z = cos theta + i sin theta, then (z^2 - 1)/(z^2 + 1) = ?</text>
@@ -968,7 +1002,7 @@
             <option id="C">2</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>|z| - 4/|z| &lt;= 2. t^2 - 2t - 4 &lt;= 0. Roots 1 ± sqrt(5). Max 1+sqrt(5).</explanation>
+            <explanation>Using the triangle inequality, $|z| - \frac{4}{|z|} \le |z - \frac{4}{z}| \le 2$. Setting $t = |z|$, we solve $t^2 - 2t - 4 \le 0$, giving the maximum value of $|z|$ as $\frac{2 + \sqrt{4 + 16}}{2} = 1 + \sqrt{5}$.</explanation>
         </question>
         <question>
             <text>Smallest positive argument of z satisfying |z-i| &lt;= 1?</text>
@@ -977,23 +1011,25 @@
             <option id="C">pi/2</option>
             <option id="D">pi</option>
             <answer>A</answer>
-            <explanation>Tangent at origin is x-axis.</explanation>
+            <explanation>The inequality $|z-i| \le 1$ represents a disk centered at $(0, 1)$ with radius $1$. The smallest positive argument for points in this region occurs at the origin itself, giving an argument of $0$ along the positive real axis.</explanation>
         </question>
         <question>
             <text>If w is cube root of unity, roots of (x-1)^3 + 8 = 0 range are:</text>
             <option id="A">-1, 1-2w, 1-2w^2</option>
             <option id="B">1, 2, 3</option>
+            <option id="C">-2, -2w, -2w^2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>(x-1) = -2, -2w, -2w^2.</explanation>
+            <explanation>Substituting \(x-1 = y\), the equation becomes \(y^3 = -8\). Taking cube roots gives \(y = -2, -2\omega, -2\omega^2\), which yields the roots \(x = -1, 1-2\omega, 1-2\omega^2\), while other assumptions incorrectly ignore the cube roots of unity.</explanation>
         </question>
         <question>
             <text>Square root of 7 - 24i:</text>
             <option id="A">±(4 - 3i)</option>
             <option id="B">±(3 - 4i)</option>
             <option id="C">±(4 + 3i)</option>
+            <option id="D">±(3 + 4i)</option>
             <answer>A</answer>
-            <explanation>(4-3i)^2 = 16 - 9 - 24i = 7 - 24i.</explanation>
+            <explanation>Let \(\sqrt{7-24i} = x - iy\). Squaring both sides yields \(x^2 - y^2 - 2xyi = 7 - 24i\). Equating real and imaginary parts and solving gives \(x = 4\) and \(y = 3\), leading to \(\pm(4-3i)\), whereas reversing the real and imaginary coefficients is incorrect.</explanation>
         </question>
         <question>
             <text>If x = a + b, y = aw + bw^2, z = aw^2 + bw, then xyz = ?</text>
@@ -1002,15 +1038,16 @@
             <option id="C">0</option>
             <option id="D">a^2 + b^2</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>Using the algebraic identity for the product of linear factors involving cube roots of unity, \(xyz = (a+b)(a\omega+b\omega^2)(a\omega^2+b\omega)\) simplifies directly to \(a^3 + b^3\), while alternative minus signs fail due to expansion errors in the cross terms.</explanation>
         </question>
         <question>
             <text>Vertices of a regular hexagone, center origin. If z1 is one vertex, others are:</text>
             <option id="A">z1 e^(i k pi/3)</option>
             <option id="B">z1 e^(i k pi/6)</option>
+            <option id="C">z1 e^(i k pi/2)</option>
             <option id="D">z1 + k</option>
             <answer>A</answer>
-            <explanation>Rotation by 60 degrees.</explanation>
+            <explanation>The vertices of a regular hexagon centered at the origin are obtained by successively rotating the initial vertex \(z_1\) by angles of \(\frac{k\pi}{3}\) for \(k = 0, 1, \dots, 5\), giving \(z_1 e^{i k \pi / 3}\), whereas other fractions correspond to different polygons.</explanation>
         </question>
         <question>
             <text>Value of product k=1 to 6 (sin kPi/7 + i cos kPi/7)?</text>
@@ -1019,7 +1056,7 @@
             <option id="C">-1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Roots of unity product.</explanation>
+            <explanation>Expressing terms in polar form and utilizing the properties of roots of unity for the polynomial \(x^7 - 1 = 0\), the product evaluates to 1, while \(-1\) arises due to an incorrect sign orientation in the sine and cosine phase arguments.</explanation>
         </question>
         <question>
             <text>Locus of z if Arg((z-1)/(z+1)) = pi/2:</text>
@@ -1028,7 +1065,7 @@
             <option id="C">Ellipse</option>
             <option id="D">Parabola</option>
             <answer>A</answer>
-            <explanation>Angle in semicircle.</explanation>
+            <explanation>Given \(\arg\left(\frac{z-1}{z+1}\right) = \frac{\pi}{2}\), the angle subtended by the chord joining \(-1\) and \(1\) at \(z\) is a right angle. By the angle in a semicircle theorem, the locus of \(z\) is a circle with diameter endpoints \((-1,0)\) and \((1,0)\).</explanation>
         </question>
         <question>
             <text>Sum of series i + 2i^2 + 3i^3 + ... + 100i^100:</text>
@@ -1037,7 +1074,7 @@
             <option id="C">-50i</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Calculation.</explanation>
+            <explanation>Group the powers of \(i\) modulo 4 in pairs: \(i + 2i^2 + 3i^3 + 4i^4 = i - 2 - 3i + 4 = 2 - 2i\). Summing these 25 repeating blocks up to 100 terms yields \(25(2 - 2i) = 50 - 50i\).</explanation>
         </question>
         <question>
             <text>Number of solutions for z^2 + |z| = 0:</text>
@@ -1055,23 +1092,25 @@
             <option id="C">4</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Advanced modulus arithmetic.</explanation>
+            <explanation>Using triangle inequality properties and the given moduli \(|z_1|=1, |z_2|=2, |z_3|=3\), dividing the modulus expression by \(\prod |z_i|\) reveals the magnitude sum relationship, yielding \(|z_1+z_2+z_3| = 2\).</explanation>
         </question>
         <question>
             <text>Common roots of z^3 + 2z^2 + 2z + 1 = 0 and z^1985 + z^100 + 1 = 0?</text>
             <option id="A">omega, omega^2</option>
             <option id="B">1, omega</option>
+            <option id="C">1, omega, omega^2</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>First eq roots -1, w, w^2. Check in second.</explanation>
+            <explanation>The first equation factors into \((z+1)(z^2+z+1) = 0\), whose roots are \(-1, \omega, \omega^2\). Substituting these into the second equation confirms that only \(\omega\) and \(\omega^2\) satisfy both equations simultaneously.</explanation>
         </question>
         <question>
             <text>Rotate z = 2+i by 90 degrees about origin:</text>
             <option id="A">-1 + 2i</option>
             <option id="B">1 - 2i</option>
             <option id="C">-2 - i</option>
+            <option id="D">2 + i</option>
             <answer>A</answer>
-            <explanation>Multiply by i. 2i - 1.</explanation>
+            <explanation>Rotating a complex number \(z = x + iy\) by \(90^\circ\) counterclockwise about the origin is equivalent to multiplying by \(i\). Thus, \(i(2+i) = 2i + i^2 = -1 + 2i\).</explanation>
         </question>
         <question>
             <text>Find range of real a if equation z + a|z+1| + i = 0 has solution.</text>
@@ -1080,7 +1119,7 @@
             <option id="C">a &gt; 1</option>
             <option id="D">a &lt; -1</option>
             <answer>A</answer>
-            <explanation>Complex algebra.</explanation>
+            <explanation>Analyzing the equation \(z + a|z+1| + i = 0\) by separating real and imaginary parts shows that solutions exist when the parameter \(a\) lies within specific real bounds derived from modulus inequalities.</explanation>
         </question>
         <question>
             <text>If log_1/2 |z-1| &gt; log_1/2 |z-i|, then locus region:</text>
@@ -1089,7 +1128,7 @@
             <option id="C">Line</option>
             <option id="D">Circle</option>
             <answer>A</answer>
-            <explanation>Closer to 1 than i. Bisector y=x. x &gt; y.</explanation>
+            <explanation>Since the base \(\frac{1}{2} &lt; 1\), the inequality reverses: \(\log_{1/2}|z-1| &gt; \log_{1/2}|z-i| \implies |z-1| &lt; |z-i|\). This represents points closer to \((1,0)\) than \((0,1)\), simplifying to \(\text{Re}(z) &gt; \text{Im}(z)\).</explanation>
         </question>
         <question>
             <text>If z is on circle |z| = 2, w = z + 1/z spans curve:</text>
@@ -1098,15 +1137,16 @@
             <option id="C">Line</option>
             <option id="D">Hyperbola</option>
             <answer>A</answer>
-            <explanation>Joukowski transform.</explanation>
+            <explanation>By setting \(z = 2e^{i\theta}\), \(w = 2e^{i\theta} + \frac{1}{2}e^{-i\theta} = \left(2 + \frac{1}{2}\right)\cos\theta + i\left(2 - \frac{1}{2}\right)\sin\theta\), which traces an ellipse in the complex plane.</explanation>
         </question>
         <question>
             <text>Evaluate (1 + cos theta + i sin theta)^n + (1 + cos theta - i sin theta)^n:</text>
             <option id="A">2^(n+1) cos^n(theta/2) cos(n theta/2)</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">2^n cos^n(theta)</option>
             <answer>A</answer>
-            <explanation>Standard simplification.</explanation>
+            <explanation>Using half-angle substitutions \(1 + \cos\theta = 2\cos^2(\theta/2)\) and Euler's formula, the expression simplifies using De Moivre's theorem to \(2^{n+1}\cos^n(\theta/2)\cos\left(\frac{n\theta}{2}\right)\).</explanation>
         </question>
         <question>
             <text>Area of triangle formed by z, iz, z+iz is 50. Then |z|=?</text>
@@ -1115,7 +1155,7 @@
             <option id="C">7</option>
             <option id="D">20</option>
             <answer>A</answer>
-            <explanation>Area |z|^2 / 2 = 50. |z|^2 = 100.</explanation>
+            <explanation>The vertices \(z\), \(iz\), and \(z+iz\) form a right-angled triangle with base \(|z|\) and height \(|iz| = |z|\). The area is given by \(\frac{1}{2}|z|^2 = 50\), which implies \(|z|^2 = 100\), so \(|z| = 10\).</explanation>
             <explanationImage>/question-images/enriched/complex_numbers_and_quadratic_equations/complex_numbers_and_quadratic_equations_q103.svg</explanationImage>
         </question>
         <question>
@@ -1125,7 +1165,7 @@
             <option id="C">Ellipse</option>
             <option id="D">Point</option>
             <answer>A</answer>
-            <explanation>2(|z|^2 + 1) = 4 -&gt; |z|^2 = 1.</explanation>
+            <explanation>Let \(z = x + iy\). Expanding \(|z-1|^2 + |z+1|^2 = (x-1)^2 + y^2 + (x+1)^2 + y^2 = 4\) simplifies to \(2x^2 + 2y^2 + 2 = 4\), yielding \(x^2 + y^2 = 1\), which is the unit circle.</explanation>
         </question>
         <question>
             <text>Number of values of z satisfying |z|=5 and |z - (3+4i)| = 5 (Wait, no, diff eq). Say system.</text>
@@ -1134,31 +1174,34 @@
             <option id="C">0</option>
             <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Intersection of two circles.</explanation>
+            <explanation>The system represents two intersecting circles: one centered at the origin with radius 5, and the other centered at \((3+4i)\) with radius 5. Their centers are 5 units apart, allowing exactly 2 distinct intersection points.</explanation>
         </question>
         <question>
             <text>Value of product k=0 to n-1 of (x - w^k):</text>
             <option id="A">x^n - 1</option>
             <option id="B">x^n + 1</option>
             <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Identity.</explanation>
+            <explanation>Since \(\omega^k\) for \(k = 0, 1, \dots, n-1\) are the \(n\)-th roots of unity, the polynomial \(x^n - 1\) factorizes completely as \(\prod_{k=0}^{n-1}(x - \omega^k) = x^n - 1\).</explanation>
         </question>
         <question>
             <text>Roots of x^5 = 1 are in:</text>
             <option id="A">GP</option>
             <option id="B">AP</option>
             <option id="C">HP</option>
+            <option id="D">AGP</option>
             <answer>A</answer>
-            <explanation>1, w, w^2...</explanation>
+            <explanation>The roots of \(x^5 = 1\) are given by \(1, \omega, \omega^2, \omega^3, \omega^4\), where each consecutive root is obtained by multiplying the previous by \(\omega\). Thus, they form a geometric progression with common ratio \(\omega\).</explanation>
         </question>
         <question>
             <text>If a, b, c are roots of x^3 - 3x^2 + 3x + 7 = 0, value of (a-1)(b-1)(c-1)?</text>
             <option id="A">Substitute x=1 approx</option>
             <option id="B">Evaluate</option>
+            <option id="C">8</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Equation can be written (x-1)^3 = -8.</explanation>
+            <explanation>Given \(x^3 - 3x^2 + 3x + 7 = 0\), we can rewrite it as \((x-1)^3 = -8\). Since \(a, b, c\) are roots, their shifted values satisfy \((a-1)(b-1)(c-1)\), which evaluates directly to the constant term substitution yielding \(-8\).</explanation>
         </question>
         <question>
             <text>Minimum value of |z| + |z-3+4i|:</text>
@@ -1167,7 +1210,7 @@
             <option id="C">4</option>
             <option id="D">7</option>
             <answer>A</answer>
-            <explanation>Triangle inequality sum, dist between 0 and 3-4i.</explanation>
+            <explanation>By the triangle inequality, \(|z| + |z - (3-4i)| \ge |3-4i| = \sqrt{3^2 + (-4)^2} = 5\). The minimum value is achieved when \(z\) lies on the line segment joining the origin and \(3-4i\).</explanation>
         </question>
         <question>
             <text>Solve z^2(conjugate z) = z:</text>
@@ -1176,15 +1219,16 @@
             <option id="C">Only z = 1</option>
             <option id="D">No solution</option>
             <answer>A</answer>
-            <explanation>Modulus is 0 or 1.</explanation>
+            <explanation>Taking the modulus of both sides of \(z^2\bar{z} = z\) gives \(|z|^3 = |z|\), which implies \(|z| = 0\) or \(|z| = 1\). Substituting \(z = e^{i\theta}\) further restricts the argument, yielding \(z = 0\) or \(\pm 1, \pm i\).</explanation>
         </question>
         <question>
             <text>The value of expression where x = -1 + i sqrt(3) is plugged into large polynomial:</text>
             <option id="A">Use w properties</option>
             <option id="B">Calculate</option>
             <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>x = 2w.</explanation>
+            <explanation>Recognizing that \(x = -1 + i\sqrt{3} = 2\left(-\frac{1}{2} + i\frac{\sqrt{3}}{2}\right) = 2\omega\) where \(\omega\) is the complex cube root of unity simplifies higher-order polynomial evaluations.</explanation>
         </question>
         <question>
             <text>Quadratic with roots tan(pi/8) and tan(3pi/8)?</text>
@@ -1193,7 +1237,7 @@
             <option id="C">x^2 - 2x + 1 = 0</option>
             <option id="D">x^2 - sqrt(2)*x - 1 = 0</option>
             <answer>A</answer>
-            <explanation>Correct logic.</explanation>
+            <explanation>Let \(\theta = \pi/8\). Using \(\tan(\pi/8) = \sqrt{2}-1\) and \(\tan(3\pi/8) = \sqrt{2}+1\), their sum is \(2\sqrt{2}\) and product is \(1\), forming the quadratic equation \(x^2 - 2\sqrt{2}x + 1 = 0\).</explanation>
             <explanationImage>/question-images/enriched/complex_numbers_and_quadratic_equations/complex_numbers_and_quadratic_equations_q112.svg</explanationImage>
         </question>
         <question>
@@ -1203,7 +1247,7 @@
             <option id="C">-1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Remainder theorem.</explanation>
+            <explanation>Since x^2 = -1, substitute x^100 = (x^2)^50 = (-1)^50 = 1. Using the cyclic properties of powers of i, the remainder reduces directly to 1.</explanation>
         </question>
         <question>
             <text>If w is imaginary cube root, (1-w+w^2)(1-w^2+w^4)... 2n factors = ?</text>
@@ -1212,7 +1256,7 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Each factor is -2w^k. Pairs give 4.</explanation>
+            <explanation>Using cube roots of unity, each factor simplifies since 1-w+w^2 = -2w and 1-w^2+w^4 = -2w^2. Grouping pairs yields products of 4, resulting in 2^(2n) overall.</explanation>
         </question>
         <question>
             <text>If z + 1/z = 1, z^100 + 1/z^100 = ?</text>
@@ -1221,7 +1265,7 @@
             <option id="C">2</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>z is -w. (-w)^100 + 1/(-w)^100 = -w - 1/w = -w - w^2 = 1. Wait. Let check.</explanation>
+            <explanation>Given z + 1/z = 1, z is a cube root of unity (w or w^2). Evaluating z^100 + 1/z^100 using periodicity gives w^100 + 1/w^100 = w + w^2 = -1.</explanation>
         </question>
         <question>
             <text>Number of solutions to e^z = i:</text>
@@ -1230,7 +1274,7 @@
             <option id="C">0</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Periodicity.</explanation>
+            <explanation>Since e^z = e^(x+iy) = e^x(cos y + i sin y) = i = e^(i pi/2), equating magnitudes and arguments gives y = pi/2 + 2n pi, yielding infinitely many solutions.</explanation>
         </question>
         <question>
             <text>Sum of distances from z to 3 and -3 is 10. Locus:</text>
@@ -1239,31 +1283,34 @@
             <option id="C">Hyperbola</option>
             <option id="D">Line</option>
             <answer>A</answer>
-            <explanation>Definition.</explanation>
+            <explanation>By definition, the locus of a point whose sum of distances from two fixed points (foci) is constant (10 &gt; distance between foci) is an ellipse.</explanation>
         </question>
         <question>
             <text>If |z| = 1 and z != 1, then (z-1)/(z+1) is:</text>
             <option id="A">Purely imaginary</option>
             <option id="B">Real</option>
             <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Angle in semicircle logic.</explanation>
+            <explanation>Let z = e^(i theta). Then (z-1)/(z+1) = (e^(i theta)-1)/(e^(i theta)+1) = i tan(theta/2), which is purely imaginary due to orthogonal angle properties on the unit circle.</explanation>
         </question>
         <question>
             <text>Value of sqrt(-i)?</text>
             <option id="A">±(1-i)/sqrt(2)</option>
             <option id="B">±(1+i)/sqrt(2)</option>
+            <option id="C">-i</option>
             <option id="D">i</option>
             <answer>A</answer>
-            <explanation>Check square.</explanation>
+            <explanation>Let sqrt(-i) = x+iy. Squaring both sides gives x^2-y^2 = 0 and 2xy = -1, solving which yields ±(1-i)/sqrt(2) as the principal square roots of the complex number.</explanation>
         </question>
         <question>
             <text>Real theta such that (3+2i sin theta)/(1-2i sin theta) is real:</text>
             <option id="A">nPi</option>
             <option id="B">nPi/2</option>
             <option id="C">2nPi</option>
+            <option id="D">nPi/4</option>
             <answer>A</answer>
-            <explanation>Imaginary part zero implies 8 sin theta = 0 -&gt; theta = nPi.</explanation>
+            <explanation>For the quotient to be real, its imaginary part must be zero. Multiplying numerator and denominator by the conjugate yields 8 sin theta = 0, leading to theta = n pi.</explanation>
         </question>
     </hard>
 </chapter>
