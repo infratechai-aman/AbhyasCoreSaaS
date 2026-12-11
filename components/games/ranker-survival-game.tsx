@@ -220,21 +220,21 @@ export function RankerSurvivalGame({
   }
 
   return (
-    <div className="space-y-5">
-      <div className="flex items-center justify-between gap-3">
-        <div>
-          <h2 className="text-[22px] font-display font-bold text-slate-900 flex items-center gap-2">
-            <Crown className="w-5 h-5 text-amber-500" />
-            1-Life Ranker Survival Ladder
+    <div className="space-y-4 sm:space-y-5">
+      <div className="flex items-start sm:items-center justify-between gap-2.5">
+        <div className="min-w-0">
+          <h2 className="text-[19px] sm:text-[22px] font-display font-bold text-slate-900 flex items-center gap-2 leading-tight">
+            <Crown className="w-5 h-5 text-amber-500 shrink-0" />
+            <span className="truncate">1-Life Ranker Survival</span>
           </h2>
-          <p className="text-[12px] text-slate-500">
-            Climb from Easy → Hard across {ladderQs.length} levels. One wrong move ends the run!
+          <p className="text-[11px] sm:text-[12px] text-slate-500 mt-0.5">
+            Easy → Hard across {ladderQs.length} levels. One wrong answer ends the run!
           </p>
         </div>
         <button
           type="button"
           onClick={onExit}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-600 hover:text-slate-900"
+          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-600 hover:text-slate-900 active:scale-[0.97] touch-manipulation"
         >
           <ArrowLeft className="w-3.5 h-3.5" /> Hub
         </button>
@@ -242,74 +242,109 @@ export function RankerSurvivalGame({
 
       {/* Finished Banner */}
       {runOutcome !== "PLAYING" ? (
-        <div className="bg-white rounded-[28px] border border-slate-200 p-8 space-y-6 shadow-sm">
+        <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-5 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="text-center">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white mx-auto flex items-center justify-center shadow-lg mb-3">
-              <Trophy className="w-8 h-8" />
+            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white mx-auto flex items-center justify-center shadow-lg mb-3">
+              <Trophy className="w-7 h-7 sm:w-8 sm:h-8" />
             </div>
-            <h3 className="text-[26px] font-display font-bold text-slate-900">
+            <h3 className="text-[22px] sm:text-[26px] font-display font-bold text-slate-900">
               {runOutcome === "WON"
                 ? "ALL 15 LEVELS CONQUERED!"
                 : runOutcome === "WALKED"
                 ? `Banked Level ${levelIdx}!`
                 : `Knocked Out at Level ${levelIdx + 1}`}
             </h3>
-            <p className="text-[14px] text-slate-500 mt-1">
+            <p className="text-[13px] sm:text-[14px] text-slate-500 mt-1">
               Earned <span className="font-bold text-indigo-600">+{bankedXp} Arcade XP</span> • Peak Stage:{" "}
               <span className="font-bold text-slate-800">{currentTierMeta.title}</span>
             </p>
           </div>
 
           {runOutcome === "KNOCKED" && currentQ && (
-            <div className="p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-2">
+            <div className="p-4 sm:p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-2">
               <div className="text-[11px] font-bold uppercase tracking-wider text-rose-700">
-                Correct Answer & Solution
+                Correct Answer &amp; Solution
               </div>
-              <div className="text-[14px] font-bold text-slate-900 whitespace-pre-line">{currentQ.text}</div>
-              <div className="text-[14px] font-bold text-emerald-700 flex items-center gap-1.5">
+              <div className="text-[13px] sm:text-[14px] font-bold text-slate-900 whitespace-pre-line">{currentQ.text}</div>
+              <div className="text-[13px] sm:text-[14px] font-bold text-emerald-700 flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 shrink-0" />
-                Option {currentQ.correctOptionId}:{" "}
-                {currentQ.options.find((o) => o.id === currentQ.correctOptionId)?.text}
+                <span>
+                  Option {currentQ.correctOptionId}:{" "}
+                  {currentQ.options.find((o) => o.id === currentQ.correctOptionId)?.text}
+                </span>
               </div>
               {currentQ.explanation && (
-                <div className="text-[13px] text-slate-700 whitespace-pre-line bg-white p-3.5 rounded-xl border border-rose-100">
+                <div className="text-[12px] sm:text-[13px] text-slate-700 whitespace-pre-line bg-white p-3.5 rounded-xl border border-rose-100">
                   {currentQ.explanation}
                 </div>
               )}
             </div>
           )}
 
-          <div className="flex justify-center gap-3">
+          <div className="flex flex-col sm:flex-row justify-center gap-2.5 sm:gap-3">
             <button
               type="button"
               onClick={fetchRun}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-[13px] font-bold shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] touch-manipulation text-white text-[13px] font-bold shadow-md"
             >
               <RotateCcw className="w-4 h-4" /> New Survival Run
             </button>
             <button
               type="button"
               onClick={onExit}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[13px] font-bold"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-3 rounded-xl bg-slate-100 hover:bg-slate-200 active:scale-[0.98] touch-manipulation text-slate-700 text-[13px] font-bold"
             >
               Back to Hub
             </button>
           </div>
         </div>
       ) : (
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 sm:gap-5">
+          {/* Mobile Horizontal Ladder Strip */}
+          <div className="lg:hidden bg-slate-950 text-white rounded-2xl p-3.5 space-y-2.5 shadow-sm">
+            <div className="flex items-center justify-between text-[11px] font-bold">
+              <span className="text-indigo-300 uppercase tracking-wider">
+                Level {levelIdx + 1}/{ladderQs.length} • {currentTierMeta.title}
+              </span>
+              <span className="font-mono text-amber-300">Target {currentTierMeta.xp} XP</span>
+            </div>
+            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-hide pb-0.5">
+              {ladderQs.map((_, idx) => {
+                const isCurrent = idx === levelIdx;
+                const isCleared = idx < levelIdx;
+                const isCheckpoint = idx === 4 || idx === 9 || idx === 14;
+                return (
+                  <div
+                    key={idx}
+                    className={`shrink-0 px-2 py-1 rounded-md text-[10px] font-bold font-mono ${
+                      isCurrent
+                        ? "bg-indigo-600 text-white ring-1 ring-white/50"
+                        : isCleared
+                        ? "bg-emerald-500/25 text-emerald-300"
+                        : isCheckpoint
+                        ? "bg-amber-500/20 text-amber-300"
+                        : "bg-white/10 text-slate-400"
+                    }`}
+                  >
+                    L{idx + 1}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
           {/* Main Play Card */}
-          <div className="lg:col-span-3 bg-white rounded-[28px] border border-slate-200 p-6 md:p-7 space-y-5 shadow-sm">
+          <div className="lg:col-span-3 bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-7 space-y-4 sm:space-y-5 shadow-sm">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
-                <span className="px-3 py-1 rounded-full bg-indigo-600 text-white text-[11px] font-bold">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <span className="px-2.5 sm:px-3 py-1 rounded-full bg-indigo-600 text-white text-[10px] sm:text-[11px] font-bold">
                   Level {levelIdx + 1} / {ladderQs.length}
                 </span>
-                <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold">
+                <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[10px] sm:text-[11px] font-bold max-w-[190px] sm:max-w-none truncate">
                   {currentQ.subject} • {currentQ.chapterName}
                 </span>
                 <span
-                  className={`px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider ${
+                  className={`px-2 py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider ${
                     currentQ.tier === "hard"
                       ? "bg-rose-50 text-rose-700 border border-rose-200"
                       : currentQ.tier === "medium"
@@ -325,7 +360,7 @@ export function RankerSurvivalGame({
                 <button
                   type="button"
                   onClick={() => finishRun("WALKED", levelIdx)}
-                  className="text-[12px] font-bold text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-1.5 rounded-xl border border-amber-200"
+                  className="text-[11px] sm:text-[12px] font-bold text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-1.5 rounded-xl border border-amber-200 active:scale-[0.97] touch-manipulation"
                 >
                   Walk Away (+{LADDER_TIERS[levelIdx - 1]?.xp || 10} XP)
                 </button>
@@ -333,54 +368,54 @@ export function RankerSurvivalGame({
             </div>
 
             {/* Lifelines */}
-            <div className="flex flex-wrap gap-2">
+            <div className="grid grid-cols-3 sm:flex gap-2">
               <button
                 type="button"
                 disabled={used5050 || Boolean(pickedOpt)}
                 onClick={apply5050}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-[12px] font-bold bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100 disabled:opacity-40 disabled:cursor-not-allowed"
+                className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-2.5 sm:py-2 rounded-xl border text-[11px] sm:text-[12px] font-bold bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100 active:scale-[0.97] touch-manipulation disabled:opacity-40 disabled:cursor-not-allowed"
               >
-                <Sparkles className="w-3.5 h-3.5" /> 50 : 50
+                <Sparkles className="w-3.5 h-3.5 shrink-0" /> 50 : 50
               </button>
               <button
                 type="button"
                 disabled={usedHint || Boolean(pickedOpt)}
                 onClick={applyHint}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-[12px] font-bold bg-amber-50 border-amber-200 text-amber-800 hover:bg-amber-100 disabled:opacity-40 disabled:cursor-not-allowed"
+                className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-2.5 sm:py-2 rounded-xl border text-[11px] sm:text-[12px] font-bold bg-amber-50 border-amber-200 text-amber-800 hover:bg-amber-100 active:scale-[0.97] touch-manipulation disabled:opacity-40 disabled:cursor-not-allowed"
               >
-                <Lightbulb className="w-3.5 h-3.5" /> Teacher Clue
+                <Lightbulb className="w-3.5 h-3.5 shrink-0" /> Clue
               </button>
               <button
                 type="button"
                 disabled={usedSwap || Boolean(pickedOpt)}
                 onClick={applySwap}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-[12px] font-bold bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100 disabled:opacity-40 disabled:cursor-not-allowed"
+                className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-2.5 sm:py-2 rounded-xl border text-[11px] sm:text-[12px] font-bold bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100 active:scale-[0.97] touch-manipulation disabled:opacity-40 disabled:cursor-not-allowed"
               >
-                <Shuffle className="w-3.5 h-3.5" /> Swap Q
+                <Shuffle className="w-3.5 h-3.5 shrink-0" /> Swap Q
               </button>
             </div>
 
             {revealedHint && (
-              <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[13px] font-semibold text-amber-900 flex items-start gap-2">
+              <div className="p-3 sm:p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[12px] sm:text-[13px] font-semibold text-amber-900 flex items-start gap-2">
                 <Lightbulb className="w-4 h-4 shrink-0 mt-0.5 text-amber-600" />
                 <span>{revealedHint}</span>
               </div>
             )}
 
             <div className="space-y-3">
-              <p className="text-[16px] md:text-[18px] font-semibold text-slate-900 leading-relaxed whitespace-pre-line">
+              <p className="text-[15px] sm:text-[18px] font-semibold text-slate-900 leading-relaxed whitespace-pre-line">
                 {currentQ.text}
               </p>
               {currentQ.image && (
                 <img
                   src={currentQ.image}
                   alt="Question diagram"
-                  className="max-h-52 rounded-xl border border-slate-200 bg-white p-2 mx-auto object-contain"
+                  className="max-h-48 sm:max-h-52 rounded-xl border border-slate-200 bg-white p-2 mx-auto object-contain"
                 />
               )}
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
               {currentQ.options.map((opt) => {
                 const isHidden = hiddenOptIds.includes(opt.id);
                 const isSelected = pickedOpt === opt.id;
@@ -402,12 +437,12 @@ export function RankerSurvivalGame({
                     type="button"
                     disabled={isHidden || Boolean(pickedOpt)}
                     onClick={() => handleSelectAnswer(opt.id)}
-                    className={`text-left p-4 rounded-2xl border-2 transition-all flex items-start gap-3 ${cls}`}
+                    className={`text-left p-3.5 sm:p-4 rounded-2xl border-2 active:scale-[0.98] touch-manipulation transition-all flex items-start gap-2.5 sm:gap-3 ${cls}`}
                   >
-                    <span className="w-7 h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[12px] font-bold shrink-0">
+                    <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[11px] sm:text-[12px] font-bold shrink-0">
                       {opt.id}
                     </span>
-                    <div className="flex-1 text-[14px] font-semibold">
+                    <div className="flex-1 text-[13px] sm:text-[14px] font-semibold">
                       {opt.text}
                       {opt.image && (
                         <img src={opt.image} alt="" className="mt-2 max-h-20 rounded bg-white p-1" />
@@ -419,8 +454,8 @@ export function RankerSurvivalGame({
             </div>
           </div>
 
-          {/* Right Ladder Tracker */}
-          <div className="bg-slate-950 text-white rounded-[24px] p-4 flex flex-col justify-between">
+          {/* Right Ladder Tracker (Desktop) */}
+          <div className="hidden lg:flex bg-slate-950 text-white rounded-[24px] p-4 flex-col justify-between">
             <div>
               <div className="text-[10px] font-bold uppercase tracking-widest text-indigo-300 mb-3 px-1">
                 Rank Ladder ({currentTierMeta.xp} XP Target)

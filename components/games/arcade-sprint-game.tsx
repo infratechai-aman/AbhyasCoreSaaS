@@ -375,49 +375,49 @@ export function ArcadeSprintGame({
   if (isFinished) {
     const accuracy = attempts > 0 ? Math.round((hits / attempts) * 100) : 0;
     return (
-      <div className="space-y-6">
-        <div className="bg-white rounded-[28px] border border-slate-200 p-8 text-center shadow-sm">
-          <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${meta.bgGrad} text-white mx-auto flex items-center justify-center shadow-lg mb-4`}>
-            <Trophy className="w-8 h-8" />
+      <div className="space-y-5">
+        <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-5 sm:p-8 text-center shadow-sm">
+          <div className={`w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br ${meta.bgGrad} text-white mx-auto flex items-center justify-center shadow-lg mb-3 sm:mb-4`}>
+            <Trophy className="w-7 h-7 sm:w-8 sm:h-8" />
           </div>
-          <h2 className="text-[28px] font-display font-bold text-slate-900">{meta.title} Complete!</h2>
-          <p className="text-[13px] text-slate-500 mt-1">
+          <h2 className="text-[22px] sm:text-[28px] font-display font-bold text-slate-900">{meta.title} Complete!</h2>
+          <p className="text-[12px] sm:text-[13px] text-slate-500 mt-1">
             Earned <span className="font-bold text-indigo-600">+{earnedXp} Arcade XP</span> ({targetExam} Mode)
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 max-w-2xl mx-auto">
-            <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-4">
-              <div className="text-[24px] font-mono font-bold text-indigo-700">{score}</div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mt-5 sm:mt-6 max-w-2xl mx-auto">
+            <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-3 sm:p-4">
+              <div className="text-[22px] sm:text-[24px] font-mono font-bold text-indigo-700">{score}</div>
               <div className="text-[10px] font-bold uppercase tracking-wider text-indigo-500">Final Score</div>
             </div>
-            <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-4">
-              <div className="text-[24px] font-mono font-bold text-emerald-700">{accuracy}%</div>
+            <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-3 sm:p-4">
+              <div className="text-[22px] sm:text-[24px] font-mono font-bold text-emerald-700">{accuracy}%</div>
               <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-600">
                 Accuracy ({hits}/{attempts})
               </div>
             </div>
-            <div className="bg-amber-50 border border-amber-100 rounded-2xl p-4">
-              <div className="text-[24px] font-mono font-bold text-amber-700">{maxStreak}</div>
+            <div className="bg-amber-50 border border-amber-100 rounded-2xl p-3 sm:p-4">
+              <div className="text-[22px] sm:text-[24px] font-mono font-bold text-amber-700">{maxStreak}</div>
               <div className="text-[10px] font-bold uppercase tracking-wider text-amber-600">Best Streak</div>
             </div>
-            <div className="bg-violet-50 border border-violet-100 rounded-2xl p-4">
-              <div className="text-[24px] font-mono font-bold text-violet-700">+{earnedXp}</div>
+            <div className="bg-violet-50 border border-violet-100 rounded-2xl p-3 sm:p-4">
+              <div className="text-[22px] sm:text-[24px] font-mono font-bold text-violet-700">+{earnedXp}</div>
               <div className="text-[10px] font-bold uppercase tracking-wider text-violet-600">XP Gained</div>
             </div>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-3 mt-7">
+          <div className="flex flex-col sm:flex-row justify-center gap-2.5 sm:gap-3 mt-6 sm:mt-7">
             <button
               type="button"
               onClick={startNewRun}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-[13px] font-bold shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] touch-manipulation text-white text-[13px] font-bold shadow-md"
             >
               <RotateCcw className="w-4 h-4" /> Play Again
             </button>
             <button
               type="button"
               onClick={onExit}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[13px] font-bold"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-3 rounded-xl bg-slate-100 hover:bg-slate-200 active:scale-[0.98] touch-manipulation text-slate-700 text-[13px] font-bold"
             >
               <ArrowLeft className="w-4 h-4" /> Back to Games Hub
             </button>
@@ -443,23 +443,23 @@ export function ArcadeSprintGame({
   }
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4 sm:space-y-5">
       {/* Header + HUD */}
-      <div className="flex items-center justify-between gap-3">
-        <div>
-          <h2 className="text-[22px] font-display font-bold text-slate-900">{meta.title}</h2>
-          <p className="text-[12px] text-slate-500">{meta.subtitle}</p>
+      <div className="flex items-start sm:items-center justify-between gap-2.5">
+        <div className="min-w-0">
+          <h2 className="text-[19px] sm:text-[22px] font-display font-bold text-slate-900 leading-tight">{meta.title}</h2>
+          <p className="text-[11px] sm:text-[12px] text-slate-500 mt-0.5">{meta.subtitle}</p>
         </div>
         <button
           type="button"
           onClick={onExit}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-600 hover:text-slate-900"
+          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-[12px] font-bold text-slate-600 hover:text-slate-900 active:scale-[0.97] touch-manipulation"
         >
           <ArrowLeft className="w-3.5 h-3.5" /> Hub
         </button>
       </div>
 
-      <div className="grid grid-cols-3 gap-3 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+      <div className="grid grid-cols-3 gap-2 bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 shadow-sm">
         <div className="flex items-center gap-2.5">
           {isSwipe ? (
             <div className="flex items-center gap-1">
@@ -500,7 +500,7 @@ export function ArcadeSprintGame({
 
       {/* Play Card */}
       {isSwipe && currentFact ? (
-        <div className="bg-white rounded-[28px] border border-slate-200 p-6 md:p-8 shadow-sm space-y-6">
+        <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-7 shadow-sm space-y-4 sm:space-y-6">
           {/* 8-second card countdown bar */}
           <div className="space-y-1.5">
             <div className="flex items-center justify-between text-[11px] font-bold">
@@ -508,7 +508,7 @@ export function ArcadeSprintGame({
                 {currentFact.subject}
               </span>
               <span className={`font-mono ${cardTimer <= 3 ? "text-rose-600" : "text-slate-500"}`}>
-                {cardTimer}s left • Card {index + 1}/{factPool.length}
+                {cardTimer}s left • {index + 1}/{factPool.length}
               </span>
             </div>
             <div className="h-2 bg-slate-100 rounded-full overflow-hidden">
@@ -521,15 +521,15 @@ export function ArcadeSprintGame({
             </div>
           </div>
 
-          <div className="py-4 text-center">
-            <p className="text-[20px] md:text-[24px] font-display font-bold text-slate-900 leading-snug max-w-2xl mx-auto">
+          <div className="py-2 sm:py-4 text-center">
+            <p className="text-[17px] sm:text-[23px] font-display font-bold text-slate-900 leading-snug max-w-2xl mx-auto">
               &ldquo;{currentFact.statement}&rdquo;
             </p>
           </div>
 
           {feedback ? (
             <div
-              className={`p-4 rounded-2xl border-2 text-[14px] font-semibold flex items-start gap-3 ${
+              className={`p-3.5 sm:p-4 rounded-2xl border-2 text-[13px] sm:text-[14px] font-semibold flex items-start gap-2.5 sm:gap-3 ${
                 feedback.isCorrect
                   ? "bg-emerald-50 border-emerald-400 text-emerald-900"
                   : "bg-rose-50 border-rose-400 text-rose-900"
@@ -543,40 +543,40 @@ export function ArcadeSprintGame({
               <span>{feedback.message}</span>
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               <button
                 type="button"
                 onClick={() => handleFactPick(true)}
-                className="py-5 px-4 rounded-2xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border-2 border-emerald-200 hover:border-emerald-600 font-bold text-[16px] transition-all flex flex-col items-center gap-1"
+                className="min-h-[64px] py-4 px-3 rounded-2xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border-2 border-emerald-200 hover:border-emerald-600 font-bold text-[15px] sm:text-[16px] active:scale-[0.97] touch-manipulation transition-all flex flex-col items-center justify-center gap-0.5"
               >
                 <span>TRUE FACT</span>
-                <span className="text-[11px] opacity-75 font-mono">Press F / ←</span>
+                <span className="hidden md:inline text-[11px] opacity-75 font-mono">Press F / ←</span>
               </button>
               <button
                 type="button"
                 onClick={() => handleFactPick(false)}
-                className="py-5 px-4 rounded-2xl bg-rose-50 hover:bg-rose-600 text-rose-800 hover:text-white border-2 border-rose-200 hover:border-rose-600 font-bold text-[16px] transition-all flex flex-col items-center gap-1"
+                className="min-h-[64px] py-4 px-3 rounded-2xl bg-rose-50 hover:bg-rose-600 text-rose-800 hover:text-white border-2 border-rose-200 hover:border-rose-600 font-bold text-[15px] sm:text-[16px] active:scale-[0.97] touch-manipulation transition-all flex flex-col items-center justify-center gap-0.5"
               >
                 <span>NTA TRAP!</span>
-                <span className="text-[11px] opacity-75 font-mono">Press T / →</span>
+                <span className="hidden md:inline text-[11px] opacity-75 font-mono">Press T / →</span>
               </button>
             </div>
           )}
         </div>
       ) : !isSwipe && currentMcq ? (
-        <div className="bg-white rounded-[28px] border border-slate-200 p-6 md:p-8 shadow-sm space-y-6">
-          <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
+        <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-7 shadow-sm space-y-4 sm:space-y-6">
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 sm:px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
               {currentMcq.subject} • {currentMcq.badge}
             </span>
-            <span className="text-[11px] font-semibold text-slate-400">Press 1–4</span>
+            <span className="hidden md:inline text-[11px] font-semibold text-slate-400">Press 1–4</span>
           </div>
 
-          <h3 className="text-[20px] md:text-[24px] font-display font-bold text-slate-900 leading-snug">
+          <h3 className="text-[17px] sm:text-[22px] font-display font-bold text-slate-900 leading-snug">
             {currentMcq.prompt}
           </h3>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
             {currentMcq.options.map((opt, idx) => {
               const isCorrectOpt = idx === currentMcq.correctIndex;
               const isPicked = feedback?.pickedIndex === idx;
@@ -598,12 +598,12 @@ export function ArcadeSprintGame({
                   type="button"
                   disabled={Boolean(feedback)}
                   onClick={() => handleMcqPick(idx)}
-                  className={`text-left p-4 rounded-2xl border-2 transition-all flex items-start gap-3 ${style}`}
+                  className={`text-left p-3.5 sm:p-4 rounded-2xl border-2 active:scale-[0.98] touch-manipulation transition-all flex items-start gap-2.5 sm:gap-3 ${style}`}
                 >
-                  <span className="w-7 h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[12px] font-bold text-slate-600 shrink-0">
+                  <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[11px] sm:text-[12px] font-bold text-slate-600 shrink-0 mt-0.5">
                     {idx + 1}
                   </span>
-                  <span className="font-mono text-[14px] font-bold leading-snug">{opt}</span>
+                  <span className="font-mono text-[13px] sm:text-[14px] font-bold leading-snug">{opt}</span>
                 </button>
               );
             })}
