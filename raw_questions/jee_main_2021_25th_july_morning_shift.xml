@@ -145,7 +145,7 @@ As, lengths are same and force is also same in series
             <option id="C">NOR</option>
             <option id="D">NAND</option>
             <answer>B</answer>
-            <explanation>Correct answer: AND.</explanation>
+            <explanation>Each input \(A\) and \(B\) first passes through a NAND gate with shorted inputs, which acts as a NOT gate to produce \(\overline{A}\) and \(\overline{B}\). These inverted outputs are fed into a NOR gate, giving \(Y = \overline{\overline{A} + \overline{B}}\). By De Morgan's theorem, \(\overline{\overline{A} + \overline{B}} = A \cdot B\), so the circuit carries out the AND logic operation.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q37_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q10_e">
@@ -205,7 +205,7 @@ is _______________. (Numerical Value Type)</text>
             <option id="C">8</option>
             <option id="D">15</option>
             <answer>A</answer>
-            <explanation>Correct answer: 10.</explanation>
+            <explanation>The given molecule is \(\text{H}_3\text{C}-\text{CH}=\text{CH}-\text{C}\equiv\text{CH}\), where every single bond is a \(\sigma\) bond, a double bond contains one \(\sigma\) and one \(\pi\) bond, and a triple bond contains one \(\sigma\) and two \(\pi\) bonds. Counting along the carbon skeleton gives \(4\) \(\text{C}-\text{C}\) \(\sigma\) bonds, and counting the attached hydrogens gives \(3 + 1 + 1 + 1 = 6\) \(\text{C}-\text{H}\) \(\sigma\) bonds. Summing them yields \(4 + 6 = 10\) \(\sigma\) bonds in total.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q61_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q14_e">
@@ -734,7 +734,7 @@ Therefore, the enthalpy of sublimation of the substance (X) is approximately 101
             <option id="C" image="/question-images/pyq/jee_main_2021_25th_july_morning_shift/q76_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_25th_july_morning_shift/q76_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>Correct answer: Figure (4).</explanation>
+            <explanation>In the first step, the enolate formed at the less-hindered \(\alpha\)-carbon of 2,2-dimethylcyclopentan-1-one attacks the more electrophilic carbonyl of \(\text{CH}_3\text{CHO}\) in a crossed-aldol reaction to give the \(\beta\)-hydroxy ketone \(P\) bearing a \(-\text{CH}(\text{OH})\text{CH}_3\) group. On treatment with \(\text{I}_2/\text{NaOH}\), the \(-\text{CH}(\text{OH})\text{CH}_3\) moiety undergoes the iodoform reaction, forming insoluble \(\text{CHI}_3\) (removed by filtration) and the sodium salt of the corresponding carboxylic acid in the filtrate. Acidification of the filtrate with \(\text{HCl}\) yields the \(\beta\)-keto carboxylic acid \(X\) (3,3-dimethyl-2-oxocyclopentane-1-carboxylic acid).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q76_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q19_m">
@@ -745,7 +745,7 @@ Therefore, the enthalpy of sublimation of the substance (X) is approximately 101
             <option id="C" image="/question-images/pyq/jee_main_2021_25th_july_morning_shift/q77_opt3.png">Figure (3)</option>
             <option id="D">CH₃NH₂</option>
             <answer>A</answer>
-            <explanation>Correct answer: (CH₃)₃mathop NH^ oplus mathop Cl^Θ.</explanation>
+            <explanation>Reaction with \(\text{NaHCO}_3\) to liberate \(\text{CO}_2\) requires an acidic species capable of protonating \(\text{HCO}_3^-\) to \(\text{H}_2\text{CO}_3\) (\(\text{H}_2\text{O} + \text{CO}_2\)). Among the given choices, \((\text{CH}_3)_4\text{N}^+\text{OH}^-\) and \(\text{CH}_3\text{NH}_2\) are basic, and acetamide (\(\text{CH}_3\text{CONH}_2\)) is too weakly acidic to react with bicarbonate. Only trimethylammonium chloride (\((\text{CH}_3)_3\text{NH}^+\text{Cl}^-\)), being the salt of a weak base and a strong acid, provides an acidic proton from \((\text{CH}_3)_3\text{NH}^+\) to react with \(\text{NaHCO}_3\) and liberate \(\text{CO}_2\).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q77_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q20_m">
@@ -1174,7 +1174,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C" image="/question-images/pyq/jee_main_2021_25th_july_morning_shift/q84_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_25th_july_morning_shift/q84_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Correct answer: Figure (2).</explanation>
+            <explanation>Hinsberg reagent (benzenesulfonyl chloride, \(\text{C}_6\text{H}_5\text{SO}_2\text{Cl}\)) reacts with primary and secondary amines to form sulfonamides. Reduction of the nitrile group with \(\text{Na}/\text{Hg}\) in \(\text{C}_2\text{H}_5\text{OH}\), \(\text{LiAlH}_4\) followed by \(\text{H}_3\text{O}^+\), or \(\text{H}_2/\text{Ni}\) converts \(-\text{CN}\) into a primary amine (\(-\text{CH}_2\text{NH}_2\)), so those products form sulfonamides. In contrast, treating benzonitrile with \(\text{SnCl}_2\) and \(\text{HCl}\) (Stephen reaction) reduces the nitrile only to an imine intermediate (which hydrolyzes to benzaldehyde) rather than an amine, so its product does not form a sulfonamide with Hinsberg reagent.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q84_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q17_h">
@@ -1213,7 +1213,7 @@ log ( (Fe^(2 +))/(Fe^(3 +)) ) = (0.03)/(0.06) = 1/2
             <option id="C">Acrilan</option>
             <option id="D">Neoprene</option>
             <answer>A</answer>
-            <explanation>Correct answer: Novolac.</explanation>
+            <explanation>The structure shown consists of phenol rings linked linearly at ortho positions through methylene (\(-\text{CH}_2-\)) bridges without cross-linking. This linear condensation polymer is obtained by the acid- or base-catalyzed reaction of phenol with formaldehyde and is known as Novolac. The other options—Buna-N, Acrilan, and Neoprene—are addition polymers or copolymers of dienes and acrylonitrile and do not contain phenolic rings.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_morning_shift/q86_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_morning_shift_q19_h">
