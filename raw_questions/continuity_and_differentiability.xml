@@ -8,7 +8,7 @@
             <option id="C">LHL &lt; RHL</option>
             <option id="D">f(a) exists</option>
             <answer>A</answer>
-            <explanation>Condition for existence of limit.</explanation>
+            <explanation>The limit of f(x) as x approaches a exists if and only if the left-hand limit (LHL) equals the right-hand limit (RHL) as both approach finite values. The existence of the limit does not require the function to be defined at x = a.</explanation>
         </question>
         <question>
             <text>A function f(x) is continuous at x = a if lim (x-&gt;a) f(x) is:</text>
@@ -17,7 +17,7 @@
             <option id="C">Zero</option>
             <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Definition of continuity.</explanation>
+            <explanation>A function f(x) is continuous at a point x = a if the limit of f(x) as x approaches a exists and is exactly equal to the functional value f(a), i.e., limit f(x) = f(a).</explanation>
         </question>
         <question>
             <text>Polynomial functions are continuous on:</text>
@@ -26,7 +26,7 @@
             <option id="C">Only integers</option>
             <option id="D">Finite intervals</option>
             <answer>A</answer>
-            <explanation>Property of polynomial functions.</explanation>
+            <explanation>Polynomial functions of the form P(x) = a_n x^n + ... + a_0 involve only addition, subtraction, and multiplication, which are continuous operations everywhere. Thus, polynomials are continuous on the entire real line R.</explanation>
         </question>
         <question>
             <text>Constant function f(x) = k is continuous:</text>
@@ -35,7 +35,7 @@
             <option id="C">At origin only</option>
             <option id="D">At k only</option>
             <answer>A</answer>
-            <explanation>Constants are always continuous.</explanation>
+            <explanation>A constant function f(x) = k has a constant graph that never breaks or jumps for any real input. Therefore, it is continuous everywhere on the real number line.</explanation>
         </question>
         <question>
             <text>Identity function f(x) = x is continuous:</text>
@@ -44,15 +44,16 @@
             <option id="C">Only at x=1</option>
             <option id="D">Except at origin</option>
             <answer>A</answer>
-            <explanation>Basic property.</explanation>
+            <explanation>The identity function f(x) = x is a linear polynomial with slope 1, whose graph is an unbroken straight line passing through the origin, making it continuous everywhere on R.</explanation>
         </question>
         <question>
             <text>If f and g are continuous, then f + g is:</text>
             <option id="A">Continuous</option>
             <option id="B">Discontinuous</option>
             <option id="C">Only if f=g</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Algera of continuous functions.</explanation>
+            <explanation>By the algebra of continuous functions, if two functions f and g are continuous at a point, their sum f + g, difference, and product are also continuous at that point.</explanation>
         </question>
         <question>
             <text>What is d/dx (sin x)?</text>
@@ -61,7 +62,7 @@
             <option id="C">sin x</option>
             <option id="D">-sin x</option>
             <answer>A</answer>
-            <explanation>Standard derivative formula.</explanation>
+            <explanation>The standard derivative of sin(x) with respect to x is cos(x), which is established directly via first principles using the limit definition of derivatives.</explanation>
         </question>
         <question>
             <text>What is d/dx (cos x)?</text>
@@ -70,7 +71,7 @@
             <option id="C">cos x</option>
             <option id="D">-cos x</option>
             <answer>A</answer>
-            <explanation>Standard derivative formula.</explanation>
+            <explanation>The standard derivative of cos(x) with respect to x is -sin(x). The negative sign arises from the expansion of cos(x+h) and trigonometric limits.</explanation>
         </question>
         <question>
             <text>What is d/dx (tan x)?</text>
@@ -79,7 +80,7 @@
             <option id="C">sec x</option>
             <option id="D">tan^2 x</option>
             <answer>A</answer>
-            <explanation>Standard derivative formula.</explanation>
+            <explanation>Using the quotient rule on tan(x) = sin(x)/cos(x), the derivative evaluates to (cos^2(x) - sin(x)(-sin(x)))/cos^2(x) = 1/cos^2(x) = sec^2(x).</explanation>
         </question>
         <question>
             <text>Derivative of x^n with respect to x is:</text>
@@ -88,7 +89,7 @@
             <option id="C">nx^n</option>
             <option id="D">n^x</option>
             <answer>A</answer>
-            <explanation>Power rule.</explanation>
+            <explanation>According to the standard power rule of differentiation, d/dx(x^n) = n x^(n-1) for any real exponent n, bringing the power down and reducing the exponent by one.</explanation>
         </question>
         <question>
             <text>Derivative of e^x is:</text>
@@ -97,7 +98,7 @@
             <option id="C">xe^(x-1)</option>
             <option id="D">1/e^x</option>
             <answer>A</answer>
-            <explanation>Exponential derivative.</explanation>
+            <explanation>The natural exponential function f(x) = e^x is unique because its rate of change is equal to its own value, meaning its derivative is identically e^x.</explanation>
         </question>
         <question>
             <text>Derivative of log x (base e) is:</text>
@@ -106,7 +107,7 @@
             <option id="C">e^x</option>
             <option id="D">1/log x</option>
             <answer>A</answer>
-            <explanation>Logarithmic derivative.</explanation>
+            <explanation>The derivative of the natural logarithmic function ln(x) with respect to x is 1/x, valid for all x &gt; 0 as derived from the inverse of the exponential function.</explanation>
         </question>
         <question>
             <text>If a function is differentiable at a point, then it is:</text>
@@ -115,7 +116,7 @@
             <option id="C">Never continuous</option>
             <option id="D">Discontinuous</option>
             <answer>A</answer>
-            <explanation>Differentiability implies continuity.</explanation>
+            <explanation>Differentiability is a stronger condition than continuity; if a function has a well-defined finite derivative at a point, it is guaranteed to be continuous at that point.</explanation>
         </question>
         <question>
             <text>Inverse of differentiability implies continuity is:</text>
@@ -124,7 +125,7 @@
             <option id="C">False</option>
             <option id="D">True only for linear</option>
             <answer>A</answer>
-            <explanation>Continuity does not imply differentiability (e.g., |x|).</explanation>
+            <explanation>The converse is false: continuity does not imply differentiability. A classic counterexample is f(x) = abs(x), which is continuous everywhere but not differentiable at x = 0 due to a sharp corner.</explanation>
         </question>
         <question>
             <text>Derivative of a constant function is:</text>
@@ -133,22 +134,25 @@
             <option id="C">k</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Constants don't change.</explanation>
+            <explanation>A constant function does not change as x varies, so its rate of change (derivative) with respect to x is identically zero everywhere.</explanation>
         </question>
         <question>
             <text>What is d/dx (ax + b)?</text>
+            <option id="A">a</option>
+            <option id="B">b</option>
             <option id="C">x</option>
             <option id="D">ab</option>
             <answer>A</answer>
-            <explanation>Linear differentiation.</explanation>
+            <explanation>Using linearity and standard derivative rules, d/dx(ax + b) = a * d/dx(x) + d/dx(b) = a(1) + 0 = a, where a and b are constants.</explanation>
         </question>
         <question>
             <text>Power rule states d/dx (f(x)^n) is:</text>
             <option id="A">n f(x)^(n-1) f'(x)</option>
             <option id="B">n f(x)^(n-1)</option>
             <option id="C">f(x)^(n+1)</option>
+            <option id="D">f\'(x)^n</option>
             <answer>A</answer>
-            <explanation>General power rule with chain rule.</explanation>
+            <explanation>By the generalized power rule combined with the chain rule, the derivative of (f(x))^n is n (f(x))^(n-1) * f\'(x), accounting for the inner derivative of the base function.</explanation>
         </question>
         <question>
             <text>What is d/dx (cot x)?</text>
@@ -157,15 +161,16 @@
             <option id="C">-sec^2 x</option>
             <option id="D">tan x</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The derivative of \(\cot x\) is standard trigonometric formula given by \(-\csc^2 x\). It represents the rate of change of cotangent with respect to \(x\) and is derived using the quotient rule on \(\frac{\cos x}{\sin x}\).</explanation>
         </question>
         <question>
             <text>What is d/dx (sec x)?</text>
             <option id="A">sec x tan x</option>
             <option id="B">sec^2 x</option>
             <option id="C">tan x</option>
+            <option id="D">-sec x tan x</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The derivative of \(\sec x\) with respect to \(x\) is \(\sec x \tan x\). This standard formula is obtained by applying the quotient rule to \(\frac{1}{\cos x}\), yielding \(\frac{\sin x}{\cos^2 x} = \sec x \tan x\).</explanation>
         </question>
         <question>
             <text>What is d/dx (cosec x)?</text>
@@ -174,31 +179,34 @@
             <option id="C">cosec^2 x</option>
             <option id="D">cot x</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The derivative of \(\csc x\) is \(-\csc x \cot x\). This standard differentiation formula is derived using the quotient rule on \(\frac{1}{\sin x}\), resulting in a negative sign characteristic of co-functions.</explanation>
         </question>
         <question>
             <text>Derivative of sin^{-1} x is:</text>
             <option id="A">1 / sqrt(1 - x^2)</option>
             <option id="B">-1 / sqrt(1 - x^2)</option>
             <option id="C">1 / (1 + x^2)</option>
+            <option id="D">-1 / (1 + x^2)</option>
             <answer>A</answer>
-            <explanation>Inverse trig derivative.</explanation>
+            <explanation>The derivative of \(\sin^{-1} x\) is \(\frac{1}{\sqrt{1 - x^2}}\) for \(x \in (-1, 1)\). This is established by setting \(y = \sin^{-1} x\), so \(\sin y = x\), and differentiating implicitly with respect to \(x\).</explanation>
         </question>
         <question>
             <text>Derivative of cos^{-1} x is:</text>
             <option id="A">-1 / sqrt(1 - x^2)</option>
             <option id="B">1 / sqrt(1 - x^2)</option>
             <option id="C">1 / (1 + x^2)</option>
+            <option id="D">-1 / (1 + x^2)</option>
             <answer>A</answer>
-            <explanation>Negative of sin^{-1} derivative.</explanation>
+            <explanation>The derivative of \(\cos^{-1} x\) is \(-\frac{1}{\sqrt{1 - x^2}}\) for \(x \in (-1, 1)\). It differs from \(\sin^{-1} x\) by a negative sign due to the decreasing nature of the inverse cosine function on its domain.</explanation>
         </question>
         <question>
             <text>Derivative of tan^{-1} x is:</text>
             <option id="A">1 / (1 + x^2)</option>
             <option id="B">-1 / sqrt(1 - x^2)</option>
             <option id="C">1 / sqrt(1 + x^2)</option>
+            <option id="D">-1 / (1 + x^2)</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The derivative of \(\tan^{-1} x\) with respect to \(x\) is \(\frac{1}{1 + x^2}\) for all real \(x\). This is derived using implicit differentiation on \(x = \tan y\) along with the identity \(\sec^2 y = 1 + \tan^2 y\).</explanation>
         </question>
         <question>
             <text>d/dx (u * v) = ? [Product Rule]</text>
@@ -207,7 +215,7 @@
             <option id="C">u/v</option>
             <option id="D">u v' - v u'</option>
             <answer>A</answer>
-            <explanation>Leibniz rule for products.</explanation>
+            <explanation>The product rule (Leibniz rule) for the derivative of the product of two differentiable functions \(u\) and \(v\) is given by \(\frac{d}{dx}(uv) = u \frac{dv}{dx} + v \frac{du}{dx}\), or compactly \(u v' + v u'\).</explanation>
         </question>
         <question>
             <text>d/dx (u / v) = ? [Quotient Rule]</text>
@@ -216,15 +224,17 @@
             <option id="C">u'/v'</option>
             <option id="D">u'v + uv'</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The quotient rule for differentiating the division of two functions \(u/v\) where \(v 
+eq 0\) is \(\frac{v u' - u v'}{v^2}\). Note the order of subtraction in the numerator where the denominator function appears first.</explanation>
         </question>
         <question>
             <text>If y = f(u) and u = g(x), then dy/dx is:</text>
             <option id="A">dy/du * du/dx</option>
             <option id="B">dy/du + du/dx</option>
             <option id="C">dy/du / du/dx</option>
+            <option id="D">dy/du - du/dx</option>
             <answer>A</answer>
-            <explanation>Chain Rule.</explanation>
+            <explanation>The chain rule states that if \(y\) is a function of \(u\) and \(u\) is a function of \(x\), the derivative of composite function is \(\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}\), representing the product of individual rates of change.</explanation>
         </question>
         <question>
             <text>For f(x) = |x|, find f'(0):</text>
@@ -233,7 +243,8 @@
             <option id="C">1</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Corner point at origin.</explanation>
+            <explanation>For \(f(x) = |x|\), the left-hand derivative at \(x=0\) is \(-1\) and the right-hand derivative is \(1\). Since left-hand derivative \(
+eq\) right-hand derivative, \(f'(0)\) does not exist due to a sharp corner at the origin.</explanation>
         </question>
         <question>
             <text>Exponential function a^x derivative is:</text>
@@ -242,15 +253,17 @@
             <option id="C">a^x</option>
             <option id="D">1/a^x</option>
             <answer>A</answer>
-            <explanation>General exponential rule.</explanation>
+            <explanation>The derivative of the general exponential function \(a^x\) (where \(a &gt; 0, a 
+eq 1\)) is \(a^x \ln a\). This follows from taking logarithms or rewriting \(a^x\) as \(e^{x \ln a}\) and applying the chain rule.</explanation>
         </question>
         <question>
             <text>Second order derivative of y is denoted by:</text>
             <option id="A">d^2y / dx^2</option>
             <option id="B">dy^2 / dx^2</option>
             <option id="C">d^2y / dx</option>
+            <option id="D">d^2y / dy^2</option>
             <answer>A</answer>
-            <explanation>Standard notation.</explanation>
+            <explanation>The second order derivative of \(y\) with respect to \(x\) is standardly denoted as \(\frac{d^2y}{dx^2}\) or \(f''(x)\), representing the rate of change of the first derivative.</explanation>
         </question>
         <question>
             <text>log (m * n) = ?</text>
@@ -259,31 +272,34 @@
             <option id="C">log m / log n</option>
             <option id="D">log m - log n</option>
             <answer>A</answer>
-            <explanation>Log property.</explanation>
+            <explanation>A fundamental property of logarithms states that the logarithm of a product is the sum of the logarithms: \(\log(mn) = \log m + \log n\) for positive real numbers \(m\) and \(n\).</explanation>
         </question>
         <question>
             <text>log (m^n) = ?</text>
             <option id="A">n log m</option>
             <option id="B">log (m * n)</option>
             <option id="C">m log n</option>
+            <option id="D">log(m+n)</option>
             <answer>A</answer>
-            <explanation>Log property.</explanation>
+            <explanation>The power rule for logarithms states that \(\log(m^n) = n \log m\) for any positive real number \(m\) and real number \(n\), allowing exponents to be brought out as coefficients.</explanation>
         </question>
         <question>
             <text>Continuous on [a, b] means continuous at:</text>
             <option id="A">Every point in (a, b) and one-sided at ends</option>
             <option id="B">Only integers</option>
             <option id="C">Midpoint only</option>
+            <option id="D">Endpoints only</option>
             <answer>A</answer>
-            <explanation>Definition of interval continuity.</explanation>
+            <explanation>A function is continuous on a closed interval \([a, b]\) if it is continuous at every interior point in \((a, b)\), right-continuous at \(a\), and left-continuous at the endpoint \(b\).</explanation>
         </question>
         <question>
             <text>Derivative of log_a x is:</text>
             <option id="A">1 / (x log a)</option>
             <option id="B">1/x</option>
             <option id="C">log a / x</option>
+            <option id="D">x / log a</option>
             <answer>A</answer>
-            <explanation>Base change formula applied.</explanation>
+            <explanation>The derivative of logarithmic function with base \(a\), \(\log_a x\), is given by \(\frac{1}{x \ln a}\). This is derived using the change of base formula \(\log_a x = \frac{\ln x}{\ln a}\).</explanation>
         </question>
         <question>
             <text>Rational function P(x)/Q(x) is continuous wherever:</text>
@@ -292,39 +308,44 @@
             <option id="C">x &gt; 0</option>
             <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Domain of rational functions.</explanation>
+            <explanation>A rational function defined as the ratio of polynomials \(\frac{P(x)}{Q(x)}\) is continuous everywhere in its domain, which is precisely where the denominator polynomial is non-zero, i.e., \(Q(x) 
+eq 0\).</explanation>
         </question>
         <question>
             <text>Composition of two continuous functions is:</text>
             <option id="A">Continuous</option>
             <option id="B">Discontinuous</option>
             <option id="C">Zero</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Theorem on composition.</explanation>
+            <explanation>By theorem of continuity, if \(f\) is continuous at \(g(x_0)\) and \(g\) is continuous at \(x_0\), then their composite function \((f \circ g)(x) = f(g(x))\) is continuous at \(x_0\).</explanation>
         </question>
         <question>
             <text>Continuity of sin x:</text>
             <option id="A">Everywhere</option>
             <option id="B">Only at 0</option>
             <option id="C">In [0, pi]</option>
+            <option id="D">Only for integers</option>
             <answer>A</answer>
-            <explanation>Standard trig property.</explanation>
+            <explanation>The sine function \(f(x) = \sin x\) is continuous for all real numbers \(x \in (-\infty, \infty)\) as its graph has no breaks, jumps, or vertical asymptotes anywhere.</explanation>
         </question>
         <question>
             <text>d/dx (sqrt(x)) is:</text>
             <option id="A">1 / (2 sqrt(x))</option>
             <option id="B">2 sqrt(x)</option>
             <option id="C">1 / sqrt(x)</option>
+            <option id="D">sqrt(x) / 2</option>
             <answer>A</answer>
-            <explanation>Power rule with n=1/2.</explanation>
+            <explanation>Using the power rule for fractional exponent \(f(x) = x^{1/2}\), the derivative is \(\frac{1}{2}x^{-1/2} = \frac{1}{2\sqrt{x}}\), which holds for all \(x &gt; 0\).</explanation>
         </question>
         <question>
             <text>If f(x) = k, f'(x) = ?</text>
             <option id="A">0</option>
             <option id="B">k</option>
             <option id="C">1</option>
+            <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Derivative of constant.</explanation>
+            <explanation>The derivative of any constant function \(f(x) = k\) is identically zero (\(0\)), because a constant function has a horizontal tangent line with zero slope everywhere.</explanation>
         </question>
         <question>
             <text>Which of these is NOT continuous everywhere?</text>
@@ -333,7 +354,7 @@
             <option id="C">cos x</option>
             <option id="D">e^x</option>
             <answer>A</answer>
-            <explanation>Asymptotes at (2n+1)pi/2.</explanation>
+            <explanation>The function \(\tan x = \frac{\sin x}{\cos x}\) has vertical asymptotes and is discontinuous at points where \(\cos x = 0\), specifically at \(x = (2n+1)\frac{\pi}{2}\) for integers \(n\).</explanation>
         </question>
         <question>
             <text>Slope of tangent to y = f(x) at points is given by:</text>
@@ -342,7 +363,7 @@
             <option id="C">y</option>
             <option id="D">x</option>
             <answer>A</answer>
-            <explanation>Geometric meaning of derivative.</explanation>
+            <explanation>The geometric interpretation of the derivative of a function \(y = f(x)\) at any point is the slope of the tangent line drawn to the curve at that specific point.</explanation>
         </question>
         <question id="gen_math_cont_0">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -352,7 +373,7 @@
             <option id="C">5.5</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 4.</explanation>
+            <explanation>From the piecewise function graph, as \(x\) approaches \(1\) from the left (\(x &lt; 1\)), the corresponding \(y\)-value on the curve approaches \(4\), defining the left-hand limit as \(4\).</explanation>
         </question>
         <question id="gen_math_cont_2">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 2⁻) f(x).</text>
@@ -362,7 +383,7 @@
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Approaching x = 2 from the left (x &lt; 2), y approaches 2.</explanation>
+            <explanation>To find the left-hand limit as $x \to 2^-$ from the given piecewise function graph, we trace the curve as $x$ values approach 2 from the left ($x &lt; 2$). The corresponding $y$-value on the graph approaches 2, making the left-hand limit equal to 2.</explanation>
         </question>
         <question id="gen_math_cont_4">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 3⁻) f(x).</text>
@@ -372,7 +393,7 @@
             <option id="C">5.5</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Approaching x = 3 from the left (x &lt; 3), y approaches 4.</explanation>
+            <explanation>To evaluate the left-hand limit as $x \to 3^-$ from the graph, we observe the behavior of the curve as $x$ approaches 3 from values strictly less than 3. The graph clearly approaches a $y$-value of 4 from the left branch.</explanation>
         </question>
         <question id="gen_math_cont_6">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -382,7 +403,7 @@
             <option id="C">3.5</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 2.</explanation>
+            <explanation>By examining the piecewise function graph near $x = 1$, we trace the curve from the left side ($x &lt; 1$). As $x$ approaches 1 from below, the ordinate $y$ steadily approaches the value 2, which defines the left-hand limit.</explanation>
         </question>
         <question id="gen_math_cont_8">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 3⁻) f(x).</text>
@@ -392,7 +413,7 @@
             <option id="C">4.5</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Approaching x = 3 from the left (x &lt; 3), y approaches 3.</explanation>
+            <explanation>Tracing the piecewise graph as $x$ approaches 3 from the left ($x &lt; 3$), the function values converge towards 3. Thus, the left-hand limit $\lim_{x \to 3^-} f(x)$ evaluates directly to 3.</explanation>
         </question>
         <question id="gen_math_cont_10">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -402,7 +423,7 @@
             <option id="C">4.5</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 3.</explanation>
+            <explanation>For the given piecewise curve, evaluating the left-hand limit at $x = 1$ requires observing the function values as $x$ approaches 1 from the left. The graph approaches the ordinate 3, confirming the limit value.</explanation>
         </question>
         <question id="gen_math_cont_12">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -412,7 +433,7 @@
             <option id="C">3</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 2.</explanation>
+            <explanation>To find the left-hand limit $\lim_{x \to 1^-} f(x)$ from the graph, we trace the curve for $x &lt; 1$ as $x$ approaches 1. The $y$-coordinate on the graph approaches 2, which is the required limit.</explanation>
         </question>
         <question id="gen_math_cont_14">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 2⁻) f(x).</text>
@@ -422,7 +443,7 @@
             <option id="C">4</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Approaching x = 2 from the left (x &lt; 2), y approaches 3.</explanation>
+            <explanation>By observing the behavior of the piecewise function graph as $x$ approaches 2 from the left ($x &lt; 2$), the curve descends or ascends to approach a $y$-value of 3, yielding 3 as the left-hand limit.</explanation>
         </question>
         <question id="gen_math_cont_16">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 2⁻) f(x).</text>
@@ -432,7 +453,7 @@
             <option id="C">3.5</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Approaching x = 2 from the left (x &lt; 2), y approaches 2.</explanation>
+            <explanation>Tracing the graph from the left side towards $x = 2$, the curve approaches the height $y = 2$. Therefore, the left-hand limit $\lim_{x \to 2^-} f(x)$ is equal to 2.</explanation>
         </question>
         <question id="gen_math_cont_18">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -442,7 +463,7 @@
             <option id="C">3</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 2.</explanation>
+            <explanation>When evaluating the left-hand limit at $x = 1$, we trace the graph for $x$ strictly less than 1. The curve leads smoothly to a height of 2, establishing the left-hand limit value.</explanation>
         </question>
         <question id="gen_math_cont_20">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 1⁻) f(x).</text>
@@ -452,7 +473,7 @@
             <option id="C">4</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Approaching x = 1 from the left (x &lt; 1), y approaches 3.</explanation>
+            <explanation>For $x$ approaching 1 from the left ($x &lt; 1$), the piecewise function graph indicates that the function values accumulate towards 3, making the left-hand limit exactly 3.</explanation>
         </question>
         <question id="gen_math_cont_22">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 3⁻) f(x).</text>
@@ -462,7 +483,7 @@
             <option id="C">4</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Approaching x = 3 from the left (x &lt; 3), y approaches 3.</explanation>
+            <explanation>As $x$ approaches 3 from the left side along the curve, the $y$-value approaches 3. Thus, the left-hand limit $\lim_{x \to 3^-} f(x)$ is determined to be 3.</explanation>
         </question>
         <question id="gen_math_cont_24">
             <text>From the piecewise function graph shown, find the left-hand limit lim (x → 3⁻) f(x).</text>
@@ -472,7 +493,7 @@
             <option id="C">5</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Approaching x = 3 from the left (x &lt; 3), y approaches 4.</explanation>
+            <explanation>Tracing the given graph as $x$ approaches 3 from the left ($x &lt; 3$), the curve approaches the ordinate 4, which represents the left-hand limit of the function at that point.</explanation>
         </question>
     </easy>
     <medium>
@@ -481,8 +502,9 @@
             <option id="A">2x cos(x^2)</option>
             <option id="B">cos(x^2)</option>
             <option id="C">2x sin(x^2)</option>
+            <option id="D">-2x cos(x^2)</option>
             <answer>A</answer>
-            <explanation>Chain rule: cos(x^2) * 2x.</explanation>
+            <explanation>To differentiate \(y = \sin(x^2)\), we apply the chain rule. The derivative of the outer function \(\sin(u)\) is \(\cos(u)\) where \(u = x^2\), and the inner derivative \(\frac{d}{dx}(x^2) = 2x\), yielding \(2x \cos(x^2)\). Other variations miss the inner derivative factor \(2x\) or incorrectly apply product-like behavior.</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q41.svg</explanationImage>
         </question>
         <question>
@@ -492,7 +514,7 @@
             <option id="C">-y/x</option>
             <option id="D">y/x</option>
             <answer>A</answer>
-            <explanation>Implicit differentiation: 2x + 2y dy/dx = 0.</explanation>
+            <explanation>Differentiating implicitly with respect to $x$ for $x^2 + y^2 = 25$ yields $2x + 2y \frac{dy}{dx} = 0$. Solving for $\frac{dy}{dx}$ gives $-x/y$. A common sign trap is forgetting the negative sign from transposing terms.</explanation>
         </question>
         <question>
             <text>If x = at^2, y = 2at, find dy/dx:</text>
@@ -501,7 +523,7 @@
             <option id="C">2/t</option>
             <option id="D">2t</option>
             <answer>A</answer>
-            <explanation>Parametric: (dy/dt) / (dx/dt) = 2a / 2at = 1/t.</explanation>
+            <explanation>For parametric equations $x = at^2$ and $y = 2at$, we find $\frac{dx}{dt} = 2at$ and $\frac{dy}{dt} = 2a$. By the chain rule, $\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{2a}{2at} = \frac{1}{t}$. Inverting the ratio is a common reciprocal error.</explanation>
         </question>
         <question>
             <text>If y = log(sin x), then dy/dx is:</text>
@@ -510,23 +532,25 @@
             <option id="C">1/sin x</option>
             <option id="D">cos x</option>
             <answer>A</answer>
-            <explanation>Chain rule: (1/sin x) * cos x.</explanation>
+            <explanation>Using the chain rule for $y = \log(\sin x)$, the derivative is $\frac{1}{\sin x} \cdot \frac{d}{dx}(\sin x) = \frac{\cos x}{\sin x} = \cot x$. Confusing this with $\tan x$ is a typical trigonometric differentiation mistake.</explanation>
         </question>
         <question>
             <text>If y = e^{cos x}, then dy/dx is:</text>
             <option id="A">-sin x e^{cos x}</option>
             <option id="B">e^{cos x}</option>
             <option id="C">cos x e^{cos x}</option>
+            <option id="D">sin x e^{cos x}</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>Differentiating \(y = e^{\cos x}\) using the chain rule gives \(e^{\cos x} \cdot \frac{d}{dx}(\cos x) = -\sin x \, e^{\cos x}\). Alternative forms ignore the derivative of the exponent or forget the negative sign corresponding to the derivative of cosine.</explanation>
         </question>
         <question>
             <text>Find dy/dx if y = x^x:</text>
             <option id="A">x^x (1 + log x)</option>
             <option id="B">x * x^{x-1}</option>
             <option id="C">x^x log x</option>
+            <option id="D">x^x (1 - log x)</option>
             <answer>A</answer>
-            <explanation>Logarithmic differentiation: log y = x log x.</explanation>
+            <explanation>For variable-exponent functions like \(y = x^x\), we take natural logarithms: \(\ln y = x \ln x\). Differentiating implicitly yields \(\frac{1}{y} \frac{dy}{dx} = 1 + \ln x\), so \(\frac{dy}{dx} = x^x(1 + \ln x)\). Other approaches incorrectly apply the standard power rule.</explanation>
         </question>
         <question>
             <text>At what points is |x - 1| NOT differentiable?</text>
@@ -535,7 +559,7 @@
             <option id="C">x = -1</option>
             <option id="D">Nowhere</option>
             <answer>A</answer>
-            <explanation>Corner point exists at x=1.</explanation>
+            <explanation>The function $f(x) = |x - 1|$ has a sharp corner graph at $x = 1$ where left-hand derivative ($-1$) and right-hand derivative ($+1$) are unequal, making it non-differentiable at $x = 1$. Other points are smooth.</explanation>
         </question>
         <question>
             <text>Limit of (sin x) / x as x -&gt; 0 is:</text>
@@ -544,7 +568,7 @@
             <option id="C">Infinite</option>
             <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>Well known standard limit.</explanation>
+            <explanation>The standard limit $\lim_{x \to 0} \frac{\sin x}{x} = 1$ is a fundamental trigonometric limit derived using sandwich theorem or L'Hopital's rule, frequently applied in JEE/NEET calculus problems.</explanation>
         </question>
         <question>
             <text>If f(x) = sin x + cos x, f'(pi/4) is:</text>
@@ -553,79 +577,88 @@
             <option id="C">sqrt(2)</option>
             <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>cos(pi/4) - sin(pi/4) = 1/sqrt(2) - 1/sqrt(2) = 0.</explanation>
+            <explanation>Given $f(x) = \sin x + \cos x$, the derivative is $f'(x) = \cos x - \sin x$. Evaluating at $x = \pi/4$ gives $\cos(\pi/4) - \sin(\pi/4) = \frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}} = 0$.</explanation>
         </question>
         <question>
             <text>Derivative of sin^{-1}(2x / (1 + x^2)) with respect to x is:</text>
             <option id="A">2 / (1 + x^2)</option>
             <option id="B">1 / (1 + x^2)</option>
             <option id="C">2</option>
+            <option id="D">-2 / (1 + x^2)</option>
             <answer>A</answer>
-            <explanation>Substitution x = tan theta gives 2 tan^{-1} x.</explanation>
+            <explanation>Substitute \(x = \tan\theta\) in \(\sin^{-1}\left(\frac{2x}{1+x^2}\right)\) to get \(\sin^{-1}(\sin 2\theta) = 2\theta = 2\tan^{-1}x\). Its derivative is \(\frac{2}{1+x^2}\). Alternative derivations miss the factor of \(2\) from the double-angle formula expansion.</explanation>
         </question>
         <question>
             <text>Find second derivative of x^3 + 7:</text>
             <option id="A">6x</option>
             <option id="B">3x^2</option>
             <option id="C">6</option>
+            <option id="D">x^3</option>
             <answer>A</answer>
-            <explanation>First: 3x^2. Second: 6x.</explanation>
+            <explanation>For \(y = x^3 + 7\), the first derivative is \(y' = 3x^2\) and the second derivative is \(y'' = \frac{d}{dx}(3x^2) = 6x\). Stopping at the first derivative or evaluating as a constant are common student pitfalls.</explanation>
         </question>
         <question>
             <text>If y = tan^{-1}((3x - x^3) / (1 - 3x^2)), then dy/dx is:</text>
             <option id="A">3 / (1 + x^2)</option>
             <option id="B">1 / (1 + x^2)</option>
             <option id="C">3</option>
+            <option id="D">-3 / (1 + x^2)</option>
             <answer>A</answer>
-            <explanation>Formula for 3 tan^{-1} x.</explanation>
+            <explanation>Substituting \(x = \tan\theta\) into \(y = \tan^{-1}\left(\frac{3x - x^3}{1 - 3x^2}\right)\) simplifies the expression to \(\tan^{-1}(\tan 3\theta) = 3\theta = 3\tan^{-1}x\), whose derivative is \(\frac{3}{1+x^2}\). Neglecting coefficient \(3\) is a standard error.</explanation>
         </question>
         <question>
             <text>Derivative of cos^{-1}(4x^3 - 3x) is:</text>
             <option id="A">-3 / sqrt(1 - x^2)</option>
             <option id="B">3 / sqrt(1 - x^2)</option>
             <option id="C">1 / sqrt(1 - x^2)</option>
+            <option id="D">2 / sqrt(1 - x^2)</option>
             <answer>A</answer>
-            <explanation>Formula for 3 cos^{-1} x.</explanation>
+            <explanation>To evaluate the derivative of \(\cos^{-1}(4x^3 - 3x)\), we use the standard substitution \(x = \cos \theta\). This transforms the expression inside into \(\cos(3\theta)\), simplifying the derivative to \(-3 / \sqrt{1 - x^2}\). Omitting the factor of 3 or misapplying the chain rule leads to incorrect results.</explanation>
         </question>
         <question>
             <text>If y = a^x, third derivative is:</text>
             <option id="A">a^x (log a)^3</option>
             <option id="B">a^x log a</option>
             <option id="C">a^x</option>
+            <option id="D">3 a^x log a</option>
             <answer>A</answer>
-            <explanation>Each step adds a log a multiplier.</explanation>
+            <explanation>For the exponential function \(y = a^x\), successive differentiation introduces a factor of \(\ln a\) at each step. Thus, the first derivative is \(a^x \ln a\), the second is \(a^x (\ln a)^2\), and the third derivative is \(a^x (\ln a)^3\). This correctly captures the recursive chain rule multiplier, whereas missing powers of \(\ln a\) form incorrect distractors.</explanation>
         </question>
         <question>
             <text>If f(x) = [x] (Greatest Integer), it is discontinuous at:</text>
             <option id="A">All integers</option>
             <option id="B">All real numbers</option>
             <option id="C">x = 0 only</option>
+            <option id="D">Nowhere</option>
             <answer>A</answer>
-            <explanation>Jump discontinuity at every integer.</explanation>
+            <explanation>The greatest integer function \(f(x) = [x]\) has finite jump discontinuities at every integer because its left-hand limit and right-hand limit differ by 1. For example, at \(x = 0\), \(\lim_{x \to 0^-} [x] = -1\) while \(\lim_{x \to 0^+} [x] = 0\). Therefore, discontinuities occur at all integers.</explanation>
         </question>
         <question>
             <text>A function f(x) = (x^2 - 4) / (x - 2) is continuous at x = 2 if we define f(2) = :</text>
             <option id="A">4</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>lim (x-&gt;2) (x-2)(x+2)/(x-2) = 4.</explanation>
+            <explanation>To make \(f(x) = (x^2 - 4) / (x - 2)\) continuous at \(x = 2\), we define \(f(2)\) equal to the limiting value as \(x \to 2\). Factoring the numerator as \((x-2)(x+2)\) and canceling \((x-2)\) gives \(\lim_{x \to 2} (x + 2) = 4\). Hence, this is the correct value to remove the removable singularity.</explanation>
         </question>
         <question>
             <text>If y = log(log x), find dy/dx:</text>
             <option id="A">1 / (x log x)</option>
             <option id="B">1 / log x</option>
             <option id="C">1/x</option>
+            <option id="D">x / log x</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>Applying the chain rule to \(y = \ln(\ln x)\), we differentiate the outer logarithmic function first to get \(1/\ln x\) and then multiply by the derivative of the inner function \(\ln x\), which is \(1/x\). This yields \(1 / (x \ln x)\). Common traps often miss the inner derivative or drop the outer logarithm.</explanation>
         </question>
         <question>
             <text>Find dy/dx if y = cos(sin x):</text>
             <option id="A">-sin(sin x) * cos x</option>
             <option id="B">-sin(sin x)</option>
             <option id="C">cos(cos x)</option>
+            <option id="D">sin(sin x) * cos x</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>For \(y = \cos(\sin x)\), we use the chain rule by first differentiating the outer cosine function to get \(-\sin(\sin x)\) and then multiplying by the derivative of the inner sine function, \(\cos x\). This gives \(- \sin(\sin x) \cdot \cos x\). Sign errors or omitting the inner derivative produce common distractors.</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q58.svg</explanationImage>
         </question>
         <question>
@@ -633,40 +666,45 @@
             <option id="A">-1/x^2</option>
             <option id="B">1/x^2</option>
             <option id="C">x/y</option>
+            <option id="D">-x/y^2</option>
             <answer>A</answer>
-            <explanation>y = 1/x -&gt; -1/x^2.</explanation>
+            <explanation>Given implicitly or explicitly as \(y = 1/x\), differentiating with respect to \(x\) yields \(-1/x^2\) using the power rule for negative exponents. Missing the negative sign results in the incorrect variant \(1/x^2\). Implicit differentiation on \(xy = 1\) confirms this result seamlessly.</explanation>
         </question>
         <question>
             <text>If y = sqrt(sin x + y), find dy/dx:</text>
             <option id="A">cos x / (2y - 1)</option>
             <option id="B">cos x / (2y + 1)</option>
             <option id="C">sin x / (2y - 1)</option>
+            <option id="D">-cos x / (2y - 1)</option>
             <answer>A</answer>
-            <explanation>y^2 = sin x + y -&gt; 2y dy/dx = cos x + dy/dx.</explanation>
+            <explanation>Squaring both sides of \(y = \sqrt{\sin x + y}\) gives \(y^2 = \sin x + y\), and differentiating implicitly yields \(2y \frac{dy}{dx} = \cos x + \frac{dy}{dx}\). Rearranging terms isolates \(\frac{dy}{dx}\) as \(\cos x / (2y - 1)\). Sign flips in the denominator form the main trap alternatives.</explanation>
         </question>
         <question>
             <text>Derivative of log(base 10) x is:</text>
             <option id="A">1 / (x log 10)</option>
             <option id="B">1/x</option>
             <option id="C">log 10 / x</option>
+            <option id="D">x / log 10</option>
             <answer>A</answer>
-            <explanation>Base change formula log x / log 10.</explanation>
+            <explanation>Using the change of base formula, \(\log_{10} x = \frac{\ln x}{\ln 10}\). Differentiating this with respect to \(x\) yields \(\frac{1}{x \ln 10}\), correctly incorporating the natural logarithm of the base, while forgetting \(\ln 10\) leads to the incorrect alternative \(1/x\).</explanation>
         </question>
         <question>
             <text>If x = sin t, y = cos 2t, find dy/dx in terms of x:</text>
             <option id="A">-4x</option>
             <option id="B">-2x</option>
             <option id="C">2x</option>
+            <option id="D">4x</option>
             <answer>A</answer>
-            <explanation>y = 1 - 2 sin^2 t = 1 - 2x^2. dy/dx = -4x.</explanation>
+            <explanation>With parametric equations \(x = \sin t\) and \(y = \cos 2t = 1 - 2\sin^2 t = 1 - 2x^2\), we find \(\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{-4\sin t \cos t}{\cos t} = -4\sin t = -4x\). Dropping coefficients gives the incorrect alternative \(-2x\).</explanation>
         </question>
         <question>
             <text>Derivative of sin(x^deg):</text>
             <option id="A">(pi/180) cos(x^deg)</option>
             <option id="B">cos(x^deg)</option>
             <option id="C">-cos(x^deg)</option>
+            <option id="D">(180/pi) cos(x^deg)</option>
             <answer>A</answer>
-            <explanation>Must convert to radians first (pi x / 180).</explanation>
+            <explanation>Trigonometric derivative formulas require the angle to be in radians. Converting \(x^\circ\) to radians gives \(\frac{\pi x}{180}\), so differentiating \(\sin\left(\frac{\pi x}{180}\right)\) yields \(\frac{\pi}{180}\cos(x^\circ)\). This correctly includes the conversion factor, while omitting it is a classic trap.</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q63.svg</explanationImage>
         </question>
         <question>
@@ -674,40 +712,45 @@
             <option id="A">1 / sqrt(x^2 + 1)</option>
             <option id="B">1 / (x + sqrt(x^2 + 1))</option>
             <option id="C">x / sqrt(x^2+1)</option>
+            <option id="D">-1 / sqrt(x^2 + 1)</option>
             <answer>A</answer>
-            <explanation>Standard chain rule result.</explanation>
+            <explanation>For \(y = \ln(x + \sqrt{x^2 + 1})\), the chain rule gives \(\frac{1}{x + \sqrt{x^2 + 1}} \cdot \left(1 + \frac{x}{\sqrt{x^2 + 1}}\right)\). Simplifying the numerator and denominator yields \(1 / \sqrt{x^2 + 1}\) as given by 1 / \sqrt{x^2 + 1}. This is a standard inverse hyperbolic substitution result.</explanation>
         </question>
         <question>
             <text>Continuity of |sin x| + |cos x|:</text>
             <option id="A">Everywhere</option>
             <option id="B">Nowhere</option>
             <option id="C">Only at 0</option>
+            <option id="D">At integers only</option>
             <answer>A</answer>
-            <explanation>Sum of continuous is continuous.</explanation>
+            <explanation>The functions \(|\sin x|\) and \(|\cos x|\) are continuous everywhere on the real line. Since the sum, difference, and composition of continuous functions remain continuous, their sum \(|\sin x| + |cos x|\) is continuous everywhere because absolute value operations preserve continuity.</explanation>
         </question>
         <question>
             <text>If f(x) is constant, f''(x) is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">k</option>
+            <option id="D">x</option>
             <answer>A</answer>
-            <explanation>0 -&gt; 0.</explanation>
+            <explanation>If \(f(x)\) is a constant function, its first derivative \(f'(x)\) is identically zero. Consequently, differentiating a second time yields \(f''(x) = 0\), as constant functions have a second derivative equal to 0.</explanation>
         </question>
         <question>
             <text>Find dy/dx if y = e^{3 log x}:</text>
             <option id="A">3x^2</option>
             <option id="B">e^{3 log x}</option>
             <option id="C">3/x</option>
+            <option id="D">x^3 log 3</option>
             <answer>A</answer>
-            <explanation>y = x^3.</explanation>
+            <explanation>Using log properties, \(e^{3 \ln x} = e^{\ln(x^3)} = x^3\). Differentiating \(y = x^3\) with respect to \(x\) gives \(3x^2\) via the power rule, yielding 3x^2 as the correct derivative value.</explanation>
         </question>
         <question>
             <text>Derivative of cos(sqrt(x)):</text>
             <option id="A">-sin(sqrt(x)) / (2 sqrt(x))</option>
             <option id="B">-sin(sqrt(x))</option>
             <option id="C">cos(sqrt(x))</option>
+            <option id="D">sin(sqrt(x)) / (2 sqrt(x))</option>
             <answer>A</answer>
-            <explanation>Chain rule.</explanation>
+            <explanation>Differentiating \(y = \cos(\sqrt{x})\) using the chain rule, we take the derivative of the outer cosine to get \(-\sin(\sqrt{x})\) and multiply by the derivative of the inner square root function, \(\frac{1}{2\sqrt{x}}\). This produces \(-\sin(\sqrt{x}) / (2\sqrt{x})\), matching -sin(sqrt(x)) / (2 sqrt(x)).</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q68.svg</explanationImage>
         </question>
         <question>
@@ -715,96 +758,109 @@
             <option id="A">-y</option>
             <option id="B">y</option>
             <option id="C">0</option>
+            <option id="D">dy/dx</option>
             <answer>A</answer>
-            <explanation>y' = -5 sin x - 3 cos x. y'' = -5 cos x + 3 sin x = -y.</explanation>
+            <explanation>Given \(y = 5\cos x - 3\sin x\), the first derivative is \(y' = -5\sin x - 3\cos x\). Differentiating again gives \(y'' = -5\cos x + 3\sin x = -(5\cos x - 3\sin x) = -y\).</explanation>
         </question>
         <question>
             <text>If f(x) = x^3 is differentiable at x=0?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Only if x &gt; 0</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>f'(0) = 0.</explanation>
+            <explanation>The function \(f(x) = x^3\) is smooth and continuous across the entire real number line, including at \(x = 0\). Its derivative \(f'(x) = 3x^2\) exists at \(x = 0\) and equals zero. Therefore, it is differentiable everywhere as polynomial functions are smooth.</explanation>
         </question>
         <question>
             <text>Rolle's theorem requires f(a) to be ____ to f(b).</text>
             <option id="A">Equal</option>
             <option id="B">Greater than</option>
             <option id="C">Different</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Initial/Final values must match.</explanation>
+            <explanation>Rolle's theorem states that if a function is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(f(a) = f(b)\), then there exists at least one \(c\) where \(f'(c) = 0\). Thus, the boundary values must be equal.</explanation>
         </question>
         <question>
             <text>Mean Value Theorem states f'(c) = :</text>
             <option id="A">(f(b) - f(a)) / (b - a)</option>
             <option id="B">0</option>
             <option id="C">f(b) - f(a)</option>
+            <option id="D">f'(a)</option>
             <answer>A</answer>
-            <explanation>Slope of secant line.</explanation>
+            <explanation>The Lagrange Mean Value Theorem states that for a function continuous on \([a,b]\) and differentiable on \((a,b)\), there exists \(c \in (a,b)\) such that \(f'(c) = \frac{f(b) - f(a)}{b - a}\), giving the exact geometric slope formula for the secant line.</explanation>
         </question>
         <question>
             <text>If y = cos^{-1}(sin x), dy/dx is:</text>
             <option id="A">-1</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>y = pi/2 - x.</explanation>
+            <explanation>Using trigonometric identities, \(\sin x = \cos(\frac{\pi}{2} - x)\), so \(y = \cos^{-1}(\sin x) = \frac{\pi}{2} - x\). Differentiating this simplified expression with respect to \(x\) yields \(-1\), avoiding sign errors through co-function conversion.</explanation>
         </question>
         <question>
             <text>Function f(x) = |x| + |x-1| is NOT differentiable at:</text>
             <option id="A">0 and 1</option>
             <option id="B">0 only</option>
             <option id="C">1 only</option>
+            <option id="D">Nowhere</option>
             <answer>A</answer>
-            <explanation>Sum of non-diff points.</explanation>
+            <explanation>The function \(f(x) = |x| + |x-1|\) has sharp corners (cusps/turning points) where the derivative changes abruptly. These critical non-differentiable points occur precisely at the roots of the absolute value expressions, namely at 0 and 1.</explanation>
         </question>
         <question>
             <text>Derivative of inverse function (f^{-1})'(y) is:</text>
             <option id="A">1 / f'(x)</option>
             <option id="B">f'(x)</option>
             <option id="C">-f'(x)</option>
+            <option id="D">-1 / f'(x)</option>
             <answer>A</answer>
-            <explanation>Standard result for inverse derivatives.</explanation>
+            <explanation>By the inverse function theorem, if \(y = f(x)\) is invertible and differentiable with \(f'(x) 
+eq 0\), the derivative of the inverse function is \((f^{-1})'(y) = \frac{1}{f'(x)}\), which states this standard foundational result for derivatives of inverse functions.</explanation>
         </question>
         <question>
             <text>What type of discontinuity does f(x) = 1/x have at x=0?</text>
             <option id="A">Infinite</option>
             <option id="B">Removable</option>
             <option id="C">Jump</option>
+            <option id="D">Essential</option>
             <answer>A</answer>
-            <explanation>Goes to infinity.</explanation>
+            <explanation>For \(f(x) = 1/x\) at \(x = 0\), the function values grow without bound as \(x\) approaches 0 from either side (\(\lim_{x \to 0} |1/x| = \infty\)). This unbounded behavior defines an infinite discontinuity at \(x = 0\).</explanation>
         </question>
         <question>
             <text>If y = sec(tan^{-1} x), find dy/dx:</text>
             <option id="A">x / sqrt(1 + x^2)</option>
             <option id="B">1 / sqrt(1 + x^2)</option>
             <option id="C">x sqrt(1 + x^2)</option>
+            <option id="D">\sqrt{1+x^2}</option>
             <answer>A</answer>
-            <explanation>y = sqrt(1 + x^2).</explanation>
+            <explanation>Let \(\theta = \tan^{-1} x\), so \(x = \tan\theta\). Then \(y = \sec\theta = \sqrt{1+\tan^2\theta} = \sqrt{1+x^2}\). Differentiating using the chain rule gives \(\frac{dy}{dx} = \frac{x}{\sqrt{1+x^2}}\), whereas other choices miss the numerator factor \(x\).</explanation>
         </question>
         <question>
             <text>If y = (sin x)^x, using log we get dy/dx = :</text>
             <option id="A">(sin x)^x [x cot x + log sin x]</option>
             <option id="B">x(sin x)^{x-1}</option>
             <option id="C">(sin x)^x log sin x</option>
+            <option id="D">(sin x)^x [cot x + x log sin x]</option>
             <answer>A</answer>
-            <explanation>Logarithmic differentiation.</explanation>
+            <explanation>Applying logarithmic differentiation to \(y = (\sin x)^x\), we get \(\ln y = x \ln(\sin x)\). Differentiating implicitly gives \(\frac{1}{y} \frac{dy}{dx} = \ln(\sin x) + x \frac{\cos x}{\sin x} = x \cot x + \ln(\sin x)\), yielding the correct derivative expression.</explanation>
         </question>
         <question>
             <text>Derivative of a function wrt another: d(sin x)/d(cos x):</text>
             <option id="A">-cot x</option>
             <option id="B">tan x</option>
             <option id="C">-tan x</option>
+            <option id="D">cot x</option>
             <answer>A</answer>
-            <explanation>cos x / (-sin x) = -cot x.</explanation>
+            <explanation>To find the derivative of \(\sin x\) with respect to \(\cos x\), use parameter division: \(\frac{d(\sin x)}{d(\cos x)} = \frac{\frac{d}{dx}(\sin x)}{\frac{d}{dx}(\cos x)} = \frac{\cos x}{-\sin x} = -\cot x\), properly accounting for the negative sign.</explanation>
         </question>
         <question>
             <text>If f(x) is an even function, f'(x) is:</text>
             <option id="A">Odd</option>
             <option id="B">Even</option>
             <option id="C">Neither</option>
+            <option id="D">Constant</option>
             <answer>A</answer>
-            <explanation>Symmetry of derivative.</explanation>
+            <explanation>If \(f(x)\) is an even function, satisfying \(f(-x) = f(x)\), differentiating both sides with respect to \(x\) using the chain rule yields \(-f'(-x) = f'(x)\), meaning \(f'(-x) = -f'(x)\). Thus, the derivative of an even function is always an odd function.</explanation>
         </question>
         <question id="gen_math_cont_1">
             <text>Examine the graph at x = 3. Which statement correctly describes f(x) at x = 3?</text>
@@ -944,63 +1000,70 @@
             <option id="C">-2</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Standard differential equation associated with (sin^{-1} x)^2.</explanation>
+            <explanation>Given \(y = (\sin^{-1} x)^2\), differentiating once gives \(y' = \frac{2\sin^{-1} x}{\sqrt{1-x^2}}\). Squaring and rearranging leads to the standard second-order differential equation \((1-x^2)y'' - xy' = 2\), which is a classic result in inverse trigonometric derivatives.</explanation>
         </question>
         <question>
             <text>Find dy/dx if x^y + y^x = 1:</text>
             <option id="A">-[y x^{y-1} + y^x log y] / [x^y log x + x y^{x-1}]</option>
             <option id="B">-[x^y log x] / [y^x log y]</option>
             <option id="C">0</option>
+            <option id="D">[y x^{y-1} + y^x log y] / [x^y log x + x y^{x-1}]</option>
             <answer>A</answer>
-            <explanation>Differentiate term by term using e^{y log x} form.</explanation>
+            <explanation>For implicitly defined functions like \(x^y + y^x = 1\), rewrite terms as \(e^{y\ln x} + e^{x\ln y} = 1\) and differentiate implicitly with respect to \(x\). Grouping terms of \(\frac{dy}{dx}\) isolates the numerator and denominator correctly.</explanation>
         </question>
         <question>
             <text>If f(x) = |cos x|, find f'(3pi/4):</text>
             <option id="A">1/sqrt(2)</option>
             <option id="B">-1/sqrt(2)</option>
             <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>At 3pi/4, cos x is negative, so f(x) = -cos x. f'(x) = sin x. sin(3pi/4) = 1/sqrt(2).</explanation>
+            <explanation>At \(x = 3\pi/4\), \(\cos x\) is negative, so \(|{\cos x}| = -\cos x\). Differentiating gives \(f'(x) = \sin x\), and \(\sin(3\pi/4) = 1/\sqrt{2}\). Confusion with standard signs leads to incorrect choices.</explanation>
         </question>
         <question>
             <text>Rolle's theorem is applicable for f(x) = x(x-3)^2 in [0, 3]. The value of 'c' is:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">1 or 3</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>f'(x) = (x-3)^2 + 2x(x-3) = (x-3)(x-3+2x) = (x-3)(3x-3). f'(c)=0 =&gt; c=1 (in (0,3)).</explanation>
+            <explanation>For Rolle's theorem on \([0,3]\), \(f(0)=f(3)=0\) and \(f\) is differentiable. The derivative \(f'(x) = (x-3)(3x-3) = 0\) yields \(c=1\) inside \((0,3)\), whereas \(c=3\) lies on the boundary.</explanation>
         </question>
         <question>
             <text>If y = tan^{-1}(sqrt(1+x^2) - 1) / x, then dy/dx is:</text>
             <option id="A">1 / (2(1+x^2))</option>
             <option id="B">1 / (1+x^2)</option>
             <option id="C">1/2</option>
+            <option id="D">-1 / (2(1+x^2))</option>
             <answer>A</answer>
-            <explanation>Substitute x = tan theta. y becomes 1/2 tan^{-1} x.</explanation>
+            <explanation>Substitute \(x = \tan\theta\), simplifying \(y = \tan^{-1}\left(\frac{\sec\theta - 1}{\tan\theta}\right) = \frac{\theta}{2} = \frac{1}{2}\tan^{-1}x\). Differentiating gives \(\frac{1}{2(1+x^2)}\), avoiding coefficient slips.</explanation>
         </question>
         <question>
             <text>Derivative of sin^{-1}( (sqrt(1+x) + sqrt(1-x)) / 2 ):</text>
             <option id="A">1 / (2 sqrt(1 - x^2))</option>
             <option id="B">-1 / (2 sqrt(1 - x^2))</option>
             <option id="C">1 / sqrt(1 - x^2)</option>
+            <option id="D">-1 / sqrt(1 - x^2)</option>
             <answer>B</answer>
-            <explanation>Substitute x = cos 2theta. y becomes pi/4 + theta.</explanation>
+            <explanation>Substitute \(x = \cos 2\theta\), transforming the expression inside \(\sin^{-1}\) to \(\cos\theta = \sin(\pi/2 - \theta)\), yielding \(y = \pi/4 + \theta\). Its derivative results in \(-1/(2\sqrt{1-x^2})\) due to the chain rule sign.</explanation>
         </question>
         <question>
             <text>If x = a(cos t + t sin t), y = a(sin t - t cos t), find d^2y/dx^2:</text>
             <option id="A">sec^3 t / (at)</option>
             <option id="B">sec^2 t / (at)</option>
             <option id="C">1 / (at)</option>
+            <option id="D">sec t / (at)</option>
             <answer>A</answer>
-            <explanation>dy/dx = tan t. d^2y/dx^2 = sec^2 t * dt/dx.</explanation>
+            <explanation>Using parametric differentiation, \(\frac{dy}{dx} = \tan t\). Then the second derivative \(\frac{d^2y}{dx^2} = \sec^2 t \cdot \frac{dt}{dx} = \frac{\sec^3 t}{at}\), correctly accounting for \(\frac{dx}{dt} = at\cos t\).</explanation>
         </question>
         <question>
             <text>If y^x = e^{y-x}, then dy/dx is:</text>
             <option id="A">(1 + log y)^2 / log y</option>
             <option id="B">(log y)^2 / (1 + log y)</option>
             <option id="C">1 / (1 + log y)^2</option>
+            <option id="D">log y / (1 + log y)^2</option>
             <answer>A</answer>
-            <explanation>x log y = y - x -&gt; x(1 + log y) = y -&gt; x = y / (1 + log y). Differentiate wrt y.</explanation>
+            <explanation>Taking natural logarithms gives \(x\log y = y - x\), leading to \(x(1 + \log y) = y\). Differentiating implicitly or explicitly yields \(\frac{dy}{dx} = \frac{(1 + \log y)^2}{\log y}\), avoiding logarithmic identity errors.</explanation>
         </question>
         <question>
             <text>If f(x) = log_x(log x), then f'(e) is:</text>
@@ -1009,15 +1072,16 @@
             <option id="C">0</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>f(x) = log(log x) / log x. Use quotient rule.</explanation>
+            <explanation>Rewrite \(f(x) = \frac{\log(\log x)}{\log x}\). Applying the quotient rule at \(x = e\) gives \(\frac{1}{e}\), as \(\log e = 1\) and its derivative simplifies the numerator.</explanation>
         </question>
         <question>
             <text>If y = cos(m cos^{-1} x), then (1-x^2)y'' - xy' + m^2y = :</text>
             <option id="A">0</option>
             <option id="B">m^2</option>
             <option id="C">1</option>
+            <option id="D">-m^2</option>
             <answer>A</answer>
-            <explanation>Standard second order differential equation relation.</explanation>
+            <explanation>For \(y = \cos(m\cos^{-1}x)\), standard successive differentiation eliminates cross terms and yields the homogeneous second-order differential equation \((1-x^2)y'' - xy' + m^2y = 0\).</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q91.svg</explanationImage>
         </question>
         <question>
@@ -1025,32 +1089,36 @@
             <option id="A">2n x^{n-1} / (1 + x^{2n})</option>
             <option id="B">n x^{n-1} / (1 + x^{2n})</option>
             <option id="C">2 / (1 + x^2)</option>
+            <option id="D">n x^{n-1} / (1 + x^{2})</option>
             <answer>A</answer>
-            <explanation>Substitute x^n = tan theta. y = 2 tan^{-1}(x^n).</explanation>
+            <explanation>Substitute \(x^n = \tan\theta\), so \(y = \cos^{-1}\left(\frac{1-\tan^2\theta}{1+\tan^2\theta}\right) = \cos^{-1}(\cos 2\theta) = 2\theta = 2\tan^{-1}(x^n)\). Chain rule gives \(\frac{2n x^{n-1}}{1 + x^{2n}}\).</explanation>
         </question>
         <question>
             <text>If y = sqrt(x + sqrt(x + sqrt(x...))), then dy/dx is:</text>
             <option id="A">1 / (2y - 1)</option>
             <option id="B">1 / (2y + 1)</option>
             <option id="C">x / (2y - 1)</option>
+            <option id="D">1 / (y - 1)</option>
             <answer>A</answer>
-            <explanation>y^2 = x + y -&gt; 2y dy/dx = 1 + dy/dx.</explanation>
+            <explanation>Given \(y = \sqrt{x + y}\), squaring gives \(y^2 = x + y\). Differentiating implicitly yields \(2y \frac{dy}{dx} = 1 + \frac{dy}{dx}\), which rearranges to \(\frac{1}{2y - 1}\).</explanation>
         </question>
         <question>
             <text>Find dy/dx if x = e^y + e^{y + e^{y...}}:</text>
             <option id="A">(x - y) / x</option>
             <option id="B">1/x</option>
             <option id="C">(1-x)/x</option>
+            <option id="D">-1/x</option>
             <answer>C</answer>
-            <explanation>x = e^y + x -&gt; This is usually written as x = e^{y+x}. log x = y+x -&gt; 1/x = dy/dx + 1.</explanation>
+            <explanation>Recognize the infinite series as \(x = e^y + x\), or more accurately \(x = e^{y+x}\). Taking \(\log x = y + x\) and differentiating gives \(\frac{1}{x} = \frac{dy}{dx} + 1\), so \(\frac{dy}{dx} = \frac{1-x}{x}\).</explanation>
         </question>
         <question>
             <text>If f(x) = x^2 sin(1/x) for x != 0 and 0 for x = 0, find f'(0):</text>
             <option id="A">0</option>
             <option id="B">Does not exist</option>
             <option id="C">1</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Use definition: lim (h-&gt;0) h^2 sin(1/h) / h = lim h sin(1/h) = 0.</explanation>
+            <explanation>Using the first-principles definition, \(\lim_{h\to0} \frac{h^2 \sin(1/h)}{h} = \lim_{h\to0} h \sin(1/h) = 0\) by the Sandwich theorem since \(\sin(1/h)\) is bounded between \(-1\) and \(1\).</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q95.svg</explanationImage>
         </question>
         <question>
@@ -1058,8 +1126,9 @@
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Only if x &gt; 0</option>
+            <option id="D">Only under limiting high-T conditions</option>
             <answer>A</answer>
-            <explanation>lim sin(1/h) does not exist.</explanation>
+            <explanation>To check the differentiability of \(f(x) = x \sin(1/x)\) at \(x = 0\), we examine the limit of the difference quotient: \(\lim_{h \to 0} \frac{h \sin(1/h) - 0}{h} = \lim_{h \to 0} \sin(1/h)\). Since \(\sin(1/h)\) oscillates between \(-1\) and \(1\) as \(h \to 0\) without settling on a unique limit, the derivative does not exist.</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q96.svg</explanationImage>
         </question>
         <question>
@@ -1067,24 +1136,27 @@
             <option id="A">-x / sqrt(1 - x^4)</option>
             <option id="B">x / sqrt(1 - x^4)</option>
             <option id="C">1 / sqrt(1 - x^4)</option>
+            <option id="D">-2x / sqrt(1 - x^4)</option>
             <answer>A</answer>
-            <explanation>Substitute x^2 = cos 2theta. y becomes pi/4 + theta.</explanation>
+            <explanation>Substitute \(x^2 = \cos 2\theta\), which simplifies the inverse trigonometric expression inside to \(\tan(\theta + \pi/4)\), reducing \(y\) to \(\pi/4 + \theta\). Differentiating with respect to \(x\) using chain rule yields the standard derivative \(-x / \sqrt{1 - x^4}\).</explanation>
         </question>
         <question>
             <text>If y = x^{x^x}, dy/dx is:</text>
             <option id="A">y x^x [ (1/x) + log x(1 + log x) ]</option>
             <option id="B">y x^x log x</option>
             <option id="C">x^{x^x} (1+log x)</option>
+            <option id="D">y^2 (1 + \log x)</option>
             <answer>A</answer>
-            <explanation>Take log twice or once carefully. log y = x^x log x.</explanation>
+            <explanation>Taking natural logarithms twice gives \(\log(\log y) = \log x + \log(\log x)\) or directly using logarithmic differentiation \(\log y = x^x \log x\). Applying product and chain rules successively yields \(y x^x [ (1/x) + \log x(1 + \log x) ]\).</explanation>
         </question>
         <question>
             <text>If f(x) = { x^m sin(1/x), x != 0 ; 0, x = 0 } is continuous but NOT differentiable at x=0, then:</text>
             <option id="A">0 &lt; m &lt;= 1</option>
             <option id="B">m &gt; 1</option>
             <option id="C">m = 0</option>
+            <option id="D">m &lt; 0</option>
             <answer>A</answer>
-            <explanation>m &gt; 0 for continuity, m &gt; 1 for differentiability.</explanation>
+            <explanation>For \(f(x) = x^m \sin(1/x)\) at \(x=0\), continuity requires \(\lim_{x \to 0} x^m \sin(1/x) = 0\), which holds for \(m &gt; 0\). Differentiability requires \(\lim_{h \to 0} h^m \sin(1/h)/h = \lim_{h \to 0} h^{m-1} \sin(1/h) = 0\), which requires \(m - 1 &gt; 0 \implies m &gt; 1\). Hence \(0 &lt; m \le 1\) ensures continuity but fails differentiability.</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q99.svg</explanationImage>
         </question>
         <question>
@@ -1092,72 +1164,81 @@
             <option id="A">e - 1</option>
             <option id="B">1 / (e - 1)</option>
             <option id="C">log(e-1)</option>
+            <option id="D">e</option>
             <answer>A</answer>
-            <explanation>f'(c) = (log e - log 1)/(e - 1) = 1/(e-1). 1/c = 1/(e-1) =&gt; c = e-1.</explanation>
+            <explanation>By Lagrange's Mean Value Theorem for \(f(x) = \log x\) on \([1, e]\), there exists \(c \in (1, e)\) such that \(f'(c) = \frac{\log e - \log 1}{e - 1} = \frac{1}{e - 1}\). Since \(f'(x) = 1/x\), we get \(1/c = 1/(e - 1)\), which gives \(c = e - 1\).</explanation>
         </question>
         <question>
             <text>If f(x) is differentiable and f(x+y) = f(x)f(y) with f'(0)=k, then f'(x) = :</text>
             <option id="A">k f(x)</option>
             <option id="B">f(x)</option>
             <option id="C">k x</option>
+            <option id="D">k / f(x)</option>
             <answer>A</answer>
-            <explanation>Definition of derivative leads to f'(x) = f(x) lim (f(h)-1)/h.</explanation>
+            <explanation>Using the given functional equation \(f(x+y) = f(x)f(y)\), the derivative from first principles is \(f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h} = f(x) \lim_{h \to 0} \frac{f(h) - 1}{h}\). Since \(f'(0) = k\), this limit evaluates to \(k f(x)\), which gives the correct derivative value.</explanation>
         </question>
         <question>
             <text>Check differentiability of f(x) = min(x, x^2):</text>
             <option id="A">Not differentiable at 0, 1</option>
             <option id="B">Not differentiable at 1 only</option>
             <option id="C">Everywhere differentiable</option>
+            <option id="D">Not differentiable at 0 only</option>
             <answer>A</answer>
-            <explanation>Function changes from x^2 to x at 0 and 1.</explanation>
+            <explanation>To check the differentiability of \(f(x) = \min(x, x^2)\), we find the intersection points of \(y = x\) and \(y = x^2\), which are \(x = 0\) and \(x = 1\). The function switches definitions at these points, creating sharp corners where left-hand and right-hand derivatives differ. Therefore, the function is not differentiable at \(x = 0\) and \(x = 1\).</explanation>
         </question>
         <question>
             <text>If y = (sin x + cos x) / (sin x - cos x), then dy/dx is:</text>
             <option id="A">-2 / (sin x - cos x)^2</option>
             <option id="B">2 / (sin x - cos x)^2</option>
             <option id="C">1 / (sin x - cos x)^2</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Quotient rule simplification.</explanation>
+            <explanation>Given \(y = \frac{\sin x + \cos x}{\sin x - \cos x}\), we can rewrite it as \(-\tan(x + \pi/4)\) or apply the quotient rule directly. The derivative simplifies using trigonometric identities to \(\frac{-2}{(\sin x - \cos x)^2}\).</explanation>
         </question>
         <question>
             <text>If y = sec^{-1}( (x+1)/(x-1) ) + sin^{-1}( (x-1)/(x+1) ), dy/dx is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">pi/2</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>sec^{-1} z = cos^{-1}(1/z). Sum is cos^{-1} + sin^{-1} = pi/2 (constant).</explanation>
+            <explanation>Using inverse trigonometric properties, \(\sec^{-1}\left(\frac{x+1}{x-1}\right) = \cos^{-1}\left(\frac{x-1}{x+1}\right)\). The expression becomes \(\cos^{-1}\left(\frac{x-1}{x+1}\right) + \sin^{-1}\left(\frac{x-1}{x+1}\right)\), which is identically equal to \(\frac{\pi}{2}\) for all valid \(x\). The derivative of a constant is \(0\).</explanation>
         </question>
         <question>
             <text>If f(x) = |x|^3, then f''(0) is:</text>
             <option id="A">0</option>
             <option id="B">6</option>
             <option id="C">Does not exist</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>f(x) = x^3 for x&gt;0, -x^3 for x&lt;0. f'(x)=3x^2, -3x^2. f''(x)=6x, -6x. Both 0 at x=0.</explanation>
+            <explanation>For \(f(x) = |x|^3\), the function can be expressed piecewise as \(x^3\) for \(x \ge 0\) and \(-x^3\) for \(x &lt; 0\). Successive differentiation yields the first derivative \(\pm 3x^2\) and second derivative \(\pm 6x\). Evaluating at \(x = 0\) gives \(0\) from both left and right limits, so \(f''(0) = 0\).</explanation>
         </question>
         <question>
             <text>Calculate d/dx of (log x)^{log x}:</text>
             <option id="A">(log x)^{log x} [ (1 + log(log x)) / x ]</option>
             <option id="B">(log x)^{log x} / x</option>
             <option id="C">log x / x</option>
+            <option id="D">1 / x</option>
             <answer>A</answer>
-            <explanation>log y = log x * log(log x). Differentiate.</explanation>
+            <explanation>Taking natural logarithms on both sides of \(y = (\log x)^{\log x}\) gives \(\log y = \log x \cdot \log(\log x)\). Differentiating implicitly with respect to \(x\) using the product rule gives \(\frac{1}{y}\frac{dy}{dx} = \frac{\log(\log x)}{x} + \frac{1}{x}\), which rearranges to \((\log x)^{\log x} \frac{1 + \log(\log x)}{x}\).</explanation>
         </question>
         <question>
             <text>Continuity of f(x) = [x] + [-x]:</text>
             <option id="A">All real excluding integers</option>
             <option id="B">Everywhere</option>
             <option id="C">Nowhere</option>
+            <option id="D">Only at integers</option>
             <answer>A</answer>
-            <explanation>f(x) = -1 for x not int, 0 for x int.</explanation>
+            <explanation>The greatest integer function satisfies \([x] + [-x] = 0\) when \(x\) is an integer and \(-1\) when \(x\) is not an integer. Since the function is constant between integers and experiences jump discontinuities at every integer, it is continuous for all real numbers excluding integers.</explanation>
         </question>
         <question>
             <text>If y = tan^{-1} x, calculate d^2y/dx^2 in terms of y alone:</text>
             <option id="A">-sin 2y cos^2 y</option>
             <option id="B">sin 2y</option>
             <option id="C">-sin 2y</option>
+            <option id="D">cos^2 y</option>
             <answer>A</answer>
-            <explanation>x = tan y. dx/dy = sec^2 y. dy/dx = cos^2 y. d/dy(cos^2 y) * dy/dx = -sin 2y * cos^2 y.</explanation>
+            <explanation>Letting \(x = \tan y\), we find \(\frac{dx}{dy} = \sec^2 y\) and \(\frac{dy}{dx} = \cos^2 y\). Differentiating with respect to \(y\) using the chain rule gives \(\frac{d^2y}{dx^2} = \frac{d}{dy}(\cos^2 y) \cdot \frac{dy}{dx} = -2\cos y \sin y \cdot \cos^2 y = -\sin 2y \cos^2 y\).</explanation>
         </question>
         <question>
             <text>If f(x) = { k x^2, x &lt;= 2 ; 3, x &gt; 2 } is continuous at x=2, k = :</text>
@@ -1166,30 +1247,34 @@
             <option id="C">3</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>4k = 3.</explanation>
+            <explanation>For the piecewise function to be continuous at \(x = 2\), the left-hand limit \(\lim_{x \to 2^-} kx^2 = 4k\) must equal the right-hand limit and value at \(x &gt; 2\), which is \(3\). Equating \(4k = 3\) gives \(k = 3/4\).</explanation>
         </question>
         <question>
             <text>If y = (x + sqrt(x^2 - 1))^n, then (x^2 - 1)y'' + xy' - n^2y = :</text>
             <option id="A">0</option>
             <option id="B">n^2</option>
             <option id="C">1</option>
+            <option id="D">x^2 - 1</option>
             <answer>A</answer>
-            <explanation>Standard recurrence relation for this function.</explanation>
+            <explanation>This is a standard higher-order differential equation associated with functions of the form \(y = (x + \sqrt{x^2 - 1})^n\). Successive differentiation and application of Chebyshev polynomial recurrence relations eliminates arbitrary terms to yield the standard differential identity \((x^2 - 1)y'' + xy' - n^2y = 0\).</explanation>
         </question>
         <question>
             <text>Parametric d^2y/dx^2 for x = f(t), y = g(t) involves:</text>
             <option id="A">[ (dx/dt)(d^2y/dt^2) - (dy/dt)(d^2x/dt^2) ] / (dx/dt)^3</option>
             <option id="B">(d^2y/dt^2) / (d^2x/dt^2)</option>
+            <option id="C">(dx/dt) / (d^2y/dt^2)</option>
+            <option id="D">[ (dx/dt)(dy/dt) ] / (d^2x/dt^2)^2</option>
             <answer>A</answer>
-            <explanation>Chain rule applied to dy/dx.</explanation>
+            <explanation>By parametric differentiation rules, \(\frac{dy}{dx} = \frac{g'(t)}{f'(t)}\). Differentiating again with respect to \(x\) via the chain rule yields \(\frac{d^2y}{dx^2} = \frac{d}{dt}\left(\frac{\dot{y}}{\dot{x}}\right) \frac{dt}{dx} = \frac{\dot{x}\ddot{y} - \dot{y}\ddot{x}}{\dot{x}^3}\), where dots denote derivatives with respect to \(t\).</explanation>
         </question>
         <question>
             <text>Derivative of |x-2|^2 at x=2:</text>
             <option id="A">0</option>
             <option id="B">2</option>
             <option id="C">Does not exist</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>|z|^2 = z^2. Function is (x-2)^2, smooth at 2.</explanation>
+            <explanation>Using the absolute value property, \(|x-2|^2 = (x-2)^2 = x^2 - 4x + 4\) for all real \(x\). Since this is a polynomial expression, it is everywhere differentiable, and its derivative evaluated at \(x = 2\) evaluates to \(2(2) - 4 = 0\).</explanation>
         </question>
         <question>
             <text>Limit (x-&gt;0) (e^x - 1) / x = :</text>
@@ -1198,39 +1283,43 @@
             <option id="C">e</option>
             <option id="D">log e</option>
             <answer>A</answer>
-            <explanation>Standard limit definition of e.</explanation>
+            <explanation>The limit \(\lim_{x \to 0} \frac{e^x - 1}{x}\) is a standard fundamental limit in calculus representing the derivative of \(e^x\) at \(x = 0\), which evaluates directly to \(1\). Alternatively, applying L'Hôpital's rule yields \(\lim_{x \to 0} \frac{e^x}{1} = 1\).</explanation>
         </question>
         <question>
             <text>RHS of MVT for f(x) = x^2 - x - 1 in [-1, 1]:</text>
             <option id="A">-1</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>(f(1) - f(-1)) / 2 = (-1 - 1) / 2 = -1.</explanation>
+            <explanation>According to Lagrange's Mean Value Theorem, the slope of the secant line is given by \(\frac{f(b) - f(a)}{b - a}\). For \(f(x) = x^2 - x - 1\) on \([-1, 1]\), \(f(1) = -1\) and \(f(-1) = 1\), giving \(\frac{-1 - 1}{1 - (-1)} = \frac{-2}{2} = -1\).</explanation>
         </question>
         <question>
             <text>If f(x) = { e^x, x &lt;= 0 ; ax + b, x &gt; 0 } is differentiable at x=0, then:</text>
             <option id="A">a=1, b=1</option>
             <option id="B">a=1, b=0</option>
             <option id="C">a=0, b=1</option>
+            <option id="D">a=0, b=0</option>
             <answer>A</answer>
-            <explanation>Continuous (b=1) and equal derivatives (a=1).</explanation>
+            <explanation>For \(f(x)\) to be differentiable at \(x = 0\), it must first be continuous, so \(\lim_{x \to 0^-} e^x = \lim_{x \to 0^+} (ax + b) \implies 1 = b\). Equating left-hand and right-hand derivatives gives \(e^0 = a \implies a = 1\), confirming \(a = 1, b = 1\).</explanation>
         </question>
         <question>
             <text>Number of points of discontinuity for f(x) = 1 / log |x| :</text>
             <option id="A">3 (0, 1, -1)</option>
             <option id="B">1 (0)</option>
             <option id="C">2 (1, -1)</option>
+            <option id="D">4 (0, 1, -1, 2)</option>
             <answer>A</answer>
-            <explanation>log 0 is def, log 1 is 0 (denom 0).</explanation>
+            <explanation>The function \(f(x) = \frac{1}{\log |x|}\) is undefined wherever the logarithmic argument is non-positive or zero (\(|x| = 0 \implies x = 0\)) or where the denominator equals zero (\(\log |x| = 0 \implies |x| = 1 \implies x = \pm 1\)). Thus, exactly 3 points of discontinuity exist: \(0, 1, -1\).</explanation>
         </question>
         <question>
             <text>If y = sin(log x), find d^2y/dx^2 + (1/x)dy/dx + (1/x^2)y :</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">x</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Standard ODE form for sin(log x).</explanation>
+            <explanation>For \(y = \sin(\log x)\), successive differentiation using the chain rule gives \(\frac{dy}{dx} = \frac{\cos(\log x)}{x}\) and \(\frac{d^2y}{dx^2} = \frac{-\sin(\log x) - \cos(\log x)}{x^2}\). Substituting these into the given expression yields identically \(0\).</explanation>
             <explanationImage>/question-images/enriched/continuity_and_differentiability/continuity_and_differentiability_q117.svg</explanationImage>
         </question>
         <question>
@@ -1238,24 +1327,29 @@
             <option id="A">Continuous</option>
             <option id="B">Discontinuous</option>
             <option id="C">Depends on side</option>
+            <option id="D">Nowhere differentiable</option>
             <answer>A</answer>
-            <explanation>0 * [-1] = 0 and 0 * [0] = 0.</explanation>
+            <explanation>At \(x = 0\), the limit \(\lim_{x \to 0} x[x] = 0\) because the greatest integer function \([x]\) remains bounded within \([-1, 0)\) in a small left neighborhood. Since the limit equals the functional value \(f(0) = 0\), the function is continuous at \(x = 0\).</explanation>
         </question>
         <question>
             <text>If f(x) = x^2 / |x| for x != 0 and 0 for x = 0, f'(0) = :</text>
             <option id="A">Does not exist (LHD=-1, RHD=1)</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>f(x) = -x for x&lt;0, x for x&gt;0. Standard |x| behavior.</explanation>
+            <explanation>For \(f(x) = \frac{x^2}{|x|}\), rewriting yields \(f(x) = -x\) for \(x &lt; 0\) and \(f(x) = x\) for \(x &gt; 0\). The left-hand derivative at \(0\) is \(-1\) while the right-hand derivative is \(1\). Since LHD \(
+eq\) RHD, the derivative does not exist.</explanation>
         </question>
         <question>
             <text>Highest power of (x-a) that divides f(x) if f(a)=f'(a)=...f^{(n-1)}(a)=0:</text>
             <option id="A">At least n</option>
             <option id="B">Exactly n</option>
             <option id="C">n-1</option>
+            <option id="D">n+1</option>
             <answer>A</answer>
-            <explanation>Taylor expansion properties.</explanation>
+            <explanation>By Taylor's theorem, if a function \(f(x)\) has derivatives up to order \(n-1\) vanishing at \(x = a\) while \(f^{(n)}(a) 
+eq 0\), then \((x-a)^n\) divides the function expansion precisely, meaning the highest guaranteed factor power is at least \(n\).</explanation>
         </question>
     </hard>
 </chapter>

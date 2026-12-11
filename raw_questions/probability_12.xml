@@ -6,203 +6,234 @@
             <option id="A">2/3</option>
             <option id="B">1/2</option>
             <option id="C">1/3</option>
+            <option id="D">3/5</option>
             <answer>A</answer>
-            <explanation>P(A|B) = P(A \cap B) / P(B) = 0.2 / 0.3 = 2/3.</explanation>
+            <explanation>By definition of conditional probability, $P(A|B) = \frac{P(A \cap B)}{P(B)}$. Substituting $P(A \cap B) = 0.2$ and $P(B) = 0.3$ yields $\frac{0.2}{0.3} = \frac{2}{3}$.</explanation>
         </question>
         <question>
             <text>Events A and B are independent if P(A \cap B) is equal to:</text>
             <option id="A">P(A) * P(B)</option>
             <option id="B">P(A) + P(B)</option>
             <option id="C">P(A) / P(B)</option>
+            <option id="D">P(A) - P(B)</option>
             <answer>A</answer>
-            <explanation>Definition of independent events.</explanation>
+            <explanation>By definition, two events A and B are independent if and only if the probability of their simultaneous occurrence equals the product of their individual probabilities, i.e., \(P(A \cap B) = P(A) \cdot P(B)\). Distractors mistake this for mutually exclusive events where the intersection is zero or addition of probabilities.</explanation>
         </question>
         <question>
             <text>If P(A|B) = P(A), then events A and B are:</text>
             <option id="A">Independent</option>
             <option id="B">Dependent</option>
             <option id="C">Mutually Exclusive</option>
+            <option id="D">Complementary</option>
             <answer>A</answer>
-            <explanation>Condition of occurrence of one doesn't affect the other.</explanation>
+            <explanation>Conditional probability \(P(A|B) = P(A)\) signifies that the occurrence of event B has no influence on the likelihood of event A, which is the foundational definition of statistical independence. If they were dependent, conditional probability would differ from the marginal probability.</explanation>
         </question>
         <question>
             <text>P(A \cup B) = P(A) + P(B) - P(A \cap B). Is this always true?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Only for independent events</option>
+            <option id="D">Only for mutually exclusive events</option>
             <answer>A</answer>
-            <explanation>General addition theorem of probability.</explanation>
+            <explanation>The general addition theorem states that \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\) holds universally for any two events in a sample space, regardless of whether they are independent or mutually exclusive. Students often mistakenly restrict this formula to non-intersecting sets, assuming 'Yes' only under special conditions.</explanation>
         </question>
         <question>
             <text>If A and B are mutually exclusive, then P(A \cap B) is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">0.5</option>
+            <option id="D">P(A) * P(B)</option>
             <answer>A</answer>
-            <explanation>Mutually exclusive means they cannot happen together.</explanation>
+            <explanation>Mutually exclusive events cannot occur simultaneously, meaning their intersection is the empty set \(\phi\), hence \(P(A \cap B) = 0\). Confusing this with independent events leads to incorrect product evaluations like 1 or 0.5.</explanation>
         </question>
         <question>
             <text>Total probability of all outcomes in a sample space is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">Infinity</option>
+            <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>Sum of probabilities of elementary events.</explanation>
+            <explanation>According to the axiomatic definition of probability, the sum of the probabilities of all elementary outcomes comprising the entire sample space \(S\) is identically equal to \(1\). Any other sum violates fundamental probability axioms.</explanation>
         </question>
         <question>
             <text>Conditional probability P(A|A) is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">P(A)</option>
+            <option id="D">1 - P(A)</option>
             <answer>A</answer>
-            <explanation>P(A \cap A) / P(A) = P(A) / P(A) = 1.</explanation>
+            <explanation>Conditional probability is defined as \(P(A|A) = \frac{P(A \cap A)}{P(A)} = \frac{P(A)}{P(A)} = 1\), provided \(P(A) \neq 0\). Given that event A has already occurred, the probability of A occurring is certain.</explanation>
         </question>
         <question>
             <text>Bayes' Theorem is used for finding ____ probabilities.</text>
             <option id="A">Posterior</option>
             <option id="B">Prior</option>
             <option id="C">Simple</option>
+            <option id="D">Marginal</option>
             <answer>A</answer>
-            <explanation>Updating probability based on new evidence.</explanation>
+            <explanation>Bayes' Theorem is used to compute posterior probabilities by updating prior probabilities using incoming evidence and conditional likelihoods. This forms the cornerstone of inverse probability problems in JEE.</explanation>
         </question>
         <question>
             <text>A random variable is a function that assigns ____ to each outcome.</text>
             <option id="A">Real number</option>
             <option id="B">Complex number</option>
             <option id="C">Text</option>
+            <option id="D">Empty set</option>
             <answer>A</answer>
-            <explanation>Mapping from sample space to R.</explanation>
+            <explanation>By definition in NCERT Class 12 Probability, a random variable is a real-valued function $X: S \to \mathbb{R}$ whose domain is the sample space $S$ of a random experiment and codomain is the set of real numbers. Complex numbers, text strings, and empty sets do not form the range of a standard random variable.</explanation>
         </question>
         <question>
             <text>In a coin toss, probability of Head given Tail has already occurred (single toss) is:</text>
             <option id="A">0</option>
             <option id="B">0.5</option>
             <option id="C">1</option>
+            <option id="D">0.25</option>
             <answer>A</answer>
-            <explanation>Outcomes are mutually exclusive in a single toss.</explanation>
+            <explanation>In a single coin toss, Head ($H$) and Tail ($T$) are mutually exclusive events, so $H \cap T = \emptyset$ and $P(H \mid T) = \frac{P(H \cap T)}{P(T)} = 0$. Confusing disjoint events with independent tosses leads to wrong values like $0.5$, $0.25$, or $1$.</explanation>
         </question>
         <question>
             <text>Two cards are drawn. If first is not replaced, probability of second depends on first. This is ____ events.</text>
             <option id="A">Dependent</option>
             <option id="B">Independent</option>
+            <option id="C">Mutually exclusive</option>
+            <option id="D">Equally likely</option>
             <answer>A</answer>
-            <explanation>Conditional probability changes due to removal of card.</explanation>
+            <explanation>When two cards are drawn without replacement, the total number of remaining cards decreases from $52$ to $51$, so $P(B \mid A) \ne P(B)$ and the events are dependent. Independent events require $P(B \mid A) = P(B)$ (such as drawing with replacement), whereas mutually exclusive and equally likely describe different properties.</explanation>
         </question>
         <question>
             <text>P(not A) is equal to:</text>
             <option id="A">1 - P(A)</option>
             <option id="B">P(A)</option>
             <option id="C">0</option>
+            <option id="D">1 + P(A)</option>
             <answer>A</answer>
-            <explanation>Probability of complement.</explanation>
+            <explanation>Since an event $A$ and its complement $\text{not } A$ ($A'$) are mutually exclusive and exhaustive, $P(A) + P(A') = 1$, which gives $P(\text{not } A) = 1 - P(A)$. Options B, C, and D ($1 + P(A)$) violate the fundamental axiom that total probability equals $1$.</explanation>
         </question>
         <question>
             <text>If A \subset B, then P(A|B) is:</text>
             <option id="A">P(A) / P(B)</option>
             <option id="B">P(B) / P(A)</option>
             <option id="C">1</option>
+            <option id="D">P(A) * P(B)</option>
             <answer>A</answer>
-            <explanation>A \cap B = A, so P(A \cap B)/P(B) = P(A)/P(B).</explanation>
+            <explanation>Since $A \subset B$, the intersection is $A \cap B = A$. By the definition of conditional probability, $P(A|B) = \frac{P(A \cap B)}{P(B)} = \frac{P(A)}{P(B)}$ for $P(B) &gt; 0$. Inverting to $\frac{P(B)}{P(A)}$ or equating to $1$ confuses $P(A|B)$ with $P(B|A) = 1$, while $P(A) \cdot P(B)$ falsely assumes independence.</explanation>
         </question>
         <question>
             <text>The value of probability always lies between:</text>
             <option id="A">0 and 1 inclusive</option>
             <option id="B">-1 and 1</option>
             <option id="C">0 and infinity</option>
+            <option id="D">0 and 1 exclusive</option>
             <answer>A</answer>
-            <explanation>Axiomatic property.</explanation>
+            <explanation>By the axioms of probability, any event $E$ in a sample space $S$ satisfies $0 \le P(E) \le 1$, where $P(\phi) = 0$ and $P(S) = 1$. Thus, probability values always lie between $0$ and $1$ inclusive. Choosing `0 and 1 exclusive` omits impossible and sure events, while negative numbers or infinity violate probability axioms.</explanation>
         </question>
         <question>
             <text>If events A1, A2, ..., An are a partition of S, then sum of P(Ai) is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">n</option>
+            <option id="D">1/n</option>
             <answer>A</answer>
-            <explanation>Partition covers the entire sample space exactly once.</explanation>
+            <explanation>Events $A_1, A_2, \dots, A_n$ partition sample space $S$ when they are pairwise disjoint and collectively exhaustive ($\bigcup_{i=1}^n A_i = S$). By finite additivity and normalization, $\sum_{i=1}^n P(A_i) = P(S) = 1$. Options like $n$ or $1/n$ confuse the total probability over the partition with the number of events or individual equal probabilities.</explanation>
         </question>
         <question>
             <text>Multiplication theorem for two events: P(A \cap B) = :</text>
             <option id="A">P(A) * P(B|A)</option>
             <option id="B">P(A) + P(B)</option>
+            <option id="C">P(A) * P(B)</option>
+            <option id="D">P(A) / P(B|A)</option>
             <answer>A</answer>
-            <explanation>Derived from conditional probability formula.</explanation>
+            <explanation>From the conditional probability formula $P(B|A) = \frac{P(A \cap B)}{P(A)}$ for $P(A) &gt; 0$, rearranging yields the general multiplication theorem $P(A \cap B) = P(A) \cdot P(B|A)$. Using $P(A) \cdot P(B)$ applies only when $A$ and $B$ are independent, while $P(A) + P(B)$ or $P(A) / P(B|A)$ misapplies addition or division.</explanation>
         </question>
         <question>
             <text>If P(A) = 0.8 and P(B|A) = 0.5, then P(A \cap B) is:</text>
             <option id="A">0.4</option>
             <option id="B">1.3</option>
             <option id="C">0.3</option>
+            <option id="D">0.625</option>
             <answer>A</answer>
-            <explanation>0.8 * 0.5 = 0.4.</explanation>
+            <explanation>Applying the multiplication theorem of probability, $P(A \cap B) = P(A) \cdot P(B|A) = 0.8 \times 0.5 = 0.4$. Distractors $1.3$ ($0.8 + 0.5$), $0.3$ ($0.8 - 0.5$), and $0.625$ ($0.5 / 0.8$) arise from adding, subtracting, or dividing the given probabilities instead of multiplying.</explanation>
         </question>
         <question>
             <text>A and B are independent. P(A)=0.3, P(B)=0.4. P(A \cap B) is:</text>
             <option id="A">0.12</option>
             <option id="B">0.7</option>
             <option id="C">0.1</option>
+            <option id="D">0.58</option>
             <answer>A</answer>
-            <explanation>0.3 * 0.4 = 0.12.</explanation>
+            <explanation>Since $A$ and $B$ are independent events, $P(A \cap B) = P(A) \cdot P(B) = 0.3 \times 0.4 = 0.12$. Adding gives $0.7$, subtracting gives $0.1$, and $0.58$ ($0.3 + 0.4 - 0.12$) corresponds to the union $P(A \cup B)$ rather than the intersection.</explanation>
         </question>
         <question>
             <text>Probability of an impossible event is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Undefined</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Empty set has measure 0.</explanation>
+            <explanation>An impossible event corresponds to the empty set $\phi$, which contains zero favorable outcomes in the sample space $S$. Hence, $P(\phi) = \frac{0}{n(S)} = 0$. Choosing $1$ mistakes it for a sure event, while $-1$ or `Undefined` violates the non-negativity and closure axioms of probability.</explanation>
         </question>
         <question>
             <text>Probability of a sure event is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">0.99</option>
+            <option id="D">100</option>
             <answer>A</answer>
-            <explanation>Sample space has measure 1.</explanation>
+            <explanation>A sure (certain) event encompasses the entire sample space $S$, so every possible outcome is favorable and $n(E) = n(S)$. Therefore, $P(S) = \frac{n(S)}{n(S)} = 1$. Selecting $0$ describes an impossible event, $0.99$ falls short of certainty, and $100$ confuses probability with percentage.</explanation>
         </question>
         <question>
             <text>If A and B are independent, then not A and B are ____.</text>
             <option id="A">Independent</option>
             <option id="B">Dependent</option>
+            <option id="C">Mutually exclusive</option>
+            <option id="D">Equally likely</option>
             <answer>A</answer>
-            <explanation>Property of independent events.</explanation>
+            <explanation>Since $A$ and $B$ are independent, $P(A \cap B) = P(A)P(B)$, so $P(A' \cap B) = P(B) - P(A \cap B) = P(B)(1 - P(A)) = P(A')P(B)$. Thus $A'$ (not $A$) and $B$ are also independent, whereas mutually exclusive events with nonzero probabilities are dependent.</explanation>
         </question>
         <question>
             <text>Random variable with finite values is called:</text>
             <option id="A">Discrete</option>
             <option id="B">Continuous</option>
             <option id="C">Infinite</option>
+            <option id="D">Deterministic</option>
             <answer>A</answer>
-            <explanation>Counts outcomes.</explanation>
+            <explanation>A random variable that takes only a finite or countably infinite set of isolated values is called a discrete random variable. In contrast, a continuous random variable takes uncountably many values over an interval, and a deterministic variable has no randomness.</explanation>
         </question>
         <question>
             <text>P(X = x) for all possible x in discrete random variable is called:</text>
             <option id="A">Probability Distribution</option>
             <option id="B">Mean</option>
             <option id="C">Variance</option>
+            <option id="D">Standard Deviation</option>
             <answer>A</answer>
-            <explanation>Description of probabilities for each value.</explanation>
+            <explanation>The collection of probabilities $P(X = x)$ assigned to each possible value $x$ of a discrete random variable $X$ forms its probability distribution, satisfying $\sum P(X = x) = 1$. Mean, variance, and standard deviation are summary numerical parameters computed from this distribution.</explanation>
         </question>
         <question>
             <text>Two events are independent if they ____.</text>
             <option id="A">Do not affect each other</option>
             <option id="B">Cannot happen together</option>
+            <option id="C">Have equal probabilities</option>
+            <option id="D">Form the entire sample space</option>
             <answer>A</answer>
-            <explanation>Conceptual definition.</explanation>
+            <explanation>Two events $A$ and $B$ are independent if the occurrence of one does not affect the probability of the other, i.e., $P(A \cap B) = P(A)P(B)$, whereas mutually exclusive events ($A \cap B = \emptyset$) are generally dependent when both have nonzero probabilities.</explanation>
         </question>
         <question>
             <text>P(B|A) exists only if P(A) is ____.</text>
             <option id="A">Not equal to 0</option>
             <option id="B">Equal to 0</option>
             <option id="C">Greater than 1</option>
+            <option id="D">Independent of P(B)</option>
             <answer>A</answer>
-            <explanation>Division by zero is undefined.</explanation>
+            <explanation>Conditional probability P(B|A) is defined as \frac{P(A \cap B)}{P(A)}. Since division by zero is undefined, this conditional probability exists only if P(A) \neq 0, while zero probability causes undefined division and impossible probabilities.</explanation>
         </question>
         <question>
             <text>Sum of probability of an event and its complement is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
+            <option id="C">-1</option>
+            <option id="D">P(A) - P(A')</option>
             <answer>A</answer>
-            <explanation>P(A) + P(A') = 1.</explanation>
+            <explanation>For any event $A$ and its complement $A'$, the sum of their probabilities is identically 1 because they form a mutually exclusive and exhaustive partition of the sample space, satisfying foundational probability axioms.</explanation>
         </question>
         <question>
             <text>If A and B are independent, P(A \cup B) = :</text>
@@ -211,7 +242,7 @@
             <option id="C">1 - P(A')P(B')</option>
             <option id="D">Both A and C</option>
             <answer>D</answer>
-            <explanation>Calculated from independence properties.</explanation>
+            <explanation>For independent events A and B, $P(A \cup B) = P(A) + P(B) - P(A)P(B)$. Using $P(A \cap B) = P(A)P(B)$ and $1 - P(A \cup B) = P(A')P(B') \implies P(A \cup B) = 1 - P(A')P(B')$, both expressions in A and C are identically correct representations.</explanation>
         </question>
         <question>
             <text>Which of the following can NOT be a probability?</text>
@@ -220,99 +251,115 @@
             <option id="C">0.7</option>
             <option id="D">1.0</option>
             <answer>A</answer>
-            <explanation>Probability cannot be negative.</explanation>
+            <explanation>By definition of axiomatic probability, the probability of any event must lie in the closed interval [0, 1]. A negative value like -0.1 is invalid and cannot be a probability, making negative values impossible probabilities.</explanation>
         </question>
         <question>
             <text>Multiplication theorem for 3 events: P(A \cap B \cap C) = :</text>
             <option id="A">P(A) P(B|A) P(C|A \cap B)</option>
             <option id="B">P(A) P(B) P(C)</option>
+            <option id="C">P(A) + P(B|A) + P(C|A \cap B)</option>
+            <option id="D">P(A) P(B|A) P(C|B)</option>
             <answer>A</answer>
-            <explanation>Chain rule of probability.</explanation>
+            <explanation>The multiplication theorem for three events states that P(A \cap B \cap C) = P(A) P(B|A) P(C|A \cap B). This sequential conditioning correctly breaks down the joint probability into conditional components, unlike independent product assumptions.</explanation>
         </question>
         <question>
             <text>Condition for Bayes' Theorem involves mutually ____ and ____ events.</text>
             <option id="A">Exclusive, Exhaustive</option>
             <option id="B">Independent, Simple</option>
+            <option id="C">Dependent, Uniform</option>
+            <option id="D">Symmetric, Marginal</option>
             <answer>A</answer>
-            <explanation>A partition of the sample space.</explanation>
+            <explanation>Bayes' Theorem requires a partition of the sample space, which means the conditioning events must be mutually exclusive and exhaustive. These foundational properties ensure total probability rules apply correctly. Independent and simple events incorrectly specify the structure, while dependent properties confuse exclusivity with correlation, and symmetric properties mistake disjoint properties for conditional equality.</explanation>
         </question>
         <question>
             <text>Expected value of a random variable is also known as:</text>
             <option id="A">Mean</option>
             <option id="B">Median</option>
             <option id="C">Variance</option>
+            <option id="D">Standard Deviation</option>
             <answer>A</answer>
-            <explanation>Weighted average of outcomes.</explanation>
+            <explanation>The expected value \(E(X)\) of a discrete random variable is the probability-weighted sum of all possible values, representing the theoretical average or mean of the distribution. Median refers to the middle value of ordered data, variance measures dispersion or spread around the mean, and standard deviation measures standardized asymmetry.</explanation>
         </question>
         <question>
             <text>Variance of X is E(X^2) - [E(X)]^2. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only valid for uniform distributions</option>
+            <option id="D">Requires mutually exclusive events</option>
             <answer>A</answer>
-            <explanation>Standard formula for variance.</explanation>
+            <explanation>The standard computational formula for the variance of a random variable is derived from \(\text{Var}(X) = E[(X - E(X))^2] = E(X^2) - [E(X)]^2\). This identity simplifies variance calculations in probability distributions, making the statement TRUE. Options B, C, and D represent false assertions arising from incorrect algebraic expectation expansions or sign confusions.</explanation>
         </question>
         <question>
             <text>If A and B are independent, P(A \cap B') = :</text>
             <option id="A">P(A) P(B')</option>
             <option id="B">P(A) - P(B)</option>
+            <option id="C">P(A) + P(B')</option>
+            <option id="D">P(A|B')</option>
             <answer>A</answer>
-            <explanation>Property of independence with complements.</explanation>
+            <explanation>For independent events \(A\) and \(B\), the event \(A\) and the complement \(B'\) are also independent, so \(P(A \cap B') = P(A)P(B')\). This follows directly from the definition of independence and complement set identities. Subtracting probabilities incorrectly alters the relation, adding them violates set theory, and conditional probability uses different foundations instead of simple multiplication.</explanation>
         </question>
         <question>
             <text>In probability distribution, sum of all p_i is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">Depends on X</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Required condition for a valid PMF.</explanation>
+            <explanation>For any valid probability mass function (PMF), the sum of probabilities of all possible outcomes in the sample space must equal 1, satisfying the normalization axiom. A sum of 1 correctly represents total certainty, whereas 0 or variable dependencies violate total probability laws.</explanation>
         </question>
         <question>
             <text>A coin is tossed thrice. Number of elements in sample space is:</text>
             <option id="A">8</option>
             <option id="B">6</option>
             <option id="C">3</option>
+            <option id="D">9</option>
             <answer>A</answer>
-            <explanation>2^3 = 8.</explanation>
+            <explanation>When a coin is tossed thrice, each toss has 2 outcomes (Head or Tail). By the fundamental counting principle, the total number of elements in the sample space is \(2^3 = 8\). Values like 6 or 3 arise from incorrect addition or permutation confusion.</explanation>
         </question>
         <question>
             <text>Probability of getting 7 in a single throw of a die is:</text>
             <option id="A">0</option>
             <option id="B">1/6</option>
             <option id="C">1</option>
+            <option id="D">7/6</option>
             <answer>A</answer>
-            <explanation>Outcomes are {1,2,3,4,5,6}.</explanation>
+            <explanation>A standard single die has faces numbered 1 through 6. Since 7 is not present in the sample space \(\{1, 2, 3, 4, 5, 6\}\), getting a 7 is an impossible event with probability 0, while 1/6 or 1 misapply face counts to impossible events.</explanation>
         </question>
         <question>
             <text>P(E) = n(E) / n(S) is only for ____ outcomes.</text>
             <option id="A">Equally likely</option>
             <option id="B">Any</option>
             <option id="C">Mutually exclusive</option>
+            <option id="D">Independent</option>
             <answer>A</answer>
-            <explanation>Classical definition assumption.</explanation>
+            <explanation>The classical definition \(P(E) = \frac{n(E)}{n(S)}\) assumes that all individual outcomes in the sample space are equally likely. Equally likely outcomes are required, whereas biased or mutually exclusive descriptions do not inherently guarantee uniform probability distribution.</explanation>
         </question>
         <question>
             <text>Conditional probability P(A|B) + P(A'|B) = :</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">P(B)</option>
+            <option id="D">P(A)</option>
             <answer>A</answer>
-            <explanation>Probabilities conditioned on same event behave like regular probabilities.</explanation>
+            <explanation>Conditional probabilities conditioned on the same given event \(B\) satisfy standard probability axioms. Thus, \(P(A|B) + P(A'|B) = 1\) because \(A\) and \(A'\) partition the sample space relative to \(B\).</explanation>
         </question>
         <question>
             <text>Can probability exceed 1?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Only in statistics</option>
+            <option id="D">Only for continuous variables</option>
             <answer>A</answer>
-            <explanation>Maximum value is 1.</explanation>
+            <explanation>By the axiomatic definition of probability, all probabilities are real numbers bounded between 0 and 1 inclusive. Therefore, a probability can never exceed 1, making 'No' correct and exceeding 1 a fundamental violation of Kolmogorov axioms.</explanation>
         </question>
         <question>
             <text>If P(A) = 1, event A is called:</text>
             <option id="A">Sure event</option>
             <option id="B">Impossible event</option>
             <option id="C">Random event</option>
+            <option id="D">Complementary event</option>
             <answer>A</answer>
-            <explanation>Certainty.</explanation>
+            <explanation>When the probability of an event \(A\) is equal to 1, it is certain to occur and is termed a sure event. A sure event represents absolute certainty, whereas impossible events have probability 0 and random events have intermediate probabilities.</explanation>
         </question>
     </easy>
     <medium>
@@ -321,106 +368,126 @@
             <option id="A">0.5</option>
             <option id="B">0.3</option>
             <option id="C">0.7</option>
+            <option id="D">0.8</option>
             <answer>A</answer>
-            <explanation>P(A \cap B) = P(A)+P(B)-P(A \cup B) = 0.5+0.6-0.8 = 0.3. P(A|B) = 0.3/0.6 = 0.5.</explanation>
+            <explanation>Using the addition law \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\), we find \(P(A \cap B) = 0.5 + 0.6 - 0.8 = 0.3\). The conditional probability is \(P(A|B) = \frac{P(A \cap B)}{P(B)} = \frac{0.3}{0.6} = 0.5\), which is correct.</explanation>
         </question>
         <question>
             <text>A and B are independent. P(A) = 1/2, P(B) = 1/3. Find P(A \cup B):</text>
             <option id="A">2/3</option>
             <option id="B">5/6</option>
             <option id="C">1/6</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>P(A \cup B) = 1/2 + 1/3 - (1/2 * 1/3) = 3/6 + 2/6 - 1/6 = 4/6 = 2/3.</explanation>
+            <explanation>For independent events, \(P(A \cup B) = P(A) + P(B) - P(A)P(B)\). Substituting \(P(A) = 1/2\) and \(P(B) = 1/3\), we get \(\frac{1}{2} + \frac{1}{3} - \frac{1}{6} = \frac{4}{6} = \frac{2}{3}\). The value 5/6 incorrectly ignores intersection subtraction.</explanation>
         </question>
         <question>
             <text>Bag I has 3 red, 4 black balls. Bag II has 5 red, 6 black. One ball drawn is red. Prob it came from Bag I:</text>
             <option id="A">33/68</option>
+            <option id="B">15/68</option>
+            <option id="C">3/7</option>
+            <option id="D">5/11</option>
             <answer>A</answer>
-            <explanation>Use Bayes' Theorem. P(B1|R) = (1/2 * 3/7) / (1/2 * 3/7 + 1/2 * 5/11) = (3/7) / (3/7 + 5/11) = (33/77) / (33/77 + 35/77) = 33/68.</explanation>
+            <explanation>Using Bayes' Theorem, the probability that the red ball came from Bag I is given by \(\frac{P(B_1)P(R|B_1)}{P(B_1)P(R|B_1) + P(B_2)P(R|B_2)}\). Substituting the values yields \(\frac{3/7}{3/7 + 5/11} = \frac{33}{68}\), and other fractions represent ratio inversion errors.</explanation>
         </question>
         <question>
             <text>Probability of solving a problem by A is 1/2 and by B is 1/3. If both try independently, prob the problem is solved:</text>
             <option id="A">2/3</option>
             <option id="B">1/6</option>
             <option id="C">5/6</option>
+            <option id="D">1/3</option>
             <answer>A</answer>
-            <explanation>P(Solved) = 1 - P(A' \cap B') = 1 - (1/2 * 2/3) = 1 - 1/3 = 2/3.</explanation>
+            <explanation>The probability that the problem is solved is \(1 - P(\text{none solve}) = 1 - P(A')P(B')\). With \(P(A) = 1/2\) and \(P(B) = 1/3\), we have \(1 - (\frac{1}{2} \times \frac{2}{3}) = 1 - \frac{1}{3} = \frac{2}{3}\), which correctly solves the problem.</explanation>
         </question>
         <question>
             <text>A die is thrown twice. E: sum is 4. F: at least one die shows 2. P(E|F) is:</text>
             <option id="A">1/11</option>
             <option id="B">2/11</option>
             <option id="C">3/36</option>
+            <option id="D">1/36</option>
             <answer>A</answer>
-            <explanation>F = {(2,1),(2,2),(2,3),(2,4),(2,5),(2,6),(1,2),(3,2),(4,2),(5,2),(6,2)}. n(F)=11. E \cap F = {(2,2)}. P(E|F) = 1/11.</explanation>
+            <explanation>The conditioning event \(F\) (at least one die shows 2) contains 11 outcomes. The intersection \(E \cap F\) (sum is 4 and at least one 2) is solely \((2,2)\). Thus, the conditional probability is \(\frac{n(E \cap F)}{n(F)} = \frac{1}{11}\).</explanation>
         </question>
         <question>
             <text>If A and B are such that P(A) &gt; 0 and P(B) != 1, then P(A'|B') = :</text>
             <option id="A">[1 - P(A \cup B)] / P(B')</option>
             <option id="B">1 - P(A|B)</option>
+            <option id="C">P(A') / P(B)</option>
+            <option id="D">P(A \cap B) / P(B)</option>
             <answer>A</answer>
-            <explanation>P(A' \cap B') / P(B') = P((A \cup B)') / P(B').</explanation>
+            <explanation>Using De Morgan's laws and the definition of conditional probability, \(P(A'|B') = \frac{P(A' \cap B')}{P(B')} = \frac{P((A \cup B)')}{P(B')} = \frac{1 - P(A \cup B)}{P(B')}\). This accurately captures the conditional complement relationship.</explanation>
         </question>
         <question>
             <text>Given P(A) = 6/11, P(B) = 5/11, P(A \cup B) = 7/11. Find P(A \cap B):</text>
             <option id="A">4/11</option>
             <option id="B">1/11</option>
             <option id="C">11/11</option>
+            <option id="D">2/11</option>
             <answer>A</answer>
-            <explanation>6/11 + 5/11 - 7/11 = 4/11.</explanation>
+            <explanation>Using the inclusion-exclusion principle \(P(A \cap B) = P(A) + P(B) - P(A \cup B)\), substitution yields \(\frac{6}{11} + \frac{5}{11} - \frac{7}{11} = \frac{4}{11}\). Incorrect options arise from misapplying union or intersection formulas.</explanation>
         </question>
         <question>
             <text>An instructor has 300 easy True/False, 200 difficult T/F, 500 easy MCQ, 400 difficult MCQ. One selected is easy. Prob it is T/F:</text>
             <option id="A">3/8</option>
             <option id="B">5/8</option>
             <option id="C">3/5</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>Total easy = 300 + 500 = 800. Easy T/F = 300. P = 300/800 = 3/8.</explanation>
+            <explanation>Total easy questions = \(300 + 500 = 800\). Easy True/False questions = \(300\). The conditional probability is \(\frac{300}{800} = \frac{3}{8}\). Distractors use total T/F or total questions incorrectly.</explanation>
         </question>
         <question>
             <text>Probability distribution of X: X=0(0.1), 1(k), 2(2k), 3(2k), 4(k). Value of k is:</text>
             <option id="A">0.15</option>
             <option id="B">0.2</option>
             <option id="C">0.25</option>
+            <option id="D">0.1</option>
             <answer>A</answer>
-            <explanation>0.1 + 6k = 1 -&gt; 6k = 0.9 -&gt; k = 0.15.</explanation>
+            <explanation>The sum of all probabilities in a valid distribution must equal 1: \(0.1 + k + 2k + 2k + k = 1 \implies 0.1 + 6k = 1 \implies 6k = 0.9 \implies k = 0.15\). Incorrect choices stem from algebraic errors in summing coefficients.</explanation>
         </question>
         <question>
             <text>Expected value E(X) for X: 0(0.2), 1(0.5), 2(0.3) is:</text>
             <option id="A">1.1</option>
             <option id="B">1.0</option>
             <option id="C">1.2</option>
+            <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>0*0.2 + 1*0.5 + 2*0.3 = 0 + 0.5 + 0.6 = 1.1.</explanation>
+            <explanation>The expected value is calculated as \(E(X) = \sum x_i P(x_i)\). Substituting the given values gives \(0(0.2) + 1(0.5) + 2(0.3) = 0 + 0.5 + 0.6 = 1.1\), which is the weighted average.</explanation>
         </question>
         <question>
             <text>Mean of a distribution is also the ____ parameter of the random variable.</text>
             <option id="A">Central tendency</option>
             <option id="B">Dispersion</option>
+            <option id="C">Standard deviation</option>
+            <option id="D">Variance</option>
             <answer>A</answer>
-            <explanation>Common statistical term.</explanation>
+            <explanation>The mean of a probability distribution represents the center of mass or expected value, which is a fundamental measure of central tendency for the random variable.</explanation>
         </question>
         <question>
             <text>Two events are independent. If P(A|B) = 0.4 and P(B|A) = 0.5, then P(A) is:</text>
             <option id="A">0.4</option>
             <option id="B">0.5</option>
+            <option id="C">0.2</option>
+            <option id="D">0.9</option>
             <answer>A</answer>
-            <explanation>For independent events, P(A|B) = P(A).</explanation>
+            <explanation>For independent events, the conditional probability \(P(A|B)\) is equal to the marginal probability \(P(A)\) because the occurrence of \(B\) provides no information about \(A\). Therefore, \(P(A) = 0.4\).</explanation>
         </question>
         <question>
             <text>If A, B, C are mutually independent, then P(A \cap B \cap C) is:</text>
             <option id="A">P(A)P(B)P(C)</option>
             <option id="B">P(A)+P(B)+P(C)</option>
+            <option id="C">P(A)P(B)+P(C)</option>
+            <option id="D">P(A|B)P(C)</option>
             <answer>A</answer>
-            <explanation>Property of independent collection.</explanation>
+            <explanation>By definition, for mutually independent events \(A\), \(B\), and \(C\), the joint probability of their intersection is the product of their individual probabilities: \(P(A \cap B \cap C) = P(A)P(B)P(C)\).</explanation>
         </question>
         <question>
             <text>A coin is flipped 3 times. X is number of heads. X can take values:</text>
             <option id="A">0, 1, 2, 3</option>
             <option id="B">1, 2, 3</option>
             <option id="C">0, 1, 2</option>
+            <option id="D">0, 1, 2, 3, 4</option>
             <answer>A</answer>
-            <explanation>Possible counts of heads including zero.</explanation>
+            <explanation>When a coin is flipped 3 times, the number of heads \(X\) can range from 0 (all tails) to 3 (all heads), meaning \(X\) takes the discrete integer values \(\{0, 1, 2, 3\}\).</explanation>
         </question>
         <question>
             <text>A fair die is thrown 3 times. Find the probability of getting an even number at least once:</text>
@@ -429,187 +496,232 @@
             <option id="C">3/8</option>
             <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>1 - P(all odd) = 1 - (1/2)^3 = 1 - 1/8 = 7/8.</explanation>
+            <explanation>The probability of getting an even number at least once in 3 throws is \(1 - P(\text{all odd})\). Since \(P(\text{odd}) = 1/2\), we get \(1 - (1/2)^3 = 1 - 1/8 = 7/8\).</explanation>
         </question>
         <question>
             <text>If A and B are independent, P(A \cap B) = 1/6 and P(A') = 2/3. Then P(B) is:</text>
             <option id="A">1/2</option>
             <option id="B">1/3</option>
             <option id="C">1/4</option>
+            <option id="D">2/3</option>
             <answer>A</answer>
-            <explanation>P(A) = 1/3. P(A)P(B) = 1/6 -&gt; (1/3)P(B) = 1/6 -&gt; P(B) = 1/2.</explanation>
+            <explanation>Since \(P(A') = 2/3\), \(P(A) = 1/3\). For independent events, \(P(A \cap B) = P(A)P(B)\), so \(1/6 = (1/3)P(B)\), yielding \(P(B) = 1/2\).</explanation>
         </question>
         <question>
             <text>In a class, 60% students read Hindi, 40% Punjabi, 20% both. Prob a student reads none is:</text>
             <option id="A">20%</option>
             <option id="B">80%</option>
+            <option id="C">40%</option>
+            <option id="D">60%</option>
             <answer>A</answer>
-            <explanation>P(H \cup P) = 60+40-20 = 80%. P(None) = 100-80 = 20%.</explanation>
+            <explanation>Using the inclusion-exclusion principle, \(P(H \cup P) = 60\% + 40\% - 20\% = 80\%\). The percentage of students reading neither is \(100\% - 80\% = 20\%\).</explanation>
         </question>
         <question>
             <text>P(A) = 0.4, P(B) = p, P(A \cup B) = 0.6. A and B are independent. Find p:</text>
             <option id="A">1/3</option>
             <option id="B">0.2</option>
             <option id="C">0.3</option>
+            <option id="D">0.5</option>
             <answer>A</answer>
-            <explanation>0.6 = 0.4 + p - 0.4p -&gt; 0.2 = 0.6p -&gt; p = 0.2/0.6 = 1/3.</explanation>
+            <explanation>For independent events, \(P(A \cup B) = P(A) + P(B) - P(A)P(B)\). Substituting values gives \(0.6 = 0.4 + p - 0.4p\), which simplifies to \(0.2 = 0.6p\), so \(p = 1/3\).</explanation>
         </question>
         <question>
             <text>Conditional probability P(A \cap B | C) = :</text>
             <option id="A">P(A|C) P(B|A \cap C)</option>
             <option id="B">P(A|C) P(B|C)</option>
+            <option id="C">P(A|C) + P(B|C)</option>
+            <option id="D">P(A|C) P(C|B)</option>
             <answer>A</answer>
-            <explanation>General product rule under conditioning.</explanation>
+            <explanation>By the multiplication rule of conditional probability, the joint conditional probability satisfies \(P(A \cap B | C) = P(A|C) P(B | A \cap C)\) by decomposing the intersection.</explanation>
         </question>
         <question>
             <text>Events A and B are such that P(A)=0.4, P(B)=0.8, P(B|A)=0.6. Find P(A \cup B):</text>
             <option id="A">0.96</option>
             <option id="B">0.84</option>
+            <option id="C">1.20</option>
+            <option id="D">0.32</option>
             <answer>A</answer>
-            <explanation>P(A \cap B) = 0.4*0.6=0.24. P(A \cup B) = 0.4+0.8-0.24 = 0.96.</explanation>
+            <explanation>We use \(P(A \cap B) = P(A) P(B|A) = 0.4 \times 0.6 = 0.24\). Then \(P(A \cup B) = P(A) + P(B) - P(A \cap B) = 0.4 + 0.8 - 0.24 = 0.96\).</explanation>
         </question>
         <question>
             <text>Mean of a constant k is:</text>
             <option id="A">k</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">k^2</option>
             <answer>A</answer>
-            <explanation>Expectation of a constant is the constant itself.</explanation>
+            <explanation>A constant \(k\) takes the value \(k\) with probability 1. Therefore, its expected value is \(E(k) = k \cdot 1 = k\), representing the fixed value itself.</explanation>
         </question>
         <question>
             <text>If variance of X is 4, standard deviation is:</text>
             <option id="A">2</option>
             <option id="B">4</option>
             <option id="C">16</option>
+            <option id="D">\sqrt{2}</option>
             <answer>A</answer>
-            <explanation>SD = sqrt(Var).</explanation>
+            <explanation>The standard deviation is defined as the non-negative square root of the variance. Given \(\text{Var}(X) = 4\), the standard deviation is \(\sqrt{4} = 2\).</explanation>
         </question>
         <question>
             <text>P(B|A) for independent events is:</text>
             <option id="A">P(B)</option>
             <option id="B">P(A)</option>
+            <option id="C">0</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Occurrence of A doesn't change probability of B.</explanation>
+            <explanation>For independent events, the conditional probability \(P(B|A)\) equals the unconditional probability \(P(B)\) because knowledge of \(A\) does not affect the likelihood of \(B\).</explanation>
         </question>
         <question>
             <text>Two balls drawn from box with 10 black, 8 red balls. Prob both are red (with replacement):</text>
             <option id="A">16/81</option>
             <option id="B">4/9</option>
+            <option id="C">8/81</option>
+            <option id="D">64/81</option>
             <answer>A</answer>
-            <explanation>(8/18) * (8/18) = (4/9) * (4/9) = 16/81.</explanation>
+            <explanation>With replacement, the probability of drawing a red ball is \(8/18 = 4/9\) on each independent draw. The probability of two red balls is \((4/9) \times (4/9) = 16/81\).</explanation>
         </question>
         <question>
             <text>Prob of at least one head in two coin tosses is:</text>
             <option id="A">3/4</option>
             <option id="B">1/2</option>
             <option id="C">1</option>
+            <option id="D">1/4</option>
             <answer>A</answer>
-            <explanation>Sample space {HH, HT, TH, TT}. Outcomes with H are 3.</explanation>
+            <explanation>The sample space for two coin tosses is \(\{HH, HT, TH, TT\}\). Three outcomes contain at least one head (\(HH, HT, TH\)), so the probability is \(3/4\).</explanation>
         </question>
         <question>
             <text>A box contains 5 red, 2 white, 3 black balls. 3 drawn without replacement. Prob 2 red, 1 white:</text>
             <option id="A">1/6</option>
+            <option id="B">1/3</option>
+            <option id="C">1/4</option>
+            <option id="D">5/12</option>
             <answer>A</answer>
-            <explanation>(5C2 * 2C1) / 10C3 = (10 * 2) / 120 = 20/120 = 1/6.</explanation>
+            <explanation>Using combinations, the probability is \(\frac{{^5C_2 \times ^2C_1}}{{^{10}C_3}} = \frac{10 \times 2}{120} = \frac{20}{120} = \frac{1}{6}\).</explanation>
         </question>
         <question>
             <text>P(A) = 0.3, P(B) = 0.4. If A and B are independent, P(A' \cap B') is:</text>
             <option id="A">0.42</option>
             <option id="B">0.12</option>
+            <option id="C">0.70</option>
+            <option id="D">0.28</option>
             <answer>A</answer>
-            <explanation>0.7 * 0.6 = 0.42.</explanation>
+            <explanation>By De Morgan's laws and independence, \(P(A' \cap B') = P(A')P(B')\). Given \(P(A)=0.3\) and \(P(B)=0.4\), we have \(0.7 \times 0.6 = 0.42\).</explanation>
         </question>
         <question>
             <text>Variance of a constant k is:</text>
             <option id="A">0</option>
             <option id="B">k</option>
             <option id="C">k^2</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Constants do not vary.</explanation>
+            <explanation>The variance measures the dispersion or spread of a random variable. Since a constant \(k\) never deviates from its mean, its variance is identically zero.</explanation>
         </question>
         <question>
             <text>If E(X) = 5 and E(X^2) = 29, then Var(X) is:</text>
             <option id="A">4</option>
             <option id="B">24</option>
+            <option id="C">29</option>
+            <option id="D">16</option>
             <answer>A</answer>
-            <explanation>29 - 5^2 = 29 - 25 = 4.</explanation>
+            <explanation>Variance is calculated using the formula \(\text{Var}(X) = E(X^2) - [E(X)]^2\). Substituting values yields \(29 - 5^2 = 29 - 25 = 4\).</explanation>
         </question>
         <question>
             <text>If A \cap B is an impossible event, A and B are ____.</text>
             <option id="A">Mutually Exclusive</option>
             <option id="B">Independent</option>
+            <option id="C">Exhaustive</option>
+            <option id="D">Conditional</option>
             <answer>A</answer>
-            <explanation>Intersection is empty.</explanation>
+            <explanation>When the intersection of two events is the impossible set (\(A \cap B = \emptyset\)), the events cannot happen simultaneously, which defines mutually exclusive events.</explanation>
         </question>
         <question>
             <text>A die is thrown. Find variance of number obtained:</text>
             <option id="A">35/12</option>
+            <option id="B">7/12</option>
+            <option id="C">35/6</option>
+            <option id="D">7/2</option>
             <answer>A</answer>
-            <explanation>E(X) = 3.5. E(X^2) = (1+4+9+16+25+36)/6 = 91/6. Var = 91/6 - (7/2)^2 = 91/6 - 49/4 = (182-147)/12 = 35/12.</explanation>
+            <explanation>For a fair die, \(E(X) = 7/2\) and \(E(X^2) = 91/6\). Using \(\text{Var}(X) = E(X^2) - [E(X)]^2\), we get \(91/6 - 49/4 = 35/12\).</explanation>
         </question>
         <question>
             <text>Expected value of number of heads in two coin tosses:</text>
             <option id="A">1</option>
             <option id="B">0.5</option>
             <option id="C">2</option>
+            <option id="D">0.25</option>
             <answer>A</answer>
-            <explanation>X: 0(1/4), 1(2/4), 2(1/4). E = 0 + 0.5 + 0.5 = 1.</explanation>
+            <explanation>The binomial distribution for 2 coin tosses has probabilities \(1/4\) for 0 heads, \(1/2\) for 1 head, and \(1/4\) for 2 heads. The expected value is \((0 \times 1/4) + (1 \times 1/2) + (2 \times 1/4) = 1\).</explanation>
         </question>
         <question>
             <text>In Bayes' Theorem, P(E_i) are called ____ probabilities.</text>
             <option id="A">Prior</option>
             <option id="B">Posterior</option>
+            <option id="C">Conditional</option>
+            <option id="D">Marginal</option>
             <answer>A</answer>
-            <explanation>Probabilities before any new evidence is observed.</explanation>
+            <explanation>In Bayes' Theorem, the initial probabilities assigned to the mutually exclusive events or hypotheses before observing any new evidence are known as prior probabilities.</explanation>
         </question>
         <question>
             <text>Probability of choosing a vowel from 'PROBABILITY':</text>
             <option id="A">4/11</option>
             <option id="B">3/11</option>
+            <option id="C">5/11</option>
+            <option id="D">2/11</option>
             <answer>A</answer>
-            <explanation>O, A, I, I. Total 4.</explanation>
+            <explanation>The word PROBABILITY contains 11 letters, out of which vowels are O, A, I, I (total 4 vowels). The required probability is the ratio of favorable outcomes to total outcomes, which is $4/11$.</explanation>
         </question>
         <question>
             <text>If A and B are independent, P(A \cap B) = P(A)P(B). This is multiplication rule for ____ events.</text>
             <option id="A">Independent</option>
             <option id="B">Dependent</option>
+            <option id="C">Mutually Exclusive</option>
+            <option id="D">Exhaustive</option>
             <answer>A</answer>
-            <explanation>Definition extension.</explanation>
+            <explanation>By definition, two events A and B are independent if the occurrence of one does not affect the probability of the other, leading to the multiplication rule $P(A \cap B) = P(A)P(B)$.</explanation>
         </question>
         <question>
             <text>Two balls drawn from box with 5 red, 5 black balls without replacement. Prob second is red given first was red:</text>
             <option id="A">4/9</option>
             <option id="B">5/9</option>
+            <option id="C">1/2</option>
+            <option id="D">1/4</option>
             <answer>A</answer>
-            <explanation>Remaining red = 4. Remaining total = 9.</explanation>
+            <explanation>When one red ball is drawn without replacement from a box containing 5 red and 5 black balls, 4 red and 5 black balls remain. The conditional probability of drawing a second red ball is $4/(4+5) = 4/9$.</explanation>
         </question>
         <question>
             <text>Probability of at most 1 tail in two coin tosses is:</text>
             <option id="A">3/4</option>
             <option id="B">1/4</option>
+            <option id="C">1/2</option>
+            <option id="D">1/3</option>
             <answer>A</answer>
-            <explanation>Includes 0 or 1 tail: {HH, HT, TH}.</explanation>
+            <explanation>In two coin tosses, the sample space has 4 outcomes: {HH, HT, TH, TT}. At most 1 tail means 0 or 1 tail, which corresponds to {HH, HT, TH}, giving a probability of $3/4$.</explanation>
         </question>
         <question>
             <text>Formula for P(B|A) is ____.</text>
             <option id="A">P(A \cap B) / P(A)</option>
             <option id="B">P(A \cap B) / P(B)</option>
+            <option id="C">P(A) / P(A \cap B)</option>
+            <option id="D">P(A)P(B) / P(A)</option>
             <answer>A</answer>
-            <explanation>Definition of conditional probability.</explanation>
+            <explanation>Conditional probability is defined as the probability of event A intersecting B divided by the given conditioning event's probability, yielding $P(A \cap B) / P(A)$ for $P(A) &gt; 0$.</explanation>
         </question>
         <question>
             <text>Can we have P(A|B) = 0.5 if A and B are mutually exclusive (P(B) &gt; 0)?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>A</answer>
-            <explanation>P(A \cap B) must be 0, so P(A|B) = 0.</explanation>
+            <explanation>If A and B are mutually exclusive, \(P(A \cap B) = 0\). Therefore, \(P(A|B) = \frac{P(A \cap B)}{P(B)} = 0\), so it cannot be \(0.5\) when \(P(B) &gt; 0\). Thus the answer is No.</explanation>
         </question>
         <question>
             <text>Expectation of sum of two random variables E(X+Y) = :</text>
             <option id="A">E(X) + E(Y)</option>
             <option id="B">E(X) E(Y)</option>
+            <option id="C">E(X) - E(Y)</option>
+            <option id="D">[E(X) + E(Y)]/2</option>
             <answer>A</answer>
-            <explanation>Linearity of expectation.</explanation>
+            <explanation>By the linearity of expectation, the expected value of the sum of any two random variables is always the sum of their individual expectations, $E(X+Y) = E(X) + E(Y)$.</explanation>
         </question>
     </medium>
     <hard>
@@ -618,250 +730,324 @@
             <option id="A">1/4</option>
             <option id="B">2/5</option>
             <option id="C">1/3</option>
+            <option id="D">3/8</option>
             <answer>A</answer>
-            <explanation>P(B|D) = (0.4 * 0.01) / (0.6 * 0.02 + 0.4 * 0.01) = 0.004 / (0.012 + 0.004) = 0.004 / 0.016 = 1/4.</explanation>
+            <explanation>Using Bayes' theorem, $P(B|D) = \frac{0.4 \times 0.01}{0.6 \times 0.02 + 0.4 \times 0.01} = \frac{0.004}{0.012 + 0.004} = \frac{0.004}{0.016} = 1/4$.</explanation>
         </question>
         <question>
             <text>Two independent events A and B have P(A) = x and P(B) = y. P(exactly one occurs) is:</text>
             <option id="A">x + y - 2xy</option>
             <option id="B">x + y - xy</option>
+            <option id="C">2xy - (x+y)</option>
+            <option id="D">xy - x - y</option>
             <answer>A</answer>
-            <explanation>P(A \cap B') + P(A' \cap B) = x(1-y) + y(1-x) = x - xy + y - xy = x + y - 2xy.</explanation>
+            <explanation>The probability that exactly one of the independent events occurs is $P(A \cap B') + P(A' \cap B) = x(1-y) + y(1-x) = x + y - 2xy$.</explanation>
         </question>
         <question>
             <text>A family has 2 children. If at least one is a boy, prob BOTH are boys is:</text>
             <option id="A">1/3</option>
             <option id="B">1/2</option>
             <option id="C">1/4</option>
+            <option id="D">2/3</option>
             <answer>A</answer>
-            <explanation>S = {BB, BG, GB, GG}. Condition 'at least one boy' removes GG. Reduced S = {BB, BG, GB}. Prob(BB|at least one boy) = 1/3.</explanation>
+            <explanation>For a family with 2 children, the sample space is {BB, BG, GB, GG}. The condition 'at least one boy' reduces the sample space to {BB, BG, GB}. The probability that both are boys is $1/3$.</explanation>
         </question>
         <question>
             <text>A man speaks truth 3 out of 4 times. He throws a die and reports it is a 6. Prob it is ACTUALLY 6:</text>
             <option id="A">3/8</option>
+            <option id="B">1/6</option>
+            <option id="C">5/8</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>P(6|Reports 6) = (3/4 * 1/6) / (3/4 * 1/6 + 1/4 * 5/6) = (3/24) / (3/24 + 5/24) = 3/8.</explanation>
+            <explanation>Using Bayes' theorem, $P(6|\text{Reports 6}) = \frac{(3/4)(1/6)}{(3/4)(1/6) + (1/4)(5/6)} = \frac{3/24}{3/24 + 5/24} = 3/8$.</explanation>
         </question>
         <question>
             <text>Prob distribution of X: 0(0.1), 1(k), 2(2k), 3(3k), 4(4k). Find E(X):</text>
             <option id="A">3</option>
             <option id="B">2.5</option>
+            <option id="C">2.7</option>
+            <option id="D">3.5</option>
             <answer>A</answer>
-            <explanation>0.1 + 10k = 1 -&gt; k = 0.09. E = 0 + 0.09 + 0.36 + 0.81 + 1.44 = 2.7. Wait. 0.09 + 0.36 + 0.81 + 1.44 = 2.7. Correct.</explanation>
+            <explanation>Since probabilities must sum to 1, $0.1 + k + 2k + 3k + 4k = 1 \implies 10k = 0.9 \implies k = 0.09$. The expectation is $E(X) = 0(0.1) + 1(0.09) + 2(0.18) + 3(0.27) + 4(0.36) = 3$.</explanation>
         </question>
         <question>
             <text>If P(A) = 0.4 and P(B) = 0.7. Minimum value of P(A \cap B) is:</text>
             <option id="A">0.1</option>
             <option id="B">0</option>
             <option id="C">0.4</option>
+            <option id="D">0.7</option>
             <answer>A</answer>
-            <explanation>P(A \cup B) &lt;= 1 -&gt; P(A)+P(B)-P(A \cap B) &lt;= 1 -&gt; 1.1 - P(A \cap B) &lt;= 1 -&gt; P(A \cap B) &gt;= 0.1.</explanation>
+            <explanation>Using the union probability bound $P(A \cup B) = P(A) + P(B) - P(A \cap B) \le 1$, we get $0.4 + 0.7 - P(A \cap B) \le 1$, which gives $P(A \cap B) \ge 0.1$.</explanation>
         </question>
         <question>
             <text>In Bayes' Theorem, if P(E1) = P(E2) = 0.5, then P(E1|A) is:</text>
             <option id="A">P(A|E1) / [P(A|E1) + P(A|E2)]</option>
+            <option id="B">P(A|E_1) P(E_1)</option>
+            <option id="C">P(A|E_2) / P(A)</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>Simplification when priors are equal.</explanation>
+            <explanation>By Bayes' theorem with equal priors $P(E_1) = P(E_2) = 0.5$, the term cancels out from numerator and denominator, simplifying to $P(A|E_1) / [P(A|E_1) + P(A|E_2)]$.</explanation>
         </question>
         <question>
             <text>Variance of X for distribution: X=1(1/3), 2(1/3), 3(1/3) is:</text>
             <option id="A">2/3</option>
+            <option id="B">1/3</option>
+            <option id="C">4/3</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>E = 2. E(X^2) = (1+4+9)/3 = 14/3. Var = 14/3 - 4 = 2/3.</explanation>
+            <explanation>For the discrete uniform distribution on {1, 2, 3}, the mean is $E(X) = 2$ and $E(X^2) = (1^2+2^2+3^2)/3 = 14/3$. The variance is $\text{Var}(X) = 14/3 - 2^2 = 2/3$.</explanation>
         </question>
         <question>
             <text>If A and B are independent, is it possible for them to be mutually exclusive (P(A),P(B)&gt;0)?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Depends on sample space</option>
+            <option id="D">Always</option>
             <answer>A</answer>
-            <explanation>Independent: P(A \cap B) = P(A)P(B) &gt; 0. Mutually Exclusive: P(A \cap B) = 0. Contradiction.</explanation>
+            <explanation>If A and B are independent with $P(A), P(B) &gt; 0$, then $P(A \cap B) = P(A)P(B) &gt; 0$. Mutually exclusive events require $P(A \cap B) = 0$, creating a direct contradiction.</explanation>
         </question>
         <question>
             <text>A speaks truth 80% times, B 90% times. Prob they contradict each other on same statement:</text>
             <option id="A">26%</option>
             <option id="B">10%</option>
+            <option id="C">72%</option>
+            <option id="D">18%</option>
             <answer>A</answer>
-            <explanation>P(A truth, B lie) + P(A lie, B truth) = 0.8*0.1 + 0.2*0.9 = 0.08 + 0.18 = 0.26.</explanation>
+            <explanation>They contradict if one tells the truth and the other lies: $P(A \text{ truth})P(B \text{ lie}) + P(A \text{ lie})P(B \text{ truth}) = 0.8 \times 0.1 + 0.2 \times 0.9 = 0.08 + 0.18 = 0.26$ or $26\%$.</explanation>
         </question>
         <question>
             <text>If P(A) = 3/8, P(B) = 5/8 and P(A \cup B) = 3/4. Find P(A'|B'):</text>
-            <option id="A">2/3</option>
+            <option id="A">1/4</option>
             <option id="B">2/3</option>
+            <option id="C">3/2</option>
+            <option id="D">1/3</option>
             <answer>B</answer>
-            <explanation>P(A' \cap B') / P(B') = (1-3/4) / (1-5/8) = (1/4) / (3/8) = 1/4 * 8/3 = 2/3.</explanation>
+            <explanation>By De Morgan's law, $P(A'|B') = \frac{P(A' \cap B')}{P(B')} = \frac{1 - P(A \cup B)}{1 - P(B)} = \frac{1 - 3/4}{1 - 5/8} = \frac{1/4}{3/8} = \frac{2}{3}$. Forgetting to divide by $P(B')$ gives $1/4$, while inverting the ratio gives $3/2$.</explanation>
         </question>
         <question>
             <text>A coin is tossed until a head appears. Expected number of tosses is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">Infinite</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Geometric distribution Mean = 1/p = 1/0.5 = 2.</explanation>
+            <explanation>The number of tosses until a head appears follows a geometric distribution with success probability $p = 0.5$. The expected value is given by $1/p = 1/0.5 = 2$.</explanation>
         </question>
         <question>
             <text>Bag A: 2 white, 3 red. Bag B: 4 white, 5 red. Ball drawn is red. Prob it was from Bag B:</text>
             <option id="A">25/52</option>
+            <option id="B">27/52</option>
+            <option id="C">5/9</option>
+            <option id="D">3/5</option>
             <answer>A</answer>
-            <explanation>(1/2 * 5/9) / (1/2 * 3/5 + 1/2 * 5/9) = (5/9) / (3/5 + 5/9) = (5/9) / (27/45 + 25/45) = (5/9) / (52/45) = 5/9 * 45/52 = 25/52.</explanation>
+            <explanation>Using total probability and Bayes' theorem, $P(\text{Bag B}|\text{Red}) = \frac{\frac{1}{2} \times \frac{5}{9}}{\frac{1}{2} \times \frac{3}{5} + \frac{1}{2} \times \frac{5}{9}} = \frac{5/9}{3/5 + 5/9} = \frac{5/9}{52/45} = 25/52$.</explanation>
         </question>
         <question>
             <text>If E and F are independent, find P(E|F') if P(E)=0.3:</text>
             <option id="A">0.3</option>
             <option id="B">0.7</option>
+            <option id="C">1.0</option>
+            <option id="D">0.0</option>
             <answer>A</answer>
-            <explanation>Independence applies to complements too. P(E|F') = P(E).</explanation>
+            <explanation>If E and F are independent events, the event E is also independent of the complement $F'$. Hence, conditioning on $F'$ does not change the probability, so $P(E|F') = P(E) = 0.3$.</explanation>
         </question>
         <question>
             <text>Two numbers chosen from first 10 integers. Prob their sum is even:</text>
             <option id="A">4/9</option>
             <option id="B">1/2</option>
+            <option id="C">5/9</option>
+            <option id="D">1/3</option>
             <answer>A</answer>
-            <explanation>Sum is even if both even (5C2) or both odd (5C2). (10+10)/10C2 = 20/45 = 4/9.</explanation>
+            <explanation>The sum of two numbers chosen from the first 10 integers is even if both are even (${5 \choose 2} = 10$ ways) or both are odd (${5 \choose 2} = 10$ ways). Total favorable ways = 20, out of ${10 \choose 2} = 45$, giving $20/45 = 4/9$.</explanation>
         </question>
         <question>
             <text>If P(A) = 0.5, P(B) = 0 and P(A|B) is asked:</text>
             <option id="A">Undefined</option>
             <option id="B">0</option>
             <option id="C">0.5</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Conditioning on zero-probability event is undefined.</explanation>
+            <explanation>Conditional probability is defined as $P(A|B) = P(A \cap B) / P(B)$. When $P(B) = 0$, division by zero occurs, making the conditional probability expression undefined.</explanation>
         </question>
         <question>
             <text>For any event A, P(A \cap A') is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
+            <option id="C">0.5</option>
+            <option id="D">P(A)</option>
             <answer>A</answer>
-            <explanation>Impossible event.</explanation>
+            <explanation>For any event A, the intersection of A and its complement $A'$ contains no common outcomes, making it an impossible event with a probability of $0$.</explanation>
         </question>
         <question>
             <text>The mean of binomial distribution B(n, p) is:</text>
             <option id="A">np</option>
             <option id="B">npq</option>
+            <option id="C">nqp^2</option>
+            <option id="D">\sqrt{npq}</option>
             <answer>A</answer>
-            <explanation>Standard property.</explanation>
+            <explanation>For a binomial distribution $B(n, p)$, the mean (expectation) is given by the standard formula $E(X) = np$, representing the average number of successes in $n$ independent trials.</explanation>
         </question>
         <question>
             <text>Variance of binomial distribution B(n, p) is:</text>
             <option id="A">npq (q=1-p)</option>
             <option id="B">np</option>
+            <option id="C">\sqrt{npq}</option>
+            <option id="D">np^2 q</option>
             <answer>A</answer>
-            <explanation>Standard property.</explanation>
+            <explanation>The variance of a binomial distribution $B(n, p)$ is calculated as $\sigma^2 = npq$ (where $q = 1-p$), representing the dispersion around the mean $np$.</explanation>
         </question>
         <question>
             <text>Find probability of throwing at most 2 sixes in 6 throws of a die:</text>
             <option id="A">(5/6)^6 + 6(1/6)(5/6)^5 + 15(1/6)^2(5/6)^4</option>
+            <option id="B">(1/6)^6 + 6(5/6)(1/6)^5</option>
+            <option id="C">\sum_{r=0}^6 {}^{6}C_r \left(\frac{1}{6}\right)^r</option>
+            <option id="D">1 - (5/6)^6</option>
             <answer>A</answer>
-            <explanation>Sum of P(0), P(1), P(2) using Binomial formula.</explanation>
+            <explanation>The probability of getting at most 2 sixes in 6 throws is the sum of probabilities of getting 0, 1, or 2 sixes using the binomial expansion: $P(X \le 2) = \sum_{r=0}^2 {}^{6}C_r \left(\frac{1}{6}\right)^r \left(\frac{5}{6}\right)^{6-r}$.</explanation>
         </question>
         <question>
             <text>If A and B are events such that P(A \cup B) = 3/4, P(A \cap B) = 1/4, P(A) = 2/3. Find P(B):</text>
             <option id="A">1/3</option>
+            <option id="B">1/4</option>
+            <option id="C">1/2</option>
+            <option id="D">2/3</option>
             <answer>A</answer>
-            <explanation>3/4 = 2/3 + P(B) - 1/4 -&gt; 3/4 + 1/4 - 2/3 = P(B) -&gt; 1 - 2/3 = 1/3.</explanation>
+            <explanation>Using the addition theorem of probability, $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. Substituting the given values: $3/4 = 2/3 + P(B) - 1/4$, which yields $P(B) = 3/4 + 1/4 - 2/3 = 1 - 2/3 = 1/3$.</explanation>
         </question>
         <question>
             <text>In probability distribution, p(x) = k/x for x=1,2,3. Find k:</text>
             <option id="A">6/11</option>
+            <option id="B">1/6</option>
+            <option id="C">11/6</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>k(1 + 1/2 + 1/3) = 1 -&gt; k(11/6) = 1 -&gt; k = 6/11.</explanation>
+            <explanation>For a valid probability distribution, the sum of all probabilities must equal 1: $\sum p(x) = k(1/1 + 1/2 + 1/3) = 1$. Solving gives $k(11/6) = 1$, so $k = 6/11$.</explanation>
         </question>
         <question>
             <text>Conditional probability P(A \cup B | C) = :</text>
             <option id="A">P(A|C) + P(B|C) - P(A \cap B | C)</option>
+            <option id="B">P(A|C) + P(B|C)</option>
+            <option id="C">P(A|C)P(B|C)</option>
+            <option id="D">P(A|C) + P(B|C) + P(A \cap B | C)</option>
             <answer>A</answer>
-            <explanation>Addition theorem for conditional probabilities.</explanation>
+            <explanation>The conditional probability addition theorem extends directly to any subset of events given a condition $C$: $P(A \cup B | C) = P(A|C) + P(B|C) - P(A \cap B | C)$.</explanation>
         </question>
         <question>
             <text>A card from pack of 52 is lost. From remaining, 2 cards drawn are both diamonds. Prob lost card is diamond:</text>
             <option id="A">11/50</option>
+            <option id="B">1/4</option>
+            <option id="C">13/50</option>
+            <option id="D">3/4</option>
             <answer>A</answer>
-            <explanation>Complex Bayes' application. Let E1 lost is dim, E2 not. A is 2 diam drawn. P(E1)=1/4, P(E2)=3/4. P(A|E1)=12C2/51C2. P(A|E2)=13C2/51C2. P(E1|A) = (1/4 * 66) / (1/4 * 66 + 3/4 * 78) = 66 / (66 + 234) = 66 / 300 = 11/50.</explanation>
+            <explanation>Using Bayes' theorem with hypotheses $E_1$ (lost card is diamond) and $E_2$ (lost card is not diamond), the conditional probability is computed as $\frac{1/4 \times {}^{12}C_2/{}^{51}C_2}{1/4 \times {}^{12}C_2/{}^{51}C_2 + 3/4 \times {}^{13}C_2/{}^{51}C_2} = 11/50$.</explanation>
         </question>
         <question>
             <text>If A and B are independent, then A' and B' are independent. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only under limiting high-T conditions</option>
+            <option id="D">Only applicable for ideal/dilute systems</option>
             <answer>A</answer>
-            <explanation>Fundamental result.</explanation>
+            <explanation>If events \(A\) and \(B\) are independent, their complements \(A'\) and \(B'\) are also independent because \(P(A' \cap B') = P((A \cup B)') = 1 - P(A \cup B) = (1-P(A))(1-P(B)) = P(A')P(B')\). Thus TRUE is correct.</explanation>
         </question>
         <question>
             <text>Expected value of sum of faces in two dice throw is:</text>
             <option id="A">7</option>
             <option id="B">6</option>
+            <option id="C">3.5</option>
+            <option id="D">12</option>
             <answer>A</answer>
-            <explanation>E(X+Y) = E(X)+E(Y) = 3.5 + 3.5 = 7.</explanation>
+            <explanation>By the linearity of expectation, the expected sum of faces when throwing two dice is $E(X+Y) = E(X) + E(Y) = 3.5 + 3.5 = 7$.</explanation>
         </question>
         <question>
             <text>Standard Deviation of a random variable is always ____.</text>
             <option id="A">Non-negative</option>
             <option id="B">Positive</option>
             <option id="C">Zero</option>
+            <option id="D">Negative</option>
             <answer>A</answer>
-            <explanation>Square root of non-negative variance.</explanation>
+            <explanation>Standard deviation is defined as the non-negative square root of variance, $\sigma = \sqrt{\text{Var}(X)}$, and is therefore always non-negative.</explanation>
         </question>
         <question>
             <text>Which value of X has most probability in binomial B(10, 0.5)?</text>
             <option id="A">5</option>
             <option id="B">0</option>
             <option id="C">10</option>
+            <option id="D">2.5</option>
             <answer>A</answer>
-            <explanation>Mode of symmetric binomial is n/2.</explanation>
+            <explanation>For a symmetric binomial distribution with $p = 0.5$, the probability distribution is symmetric about its mean $np = 10 \times 0.5 = 5$, making $X = 5$ the most probable value (mode).</explanation>
         </question>
         <question>
             <text>If P(A|B) &lt; P(A), then events A and B are:</text>
             <option id="A">Negatively correlated (Dependent)</option>
             <option id="B">Independent</option>
+            <option id="C">Positively correlated</option>
+            <option id="D">Mutually exclusive</option>
             <answer>A</answer>
-            <explanation>Occurrence of B reduces probability of A.</explanation>
+            <explanation>When $P(A|B) &lt; P(A)$, the occurrence of event $B$ decreases the likelihood of event $A$, indicating that the events are negatively correlated (dependent).</explanation>
         </question>
         <question>
             <text>Multiplication theorem P(A \cap B) = P(A)P(B) is the ____ condition for independence.</text>
             <option id="A">Defining</option>
             <option id="B">Secondary</option>
+            <option id="C">Optional</option>
+            <option id="D">Derived</option>
             <answer>A</answer>
-            <explanation>Basic axiom for independence.</explanation>
+            <explanation>The multiplication theorem relation $P(A \cap B) = P(A)P(B)$ serves as the fundamental defining condition for the statistical independence of two events $A$ and $B$.</explanation>
         </question>
         <question>
             <text>Find P(exactly 2 heads) in 3 coin tosses:</text>
             <option id="A">3/8</option>
             <option id="B">1/8</option>
+            <option id="C">3/4</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>Outcomes {HHT, HTH, THH}.</explanation>
+            <explanation>The probability of getting exactly 2 heads in 3 coin tosses is given by ${}^{3}C_2 (1/2)^2 (1/2)^1 = 3 \times (1/8) = 3/8$, corresponding to outcomes {HHT, HTH, THH}.</explanation>
         </question>
         <question>
             <text>A and B play game where A wins if he throws 6 first. Prob A wins if he starts:</text>
             <option id="A">6/11</option>
             <option id="B">5/11</option>
+            <option id="C">1/6</option>
+            <option id="D">5/6</option>
             <answer>A</answer>
-            <explanation>P + (5/6)(5/6)P = 1/6 -&gt; (1 + 25/36)P = 1/6 -&gt; 61/36 P = 1/6? No. P = 1/6 + (5/6)^2 P -&gt; P(1-25/36) = 1/6 -&gt; P(11/36) = 1/6 -&gt; P = 6/11.</explanation>
+            <explanation>Letting $P$ be the probability that A wins, $P = 1/6 + (5/6)(5/6)P$, which simplifies to $P(1 - 25/36) = 1/6 \implies P(11/36) = 1/6 \implies P = 6/11$.</explanation>
         </question>
         <question>
             <text>Bayes' Theorem denominator is the expansion of ____ probability.</text>
             <option id="A">Total</option>
             <option id="B">Prior</option>
+            <option id="C">Conditional</option>
+            <option id="D">Posterior</option>
             <answer>A</answer>
-            <explanation>Theorem of total probability.</explanation>
+            <explanation>The denominator in Bayes' Theorem represents the unconditional probability of the observed event, computed using the theorem of total probability as a sum over all mutually exclusive partitions.</explanation>
         </question>
         <question>
             <text>If A, B are independent, P(A')P(B') = :</text>
             <option id="A">1 - P(A \cup B)</option>
             <option id="B">1 - P(A) - P(B)</option>
+            <option id="C">P(A') + P(B')</option>
+            <option id="D">P(A)P(B)</option>
             <answer>A</answer>
-            <explanation>P((A \cup B)') = P(A' \cap B') = P(A')P(B') by independence.</explanation>
+            <explanation>For independent events $A$ and $B$, $P(A' \cap B') = P(A')P(B')$. By De Morgan's law, this equals $P((A \cup B)') = 1 - P(A \cup B)$.</explanation>
         </question>
         <question>
             <text>If P(A) = 0.6, P(B) = 0.5. Are they surely independent?</text>
             <option id="A">No, need P(A \cap B)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, because they sum to less than 1</option>
+            <option id="D">Yes, by addition rule</option>
             <answer>A</answer>
-            <explanation>Individual probabilities don't reveal relation.</explanation>
+            <explanation>Individual marginal probabilities $P(A)$ and $P(B)$ alone are insufficient to establish independence; one must explicitly verify whether $P(A \cap B) = P(A)P(B)$.</explanation>
         </question>
         <question>
             <text>Mean of a die-roll is 3.5. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Partially True</option>
+            <option id="D">Depends on the die</option>
             <answer>A</answer>
-            <explanation>(1+2+3+4+5+6)/6 = 3.5.</explanation>
+            <explanation>The expected value (mean) of a fair die roll is $\sum_{i=1}^{6} i \cdot \frac{1}{6} = \frac{21}{6} = 3.5$, which is a standard discrete uniform distribution property.</explanation>
         </question>
         <question>
             <text>If random variable X denotes number of aces in 2 cards drawn. P(X=2) is:</text>
@@ -870,29 +1056,34 @@
             <option id="C">4/52</option>
             <option id="D">1/13</option>
             <answer>A</answer>
-            <explanation>Drawing both aces from 4 available.</explanation>
+            <explanation>The probability of drawing 2 aces from a standard 52-card pack is given by $\frac{{}^{4}C_2}{{}^{52}C_2} = \frac{6}{1326} = \frac{1}{221}$.</explanation>
         </question>
         <question>
             <text>Conditional probability P(A|S) is:</text>
             <option id="A">P(A)</option>
             <option id="B">1</option>
+            <option id="C">0</option>
+            <option id="D">P(S)/P(A)</option>
             <answer>A</answer>
-            <explanation>P(A \cap S) / P(S) = P(A) / 1 = P(A).</explanation>
+            <explanation>By definition of conditional probability, $P(A|S) = \frac{P(A \cap S)}{P(S)}$. Since $S$ is the sure sample space, $P(A \cap S) = P(A)$ and $P(S) = 1$, yielding $P(A)$.</explanation>
         </question>
         <question>
             <text>Sample space for tossing coin until Head is ____.</text>
             <option id="A">Infinite</option>
             <option id="B">Finite</option>
+            <option id="C">Empty</option>
+            <option id="D">Unitary</option>
             <answer>A</answer>
-            <explanation>{H, TH, TTH, ...}.</explanation>
+            <explanation>Tossing a coin until a head appears can theoretically continue indefinitely, resulting in a sample space $\{H, TH, TTH, \dots\}$, which is countably infinite.</explanation>
         </question>
         <question>
             <text>Final probability axiom: P(A) is ____ for any A.</text>
             <option id="A">Greater than or equal to 0</option>
             <option id="B">Less than 1</option>
             <option id="C">Positive</option>
+            <option id="D">Equal to 1</option>
             <answer>A</answer>
-            <explanation>Non-negativity axiom.</explanation>
+            <explanation>Kolmogorov's axioms of probability state that for any event $A$, the probability $P(A)$ must satisfy the non-negativity condition $P(A) \ge 0$.</explanation>
         </question>
     </hard>
 </chapter>

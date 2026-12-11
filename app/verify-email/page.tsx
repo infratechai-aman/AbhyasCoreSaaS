@@ -55,17 +55,14 @@ export default function VerifyEmailPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fafafc] flex items-center justify-center p-4 selection:bg-indigo-100 font-sans">
-      <div className="fixed inset-0 overflow-hidden -z-10">
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-indigo-500/10 rounded-full blur-[120px]" />
-      </div>
-
+    <div className="min-h-[100dvh] bg-[var(--app-bg)] md:bg-[#fafafc] flex flex-col md:items-center md:justify-center md:p-4 selection:bg-indigo-100 font-sans">
       <motion.div 
-        initial={{ opacity: 0, scale: 0.95 }}
-        animate={{ opacity: 1, scale: 1 }}
-        className="w-full max-w-[480px]"
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
+        className="w-full md:max-w-[480px] flex-1 md:flex-none flex flex-col justify-center px-5 md:px-0 pt-[calc(env(safe-area-inset-top,0px)+24px)] md:pt-0 pb-[calc(env(safe-area-inset-bottom,0px)+20px)] md:pb-0"
       >
-        <div className="bg-white rounded-[32px] border border-slate-200/60 p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.04)] backdrop-blur-xl text-center">
+        <div className="md:bg-white md:rounded-[32px] md:border md:border-slate-200/60 md:p-10 md:shadow-[0_20px_50px_rgba(0,0,0,0.04)] text-center">
           
           <div className="mx-auto w-20 h-20 bg-indigo-50 border border-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mb-6 shadow-sm">
             <Mail className="w-8 h-8" />
@@ -74,7 +71,7 @@ export default function VerifyEmailPage() {
           <h1 className="font-display text-2xl font-bold text-slate-900 tracking-tight mb-3">Verify your email</h1>
           <p className="text-slate-500 text-[15px] leading-relaxed mb-6">
             We sent a secure verification link to <br/>
-            <span className="font-bold text-slate-800">{user?.email || "your inbox"}</span>.
+            <span className="font-semibold text-slate-800 break-all">{user?.email || "your inbox"}</span>.
             <br/> Please click the link to activate your account.
           </p>
 
@@ -95,7 +92,7 @@ export default function VerifyEmailPage() {
           <div className="space-y-4">
             <button 
               onClick={handleRefreshState}
-              className="w-full h-14 bg-slate-900 hover:bg-slate-800 text-white rounded-2xl font-bold flex items-center justify-center gap-2 shadow-xl shadow-slate-900/10 transition-all hover:-translate-y-0.5"
+              className="tap w-full h-14 bg-indigo-600 md:bg-slate-900 hover:bg-indigo-700 md:hover:bg-slate-800 text-white rounded-2xl text-[16px] md:text-[15px] font-semibold flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/20 md:shadow-slate-900/10"
             >
               I have verified my email <ArrowRight className="w-4 h-4" />
             </button>
@@ -103,7 +100,7 @@ export default function VerifyEmailPage() {
             <button 
               onClick={handleResend}
               disabled={resending}
-              className="w-full h-14 bg-white border border-slate-200 hover:border-indigo-200 text-slate-700 rounded-2xl font-bold flex items-center justify-center gap-2 shadow-sm transition-all hover:bg-slate-50 hover:text-indigo-600 disabled:opacity-50"
+              className="tap w-full h-14 bg-white border border-slate-200 hover:border-indigo-200 text-slate-700 rounded-2xl text-[15px] font-semibold flex items-center justify-center gap-2 hover:bg-slate-50 hover:text-indigo-600 disabled:opacity-50"
             >
               {resending ? <Loader2 className="w-4 h-4 animate-spin" /> : <RefreshCw className="w-4 h-4" />}
               Resend verification link

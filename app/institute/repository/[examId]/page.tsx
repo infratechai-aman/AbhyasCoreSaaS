@@ -149,7 +149,7 @@ export default function ExamResultsPage() {
               className="text-2xl font-extrabold text-[#4ade80]">
               {data?.avgScore || 0}%
             </div>
-            <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
               Avg Score
             </div>
           </div>
@@ -158,7 +158,7 @@ export default function ExamResultsPage() {
               className="text-2xl font-extrabold text-[#60a5fa]">
               {data?.topScore || 0}%
             </div>
-            <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
               Top Score
             </div>
           </div>
@@ -167,7 +167,7 @@ export default function ExamResultsPage() {
               className="text-2xl font-extrabold text-[#fbbf24]">
               {data?.avgTimeTaken ? formatTime(data.avgTimeTaken) : "—"}
             </div>
-            <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/[0.35] mt-0.5">
               Avg Time
             </div>
           </div>
@@ -207,7 +207,7 @@ export default function ExamResultsPage() {
                   (h) => (
                     <th
                       key={h}
-                      className="text-left px-3 py-2.5 text-[9px] font-bold uppercase tracking-[0.14em] text-slate-400 border-b border-slate-200/60"
+                      className="text-left px-3 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400 border-b border-slate-200/60"
                     >
                       {h}
                     </th>
@@ -229,7 +229,7 @@ export default function ExamResultsPage() {
                   <tr key={a.id} className="hover:bg-[#fafafa] transition-colors">
                     <td className="px-3 py-3 border-b border-slate-50">
                       <span
-                        className={`w-6 h-6 rounded-md inline-flex items-center justify-center text-[10px] font-extrabold ${
+                        className={`w-6 h-6 rounded-md inline-flex items-center justify-center text-[11px] font-extrabold ${
                           rankBg || "text-slate-400"
                         }`}
                       >
@@ -247,7 +247,7 @@ export default function ExamResultsPage() {
                         className="text-sm font-extrabold text-slate-900 tracking-tight">
                         {a.score}
                       </span>
-                      <span className="text-[10px] text-slate-400">/{a.maxScore}</span>
+                      <span className="text-[11px] text-slate-400">/{a.maxScore}</span>
                     </td>
                     <td className="px-3 py-3 border-b border-slate-50">
                       <span

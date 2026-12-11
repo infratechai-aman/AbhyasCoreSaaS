@@ -18,7 +18,7 @@ export default function CreatorLayout({ children }: { children: React.ReactNode 
 
   useEffect(() => {
     if (!loading && !user && mounted) {
-      router.push("/creator/login");
+      router.replace("/creator/login");
     }
   }, [user, loading, router, mounted]);
 
@@ -41,7 +41,7 @@ export default function CreatorLayout({ children }: { children: React.ReactNode 
       <header className="h-[72px] bg-white border-b border-slate-200 flex items-center justify-between px-6 shrink-0 z-30 shadow-sm relative">
         <div className="flex items-center gap-4">
           <Link href="/creator/dashboard" className="flex items-center gap-2">
-            <Image src="/logo.png" alt="AbhyasCore" width={112} height={56} className="h-10 w-auto object-contain" />
+            <Image src="/logo.png" alt="AbhyasCore" width={80} height={40} style={{ width: "auto" }} className="h-10 w-auto object-contain" />
           </Link>
           <div className="h-5 w-px bg-slate-200 hidden sm:block" />
           <div className="hidden sm:flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1 border border-indigo-100">
@@ -59,7 +59,7 @@ export default function CreatorLayout({ children }: { children: React.ReactNode 
           <div className="h-5 w-px bg-slate-200 hidden sm:block" />
           <button 
             onClick={handleLogout} 
-            className="flex items-center gap-2 px-4 py-2 rounded-xl text-[13px] font-bold text-slate-500 hover:bg-slate-50 hover:text-rose-600 border border-transparent hover:border-slate-200 transition-all"
+            className="flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-xl text-[13px] font-bold text-slate-500 hover:bg-slate-50 hover:text-rose-600 border border-transparent hover:border-slate-200 transition-all"
           >
             <LogOut className="h-4 w-4" />
             <span className="hidden sm:inline">Sign Out</span>

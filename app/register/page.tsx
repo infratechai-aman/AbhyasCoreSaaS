@@ -14,8 +14,9 @@ import {
   AlertCircle,
   Loader2,
   ChevronRight,
-  Target,
-  Chrome
+  Chrome,
+  Eye,
+  EyeOff
 } from "lucide-react";
 import { auth, db } from "@/lib/firebase";
 import { createUserWithEmailAndPassword, updateProfile, sendEmailVerification, GoogleAuthProvider, signInWithPopup } from "firebase/auth";
@@ -54,6 +55,7 @@ function RegisterForm() {
   const [targetExam, setTargetExam] = useState("JEE");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
 
   const handleRegister = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -175,147 +177,169 @@ function RegisterForm() {
     }
   };
 
-  return (
-    <div className="min-h-screen bg-[#fafafc] flex items-center justify-center p-4 selection:bg-indigo-100 font-sans">
-      {/* Background Orbs */}
-      <div className="fixed inset-0 overflow-hidden -z-10">
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-indigo-500/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-cyan-500/10 rounded-full blur-[120px]" />
-      </div>
+  const fieldCls = "w-full h-14 pl-12 pr-4 bg-white md:bg-slate-50 border border-slate-200 rounded-2xl text-[16px] md:text-[14px] outline-none focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/10 transition-[border-color,box-shadow,background-color]";
+  const labelCls = "text-[13px] font-medium text-slate-600 block mb-2 px-1";
+  const iconCls = "absolute left-4 top-1/2 -translate-y-1/2 h-[18px] w-[18px] text-slate-400 group-focus-within:text-indigo-500 transition-colors pointer-events-none";
 
-      <motion.div 
-        initial={{ opacity: 0, y: 20 }}
+  return (
+    <div className="min-h-[100dvh] bg-[var(--app-bg)] md:bg-[#fafafc] flex flex-col md:items-center md:justify-center md:p-4 selection:bg-indigo-100 font-sans">
+      <motion.div
+        initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
-        className="w-full max-w-[480px]"
+        transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
+        className="w-full md:max-w-[480px] flex-1 md:flex-none flex flex-col px-5 md:px-0 pt-[calc(env(safe-area-inset-top,0px)+20px)] md:pt-0 pb-[calc(env(safe-area-inset-bottom,0px)+20px)] md:pb-0"
       >
-        {/* Logo */}
-        <div className="flex flex-col items-center mb-8 text-center px-4">
-          <Link href="/" className="flex flex-col items-center gap-3 mb-4">
-            <Image src="/logo.png" alt="AbhyasCore Logo" width={280} height={176} className="h-44 w-auto object-contain" priority />
+        {/* Brand */}
+        <div className="flex flex-col items-start md:items-center mb-7 md:mb-8 md:text-center">
+          <Link href="/" aria-label="AbhyasCore home" className="mb-5 md:mb-4 rounded-2xl">
+            <Image src="/logo.png" alt="AbhyasCore Logo" width={280} height={176} className="h-20 md:h-44 w-auto object-contain" priority />
           </Link>
-          <h1 className="text-xl font-bold text-slate-800 tracking-tight">Create Your Account</h1>
-          <p className="text-slate-500 text-sm mt-1">Join 50,000+ aspirants preparing smarter with AI</p>
+          <h1 className="text-[30px] md:text-xl font-semibold md:font-bold text-slate-900 tracking-tight leading-tight">Create your account</h1>
+          <p className="text-slate-500 text-[15px] md:text-sm mt-1.5 md:mt-1">Join 50,000+ aspirants preparing smarter with AI</p>
           {activeRef && (
-            <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 text-[12px] font-bold text-emerald-700">
-              <Sparkles className="w-3.5 h-3.5" />
+            <div className="mt-3 inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 text-[12px] font-semibold text-emerald-700">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
               Referral &ldquo;{activeRef}&rdquo; applied — Pro Yearly at ₹{PRICING.YEARLY_REFERRAL}/yr
             </div>
           )}
         </div>
 
-        {/* Card */}
-        <div className="bg-white rounded-[32px] border border-slate-200/60 p-8 shadow-[0_20px_50px_rgba(0,0,0,0.04)] backdrop-blur-xl">
+        <div className="md:bg-white md:rounded-[32px] md:border md:border-slate-200/60 md:p-8 md:shadow-[0_20px_50px_rgba(0,0,0,0.04)]">
           <form onSubmit={handleRegister} className="space-y-4">
             {error && (
-              <motion.div 
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                className="flex items-center gap-3 p-4 rounded-2xl bg-red-50 border border-red-100 text-red-600 text-[13px] font-medium"
+              <motion.div
+                role="alert"
+                initial={{ opacity: 0, y: -4 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="flex items-center gap-3 p-4 rounded-2xl bg-red-50 border border-red-100 text-red-600 text-[14px] md:text-[13px] font-medium"
               >
                 <AlertCircle className="h-4 w-4 shrink-0" />
                 {error}
               </motion.div>
             )}
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label htmlFor="register-name" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Full Name</label>
-                <div className="relative group">
-                  <User className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" />
-                  <input 
-                    id="register-name"
-                    type="text" 
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    placeholder="Aman T."
-                    required
-                    className="w-full h-12 pl-11 pr-4 bg-slate-50 border border-slate-200 rounded-2xl text-[14px] outline-none focus:border-indigo-500 focus:bg-white transition-all"
-                  />
-                </div>
-              </div>
-              <div>
-                <label htmlFor="register-exam" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Target Exam</label>
-                <div className="relative group">
-                  <Target className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 pointer-events-none" />
-                  <select 
-                    id="register-exam"
-                    value={targetExam}
-                    onChange={(e) => setTargetExam(e.target.value)}
-                    className="w-full h-12 pl-11 pr-4 bg-slate-50 border border-slate-200 rounded-2xl text-[14px] outline-none appearance-none focus:border-indigo-500 cursor-pointer"
+            {/* Target exam — segmented control instead of a dropdown */}
+            <div>
+              <span id="register-exam-label" className={labelCls}>Target exam</span>
+              <div role="radiogroup" aria-labelledby="register-exam-label" className="grid grid-cols-3 gap-1 p-1 bg-slate-200/60 md:bg-slate-100 rounded-2xl">
+                {[
+                  { v: "JEE", l: "JEE Mains" },
+                  { v: "NEET", l: "NEET UG" },
+                  { v: "Advanced", l: "JEE Adv." },
+                ].map((o) => (
+                  <button
+                    key={o.v}
+                    type="button"
+                    role="radio"
+                    aria-checked={targetExam === o.v}
+                    onClick={() => setTargetExam(o.v)}
+                    className={`h-11 rounded-xl text-[14px] font-semibold transition-colors ${
+                      targetExam === o.v ? "bg-white text-indigo-700 shadow-sm" : "text-slate-500 hover:text-slate-700"
+                    }`}
                   >
-                    <option value="JEE">JEE Mains</option>
-                    <option value="NEET">NEET UG</option>
-                    <option value="Advanced">JEE Advanced</option>
-                  </select>
-                </div>
+                    {o.l}
+                  </button>
+                ))}
               </div>
             </div>
 
             <div>
-              <label htmlFor="register-email" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Email Address</label>
+              <label htmlFor="register-name" className={labelCls}>Full name</label>
               <div className="relative group">
-                <Mail className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" />
-                <input 
+                <User className={iconCls} />
+                <input
+                  id="register-name"
+                  type="text"
+                  autoComplete="name"
+                  autoCapitalize="words"
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="Your name"
+                  required
+                  className={fieldCls}
+                />
+              </div>
+            </div>
+
+            <div>
+              <label htmlFor="register-email" className={labelCls}>Email</label>
+              <div className="relative group">
+                <Mail className={iconCls} />
+                <input
                   id="register-email"
-                  type="email" 
+                  type="email"
+                  inputMode="email"
+                  autoComplete="email"
+                  autoCapitalize="none"
+                  spellCheck={false}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="aman@example.com"
+                  placeholder="you@example.com"
                   required
-                  className="w-full h-12 pl-11 pr-4 bg-slate-50 border border-slate-200 rounded-2xl text-[14px] outline-none focus:border-indigo-500 focus:bg-white transition-all"
+                  className={fieldCls}
                 />
               </div>
             </div>
 
             <div>
-              <label htmlFor="register-password" className="text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400 block mb-2 px-1">Create Password</label>
+              <label htmlFor="register-password" className={labelCls}>Create password</label>
               <div className="relative group">
-                <Lock className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" />
-                <input 
+                <Lock className={iconCls} />
+                <input
                   id="register-password"
-                  type="password" 
+                  type={showPassword ? "text" : "password"}
+                  autoComplete="new-password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="••••••••"
+                  placeholder="At least 8 characters"
                   required
                   minLength={8}
-                  className="w-full h-12 pl-11 pr-4 bg-slate-50 border border-slate-200 rounded-2xl text-[14px] outline-none focus:border-indigo-500 focus:bg-white transition-all"
+                  className={`${fieldCls} pr-14`}
                 />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((v) => !v)}
+                  aria-label={showPassword ? "Hide password" : "Show password"}
+                  className="absolute right-1.5 top-1/2 -translate-y-1/2 h-11 w-11 rounded-xl flex items-center justify-center text-slate-400 hover:text-slate-600"
+                >
+                  {showPassword ? <EyeOff className="h-[18px] w-[18px]" /> : <Eye className="h-[18px] w-[18px]" />}
+                </button>
               </div>
             </div>
 
             <div className="pt-2">
-              <button 
-                type="submit" 
+              <button
+                type="submit"
                 disabled={loading}
-                className="w-full h-14 bg-slate-900 text-white rounded-2xl font-bold flex items-center justify-center gap-2 shadow-xl shadow-slate-900/10 hover:bg-slate-800 transition-all hover:scale-[1.01] active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none"
+                className="tap w-full h-14 bg-indigo-600 md:bg-slate-900 text-white rounded-2xl text-[16px] md:text-[15px] font-semibold flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/20 md:shadow-slate-900/10 hover:bg-indigo-700 md:hover:bg-slate-800 disabled:opacity-50 disabled:pointer-events-none"
               >
-                {loading ? <Loader2 className="h-5 w-5 animate-spin" /> : <>Start Preparing <ChevronRight className="h-4 w-4" /></>}
+                {loading ? <Loader2 className="h-5 w-5 animate-spin" /> : <>Start preparing <ChevronRight className="h-4 w-4" /></>}
               </button>
             </div>
           </form>
 
-          <div className="relative my-8 text-center">
-            <div className="absolute inset-0 flex items-center"><div className="w-full border-t border-slate-100"></div></div>
-            <span className="relative px-4 bg-white text-[11px] font-bold uppercase tracking-[0.2em] text-slate-300">or continue with</span>
+          <div className="relative my-6 md:my-8 text-center">
+            <div className="absolute inset-0 flex items-center"><div className="w-full border-t border-slate-200 md:border-slate-100"></div></div>
+            <span className="relative px-3 bg-[var(--app-bg)] md:bg-white text-[13px] text-slate-400">or</span>
           </div>
 
-          <button 
-                onClick={handleGoogleRegister}
-                type="button" 
-                className="w-full h-14 border border-slate-200 rounded-2xl flex items-center justify-center gap-3 hover:bg-slate-50 transition-colors font-bold text-[13px] text-slate-700"
-              >
-               <Chrome className="h-4 w-4 text-indigo-500" /> Continue with Google
-             </button>
+          <button
+            onClick={handleGoogleRegister}
+            type="button"
+            disabled={loading}
+            className="tap w-full h-14 bg-white border border-slate-200 rounded-2xl flex items-center justify-center gap-3 hover:bg-slate-50 font-semibold text-[15px] md:text-[14px] text-slate-700 disabled:opacity-50"
+          >
+            <Chrome className="h-[18px] w-[18px] text-indigo-500" /> Continue with Google
+          </button>
 
-          <p className="text-[11px] text-slate-400 mt-6 text-center leading-relaxed">
-            By signing up, you agree to our <Link href="/terms-and-conditions" className="underline hover:text-indigo-600 transition-colors">Terms of Service</Link> and <Link href="/privacy-policy" className="underline hover:text-indigo-600 transition-colors">Privacy Policy</Link>.
+          <p className="text-[12px] text-slate-400 mt-5 md:mt-6 text-center leading-relaxed">
+            By signing up, you agree to our <Link href="/terms-and-conditions" className="underline hover:text-indigo-600">Terms of Service</Link> and <Link href="/privacy-policy" className="underline hover:text-indigo-600">Privacy Policy</Link>.
           </p>
         </div>
 
-        <p className="text-center mt-8 text-slate-500 text-[14px]">
-          Already an aspirant?{" "}
-          <Link href="/login" className="font-bold text-indigo-600 hover:text-indigo-700 underline underline-offset-4">Log In Instead</Link>
+        <p className="mt-auto md:mt-8 pt-8 md:pt-0 text-center text-slate-500 text-[15px] md:text-[14px]">
+          Already have an account?{" "}
+          <Link href="/login" className="font-semibold text-indigo-600 hover:text-indigo-700">Log in</Link>
         </p>
       </motion.div>
     </div>
@@ -325,7 +349,7 @@ function RegisterForm() {
 export default function RegisterPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen flex items-center justify-center bg-[#fafafc]">
+      <div className="min-h-[100dvh] flex items-center justify-center bg-[var(--app-bg)]">
         <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
       </div>
     }>

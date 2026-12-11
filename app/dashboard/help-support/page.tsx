@@ -29,14 +29,14 @@ const faqs = [
 export default function HelpSupportPage() {
   return (
     <DashboardShell>
-      <div className="flex flex-col h-full bg-[#fafafc] p-4 md:p-8 overflow-x-hidden overflow-y-auto">
+      <div className="flex flex-col h-full bg-[var(--app-bg)] md:bg-[#fafafc] px-4 pt-2 pb-4 md:p-8 overflow-x-hidden overflow-y-auto">
         
         {/* Header */}
-        <div className="mb-10 max-w-2xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+        <div className="mb-6 md:mb-10 max-w-2xl">
+          <div className="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
             <LifeBuoy className="w-3.5 h-3.5" /> Support Center
           </div>
-          <h2 className="text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">Help & Support</h2>
+          <h1 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-tight md:leading-none mb-2 md:mb-3">Help & Support</h1>
           <p className="text-slate-500 text-[14px]">
             Find answers to common questions or reach out to our team directly. Average response time: &lt;2 hours.
           </p>
@@ -78,7 +78,7 @@ export default function HelpSupportPage() {
                 </p>
                 <button 
                   onClick={() => window.location.href = "mailto:support@abhyascore.com?subject=Support%20Request"}
-                  className="w-full py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-[13px] rounded-xl transition-colors shadow-lg flex items-center justify-center gap-2"
+                  className="w-full min-h-[44px] py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-[13px] rounded-xl transition-colors shadow-lg flex items-center justify-center gap-2"
                 >
                   <Mail className="w-4 h-4" />
                   Email Support Team

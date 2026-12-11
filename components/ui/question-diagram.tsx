@@ -153,7 +153,7 @@ export function QuestionDiagram({
                 }
                 className={`${maxHeightClass} w-auto max-w-full object-contain select-none rounded-md`}
               />
-              <span className="mt-1.5 inline-flex items-center gap-1 text-[10px] font-semibold text-slate-400 group-hover:text-indigo-600 transition-colors">
+              <span className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-400 group-hover:text-indigo-600 transition-colors">
                 <ZoomIn className="w-3 h-3" />
                 Click to zoom
               </span>

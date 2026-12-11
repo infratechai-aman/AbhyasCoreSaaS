@@ -6,48 +6,54 @@
             <option id="A">Linear Programming Problem</option>
             <option id="B">Logic Programming Process</option>
             <option id="C">Long Programming Path</option>
+            <option id="D">Linear Polynomial Procedure</option>
             <answer>A</answer>
-            <explanation>Standard terminology.</explanation>
+            <explanation>In NCERT Class 12 Mathematics, LPP stands for Linear Programming Problem, which optimizes a linear objective function subject to linear constraints. Terms such as Logic Programming Process, Long Programming Path, and Linear Polynomial Procedure are not standard LPP terminology.</explanation>
         </question>
         <question>
             <text>In LPP, the function to be optimized is called:</text>
             <option id="A">Objective Function</option>
             <option id="B">Subjective Function</option>
             <option id="C">Constraint Function</option>
+            <option id="D">Decision Function</option>
             <answer>A</answer>
-            <explanation>The goal is to maximize or minimize the objective function.</explanation>
+            <explanation>In a Linear Programming Problem, the linear function $Z = ax + by$ of the decision variables to be maximized or minimized is called the objective function. Constraint functions define the restrictions on variables, whereas subjective or decision functions are incorrect terms.</explanation>
         </question>
         <question>
             <text>The linear inequalities or restrictions on the variables are called:</text>
             <option id="A">Constraints</option>
             <option id="B">Boundaries</option>
             <option id="C">Limits</option>
+            <option id="D">Coefficients</option>
             <answer>A</answer>
-            <explanation>Constraints restrict the values variables can take.</explanation>
+            <explanation>In a Linear Programming Problem, the linear inequalities or restrictions placed on the decision variables (together with non-negativity conditions) are called constraints. Boundaries, limits, and coefficients do not represent the system of inequalities in standard LPP nomenclature.</explanation>
         </question>
         <question>
             <text>Finding the maximum or minimum value of a function is called:</text>
             <option id="A">Optimization</option>
             <option id="B">Integration</option>
             <option id="C">Differentiation</option>
+            <option id="D">Factorization</option>
             <answer>A</answer>
-            <explanation>Objective of LPP.</explanation>
+            <explanation>Optimization is the mathematical process of finding the maximum or minimum value of an objective function subject to given constraints. Integration, differentiation, and factorization are general calculus or algebraic operations rather than the extremum-seeking process in LPP.</explanation>
         </question>
         <question>
             <text>The common region determined by all the constraints is called:</text>
             <option id="A">Feasible Region</option>
             <option id="B">Infeasible Region</option>
             <option id="C">Optimal Region</option>
+            <option id="D">Unbounded Region</option>
             <answer>A</answer>
-            <explanation>Region containing all points satisfying all constraints.</explanation>
+            <explanation>In an LPP, the common region determined by all linear constraints, including non-negativity restrictions $x \ge 0, y \ge 0$, is called the feasible region. Every point in this region satisfies all constraints, whereas the infeasible region violates at least one constraint and an unbounded region is only a special case.</explanation>
         </question>
         <question>
             <text>Points within and on the boundary of the feasible region represent ____ solutions.</text>
             <option id="A">Feasible</option>
             <option id="B">Infeasible</option>
             <option id="C">Optimal</option>
+            <option id="D">Unbounded</option>
             <answer>A</answer>
-            <explanation>Definition of feasible solution.</explanation>
+            <explanation>A feasible solution is any point \((x, y)\) that satisfies all linear constraints of an LPP, including the non-negativity restrictions \(x \ge 0, y \ge 0\). Every point within and on the boundary of the feasible region satisfies all constraints, making Feasible correct, whereas optimal solutions occur specifically at corner points.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q6.svg</explanationImage>
         </question>
         <question>
@@ -55,8 +61,9 @@
             <option id="A">Infeasible solution</option>
             <option id="B">Feasible solution</option>
             <option id="C">Optimal solution</option>
+            <option id="D">Corner point solution</option>
             <answer>A</answer>
-            <explanation>Does not satisfy at least one constraint.</explanation>
+            <explanation>A feasible region is the common region determined by all constraints including \(x \ge 0, y \ge 0\). Any point lying outside this region violates at least one constraint and is therefore called an infeasible solution, unlike feasible or optimal solutions which must lie inside or on the boundary.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q7.svg</explanationImage>
         </question>
         <question>
@@ -64,8 +71,9 @@
             <option id="A">Corner points</option>
             <option id="B">Interior points</option>
             <option id="C">The origin</option>
+            <option id="D">Midpoints of edges</option>
             <answer>A</answer>
-            <explanation>Fundamental theorem of Linear Programming.</explanation>
+            <explanation>By the Fundamental Theorem of Linear Programming, if an objective function \(Z = ax + by\) has an optimal value, it must occur at a corner point (vertex) of the feasible region, whereas interior points cannot yield strict extrema for a linear function unless it is constant along an edge.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q8.svg</explanationImage>
         </question>
         <question>
@@ -73,8 +81,9 @@
             <option id="A">Always has</option>
             <option id="B">May have</option>
             <option id="C">Never has</option>
+            <option id="D">Rarely has</option>
             <answer>A</answer>
-            <explanation>Property of continuous functions on closed bounded sets.</explanation>
+            <explanation>When the feasible region of an LPP is bounded, it forms a closed and finite convex polygon. By the Corner Point Theorem, a continuous linear objective function \(Z = ax + by\) always attains both a maximum and a minimum value at its vertices, rather than having them only occasionally as applies to unbounded regions.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q9.svg</explanationImage>
         </question>
         <question>
@@ -82,8 +91,9 @@
             <option id="A">May or may not</option>
             <option id="B">Always</option>
             <option id="C">Never</option>
+            <option id="D">Must uniquely</option>
             <answer>A</answer>
-            <explanation>Depends on the slopes of the constraints and objective function.</explanation>
+            <explanation>For an unbounded feasible region, a maximum or minimum value of the objective function \(Z = ax + by\) may or may not exist depending on whether the open half-plane \(ax + by &gt; M\) (or \(&lt; m\)) intersects the feasible region, unlike bounded regions where extrema always exist.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q10.svg</explanationImage>
         </question>
         <question>
@@ -91,40 +101,45 @@
             <option id="A">Non-negative (x,y &gt;= 0)</option>
             <option id="B">Negative</option>
             <option id="C">Zero</option>
+            <option id="D">Strictly positive (x,y &gt; 0)</option>
             <answer>A</answer>
-            <explanation>Standard LPP assumes non-negative inputs.</explanation>
+            <explanation>In a standard linear programming problem, decision variables \(x\) and \(y\) represent physical or economic quantities and must satisfy the non-negativity restrictions \(x \ge 0, y \ge 0\), whereas strictly positive (\(x, y &gt; 0\)) wrongly excludes valid boundary solutions where a variable equals zero.</explanation>
         </question>
         <question>
             <text>Graphical method is suitable for LPP with ____ variables.</text>
             <option id="A">Two</option>
             <option id="B">Ten</option>
             <option id="C">Infinite</option>
+            <option id="D">Three</option>
             <answer>A</answer>
-            <explanation>Limited by 2D visualization.</explanation>
+            <explanation>The graphical method for solving linear programming problems is suitable only for problems involving exactly two decision variables, as they can be easily plotted on a 2D Cartesian plane, whereas higher dimensions require algebraic simplex methods.</explanation>
         </question>
         <question>
             <text>Objective function Z = ax + by is a ____ function of x and y.</text>
             <option id="A">Linear</option>
             <option id="B">Quadratic</option>
             <option id="C">Logarithmic</option>
+            <option id="D">Exponential</option>
             <answer>A</answer>
-            <explanation>Linearity is required for LPP.</explanation>
+            <explanation>The objective function in a linear programming problem, expressed as \(Z = ax + by\), is a linear function of the decision variables \(x\) and \(y\) where the degree of each variable is one.</explanation>
         </question>
         <question>
             <text>Constraints x &gt;= 0 and y &gt;= 0 are often called:</text>
             <option id="A">Non-negativity constraints</option>
             <option id="B">Primary constraints</option>
             <option id="C">Lower limits</option>
+            <option id="D">Resource constraints</option>
             <answer>A</answer>
-            <explanation>Prevents negative quantities of physical items.</explanation>
+            <explanation>Constraints like \(x \ge 0\) and \(y \ge 0\) enforce physical reality by ensuring decision variables do not take negative values, commonly known as non-negativity constraints.</explanation>
         </question>
         <question>
             <text>Feasible region is always a ____ region.</text>
             <option id="A">Convex</option>
             <option id="B">Concave</option>
             <option id="C">Circular</option>
+            <option id="D">Disjoint</option>
             <answer>A</answer>
-            <explanation>Intersection of half-planes is convex.</explanation>
+            <explanation>The feasible region formed by the intersection of linear constraints (half-planes) is always a convex polygon or convex set, ensuring local extrema correspond to global ones.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q15.svg</explanationImage>
         </question>
         <question>
@@ -132,8 +147,9 @@
             <option id="A">12</option>
             <option id="B">0</option>
             <option id="C">7</option>
+            <option id="D">16</option>
             <answer>A</answer>
-            <explanation>At (4,0), Z=12. At (0,3), Z=12. Multiple optimal solutions exist.</explanation>
+            <explanation>Evaluating \(Z = 3x + 4y\) at corner points yields: at \((0,0)\), \(Z=0\); at \((4,0)\), \(Z=12\); at \((0,3)\), \(Z=12\). The maximum value is \(12\), occurring at multiple points.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q16.svg</explanationImage>
         </question>
         <question>
@@ -141,23 +157,28 @@
             <option id="A">Optimal feasible solution</option>
             <option id="B">Basic solution</option>
             <option id="C">Initial solution</option>
+            <option id="D">Basic feasible solution</option>
             <answer>A</answer>
-            <explanation>The best possible solution.</explanation>
+            <explanation>A feasible solution that optimizes (maximizes or minimizes) the objective function is designated as an optimal feasible solution. Optimal feasible solution gives the correct standard terminology.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q17.svg</explanationImage>
         </question>
         <question>
             <text>In solving LPP graphically, the region represented by ax + by &lt;= c is:</text>
             <option id="A">Half plane containing origin if c &gt;= 0</option>
             <option id="B">Full plane</option>
+            <option id="C">Half plane not containing origin</option>
+            <option id="D">Single boundary line</option>
             <answer>A</answer>
-            <explanation>Standard graphical representation.</explanation>
+            <explanation>For an inequality of the form \(ax + by \le c\) (with \(c \ge 0\)), the region represented is the half-plane containing the origin because substituting \((0,0)\) satisfies \(0 \le c\). Half plane containing origin if c &gt;= 0 is correct.</explanation>
         </question>
         <question>
             <text>Lines joining corner points of feasible region are called:</text>
             <option id="A">Boundary lines</option>
             <option id="B">Radial lines</option>
+            <option id="C">Objective lines</option>
+            <option id="D">Asymptotic lines</option>
             <answer>A</answer>
-            <explanation>Part of the constraints.</explanation>
+            <explanation>The segments joining the corner points that enclose the feasible region form the boundary lines of the feasible region. Boundary lines correctly designates this geometric feature.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q19.svg</explanationImage>
         </question>
         <question>
@@ -165,45 +186,55 @@
             <option id="A">Optimal</option>
             <option id="B">Average</option>
             <option id="C">Median</option>
+            <option id="D">Variance</option>
             <answer>A</answer>
-            <explanation>It checks the vertices of the feasible region.</explanation>
+            <explanation>The corner point method evaluates the objective function at each vertex of the feasible region to determine the optimal values. Optimal is correct.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q20.svg</explanationImage>
         </question>
         <question>
             <text>Optimal value of Z = 5x + 3y occurs at (2,4) or (3,3)? Find at (2,4):</text>
             <option id="A">22</option>
             <option id="B">19</option>
+            <option id="C">20</option>
+            <option id="D">25</option>
             <answer>A</answer>
-            <explanation>5(2) + 3(4) = 10 + 12 = 22.</explanation>
+            <explanation>Substituting \((x=2, y=4)\) into \(Z = 5x + 3y\) gives \(5(2) + 3(4) = 10 + 12 = 22\). 22 is correct.</explanation>
         </question>
         <question>
             <text>Optimal value of Z = 5x + 3y occurs at (2,4) or (3,3)? Find at (3,3):</text>
             <option id="A">24</option>
             <option id="B">22</option>
+            <option id="C">21</option>
+            <option id="D">26</option>
             <answer>A</answer>
-            <explanation>5(3) + 3(3) = 15 + 9 = 24. This is better if maximizing.</explanation>
+            <explanation>Substituting \((x=3, y=3)\) into \(Z = 5x + 3y\) gives \(5(3) + 3(3) = 15 + 9 = 24\). 24 is correct.</explanation>
         </question>
         <question>
             <text>If a constraint is 2x + 3y &lt;= 6, point (1,1) is:</text>
             <option id="A">Feasible</option>
             <option id="B">Infeasible</option>
+            <option id="C">Optimal</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>2(1)+3(1) = 5 &lt;= 6.</explanation>
+            <explanation>Testing constraint \(2x + 3y \le 6\) with \((1,1)\) yields \(2(1) + 3(1) = 5 \le 6\), which is true, so the point is feasible. Feasible is correct.</explanation>
         </question>
         <question>
             <text>If a constraint is x + y &gt;= 10, point (2,3) is:</text>
             <option id="A">Infeasible</option>
             <option id="B">Feasible</option>
+            <option id="C">Optimal</option>
+            <option id="D">On the boundary</option>
             <answer>A</answer>
-            <explanation>2+3 = 5, which is NOT &gt;= 10.</explanation>
+            <explanation>Substituting \((x, y) = (2, 3)\) into the constraint \(x + y \ge 10\) yields \(2 + 3 = 5\), which is less than \(10\) and violates the inequality. Since it does not satisfy the constraint, \((2, 3)\) lies outside the feasible region and is an infeasible point, not feasible or on the boundary \(x + y = 10\).</explanation>
         </question>
         <question>
             <text>Optimization means ____.</text>
             <option id="A">Max or Min</option>
             <option id="B">Only Max</option>
             <option id="C">Only Min</option>
+            <option id="D">Finding any feasible point</option>
             <answer>A</answer>
-            <explanation>Generic term for finding best value.</explanation>
+            <explanation>In linear programming, optimization refers to maximizing or minimizing a linear objective function \(Z = ax + by\) subject to given linear constraints. Hence Max or Min is correct, whereas finding any feasible point only satisfies constraints without extremizing \(Z\).</explanation>
         </question>
         <question>
             <text>Which quadrant does the feasible region of standard LPP lie in?</text>
@@ -212,37 +243,44 @@
             <option id="C">Third</option>
             <option id="D">Fourth</option>
             <answer>A</answer>
-            <explanation>Due to x, y &gt;= 0.</explanation>
+            <explanation>Due to the non-negativity constraints \(x \ge 0\) and \(y \ge 0\), the feasible region of a standard linear programming problem always lies entirely in the first quadrant. First quadrant is correct.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q26.svg</explanationImage>
         </question>
         <question>
             <text>Intersection of x &gt;= 2 and x &lt;= 5 is:</text>
             <option id="A">A vertical strip</option>
             <option id="B">A horizontal strip</option>
+            <option id="C">A bounded square region</option>
+            <option id="D">An unbounded triangular region</option>
             <answer>A</answer>
-            <explanation>Bounded by x=2 and x=5 lines.</explanation>
+            <explanation>The inequalities $x \ge 2$ and $x \le 5$ constrain $x$ between the two parallel vertical lines $x = 2$ and $x = 5$ while leaving $y$ unrestricted. Hence, their intersection forms a vertical strip extending infinitely along the y-axis, whereas a horizontal strip results from bounds on $y$.</explanation>
         </question>
         <question>
             <text>Objective function must be ____.</text>
             <option id="A">Optimized</option>
             <option id="B">Ignored</option>
             <option id="C">Constant</option>
+            <option id="D">Eliminated</option>
             <answer>A</answer>
-            <explanation>Main purpose of LPP.</explanation>
+            <explanation>In a linear programming problem, the objective function $Z = ax + by$ represents a quantity such as profit or cost that must be optimized (maximized or minimized). It cannot be constant or ignored because optimization is the central goal of the model.</explanation>
         </question>
         <question>
             <text>Constraints must be ____ equations or inequalities.</text>
             <option id="A">Linear</option>
             <option id="B">Circular</option>
+            <option id="C">Quadratic</option>
+            <option id="D">Exponential</option>
             <answer>A</answer>
-            <explanation>Required for standard LPP.</explanation>
+            <explanation>In a standard linear programming problem, all constraints must be linear equations or linear inequalities in the decision variables. Nonlinear constraints such as quadratic or exponential relations violate linearity and do not guarantee a convex polygonal feasible region.</explanation>
         </question>
         <question>
             <text>Points (0,0) is feasible for x+y &lt;= 5. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Undefined</option>
+            <option id="D">Conditionally True</option>
             <answer>A</answer>
-            <explanation>0+0 &lt;= 5.</explanation>
+            <explanation>Substituting (0,0) into the inequality x + y \leq 0 + 0 = 0 \leq 5, which is a true mathematical statement. Thus, the origin satisfies the linear constraint and lies within the feasible region.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q30.svg</explanationImage>
         </question>
         <question>
@@ -250,56 +288,65 @@
             <option id="A">Every</option>
             <option id="B">No other</option>
             <option id="C">Only one other</option>
+            <option id="D">Midpoint only</option>
             <answer>A</answer>
-            <explanation>Property of linear functions on convex sets.</explanation>
+            <explanation>By the fundamental theorem of linear programming, if the objective function achieves the same optimal value at two distinct corner points, it is also optimized at every point on the line segment joining them due to convexity.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q31.svg</explanationImage>
         </question>
         <question>
             <text>Diet problem is an example of LPP. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Partially True</option>
+            <option id="D">Non-linear Problem</option>
             <answer>A</answer>
-            <explanation>Standard LPP application.</explanation>
+            <explanation>The diet problem is a classical application of linear programming where nutritional requirements are modeled as linear constraints to minimize the total cost of food.</explanation>
         </question>
         <question>
             <text>Transportation problem aims to minimize ____.</text>
             <option id="A">Cost</option>
             <option id="B">Time only</option>
             <option id="C">Distance only</option>
+            <option id="D">Labor</option>
             <answer>A</answer>
-            <explanation>Cost of moving goods.</explanation>
+            <explanation>The transportation problem in operations research and linear programming aims to allocate commodities from sources to destinations while minimizing total shipping cost.</explanation>
         </question>
         <question>
             <text>Manufacturing problem aims to maximize ____.</text>
             <option id="A">Profit</option>
             <option id="B">Waste</option>
             <option id="C">Loss</option>
+            <option id="D">Overhead</option>
             <answer>A</answer>
-            <explanation>Standard business goal.</explanation>
+            <explanation>Standard manufacturing problems in linear programming formulate production quantities of goods as decision variables to maximize total operational profit subject to resource limits.</explanation>
         </question>
         <question>
             <text>Can LPP have more than one optimal solution?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Only if Z is zero</option>
+            <option id="D">Only for unbounded regions</option>
             <answer>A</answer>
-            <explanation>Occurs if objective function is parallel to a constraint boundary.</explanation>
+            <explanation>An LPP can have infinitely many optimal solutions if the objective function line is parallel to one of the bounding constraints of the feasible region.</explanation>
         </question>
         <question>
             <text>If constraints are inconsistent, feasible region is:</text>
             <option id="A">Empty</option>
             <option id="B">Infinite</option>
             <option id="C">Origin</option>
+            <option id="D">Unbounded quadrant</option>
             <answer>A</answer>
-            <explanation>No point satisfies all conditions.</explanation>
+            <explanation>When linear constraints contradict one another (e.g., $x \geq 5$ and $x \leq 2$), no point satisfies all conditions simultaneously, resulting in an empty feasible region.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q36.svg</explanationImage>
         </question>
         <question>
             <text>Feasible region for y &gt;= 2 is:</text>
             <option id="A">Region above y=2</option>
             <option id="B">Region below y=2</option>
+            <option id="C">Left of y=2</option>
+            <option id="D">Right of y=2</option>
             <answer>A</answer>
-            <explanation>Standard inequality graphing.</explanation>
+            <explanation>The inequality $y \geq 2$ represents all points whose y-coordinate is greater than or equal to 2, which geometrically corresponds to the region lying on or above the horizontal line $y=2$.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q37.svg</explanationImage>
         </question>
         <question>
@@ -309,23 +356,25 @@
             <option id="C">Constraints</option>
             <option id="D">All of these</option>
             <answer>D</answer>
-            <explanation>Steps in mathematical modeling.</explanation>
+            <explanation>Formulating a linear programming model requires identifying decision variables, defining the objective function to be optimized, and listing all constraints imposed by resource limits.</explanation>
         </question>
         <question>
             <text>Is Z = xy + 2 linear?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Depends on x</option>
+            <option id="D">Always constant</option>
             <answer>A</answer>
-            <explanation>xy is a non-linear term.</explanation>
+            <explanation>An expression is linear if all variables appear with an exponent of one and are not multiplied together. Since $xy$ is a product of two variables, $Z = xy + 2$ is non-linear.</explanation>
         </question>
         <question>
             <text>Which of the following is most likely to be an objective function?</text>
             <option id="A">Z = 3x + 2y</option>
             <option id="B">x + y &lt;= 5</option>
             <option id="C">x &gt;= 0</option>
+            <option id="D">xy \leq 10</option>
             <answer>A</answer>
-            <explanation>Objective function is an expression to be optimized, not an inequality.</explanation>
+            <explanation>An objective function is a linear function to be maximized or minimized, typically expressed in the form $Z = ax + by$, whereas inequalities represent constraints.</explanation>
         </question>
         <question id="gen_math_lpp_0">
             <text>In the shaded LPP feasible region with corner points [(0, 0), (8, 0), (7, 4), (0, 5)] shown, maximize the objective function Z = 2x + 7y.</text>
@@ -634,8 +683,9 @@
             <option id="A">120</option>
             <option id="B">110</option>
             <option id="C">100</option>
+            <option id="D">50</option>
             <answer>A</answer>
-            <explanation>At (30,0), Z = 120. At (20,30), Z = 80+30=110. At (0,50), Z=50.</explanation>
+            <explanation>Evaluating $Z = 4x + y$ at all corner points: at $(0,0)$ $Z=0$, at $(30,0)$ $Z=120$, at $(20,30)$ $Z=80+30=110$, and at $(0,50)$ $Z=50$. The maximum value is 120.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q41.svg</explanationImage>
         </question>
         <question>
@@ -643,8 +693,9 @@
             <option id="A">Convex</option>
             <option id="B">Concave</option>
             <option id="C">Star-shaped</option>
+            <option id="D">Circular</option>
             <answer>A</answer>
-            <explanation>Any two points in region have line segment within region.</explanation>
+            <explanation>Linear inequalities define half-planes whose intersection is the feasible region, which always forms a convex polygon because the intersection of convex sets is convex.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q43.svg</explanationImage>
         </question>
         <question>
@@ -652,8 +703,9 @@
             <option id="A">Infinite</option>
             <option id="B">Two</option>
             <option id="C">One</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>All points on the edge joining those corners are optimal.</explanation>
+            <explanation>When the maximum value of the objective function occurs at two distinct corner points, any point on the line segment connecting them also yields the same maximum, giving infinite solutions.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q44.svg</explanationImage>
         </question>
         <question>
@@ -661,8 +713,9 @@
             <option id="A">Redundant constraint</option>
             <option id="B">Primary constraint</option>
             <option id="C">Active constraint</option>
+            <option id="D">Objective constraint</option>
             <answer>A</answer>
-            <explanation>It is implied by other constraints.</explanation>
+            <explanation>A redundant constraint is one that does not alter or restrict the boundaries of the feasible region because its condition is already satisfied by the other constraints.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q45.svg</explanationImage>
         </question>
         <question>
@@ -670,46 +723,56 @@
             <option id="A">Triangle</option>
             <option id="B">Square</option>
             <option id="C">Line</option>
+            <option id="D">Rectangle</option>
             <answer>A</answer>
-            <explanation>Bounded by (0,0), (1,0), (0,1).</explanation>
+            <explanation>The constraints $x + y \leq 1$, $x \geq 0$, and $y \geq 0$ bound a region in the first quadrant with vertices at $(0,0)$, $(1,0)$, and $(0,1)$, which form a triangle.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q46.svg</explanationImage>
         </question>
         <question>
             <text>Objective function Z = 3x + 2y. Corner points: (0,0), (2,0), (0,3), (1,1). Max value of Z is:</text>
             <option id="A">6</option>
             <option id="B">5</option>
+            <option id="C">4</option>
+            <option id="D">7</option>
             <answer>A</answer>
-            <explanation>At (2,0) Z=6. At (0,3) Z=6. Multiple optimal solutions.</explanation>
+            <explanation>Evaluating $Z = 3x + 2y$ at the corner points: at $(0,0)$ $Z=0$, at $(2,0)$ $Z=6$, at $(0,3)$ $Z=6$, and at $(1,1)$ $Z=5$. The maximum value is 6, attained at multiple points.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q47.svg</explanationImage>
         </question>
         <question>
             <text>If an LPP has objective function Z = 10x + 6y and constraints x + y &lt;= 12, 2x + y &lt;= 20, x, y &gt;= 0. Max Z is:</text>
             <option id="A">104</option>
             <option id="B">100</option>
+            <option id="C">72</option>
+            <option id="D">80</option>
             <answer>A</answer>
-            <explanation>Corners: (0,0), (10,0), (8,4), (0,12). Z(10,0)=100, Z(8,4)=80+24=104, Z(0,12)=72.</explanation>
+            <explanation>Checking corner points for $Z = 10x + 6y$: $Z(0,0)=0$, $Z(10,0)=100$, $Z(8,4)=10(8)+6(4)=104$, and $Z(0,12)=72$. The maximum value is 104 at $(8,4)$.</explanation>
         </question>
         <question>
             <text>The minimum value of Z = 3x + 5y subject to x + 3y &gt;= 3, x + y &gt;= 2, x, y &gt;= 0 is:</text>
             <option id="A">7</option>
             <option id="B">6</option>
+            <option id="C">10</option>
+            <option id="D">9</option>
             <answer>A</answer>
-            <explanation>Corners: (0,2), (1.5, 0.5), (3,0). Z(0,2)=10, Z(1.5, 0.5)=4.5+2.5=7, Z(3,0)=9.</explanation>
+            <explanation>Evaluating $Z = 3x + 5y$ at feasible corner points: at $(0,2)$ $Z=10$, at $(1.5,0.5)$ $Z=3(1.5)+5(0.5)=7$, and at $(3,0)$ $Z=9$. The minimum value is 7.</explanation>
         </question>
         <question>
             <text>In graphical solution, z-line is: ax + by = k. We move this line in direction of ____ to find max.</text>
             <option id="A">Increasing k</option>
             <option id="B">Decreasing k</option>
             <option id="C">The origin</option>
+            <option id="D">Perpendicular axis</option>
             <answer>A</answer>
-            <explanation>Higher k means higher value of Z (if a,b &gt; 0).</explanation>
+            <explanation>In graphical linear programming, the objective function line $ax + by = k$ is shifted parallelly in the direction of increasing $k$ when searching for a maximum value.</explanation>
         </question>
         <question>
             <text>Corner points of feasible region for x+y &lt;= 2, x+y &gt;= 1, x, y &gt;= 0 are:</text>
             <option id="A">(1,0), (2,0), (0,2), (0,1)</option>
             <option id="B">(0,0), (1,1)</option>
+            <option id="C">(1,1), (2,2)</option>
+            <option id="D">(0,1), (1,0)</option>
             <answer>A</answer>
-            <explanation>Vertices of the trapezoidal region.</explanation>
+            <explanation>The region bounded by $1 \leq x+y \leq 2$ and $x,y \geq 0$ is a trapezoid whose vertices are found at the intersection points $(1,0)$, $(2,0)$, $(0,2)$, and $(0,1)$.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q51.svg</explanationImage>
         </question>
         <question>
@@ -717,62 +780,73 @@
             <option id="A">-12</option>
             <option id="B">0</option>
             <option id="C">6</option>
+            <option id="D">16</option>
             <answer>A</answer>
-            <explanation>Z(4,0) = -12. Other points: Z(0,0)=0, Z(2,3)=-6+12=6, Z(0,4)=16.</explanation>
+            <explanation>Evaluating $Z = -3x + 4y$ at corner points: at $(0,0)$ $Z=0$, at $(4,0)$ $Z=-12$, at $(2,3)$ $Z=-6+12=6$, and at $(0,4)$ $Z=16$. The minimum value is $-12$.</explanation>
         </question>
         <question>
             <text>If the constraints of LPP are x+y &lt;= 5, x+y &gt;= 10, region is:</text>
             <option id="A">Empty</option>
             <option id="B">Bounded</option>
             <option id="C">Unbounded</option>
+            <option id="D">Infinite strip</option>
             <answer>A</answer>
-            <explanation>No x,y can be &lt;= 5 and &gt;= 10 simultaneously.</explanation>
+            <explanation>Constraints $x+y \leq 5$ and $x+y \geq 10$ require the sum to be simultaneously less than or equal to 5 and greater than or equal to 10, which is impossible, leaving an empty region.</explanation>
         </question>
         <question>
             <text>Optimal Z = 4x + 2y. Corners: (0,0), (5,0), (3,4), (0,6). Max is ____ at point ____.</text>
             <option id="A">20, (5,0) and (3,4)</option>
             <option id="B">20, (5,0) only</option>
             <option id="C">20, (3,4) only</option>
+            <option id="D">24, (0,6) only</option>
             <answer>A</answer>
-            <explanation>Z(5,0)=20. Z(3,4)=12+8=20. Multiple solutions.</explanation>
+            <explanation>Evaluating $Z = 4x + 2y$ at corners: $Z(5,0)=20$, $Z(3,4)=12+8=20$, and $Z(0,6)=12$. The maximum value is 20, achieved at both $(5,0)$ and $(3,4)$.</explanation>
         </question>
         <question>
             <text>A diet problem involves minimizing ____ subject to nutritional ____.</text>
             <option id="A">Cost, Constraints</option>
             <option id="B">Weight, Calories</option>
+            <option id="C">Profit, Variables</option>
+            <option id="D">Revenue, Parameters</option>
             <answer>A</answer>
-            <explanation>Standard formulation goal.</explanation>
+            <explanation>In linear programming, the primary objective is to optimize (maximize or minimize) a linear objective function representing a quantity like Cost, subject to a set of linear inequalities called Constraints representing resource limits. Cost, Constraints correctly identifies the standard goals.</explanation>
         </question>
         <question>
             <text>Iso-profit line is another name for ____ line.</text>
             <option id="A">Objective function</option>
             <option id="B">Constraint</option>
             <option id="C">Feasible</option>
+            <option id="D">Corner point</option>
             <answer>A</answer>
-            <explanation>Represents same profit level across different x,y.</explanation>
+            <explanation>An iso-profit (or iso-cost) line represents a set of all points that yield the same value of the objective function across different coordinates x and y. Thus, it is synonymous with the objective function line plotted for constant Z. Options B, C, and D describe boundaries, regions, or variables rather than the constant-value contour line itself.</explanation>
         </question>
         <question>
             <text>Feasible region for x &gt;= 0, y &gt;= 0, x &lt;= 3, y &lt;= 3 is a:</text>
             <option id="A">Square</option>
             <option id="B">Rectangle</option>
             <option id="C">Circle</option>
+            <option id="D">Triangle</option>
             <answer>A</answer>
-            <explanation>Side length 3.</explanation>
+            <explanation>The inequalities x &gt;= 0, y &gt;= 0, x &lt;= 3, and y &lt;= 3 bound a rectangular region in the first quadrant from (0,0) to (3,3). Square correctly identifies the square shape formed by these intersecting bounds.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q57.svg</explanationImage>
         </question>
         <question>
             <text>Maximum of Z = x + y subject to x/2 + y/3 &lt;= 1 is:</text>
             <option id="A">3</option>
             <option id="B">2</option>
+            <option id="C">0</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Corners (0,0), (2,0), (0,3). Z=3 at (0,3).</explanation>
+            <explanation>Evaluating the objective function Z = x + y at the corner points of the region defined by x/2 + y/3 &lt;= 1 and non-negativity gives Z(0,0)=0, Z(2,0)=2, and Z(0,3)=3. The maximum value occurs at (0,3) giving Z = 3. 3 correctly gives the maximum value.</explanation>
         </question>
         <question>
             <text>If corner points of feasible region are (0,0), (5,0), (3,4) and (0,5), and Z = 5x + 10y, max is:</text>
             <option id="A">55</option>
             <option id="B">50</option>
+            <option id="C">25</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Z(3,4) = 15+40=55. Z(0,5)=50. Z(5,0)=25.</explanation>
+            <explanation>Substitute each corner point into Z = 5x + 10y: Z(0,0)=0, Z(5,0)=25, Z(3,4)=5(3)+10(4)=15+40=55, and Z(0,5)=10(5)=50. The maximum value among these corner points is 55. 55 correctly identifies the maximum value.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q59.svg</explanationImage>
         </question>
         <question>
@@ -780,16 +854,18 @@
             <option id="A">One or Infinite</option>
             <option id="B">Always One</option>
             <option id="C">Exactly Two</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>If two points are optimal, all points on the segment are optimal.</explanation>
+            <explanation>According to the fundamental theorem of linear programming, if an LPP has an optimal solution at more than one corner point, then every point on the line segment joining these two points is also optimal, leading to an infinite number of optimal solutions. One or Infinite captures this property.</explanation>
         </question>
         <question>
             <text>Feasible region of LPP with constraints x+y &lt;= 1, x+y &gt;= 1, x, y &gt;= 0 is:</text>
             <option id="A">Line segment</option>
             <option id="B">Triangle</option>
             <option id="C">Empty</option>
+            <option id="D">Unbounded ray</option>
             <answer>A</answer>
-            <explanation>The line segment between (1,0) and (0,1) where x+y=1.</explanation>
+            <explanation>The constraints x + y &lt;= 1 and x + y &gt;= 1 together imply that x + y = 1. Combined with x, y &gt;= 0, this represents precisely the line segment connecting (1,0) and (0,1). Line segment correctly describes this geometric set.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q61.svg</explanationImage>
         </question>
         <question>
@@ -797,39 +873,45 @@
             <option id="A">Away from origin</option>
             <option id="B">Towards origin</option>
             <option id="C">Circularly</option>
+            <option id="D">Parallel to y-axis</option>
             <answer>A</answer>
-            <explanation>Higher x,y usually mean higher Z for positive coefficients.</explanation>
+            <explanation>For an objective function with positive coefficients like Z = 2x + 3y, increasing values of x and y push the objective function line further away from the origin in the direction of the gradient vector (2,3). Away from origin correctly states this direction.</explanation>
         </question>
         <question>
             <text>Point that minimizes Z = 3x + 2y for corners (0,0), (5,0), (0,5) is:</text>
             <option id="A">(0,0)</option>
             <option id="B">(5,0)</option>
             <option id="C">(0,5)</option>
+            <option id="D">(3,3)</option>
             <answer>A</answer>
-            <explanation>Z(0,0)=0 is the minimum.</explanation>
+            <explanation>Evaluating Z = 3x + 2y at the given corner points: Z(0,0) = 3(0)+2(0) = 0, Z(5,0) = 3(5)+2(0) = 15, and Z(0,5) = 3(0)+2(5) = 10. The minimum value is 0, which occurs at the origin (0,0). (0,0) correctly points to the minimum.</explanation>
         </question>
         <question>
             <text>Can the optimum value of LPP be negative?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Only if x is negative</option>
+            <option id="D">Only if constraints are inconsistent</option>
             <answer>A</answer>
-            <explanation>Coefficients in Z can be negative.</explanation>
+            <explanation>The coefficients in the objective function Z = ax + by can be negative, zero, or positive, and the resulting optimal value can accordingly be negative, zero, or positive depending on the feasible region. Yes correctly affirms that the optimum value can be negative.</explanation>
         </question>
         <question>
             <text>Number of constraints in x + y &lt;= 1, x &gt;= 0, y &gt;= 0 is:</text>
             <option id="A">3</option>
             <option id="B">1</option>
             <option id="C">2</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Non-negativity conditions count as constraints too.</explanation>
+            <explanation>In the system x + y &lt;= 1, x &gt;= 0, y &gt;= 0, there are three distinct inequalities defining the boundary of the feasible region: the main constraint x + y &lt;= 1 and the two non-negativity restrictions x &gt;= 0 and y &gt;= 0. 3 correctly gives the total count.</explanation>
         </question>
         <question>
             <text>Feasible region for x &lt;= y, x &gt;= 0, y &lt;= 2 is a triangle with vertices:</text>
             <option id="A">(0,0), (0,2), (2,2)</option>
             <option id="B">(0,0), (2,0), (2,2)</option>
+            <option id="C">(0,2), (2,0), (2,2)</option>
+            <option id="D">(1,1), (0,2), (2,0)</option>
             <answer>A</answer>
-            <explanation>Region bounded by x=0, y=2 and x=y.</explanation>
+            <explanation>The region bounded by x &lt;= y, x &gt;= 0, and y &lt;= 2 forms a triangle in the first quadrant. Solving the boundary intersections x=0, y=2, and x=y gives the vertices (0,0), (0,2), and (2,2).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q66.svg</explanationImage>
         </question>
         <question>
@@ -837,107 +919,128 @@
             <option id="A">(0,8)</option>
             <option id="B">(0,0)</option>
             <option id="C">(6,2)</option>
+            <option id="D">(5,0)</option>
             <answer>A</answer>
-            <explanation>Z(0,8) = -32. Z(0,0)=0, Z(5,0)=15, Z(6,2)=18-8=10.</explanation>
+            <explanation>Evaluating Z = 3x - 4y at the given corner points: Z(0,0)=0, Z(5,0)=15, Z(6,2)=18-8=10, and Z(0,8)=-32. The minimum value is -32, which occurs at the point (0,8).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q67.svg</explanationImage>
         </question>
         <question>
             <text>Constraints x &gt;= 0, y &gt;= 0 are constraints of ____ quadrant.</text>
             <option id="A">First</option>
             <option id="B">Third</option>
+            <option id="C">Second</option>
+            <option id="D">Fourth</option>
             <answer>A</answer>
-            <explanation>Standard requirement.</explanation>
+            <explanation>The non-negativity constraints x &gt;= 0 and y &gt;= 0 restrict all points to the region where both coordinates are non-negative, which corresponds geometrically to the first quadrant of the Cartesian plane.</explanation>
         </question>
         <question>
             <text>Slope of Z = ax + by is:</text>
             <option id="A">-a/b</option>
             <option id="B">a/b</option>
             <option id="C">b/a</option>
+            <option id="D">-b/a</option>
             <answer>A</answer>
-            <explanation>y = (-a/b)x + Z/b.</explanation>
+            <explanation>Rewriting the objective function equation ax + by = Z in slope-intercept form gives by = -ax + Z, or y = (-a/b)x + Z/b. Thus, the slope of the objective function line is -a/b.</explanation>
         </question>
         <question>
             <text>A line 2x+3y=6 divides the plane into ____ half planes.</text>
             <option id="A">Two</option>
             <option id="B">One</option>
             <option id="C">Four</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Open or closed half planes.</explanation>
+            <explanation>A linear equation in a plane divides the Cartesian plane into two distinct half-planes (an upper/right half-plane and a lower/left half-plane, or open/closed variants).</explanation>
         </question>
         <question>
             <text>Corner points are determined by solving pairs of ____ equations.</text>
             <option id="A">Constraint boundary</option>
             <option id="B">Quadratic</option>
             <option id="C">Objective</option>
+            <option id="D">Non-linear</option>
             <answer>A</answer>
-            <explanation>Intersection of boundary lines.</explanation>
+            <explanation>Corner points (or vertices) of a feasible region in an LPP are geometrically formed by the intersection of active constraint boundary lines, found by solving pairs of constraint boundary equations simultaneously.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q71.svg</explanationImage>
         </question>
         <question>
             <text>Is (2,2) in the region x+y &lt;= 5, 2x+y &gt;= 10?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Only for x</option>
+            <option id="D">Boundary point</option>
             <answer>A</answer>
-            <explanation>2(2)+2 = 6, not &gt;= 10.</explanation>
+            <explanation>Checking point (2,2) in the constraints: for x+y &lt;= 5, 2+2 = 4 &lt;= 5 (satisfied); however, for 2x+y &gt;= 10, 2(2)+2 = 6, which is not &gt;= 10. Since it violates the second constraint, it is not in the feasible region.</explanation>
         </question>
         <question>
             <text>For Z = 2x+5y, if corners are (0,0), (10,0), (0,10), (8,8). Which point is ignored if maximizing?</text>
             <option id="A">(0,0)</option>
             <option id="B">(10,0)</option>
+            <option id="C">(8,8)</option>
+            <option id="D">(0,10)</option>
             <answer>A</answer>
-            <explanation>(0,0) gives 0, usually discarded for max of positive functions.</explanation>
+            <explanation>When maximizing a linear objective function with positive coefficients, the origin (0,0) yields the minimum value of 0, which is naturally ignored or discarded when searching for the maximum value in a bounded region with positive yields.</explanation>
         </question>
         <question>
             <text>Transportation problem usually has ____ of variables.</text>
             <option id="A">Large number</option>
             <option id="B">Only two</option>
             <option id="C">Zero</option>
+            <option id="D">Exactly four</option>
             <answer>A</answer>
-            <explanation>Multiple sources and destinations.</explanation>
+            <explanation>A transportation problem involves multiple supply sources and demand destinations, leading to a large number of decision variables and constraints in its standard formulation.</explanation>
         </question>
         <question>
             <text>If Z = 3x - 2y, what is Z at (4,6)?</text>
             <option id="A">0</option>
             <option id="B">12</option>
+            <option id="C">6</option>
+            <option id="D">-12</option>
             <answer>A</answer>
-            <explanation>3(4) - 2(6) = 12 - 12 = 0.</explanation>
+            <explanation>Substituting x = 4 and y = 6 into Z = 3x - 2y gives Z = 3(4) - 2(6) = 12 - 12 = 0.</explanation>
         </question>
         <question>
             <text>Region x &gt;= 0, y &gt;= 0, x+y &lt;= 0 is:</text>
             <option id="A">Point (0,0)</option>
             <option id="B">Full first quadrant</option>
             <option id="C">Empty</option>
+            <option id="D">Line x+y=0</option>
             <answer>A</answer>
-            <explanation>Sum of two non-negatives is 0 only if both are 0.</explanation>
+            <explanation>Given x &gt;= 0 and y &gt;= 0, their sum x + y can only be 0 if both x = 0 and y = 0 simultaneously. Thus, the region defined by these conditions reduces to the single point (0,0).</explanation>
         </question>
         <question>
             <text>Graph of x+y = 5 is a ____.</text>
             <option id="A">Straight line</option>
             <option id="B">Point</option>
             <option id="C">Circle</option>
+            <option id="D">Parabola</option>
             <answer>A</answer>
-            <explanation>Linear equation in two variables.</explanation>
+            <explanation>A linear equation of the form ax + by = c (such as x + y = 5) represents a straight line in the Cartesian coordinate plane.</explanation>
         </question>
         <question>
             <text>Shadow price is a term sometimes used in ____ Analysis of LPP.</text>
             <option id="A">Sensitivity</option>
             <option id="B">Basic</option>
+            <option id="C">Graphical</option>
+            <option id="D">Simplex initialization</option>
             <answer>A</answer>
-            <explanation>Advanced LPP concept.</explanation>
+            <explanation>Sensitivity Analysis (or Post-Optimality Analysis) in linear programming evaluates how changes in parameters (like objective function coefficients or right-hand side resource limits) affect the optimal solution, utilizing concepts like shadow prices.</explanation>
         </question>
         <question>
             <text>Objective function Z = 3x + 4y. Max value in region x^2+y^2 &lt;= 1? (Not an LPP, but check logic):</text>
             <option id="A">5</option>
             <option id="B">7</option>
+            <option id="C">3</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Max of ax+by on unit circle is sqrt(a^2+b^2) = 5.</explanation>
+            <explanation>To maximize the linear objective function \(Z = 3x + 4y\) over the region defined by \(x^2 + y^2 \leq 1\), we use the vector dot product property or Lagrange multipliers. The maximum value occurs at the boundary where the vector \((3,4)\) aligns with the unit radius vector, yielding \(Z_{max} = \sqrt{3^2 + 4^2} = 5\).</explanation>
         </question>
         <question>
             <text>Corner point (0,0) is always feasible for LPP with Ax + By &lt;= C (C &gt;= 0). TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">DEPENDS ON A AND B</option>
+            <option id="D">UNDEFINED FOR ORIGIN</option>
             <answer>A</answer>
-            <explanation>Substituting 0,0 gives 0 &lt;= C.</explanation>
+            <explanation>The origin \((0,0)\) satisfies the linear inequality \(Ax + By \leq C\) whenever \(C \geq 0\), since substituting \(x=0\) and \(y=0\) gives \(0 \leq C\), which is a true statement for non-negative constants \(C\). Thus, the corner point \(\langle 0,0 \rangle\) is always feasible.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q80.svg</explanationImage>
         </question>
     </medium>
@@ -947,32 +1050,38 @@
             <option id="A">The open half-plane ax + by &gt; M has no point in common with feasible region</option>
             <option id="B">Always</option>
             <option id="C">Never</option>
+            <option id="D">The half-plane is a subset of the feasible region</option>
             <answer>A</answer>
-            <explanation>Condition for max to exist in an unbounded region.</explanation>
+            <explanation>According to NCERT linear programming theorems, when the feasible region is unbounded and we seek to maximize \(Z = ax + by\), a maximum value exists if and only if the open half-plane defined by \(ax + by &gt; M\) has no points in common with the feasible region for some real number \(M\).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q81.svg</explanationImage>
         </question>
         <question>
             <text>If an LPP has constraints x + y &gt;= 10, 2x + 3y &lt;= 12, x,y &gt;= 0, the feasible region is:</text>
             <option id="A">Empty</option>
             <option id="B">Infinity</option>
+            <option id="C">Bounded quadrilateral</option>
+            <option id="D">Unbounded sector</option>
             <answer>A</answer>
-            <explanation>Maximum possible x+y for 2x+3y=12 is 6 (at x=6, y=0), which is &lt; 10.</explanation>
+            <explanation>Given the constraints \(x + y \geq 10\), \(2x + 3y \leq 12\), and \(x, y \geq 0\), the maximum possible sum \(x + y\) subject to \(2x + 3y \leq 12\) is \(6\) (at \((6,0)\)). Since \(6 &lt; 10\), no point can satisfy both inequalities simultaneously, making the feasible region completely empty.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q82.svg</explanationImage>
         </question>
         <question>
             <text>Maximize Z = 3x + 2y subject to x + y &gt;= 1, x &lt;= 2, y &lt;= 2, x,y &gt;= 0. Corners are (1,0), (2,0), (2,2), (0,2), (0,1). Max is:</text>
             <option id="A">10</option>
             <option id="B">7</option>
+            <option id="C">8</option>
+            <option id="D">6</option>
             <answer>A</answer>
-            <explanation>At (2,2), Z = 3(2) + 2(2) = 10.</explanation>
+            <explanation>To find the maximum of \(Z = 3x + 2y\) over the given feasible region, we evaluate \(Z\) at all given corner points. At \((2,2)\), we get \(Z = 3(2) + 2(2) = 6 + 4 = 10\), which is the highest value among all tested vertices like \((1,0)\) or \((0,2)\).</explanation>
         </question>
         <question>
             <text>In an LPP, if the objective function line is parallel to one of the constraint lines that forms part of the feasible region, then:</text>
             <option id="A">Infinite many optimal solutions exist</option>
             <option id="B">No solution exists</option>
             <option id="C">Only one solution</option>
+            <option id="D">The LPP becomes infeasible</option>
             <answer>A</answer>
-            <explanation>Slope of Z matches slope of a boundary edge.</explanation>
+            <explanation>In linear programming, if the objective function line is parallel to a constraint boundary edge of the feasible region, the objective function attains its optimal value at more than one point, resulting in infinitely many optimal solutions along that entire boundary segment.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q84.svg</explanationImage>
         </question>
         <question>
@@ -980,16 +1089,18 @@
             <option id="A">Optimal solution</option>
             <option id="B">Corner point</option>
             <option id="C">Infeasible</option>
+            <option id="D">Unbounded vertex</option>
             <answer>A</answer>
-            <explanation>Objective function coincides with the constraint boundary.</explanation>
+            <explanation>Maximizing \(Z = x + y\) subject to \(x + y \leq 1\) and \(x, y \geq 0\) means the objective function coincides with the constraint line boundary \(x + y = 1\). Consequently, every point on this line segment yields the exact maximum value of \(1\), so every point there is an optimal solution.</explanation>
         </question>
         <question>
             <text>For Z = 2x + 4y, if the feasible region is the line x + 2y = 4 (0 &lt;= x &lt;= 4). How many solutions maximize Z?</text>
             <option id="A">Infinite</option>
             <option id="B">Two</option>
             <option id="C">One</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Z is proportional to 2(x+2y) which is constant 8 on the entire segment.</explanation>
+            <explanation>For \(Z = 2x + 4y = 2(x + 2y)\), on the line segment \(x + 2y = 4\) where \(0 \leq x \leq 4\), the expression \(x + 2y\) is identically equal to \(4\), making \(Z = 8\) at every single point along this entire line segment, resulting in infinitely many solutions.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q86.svg</explanationImage>
         </question>
         <question>
@@ -997,16 +1108,18 @@
             <option id="A">Any point on line 2x + 3y = 6 between (0,2) and (3,0)</option>
             <option id="B">Only (0,2)</option>
             <option id="C">Only (3,0)</option>
+            <option id="D">The origin (0,0)</option>
             <answer>A</answer>
-            <explanation>Z = 2(2x + 3y). On the line, Z = 2(6) = 12.</explanation>
+            <explanation>Minimizing \(Z = 4x + 6y = 2(2x + 3y)\) subject to \(2x + 3y \geq 6\) means that along the boundary line \(2x + 3y = 6\), the objective function takes the constant minimum value of \(2 \times 6 = 12\) across the entire segment between \((0,2)\) and \((3,0)\).</explanation>
         </question>
         <question>
             <text>In LPP, can the feasible region be a single point?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Only if all coefficients are zero</option>
+            <option id="D">Never possible in 2D</option>
             <answer>A</answer>
-            <explanation>Eg. x+y &lt;= 0, x,y &gt;= 0.</explanation>
+            <explanation>The feasible region in a linear programming problem can indeed be a single point if the constraints intersect at a unique degenerate point, such as \(x + y \leq 0\) with \(x, y \geq 0\), which forces \((0,0)\) as the only feasible solution.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q88.svg</explanationImage>
         </question>
         <question>
@@ -1014,16 +1127,19 @@
             <option id="A">None (single point 3,2? No, 3+2=5, so it is just the point (3,2))</option>
             <option id="B">Triangle</option>
             <option id="C">Infinite</option>
+            <option id="D">Empty region</option>
             <answer>A</answer>
-            <explanation>Only (3,2) satisfies all three. x&gt;=3, y&gt;=2 -&gt; x+y&gt;=5. Given x+y&lt;=5, so x+y=5. Forces x=3, y=2.</explanation>
+            <explanation>Given \(x \geq 3\), \(y \geq 2\), and \(x + y \leq 5\), substituting the minimum allowed values gives \(3 + 2 = 5\). To satisfy the sum constraint \(x + y \leq 5\), we must have exactly \(x = 3\) and \(y = 2\), meaning the feasible region collapses to the single point \((3,2)\).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q89.svg</explanationImage>
         </question>
         <question>
             <text>The set of all feasible solutions to an LPP is a convex set. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only for bounded regions</option>
+            <option id="D">Only for single-variable LPP</option>
             <answer>A</answer>
-            <explanation>Mathematical property of linear intersections.</explanation>
+            <explanation>By definition in linear algebra and convex optimization, the intersection of a finite number of closed half-planes defined by linear inequalities forms a convex set. Therefore, the set of all feasible solutions to any LPP is always a convex polyhedron.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q90.svg</explanationImage>
         </question>
         <question>
@@ -1031,61 +1147,74 @@
             <option id="A">One or more</option>
             <option id="B">Exactly two</option>
             <option id="C">All</option>
+            <option id="D">None of the</option>
             <answer>A</answer>
-            <explanation>Fundamental theorem result.</explanation>
+            <explanation>According to the fundamental theorem of linear programming, if an optimal solution exists for a bounded linear programming problem, it must occur at one or more of the corner points (vertices) of the feasible region.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q91.svg</explanationImage>
         </question>
         <question>
             <text>If a constraint is 0x + 0y &lt;= 1, it is ____.</text>
             <option id="A">Redundant (always true)</option>
             <option id="B">Inconsistent</option>
+            <option id="C">Strictly binding</option>
+            <option id="D">Non-linear restriction</option>
             <answer>A</answer>
-            <explanation>Does not restrict x or y.</explanation>
+            <explanation>A constraint of the form \(0x + 0y \leq 1\) simplifies to \(0 \leq 1\), which is universally true for all real values of \(x\) and \(y\). Thus, it imposes no actual restriction on the variables and is classified as a redundant constraint.</explanation>
         </question>
         <question>
             <text>Is Z = 3|x| + 2y a linear objective function?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Depends on y</option>
+            <option id="D">Always linear</option>
             <answer>A</answer>
-            <explanation>Absolute value is non-linear.</explanation>
+            <explanation>A linear objective function must be a linear combination of decision variables with constant coefficients, meaning terms like absolute values (\(|x|\)), products of variables, or nonlinear functions violate linearity. Hence, \(Z = 3|x| + 2y\) is non-linear.</explanation>
         </question>
         <question>
             <text>Max value of Z = x - y subject to x &lt;= 2, y &gt;= 1, x,y &gt;= 0 is:</text>
             <option id="A">1</option>
             <option id="B">2</option>
+            <option id="C">0</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>x can be at most 2, y at least 1. x-y max when x max and y min -&gt; 2-1 = 1.</explanation>
+            <explanation>To maximize \(Z = x - y\) subject to \(x \leq 2\), \(y \geq 1\), and \(x, y \geq 0\), we need to maximize \(x\) and minimize \(y\). The upper bound for \(x\) is \(2\) and the lower bound for \(y\) is \(1\), giving \(Z_{max} = 2 - 1 = 1\).</explanation>
         </question>
         <question>
             <text>Feasible region for x+y &gt;= 1, x+y &lt;= -1, x,y &gt;= 0 is:</text>
             <option id="A">Empty</option>
             <option id="B">Infinite</option>
+            <option id="C">Single point (0,0)</option>
+            <option id="D">First quadrant octant</option>
             <answer>A</answer>
-            <explanation>x+y cannot be negative for positive x,y.</explanation>
+            <explanation>For non-negative variables where \(x \ge 0\) and \(y \ge 0\), the sum \(x + y\) must be greater than or equal to \(0\). Thus, the condition \(x + y \leq -1\) cannot be satisfied simultaneously with \(x + y \ge 1\), making the feasible region empty.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q95.svg</explanationImage>
         </question>
         <question>
             <text>Can we maximize Z = x + y on the region x &gt;= 0, y &gt;= 0?</text>
             <option id="A">No, unbounded above</option>
             <option id="B">Yes, max is 0</option>
+            <option id="C">Yes, max is 1</option>
+            <option id="D">Undefined objective</option>
             <answer>A</answer>
-            <explanation>Z increases indefinitely.</explanation>
+            <explanation>In the region \(x \ge 0, y \ge 0\), maximizing \(Z = x + y\) without an upper bound constraint allows both variables to grow indefinitely, meaning \(Z\) increases without bound and cannot achieve a finite maximum value.</explanation>
         </question>
         <question>
             <text>Optimal point (x,y) must have ____ coordinates.</text>
             <option id="A">Actually can be non-integers in standard LPP</option>
             <option id="B">Only integers</option>
             <option id="C">Only primary numbers</option>
+            <option id="D">Only rational fractions</option>
             <answer>A</answer>
-            <explanation>Integer LPP is a different sub-field.</explanation>
+            <explanation>Standard linear programming problems formulated over continuous real domains can have optimal solutions located at non-integer coordinates (fractional points), unless explicitly restricted as an Integer Linear Programming (ILP) problem.</explanation>
         </question>
         <question>
             <text>If we have 10 constraints, the feasible region can have at most ____ vertices?</text>
             <option id="A">Combinations of 10 taken 2 (45)? No, bounded by geometry.</option>
             <option id="B">Infinite</option>
+            <option id="C">10 vertices exactly</option>
+            <option id="D">20 corner points</option>
             <answer>A</answer>
-            <explanation>10C2 is upper bound for intersection of lines in 2D.</explanation>
+            <explanation>When \(n\) linear constraint lines intersect in a two-dimensional plane, the maximum possible number of vertices (corner points) formed by their pairwise intersections is bounded by the combination formula \({n \choose 2}\), which gives \(10 \times 9 / 2 = 45\) for \(10\) constraints.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q98.svg</explanationImage>
         </question>
         <question>
@@ -1093,99 +1222,122 @@
             <option id="A">14/3</option>
             <option id="B">4</option>
             <option id="C">3</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>At (2/3, 2/3), Z = 3(2/3) + 4(2/3) = 2 + 8/3 = 14/3 = 4.66. Compare with Z(0,1)=4 and Z(1,0)=3.</explanation>
+            <explanation>Evaluating \(Z = 3x + 4y\) at the given corner points: at \((0,0)\) \(Z=0\), at \((1,0)\) \(Z=3\), at \((0,1)\) \(Z=4\), and at the intersection \((2/3, 2/3)\), \(Z = 3(2/3) + 4(2/3) = 2 + 8/3 = 14/3 \approx 4.67\), which is the maximum value.</explanation>
         </question>
         <question>
             <text>Minimum of Z = 5x + 2y subject to 2x + y &gt;= 10, x + 3y &gt;= 15. Corners: (0,10), (3,4), (15,0). Min Z is:</text>
             <option id="A">23</option>
             <option id="B">20</option>
             <option id="C">30</option>
+            <option id="D">15</option>
             <answer>A</answer>
-            <explanation>Z(0,10)=20. Z(3,4)=15+8=23. Z(15,0)=75. Wait. Min is Z(0,10)=20.</explanation>
+            <explanation>To minimize \(Z = 5x + 2y\) subject to the given constraints, we test the corner points: at \((0,10)\), \(Z = 5(0) + 2(10) = 20\); at \((3,4)\), \(Z = 5(3) + 2(4) = 23\); and at \((15,0)\), \(Z = 75\). The minimum value is \(20\) occurring at \((0,10)\).</explanation>
         </question>
         <question>
             <text>If an LPP has an unbounded feasible region, the objective function ____ a minimum value.</text>
             <option id="A">Might still have</option>
             <option id="B">Never has</option>
             <option id="C">Always has</option>
+            <option id="D">Always diverges to infinity</option>
             <answer>A</answer>
-            <explanation>For min Z = x+y on x+y&gt;=1, Z_min = 1 even though region is infinite.</explanation>
+            <explanation>Even if an LPP has an unbounded feasible region, it may still possess a finite minimum (or maximum) value if the objective function is bounded on that region by the direction of the inequality constraints (e.g., minimizing \(Z = x+y\) on \(x+y \ge 1\)).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q101.svg</explanationImage>
         </question>
         <question>
             <text>Any linear function Z = ax + by is both convex and concave. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Neither convex nor concave</option>
+            <option id="D">Convex only for positive coefficients</option>
             <answer>A</answer>
-            <explanation>Property of linear maps.</explanation>
+            <explanation>A linear function of the form \(Z = ax + by\) is affine, meaning it satisfies linearity equality conditions for convexity and concavity simultaneously. Thus, any linear objective function is both convex and concave.</explanation>
         </question>
         <question>
             <text>Corner point (x,y) of feasible region is a point that does not lie on any line segment joining two ____ points of the region.</text>
             <option id="A">Other</option>
             <option id="B">Same</option>
+            <option id="C">Interior</option>
+            <option id="D">Boundary</option>
             <answer>A</answer>
-            <explanation>Definition of an extreme point.</explanation>
+            <explanation>By definition, an extreme point (corner point) of a convex feasible region lies on the boundary but cannot be expressed as a convex combination of any other two distinct points of the region. Thus, it does not lie on any line segment joining two other points.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q103.svg</explanationImage>
         </question>
         <question>
             <text>If we scale objective function Z by 2, do the optimal coordinate (x,y) change?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Depends on constraints</option>
+            <option id="D">Only if C &gt; 1</option>
             <answer>A</answer>
-            <explanation>Optima occurs at same points, value just doubles.</explanation>
+            <explanation>Scaling the objective function \(Z\) by a positive constant scales the optimal value \(Z_{\text{max}}/Z_{\text{min}}\) by that same factor, but does not alter the spatial coordinates \((x,y)\) of the optimal corner points. The feasible region remains completely unchanged.</explanation>
         </question>
         <question>
             <text>Which method is generally used for LPP with more than 2 variables?</text>
             <option id="A">Simplex Method</option>
             <option id="B">Graphical Method</option>
+            <option id="C">Substitution Method</option>
+            <option id="D">Binomial Expansion</option>
             <answer>A</answer>
-            <explanation>Algorithmic approach for higher dimensions.</explanation>
+            <explanation>The Simplex method is a systematic, iterative algorithmic procedure designed to solve Linear Programming Problems involving more than two variables, whereas the graphical method is limited to two variables due to geometric visualization constraints.</explanation>
         </question>
         <question>
             <text>Is Z = 5 min(x,y) a linear objective function?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Linear for x &gt; y</option>
+            <option id="D">Quadratic</option>
             <answer>A</answer>
-            <explanation>min() function introduces non-linearity (change in slope).</explanation>
+            <explanation>The function \(Z = 5\min(x,y)\) introduces a non-linear piecewise structure with abrupt changes in slope at \(x = y\), violating the linearity requirement that objective functions must be linear combinations of decision variables.</explanation>
         </question>
         <question>
             <text>Feasible region of x-y &lt;= 0, x+y &lt;= 2, x,y &gt;= 0 is a triangle with vertices:</text>
             <option id="A">(0,0), (1,1), (0,2)</option>
             <option id="B">(0,0), (1,1), (2,0)</option>
+            <option id="C">(1,0), (2,2), (0,0)</option>
+            <option id="D">(0,2), (2,0), (1,1)</option>
             <answer>A</answer>
-            <explanation>Bounded by y=x, x+y=2, x=0.</explanation>
+            <explanation>Solving the constraints \(x - y \le 0 \implies y \ge x\), \(x + y \le 2\), and non-negativity \(x, y \ge 0\) yields intersection vertices at \((0,0)\), \((1,1)\), and \((0,2)\), forming a closed triangular region.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q107.svg</explanationImage>
         </question>
         <question>
             <text>The line Z = 10 is an iso-profit line for Z = 2x+2y. Does (2,3) lie on it?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only on boundary</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>2(2) + 2(3) = 4 + 6 = 10.</explanation>
+            <explanation>Substituting the point \((2,3)\) into the objective function gives \(Z = 2(2) + 2(3) = 4 + 6 = 10\). Since it satisfies the equation \(Z = 10\), the point lies directly on the specified iso-profit line.</explanation>
         </question>
         <question>
             <text>Corner points of x+y &lt;= 5, 2x+y &lt;= 8, x,y &gt;= 0 are (0,0), (4,0), (3,2), (0,5). True/False?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Partially True</option>
+            <option id="D">Ambiguous</option>
             <answer>A</answer>
-            <explanation>Intersection of x+y=5 and 2x+y=8: x=3, y=2. Lines x=0, y=0, etc.</explanation>
+            <explanation>The intersection of \(x + y = 5\) and \(2x + y = 8\) is found by subtraction: \(x = 3, y = 2\). Combined with the non-negativity axes and constraint intercepts, the extreme corner points are indeed \((0,0)\), \((4,0)\), \((3,2)\), and \((0,5)\).</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q109.svg</explanationImage>
         </question>
         <question>
             <text>LPP can have ____ optimal solution if feasible region is just a line segment.</text>
             <option id="A">Infinite or One</option>
             <option id="B">Always Infinite</option>
+            <option id="C">Exactly Two</option>
+            <option id="D">Zero solutions</option>
             <answer>A</answer>
-            <explanation>Standard LPP rule applies.</explanation>
+            <explanation>When the objective function is parallel to a boundary edge of the feasible region, optimal values occur at every point along that line segment, resulting in infinitely many optimal solutions in addition to the corner points.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q110.svg</explanationImage>
         </question>
         <question>
             <text>Feasible region for y = 0, x &lt;= 1, x &gt;= 0 is:</text>
             <option id="A">Segment [0,1] on x-axis</option>
             <option id="B">Region below y=0</option>
+            <option id="C">Unit Square</option>
+            <option id="D">Origin point only</option>
             <answer>A</answer>
-            <explanation>y is fixed at 0.</explanation>
+            <explanation>With \(y = 0\) and \(0 \le x \le 1\), the feasible region is confined entirely to the x-axis between the coordinates \(x = 0\) and \(x = 1\), forming a closed line segment.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q111.svg</explanationImage>
         </question>
         <question>
@@ -1193,22 +1345,27 @@
             <option id="A">(1,0)</option>
             <option id="B">(0,1)</option>
             <option id="C">(1,1)</option>
+            <option id="D">(0,0)</option>
             <answer>A</answer>
-            <explanation>x=1, y=0 gives Z=1. Other points give &lt;= 0.</explanation>
+            <explanation>Evaluating \(Z = x - y\) across the unit square vertices \((0,0)\), \((1,0)\), \((0,1)\), and \((1,1)\) yields values \(0\), \(1\), \(-1\), and \(0\) respectively. The maximum value occurs at \((1,0)\).</explanation>
         </question>
         <question>
             <text>If we add a constant C to Z = ax + by + C, does it change the optimal (x,y)?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Changes if C is negative</option>
+            <option id="D">Doubles the coordinates</option>
             <answer>A</answer>
-            <explanation>Relative values between feasible points remain same.</explanation>
+            <explanation>Adding a constant \(C\) shifts the objective function value of every feasible point by an equal amount, which preserves the relative ordering and thus leaves the optimal decision variable coordinates \((x,y)\) completely unchanged.</explanation>
         </question>
         <question>
             <text>Feasible region of x+y &lt;= 5, x &gt;= 6 is empty. TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Feasible at origin</option>
+            <option id="D">Unbounded</option>
             <answer>A</answer>
-            <explanation>6+0 = 6 &gt; 5. No y &gt;= 0 will satisfy x+y &lt;= 5 for x &gt;= 6.</explanation>
+            <explanation>The condition \(x \ge 6\) directly contradicts the inequality \(x + y \le 5\) (since for non-negative \(y\), \(x + y \ge 6 &gt; 5\)). Consequently, no point can satisfy both constraints simultaneously, making the feasible region empty.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q114.svg</explanationImage>
         </question>
         <question>
@@ -1216,37 +1373,46 @@
             <option id="A">x*y &lt;= 4</option>
             <option id="B">x + y &lt;= 4</option>
             <option id="C">x &lt;= 4</option>
+            <option id="D">2x + 3y &lt;= 12</option>
             <answer>A</answer>
-            <explanation>x*y depends on product.</explanation>
+            <explanation>A linear constraint must be a linear expression in the decision variables. The term \(xy \le 4\) is a product of two variables, making it non-linear (quadratic/bilinear), whereas the others are strictly linear.</explanation>
         </question>
         <question>
             <text>Minimize Z = x + y subject to x+y &gt;= 10, x &lt;= 12, y &lt;= 12, x,y &gt;= 0. Min is:</text>
             <option id="A">10</option>
             <option id="B">0</option>
+            <option id="C">20</option>
+            <option id="D">12</option>
             <answer>A</answer>
-            <explanation>Min possible sum is 10, achieved at points like (5,5), (10,0), etc.</explanation>
+            <explanation>Subject to \(x + y \ge 10\) alongside upper bounds and non-negativity, minimizing \(Z = x + y\) over the feasible region yields a minimum sum of exactly \(10\) at points like \((5,5)\) or \((10,0)\).</explanation>
         </question>
         <question>
             <text>If an LPP has an optimal solution at (2,3) and (4,5), it is also optimal at (3,4). TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">Only optimal at vertices</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>(3,4) is the midpoint of the segment joining them.</explanation>
+            <explanation>By the convexity theorem of linear programming, if an objective function is optimal at two distinct points, it is also optimal at every convex combination (the line segment joining them). Since \((3,4)\) is the midpoint of \((2,3)\) and \((4,5)\), it is also optimal.</explanation>
         </question>
         <question>
             <text>Is it possible to have a circular feasible region in LPP?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Only in polar coordinates</option>
+            <option id="D">Possible with 3 variables</option>
             <answer>A</answer>
-            <explanation>LPP requires linear constraints (polygonal regions).</explanation>
+            <explanation>Linear programming constraints are strictly linear inequalities and equations whose boundaries are hyperplanes (lines in 2D), meaning feasible regions are always convex polygons or polyhedra, never circular.</explanation>
             <explanationImage>/question-images/enriched/linear_programming/linear_programming_q118.svg</explanationImage>
         </question>
         <question>
             <text>Shadow price measures the ____ in Z for a unit ____ in a constraint limit.</text>
             <option id="A">Change, Change</option>
             <option id="B">Ratio, Product</option>
+            <option id="C">Sum, Difference</option>
+            <option id="D">Product, Ratio</option>
             <answer>A</answer>
-            <explanation>Rate of change of objective with respect to resource capacity.</explanation>
+            <explanation>In sensitivity analysis, the shadow price represents the marginal rate of change in the objective function value \(Z\) per unit increase in the right-hand-side limit of a given constraint.</explanation>
         </question>
     </hard>
 </chapter>

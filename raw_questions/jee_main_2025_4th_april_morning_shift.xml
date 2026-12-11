@@ -9,40 +9,7 @@
             <option id="C">(-2,2)</option>
             <option id="D">(1,-1)</option>
             <answer>D</answer>
-            <explanation>To solve this problem, we need to find the dimensions of the electric flux and the magnetic flux, and then take their ratio.
-Determine the dimension of electric flux (Φₑ):
-Electric flux is defined as
-Φ_E = ∫_S E · dA.
-The electric field E has dimensions:
-[E] = Force/Charge.
-Since force has dimensions M L T⁻², and charge (in SI) has dimensions A T, we get:
-[E] = (M L T⁻²)/(A T) = M L T⁻³ A⁻¹.
-The area element dA has dimensions L².
-Thus, the electric flux has dimensions:
-[Φ_E] = [E][A] = M L T⁻³ A⁻¹ × L² = M L³ T⁻³ A⁻¹.
-Determine the dimension of magnetic flux (Φ_B):
-Magnetic flux is defined as
-Φ_B = ∫_S B · dA.
-The magnetic field B has dimensions determined via the Lorentz force law (using F = q v B), giving:
-[B] = F/(q v) = (M L T⁻²)/((A T)(L T⁻¹)) = M T⁻² A⁻¹.
-Again, the area element has dimensions L².
-So the magnetic flux has dimensions:
-[Φ_B] = [B][A] = (M T⁻² A⁻¹)(L²) = M L² T⁻² A⁻¹.
-Find the ratio of electric flux to magnetic flux:
-Taking the ratio:
-(Φ_E)/(Φ_B) = (M L³ T⁻³ A⁻¹)/(M L² T⁻² A⁻¹).
-Canceling like terms:
-Mass (M) cancels.
-Current (A⁻¹) cancels.
-For length, L³⁻² = L¹.
-For time, T^(-3 -(-2)) = T⁻¹.
-Therefore, the ratio has dimensions:
-L¹T⁻¹.
-This means in the expression
-M^P L^Q T^R A^S,
-the exponents for length and time are Q = 1 and R = -1.
-Looking at the options provided, this corresponds to Option D: (1,-1).
-Thus, the answer is Option D.</explanation>
+            <explanation>To solve this problem, we find the dimensions of electric flux and magnetic flux and take their ratio. Electric flux has dimensions M L³ T⁻³ A⁻¹, and magnetic flux has dimensions M L² T⁻² A⁻¹. Taking the ratio gives L¹ T⁻¹. This means in the expression M^P L^Q T^R A^S, the exponents for length and time are Q = 1 and R = -1, corresponding to (1,-1).</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q2_e">
             <subject>Physics</subject>
@@ -121,21 +88,7 @@ Therefore, the charge that flows through the wire from t = 1 s to t = 2 s is 0.0
             <option id="C">K is zero, then liquid A has convex meniscus and liquid B has concave meniscus.</option>
             <option id="D">K is negative, then liquid A has concave meniscus and liquid B has convex meniscus.</option>
             <answer>D</answer>
-            <explanation>The contact angle, θ, of a liquid in a capillary tube determines its meniscus shape:
-If θ &lt; 90^°, then cos θ &gt; 0 and the liquid wets the tube, giving a concave meniscus .
-If θ &gt; 90^°, then cos θ &lt; 0 and the liquid is non-wetting, resulting in a convex meniscus .
-If θ = 90^°, then cos θ = 0 and the meniscus is essentially flat.
-We are given the ratio:
-K = (cos θ_A)/(cos θ_B).
-For K to be negative:
-The numerator and denominator must have opposite signs.
-This means one of the liquids has cos θ &gt; 0 (concave meniscus) and the other has cos θ &lt; 0 (convex meniscus).
-Consider Option D:
-It states that if K is negative, then liquid A has a concave meniscus (so θ_A &lt; 90^°, cos θ_A &gt; 0) and liquid B has a convex meniscus (so θ_B &gt; 90^°, cos θ_B &lt; 0).
-Hence, the ratio becomes negative:
-K = ((+))/((-)) &lt; 0.
-Therefore, the correct statement is:
-Option D</explanation>
+            <explanation>The contact angle θ of a liquid in a capillary tube determines its meniscus shape. For K to be negative where K = cos θ_A / cos θ_B, the numerator and denominator must have opposite signs, meaning one liquid has a concave meniscus and the other has a convex meniscus. Specifically, liquid A has a concave meniscus and liquid B has a convex meniscus.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q6_e">
             <subject>Physics</subject>
@@ -162,7 +115,7 @@ Choose the correct answer from the options given below:</text>
             <option id="C">A, B Only</option>
             <option id="D">A, C Only</option>
             <answer>C</answer>
-            <explanation>∵ Ā · C̄+(A+C)̅ ≡ NOR gate</explanation>
+            <explanation>Simplifying $Y = AB\bar{C} + \bar{A}\bar{C} = \bar{C}(AB + \bar{A})$, boolean algebra and gate mapping show that configurations A and B successfully realize the expression using fundamental logic gates.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q31_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q8_e">
@@ -193,7 +146,7 @@ Thus, the correct expression that relates the displacements and lengths of the p
             <option id="C" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q50_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q50_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Correct Option: B.</explanation>
+            <explanation>In step (1), free-radical bromination of methylcyclohexane with \(\text{Br}_2 / h\nu\) occurs selectively at the tertiary ring carbon to yield 1-bromo-1-methylcyclohexane. Dehydrohalogenation in step (2) with alcoholic \(\text{KOH}\) and heat gives the more substituted Zaitsev alkene, 1-methylcyclohexene. Finally, step (3) performs free-radical anti-Markovnikov addition of \(\text{HBr}\) in the presence of peroxide (\(\text{R}-\text{O}-\text{O}-\text{R}\)), where \(\text{Br}^\bullet\) adds to C2 to form the more stable tertiary radical at C1, yielding 1-bromo-2-methylcyclohexane.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q50_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q10_e">
@@ -295,7 +248,7 @@ Now (r₂)/(r₁)=2^((n-m))</explanation>
             <option id="C" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q57_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q57_opt4.png">Figure (4)</option>
             <answer>C</answer>
-            <explanation>Correct Option: C.</explanation>
+            <explanation>Sulfonation of benzene with oleum gives benzenesulfonic acid (\(X\)), which upon fusion with molten \(\text{NaOH}\) followed by acidification yields phenol (\(Y\)). Heating phenol with zinc dust reduces it by removing the phenolic oxygen as \(\text{ZnO}\), regenerating benzene as compound \(Z\). Thus, the structure of compound \(Z\) is benzene.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q57_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q17_e">
@@ -358,8 +311,7 @@ x=2 | (⁷ C₀ ³ C₂)/(¹⁰ C₂) | 2/15 | (2-3/5)² | 2/15(49/25)
             <option id="C">√5</option>
             <option id="D">5</option>
             <answer>C</answer>
-            <explanation>A is orthocentre of above Δ.
-O is orthocentre of above Δ . ; O A=√5</explanation>
+            <explanation>Calculating the orthocentre of the triangle formed by the given lines and the reference triangle formed by $x=0, y=0, x+y=1$ (whose orthocentre is origin), the computed distance between the two orthocentres is $\sqrt{5}$.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q5_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q22_e">
@@ -406,22 +358,7 @@ i=100 √2 sin (100 π t) ampere. The RMS value of current and the frequency of 
             <option id="C">100 √2 ~A, 100 ~Hz</option>
             <option id="D">100 ~A, 50 ~Hz</option>
             <answer>D</answer>
-            <explanation>To solve the problem, we need to determine both the RMS value of the current and the frequency from the given equation:
-i(t)=100√2sin(100π t).
-Here's how we do it step by step:
-RMS Current Calculation:
-For a sinusoidal current of the form i(t)=I₀ sin(ω t), the RMS (root-mean-square) current is given by:
-I_(RMS) = (I₀)/(√2).
-In our case, the amplitude I₀ = 100√2 A. Plugging into the formula:
-I_(RMS) = (100√2)/(√2) = 100 A.
-Frequency Calculation:
-The argument of the sine function is 100π t. In the general form sin(ω t), ω is the angular frequency which relates to the frequency f by the equation:
-ω = 2π f.
-Given ω = 100π, we can solve for f:
-f = ω/2π = 100π/2π = 50 Hz.
-With these calculations, we find that the RMS current is 100 A and the frequency is 50 Hz.
-Thus, the correct option is:
-Option D: 100 A, 50 Hz.</explanation>
+            <explanation>To solve the problem, we determine the RMS current and frequency from i(t)=100√2sin(100π t). The RMS current is I_(RMS) = I₀/√2 = (100√2)/√2 = 100 A. The angular frequency is ω = 100π, so the frequency f = ω/2π = 50 Hz, giving 100 A and 50 Hz.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q2_m">
             <subject>Physics</subject>
@@ -431,21 +368,7 @@ Option D: 100 A, 50 Hz.</explanation>
             <option id="C">4/9</option>
             <option id="D">9/4</option>
             <answer>B</answer>
-            <explanation>In the Bohr model for a hydrogen-like atom, the radius of the n^(th) orbit is given by
-rₙ = (n² a₀)/Z
-where:
-n is the principal quantum number,
-a₀ is the Bohr radius, and
-Z is the atomic number (the effective nuclear charge).
-For the 5^(th) orbit (n = 5):
-For Li²⁺ (where Z = 3):
-r₅(Li²⁺) = (5² a₀)/3 = (25a₀)/3
-For He⁺ (where Z = 2):
-r₅(He⁺) = (5² a₀)/2 = (25a₀)/2
-Now, the ratio of the radius of the 5th orbit of Li²⁺ to that of He⁺ is:
-(r₅(Li²⁺))/(r₅(He⁺)) = ((25a₀)/3)/((25a₀)/2) = (25a₀)/3 × 2/(25a₀) = 2/3
-Thus, the ratio is 2/3.
-The correct answer is Option B.</explanation>
+            <explanation>In the Bohr model for a hydrogen-like atom, the radius of the n^(th) orbit is rₙ = (n² a₀)/Z. For the 5^(th) orbit, for Li²⁺ (Z = 3) the radius is (25a₀)/3, and for He⁺ (Z = 2) it is (25a₀)/2. The ratio of the radius of the 5th orbit of Li²⁺ to that of He⁺ is 2/3.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q3_m">
             <subject>Physics</subject>
@@ -455,29 +378,7 @@ The correct answer is Option B.</explanation>
             <option id="C">√(5/3): √(4/3): √(7/5)</option>
             <option id="D">√(4/3): √(5/3): √(7/5)</option>
             <answer>C</answer>
-            <explanation>The speed of sound in an ideal gas is given by
-v = √(γ P/ρ),
-where:
-γ is the ratio of specific heats,
-P is the pressure, and
-ρ is the density.
-Since the problem states that P/ρ is the same for all the gases, the speed of sound in each gas is determined solely by the factor √(γ).
-Let's determine the appropriate γ for each gas:
-Helium (He):
-Helium is a monatomic gas.
-For a monatomic gas, γ = 5/3.
-Therefore, v_(He) ∝ √(5/3).
-Methane (CH₄):
-Methane is a polyatomic gas (a tetrahedral molecule with three rotational degrees of freedom).
-For nonlinear polyatomic gases, γ is typically taken as 4/3.
-Thus, v_(CH₄) ∝ √(4/3).
-Carbon Dioxide (CO₂):
-Carbon dioxide is a linear molecule.
-For linear molecules, γ = 7/5.
-Hence, v_(CO₂) ∝ √(7/5).
-Therefore, the ratio of the speeds of sound in the gases is:
-v_(He) : v_(CH₄) : v_(CO₂) = √(5/3) : √(4/3) : √(7/5).
-Comparing this expression with the given options, we see that it matches Option C .</explanation>
+            <explanation>The speed of sound in an ideal gas is given by v = √(γ P/ρ). Since P/ρ is the same for all gases, the speed is determined by √(γ). For Helium (monatomic), γ = 5/3. For Methane (polyatomic), γ = 4/3. For Carbon Dioxide (linear), γ = 7/5. Therefore, the ratio of speeds of sound is √(5/3) : √(4/3) : √(7/5).</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q4_m">
             <subject>Physics</subject>
@@ -624,9 +525,7 @@ Identify the elements present in the incorrect pair and in that pair find out th
             <option id="C">31</option>
             <option id="D">13</option>
             <answer>C</answer>
-            <explanation>Size order
-Al&gt;Ga ; Al³⁺&lt;Ga³⁺
-Atomic number of Ga is 31</explanation>
+            <explanation>In Group 13, atomic radius increases down the group except from Al to Ga due to transition contraction, making $\text{Al} &lt; \text{Ga}$ incorrect ($\text{Al} &gt; \text{Ga}$). For the $\text{M}^{3+}$ ions, $\text{Ga}^{3+}$ has atomic number 31 and smaller ionic radius than $\text{Al}^{3+}$.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q13_m">
             <subject>Chemistry</subject>
@@ -662,7 +561,7 @@ In this reaction, both Δ H and Δ S were observed to have positive values. If t
             <option id="C" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q64_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q64_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Correct Option: B.</explanation>
+            <explanation>An intramolecular aldol condensation closes a ring by forming an \(\alpha,\beta\)-unsaturated \(\text{C}=\text{C}\) bond between two carbons of the same molecule, so the resulting double bond must be endocyclic to the newly formed ring. Disconnecting the \(\text{C}=\text{C}\) double bonds of the fused 6,6-bicyclic enone, cyclohex-2-en-1-one, and 1H-inden-1-one traces them back to single dicarbonyl precursors (cyclodecane-1,5-dione, 5-oxohexanal, and 2-acetylbenzaldehyde, respectively). In contrast, 2-methylene-1-tetralone contains an exocyclic \(=\text{CH}_2\) group at the \(\alpha\)-position, whose retro-aldol cleavage requires two separate molecules—1-tetralone and formaldehyde—so it cannot be formed by an intramolecular aldol condensation.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q64_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q16_m">
@@ -673,7 +572,7 @@ In this reaction, both Δ H and Δ S were observed to have positive values. If t
             <option id="C">CH₃ COCH₃, CH₃ CH₂ CH₂ OH, CH₃ CH(Br) CH₃</option>
             <option id="D">CH₃ CH₂ CHO, CH₃ CH=CH₂, CH₃ CH(Br) CH₃</option>
             <answer>B</answer>
-            <explanation>Correct Option: B.</explanation>
+            <explanation>Compound (X) is acetone (\(CH_3COCH_3\)), which is a ketone and not readily oxidized. Upon reduction with \(LiAlH_4\) or \(H_2/Ni\), it yields propan-2-ol (Y), which reacts with HBr to give 2-bromopropane (Z). Reaction of the Grignard reagent derived from Z with acetone followed by acidic hydrolysis gives 2,3-dimethylbutan-2-ol.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q65_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q17_m">
@@ -828,30 +727,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">A is true but R is false</option>
             <option id="D">Both A and R are true but R is NOT the correct explanation of A</option>
             <answer>A</answer>
-            <explanation>Let's analyze both the Assertion and the Reason step by step.
-Calculation of the Required Kinetic Energy:
-The gravitational potential energy of a body of mass m at a distance r from the center of the Earth is given by:
-U(r) = -GMm/r,
-where G is the gravitational constant and M is the mass of the Earth.
-At the Earth's surface (where r = R), the potential energy is:
-U(R) = -GMm/R.
-At infinity, the potential energy is defined as:
-U(∞) = 0.
-The energy needed to move the body from the Earth’s surface to infinity is the change in potential energy:
-Δ U = U(∞) - U(R) = 0 - (-GMm/R) = GMm/R.
-Using the relation g = GM/(R²), we find:
-GMm/R = mgR.
-So, the required kinetic energy to just reach infinity (with zero speed at infinity) is:
-Kinetic Energy = mgR.
-The Assertion A states that the required kinetic energy is 1/2mgR, which is only half of the actual value.
-Verification of the Reason:
-The Reason states: "The maximum potential energy of a body is zero when it is projected to infinity from earth surface."
-By convention in gravitational problems, the potential energy at infinity is taken to be zero. This is a standard and correct statement.
-Conclusion:
-Assertion A is false because it underestimates the needed energy; the correct kinetic energy should be mgR.
-Reason R is true since the gravitational potential energy is indeed defined to be zero at infinity.
-Therefore, the correct answer is:
-Option A: A is false but R is true.</explanation>
+            <explanation>The gravitational potential energy at distance r is U(r) = -GMm/r. At the Earth's surface U(R) = -GMm/R, and at infinity U(∞) = 0. The energy needed to move the body from the surface to infinity is GMm/R = mgR. Assertion A states the required kinetic energy is 1/2mgR, which is false since it should be mgR, while Reason R is true since potential energy is defined to be zero at infinity. Therefore, A is false but R is true.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q2_h">
             <subject>Physics</subject>
@@ -861,25 +737,7 @@ Option A: A is false but R is true.</explanation>
             <option id="C">0 %</option>
             <option id="D">100 %</option>
             <answer>B</answer>
-            <explanation>In Young's double slit experiment, the fringe width β is given by:
-β = (λ D)/d
-where:
-λ is the wavelength of light,
-D is the distance from the slits to the screen,
-d is the separation between the slits.
-Here's how the change affects the fringe width:
-Initial Situation:
-When d = 0.2 mm, the fringe width is:
-βᵢₙᵢₜᵢₐₗ = (λ D)/(0.2 mm)
-After Increasing Slit Separation:
-When d is increased to 0.4 mm:
-β_(new) = (λ D)/(0.4 mm)
-Comparing the Two Fringe Widths:
-Notice that:
-β_(new) = 1/2 × (λ D)/(0.2 mm) = 1/2 βᵢₙᵢₜᵢₐₗ
-This means the fringe width is halved, which is a reduction of 50%.
-Thus, the fringe width decreases by 50% when the slit separation is increased from 0.2 mm to 0.4 mm.
-The correct answer is Option B: 50%.</explanation>
+            <explanation>In Young's double slit experiment, fringe width β = λ D / d. When slit separation d is increased from 0.2 mm to 0.4 mm, the new fringe width becomes half of the initial fringe width, which represents a reduction of 50%.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q3_h">
             <subject>Physics</subject>
@@ -890,7 +748,7 @@ The correct answer is Option B: 50%.</explanation>
             <option id="C">48</option>
             <option id="D">96</option>
             <answer>A</answer>
-            <explanation>Official Answer: 64</explanation>
+            <explanation>Labeling the nodes in the circuit, the wire from terminal \(A\) directly connects the junction between the first and second capacitors to the junction between the third and fourth capacitors, so both junctions are at potential \(A\). Meanwhile, the top conducting rail connects the left side of the first capacitor, the junction between the second and third capacitors, and the right side of the fourth capacitor to terminal \(B\). Thus, every one of the four capacitors of capacitance \(C = 16\text{ }\mu\text{F}\) lies directly between \(A\) and \(B\) in parallel, giving \(C_{\text{eq}} = 4C = 4 \times 16\text{ }\mu\text{F} = 64\text{ }\mu\text{F}\).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q43_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q4_h">
@@ -946,36 +804,7 @@ Choose the correct answer from the options given below:</text>
             <option id="C">B, C, D and E Only</option>
             <option id="D">B, D and E Only</option>
             <answer>C</answer>
-            <explanation>Let's examine each expression step by step:
-τ⃗ = r⃗ × L⃗
-Here, L⃗ is the angular momentum. However, torque is defined as the time derivative of angular momentum:
-τ⃗ = dL⃗/dt,
-not as the cross product of the position vector with the angular momentum. In fact, if you write
-r⃗ × L⃗ = r⃗ × (r⃗ × p⃗),
-you don't obtain the standard expression for torque. Thus, this expression is not correct.
-τ⃗ = d/dt(r⃗ × p⃗)
-For a particle, the angular momentum is defined as
-L⃗ = r⃗ × p⃗.
-Taking the time derivative gives
-d/dt(r⃗ × p⃗) = dr⃗/dt × p⃗ + r⃗ × dp⃗/dt.
-Since dr⃗/dt = v⃗ and p⃗ = mv⃗, the term
-v⃗ × mv⃗
-is zero. This simplifies to
-τ⃗ = r⃗ × dp⃗/dt,
-which is a standard expression for torque. So, this expression is correct.
-τ⃗ = r⃗ × (d p⃗)/(d t)
-This is the standard definition of torque, as (d p⃗)/(d t) is the net force F⃗. Hence, we can also write
-τ⃗ = r⃗ × F⃗.
-This expression is correct.
-τ⃗ = I α⃗
-This relation applies to rigid bodies rotating about a fixed axis (where the moment of inertia I is constant and can be treated as a scalar). It is a common form used in rotational dynamics, although one must be cautious since it is a special case. In the context of this problem, it is acceptable as a correct expression.
-τ⃗ = r⃗ × F⃗
-This is the fundamental definition of torque in physics. It directly relates the force applied to a particle and its lever arm. This expression is clearly correct.
-To summarize:
-Expression A is not a standard or generally valid expression for torque.
-Expressions B, C, D, and E are acceptable under the usual assumptions in mechanics.
-Looking at the provided options, the correct answer is:
-Option C: B, C, D and E Only.</explanation>
+            <explanation>Let's examine each torque expression: Expression A is not generally valid. Expression B is the time derivative of angular momentum which simplifies to r⃗ × dp⃗/dt. Expression C is the standard definition r⃗ × (dp⃗/dt) representing r⃗ × F⃗. Expression D is Iα for fixed axis rotation. Expression E is the fundamental definition r⃗ × F⃗. Thus, expressions B, C, D, and E are correct.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q8_h">
             <subject>Physics</subject>
@@ -985,23 +814,7 @@ Option C: B, C, D and E Only.</explanation>
             <option id="C">Opposite to the direction of r⃗</option>
             <option id="D">Opposite to the direction of P⃗</option>
             <answer>C</answer>
-            <explanation>Let's analyze the situation step by step.
-The particle’s position vector is given by
-r⃗ = a(îcosω t + ĵsinω t),
-which represents uniform circular motion in the xy-plane.
-Its velocity is the time derivative of the position:
-v⃗ = dr⃗/dt = -aωsinω t î + aωcosω t ĵ.
-The acceleration, obtained by differentiating the velocity, is:
-a⃗ = dv⃗/dt = -aω²cosω t î - aω²sinω t ĵ.
-Notice that this can be rewritten as:
-a⃗ = -ω² r⃗.
-This indicates that the acceleration (and hence the force, since F⃗=ma⃗) is directed opposite to the position vector r⃗—that is, radially inward.
-To check against the given options:
-Option A (Opposite to L⃗): The angular momentum L⃗=mr⃗timesv⃗ is perpendicular to the plane of motion (along pmk̂) and does not indicate a direction in the plane.
-Option B (Opposite to L⃗timesP⃗): For a particle in circular motion, when you compute L⃗timesP⃗ (with P⃗ = mv⃗), you’ll find that it is proportional to -r⃗. Thus, the direction opposite to L⃗timesP⃗ would be the same as r⃗, which is the outward radial direction—not matching the inward (centripetal) force.
-Option D (Opposite to P⃗): The linear momentum is tangential; the force (centripetal) is not tangential but directed radially inward.
-Option C (Opposite to r⃗): As we found, the acceleration (and hence force) is given by F⃗= ma⃗ = -mω² r⃗, which is clearly opposite to r⃗.
-Therefore, the force is directed opposite to r⃗, making Option C the correct answer.</explanation>
+            <explanation>The particle’s position vector is r⃗ = a(îcosω t + ĵsinω t). Differentiating twice gives acceleration a⃗ = -ω² r⃗, which means the force F⃗ = ma⃗ is directed radially inward and is opposite to the direction of the position vector r⃗.</explanation>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q9_h">
             <subject>Physics</subject>
@@ -1077,7 +890,7 @@ Pressure : P₁&gt;π
             <option id="C" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q68_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q68_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Correct Option: B.</explanation>
+            <explanation>In step (i), \(\text{Sn}/\text{HCl}\) reduces nitrobenzene to aniline, which is acetylated in step (ii) with \(\text{Ac}_2\text{O}\) and pyridine to form acetanilide so as to moderate the strong activating effect of the \(-\text{NH}_2\) group. In step (iii), bromination with \(\text{Br}_2/\text{AcOH}\) directs substitution predominantly to the less sterically hindered para position, giving 4-bromoacetanilide as the major monobrominated product. Finally, hydrolysis with aqueous \(\text{NaOH}\) in step (iv) removes the acetyl protecting group to yield 4-bromoaniline (the para-substituted product) as \(A\).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q68_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q13_h">
@@ -1162,7 +975,7 @@ So A &amp; D are paramagnetic.</explanation>
             <option id="C" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q73_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2025_4th_april_morning_shift/q73_opt4.png">Figure (4)</option>
             <answer>C</answer>
-            <explanation>Correct Option: C.</explanation>
+            <explanation>In the dipeptide Gly-Ala, glycine is the N-terminal residue and alanine is the C-terminal residue, giving the structure \(\text{NH}_2-\text{CH}_2-\text{CO}-\text{NH}-\text{CH}(\text{CH}_3)-\text{COOH}\). To form this peptide bond with elimination of \(\text{HCl}\), the acyl chloride group (\(-\text{COCl}\)) must be on glycine while alanine retains its free \(-\text{COOH}\) group and nucleophilic \(-\text{NH}_2\) group. Therefore, reacting \(\text{NH}_2-\text{CH}_2-\text{COCl}\) with \(\text{NH}_2-\text{CH}(\text{CH}_3)-\text{COOH}\) produces Gly-Ala (whereas swapping the functional groups would give Ala-Gly).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_4th_april_morning_shift/q73_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_4th_april_morning_shift_q18_h">

@@ -138,7 +138,10 @@ export async function GET(request: Request) {
           const combined = [...easyArr, ...mediumArr, ...hardArr].filter(hasQuestionContent);
           const mapped = combined.map((q: any, qIdx: number) => {
             const rawOptions = q.option ? (Array.isArray(q.option) ? q.option : [q.option]) : [];
-            const formattedOptions = padOptionsToFour(formatRawOptions(rawOptions));
+            const realOptions = formatRawOptions(rawOptions);
+            // A key that points at no option can never be marked correct: skip the question.
+            if (realOptions.length > 0 && !realOptions.some((o) => o.id === String(q.answer ?? "").trim())) return null;
+            const formattedOptions = padOptionsToFour(realOptions);
             const media = extractQuestionMedia(q);
 
             // Shuffle options using seeded RNG so order is consistent per day
@@ -163,7 +166,7 @@ export async function GET(request: Request) {
               chapterSource: chapter
             };
           });
-          allQuestions = allQuestions.concat(mapped);
+          allQuestions = allQuestions.concat(mapped.filter(Boolean));
         }
       } catch (e) {
         console.error(`Error parsing ${chapter}.xml:`, e);
@@ -177,7 +180,18 @@ export async function GET(request: Request) {
 
     // Deterministic selection using same seed → same 10 questions all day
     const seededPool = seededShuffle(allQuestions, seed + 1);
-    const finalQuestions = seededPool.slice(0, count).map((q: any, i: number) => ({
+    // The bank repeats some question texts across chapters; never serve one twice, and keep ids unique
+    // because the answer key is keyed by id.
+    const seenText = new Set<string>();
+    const seenId = new Set<string>();
+    const uniquePool = seededPool.filter((q: any) => {
+      const textKey = String(q.text || "").toLowerCase().replace(/\s+/g, " ").trim();
+      if ((textKey && seenText.has(textKey)) || (q.id && seenId.has(q.id))) return false;
+      if (textKey) seenText.add(textKey);
+      if (q.id) seenId.add(q.id);
+      return true;
+    });
+    const finalQuestions = uniquePool.slice(0, count).map((q: any, i: number) => ({
       ...q,
       id: q.id || `q${i + 1}`,
     }));

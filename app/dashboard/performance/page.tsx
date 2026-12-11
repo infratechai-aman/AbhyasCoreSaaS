@@ -136,21 +136,21 @@ export default function PerformancePage() {
 
   return (
     <DashboardShell>
-      <div className="flex flex-col h-full bg-[#fafafc] p-4 md:p-8 overflow-x-hidden overflow-y-auto">
+      <div className="flex flex-col h-full bg-[var(--app-bg)] md:bg-[#fafafc] px-4 pt-2 pb-4 md:p-8 overflow-x-hidden overflow-y-auto">
         
-        <div className="mb-10 max-w-2xl">
-           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+        <div className="mb-6 md:mb-10 max-w-2xl">
+           <div className="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
              <Activity className="w-3.5 h-3.5" /> Granular Analytics
           </div>
-          <h2 className="text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">Performance Matrix</h2>
+          <h1 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-tight md:leading-none mb-2 md:mb-3">Performance Matrix</h1>
           <p className="text-slate-500 text-[14px]">
             Track accuracy, pacing vectors, and chapter decay over time to guarantee your AIR prediction.
           </p>
         </div>
 
         {/* Global KPIs */}
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 mb-8">
-           <div className="bg-slate-900 rounded-[20px] p-6 text-white relative overflow-hidden shadow-lg hover:-translate-y-1 transition-transform cursor-default">
+        <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 md:gap-5 mb-6 md:mb-8">
+           <div className="col-span-2 md:col-span-1 bg-slate-900 rounded-[20px] p-5 md:p-6 text-white relative overflow-hidden shadow-lg cursor-default">
               <div className="absolute -right-8 -top-8 w-32 h-32 bg-indigo-500 rounded-full blur-[40px] opacity-40 mix-blend-screen" />
               <div className="flex items-center justify-between mb-4 relative z-10">
                  <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-indigo-300">Projected AIR</div>
@@ -164,41 +164,41 @@ export default function PerformancePage() {
               <div className="text-[12px] text-emerald-400 font-bold flex items-center gap-1 relative z-10"><TrendingUp className="w-3 h-3" /> {metrics.totalExams === 0 ? "Take exams to see projection" : `Rough estimate • ${metrics.totalQuestions} Qs`}</div>
            </div>
            
-           <div className="bg-white rounded-[20px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:-translate-y-1 transition-transform cursor-default relative overflow-hidden">
+           <div className="bg-white rounded-[20px] border border-slate-200/60 p-4 md:p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] cursor-default relative overflow-hidden">
               <div className="absolute top-0 right-0 p-4 opacity-[0.03] text-indigo-900"><Target className="w-24 h-24" /></div>
               <div className="flex items-center justify-between mb-4 relative z-10">
-                 <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500">Global Accuracy</div>
+                 <div className="text-[12px] md:text-[11px] font-medium md:font-bold md:uppercase md:tracking-[0.1em] text-slate-500">Global Accuracy</div>
               </div>
-              <div className="text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10">
+              <div className="text-[28px] md:text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10 tabular">
                  {loading ? <Loader2 className="w-6 h-6 animate-spin text-slate-400 mb-2" /> : `${metrics.globalAccuracy}%`}
               </div>
               <div className="text-[12px] text-emerald-600 font-bold flex items-center gap-1 relative z-10"><TrendingUp className="w-3 h-3" /> Target: 85% for Top 1K</div>
            </div>
 
-           <div className="bg-white rounded-[20px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:-translate-y-1 transition-transform cursor-default relative overflow-hidden">
+           <div className="bg-white rounded-[20px] border border-slate-200/60 p-4 md:p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] cursor-default relative overflow-hidden">
               <div className="absolute top-0 right-0 p-4 opacity-[0.03] text-indigo-900"><Clock className="w-24 h-24" /></div>
               <div className="flex items-center justify-between mb-4 relative z-10">
-                 <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500">Average Pace</div>
+                 <div className="text-[12px] md:text-[11px] font-medium md:font-bold md:uppercase md:tracking-[0.1em] text-slate-500">Average Pace</div>
               </div>
-              <div className="text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10">
+              <div className="text-[28px] md:text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10 tabular">
                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-slate-400 mb-2" /> : formatPace(metrics.averagePace)}
               </div>
               <div className="text-[12px] text-red-500 font-bold flex items-center gap-1 relative z-10"><TrendingUp className="w-3 h-3 rotate-180" /> {metrics.averagePace > 90 ? 'Slower than target' : 'On track'}</div>
            </div>
            
-           <div className="bg-white rounded-[20px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:-translate-y-1 transition-transform cursor-default relative overflow-hidden">
+           <div className="bg-white rounded-[20px] border border-slate-200/60 p-4 md:p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] cursor-default relative overflow-hidden">
               <div className="absolute top-0 right-0 p-4 opacity-[0.03] text-indigo-900"><Zap className="w-24 h-24" /></div>
               <div className="flex items-center justify-between mb-4 relative z-10">
-                 <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500">Exams Completed</div>
+                 <div className="text-[12px] md:text-[11px] font-medium md:font-bold md:uppercase md:tracking-[0.1em] text-slate-500">Exams Completed</div>
               </div>
-              <div className="text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10">
+              <div className="text-[28px] md:text-[36px] font-display font-bold leading-none text-slate-900 mb-2 relative z-10 tabular">
                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-slate-400 mb-2" /> : metrics.totalExams}
               </div>
               <div className="text-[12px] text-indigo-600 font-bold flex items-center gap-1 relative z-10"><Sparkles className="w-3 h-3" /> {userData?.streak || 0} Day active streak</div>
            </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-4 md:gap-8">
            
            {/* Subject Accuracy Breakdown — REAL DATA */}
            <div className="flex flex-col gap-6">
@@ -272,11 +272,11 @@ export default function PerformancePage() {
                           <div key={i} className="group flex flex-col p-4 rounded-2xl border border-red-100/50 bg-red-50/30 hover:bg-slate-50 hover:border-slate-200 transition-all cursor-pointer">
                             <div className="flex justify-between items-start mb-2">
                                <div className="flex items-center gap-2">
-                                 <span className={`px-2 py-0.5 rounded uppercase font-bold tracking-wider text-[9px]
+                                 <span className={`px-2 py-0.5 rounded uppercase font-bold tracking-wider text-[11px]
                                     ${priority === 'CRITICAL' ? 'bg-red-100 text-red-700' : 
                                       priority === 'HIGH' ? 'bg-orange-100 text-orange-700' : 'bg-amber-100 text-amber-700'}
                                  `}>{priority}</span>
-                                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">{weakness.name}</span>
+                                 <span className="text-[11px] font-bold text-slate-400 uppercase tracking-widest">{weakness.name}</span>
                                </div>
                             </div>
                             <div className="text-[14px] font-bold text-slate-900 mb-1">{weakness.name} — {weakness.accuracy}% Accuracy</div>

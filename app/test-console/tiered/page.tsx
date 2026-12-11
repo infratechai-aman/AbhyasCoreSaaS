@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState, Suspense } from "react";
 import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, Loader2 } from "lucide-react";
+import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth-context";
@@ -25,6 +26,7 @@ function CustomExamConsoleInner() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [hasStarted, setHasStarted] = useState(false);
 
   const [statuses, setStatuses] = useState<Record<string, string>>({});
@@ -161,6 +163,7 @@ function CustomExamConsoleInner() {
       setStatuses(prev => ({ ...prev, [currentId]: "not_answered" }));
     }
     setCurrentIndex(index);
+    setIsPaletteOpen(false);
     const jumpId = data!.questions[index]._safeId;
     if (statuses[jumpId] === "not_visited") {
       setStatuses(prev => ({ ...prev, [jumpId]: "not_answered" }));
@@ -280,7 +283,7 @@ function CustomExamConsoleInner() {
   }
 
   return (
-    <div className="h-screen w-screen bg-[#fafafc] flex flex-col overflow-hidden font-sans selection:bg-indigo-100">
+    <div className="h-[100dvh] w-full bg-[#fafafc] flex flex-col overflow-hidden font-sans selection:bg-indigo-100">
 
       {/* Submit Error Banner */}
       {submitError && (
@@ -305,20 +308,20 @@ function CustomExamConsoleInner() {
       />
 
       {/* ─── Header ─── */}
-      <header className="h-[60px] bg-slate-900 text-white flex items-center justify-between px-3 md:px-6 shrink-0 shadow-md relative z-20">
+      <header className="h-[calc(56px+env(safe-area-inset-top,0px))] md:h-[60px] pt-[env(safe-area-inset-top,0px)] md:pt-0 bg-slate-900 text-white flex items-center justify-between px-3 md:px-6 shrink-0 shadow-md relative z-20">
         <div className="flex items-center gap-3 md:gap-4 flex-1 min-w-0 pr-2">
           <div className="hidden md:flex w-8 h-8 bg-rose-500 rounded-md items-center justify-center shadow-inner shrink-0">
             <LayoutTemplate className="w-4 h-4 text-white" />
           </div>
           <div className="flex-1 min-w-0">
-            <div className="text-[13px] md:text-[14px] font-bold tracking-wide truncate">Tiered Simulation Mock</div>
-            <div className="text-[9px] md:text-[10px] text-rose-300 font-bold tracking-widest uppercase truncate">{searchParams.get("exam") === "NEET" ? "Physics • Chemistry • Biology" : "Physics • Chemistry • Mathematics"} • {data.questions.length} Qs</div>
+            <h1 className="text-[13px] md:text-[14px] font-bold tracking-wide truncate">Tiered Simulation Mock</h1>
+            <div className="text-[11px] text-rose-300 font-bold tracking-wider uppercase truncate">{searchParams.get("exam") === "NEET" ? "Physics • Chemistry • Biology" : "Physics • Chemistry • Mathematics"} • {data.questions.length} Qs</div>
           </div>
         </div>
 
         <div className="flex items-center gap-2 sm:gap-4 md:gap-6 shrink-0">
           <div className="hidden md:flex items-center gap-2 px-3 py-1 bg-rose-900/50 border border-rose-700 rounded-md">
-            <span className="text-[10px] font-bold text-rose-200 uppercase tracking-wider">Negative Marking active</span>
+            <span className="text-[11px] font-bold text-rose-200 uppercase tracking-wider">Negative Marking active</span>
           </div>
           <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-slate-800/80 border border-slate-700 rounded-md text-[11px] font-bold text-slate-300" title="Time spent on current question">
             <span>Q: {formatStopwatch(currentQuestionSeconds)}</span>
@@ -327,7 +330,7 @@ function CustomExamConsoleInner() {
             <Clock className="w-3.5 h-3.5 md:w-4 md:h-4 text-emerald-400 animate-pulse" />
             <span className="font-display text-[15px] md:text-[18px] font-bold tracking-wider text-emerald-400">{formatTime(timeLeft)}</span>
           </div>
-          <button onClick={submitExam} disabled={submitting} className="px-3 md:px-5 py-1.5 md:py-2 bg-rose-600 hover:bg-rose-500 transition-colors text-white text-[10px] md:text-[12px] font-bold uppercase tracking-widest rounded-md md:rounded-lg shadow-lg disabled:opacity-50 disabled:cursor-not-allowed">
+          <button onClick={() => setConfirmSubmit(true)} disabled={submitting} className="min-h-[44px] md:min-h-0 px-3.5 md:px-5 py-1.5 md:py-2 bg-rose-600 hover:bg-rose-500 transition-colors text-white text-[11px] md:text-[12px] font-bold uppercase tracking-widest rounded-md md:rounded-lg shadow-lg disabled:opacity-50 disabled:cursor-not-allowed">
             Submit
           </button>
         </div>
@@ -344,7 +347,7 @@ function CustomExamConsoleInner() {
               <span className="text-[14px] md:text-[15px] font-display font-bold text-slate-900">Question {currentIndex + 1}</span>
               <span className="text-[12px] md:text-[13px] font-medium text-slate-400">of {data.questions.length}</span>
             </div>
-            <div className="flex items-center gap-2 px-2.5 py-1 rounded bg-slate-200 text-slate-600 text-[9px] md:text-[10px] font-bold uppercase tracking-wider">
+            <div className="flex items-center gap-2 px-2.5 py-1 rounded bg-slate-200 text-slate-600 text-[11px] md:text-[11px] font-bold uppercase tracking-wider">
               Source: {currentQ?.chapterSource?.replace(/_/g, ' ')}
             </div>
           </div>
@@ -360,21 +363,21 @@ function CustomExamConsoleInner() {
             </div>
           </div>
 
-          <div className="h-[64px] md:h-[70px] bg-white border-t border-slate-200 px-3 md:px-8 flex items-center justify-between shadow-[0_-10px_20px_rgba(0,0,0,0.02)] shrink-0 z-10 w-full">
+          <div className="min-h-[64px] md:h-[70px] pb-[env(safe-area-inset-bottom,0px)] md:pb-0 bg-white border-t border-slate-200 px-3 md:px-8 flex items-center justify-between gap-2 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] shrink-0 z-10 w-full">
             <div className="flex gap-2">
-              <button onClick={handleClearResponse} className="px-3 md:px-5 py-2 md:py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-lg md:rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1.5 md:gap-2">
+              <button onClick={handleClearResponse} className="h-11 md:h-auto px-3.5 md:px-5 md:py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1.5 md:gap-2">
                 <X className="w-4 h-4 hidden sm:block" /> Clear
               </button>
-              <button onClick={handleMarkForReview} className="px-3 md:px-5 py-2 md:py-2.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 outline outline-1 outline-indigo-200 rounded-lg md:rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1.5 md:gap-2 whitespace-nowrap">
+              <button onClick={handleMarkForReview} className="h-11 md:h-auto px-3.5 md:px-5 md:py-2.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 outline outline-1 outline-indigo-200 rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1.5 md:gap-2 whitespace-nowrap">
                 <Bookmark className="w-4 h-4 hidden sm:block" /> Review
               </button>
             </div>
 
             <div className="flex items-center gap-2">
-              <button onClick={() => setIsPaletteOpen(true)} className="lg:hidden p-2 md:p-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-lg md:rounded-xl flex items-center justify-center transition-colors">
+              <button onClick={() => setIsPaletteOpen(true)} aria-label="Question palette" className="lg:hidden h-11 w-11 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-xl flex items-center justify-center transition-colors">
                 <LayoutTemplate className="w-4 h-4 md:w-5 md:h-5" />
               </button>
-              <button onClick={handleSaveAndNext} className="px-5 md:px-8 py-2 md:py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg md:rounded-xl text-[13px] md:text-[14px] font-bold tracking-wide shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5 flex items-center gap-1.5 md:gap-2 whitespace-nowrap">
+              <button onClick={handleSaveAndNext} className="h-11 md:h-auto px-5 md:px-8 md:py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-[13px] md:text-[14px] font-bold tracking-wide shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5 flex items-center gap-1.5 md:gap-2 whitespace-nowrap">
                 <span className="hidden sm:inline">Save & Next</span>
                 <span className="sm:hidden">Next</span>
                 <ChevronRight className="w-4 h-4" />
@@ -392,17 +395,19 @@ function CustomExamConsoleInner() {
         )}
 
         <div className={`
-          fixed inset-y-0 right-0 z-[70] w-[300px] lg:w-[320px] bg-slate-50 flex flex-col shrink-0 shadow-2xl lg:shadow-none transition-transform duration-300 ease-in-out
-          lg:translate-x-0 lg:static
-          ${isPaletteOpen ? 'translate-x-0' : 'translate-x-full'}
+          fixed inset-x-0 bottom-0 max-h-[80dvh] rounded-t-[28px] overflow-hidden lg:overflow-visible lg:rounded-none lg:max-h-none z-[70] w-full lg:w-[320px] bg-slate-50 flex flex-col shrink-0 shadow-2xl lg:shadow-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]
+          lg:translate-y-0 lg:static
+          ${isPaletteOpen ? 'translate-y-0' : 'translate-y-full'}
         `}>
           <div className="p-4 md:p-5 border-b border-slate-200 bg-white relative">
+              <div className="lg:hidden -mt-1.5 mb-3 flex justify-center"><span className="h-1.5 w-10 rounded-full bg-slate-300" /></div>
             <h3 className="text-[12px] md:text-[13px] font-bold text-slate-800 mb-4 uppercase tracking-wider pr-8">Question Palette</h3>
             <button
               onClick={() => setIsPaletteOpen(false)}
-              className="lg:hidden absolute top-4 right-4 w-6 h-6 flex items-center justify-center bg-slate-100 text-slate-500 hover:bg-slate-200 rounded-full transition-colors"
+              aria-label="Close palette"
+                className="lg:hidden absolute top-2 right-2 w-11 h-11 flex items-center justify-center bg-slate-100 text-slate-500 hover:bg-slate-200 rounded-full transition-colors"
             >
-              <X className="w-3.5 h-3.5" />
+              <X className="w-4 h-4" />
             </button>
             <div className="grid grid-cols-2 gap-y-3 gap-x-2">
               <div className="flex items-center gap-2 text-[11px] font-medium text-slate-600">
@@ -421,7 +426,7 @@ function CustomExamConsoleInner() {
           </div>
 
           <div className="flex-1 overflow-y-auto p-5 custom-scrollbar">
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-2">
               {data.questions.map((q: any, i: number) => {
                 const status = statuses[q._safeId] || "not_visited";
                 const isCurrent = currentIndex === i;
@@ -464,6 +469,19 @@ function CustomExamConsoleInner() {
 
       </div>
 
+      <SubmitConfirm
+        open={confirmSubmit}
+        submitting={submitting}
+        statuses={statuses}
+        answers={answers}
+        total={data?.questions?.length ?? 0}
+        timeLeft={timeLeft}
+        onCancel={() => setConfirmSubmit(false)}
+        onConfirm={async () => {
+          await submitExam();
+          setConfirmSubmit(false);
+        }}
+      />
     </div>
   );
 }

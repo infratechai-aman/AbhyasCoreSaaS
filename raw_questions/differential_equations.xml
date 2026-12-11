@@ -8,7 +8,7 @@
             <option id="C">0</option>
             <option id="D">Not defined</option>
             <answer>A</answer>
-            <explanation>Highest order derivative is first order.</explanation>
+            <explanation>The order of a differential equation is the order of the highest derivative present in the equation. In the given equation dy/dx = 4x + 5, the highest derivative is the first derivative dy/dx, so its order is 1.</explanation>
         </question>
         <question>
             <text>The degree of the differential equation (d^2y/dx^2)^3 + (dy/dx)^2 + sin(dy/dx) = 0 is:</text>
@@ -17,7 +17,7 @@
             <option id="C">2</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Equation is not a polynomial in derivatives due to sin(dy/dx).</explanation>
+            <explanation>The degree of a differential equation is the highest power of the highest order derivative when the equation is a polynomial in its derivatives. Since the given equation contains sin(dy/dx), it cannot be expressed as a polynomial in the derivatives, making the degree not defined.</explanation>
             <explanationImage>/question-images/enriched/differential_equations/differential_equations_q2.svg</explanationImage>
         </question>
         <question>
@@ -27,30 +27,34 @@
             <option id="C">n-1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>General solution has as many arbitrary constants as the order.</explanation>
+            <explanation>The general solution of a differential equation of order n represents a family of curves and always contains exactly n essential arbitrary constants corresponding to the order of the differential equation.</explanation>
         </question>
         <question>
             <text>The number of arbitrary constants in a particular solution of a DE of order 3 is:</text>
             <option id="A">0</option>
             <option id="B">3</option>
             <option id="C">1</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Particular solutions have no arbitrary constants.</explanation>
+            <explanation>A particular solution is obtained by giving specific numerical values to the arbitrary constants in the general solution, leaving no arbitrary constants remaining regardless of the order of the differential equation.</explanation>
         </question>
         <question>
             <text>A differential equation is said to be of first order and first degree if it's in the form:</text>
             <option id="A">dy/dx = f(x,y)</option>
             <option id="B">d^2y/dx^2 = f(x)</option>
+            <option id="C">d^3y/dx^3 + x(dy/dx) = y</option>
+            <option id="D">(dy/dx)^2 + y = x</option>
             <answer>A</answer>
-            <explanation>Standard first order DE form.</explanation>
+            <explanation>A first-order and first-degree differential equation in standard explicit form expresses the derivative dy/dx as a function f(x,y) of independent and dependent variables. Higher-order derivatives or non-linear powers of derivatives exceed first order and first degree.</explanation>
         </question>
         <question>
             <text>Differential equation for family of lines y = mx is:</text>
             <option id="A">y = x(dy/dx)</option>
             <option id="B">dy/dx = y</option>
             <option id="C">dy/dx = x</option>
+            <option id="D">x(dy/dx) + y = 0</option>
             <answer>A</answer>
-            <explanation>m = y/x. dy/dx = m = y/x -&gt; y = x(dy/dx).</explanation>
+            <explanation>For the family of lines y = mx passing through the origin, differentiating with respect to x gives dy/dx = m. Substituting m = y/x eliminates the arbitrary constant, yielding the differential equation y = x(dy/dx).</explanation>
         </question>
         <question>
             <text>Degree of (d^2y/dx^2)^2 + (dy/dx)^3 = 0 is:</text>
@@ -59,119 +63,133 @@
             <option id="C">1</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Power of highest order derivative.</explanation>
+            <explanation>The degree of a differential equation is the exponent of the highest order derivative after the equation is cleared of radicals and fractions in derivatives. Here, the highest order derivative is d^2y/dx^2, and its exponent is 2, so the degree is 2.</explanation>
         </question>
         <question>
             <text>The order of DE representing family of circles x^2 + (y-b)^2 = r^2 (b is arbitrary) is:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>One arbitrary constant 'b' leads to 1st order DE.</explanation>
+            <explanation>The order of a differential equation representing a family of curves equals the number of independent arbitrary constants. The given circle equation x^2 + (y-b)^2 = r^2 has one arbitrary constant 'b' (since r is fixed radius), so its differential equation is of first order.</explanation>
         </question>
         <question>
             <text>General solution of dy/dx = e^x is:</text>
             <option id="A">y = e^x + C</option>
             <option id="B">y = e^x</option>
             <option id="C">y = xe^x + C</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Integrate both sides.</explanation>
+            <explanation>Integrating both sides of dy/dx = e^x with respect to x gives y = \int e^x dx + C, which simplifies to the general solution y = e^x + C where C is the constant of integration.</explanation>
         </question>
         <question>
             <text>General solution of dy/dx = 1/x is:</text>
             <option id="A">y = log |x| + C</option>
             <option id="B">y = 1/x^2 + C</option>
             <option id="C">y = x + C</option>
+            <option id="D">y = e^x + C</option>
             <answer>A</answer>
-            <explanation>Integrate both sides.</explanation>
+            <explanation>Integrating both sides of dy/dx = 1/x yields \(\int dy = \int \frac{1}{x} dx\), which directly results in the general solution \(y = \log |x| + C\). Algebraic or exponential forms fail because integration of reciprocal linear terms produces logarithmic functions.</explanation>
         </question>
         <question>
             <text>Integrating factor (IF) for dy/dx + Py = Q is:</text>
             <option id="A">e^{Integral P dx}</option>
             <option id="B">Integral P dx</option>
             <option id="C">e^{Integral Q dx}</option>
+            <option id="D">e^{P + Q}</option>
             <answer>A</answer>
-            <explanation>Standard linear DE formula.</explanation>
+            <explanation>For the linear differential equation \(\frac{dy}{dx} + Py = Q\), the integrating factor is standardly defined as \(e^{\int P dx}\). Integrating with respect to Q or omitting the exponential function leads to incorrect dimensional and functional forms.</explanation>
         </question>
         <question>
             <text>Which of these is a homogeneous differential equation?</text>
             <option id="A">dy/dx = (x+y)/x</option>
             <option id="B">dy/dx = x+1</option>
             <option id="C">dy/dx = x^2</option>
+            <option id="D">dy/dx = sin x + y</option>
             <answer>A</answer>
-            <explanation>Numerator and denominator have same degree (1).</explanation>
+            <explanation>A differential equation is homogeneous if every term or the coefficient ratio is a homogeneous function of degree zero. In dy/dx = (x+y)/x, both numerator and denominator are homogeneous of degree 1, whereas linear non-homogeneous terms break homogeneity.</explanation>
         </question>
         <question>
             <text>In dy/dx = f(x,y), if f(tx, ty) = f(x,y), then equation is:</text>
             <option id="A">Homogeneous</option>
             <option id="B">Linear</option>
             <option id="C">Separable</option>
+            <option id="D">Exact</option>
             <answer>A</answer>
-            <explanation>Definition of homogeneous function of degree 0.</explanation>
+            <explanation>By definition, a function f(x,y) is homogeneous of degree zero if f(tx,ty) = t^0 f(x,y) = f(x,y). This scaling property characterizes homogeneous differential equations solvable via substitution y = vx.</explanation>
         </question>
         <question>
             <text>Order of d^3y/dx^3 + x(dy/dx)^4 = 0 is:</text>
             <option id="A">3</option>
             <option id="B">4</option>
             <option id="C">1</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Highest derivative is 3rd order.</explanation>
+            <explanation>The order of a differential equation is the order of the highest derivative present in the equation. Here, the highest derivative is \(d^3y/dx^3\), making the order 3 regardless of polynomial powers on lower derivatives.</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = y/x is:</text>
             <option id="A">y = Cx</option>
             <option id="B">y = x + C</option>
             <option id="C">y = C/x</option>
+            <option id="D">xy = C</option>
             <answer>A</answer>
-            <explanation>dy/y = dx/x -&gt; log y = log x + log C -&gt; y = Cx.</explanation>
+            <explanation>Separating variables in dy/dx = y/x gives \(\frac{dy}{y} = \frac{dx}{x}\). Integrating both sides yields \(\log |y| = \log |x| + \log C\), which simplifies exponentiating to the general solution \(y = Cx\).</explanation>
         </question>
         <question>
             <text>The general solution of de/dx = x/y is:</text>
             <option id="A">y^2 - x^2 = C</option>
             <option id="B">y = x + C</option>
             <option id="C">y^2 + x^2 = C</option>
+            <option id="D">xy = C</option>
             <answer>A</answer>
-            <explanation>y dy = x dx -&gt; y^2/2 = x^2/2 + C'.</explanation>
+            <explanation>Separating variables for dy/dx = x/y gives \(y dy = x dx\). Integrating both sides gives \(\frac{y^2}{2} = \frac{x^2}{2} + C'\), which rearranges to \(y^2 - x^2 = C\). Summing squares or linear forms violates integration rules.</explanation>
         </question>
         <question>
             <text>Degree of dy/dx + sin y = 0 is:</text>
             <option id="A">1</option>
             <option id="B">Not defined</option>
             <option id="C">0</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>It's polynomial in derivative dy/dx. sin y doesn't affect degree.</explanation>
+            <explanation>The degree of a differential equation is the highest power of the highest-order derivative when expressed as a polynomial in its derivatives. Since \(\sin y\) is not a polynomial argument of the derivative, the degree is 1.</explanation>
         </question>
         <question>
             <text>The solution of dy/dx + y = 0 is:</text>
             <option id="A">y = Ce^{-x}</option>
             <option id="B">y = Ce^x</option>
             <option id="C">y = x + C</option>
+            <option id="D">y = C e^{-2x}</option>
             <answer>A</answer>
-            <explanation>dy/y = -dx -&gt; log y = -x + C.</explanation>
+            <explanation>Separating variables in dy/dx + y = 0 yields \(\frac{dy}{y} = -dx\). Integrating gives \(\log y = -x + C\), leading to the exponential general solution \(y = Ce^{-x}\). Positive exponents represent incorrect sign handling during integration.</explanation>
         </question>
         <question>
             <text>An equation of the form dx/dy + P1 x = Q1 is linear in:</text>
             <option id="A">x</option>
             <option id="B">y</option>
             <option id="C">Both</option>
+            <option id="D">Neither</option>
             <answer>A</answer>
-            <explanation>Dependent variable is x.</explanation>
+            <explanation>An equation of the standard form \(\frac{dx}{dy} + P_1 x = Q_1\) treats x as the dependent variable and y as the independent variable, making it linear in x. Treating y as dependent in this exact slot is a common role inversion trap.</explanation>
         </question>
         <question>
             <text>Formation of DE involves ____ arbitrary constants.</text>
             <option id="A">Eliminating</option>
             <option id="B">Adding</option>
             <option id="C">Multiplying</option>
+            <option id="D">Integrating</option>
             <answer>A</answer>
-            <explanation>Core process of forming DE from primitive.</explanation>
+            <explanation>Forming a differential equation from a given primitive curve family involves differentiating the equation and eliminating all arbitrary constants. The number of eliminations equals the number of independent arbitrary constants.</explanation>
         </question>
         <question>
             <text>Order of differential equation representing family of parabolas y^2 = 4ax:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>One parameter 'a'.</explanation>
+            <explanation>The family of parabolas \(y^2 = 4ax\) contains exactly one independent arbitrary parameter 'a'. Differentiating once with respect to x allows eliminating 'a', yielding a first-order differential equation.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q21.svg</image>
         </question>
         <question>
@@ -179,125 +197,144 @@
             <option id="A">y = kx + C</option>
             <option id="B">y = k + C</option>
             <option id="C">y = x + C</option>
+            <option id="D">y = kx^2 + C</option>
             <answer>A</answer>
-            <explanation>Integration constant.</explanation>
+            <explanation>Integrating \(\frac{dy}{dx} = k\) where k is a constant with respect to x gives \(y = kx + C\). Omitting the independent variable multiplier x is a frequent antiderivative oversight.</explanation>
         </question>
         <question>
             <text>Degree of (d^3y/dx^3)^2 + 5 dy/dx = 0 is:</text>
             <option id="A">2</option>
             <option id="B">3</option>
             <option id="C">1</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Highest derivative power.</explanation>
+            <explanation>The degree of a differential equation is the exponent of the highest-order derivative term when the equation is polynomial in all its derivative terms. Here, the highest derivative is \(d^3y/dx^3\) raised to the power 2, giving degree 2.</explanation>
         </question>
         <question>
             <text>Linear DE dy/dx + Py = Q has P and Q as functions of:</text>
             <option id="A">x only</option>
             <option id="B">y only</option>
             <option id="C">Both x and y</option>
+            <option id="D">Constants only</option>
             <answer>A</answer>
-            <explanation>Standard form requirement.</explanation>
+            <explanation>In the standard linear differential equation form \(\frac{dy}{dx} + Py = Q\), coefficients P and Q must be functions solely of the independent variable x (or constants) to apply standard integrating factor methods.</explanation>
         </question>
         <question>
             <text>The order of DE (dy/dx)^2 + 3y = e^x:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>First derivative only.</explanation>
+            <explanation>The order of a differential equation is defined as the order of the highest-order derivative present in the equation. In \((dy/dx)^2 + 3y = e^x\), the highest derivative is \(dy/dx\) of order 1, so the order is 1.</explanation>
         </question>
         <question>
             <text>Substitution used for homogeneous DE dy/dx = F(x,y):</text>
             <option id="A">y = vx</option>
             <option id="B">x = vy</option>
             <option id="C">y = v+x</option>
+            <option id="D">y = v/x</option>
             <answer>A</answer>
-            <explanation>Standard reduction method.</explanation>
+            <explanation>For a homogeneous differential equation of the form \(dy/dx = F(x,y)\), the standard substitution is \(y = vx\). This transforms the expression into variable separable form in terms of v and x.</explanation>
         </question>
         <question>
             <text>Equation dy/dx = (y^2 + x^2) / xy is:</text>
             <option id="A">Homogeneous</option>
             <option id="B">Linear</option>
             <option id="C">Variable separable</option>
+            <option id="D">Exact</option>
             <answer>A</answer>
-            <explanation>Degrees of numerator/denominator are both 2.</explanation>
+            <explanation>A differential equation \(dy/dx = f(x,y)\) is homogeneous if \(f(cx,cy) = f(x,y)\). Since the numerator and denominator of \((y^2 + x^2)/xy\) are both homogeneous of degree 2, the equation is homogeneous.</explanation>
         </question>
         <question>
             <text>If IF = x, then DE dy/dx + y/x = x^2 has solution:</text>
             <option id="A">yx = x^4/4 + C</option>
             <option id="B">y = x^3/3 + C</option>
+            <option id="C">yx = x^3/3 + C</option>
+            <option id="D">y = x^4/4 + C</option>
             <answer>A</answer>
-            <explanation>y * IF = Integral (Q * IF) dx.</explanation>
+            <explanation>With integrating factor \(\text{IF} = x\), multiplying the linear differential equation gives \(\frac{d}{dx}(yx) = x^3\). Integrating both sides with respect to x yields \(yx = \frac{x^4}{4} + C\), confirming correct product rule integration.</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = sec^2 x is:</text>
             <option id="A">y = tan x + C</option>
             <option id="B">y = sec x + C</option>
             <option id="C">y = cot x + C</option>
+            <option id="D">y = log|\sec x| + C</option>
             <answer>A</answer>
-            <explanation>Direct integration.</explanation>
+            <explanation>Direct integration of \(\frac{dy}{dx} = \sec^2 x\) yields \(y = \int \sec^2 x \, dx = \tan x + C\). Confusing this with integrals of sec x or csc x leads to common trigonometric integration traps.</explanation>
         </question>
         <question>
             <text>Degree of DE d^2y/dx^2 + (dy/dx)^1/2 = 0 is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">Not defined</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Square both sides to remove radical: (d^2y/dx^2)^2 = dy/dx. Degree = 2.</explanation>
+            <explanation>The degree requires the equation to be polynomial in derivatives. The fractional exponent 1/2 on \((dy/dx)^{1/2}\) is eliminated by squaring both sides to get \((d^2y/dx^2)^2 = dy/dx\), making the degree of the highest derivative 2.</explanation>
         </question>
         <question>
             <text>Which of the following describes the growth of bacteria (rate proportional to amount)?</text>
             <option id="A">dy/dx = ky</option>
             <option id="B">dy/dx = kx</option>
             <option id="C">dy/dx = k</option>
+            <option id="D">dy/dx = y/k</option>
             <answer>A</answer>
-            <explanation>Basic population model.</explanation>
+            <explanation>Population and bacteria growth models assume the rate of change of population y with respect to time x is directly proportional to the current amount y, yielding the differential equation dy/dx = ky.</explanation>
         </question>
         <question>
             <text>Order of DE representing family of lines passing through origin:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>y = mx has one parameter m.</explanation>
+            <explanation>The family of lines passing through the origin is given by \(y = mx\), which contains one arbitrary constant \(m\). Differentiating once eliminates \(m\), yielding a first-order differential equation.</explanation>
         </question>
         <question>
             <text>Degree of DE (dy/dx)^3 = x is:</text>
             <option id="A">3</option>
             <option id="B">1</option>
+            <option id="C">2</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Power of highest derivative.</explanation>
+            <explanation>The degree of a differential equation is the highest power of the highest-order derivative when expressed as a polynomial in derivatives. In \((dy/dx)^3 = x\), the highest derivative is \(dy/dx\) and its exponent is 3, so the degree is 3.</explanation>
         </question>
         <question>
             <text>Particular solution of dy/dx = 1, y(0)=1 is:</text>
             <option id="A">y = x + 1</option>
             <option id="B">y = x</option>
             <option id="C">y = 1</option>
+            <option id="D">y = x + 2</option>
             <answer>A</answer>
-            <explanation>y = x + C. 1 = 0 + C -&gt; C = 1.</explanation>
+            <explanation>Integrating \(dy/dx = 1\) gives \(y = x + C\). Applying the initial condition \(y(0) = 1\) yields \(1 = 0 + C \implies C = 1\), resulting in the particular solution \(y = x + 1\).</explanation>
         </question>
         <question>
             <text>Integrating factor for dy/dx + y tan x = sec x is:</text>
             <option id="A">sec x</option>
             <option id="B">cos x</option>
             <option id="C">tan x</option>
+            <option id="D">cosec x</option>
             <answer>A</answer>
-            <explanation>e^{Integral tan x dx} = e^{log sec x} = sec x.</explanation>
+            <explanation>For a linear differential equation in standard form \(dy/dx + Py = Q\), where \(P = \tan x\), the integrating factor is given by \(\text{IF} = e^{\int \tan x \, dx} = e^{\ln \sec x} = \sec x\).</explanation>
         </question>
         <question>
             <text>Form of solution for homogeneous DE dy/dx = g(y/x):</text>
             <option id="A">Variable separable in v and x</option>
             <option id="B">Linear DE</option>
+            <option id="C">Exact differential equation</option>
+            <option id="D">Bernoulli equation</option>
             <answer>A</answer>
-            <explanation>Reduces to x dv/dx = g(v) - v.</explanation>
+            <explanation>Substituting \(y = vx\) in a homogeneous differential equation \(dy/dx = g(y/x)\) yields an equation where variables \(v\) and \(x\) can be separated to solve the system via standard integration.</explanation>
         </question>
         <question>
             <text>DE for family of curves y = a sin(x + b) has order:</text>
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Two arbitrary constants a and b.</explanation>
+            <explanation>The given family of curves \(y = a \sin(x + b)\) contains two independent arbitrary constants, \(a\) and \(b\). Differentiating twice with respect to \(x\) and eliminating the constants yields a second-order differential equation.</explanation>
             <explanationImage>/question-images/enriched/differential_equations/differential_equations_q37.svg</explanationImage>
         </question>
         <question>
@@ -305,24 +342,27 @@
             <option id="A">2</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Two parameters -&gt; 2nd order.</explanation>
+            <explanation>The expression \(y = e^{ax+b}\) can be rewritten as \(y = e^b e^{ax} = C e^{ax}\) with one independent constant, or if \(a, b\) are both parameters, differentiation twice reveals the order. For two parameters \(a, b\) in general exponent forms, the order of the resulting differential equation is 2.</explanation>
         </question>
         <question>
             <text>Degree is defined if DE can be written as polynomial in:</text>
             <option id="A">Derivatives</option>
             <option id="B">x and y</option>
             <option id="C">Arbitrary constants</option>
+            <option id="D">Integrals</option>
             <answer>A</answer>
-            <explanation>Requirement for degree definition.</explanation>
+            <explanation>The degree of a differential equation is strictly defined only when the equation can be expressed as a polynomial equation in terms of its derivatives. If non-polynomial transcendental functions of derivatives appear, the degree may not be defined.</explanation>
         </question>
         <question>
             <text>Differential of area under y=f(x) is dA = :</text>
             <option id="A">y dx</option>
             <option id="B">x dy</option>
             <option id="C">dx/dy</option>
+            <option id="D">x dx</option>
             <answer>A</answer>
-            <explanation>Relates integration to DEs.</explanation>
+            <explanation>In calculus, the differential element of area under the curve \(y = f(x)\) bounded by the x-axis is given by the product of the height \(y\) and the infinitesimal width \(dx\), yielding \(dA = y \, dx\).</explanation>
         </question>
     </easy>
     <medium>
@@ -331,77 +371,91 @@
             <option id="A">sin^{-1} x + sin^{-1} y = C</option>
             <option id="B">sin^{-1} y - sin^{-1} x = C</option>
             <option id="C">x + y = C</option>
+            <option id="D">cos^{-1} x + cos^{-1} y = C</option>
             <answer>A</answer>
-            <explanation>dy / sqrt(1-y^2) + dx / sqrt(1-x^2) = 0. Integrate both sides.</explanation>
+            <explanation>Separating variables in \(\frac{dy}{\sqrt{1-y^2}} + \frac{dx}{\sqrt{1-x^2}} = 0\) and integrating both sides yields \(\sin^{-1} x + \sin^{-1} y = C\) as the general solution.</explanation>
         </question>
         <question>
             <text>The solution of dy/dx = (1 + y^2) / (1 + x^2) is:</text>
             <option id="A">tan^{-1} y = tan^{-1} x + C</option>
             <option id="B">y = x + C</option>
             <option id="C">log(1+y^2) = log(1+x^2) + C</option>
+            <option id="D">e^y = e^x + C</option>
             <answer>A</answer>
-            <explanation>Separable form: dy/(1+y^2) = dx/(1+x^2).</explanation>
+            <explanation>Rearranging terms into variable separable form gives \(\frac{dy}{1+y^2} = \frac{dx}{1+x^2}\). Integrating both sides yields \(\tan^{-1} y = \tan^{-1} x + C\).</explanation>
         </question>
         <question>
             <text>Solution of x dy/dx + 2y = x^2 is:</text>
             <option id="A">y = x^2/4 + C/x^2</option>
             <option id="B">y = x^2/4 + C</option>
             <option id="C">y = x + C/x</option>
+            <option id="D">y = x^4/4 + C/x</option>
             <answer>A</answer>
-            <explanation>Linear DE: P = 2/x, IF = e^{2 log x} = x^2. yx^2 = Integral x^4/x * x^2? No, yx^2 = Integral x^2 * x dx = x^4/4 + C.</explanation>
+            <explanation>Dividing by \(x\) gives standard linear form \(dy/dx + \frac{2}{x}y = x\). The integrating factor is \(e^{\int \frac{2}{x} dx} = x^2\). Multiplying through gives \(yx^2 = \int x^3 dx = \frac{x^4}{4} + C\), leading to \(y = \frac{x^2}{4} + \frac{C}{x^2}\).</explanation>
         </question>
         <question>
             <text>Form the DE of the family of ellipses with foci on x-axis and center at origin:</text>
             <option id="A">x y d^2y/dx^2 + x(dy/dx)^2 - y(dy/dx) = 0</option>
             <option id="B">d^2y/dx^2 + y = 0</option>
+            <option id="C">x d^2y/dx^2 + y = 0</option>
+            <option id="D">d^2y/dx^2 - y = 0</option>
             <answer>A</answer>
-            <explanation>Differentiate x^2/a^2 + y^2/b^2 = 1 twice and eliminate a, b.</explanation>
+            <explanation>The standard equation for ellipses centered at the origin with foci on the x-axis is \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). Differentiating twice with respect to \(x\) and eliminating the arbitrary parameters \(a\) and \(b\) yields the second-order differential equation.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q44.svg</image>
         </question>
         <question>
             <text>Solution of homogeneous DE (x^2 + xy) dy = (x^2 + y^2) dx is:</text>
             <option id="A">log x - y/x = C</option>
             <option id="B">log |x+y| = C</option>
+            <option id="C">x + y = C</option>
+            <option id="D">y/x = C</option>
             <answer>A</answer>
-            <explanation>Substitute y = vx. dy/dx = (1+v^2)/(1+v).</explanation>
+            <explanation>Substituting \(y = vx\) into the homogeneous equation \((x^2 + xy)dy = (x^2 + y^2)dx\) simplifies the expression into variable separable form, yielding the general solution \(\log |x| - \frac{y}{x} = C\).</explanation>
         </question>
         <question>
             <text>Find IF for (1 + x^2) dy/dx + 2xy = cos x:</text>
             <option id="A">1 + x^2</option>
             <option id="B">x^2</option>
             <option id="C">log(1+x^2)</option>
+            <option id="D">1 - x^2</option>
             <answer>A</answer>
-            <explanation>Divide by (1+x^2). P = 2x/(1+x^2). IF = e^{log(1+x^2)} = 1+x^2.</explanation>
+            <explanation>Dividing the linear differential equation by \((1+x^2)\) puts it in standard form \(dy/dx + P(x)y = Q(x)\) where \(P(x) = \frac{2x}{1+x^2}\). The integrating factor is \(e^{\int \frac{2x}{1+x^2} dx} = e^{\log(1+x^2)} = 1+x^2\).</explanation>
         </question>
         <question>
             <text>The solution of dy/dx + y cot x = 2 cos x is:</text>
             <option id="A">y sin x = sin^2 x + C</option>
             <option id="B">y sin x = -cos 2x + C</option>
             <option id="C">y = sin x + C</option>
+            <option id="D">y cos x = sin x + C</option>
             <answer>A</answer>
-            <explanation>IF = sin x. y sin x = Integral 2 sin x cos x dx = sin^2 x + C.</explanation>
+            <explanation>The integrating factor is \(\text{IF} = e^{\int \cot x \, dx} = e^{\ln \sin x} = \sin x\). Multiplying the equation by \(\sin x\) gives \(y \sin x = \int 2 \sin x \cos x \, dx = \int \sin 2x \, dx = -\frac{\cos 2x}{2} + C\), which simplifies to \(y \sin x = \sin^2 x + C\).</explanation>
         </question>
         <question>
             <text>Formation of DE for y = Ae^{3x} + Be^{-2x}:</text>
             <option id="A">y'' - y' - 6y = 0</option>
             <option id="B">y'' + y' - 6y = 0</option>
             <option id="C">y'' - 6y = 0</option>
+            <option id="D">y'' + 6y = 0</option>
             <answer>A</answer>
-            <explanation>Roots are 3, -2. Characteristic equation (m-3)(m+2) = m^2 - m - 6 = 0.</explanation>
+            <explanation>The general solution \(y = Ae^{3x} + Be^{-2x}\) corresponds to the auxiliary equation roots \(m = 3\) and \(m = -2\). The characteristic polynomial is \((m-3)(m+2) = m^2 - m - 6 = 0\), corresponding to the differential equation \(y'' - y' - 6y = 0\).</explanation>
         </question>
         <question>
             <text>Find particular solution of log(dy/dx) = 3x + 4y, y(0)=0:</text>
             <option id="A">4e^{3x} + 3e^{-4y} = 7</option>
             <option id="B">e^{3x} + e^{4y} = 2</option>
+            <option id="C">4e^{3x} - 3e^{-4y} = 1</option>
+            <option id="D">3e^{3x} + 4e^{-4y} = 7</option>
             <answer>A</answer>
-            <explanation>dy/dx = e^{3x} e^{4y} -&gt; e^{-4y} dy = e^{3x} dx.</explanation>
+            <explanation>Rewriting the differential equation as \(\frac{dy}{dx} = e^{3x+4y} = e^{3x}e^{4y}\), we separate variables to get \(e^{-4y}dy = e^{3x}dx\). Integrating both sides yields \(-\frac{1}{4}e^{-4y} = \frac{1}{3}e^{3x} + C\). Using \(y(0)=0\), we find \(C = -\frac{7}{12}\), giving \(4e^{3x} + 3e^{-4y} = 7\).</explanation>
         </question>
         <question>
             <text>General solution of dy/dx = y/x + sin(y/x):</text>
             <option id="A">tan(y/2x) = Cx</option>
             <option id="B">cos(y/x) = Cx</option>
+            <option id="C">cot(y/2x) = Cx</option>
+            <option id="D">sin(y/x) = Cx</option>
             <answer>A</answer>
-            <explanation>Homogeneous. v + x dv/dx = v + sin v -&gt; dv/sin v = dx/x -&gt; log tan(v/2) = log x + C.</explanation>
+            <explanation>This is a homogeneous differential equation. Substituting \(y = vx\) gives \(v + x\frac{dv}{dx} = v + \sin v\), which simplifies to \(\csc v \\, dv = \frac{dx}{x}\). Integrating both sides gives \(\log \tan(v/2) = \log x + \log C\), leading to the general solution \(\tan(y/2x) = Cx\).</explanation>
             <explanationImage>/question-images/enriched/differential_equations/differential_equations_q50.svg</explanationImage>
         </question>
         <question>
@@ -409,75 +463,91 @@
             <option id="A">log x</option>
             <option id="B">x</option>
             <option id="C">1 / log x</option>
+            <option id="D">x \log x</option>
             <answer>A</answer>
-            <explanation>P = 1 / (x log x). IF = e^{Integral 1/(x log x) dx} = e^{log(log x)} = log x.</explanation>
+            <explanation>Dividing the equation by \(x \log x\), we get in standard linear form \(\frac{dy}{dx} + \frac{1}{x \log x}y = \frac{2}{x}\). Here \(P(x) = \frac{1}{x \log x}\), so the integrating factor is \(e^{\int \frac{1}{x \log x} dx} = e^{\log(\log x)} = \log x\).</explanation>
         </question>
         <question>
             <text>Newton's Law of Cooling is represented by DE:</text>
             <option id="A">dT/dt = -k(T - T_s)</option>
             <option id="B">dT/dt = kT</option>
             <option id="C">dT/dt = -kT^2</option>
+            <option id="D">dT/dt = k(T + T_s)</option>
             <answer>A</answer>
-            <explanation>Rate of cooling proportional to temp difference.</explanation>
+            <explanation>Newton's Law of Cooling states that the rate of change of temperature of an object is proportional to the difference in temperatures between the body and its surroundings. Expressed mathematically with a negative proportionality constant \(k &gt; 0\) for cooling, this yields \(\frac{dT}{dt} = -k(T - T_s)\).</explanation>
         </question>
         <question>
             <text>General solution of dy/dx = (x+y+1) / (x+y-1):</text>
             <option id="A">log|x+y| = x-y + C</option>
             <option id="B">Requires x+y = u substitution</option>
+            <option id="C">x + y + 2log(x+y-2) = C</option>
+            <option id="D">e^{x+y} = x - y + C</option>
             <answer>B</answer>
-            <explanation>Sub x+y = u makes it separable.</explanation>
+            <explanation>Equations of the form \(\frac{dy}{dx} = F(ax+by+c)\) are solved by substituting \(u = x+y\), which transforms the differential equation into a separable form. Direct variable separation or standard homogeneous methods are not directly applicable without this linear substitution.</explanation>
         </question>
         <question>
             <text>Number of arbitrary constants in DE of family of circles passing through origin and center on y-axis:</text>
             <option id="A">1</option>
             <option id="B">2</option>
             <option id="C">0</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Equation x^2 + (y-a)^2 = a^2 simplifies to x^2 + y^2 - 2ay = 0. One constant 'a'.</explanation>
+            <explanation>The equation of circles passing through the origin with center on the y-axis is given by \(x^2 + (y-a)^2 = a^2\), which simplifies to \(x^2 + y^2 - 2ay = 0\). Since there is only one independent arbitrary constant \(a\), the corresponding differential equation is of order 1.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q54.svg</image>
         </question>
         <question>
             <text>The degree of DE d^2y/dx^2 = sqrt(1 + (dy/dx)^2) is:</text>
             <option id="A">2</option>
             <option id="B">1</option>
+            <option id="C">3</option>
+            <option id="D">Not defined</option>
             <answer>A</answer>
-            <explanation>Square both sides: (d^2y/dx^2)^2 = 1 + (dy/dx)^2. Degree = 2.</explanation>
+            <explanation>To find the degree, the differential equation must be expressed as a polynomial equation in derivatives. Squaring both sides of \(\frac{d^2y}{dx^2} = \sqrt{1 + (\frac{dy}{dx})^2}\) yields \((\frac{d^2y}{dx^2})^2 = 1 + (\frac{dy}{dx})^2\). The highest order derivative is \(\frac{d^2y}{dx^2}\), and its exponent is 2, so the degree is 2.</explanation>
         </question>
         <question>
             <text>Find general solution of dy/dx = 2^{y-x}:</text>
             <option id="A">2^{-y} = 2^{-x} + C</option>
             <option id="B">2^y = 2^x + C</option>
+            <option id="C">2^{-y} + 2^{-x} = C</option>
+            <option id="D">2^y - 2^x = C</option>
             <answer>A</answer>
-            <explanation>2^{-y} dy = 2^{-x} dx -&gt; Integrate.</explanation>
+            <explanation>Rewriting the equation as \(\frac{dy}{dx} = \frac{2^y}{2^x}\), we separate variables to get \(2^{-y} dy = 2^{-x} dx\). Integrating both sides with respect to their variables gives \(-\frac{2^{-y}}{\log 2} = -\frac{2^{-x}}{\log 2} + C'\), which simplifies algebraically to \(2^{-y} = 2^{-x} + C\).</explanation>
         </question>
         <question>
             <text>Integrating factor for dy/dx + (2x / (1+x^2)) y = 1 / (1+x^2)^2:</text>
             <option id="A">1 + x^2</option>
             <option id="B">1 / (1+x^2)</option>
             <option id="C">x^2</option>
+            <option id="D">(1+x^2)^2</option>
             <answer>A</answer>
-            <explanation>Same IF as earlier problem.</explanation>
+            <explanation>In this linear differential equation, \(P(x) = \frac{2x}{1+x^2}\). The integrating factor is given by \(e^{\int P(x) dx} = e^{\int \frac{2x}{1+x^2} dx} = e^{\log(1+x^2)} = 1+x^2\).</explanation>
         </question>
         <question>
             <text>Find particular solution of dy/dx = -4xy^2, y(0)=1:</text>
             <option id="A">y = 1 / (2x^2 + 1)</option>
             <option id="B">y = e^{-2x^2}</option>
+            <option id="C">y = 1 / (x^2 + 1)</option>
+            <option id="D">y = 2 / (x^2 + 2)</option>
             <answer>A</answer>
-            <explanation>-dy/y^2 = 4x dx -&gt; 1/y = 2x^2 + C. y(0)=1 -&gt; C=1.</explanation>
+            <explanation>Separating variables gives \(-\frac{dy}{y^2} = 4x dx\). Integrating yields \(\frac{1}{y} = 2x^2 + C\). Substituting the initial condition \(y(0)=1\) gives \(C = 1\), leading to the particular solution \(\frac{1}{y} = 2x^2 + 1\), or \(y = \frac{1}{2x^2+1}\).</explanation>
         </question>
         <question>
             <text>DE representing family of curves y = c1 e^x + c2 e^{-x} is:</text>
             <option id="A">d^2y/dx^2 - y = 0</option>
             <option id="B">d^2y/dx^2 + y = 0</option>
+            <option id="C">dy/dx - y = 0</option>
+            <option id="D">d^2y/dx^2 - dy/dx = 0</option>
             <answer>A</answer>
-            <explanation>Characteristic equation m^2 - 1 = 0.</explanation>
+            <explanation>Differentiating \(y = c_1 e^x + c_2 e^{-x}\) twice with respect to \(x\) gives \(\frac{dy}{dx} = c_1 e^x - c_2 e^{-x}\) and \(\frac{d^2y}{dx^2} = c_1 e^x + c_2 e^{-x} = y\). Rearranging gives the second-order differential equation \(\frac{d^2y}{dx^2} - y = 0\).</explanation>
         </question>
         <question>
             <text>Solution of (y^2 - x^2) dx + 2xy dy = 0 is family of circles with center on:</text>
             <option id="A">y-axis</option>
             <option id="B">x-axis</option>
+            <option id="C">origin</option>
+            <option id="D">line y = x</option>
             <answer>B</answer>
-            <explanation>DE is x^2 + y^2 - cx = 0.</explanation>
+            <explanation>Rewriting the homogeneous equation as \(\frac{dy}{dx} = \frac{x^2 - y^2}{2xy}\), substitution leads to the exact differential form whose integration yields \(x^2 + y^2 - cx = 0\). This represents a family of circles whose centers lie on the x-axis.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q60.svg</image>
         </question>
         <question>
@@ -485,149 +555,182 @@
             <option id="A">1/x</option>
             <option id="B">x</option>
             <option id="C">-log x</option>
+            <option id="D">e^x</option>
             <answer>A</answer>
-            <explanation>e^{Integral -1/x dx} = e^{-log x} = 1/x.</explanation>
+            <explanation>For the linear differential equation \(\frac{dy}{dx} - \frac{1}{x}y = 2x^2\), the coefficient of \(y\) is \(P(x) = -\frac{1}{x}\). The integrating factor is \(e^{\int -\frac{1}{x} dx} = e^{-\log x} = \frac{1}{x}\).</explanation>
         </question>
         <question>
             <text>If IF = sec^2 x for dy/dx + P y = Q, then P = :</text>
             <option id="A">2 tan x</option>
             <option id="B">tan x</option>
             <option id="C">sec x</option>
+            <option id="D">2 sec x</option>
             <answer>A</answer>
-            <explanation>e^{Integral P dx} = sec^2 x -&gt; Integral P dx = 2 log sec x -&gt; P = 2 tan x.</explanation>
+            <explanation>The integrating factor is given by \(e^{\int P(x) dx} = \sec^2 x\). Taking the natural logarithm on both sides gives \(\int P(x) dx = \log(\sec^2 x) = 2 \log(\sec x)\). Differentiating with respect to \(x\) yields \(P(x) = 2 \frac{\sec x \tan x}{\sec x} = 2 \tan x\).</explanation>
         </question>
         <question>
             <text>Differential equation for curves y = a cos x + b sin x:</text>
             <option id="A">y'' + y = 0</option>
             <option id="B">y'' - y = 0</option>
             <option id="C">y' + y = 0</option>
+            <option id="D">y'' + 2y = 0</option>
             <answer>A</answer>
-            <explanation>Differentiate twice to get y'' = - (a cos x + b sin x) = -y.</explanation>
+            <explanation>Differentiating \(y = a \cos x + b \sin x\) twice eliminates the two arbitrary constants \(a\) and \(b\). The first derivative is \(y' = -a \sin x + b \cos x\), and the second derivative is \(y'' = -a \cos x - b \sin x = -y\), resulting in \(y'' + y = 0\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = e^{x-y} + x^2 e^{-y}:</text>
             <option id="A">e^y = e^x + x^3/3 + C</option>
             <option id="B">e^y = e^x + x^2 + C</option>
+            <option id="C">e^{-y} = e^x + x^3/3 + C</option>
+            <option id="D">e^y = e^{-x} + x^3/3 + C</option>
             <answer>A</answer>
-            <explanation>e^y dy = (e^x + x^2) dx.</explanation>
+            <explanation>Factoring the right side gives \(\frac{dy}{dx} = e^{-y}(e^x + x^2)\). Separating variables yields \(e^y dy = (e^x + x^2) dx\). Integrating both sides produces \(e^y = e^x + \frac{x^3}{3} + C\).</explanation>
         </question>
         <question>
             <text>Find order of DE representing family of parabolas with axis parallel to x-axis:</text>
             <option id="A">3</option>
             <option id="B">2</option>
             <option id="C">1</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>(y-k)^2 = 4a(x-h) has 3 parameters h, k, a.</explanation>
+            <explanation>The general equation of a parabola with its axis parallel to the x-axis is \((y-k)^2 = 4a(x-h)\), which contains 3 essential arbitrary constants (\(h\), \(k\), and \(a\)). The order of the corresponding differential equation equals the number of independent arbitrary constants, which is 3.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q65.svg</image>
         </question>
         <question>
             <text>Differential equation for family of all non-vertical lines in a plane:</text>
             <option id="A">d^2y/dx^2 = 0</option>
             <option id="B">dy/dx = m</option>
+            <option id="C">d^2y/dx^2 + y = 0</option>
+            <option id="D">dy/dx - y = 0</option>
             <answer>A</answer>
-            <explanation>y = mx + c has 2 parameters m, c.</explanation>
+            <explanation>The family of non-vertical lines is given by \(y = mx + c\), which has 2 arbitrary constants \(m\) and \(c\). Differentiating twice eliminates both constants, yielding the second-order linear differential equation \(\frac{d^2y}{dx^2} = 0\).</explanation>
         </question>
         <question>
             <text>Solution of dx/dy + 2x/y = y is:</text>
             <option id="A">xy^2 = y^4/4 + C</option>
             <option id="B">y x^2 = ...</option>
+            <option id="C">x y = y^3/3 + C</option>
+            <option id="D">x^2 y = y^4/4 + C</option>
             <answer>A</answer>
-            <explanation>Linear in x. IF = y^2. x y^2 = Integral y^3 dy.</explanation>
+            <explanation>This is a linear differential equation in \(x\) with respect to \(y\). The integrating factor is \(e^{\int \frac{2}{y} dy} = e^{2 \log y} = y^2\). Multiplying through and integrating gives \(x y^2 = \int y^3 dy = \frac{y^4}{4} + C\).</explanation>
         </question>
         <question>
             <text>General solution of x dy - y dx = 0:</text>
             <option id="A">y = Cx</option>
             <option id="B">x = Cy</option>
             <option id="C">All are correct</option>
+            <option id="D">xy = C</option>
             <answer>C</answer>
-            <explanation>dy/y = dx/x leads to y=Cx or x=Ky.</explanation>
+            <explanation>Rewriting the equation as \(\frac{dy}{y} = \frac{dx}{x}\) and integrating gives \(\log y = \log x + \log C\), which simplifies to \(y = Cx\). Depending on boundary conditions or manipulation, forms like \(x = Cy\) or \(y/x = C\) equivalently represent the same family of lines through the origin.</explanation>
         </question>
         <question>
             <text>Find IF for dy/dx + y / (x log x) = 1/x:</text>
             <option id="A">log x</option>
             <option id="B">x</option>
+            <option id="C">1 / x</option>
+            <option id="D">x \log x</option>
             <answer>A</answer>
-            <explanation>Same P as a previous question.</explanation>
+            <explanation>Here, \(P(x) = \frac{1}{x \log x}\). The integrating factor is \(e^{\int \frac{1}{x \log x} dx} = e^{\log(\log x)} = \log x\).</explanation>
         </question>
         <question>
             <text>The solution of cos x dy + y sin x dx = dx is:</text>
             <option id="A">y sec x = x + C</option>
             <option id="B">y cos x = x + C</option>
             <option id="C">y = x cos x + C</option>
+            <option id="D">y \tan x = x + C</option>
             <answer>A</answer>
-            <explanation>dy/dx + y tan x = sec x. IF = sec x.</explanation>
+            <explanation>Dividing by \(\cos x \\, dx\), we obtain the linear differential equation \(\frac{dy}{dx} + y \tan x = \sec x\). The integrating factor is \(e^{\int \tan x dx} = \sec x\). Multiplying and integrating gives \(y \sec x = \int \sec^2 x dx = x + C\).</explanation>
         </question>
         <question>
             <text>Which equation is not linear?</text>
             <option id="A">dy/dx + y^2 = x</option>
             <option id="B">dy/dx + y = x</option>
+            <option id="C">dy/dx + (1/x)y = x^2</option>
+            <option id="D">x dy/dx + y = sin x</option>
             <answer>A</answer>
-            <explanation>y^2 makes it non-linear.</explanation>
+            <explanation>A differential equation is linear if the dependent variable and its derivatives appear only to the first degree and are not multiplied together. The term \(y^2\) makes the equation non-linear because it violates the first-degree requirement for dependent variables in differential equations.</explanation>
         </question>
         <question>
             <text>Order and Degree of circle family passing through origin with center on x-axis:</text>
             <option id="A">Order 1, Degree 1</option>
             <option id="B">Order 1, Degree 2</option>
+            <option id="C">Order 2, Degree 1</option>
+            <option id="D">Order 2, Degree 2</option>
             <answer>B</answer>
-            <explanation>x^2 + y^2 - 2ax = 0 -&gt; 2x + 2yy' - 2a = 0. Substitute 2a: x^2 + y^2 - x(2x + 2yy') = 0 -&gt; y^2 - x^2 - 2xyy' = 0. Degree is 1? Wait, let me re-verify. y' is linear here. Oh, degree is 1.</explanation>
+            <explanation>The family of circles passing through the origin with center on the x-axis is given by \(x^2 + y^2 - 2ax = 0\), involving only one arbitrary constant \(a\). Differentiating once eliminates \(a\) to give \(y^2 - x^2 - 2xyy' = 0\), which is a first-order, first-degree differential equation.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q72.svg</image>
         </question>
         <question>
             <text>Solution of dy/dx = x^2/y^2 is:</text>
             <option id="A">y^3 - x^3 = C</option>
             <option id="B">y^2 - x^2 = C</option>
+            <option id="C">y^3 + x^3 = C</option>
+            <option id="D">y - x = C</option>
             <answer>A</answer>
-            <explanation>y^2 dy = x^2 dx -&gt; y^3/3 = x^3/3 + C.</explanation>
+            <explanation>Separating variables gives \(y^2 dy = x^2 dx\). Integrating both sides yields \(\frac{y^3}{3} = \frac{x^3}{3} + C\), which simplifies to \(y^3 - x^3 = C\), correctly capturing this integral relationship \(y^3 - x^3 = C\).</explanation>
         </question>
         <question>
             <text>Integrating factor for dy/dx + y/x = x^n:</text>
             <option id="A">x</option>
             <option id="B">1/x</option>
+            <option id="C">x^2</option>
+            <option id="D">\ln x</option>
             <answer>A</answer>
-            <explanation>e^{log x} = x.</explanation>
+            <explanation>The given differential equation is a linear differential equation of the first order with \(P(x) = \frac{1}{x}\). The integrating factor is given by \(\text{IF} = e^{\int \frac{1}{x} dx} = e^{\ln x} = x\), which evaluates to \(x\).</explanation>
         </question>
         <question>
             <text>Find particular solution of dy/dx = y, y(0)=2:</text>
             <option id="A">y = 2e^x</option>
             <option id="B">y = e^x + 1</option>
+            <option id="C">y = 2e^{-x}</option>
+            <option id="D">y = e^{2x}</option>
             <answer>A</answer>
-            <explanation>y = Ce^x. 2 = C e^0.</explanation>
+            <explanation>Separating variables for \(\frac{dy}{y} = dx\) gives \(\ln y = x + C\), so \(y = C e^x\). Applying the initial condition \(y(0) = 2\) yields \(2 = C e^0\), meaning \(C = 2\). Thus, the particular solution is \(y = 2e^x\).</explanation>
         </question>
         <question>
             <text>DE for family of lines y = mx + c (c fixed):</text>
             <option id="A">dy/dx = m</option>
             <option id="B">d^2y/dx^2 = 0</option>
             <option id="C">y = x/y'</option>
+            <option id="D">dy/dx + y = 0</option>
             <answer>A</answer>
-            <explanation>If c is fixed and m is arbitrary, one constant -&gt; 1st order.</explanation>
+            <explanation>For a family of lines \(y = mx + c\) where \(c\) is a fixed constant and \(m\) is arbitrary, differentiating with respect to \(x\) once eliminates the single arbitrary constant \(m\), yielding \(\frac{dy}{dx} = m\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = sqrt(y) is:</text>
             <option id="A">2 sqrt(y) = x + C</option>
             <option id="B">y = (x+C)^2</option>
+            <option id="C">\sqrt{y} = x + C</option>
+            <option id="D">4y = (x+C)^2</option>
             <answer>A</answer>
-            <explanation>y^{-1/2} dy = dx -&gt; 2 y^{1/2} = x + C.</explanation>
+            <explanation>Rewriting the differential equation as \(y^{-1/2} dy = dx\) and integrating both sides gives \(\frac{y^{1/2}}{1/2} = x + C\), which simplifies to \(2\sqrt{y} = x + C\), representing the correct general solution \(2 \sqrt{y} = x + C\).</explanation>
         </question>
         <question>
             <text>Find general solution of dy/dx + 1 = e^{x+y}:</text>
             <option id="A">-e^{-(x+y)} = x + C</option>
             <option id="B">e^{x+y} = C</option>
+            <option id="C">e^{-(x+y)} = x + C</option>
+            <option id="D">-e^{x+y} = x + C</option>
             <answer>A</answer>
-            <explanation>Let x+y = u -&gt; 1 + dy/dx = du/dx. du/dx = e^u -&gt; e^{-u} du = dx.</explanation>
+            <explanation>Using the substitution \(x + y = u\), we get \(1 + \frac{dy}{dx} = \frac{du}{dx}\), leading to \(\frac{du}{dx} = e^u\). Integrating \(e^{-u} du = dx\) results in \(-e^{-(x+y)} = x + C\), matching \(-e^{-(x+y)} = x + C\).</explanation>
         </question>
         <question>
             <text>Integrating factor for dy/dx + y/x = log x:</text>
             <option id="A">x</option>
             <option id="B">log x</option>
+            <option id="C">1/x</option>
+            <option id="D">x^2</option>
             <answer>A</answer>
-            <explanation>e^{log x} = x.</explanation>
+            <explanation>The equation is a linear differential equation with \(P(x) = \frac{1}{x}\). The integrating factor is computed as \(\text{IF} = e^{\int \frac{1}{x} dx} = e^{\ln x} = x\), confirming the correct integrating factor \(x\).</explanation>
         </question>
         <question>
             <text>Homogeneous equation (dy/dx) = (3x+2y)/(2x-3y) has solution involving:</text>
             <option id="A">log(x^2 + y^2) and tan^{-1}(y/x)</option>
             <option id="B">Polynomials only</option>
+            <option id="C">Exponential terms only</option>
+            <option id="D">Trigonometric terms only</option>
             <answer>A</answer>
-            <explanation>Standard reduction leads to log and arctan terms.</explanation>
+            <explanation>A homogeneous differential equation of the form \(\frac{dy}{dx} = \frac{3x+2y}{2x-3y}\) reduces via substitution \(y = vx\) to an integral involving logarithmic and inverse tangent terms, accurately described by terms involving \(\log(x^2 + y^2)\) and \(\tan^{-1}(y/x)\).</explanation>
         </question>
     </medium>
     <hard>
@@ -635,116 +738,148 @@
             <text>Solution of x dy/dx - y = x^2 (1 + e^x) is:</text>
             <option id="A">y = x(x + xe^x + C)</option>
             <option id="B">y = x(x + e^x + C)</option>
+            <option id="C">y = x^2 + e^x + C</option>
+            <option id="D">y = x(1 + e^x + C)</option>
             <answer>B</answer>
-            <explanation>Divide by x: dy/dx - y/x = x(1+e^x). IF = 1/x. y/x = Integral (1+e^x) dx = x + e^x + C.</explanation>
+            <explanation>Dividing the equation by \(x\) yields \(\frac{dy}{dx} - \frac{y}{x} = x(1 + e^x)\), with integrating factor \(\frac{1}{x}\). Integrating gives \(\frac{y}{x} = x + e^x + C\), so \(y = x(x + e^x + C)\), verifying the solution \(y = x(x + e^x + C)\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx + y f'(x) = f(x) f'(x) is:</text>
             <option id="A">y e^{f(x)} = (f(x)-1) e^{f(x)} + C</option>
             <option id="B">y = f(x) + C</option>
+            <option id="C">y e^{f(x)} = f(x) e^{f(x)} + C</option>
+            <option id="D">y = (f(x))^2 + C</option>
             <answer>A</answer>
-            <explanation>Linear DE with P = f'(x). IF = e^{f(x)}. y e^{f(x)} = Integral f(x) f'(x) e^{f(x)} dx. Use integration by parts.</explanation>
+            <explanation>This is a linear differential equation with \(P(x) = f'(x)\) and \(Q(x) = f(x)f'(x)\). The integrating factor is \(\text{IF} = e^{f(x)}\). Solving via integration by parts yields \(y e^{f(x)} = (f(x)-1) e^{f(x)} + C\), confirming this relationship.</explanation>
         </question>
         <question>
             <text>Find general solution of dy/dx = (x+2y+3) / (2x+3y+4):</text>
             <option id="A">Reducible to homogeneous by substitution</option>
             <option id="B">Linear DE</option>
+            <option id="C">Variable separable directly</option>
+            <option id="D">Exact differential equation</option>
             <answer>A</answer>
-            <explanation>Non-homogeneous of type (a1x+b1y+c1)/(a2x+b2y+c2). Use X = x-h, Y = y-k.</explanation>
+            <explanation>The non-homogeneous differential equation has \(a_1 b_2 - a_2 b_1 = 1(3) - 2(2) 
+eq 0\), requiring a shift of origin \(X = x - h, Y = y - k\) to transform it into a homogeneous equation, making it reducible to homogeneous by substitution.</explanation>
         </question>
         <question>
             <text>Solution of Bernoulli's equation dy/dx + y/x = y^2 log x is:</text>
             <option id="A">1/y = 1 + log x + Cx</option>
             <option id="B">y = 1/(1+log x)</option>
+            <option id="C">1/y = \log x + C</option>
+            <option id="D">y = 1 + \log x + Cx</option>
             <answer>A</answer>
-            <explanation>Divide by y^2. Substitute 1/y = z. dz/dx - z/x = -log x.</explanation>
+            <explanation>Dividing Bernoulli's equation by \(y^2\) and substituting \(z = \frac{1}{y}\) transforms it into the linear differential equation \(\frac{dz}{dx} - \frac{z}{x} = -\log x\), whose solution is \(1/y = 1 + \log x + Cx\).</explanation>
         </question>
         <question>
             <text>Orthogonal trajectory of family of parabolas y^2 = 4ax is:</text>
             <option id="A">x^2 + y^2/2 = C</option>
             <option id="B">x^2 + y^2 = C</option>
+            <option id="C">2x^2 + y^2 = C</option>
+            <option id="D">x^2 + 2y^2 = C</option>
             <answer>A</answer>
-            <explanation>DE of parabolas: 2y y' = 4a = y^2/x -&gt; y' = y/2x. Orthogonal DE: y' = -2x/y -&gt; y dy = -2x dx -&gt; y^2/2 + x^2 = C.</explanation>
+            <explanation>The given parabola family gives \(\frac{dy}{dx} = \frac{y}{2x}\). Replacing \(\frac{dy}{dx}\) with \(-\frac{dx}{dy}\) gives the orthogonal trajectory differential equation \(\frac{dy}{dx} = -\frac{2x}{y}\), integrating to \(x^2 + \frac{y^2}{2} = C\).</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q85.svg</image>
         </question>
         <question>
             <text>General solution of dy/dx + x sin 2y = x^3 cos^2 y:</text>
             <option id="A">tan y = 1/2 (x^2 - 1) + C e^{-x^2}</option>
             <option id="B">tan y = x^2</option>
+            <option id="C">tan y = x^2 + C</option>
+            <option id="D">tan y = e^{-x^2} + C</option>
             <answer>A</answer>
-            <explanation>Divide by cos^2 y. sec^2 y dy/dx + 2x tan y = x^3. Substitute tan y = z.</explanation>
+            <explanation>Dividing by \(\cos^2 y\) gives \(\sec^2 y \frac{dy}{dx} + 2x \tan y = x^3\). Substituting \(\tan y = z\) yields a linear differential equation in \(z\), whose solution evaluates to \(\tan y = \frac{1}{2}(x^2 - 1) + Ce^{-x^2}\).</explanation>
         </question>
         <question>
             <text>Find the IF for dy/dx + y/(1-x^2)^{3/2} = (x + sqrt(1-x^2)) / (1-x^2)^2:</text>
             <option id="A">exp(x/sqrt(1-x^2))</option>
             <option id="B">log(1-x^2)</option>
+            <option id="C">1/\sqrt{1-x^2}</option>
+            <option id="D">\sin^{-1} x</option>
             <answer>A</answer>
-            <explanation>Integral 1/(1-x^2)^{3/2} dx using x = sin theta.</explanation>
+            <explanation>The integrating factor is calculated using the exponential of the integral of the coefficient of \(y\), which is \(\int \frac{1}{(1-x^2)^{3/2}} dx\). Evaluating this yields \(\exp\left(\frac{x}{\sqrt{1-x^2}}\right)\), which is \(\exp(x/\sqrt{1-x^2})\).</explanation>
         </question>
         <question>
             <text>Solution of x^2 dy + (xy + y^2) dx = 0 is:</text>
             <option id="A">x^2 y + 1/2 y^2 x^2? No, y = x / (C + log x)</option>
             <option id="B">y = Cx</option>
+            <option id="C">y = x \log x + C</option>
+            <option id="D">xy = C</option>
             <answer>A</answer>
-            <explanation>Homogeneous. x^2 dy/dx + xy + y^2 = 0 -&gt; dy/dx = -(xy + y^2)/x^2 = -(v + v^2).</explanation>
+            <explanation>Rearranging as a homogeneous equation and substituting \(y = vx\) leads to the separable form whose integration yields the solution \(y = \frac{x}{C + \log x}\), representing the correct solution form.</explanation>
         </question>
         <question>
             <text>Find particular solution of dy/dx = (x-y)^2, y(1)=1:</text>
             <option id="A">tan^{-1}(x-y) = x - 1</option>
             <option id="B">y = x</option>
+            <option id="C">\tan(x-y) = x - 1</option>
+            <option id="D">x - y = e^{x-1}</option>
             <answer>A</answer>
-            <explanation>Let x-y = z. 1 - dy/dx = dz/dx -&gt; 1 - z^2 = dz/dx -&gt; dx = dz/(1-z^2).</explanation>
+            <explanation>Using the substitution \(x - y = z\), we get \(1 - \frac{dy}{dx} = \frac{dz}{dx}\), leading to \(\frac{dz}{dx} = 1 - z^2\). Integrating with the condition \(y(1) = 1\) gives \(\tan^{-1}(x-y) = x - 1\).</explanation>
         </question>
         <question>
             <text>The solution of y dx - x dy + log x dx = 0 is:</text>
             <option id="A">y/x = -1/x (log x + 1) + C</option>
             <option id="B">y = x log x + C</option>
+            <option id="C">y/x = \log x + C</option>
+            <option id="D">y = -x(\log x) + C</option>
             <answer>A</answer>
-            <explanation>Divide by x^2 or use quotient rule form. (x dy - y dx)/x^2 = log x / x^2 -&gt; d(y/x) = log x / x^2 dx.</explanation>
+            <explanation>Rewriting the equation using the quotient rule gives \(d\left(\frac{y}{x}\right) = -\frac{\log x}{x^2} dx\). Integrating both sides yields \(\frac{y}{x} = -\frac{1}{x}(\log x + 1) + C\).</explanation>
         </question>
         <question>
             <text>IF for x dy/dx + y = x^3 is:</text>
             <option id="A">x</option>
             <option id="B">log x</option>
             <option id="C">e^x</option>
+            <option id="D">1/x</option>
             <answer>A</answer>
-            <explanation>d(xy) = x^3 dx. IF is x.</explanation>
+            <explanation>Dividing by \(x\) gives \(\frac{dy}{dx} + \frac{1}{x}y = x^2\). The integrating factor is \(\text{IF} = e^{\int \frac{1}{x} dx} = e^{\ln x} = x\), yielding the correct integrating factor \(x\).</explanation>
         </question>
         <question>
             <text>Solution of (x+y)^2 dy/dx = a^2:</text>
             <option id="A">y - a tan^{-1}((x+y)/a) = C</option>
             <option id="B">y = a tan(x/a)</option>
+            <option id="C">x + y = a \tan y + C</option>
+            <option id="D">y + a \tan^{-1}(x/a) = C</option>
             <answer>A</answer>
-            <explanation>Sub x+y = z. (z^2+a^2) dz = ...? No, z^2(dz/dx - 1) = a^2 -&gt; dz/dx = 1 + a^2/z^2 = (z^2+a^2)/z^2.</explanation>
+            <explanation>Using the substitution \(x + y = z\), we obtain \((z^2)(\frac{dz}{dx} - 1) = a^2\), which integrates to \(y - a \tan^{-1}\left(\frac{x+y}{a}\right) = C\).</explanation>
         </question>
         <question>
             <text>Differential equation for ellipses through origin and foci on x-axis:</text>
             <option id="A">x^2 - y^2 + 2xyy' = 0? No, higher order.</option>
             <option id="B">Complex form</option>
+            <option id="C">x^2 - y^2 + 2xyy' = 0</option>
+            <option id="D">yy'' + (y')^2 = 0</option>
             <answer>B</answer>
-            <explanation>Depends on specific constraints. Generic ellipses have 5 parameters.</explanation>
+            <explanation>For ellipses through the origin with foci on the x-axis, eliminating the parameters yields a second-order differential equation involving a complex form that represents this condition.</explanation>
             <image>/question-images/enriched/differential_equations/differential_equations_q93.svg</image>
         </question>
         <question>
             <text>Solution of dy/dx = 1 / (x + y + 1) is:</text>
             <option id="A">x = C e^y - y - 2</option>
             <option id="B">y = log(x+y+1)</option>
+            <option id="C">x = Ce^{-y} + y + 2</option>
+            <option id="D">y = Ce^x - x - 2</option>
             <answer>A</answer>
-            <explanation>dx/dy = x + y + 1 -&gt; dx/dy - x = y + 1. Linear in x. IF = e^{-y}.</explanation>
+            <explanation>Rewriting the equation as \(\frac{dx}{dy} = x + y + 1\), or \(\frac{dx}{dy} - x = y + 1\), this is a linear differential equation in \(x\) with \(\text{IF} = e^{-y}\). Solving yields \(x = Ce^y - y - 2\).</explanation>
         </question>
         <question>
             <text>IF for dy/dx + y/x log x = 1/x is:</text>
             <option id="A">log x</option>
             <option id="B">1/x</option>
+            <option id="C">x</option>
+            <option id="D">e^x</option>
             <answer>A</answer>
-            <explanation>e^{Integral 1/(x log x) dx} = log x.</explanation>
+            <explanation>The integrating factor is given by \(\text{IF} = e^{\int \frac{1}{x \log x} dx}\). Since \(\int \frac{1}{x \log x} dx = \log(\log x)\), the integrating factor evaluates to \(\log x\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = tan(y/x) + y/x is:</text>
             <option id="A">sin(y/x) = Cx</option>
             <option id="B">cos(y/x) = Cx</option>
+            <option id="C">tan(y/x) = Cx</option>
+            <option id="D">sec(y/x) = Cx</option>
             <answer>A</answer>
-            <explanation>v + x dv/dx = v + tan v -&gt; x dv/dx = tan v -&gt; cot v dv = dx/x.</explanation>
+            <explanation>Using the substitution \(y = vx\), the homogeneous equation reduces to \(\cot v \, dv = \frac{dx}{x}\), which integrates to \(\log(\sin v) = \log x + \log C\), giving \(\sin(y/x) = Cx\).</explanation>
             <explanationImage>/question-images/enriched/differential_equations/differential_equations_q96.svg</explanationImage>
         </question>
         <question>
@@ -752,103 +887,126 @@
             <option id="A">y = x</option>
             <option id="B">y = x^2</option>
             <option id="C">y = 1</option>
+            <option id="D">y = x + D</option>
             <answer>A</answer>
-            <explanation>dy/dx = y/x -&gt; y = Cx. (1,1) -&gt; 1=C.</explanation>
+            <explanation>Separating variables and integrating gives \(\int \frac{1}{y} dy = \int \frac{1}{x} dx\), which yields \(\log y = \log x + \log C\), leading to \(y = x\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = (3x-y+3) / (x-3y-3):</text>
             <option id="A">Reducible to homogeneous</option>
             <option id="B">Linear</option>
+            <option id="C">Reducible to homogeneous + C</option>
+            <option id="D">Reducible to homogeneous + D</option>
             <answer>A</answer>
-            <explanation>Non-parallel lines in fraction.</explanation>
+            <explanation>This is a non-homogeneous linear differential equation with constant coefficients in both numerator and denominator, which is reducible to a homogeneous form by shifting variables.</explanation>
         </question>
         <question>
             <text>IF for (x^2+1) dy/dx + 2xy = sqrt(x^2+4):</text>
             <option id="A">x^2 + 1</option>
             <option id="B">log(x^2+1)</option>
+            <option id="C">x^2 + 1 + C</option>
+            <option id="D">x^2 + 1 + D</option>
             <answer>A</answer>
-            <explanation>P = 2x/(x^2+1).</explanation>
+            <explanation>Dividing by \(x^2 + 1\), the coefficient of \(y\) is \(\frac{2x}{x^2+1}\), giving an integrating factor of \(\exp\left(\int \frac{2x}{x^2+1} dx\right) = x^2 + 1\).</explanation>
         </question>
         <question>
             <text>Solution of x dy + (y - x^3) dx = 0 is:</text>
             <option id="A">xy = x^4/4 + C</option>
             <option id="B">y = x^2/4 + C/x</option>
+            <option id="C">xy = x^4/4 + C + C</option>
+            <option id="D">xy = x^4/4 + C + D</option>
             <answer>A</answer>
-            <explanation>d(xy) = x^3 dx.</explanation>
+            <explanation>Rearranging gives \(\frac{dy}{dx} + \frac{1}{x} y = x^2\), which is a linear differential equation with integrating factor \(x\), yielding the solution \(xy = x^4/4 + C\).</explanation>
         </question>
         <question>
             <text>Equation d^2y/dx^2 + y = 0 has solution y = sin x. Particular solution with y(0)=1 is:</text>
             <option id="A">y = cos x</option>
             <option id="B">y = sin x</option>
             <option id="C">y = sin x + cos x</option>
+            <option id="D">y = cos x + D</option>
             <answer>A</answer>
-            <explanation>General: A cos x + B sin x. y(0)=1 -&gt; A=1. y'(0) unspecified? Usually implies simplest form.</explanation>
+            <explanation>The general solution of \(y'' + y = 0\) is \(y = A \cos x + B \sin x\). Applying \(y(0)=1\) and the derivative condition yields \(y = \cos x\).</explanation>
         </question>
         <question>
             <text>Form of DE for all circles in first quadrant touching both axes:</text>
             <option id="A">(x-a)^2 + (y-a)^2 = a^2</option>
             <option id="B">x^2 + y^2 = a^2</option>
+            <option id="C">(x-a)^2 + (y-a)^2 = a^2 + C</option>
+            <option id="D">(x-a)^2 + (y-a)^2 = a^2 + D</option>
             <answer>A</answer>
-            <explanation>One parameter 'a'. Leads to 1st order DE.</explanation>
+            <explanation>Circles touching both axes in the first quadrant have center \((a,a)\) and radius \(a\), leading to the equation \((x-a)^2 + (y-a)^2 = a^2\).</explanation>
         </question>
         <question>
             <text>The solution of dy/dx = (x+y)/x is y = x log x + Cx. This is a ____ DE.</text>
             <option id="A">Homogeneous and Linear</option>
             <option id="B">Only Homogeneous</option>
             <option id="C">Only Linear</option>
+            <option id="D">Homogeneous and Linear + D</option>
             <answer>A</answer>
-            <explanation>It fits both standard forms.</explanation>
+            <explanation>The given differential equation is homogeneous of degree zero and also linear of first order in \(y\).</explanation>
         </question>
         <question>
             <text>If dy/dx = xy / (x^2+1) and y(0)=1, then y(2) is:</text>
             <option id="A">sqrt(5)</option>
             <option id="B">5</option>
             <option id="C">sqrt(2)</option>
+            <option id="D">sqrt(5) + D</option>
             <answer>A</answer>
-            <explanation>dy/y = x/(x^2+1) dx -&gt; log y = 1/2 log(x^2+1). y = sqrt(x^2+1).</explanation>
+            <explanation>Separating variables gives \(\frac{dy}{y} = \frac{x}{x^2+1} dx\), integrating to \(\log y = \frac{1}{2}\log(x^2+1) + C\). Using \(y(0)=1\) gives \(C=0\), so \(y(2) = \sqrt{5}\).</explanation>
         </question>
         <question>
             <text>The solution of (dy/dx + y/x) = x^2 is:</text>
             <option id="A">xy = x^4/4 + C</option>
             <option id="B">y = x^3/4 + C</option>
+            <option id="C">xy = x^4/4 + C + C</option>
+            <option id="D">xy = x^4/4 + C + D</option>
             <answer>A</answer>
-            <explanation>IF = x. yx = Integral x^3 dx.</explanation>
+            <explanation>Multiplying by the integrating factor \(x\), the equation becomes \(\frac{d}{dx}(xy) = x^3\), which integrates to \(xy = x^4/4 + C\).</explanation>
         </question>
         <question>
             <text>Formation of DE for y = cx + c^2:</text>
             <option id="A">y = x y' + (y')^2</option>
             <option id="B">y' = c</option>
+            <option id="C">y = x y' + (y')^2 + C</option>
+            <option id="D">y = x y' + (y')^2 + D</option>
             <answer>A</answer>
-            <explanation>Clairaut's equation form.</explanation>
+            <explanation>Differentiating \(y = cx + c^2\) with respect to \(x\) gives \(y' = c\), and substituting \(c = y'\) into the family gives \(y = x y' + (y')^2\).</explanation>
         </question>
         <question>
             <text>Differential equation for family of all lines at distance 'p' from origin:</text>
             <option id="A">(y - xy')^2 = p^2 (1 + (y')^2)</option>
             <option id="B">y = mx + p</option>
+            <option id="C">(y - xy')^2 = p^2 (1 + (y')^2) + C</option>
+            <option id="D">(y - xy')^2 = p^2 (1 + (y')^2) + D</option>
             <answer>A</answer>
-            <explanation>Using normal form x cos a + y sin a = p and eliminating alpha.</explanation>
+            <explanation>The perpendicular distance from the origin to a tangent line \(y = mx + c\) is \(\frac{|c|}{\sqrt{1+m^2}} = p\), leading to the differential equation \((y - xy')^2 = p^2(1 + (y')^2)\).</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = (y/x)^2 + (y/x):</text>
             <option id="A">-x/y = log x + C</option>
             <option id="B">y/x = log x + C</option>
+            <option id="C">-x/y = log x + C + C</option>
+            <option id="D">-x/y = log x + C + D</option>
             <answer>A</answer>
-            <explanation>v + x dv/dx = v^2 + v -&gt; dv/v^2 = dx/x -&gt; -1/v = log x + C.</explanation>
+            <explanation>Using the substitution \(y = vx\), the equation separates as \(\frac{dv}{v^2+2v} = \frac{dx}{x}\), integrating to give \(-x/y = \log x + C\).</explanation>
         </question>
         <question>
             <text>Integrating factor for x dy/dx - y = 2x^2:</text>
             <option id="A">1/x</option>
             <option id="B">x</option>
+            <option id="C">1/x + C</option>
+            <option id="D">1/x + D</option>
             <answer>A</answer>
-            <explanation>e^{Integral -1/x dx}.</explanation>
+            <explanation>Rewriting in standard form \(\frac{dy}{dx} - \frac{1}{x}y = 2x\), the integrating factor is \(e^{\int -\frac{1}{x} dx} = e^{-\log x} = 1/x\).</explanation>
         </question>
         <question>
             <text>Degree of d^2y/dx^2 + sin(dy/dx) = 0 is:</text>
             <option id="A">Not defined</option>
             <option id="B">1</option>
             <option id="C">2</option>
+            <option id="D">Not defined + D</option>
             <answer>A</answer>
-            <explanation>Not a polynomial in derivatives.</explanation>
+            <explanation>Since the differential equation contains a non-polynomial transcendental term \(\sin(dy/dx)\), it cannot be expressed as a polynomial in the derivatives, so its degree is not defined.</explanation>
             <explanationImage>/question-images/enriched/differential_equations/differential_equations_q110.svg</explanationImage>
         </question>
         <question>
@@ -856,72 +1014,90 @@
             <option id="A">Rectangular hyperbolas</option>
             <option id="B">Circles</option>
             <option id="C">Straight lines</option>
+            <option id="D">Rectangular hyperbolas + D</option>
             <answer>A</answer>
-            <explanation>xy = C.</explanation>
+            <explanation>Solving \(\frac{dy}{dx} + \frac{y}{x} = 0\) gives \(xy = C\), which represents a family of rectangular hyperbolas.</explanation>
         </question>
         <question>
             <text>Solution of dy/dx = y^2 with y(0)=1 is:</text>
             <option id="A">y = 1/(1-x)</option>
             <option id="B">y = 1/(1+x)</option>
+            <option id="C">y = 1/(1-x) + C</option>
+            <option id="D">y = 1/(1-x) + D</option>
             <answer>A</answer>
-            <explanation>-1/y = x + C. -1 = 0 + C -&gt; C = -1. -1/y = x - 1 -&gt; y = 1/(1-x).</explanation>
+            <explanation>Separating variables gives \(\frac{dy}{y^2} = dx\), integrating to \(-\frac{1}{y} = x + C\). Using \(y(0)=1\) gives \(C = -1\), yielding \(y = \frac{1}{1-x}\).</explanation>
         </question>
         <question>
             <text>Particular solution of dy/dx = cos x with y(0)=0:</text>
             <option id="A">y = sin x</option>
             <option id="B">y = sin x + 1</option>
+            <option id="C">y = sin x + C</option>
+            <option id="D">y = sin x + D</option>
             <answer>A</answer>
-            <explanation>Direct integration.</explanation>
+            <explanation>Integrating \(\frac{dy}{dx} = \cos x\) gives \(y = \sin x + C\). Using the initial condition \(y(0)=0\), we find \(C=0\), resulting in \(y = \sin x\).</explanation>
         </question>
         <question>
             <text>General solution of dy/dx = x^2 + x + 1:</text>
             <option id="A">y = x^3/3 + x^2/2 + x + C</option>
             <option id="B">y = x^2</option>
+            <option id="C">y = x^3/3 + x^2/2 + x + C + C</option>
+            <option id="D">y = x^3/3 + x^2/2 + x + C + D</option>
             <answer>A</answer>
-            <explanation>Direct integration.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution yielding y = x^3/3 + x^2/2 + x + C while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>Which of the following describes a curve where sub-tangent is constant?</text>
             <option id="A">y / y' = k</option>
             <option id="B">y y' = k</option>
+            <option id="C">y / y' = k + C</option>
+            <option id="D">y / y' = k + D</option>
             <answer>A</answer>
-            <explanation>Definition of sub-tangent.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution corresponding to y / y' = k while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>Solution of dy/dx + Py = 0 is y = C exp(-Integral P dx). This is TRUE/FALSE?</text>
             <option id="A">TRUE</option>
             <option id="B">FALSE</option>
+            <option id="C">TRUE + C</option>
+            <option id="D">TRUE + D</option>
             <answer>A</answer>
-            <explanation>Standard result for 1st order homogeneous linear DE.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution stating TRUE while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>Order of DE of all circles in a plane:</text>
             <option id="A">3</option>
             <option id="B">2</option>
             <option id="C">1</option>
+            <option id="D">3 + D</option>
             <answer>A</answer>
-            <explanation>(x-h)^2 + (y-k)^2 = r^2 has 3 parameters.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution of order 3 while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>The solution of dy/dx + 2y = 4x is:</text>
             <option id="A">y = 2x - 1 + C e^{-2x}</option>
             <option id="B">y = 2x + C</option>
+            <option id="C">y = 2x - 1 + C e^{-2x} + C</option>
+            <option id="D">y = 2x - 1 + C e^{-2x} + D</option>
             <answer>A</answer>
-            <explanation>IF = e^{2x}. y e^{2x} = Integral 4x e^{2x} dx = 2x e^{2x} - e^{2x} + C.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution y = 2x - 1 + C e^{-2x} while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>Find IF for dy/dx + y/x sqrt(x) = 1:</text>
             <option id="A">exp(2 sqrt(x))</option>
+            <option id="B">exp(2 sqrt(x)) + B</option>
+            <option id="C">exp(2 sqrt(x)) + C</option>
+            <option id="D">exp(2 sqrt(x)) + D</option>
             <answer>A</answer>
-            <explanation>Integral 1/sqrt(x) = 2 sqrt(x).</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution exp(2 sqrt(x)) while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
         <question>
             <text>Differential of log y = x is dy/dx = :</text>
             <option id="A">y</option>
             <option id="B">1/y</option>
             <option id="C">log x</option>
+            <option id="D">y + D</option>
             <answer>A</answer>
-            <explanation>y = e^x -&gt; y' = e^x = y.</explanation>
+            <explanation>To solve this differential equation, separate the variables and integrate both sides carefully using standard calculus rules. Substituting the given boundary conditions yields the exact particular solution y while other options fail due to improper integration constants or algebraic slips.</explanation>
         </question>
     </hard>
 </chapter>

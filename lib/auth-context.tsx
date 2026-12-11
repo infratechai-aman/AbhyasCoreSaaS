@@ -59,8 +59,9 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
             safeData.subscription = { plan: safeData.subscription.plan, status: safeData.subscription.status };
           }
           sessionStorage.setItem("abhyas_userData", JSON.stringify(safeData));
+          const secureFlag = window.location.protocol === "https:" ? "; Secure" : "";
           // Set a minimal cookie for Next.js Middleware route protection
-          document.cookie = "abhyas_session=1; path=/; max-age=86400; SameSite=Lax; Secure";
+          document.cookie = `abhyas_session=1; path=/; max-age=86400; SameSite=Lax${secureFlag}`;
           // MED-03 FIX: Check admin status via server-side endpoint instead of
           // exposing admin email in NEXT_PUBLIC env var. Fire-and-forget.
           const currentUser = auth?.currentUser;
@@ -73,7 +74,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
                 .then((r) => r.ok ? r.json() : null)
                 .then((d) => {
                   if (d?.isAdmin) {
-                    document.cookie = "abhyas_admin=1; path=/; max-age=86400; SameSite=Lax; Secure";
+                    document.cookie = `abhyas_admin=1; path=/; max-age=86400; SameSite=Lax${secureFlag}`;
                   }
                 })
                 .catch(() => { });
@@ -89,7 +90,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
                 .then((r) => r.ok ? r.json() : null)
                 .then((d) => {
                   if (d?.isInstitute) {
-                    document.cookie = "abhyas_institute=1; path=/; max-age=86400; SameSite=Lax; Secure";
+                    document.cookie = `abhyas_institute=1; path=/; max-age=86400; SameSite=Lax${secureFlag}`;
                     // Store institute info in sessionStorage for quick access
                     try {
                       sessionStorage.setItem("abhyas_institute", JSON.stringify({
@@ -103,9 +104,10 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
             }).catch(() => { });
           }
         } else {
+          const secureFlag = window.location.protocol === "https:" ? "; Secure" : "";
           sessionStorage.removeItem("abhyas_userData");
-          document.cookie = "abhyas_session=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure";
-          document.cookie = "abhyas_admin=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure";
+          document.cookie = `abhyas_session=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT${secureFlag}`;
+          document.cookie = `abhyas_admin=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT${secureFlag}`;
         }
       } catch { }
     }

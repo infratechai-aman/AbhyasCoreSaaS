@@ -319,7 +319,7 @@ export function RankerSurvivalGame({
                 return (
                   <div
                     key={idx}
-                    className={`shrink-0 px-2 py-1 rounded-md text-[10px] font-bold font-mono ${
+                    className={`shrink-0 px-2 py-1 rounded-md text-[11px] font-bold font-mono ${
                       isCurrent
                         ? "bg-indigo-600 text-white ring-1 ring-white/50"
                         : isCleared
@@ -340,14 +340,14 @@ export function RankerSurvivalGame({
           <div className="lg:col-span-3 bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-7 space-y-4 sm:space-y-5 shadow-sm">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <span className="px-2.5 sm:px-3 py-1 rounded-full bg-indigo-600 text-white text-[10px] sm:text-[11px] font-bold">
+                <span className="px-2.5 sm:px-3 py-1 rounded-full bg-indigo-600 text-white text-[11px] sm:text-[11px] font-bold">
                   Level {levelIdx + 1} / {ladderQs.length}
                 </span>
-                <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[10px] sm:text-[11px] font-bold max-w-[190px] sm:max-w-none truncate">
+                <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] sm:text-[11px] font-bold max-w-[190px] sm:max-w-none truncate">
                   {currentQ.subject} • {currentQ.chapterName}
                 </span>
                 <span
-                  className={`px-2 py-1 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider ${
+                  className={`px-2 py-1 rounded-full text-[11px] sm:text-[11px] font-bold uppercase tracking-wider ${
                     currentQ.tier === "hard"
                       ? "bg-rose-50 text-rose-700 border border-rose-200"
                       : currentQ.tier === "medium"
@@ -460,7 +460,7 @@ export function RankerSurvivalGame({
           {/* Right Ladder Tracker (Desktop) */}
           <div className="hidden lg:flex bg-slate-950 text-white rounded-[24px] p-4 flex-col justify-between">
             <div>
-              <div className="text-[10px] font-bold uppercase tracking-widest text-indigo-300 mb-3 px-1">
+              <div className="text-[11px] font-bold uppercase tracking-widest text-indigo-300 mb-3 px-1">
                 Rank Ladder ({currentTierMeta.xp} XP Target)
               </div>
               <div className="space-y-1">

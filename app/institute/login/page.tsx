@@ -194,7 +194,7 @@ export default function InstituteLoginPage() {
                 </label>
                 <Link
                   href="/forgot-password"
-                  className="text-[11px] font-bold text-indigo-600 hover:text-indigo-700 uppercase tracking-wider"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center justify-end text-[11px] font-bold text-indigo-600 hover:text-indigo-700 uppercase tracking-wider"
                 >
                   Forgot?
                 </Link>

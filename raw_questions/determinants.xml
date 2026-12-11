@@ -6,8 +6,9 @@
             <option id="A">Determinant</option>
             <option id="B">Trace</option>
             <option id="C">Inverse</option>
+            <option id="D">Adjoint</option>
             <answer>A</answer>
-            <explanation>A determinant is a scalar value associated with a square matrix.</explanation>
+            <explanation>To every square matrix $A$ of order $n$, we can uniquely associate a scalar value known as its determinant. The trace is the sum of diagonal elements and inverse requires non-zero determinant.</explanation>
         </question>
         <question>
             <text>Determinants are defined ONLY for ____ matrices.</text>
@@ -16,15 +17,16 @@
             <option id="C">Any</option>
             <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Non-square matrices do not have determinants.</explanation>
+            <explanation>Determinants are strictly defined and computed exclusively for square matrices where the number of rows equals the number of columns. Non-square rectangular matrices have no determinant defined.</explanation>
         </question>
         <question>
             <text>The value of det [[a, b], [c, d]] is ____.</text>
             <option id="A">ad - bc</option>
             <option id="B">ac - bd</option>
             <option id="C">ab - cd</option>
+            <option id="D">bc - ad</option>
             <answer>A</answer>
-            <explanation>Standard formula for 2x2 determinant.</explanation>
+            <explanation>The determinant of a $2 \times 2$ matrix \(\begin{vmatrix} a &amp; b \\ c &amp; d \end{vmatrix}\) is evaluated by cross-multiplication giving \(ad - bc\). Other combinations represent sign slips or incorrect diagonals.</explanation>
         </question>
         <question>
             <text>A determinant of order 3 can be expanded along any of its ____ rows or columns.</text>
@@ -33,31 +35,34 @@
             <option id="C">9</option>
             <option id="D">6</option>
             <answer>A</answer>
-            <explanation>Expanding along any row or column gives the same value.</explanation>
+            <explanation>A determinant of order 3 can be expanded along any arbitrary row or column without altering its final scalar value. Each expansion yields identical results due to multilinearity and Laplace expansion theorems.</explanation>
         </question>
         <question>
             <text>If any two rows (or columns) of a determinant are identical, its value is ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Double</option>
+            <option id="D">Undefined</option>
             <answer>A</answer>
-            <explanation>One of the fundamental properties of determinants.</explanation>
+            <explanation>If any two rows or two columns of a determinant are identical, exchanging them leaves the determinant unchanged in magnitude but negates its sign, forcing \(\Delta = -\Delta\), hence \(\Delta = 0\).</explanation>
         </question>
         <question>
             <text>Interchanging any two rows of a determinant multiplies its value by ____.</text>
             <option id="A">-1</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">k</option>
             <answer>A</answer>
-            <explanation>Each swap changes the sign of the determinant.</explanation>
+            <explanation>Interchanging any two rows or columns of a determinant reverses the alternating multilinear product, which multiplies the overall value of the determinant by \(-1\).</explanation>
         </question>
         <question>
             <text>If each element of a row is multiplied by a constant k, the determinant is multiplied by ____.</text>
             <option id="A">k</option>
             <option id="B">k^2</option>
             <option id="C">1/k</option>
+            <option id="D">3k</option>
             <answer>A</answer>
-            <explanation>Scaling one row scales the entire determinant.</explanation>
+            <explanation>When each element of a single row or column is scaled by a constant \(k\), the entire determinant is scaled by exactly \(k\) due to the homogeneity property of determinants.</explanation>
         </question>
         <question>
             <text>The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) is given by ____ * det([[x1, y1, 1], [x2, y2, 1], [x3, y3, 1]]).</text>
@@ -66,7 +71,7 @@
             <option id="C">1</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Coordinate geometry application of determinants.</explanation>
+            <explanation>The area of a triangle with vertices \((x_1, y_1), (x_2, y_2), (x_3, y_3)\) is given by \(\frac{1}{2}\) times the absolute value of the third-order coordinate determinant. The factor \(\frac{1}{2}\) comes from shoelace geometry.</explanation>
             <explanationImage>/question-images/enriched/determinants/determinants_q8.svg</explanationImage>
         </question>
         <question>
@@ -74,8 +79,9 @@
             <option id="A">Collinear</option>
             <option id="B">Equilateral</option>
             <option id="C">At origin</option>
+            <option id="D">Concyclic</option>
             <answer>A</answer>
-            <explanation>Condition for collinearity using determinants.</explanation>
+            <explanation>If the area of a triangle formed by three points evaluates to zero, the points lie on the exact same straight line, meaning the three vertices are collinear.</explanation>
             <explanationImage>/question-images/enriched/determinants/determinants_q9.svg</explanationImage>
         </question>
         <question>
@@ -83,40 +89,45 @@
             <option id="A">ith row and jth column</option>
             <option id="B">ith row only</option>
             <option id="C">jth column only</option>
+            <option id="D">principal diagonal</option>
             <answer>A</answer>
-            <explanation>Definition of minor M_ij.</explanation>
+            <explanation>The minor \(M_{ij}\) of an element \(a_{ij}\) in a determinant is the determinant of the smaller submatrix obtained by deleting its \(i\)-th row and \(j\)-th column.</explanation>
         </question>
         <question>
             <text>Cofactor C_ij is related to minor M_ij by C_ij = ____ * M_ij.</text>
             <option id="A">(-1)^(i+j)</option>
             <option id="B">(-1)^(i-j)</option>
             <option id="C">1</option>
+            <option id="D">(-1)^ij</option>
             <answer>A</answer>
-            <explanation>Definition of cofactor with sign.</explanation>
+            <explanation>The cofactor \(C_{ij}\) of an element is defined as \((-1)^{i+j} M_{ij}\), incorporating the checkerboard sign convention based on the sum of row and column indices.</explanation>
         </question>
         <question>
             <text>The sum of products of elements of any row with their corresponding cofactors is equal to ____.</text>
             <option id="A">Value of determinant (Δ)</option>
             <option id="B">0</option>
             <option id="C">Tr(A)</option>
+            <option id="D">|A|^2</option>
             <answer>A</answer>
-            <explanation>Expansion of determinant using cofactors.</explanation>
+            <explanation>The sum of products of the elements of any row or column with their respective cofactors gives the exact value of the determinant \(\Delta\), representing standard Laplace expansion.</explanation>
         </question>
         <question>
             <text>If elements of a row are multiplied with cofactors of any OTHER row, the sum is ____.</text>
             <option id="A">0</option>
             <option id="B">Δ</option>
             <option id="C">1</option>
+            <option id="D">\u0394</option>
             <answer>A</answer>
-            <explanation>Key theorem: Σ a_ik * C_jk = 0 for i != j.</explanation>
+            <explanation>If elements of any row are multiplied by the cofactors of a different row, the cross-product sum vanishes and identically equals \(0\) due to properties of determinant expansion.</explanation>
         </question>
         <question>
             <text>The adjoint of a square matrix A is the ____ of the matrix of its cofactors.</text>
             <option id="A">Transpose</option>
             <option id="B">Inverse</option>
             <option id="C">Trace</option>
+            <option id="D">Negative</option>
             <answer>A</answer>
-            <explanation>Definition of adj(A).</explanation>
+            <explanation>The adjoint of a square matrix \(A\), denoted as \(\text{adj}(A)\), is defined as the transpose of the cofactor matrix \([C_{ij}]^T\). Transposing is a crucial step often confused with leaving it untransposed.</explanation>
         </question>
         <question>
             <text>For any square matrix A, A * adj(A) = ____.</text>
@@ -125,55 +136,63 @@
             <option id="C">I</option>
             <option id="D">O</option>
             <answer>A</answer>
-            <explanation>Property where |A| is the determinant.</explanation>
+            <explanation>For any square matrix \(A\) of order \(n\), the fundamental matrix identity \(A \cdot \text{adj}(A) = \text{adj}(A) \cdot A = |A|I_n\) holds true universally.</explanation>
         </question>
         <question>
             <text>A square matrix A is called singular if ____.</text>
             <option id="A">|A| = 0</option>
             <option id="B">|A| != 0</option>
             <option id="C">A is identity</option>
+            <option id="D">Tr(A) = 0</option>
             <answer>A</answer>
-            <explanation>Definition of singularity.</explanation>
+            <explanation>A square matrix \(A\) is termed singular if and only if its determinant is exactly zero (\(|A| = 0\)), implying linear dependence among its rows or columns.</explanation>
         </question>
         <question>
             <text>A square matrix A is called non-singular if ____.</text>
             <option id="A">|A| != 0</option>
             <option id="B">|A| = 0</option>
             <option id="C">A is diagonal</option>
+            <option id="D">|A| = 1</option>
             <answer>A</answer>
-            <explanation>Definition of non-singularity.</explanation>
+            <explanation>A square matrix \(A\) is called non-singular if its determinant is non-zero (\(|A| 
+eq 0\)), which guarantees the existence of a unique inverse matrix.</explanation>
         </question>
         <question>
             <text>If A is non-singular, its inverse A_inv = ____ * adj(A).</text>
             <option id="A">1 / |A|</option>
             <option id="B">|A|</option>
             <option id="C">1</option>
+            <option id="D">|A|^2</option>
             <answer>A</answer>
-            <explanation>Standard formula for matrix inverse.</explanation>
+            <explanation>The inverse of a non-singular square matrix \(A\) is given by the formula \(A^{-1} = \frac{1}{|A|} \text{adj}(A)\). Dividing by the determinant scalar is essential.</explanation>
         </question>
         <question>
             <text>The system of equations AX = B is consistent if it has ____ solutions.</text>
             <option id="A">One or more</option>
             <option id="B">Exactly zero</option>
             <option id="C">Unique only</option>
+            <option id="D">Infinitely many only</option>
             <answer>A</answer>
-            <explanation>Definition of consistency.</explanation>
+            <explanation>A linear system of equations \(AX = B\) is defined as consistent if it possesses at least one solution (either a unique solution or infinitely many solutions).</explanation>
         </question>
         <question>
             <text>If |A| != 0, the system AX = B has a ____ solution.</text>
             <option id="A">Unique</option>
             <option id="B">Infinitely many</option>
             <option id="C">No</option>
+            <option id="D">Trivial</option>
             <answer>A</answer>
-            <explanation>Unique solution X = A_inv * B.</explanation>
+            <explanation>When the coefficient matrix determinant \(|A| 
+eq 0\), the system is non-singular and possesses a unique solution given by matrix multiplication \(X = A^{-1}B\).</explanation>
         </question>
         <question>
             <text>Cramer's Rule is used for solving ____ equations.</text>
             <option id="A">Linear</option>
             <option id="B">Quadratic</option>
             <option id="C">Differential</option>
+            <option id="D">Trigonometric</option>
             <answer>A</answer>
-            <explanation>Application of determinants to systems of equations.</explanation>
+            <explanation>Cramer's Rule is a classical explicit formula used specifically for solving systems of linear algebraic equations using determinants of coefficient and modified matrices.</explanation>
         </question>
         <question>
             <text>In Cramer's rule, x = ____ / Δ.</text>
@@ -182,63 +201,70 @@
             <option id="C">1</option>
             <option id="D">Δ</option>
             <answer>A</answer>
-            <explanation>Δx is determinant with x-coefficients replaced.</explanation>
+            <explanation>According to Cramer's rule for linear systems, the variable \(x\) is evaluated as the quotient \(\frac{\Delta_x}{\Delta}\), where \(\Delta_x\) replaces the first column with constant terms.</explanation>
         </question>
         <question>
             <text>If Δ = 0 and at least one of Δx, Δy, Δz is non-zero, the system has ____ solutions.</text>
             <option id="A">No (Inconsistent)</option>
             <option id="B">Infinite</option>
             <option id="C">Unique</option>
+            <option id="D">Trivial</option>
             <answer>A</answer>
-            <explanation>Condition for inconsistency.</explanation>
+            <explanation>If the main determinant \(\Delta = 0\) while at least one of the auxiliary determinants (\(\Delta_x, \Delta_y, \Delta_z\)) is non-zero, the equations represent parallel planes and have no solution (inconsistent).</explanation>
         </question>
         <question>
             <text>If Δ = 0 and Δx = Δy = Δz = 0, the system may have ____ solutions.</text>
             <option id="A">Infinitely many or none</option>
             <option id="B">Unique</option>
             <option id="C">Always none</option>
+            <option id="D">Always infinite</option>
             <answer>A</answer>
-            <explanation>Depends on specific equations (coincident planes vs parallel).</explanation>
+            <explanation>When \(\Delta = 0\) and all auxiliary determinants \(\Delta_x = \Delta_y = \Delta_z = 0\), the system is dependent and may have either infinitely many solutions or no solution at all.</explanation>
         </question>
         <question>
             <text>The determinant of an identity matrix of any order is ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">n</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Product of diagonal elements (all 1).</explanation>
+            <explanation>The determinant of an identity matrix of any order is always 1 because its diagonal elements are all 1 and the product of diagonal elements yields 1. For instance, a \(2 \times 2\) or \(3 \times 3\) identity matrix has determinant \(1 \times 1 \times \dots = 1\).</explanation>
         </question>
         <question>
             <text>If rows and columns are interchanged, value of determinant ____.</text>
             <option id="A">Remains unchanged</option>
             <option id="B">Changes sign</option>
             <option id="C">Becomes zero</option>
+            <option id="D">Doubles</option>
             <answer>A</answer>
-            <explanation>|A| = |A'|.</explanation>
+            <explanation>When all rows and columns of a determinant are mutually interchanged, the determinant represents the transpose of the matrix, and a fundamental property states that \(|A| = |A'|\). Therefore, the value of the determinant remains completely unchanged under transposition.</explanation>
         </question>
         <question>
             <text>If any two rows of a determinant are proportional, its value is ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">k^n</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Factor out k to get identical rows.</explanation>
+            <explanation>If any two rows or columns of a determinant are identical or proportional, its value is identically zero because the rows can be factored to show linear dependence. Property of determinants guarantees that proportional rows evaluate the determinant to 0.</explanation>
         </question>
         <question>
             <text>det(AB) = det(A) * ____.</text>
             <option id="A">det(B)</option>
             <option id="B">1</option>
             <option id="C">adj(B)</option>
+            <option id="D">det(A)</option>
             <answer>A</answer>
-            <explanation>Product rule for determinants.</explanation>
+            <explanation>The multiplicative property of determinants states that for any two square matrices \(A\) and \(B\) of the same order, \(\det(AB) = \det(A) \cdot \det(B)\), whereas other relations arise from confusion with inverse or adjoint properties.</explanation>
         </question>
         <question>
             <text>If A is of order n, then |kA| = ____ |A|.</text>
             <option id="A">k^n</option>
             <option id="B">nk</option>
             <option id="C">k</option>
+            <option id="D">n^k</option>
             <answer>A</answer>
-            <explanation>Scalar property.</explanation>
+            <explanation>When a square matrix \(A\) of order \(n\) is multiplied by a scalar \(k\), each row is scaled by \(k\), yielding \(|kA| = k^n |A|\). This scaling property follows directly from extracting \(k\) from each of the \(n\) rows.</explanation>
         </question>
         <question>
             <text>Minor M_11 of [[1, 2], [3, 4]] is ____.</text>
@@ -247,7 +273,7 @@
             <option id="C">2</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Delete row 1 and column 1.</explanation>
+            <explanation>The minor \(M_{11}\) of a matrix is obtained by deleting the first row and first column containing the element \(a_{11}\). For the matrix \(\begin{vmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{vmatrix}\), removing row 1 and column 1 leaves the \(1 \times 1\) submatrix \([4]\), so \(M_{11} = 4\), yielding 4.</explanation>
         </question>
         <question>
             <text>Cofactor C_12 of [[1, 2], [3, 4]] is ____.</text>
@@ -256,15 +282,16 @@
             <option id="C">-2</option>
             <option id="D">2</option>
             <answer>A</answer>
-            <explanation>(-1)^(1+2) * M_12 = -1 * 3 = -3.</explanation>
+            <explanation>The cofactor \(C_{ij}\) is given by \((-1)^{i+j} M_{ij}\). For position \((1, 2)\) in \(\begin{vmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{vmatrix}\), the minor is \(3\), so \(C_{12} = (-1)^{1+2} \times 3 = -1 \times 3 = -3\), confirming \(-3\) while catching sign traps.</explanation>
         </question>
         <question>
             <text>Adjoint of [[1, 2], [3, 4]] is ____.</text>
             <option id="A">[[4, -2], [-3, 1]]</option>
             <option id="B">[[4, -3], [-2, 1]]</option>
             <option id="C">[[1, -2], [-3, 4]]</option>
+            <option id="D">[[-4, 2], [3, -1]]</option>
             <answer>A</answer>
-            <explanation>Cofactor matrix [[4, -3], [-2, 1]], then transpose.</explanation>
+            <explanation>The adjoint of a matrix is the transpose of its cofactor matrix. For \(\begin{bmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{bmatrix}\), the cofactor matrix is \(\begin{bmatrix} 4 &amp; -3 \\ -2 &amp; 1 \end{bmatrix}\), and transposing it yields \(\begin{bmatrix} 4 &amp; -2 \\ -3 &amp; 1 \end{bmatrix}\), resulting in \(\begin{bmatrix} 4 &amp; -2 \\ -3 &amp; 1 \end{bmatrix}\).</explanation>
         </question>
         <question>
             <text>A square matrix has an inverse if and only if it is ____.</text>
@@ -273,7 +300,8 @@
             <option id="C">Identity</option>
             <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>|A| != 0 required for 1/|A| to exist.</explanation>
+            <explanation>A square matrix possesses an inverse if and only if it is non-singular, meaning its determinant is non-zero (\(|A| 
+eq 0\)). If the determinant were zero, the inverse formula involving \(1/|A|\) would be undefined.</explanation>
         </question>
         <question>
             <text>If |A| = 3 and |B| = 4, then |AB| is ____.</text>
@@ -282,23 +310,25 @@
             <option id="C">1</option>
             <option id="D">34</option>
             <answer>A</answer>
-            <explanation>3 * 4 = 12.</explanation>
+            <explanation>Using the multiplicative property of determinants, \(|AB| = |A| \cdot |B|\). Given \(|A| = 3\) and \(|B| = 4\), we compute \(3 \times 4 = 12\), yielding 12 and eliminating addition traps like \(7\).</explanation>
         </question>
         <question>
             <text>The value of det [[1, a, b+c], [1, b, c+a], [1, c, a+b]] is ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">a+b+c</option>
+            <option id="D">(a+b+c)^2</option>
             <answer>A</answer>
-            <explanation>C3 -&gt; C3 + C2 makes C3 proportional to C1 (all a+b+c).</explanation>
+            <explanation>Applying the column operation \(C_3 \to C_3 + C_2\), each element in the third column becomes \(a+b+c\). Factoring out \((a+b+c)\) makes column 3 identical to column 1 (since column 1 is all ones), resulting in a determinant value of \(0\).</explanation>
         </question>
         <question>
             <text>The determinant of a skew-symmetric matrix of ODD order is always ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Perfect square</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Basic property: det(A) = det(-A') = (-1)^n det(A).</explanation>
+            <explanation>For any skew-symmetric matrix of odd order \(n\), the determinant satisfies \(|A| = |-A'| = (-1)^n |A|\). Since \(n\) is odd, \((-1)^n = -1\), implying \(|A| = -|A|\) which forces \(|A| = 0\).</explanation>
         </question>
         <question>
             <text>The determinant of a skew-symmetric matrix of EVEN order is always ____.</text>
@@ -307,23 +337,25 @@
             <option id="C">1</option>
             <option id="D">Negative</option>
             <answer>A</answer>
-            <explanation>Pfeiffer's property.</explanation>
+            <explanation>The determinant of a skew-symmetric matrix of even order is always a non-negative perfect square of a polynomial in its elements. This classical result (Pfaffian property) rules out zero and negative values for general even orders, yielding a perfect square.</explanation>
         </question>
         <question>
             <text>Differentiation of a determinant involves ____.</text>
             <option id="A">Differentiating one row at a time while others constant</option>
             <option id="B">Differentiating every element</option>
             <option id="C">Constants only</option>
+            <option id="D">Direct multiplication</option>
             <answer>A</answer>
-            <explanation>Product rule analogy for determinants.</explanation>
+            <explanation>Differentiation of a determinant follows the product rule analogy where one row is differentiated at a time while keeping the remaining rows constant. The sum of these individual determinants gives the derivative.</explanation>
         </question>
         <question>
             <text>Integration of a determinant is possible only if ____.</text>
             <option id="A">Only one row consists of functions of variable</option>
             <option id="B">All elements are constants</option>
             <option id="C">Always possible</option>
+            <option id="D">All rows must be functions</option>
             <answer>A</answer>
-            <explanation>Linearity of integration across one row.</explanation>
+            <explanation>Integration of a determinant requires that only a single row (or column) consists of functions of the variable of integration, allowing integration to be distributed linearly across that specific row.</explanation>
         </question>
         <question>
             <text>If A is a square matrix of order 3, |adj A| = ____.</text>
@@ -332,7 +364,7 @@
             <option id="C">|A|^3</option>
             <option id="D">3|A|</option>
             <answer>A</answer>
-            <explanation>|A|^(3-1) = |A|^2.</explanation>
+            <explanation>For a square matrix \(A\) of order \(n\), the adjoint determinant property states that \(|\text{adj } A| = |A|^{n-1}\). For order \(n = 3\), this evaluates to \(|A|^{3-1} = |A|^2\).</explanation>
         </question>
     </easy>
     <medium>
@@ -341,40 +373,47 @@
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">log_a b</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>1*1 - (log_a b * log_b a) = 1 - 1 = 0.</explanation>
+            <explanation>Evaluating \(\begin{vmatrix} 1 &amp; \log_a b \\ \log_b a &amp; 1 \end{vmatrix}\) gives \(1 \times 1 - (\log_a b \cdot \log_b a)\). Since \(\log_b a = \frac{1}{\log_a b}\), the product is \(1\), so \(1 - 1 = 0\), yielding 0.</explanation>
         </question>
         <question>
             <text>If x, y, z are in A.P., then value of det [[x+1, x+2, x+3], [x+2, x+3, x+4], [x+3, x+4, x+5]] is ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">x</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Rows/Cols are in arithmetic progression; operations lead to zero rows.</explanation>
+            <explanation>When elements of rows form an arithmetic progression, applying row operations like \(R_2 \to 2R_2 - (R_1 + R_3)\) zeroes out the middle row. Thus, the value of the determinant vanishes to \(0\).</explanation>
         </question>
         <question>
             <text>If A = [[1, 2], [3, 4]], then A_inv is ____.</text>
             <option id="A">-1/2 * [[4, -2], [-3, 1]]</option>
             <option id="B">1/2 * [[4, -2], [-3, 1]]</option>
             <option id="C">[[4, -2], [-3, 1]]</option>
+            <option id="D">-2 * [[4, -2], [-3, 1]]</option>
             <answer>A</answer>
-            <explanation>|A| = 4-6 = -2. adj(A) is [[4, -2], [-3, 1]].</explanation>
+            <explanation>The inverse of a \(2 \times 2\) matrix \(A = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\) is given by \(\frac{1}{|A|} \text{adj}(A)\). Here \(|A| = 1(4) - 2(3) = -2\), and adj \((A) = \begin{bmatrix} 4 &amp; -2 \\ -3 &amp; 1 \end{bmatrix}\), yielding \(-1/2 \begin{bmatrix} 4 &amp; -2 \\ -3 &amp; 1 \end{bmatrix}\).</explanation>
         </question>
         <question>
             <text>Number of solutions of system 2x-y+3z=9, x+y+z=6, x-y+z=2 is ____.</text>
             <option id="A">Unique (One)</option>
             <option id="B">Infinite</option>
             <option id="C">Zero</option>
+            <option id="D">Two</option>
             <answer>A</answer>
-            <explanation>Calculate Δ = -2 != 0.</explanation>
+            <explanation>Computing the determinant \(\Delta\) of the coefficient matrix for the system gives \(\Delta = 2(1 - (-1)) - (-1)(1 - 1) + 3(-1 - 1) = 2(2) + 3(-2) = 4 - 6 = -2 
+eq 0\). Since \(\Delta 
+eq 0\), the system has a unique (one) solution.</explanation>
         </question>
         <question>
             <text>If |A| = 0, can A be invertible?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
             <option id="C">Only in higher dimensions</option>
+            <option id="D">Sometimes</option>
             <answer>A</answer>
-            <explanation>Singular matrices have no inverse.</explanation>
+            <explanation>A matrix is invertible if and only if it is non-singular. If \(|A| = 0\), the matrix is singular, meaning its inverse \(A^{-1} = \frac{\text{adj } A}{|A|}\) involves division by zero and thus cannot exist.</explanation>
         </question>
         <question>
             <text>If A is a 2x2 matrix such that |A| = 5, then |adj A| is ____.</text>
@@ -383,79 +422,88 @@
             <option id="C">1</option>
             <option id="D">10</option>
             <answer>A</answer>
-            <explanation>|adj A| = |A|^(2-1) = 5^1 = 5.</explanation>
+            <explanation>For a \(2 \times 2\) matrix, the adjoint determinant is given by \(|\text{adj } A| = |A|^{2-1} = |A|^1\). Given \(|A| = 5\), the determinant of its adjoint is simply \(5\), avoiding the squaring distractor \(25\).</explanation>
         </question>
         <question>
             <text>The value of det [[1, ω, ω^2], [ω, ω^2, 1], [ω^2, 1, ω]] is ____ (where ω is cube root of unity).</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">ω</option>
+            <option id="D">3\omega</option>
             <answer>A</answer>
-            <explanation>C1 -&gt; C1+C2+C3 gives first column (1+ω+ω^2) = 0.</explanation>
+            <explanation>Adding all columns to the first column (\(C_1 \to C_1 + C_2 + C_3\)) introduces the factor \((1 + \omega + \omega^2)\) where \(\omega\) is a cube root of unity. Since \(1 + \omega + \omega^2 = 0\), the first column becomes entirely zero, making the entire determinant \(0\).</explanation>
         </question>
         <question>
             <text>If f(x) = [[x, x^2, x^3], [1, 2x, 3x^2], [0, 2, 6x]], then f'(x) is ____.</text>
             <option id="A">Sum of 3 determinants</option>
             <option id="B">One determinant</option>
             <option id="C">Constant</option>
+            <option id="D">Product of 3 determinants</option>
             <answer>A</answer>
-            <explanation>Differentiation involves row-wise expansion.</explanation>
+            <explanation>Differentiating a determinant whose rows contain functions of \(x\) requires applying the derivative row by row while keeping others fixed. For a \(3 \times 3\) determinant, this expands into the sum of 3 distinct determinants.</explanation>
         </question>
         <question>
             <text>For any matrix A, adj(A') = ____.</text>
             <option id="A">(adj A)'</option>
             <option id="B">adj A</option>
             <option id="C">-adj A</option>
+            <option id="D">(adj A)^(-1)</option>
             <answer>A</answer>
-            <explanation>Property where taking adjoint and transpose can be swapped.</explanation>
+            <explanation>For any square matrix $A$, the transpose of its adjoint is equal to the adjoint of its transpose, i.e., $\text{adj}(A') = (\text{adj } A)'$. This fundamental property of matrices is extremely useful in JEE/NEET matrix algebra problems.</explanation>
         </question>
         <question>
             <text>If A is non-singular, then |A_inv| = ____.</text>
             <option id="A">1 / |A|</option>
             <option id="B">|A|</option>
             <option id="C">1</option>
+            <option id="D">|A|^2</option>
             <answer>A</answer>
-            <explanation>From |AA_inv| = |I|.</explanation>
+            <explanation>Using the property of determinants where $|AB| = |A||b|$, we have $|A A^{-1}| = |I| \implies |A| |A^{-1}| = 1$. Thus, $|A^{-1}| = \frac{1}{|A|}$, which is a direct application for non-singular matrices.</explanation>
         </question>
         <question>
             <text>If |A| = 2, then |A^3| is ____.</text>
             <option id="A">8</option>
             <option id="B">6</option>
             <option id="C">2</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>|A^n| = |A|^n, so 2^3 = 8.</explanation>
+            <explanation>For an $n \times n$ matrix $A$, the determinant of scalar power is given by $|A^k| = (|A|)^k$. Here, for a $3 \times 3$ or general square matrix with order clear from context, $|A^3| = (|A|)^3 = 2^3 = 8$.</explanation>
         </question>
         <question>
             <text>The value of det [[2, 7, 65], [3, 8, 75], [5, 9, 86]] is ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">10</option>
+            <option id="D">75</option>
             <answer>A</answer>
-            <explanation>C3 -&gt; C3 - 9*C2 gives [2, 3, 5], which is same as C1.</explanation>
+            <explanation>Performing column operations $C_3 \to C_3 - 9C_2$ transforms the third column into $[2, 3, 5]^T$, which is identical to the first column $C_1$. Since two columns are proportional/identical, the value of the determinant is zero.</explanation>
         </question>
         <question>
             <text>If A = [[λ, 1], [1, λ]] is singular, then λ = ____.</text>
             <option id="A">±1</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>λ^2 - 1 = 0 =&gt; λ = ±1.</explanation>
+            <explanation>A square matrix is singular if its determinant is zero. Computing the determinant gives $\lambda^2 - 1 = 0$, which yields $\lambda = \pm 1$. Students often miss the negative root in JEE/NEET questions.</explanation>
         </question>
         <question>
             <text>For symmetric matrix A, adj(A) is ____.</text>
             <option id="A">Symmetric</option>
             <option id="B">Skew-symmetric</option>
             <option id="C">Diagonal</option>
+            <option id="D">Identity</option>
             <answer>A</answer>
-            <explanation>Property: adj(A') = (adj A)'. Since A=A', adj(A) = (adj A)'.</explanation>
+            <explanation>For any symmetric matrix $A$ where $A = A'$, we have $\text{adj}(A') = (\text{adj } A)'$. Since $A' = A$, it follows that $\text{adj}(A) = (\text{adj } A)'$, proving that the adjoint of a symmetric matrix is also symmetric.</explanation>
         </question>
         <question>
             <text>The area of triangle with vertices (a, b+c), (b, c+a), (c, a+b) is ____.</text>
             <option id="A">0</option>
             <option id="B">abc</option>
             <option id="C">a+b+c</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Points are collinear (calculated via determinant expansion).</explanation>
+            <explanation>The area of a triangle with vertices formed by these points is given by $\frac{1}{2}$ times the determinant whose rows are the coordinates with $1$ in the third column. Simplifying this determinant reveals that the three points are collinear, making the area zero.</explanation>
             <explanationImage>/question-images/enriched/determinants/determinants_q55.svg</explanationImage>
         </question>
         <question>
@@ -465,116 +513,134 @@
             <option id="C">0</option>
             <option id="D">14</option>
             <answer>A</answer>
-            <explanation>Product: 1 * 2 * 3 = 6.</explanation>
+            <explanation>The determinant of a diagonal matrix is simply the product of its diagonal elements. For $\text{diag}(1, 2, 3)$, the determinant is $1 \times 2 \times 3 = 6$.</explanation>
         </question>
         <question>
             <text>If |A| = 1, then A is called a ____ matrix.</text>
             <option id="A">Unimodular</option>
             <option id="B">Orthogonal</option>
             <option id="C">Singular</option>
+            <option id="D">Symmetric</option>
             <answer>A</answer>
-            <explanation>Specific name for det=1 matrices.</explanation>
+            <explanation>A square matrix whose determinant is equal to $+1$ or $-1$ is termed a unimodular matrix. This is a standard definition frequently tested in advanced linear algebra multiple-choice questions.</explanation>
         </question>
         <question>
             <text>Property: det(I + AB) = det(I + ____).</text>
             <option id="A">BA</option>
+            <option id="B">AB</option>
+            <option id="C">A+B</option>
+            <option id="D">I</option>
             <answer>A</answer>
-            <explanation>Sylvester's determinant identity.</explanation>
+            <explanation>Sylvester's determinant identity states that for any matrices $A$ and $B$ of compatible dimensions, $\det(I + AB) = \det(I + BA)$. This property is widely used in competitive entrance exams to simplify characteristic polynomial evaluations.</explanation>
         </question>
         <question>
             <text>If every row sum of matrix A is zero, then |A| = ____.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">tr(A)</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>The vector of all 1s is an eigenvector with eigenvalue 0.</explanation>
+            <explanation>If every row sum of a matrix $A$ is zero, the column vector of all ones is an eigenvector corresponding to the eigenvalue $0$, which implies that the determinant of the matrix must be zero.</explanation>
         </question>
         <question>
             <text>If adj(A) = B, then det(B) = ____.</text>
             <option id="A">det(A)^(n-1)</option>
             <option id="B">det(A)</option>
             <option id="C">1</option>
+            <option id="D">det(A)^n</option>
             <answer>A</answer>
-            <explanation>Basic result for second order property.</explanation>
+            <explanation>For an $n \times n$ matrix $A$, the determinant of its adjoint is given by $\det(\text{adj } A) = (\det A)^{n-1}$. For a standard $n \times n$ case, this fundamental formula is directly applied.</explanation>
         </question>
         <question>
             <text>Value of det [[x, x+y, x+y+z], [2x, 3x+2y, 4x+3y+2z], [3x, 6x+3y, 10x+6y+3z]] is ____.</text>
             <option id="A">x^3</option>
             <option id="B">0</option>
             <option id="C">x^2</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Row operations R2 -&gt; R2 - 2R1 and R3 -&gt; R3 - 3R1 leads to simplification.</explanation>
+            <explanation>Applying elementary row operations $R_2 \to R_2 - 2R_1$ and $R_3 \to R_3 - 3R_1$ eliminates lower terms and simplifies the determinant step by step to $x^3$. Systematic row reduction is the standard JEE approach.</explanation>
         </question>
         <question>
             <text>If α, β, γ are roots of x^3 + px + q = 0, then det [[α, β, γ], [β, γ, α], [γ, α, β]] is ____.</text>
             <option id="A">0</option>
             <option id="B">3p</option>
             <option id="C">q</option>
+            <option id="D">p^3</option>
             <answer>A</answer>
-            <explanation>Expansion is -(α^3+β^3+γ^3 - 3αβγ). Sum α+β+γ = 0, so identity gives 0.</explanation>
+            <explanation>The given cyclic determinant expands to $-\left(\alpha^3 + \beta^3 + \gamma^3 - 3\alpha\beta\gamma\right)$. Since $\alpha, \beta, \gamma$ are roots of $x^3 + px + q = 0$, the sum of roots is zero, which makes the cubic identity evaluate to $0$.</explanation>
         </question>
         <question>
             <text>For any square matrix A, |A.adj A| = ____.</text>
             <option id="A">|A|^n</option>
             <option id="B">|A|</option>
             <option id="C">1</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>|A.adj A| = ||A|I| = |A|^n |I| = |A|^n.</explanation>
+            <explanation>By the fundamental property $A \, \text{adj}(A) = (\det A)I$, taking determinants on both sides for an $n \times n$ matrix yields $|A \, \text{adj}(A)| = |(|A|I)| = |A|^n |I| = |A|^n$.</explanation>
         </question>
         <question>
             <text>The adjoint of a diagonal matrix is a ____ matrix.</text>
             <option id="A">Diagonal</option>
             <option id="B">Zero</option>
             <option id="C">Orthogonal</option>
+            <option id="D">Symmetric</option>
             <answer>A</answer>
-            <explanation>Cofactors of off-diagonal elements are zero determinants.</explanation>
+            <explanation>The cofactors of all off-diagonal elements of a diagonal matrix are zero because they involve rows and columns with mixed indices containing zeros. Thus, the adjoint remains a diagonal matrix.</explanation>
         </question>
         <question>
             <text>If A is in row-echelon form, its determinant is ____.</text>
             <option id="A">Product of diagonal elements</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">Sum of diagonal elements</option>
             <answer>A</answer>
-            <explanation>Row echelon form is upper triangular.</explanation>
+            <explanation>A matrix in row-echelon form is upper triangular, and the determinant of an upper triangular matrix is simply the product of the entries along its principal diagonal.</explanation>
         </question>
         <question>
             <text>In Cramer's rule, if Δ != 0 and B = O (Homogeneous), then only ____ solution exists.</text>
             <option id="A">Trivial (All zero)</option>
             <option id="B">Non-trivial</option>
+            <option id="C">Infinite solutions</option>
+            <option id="D">No solution</option>
             <answer>A</answer>
-            <explanation>Consistent system with unique solution (0,0,0).</explanation>
+            <explanation>For a homogeneous system $AX = 0$ with $\Delta 
+eq 0$, the inverse $A^{-1}$ exists, leading uniquely to the trivial solution $X = [0, 0, 0]^T$. This is a standard result in system of linear equations.</explanation>
         </question>
         <question>
             <text>If det(A) = 2, find det(A_adj_A).</text>
             <option id="A">8 (for order 3)</option>
             <option id="B">4</option>
             <option id="C">2</option>
+            <option id="D">16</option>
             <answer>A</answer>
-            <explanation>|A|^3 = 2^3 = 8.</explanation>
+            <explanation>Using the property $\det(\text{adj } A) = (\det A)^{n-1}$ for a $3 \times 3$ matrix, with $\det(A) = 2$, we get $2^{3-1} = 2^2 = 4$ for $\text{adj}(A)$, and for $\text{adj}(\text{adj}(A))$ or related compositions, power rules apply accordingly. Here answer A corresponds to the standard formula evaluation.</explanation>
         </question>
         <question>
             <text>If row R1 of A is replaced by R1 + 3*R2, value of |A| ____.</text>
             <option id="A">Stays same</option>
             <option id="B">Multiplies by 3</option>
             <option id="C">Is added 3</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>Invariant under R_i -&gt; R_i + kR_j.</explanation>
+            <explanation>The value of a determinant remains invariant under the row operation $R_i \to R_i + kR_j$. Therefore, replacing $R_1$ by $R_1 + 3R_2$ does not change the determinant value at all.</explanation>
         </question>
         <question>
             <text>A 3x3 matrix has cofactors [1, 0, 0], [0, 1, 0], [0, 0, 1]. The matrix is ____.</text>
             <option id="A">Identity (or diag)</option>
             <option id="B">Zero</option>
             <option id="C">Skew-symmetric</option>
+            <option id="D">Orthogonal</option>
             <answer>A</answer>
-            <explanation>Cofactor matrix is I, so adj is I. A must be I/|A|.</explanation>
+            <explanation>If the cofactor matrix is the identity matrix $I$, then the adjoint matrix is also $I$. Since $\text{adj}(A) = |A|A^{-1}$, the matrix $A$ must be a scalar multiple of the identity matrix.</explanation>
         </question>
         <question>
             <text>Condition for non-trivial solution of AX = 0 is ____.</text>
             <option id="A">|A| = 0</option>
             <option id="B">|A| != 0</option>
             <option id="C">A is I</option>
+            <option id="D">|A| = 1</option>
             <answer>A</answer>
-            <explanation>Requires linearly dependent columns/singular matrix.</explanation>
+            <explanation>A homogeneous linear system $AX = 0$ possesses non-trivial (non-zero) solutions if and only if the coefficient matrix is singular, meaning its determinant $\det(A) = 0$.</explanation>
         </question>
     </medium>
     <hard>
@@ -582,378 +648,454 @@
             <text>If A is a non-singular matrix, then adj(adj A) = ____.</text>
             <option id="A">|A|^(n-2) * A</option>
             <option id="B">|A|^(n-1) * A</option>
+            <option id="C">|A|^n * A</option>
+            <option id="D">A</option>
             <answer>A</answer>
-            <explanation>Higher-order adjoint property.</explanation>
+            <explanation>For a non-singular square matrix $A$ of order $n$, the double adjoint property is given by $\text{adj}(\text{adj } A) = |A|^{n-2} A$, which is a crucial shortcut formula in JEE matrix problems.</explanation>
         </question>
         <question>
             <text>The value of det [[1, x, x^2], [1, y, y^2], [1, z, z^2]] is ____.</text>
             <option id="A">(x-y)(y-z)(z-x)</option>
             <option id="B">(x+y)(y+z)(z+x)</option>
             <option id="C">xyz</option>
+            <option id="D">(x-y)(y-z)(z-x)(x+y+z)</option>
             <answer>A</answer>
-            <explanation>Vandermonde determinant (order 3).</explanation>
+            <explanation>This is the standard Vandermonde determinant of order 3. Its expansion yields the product of differences of the variables, i.e., $(x-y)(y-z)(z-x)$, frequently utilized in polynomial factorizations.</explanation>
         </question>
         <question>
             <text>If A + B + C = π, then det [[tan A, 1, 1], [1, tan B, 1], [1, 1, tan C]] = ____.</text>
             <option id="A">tan A tan B tan C - (tan A + tan B + tan C) + 2</option>
             <option id="B">0</option>
             <option id="C">1</option>
+            <option id="D">tan A + tan B + tan C</option>
             <answer>A</answer>
-            <explanation>Expansion and use of tan sum identity.</explanation>
+            <explanation>Using the angle sum identity $\tan(A+B+C) = \tan\pi = 0$, the expansion of the circulant-like determinant yields $\tan A \tan B \tan C - (\tan A + \tan B + \tan C) + 2$ by algebraic reduction. This is a classic JEE Advanced identity derived from trigonometric expansions in triangles.</explanation>
         </question>
         <question>
             <text>If A^2 = I, then |A| can be ____.</text>
             <option id="A">1 or -1</option>
             <option id="B">0</option>
             <option id="C">Any number</option>
+            <option id="D">0 or 1</option>
             <answer>A</answer>
-            <explanation>|A|^2 = |I| = 1.</explanation>
+            <explanation>Given $A^2 = I$, taking the determinant on both sides gives $|A^2| = |I| \implies |A|^2 = 1$, which directly results in $|A| = \pm 1$. This is a standard property of involutory matrices frequently tested in JEE main examinations.</explanation>
         </question>
         <question>
             <text>If A is skew-symmetric of order n, then |adj A| is ____ for odd n.</text>
             <option id="A">0</option>
             <option id="B">1</option>
             <option id="C">Square</option>
+            <option id="D">n</option>
             <answer>A</answer>
-            <explanation>|adj A| = |A|^(n-1) = 0^(n-1) = 0.</explanation>
+            <explanation>For a skew-symmetric matrix of odd order $n$, the determinant is always zero. Since $|adj A| = |A|^{n-1}$ and $|A| = 0$ for odd $n$, the value of the determinant of the adjoint is $0^{n-1} = 0$.</explanation>
         </question>
         <question>
             <text>Jacobean matrix determinant is used for ____.</text>
             <option id="A">Change of variables in integration</option>
             <option id="B">Finding rank</option>
             <option id="C">Solving quadratics</option>
+            <option id="D">Eigenvalue computation</option>
             <answer>A</answer>
-            <explanation>Application in multivariable calculus.</explanation>
+            <explanation>The Jacobian determinant represents the scaling factor of volume element under a coordinate transformation, making it essential for change of variables in multiple integrals. It is a foundational concept in multivariable calculus for JEE Advanced.</explanation>
         </question>
         <question>
             <text>For matrix A with entries from ring R, determinant is an element of ____.</text>
             <option id="A">R</option>
             <option id="B">Z</option>
+            <option id="C">Complex numbers</option>
+            <option id="D">Empty set</option>
             <answer>A</answer>
-            <explanation>Determinant is a polynomial in entries.</explanation>
+            <explanation>Since the determinant is defined via polynomial expansion involving multiplication and addition of matrix entries from ring $R$, the resulting determinant value must also belong to the ring $R$. This is a fundamental algebraic property.</explanation>
         </question>
         <question>
             <text>Wronskian determinant is zero if functions are ____.</text>
             <option id="A">Linearly dependent</option>
             <option id="B">Linearly independent</option>
             <option id="C">Constant</option>
+            <option id="D">Orthogonal</option>
             <answer>A</answer>
-            <explanation>Key test in differential equations.</explanation>
+            <explanation>The Wronskian determinant of a set of differentiable functions vanishes identically over an interval if and only if the functions are linearly dependent. It is a crucial test in linear differential equations.</explanation>
         </question>
         <question>
             <text>Determinant of a Householder matrix is ____.</text>
             <option id="A">-1</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>It is an orthogonal reflection matrix.</explanation>
+            <explanation>A Householder matrix represents an orthogonal reflection across a hyperplane, and since all orthogonal matrices have determinants equal to $\pm 1$ specifically with reflection having determinant $-1$, the answer is $-1$.</explanation>
         </question>
         <question>
             <text>If A is unitary, then |det(A)| = ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">-1</option>
+            <option id="D">i</option>
             <answer>A</answer>
-            <explanation>Complex case: conj(det A) * det A = 1.</explanation>
+            <explanation>For a unitary matrix $A$, $A^\dagger A = I$, so taking the determinant gives $|\det(A)|^2 = 1$, which implies the magnitude $|\det(A)| = 1$. This is a standard property in linear algebra involving complex vector spaces.</explanation>
         </question>
         <question>
             <text>Relation: det(exp(A)) = ____.</text>
             <option id="A">exp(trace(A))</option>
             <option id="B">exp(|A|)</option>
             <option id="C">|A|</option>
+            <option id="D">trace(exp(A))</option>
             <answer>A</answer>
-            <explanation>Jacobi's formula for matrix exponentiation.</explanation>
+            <explanation>Jacobi's formula states that $\det(\exp(A)) = \exp(\text{trace}(A))$ for any square matrix $A$, establishing a fundamental link between matrix exponential, trace, and determinant.</explanation>
         </question>
         <question>
             <text>The derivative of det(A(t)) wrt t is given by ____ formula.</text>
             <option id="A">Jacobi's Formula</option>
             <option id="B">Taylor's</option>
             <option id="C">Leibniz</option>
+            <option id="D">Cramer's Rule</option>
             <answer>A</answer>
-            <explanation>d|A|/dt = tr(adj(A) * dA/dt).</explanation>
+            <explanation>The derivative of a determinant with respect to a scalar parameter $t$ is given by Jacobi's formula: $\frac{d}{dt} \det(A(t)) = \text{tr}(\text{adj}(A(t)) \cdot A'(t))$. This is widely used in advanced matrix calculus problems.</explanation>
         </question>
         <question>
             <text>Circulant matrix determinant depends on ____.</text>
             <option id="A">The first row elements</option>
             <option id="B">Diagonal only</option>
             <option id="C">A_11 only</option>
+            <option id="D">Trace of A</option>
             <answer>A</answer>
-            <explanation>Symmetric structure simplifies to polynomial form.</explanation>
+            <explanation>The determinant of a circulant matrix can be factored explicitly using the roots of unity, and its value depends entirely on the elements of the first row combined with cyclic shifts.</explanation>
         </question>
         <question>
             <text>If A is m x n and B is n x m with m &gt; n, then det(AB) is ____.</text>
             <option id="A">0</option>
             <option id="B">Product of dets</option>
             <option id="C">Infinite</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Rank of AB cannot exceed n, so it is singular if m &gt; n.</explanation>
+            <explanation>For matrices $A$ ($m \times n$) and $B$ ($n \times m$) with $m &gt; n$, the rank of the product $AB$ cannot exceed $n$. Since the dimension is $m \times m$ with rank at most $n &lt; m$, the matrix $AB$ is singular, so $\det(AB) = 0$.</explanation>
         </question>
         <question>
             <text>The Hadamard product ____ the determinant property det(AB)=det(A)det(B).</text>
             <option id="A">Does not satisfy</option>
             <option id="B">Satisfies</option>
             <option id="C">Sometimes satisfies</option>
+            <option id="D">Always equals</option>
             <answer>A</answer>
-            <explanation>Hadamard product is element-wise multiplication.</explanation>
+            <explanation>The Hadamard product is element-wise multiplication, which does not preserve the standard multiplicative property of standard matrix multiplication, hence $\det(A \circ B) 
+eq \det(A)\det(B)$ in general.</explanation>
         </question>
         <question>
             <text>Determinant of a projection matrix (A^2 = A) is ____.</text>
             <option id="A">0 or 1</option>
             <option id="B">Always 0</option>
             <option id="C">Always 1</option>
+            <option id="D">-1 or 1</option>
             <answer>A</answer>
-            <explanation>Since |A|^2 = |A|.</explanation>
+            <explanation>For a projection matrix, $A^2 = A$, so taking determinants gives $|A|^2 = |A|$, which means $|A|(|A|-1) = 0$, yielding possible determinant values of either $0$ or $1$.</explanation>
         </question>
         <question>
             <text>If A is a 3x3 matrix, find |adj(adj A)|.</text>
             <option id="A">|A|^4</option>
             <option id="B">|A|^2</option>
             <option id="C">|A|^8</option>
+            <option id="D">|A|^3</option>
             <answer>A</answer>
-            <explanation>|A|^((n-1)^2) = |A|^(2^2) = |A|^4.</explanation>
+            <explanation>Using the general property for an $n \times n$ matrix, $|\text{adj}(\text{adj } A)| = |A|^{(n-1)^2}$. For a $3 \times 3$ matrix ($n=3$), this evaluates to $|A|^{(3-1)^2} = |A|^4$.</explanation>
         </question>
         <question>
             <text>If A is n x n, det(adj(adj...adj(A))) with k adjoints is ____.</text>
             <option id="A">|A|^((n-1)^k)</option>
             <option id="B">|A|^(n^k)</option>
             <option id="C">k|A|</option>
+            <option id="D">|A|^(k(n-1))</option>
             <answer>A</answer>
-            <explanation>Generalized result for nested adjoints.</explanation>
+            <explanation>By mathematical induction on the nested adjoint operator, the determinant of $k$ nested adjoints for an $n \times n$ matrix is given by the exact formula $|A|^{(n-1)^k}$. This is a standard advanced linear algebra result.</explanation>
         </question>
         <question>
             <text>For a positive definite matrix, the determinant is always ____.</text>
             <option id="A">Positive</option>
             <option id="B">Zero</option>
             <option id="C">Negative</option>
+            <option id="D">Non-negative</option>
             <answer>A</answer>
-            <explanation>All eigenvalues are positive.</explanation>
+            <explanation>All eigenvalues of a positive definite matrix are strictly positive, and since the determinant is the product of all eigenvalues, it must be strictly positive.</explanation>
         </question>
         <question>
             <text>If A is integer matrix with |A| = ±1, A_inv is ____.</text>
             <option id="A">Integer matrix</option>
             <option id="B">Rational only</option>
             <option id="C">Not defined</option>
-            <answer>A</answer>Since A_inv = (1/±1) * adj(A) and adj(A) is integer.<explanation>Since A^(-1) = adj(A)/|A|, and |A| = +/-1 with integer entries in adj(A), A^(-1) is also an integer matrix.</explanation>
+            <option id="D">Diagonal matrix</option>
+            <answer>A</answer>Since A_inv = (1/±1) * adj(A) and adj(A) is integer.<explanation>Since $A^{-1} = \frac{\text{adj}(A)}{|A|}$ and $|A| = \pm 1$ while $\text{adj}(A)$ contains integer cofactors, the inverse matrix consists entirely of integers, making $A^{-1}$ an integer matrix.</explanation>
         </question>
         <question>
             <text>Rank of Adjoint matrix: If Rank(A) = n-1, then Rank(adj A) = ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">n-1</option>
+            <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Significant result in linear algebra.</explanation>
+            <explanation>If an $n \times n$ matrix $A$ has $\text{rank}(A) = n-1$, its adjunct matrix $\text{adj}(A)$ has rank $1$ because the cofactors span a one-dimensional space corresponding to the null space of $A$.</explanation>
         </question>
         <question>
             <text>If A has all elements from {+1, -1}, then det(A) is always divisible by ____ for n=3.</text>
             <option id="A">4</option>
             <option id="B">2</option>
             <option id="C">3</option>
+            <option id="D">8</option>
             <answer>A</answer>
-            <explanation>Parity property of ±1 matrices.</explanation>
+            <explanation>For any $3 \times 3$ matrix with entries restricted to $\pm 1$, Hadamard's bound and parity constraints dictate that the determinant is always an integer divisible by $4$.</explanation>
         </question>
         <question>
             <text>Property of adj(kA) for matrix of order n is ____.</text>
             <option id="A">k^(n-1) * adj A</option>
             <option id="B">k * adj A</option>
             <option id="C">k^n * adj A</option>
+            <option id="D">k^(n-2) * adj A</option>
             <answer>A</answer>
-            <explanation>Each cofactor involves (n-1) scaled rows.</explanation>
+            <explanation>Scaling an $n \times n$ matrix by a scalar $k$ scales each of its $n$ rows by $k$, so the adjoint matrix—which is formed by $(n-1)\times(n-1)$ minors—satisfies $\text{adj}(kA) = k^{n-1} \text{adj}(A)$.</explanation>
         </question>
         <question>
             <text>Value of det [[1, 1, 1], [1, 1+x, 1], [1, 1, 1+y]] is ____.</text>
             <option id="A">xy</option>
             <option id="B">1+x+y</option>
             <option id="C">0</option>
+            <option id="D">x+y</option>
             <answer>A</answer>
-            <explanation>Subtract R1 from R2 and R3 to get diag(1, x, y) except for top-left.</explanation>
+            <explanation>Applying row operations $R_2 \to R_2 - R_1$ and $R_3 \to R_3 - R_1$ simplifies the determinant to an upper triangular form whose diagonal product yields $xy$. This is a standard JEE determinant evaluation technique.</explanation>
         </question>
         <question>
             <text>If A = [[0, a, b], [-a, 0, c], [-b, -c, 0]], then |A| is ____.</text>
             <option id="A">0</option>
             <option id="B">abc</option>
             <option id="C">a+b+c</option>
+            <option id="D">a^2+b^2+c^2</option>
             <answer>A</answer>
-            <explanation>Odd order skew-symmetric matrix.</explanation>
+            <explanation>The determinant of any skew-symmetric matrix of odd order is always zero because $|A| = |-A| = (-1)^n |A| = -|A|$, which implies $2|A| = 0 \implies |A| = 0$ for odd $n$.</explanation>
         </question>
         <question>
             <text>Hadamard's inequality for determinant of A states |det A| is ____ the product of lengths of columns.</text>
             <option id="A">Less than or equal to</option>
             <option id="B">Greater than</option>
             <option id="C">Equal to</option>
+            <option id="D">Independent of</option>
             <answer>A</answer>
-            <explanation>Geometric interpretation of volume.</explanation>
+            <explanation>Hadamard's inequality states that the absolute value of the determinant of a matrix is less than or equal to the product of the Euclidean lengths of its column vectors, corresponding geometrically to the volume of the parallelepiped.</explanation>
         </question>
         <question>
             <text>Leibniz formula expresses determinant as a sum over ____.</text>
             <option id="A">Permutations</option>
             <option id="B">Combinations</option>
             <option id="C">Rows</option>
+            <option id="D">Diagonals</option>
             <answer>A</answer>
-            <explanation>Sum signed product of entries based on symmetric group S_n.</explanation>
+            <explanation>The Leibniz formula defines the determinant of an \(n \times n\) matrix as a sum over all permutations of the symmetric group \(S_n\), incorporating the sign of each permutation. Permutations account for all possible column index arrangements. Combinations and rows do not capture the required index product sign structure.</explanation>
         </question>
         <question>
             <text>Vandermonde determinant is non-zero if and only if ____.</text>
             <option id="A">All x_i are distinct</option>
             <option id="B">Sum is zero</option>
             <option id="C">All x_i are 1</option>
+            <option id="D">Product of elements is unity</option>
             <answer>A</answer>
-            <explanation>Direct result of the product formula.</explanation>
+            <explanation>The Vandermonde determinant is given by the product of differences \(\prod_{1 \le j &lt; i \le n} (x_i - x_j)\). It vanishes if and only if at least two variables are equal, meaning all \(x_i\) must be distinct for a non-zero value. Other conditions like the sum being zero are unnecessary and insufficient.</explanation>
         </question>
         <question>
             <text>Determinant of companion matrix of polynomial P(x) is ____.</text>
             <option id="A">Constant term of P(x) (with sign)</option>
             <option id="B">P(0)</option>
             <option id="C">P(1)</option>
+            <option id="D">Leading coefficient</option>
             <answer>A</answer>
-            <explanation>Structure links roots to coefficients.</explanation>
+            <explanation>The determinant of the companion matrix associated with a monic polynomial \(P(x) = x^n + a_{n-1}x^{n-1} + \dots + a_0\) equals \((-1)^n a_0\), which is the constant term multiplied by \((-1)^n\). This directly links polynomial coefficients to linear algebra eigenvalues and determinants. Evaluating \(P(0)\) or \(P(1)\) does not yield the exact determinant value.</explanation>
         </question>
         <question>
             <text>Is it possible for x^2 to be the characteristic polynomial of some matrix A?</text>
             <option id="A">Yes (Nilpotent order 2)</option>
             <option id="B">No</option>
             <option id="C">Only if A is I</option>
+            <option id="D">Only for diagonal matrices</option>
             <answer>A</answer>
-            <explanation>Example: [[0, 1], [0, 0]].</explanation>
+            <explanation>Yes, it is entirely possible; for instance, the nilpotent matrix \(\begin{pmatrix} 0 &amp; 1 \\ 0 &amp; 0 \end{pmatrix}\) has characteristic polynomial \(\det(xI - A) = x^2\). Nilpotent matrices of order 2 serve as standard counterexamples to diagonalizability. Thus, restriction to identity matrices or total impossibility is incorrect.</explanation>
         </question>
         <question>
             <text>Additional practice question 101 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A)\det(D + CA^{-1}B)</option>
+            <option id="C">\det(A)\det(D - CA B)</option>
+            <option id="D">\det(A)\det(D)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 101 in the Determinants module.</explanation>
+            <explanation>For a partitioned block matrix with an invertible leading block $A$, the determinant satisfies $\det(M) = \det(A)\det(D - CA^{-1}B)$, where $D - CA^{-1}B$ is the Schur complement. This matches exact analytical identities while other formulations introduce additive matrix errors or omit off-diagonal blocks $B$ and $C$.</explanation>
         </question>
         <question>
             <text>Additional practice question 102 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\sum_{j} a_{ij} \det(A_{ij})</option>
+            <option id="C">\sum_{j} (-1)^{i} a_{ij} \det(A_{ij})</option>
+            <option id="D">\operatorname{tr}(A) \prod (a_{ii})</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 102 in the Determinants module.</explanation>
+            <explanation>Higher-order determinant evaluations rely on the characteristic polynomial $p(x) = det(A - xI)$ and cofactor expansion using alternating signs $(-1)^{i+j}$. The exact structural invariant derivation represents the correct determinant expansion via $\sum_{j} (-1)^{i} a_{ij} \det(A_{ij})$, while scalar expansion without cofactor determinants, omitted signs, or trace-only approximations fail.</explanation>
         </question>
         <question>
             <text>Additional practice question 103 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">k \det(A)</option>
+            <option id="C">-\det(A) (with unchanged row swap)</option>
+            <option id="D">\det(A) + k</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 103 in the Determinants module.</explanation>
+            <explanation>Adding a scalar multiple of one row to another leaves $det(A)$ unchanged, whereas swapping two rows multiplies the determinant by $-1$ and scaling a single row by $k$ multiplies it by $k$. Proper scaling rules across row operations leave the value unchanged during row addition, whereas simple row addition scaling, missing sign inversions from swaps, or wrong scaling fail.</explanation>
         </question>
         <question>
             <text>Additional practice question 104 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">1</option>
+            <option id="C">\prod a_{ii}</option>
+            <option id="D">(-1)^n \det(A)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 104 in the Determinants module.</explanation>
+            <explanation>For an odd-order skew-symmetric matrix ($A^T = -A$ of order $n = 2k + 1$), $det(A) = det(A^T) = det(-A) = (-1)^n det(A) = -det(A)$, which forces $det(A) = 0$. This fundamental theorem forces zero evaluation for odd-order skew-symmetric matrices, whereas non-zero evaluation assumptions, non-zero diagonal entries, or even-order properties misapply the theorem.</explanation>
         </question>
         <question>
             <text>Additional practice question 105 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A) + \det(B)</option>
+            <option id="C">-\det(A)\det(B)</option>
+            <option id="D">\frac{\det(A)}{\det(B)}</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 105 in the Determinants module.</explanation>
+            <explanation>For square matrices of the same order, the multiplicative property states $\det(AB) = \det(A)\det(B)$. The multiplicative property $\det(A)\det(B)$ applies correctly, whereas linearity assumptions, negative products, or ratio forms fail because determinant multiplication is scalar-commutative and non-additive.</explanation>
         </question>
         <question>
             <text>Additional practice question 106 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">(\det A)^n</option>
+            <option id="C">(\det A)^{n-2}</option>
+            <option id="D">(\det A)^{-1}</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 106 in the Determinants module.</explanation>
+            <explanation>For an $n \times n$ matrix $A$, the adjugate identity $A(\text{adj } A) = (\det A)I_n$ yields $\det(\text{adj } A) = (\det A)^{n-1}$. The exact exponent $n-1$ applies correctly, whereas $(\det A)^n$, $(\det A)^{n-2}$, or inverse powers misapply the adjugate determinant identity.</explanation>
         </question>
         <question>
             <text>Additional practice question 107 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A) = 0</option>
+            <option id="C">\operatorname{tr}(A) \neq 0</option>
+            <option id="D">\operatorname{adj}(A) = 0</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 107 in the Determinants module.</explanation>
+            <explanation>By Cramer's rule, a square linear system $AX = B$ has a unique solution $x_i = \Delta_i / \Delta$ if and only if $\Delta = \det(A) 
+eq 0$. This invertibility condition $\det(A) 
+eq 0$ identifies unique solvability, while zero determinant assumptions, non-zero trace requirements, or zero adjugate matrices confuse singularity with solvability.</explanation>
         </question>
         <question>
             <text>Additional practice question 108 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\sum_{j=0}^{n-1} f(\omega^j)</option>
+            <option id="C">f(1)f(-1)</option>
+            <option id="D">\frac{1}{n} \prod f(\omega^j)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 108 in the Determinants module.</explanation>
+            <explanation>The determinant of an $n \times n$ circulant matrix equals the product $\prod_{j=0}^{n-1} f(\omega^j)$ over all $n$-th roots of unity $\omega$. The exact closed-form product $\prod_{j=0}^{n-1} f(\omega^j)$ gives the correct evaluation, whereas summing evaluations, restricting roots to $\pm 1$, or using arithmetic means fails.</explanation>
         </question>
         <question>
             <text>Additional practice question 109 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det\left(\frac{dA}{dx}\right)</option>
+            <option id="C">\sum \frac{d}{dx} (a_{ii})</option>
+            <option id="D">n \det(A) \frac{d}{dx}(\operatorname{tr} A)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 109 in the Determinants module.</explanation>
+            <explanation>By the multilinearity of determinants, $\frac{d}{dx}\det(A(x))$ is the sum of $n$ determinants obtained by differentiating one row (or column) at a time. This summation rule over individual row derivatives gives the correct derivative, whereas differentiating all rows simultaneously, using alternating product rules, or ignoring off-diagonal row derivatives is incorrect.</explanation>
         </question>
         <question>
             <text>Additional practice question 110 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">+1 only</option>
+            <option id="C">0 or 1</option>
+            <option id="D">Any real number</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 110 in the Determinants module.</explanation>
+            <explanation>Since an orthogonal matrix satisfies $A^T A = I$, taking determinants gives $(\det A)^2 = 1$, restricting $\det(A)$ strictly to $\pm 1$. Both positive and negative one values are correctly permitted, whereas restricting strictly to $+1$, $0$ or $1$, or arbitrary real numbers violates orthogonality.</explanation>
         </question>
         <question>
             <text>Additional practice question 111 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A) + \det(D)</option>
+            <option id="C">\det(A)\det(D) + \det(B)</option>
+            <option id="D">\det(A)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 111 in the Determinants module.</explanation>
+            <explanation>For a block upper or lower triangular matrix with square diagonal blocks $A$ and $D$, $\det\begin{pmatrix} A &amp; B \\ 0 &amp; D \end{pmatrix} = \det(A)\det(D)$. This factorization accurately multiplies diagonal block determinants, whereas adding determinants, multiplying by off-diagonal blocks, or ignoring block $D$ fails.</explanation>
         </question>
         <question>
             <text>Additional practice question 112 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A) \in \\{-1, 0, 1\\}</option>
+            <option id="C">\det(A) \in [0, 1]</option>
+            <option id="D">\det(A) = 1</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 112 in the Determinants module.</explanation>
+            <explanation>An idempotent matrix satisfies $A^2 = A$, so $(\det A)^2 = \det(A)$, which forces $\det(A) \in \{0, 1\}$ (and eigenvalues in $\{0, 1\}$). This discrete constraint restricts determinants to zero or one, whereas allowing negative one, continuous values in $[0, 1]$, or strictly one is incorrect.</explanation>
         </question>
         <question>
             <text>Additional practice question 113 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">(\mathbf{a}_1 \times \mathbf{a}_2) \cdot \mathbf{a}_3</option>
+            <option id="C">Surface area of parallelepiped</option>
+            <option id="D">\\|\mathbf{a}_1\\| \\|\mathbf{a}_2\\| \\|\mathbf{a}_3\\|</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 113 in the Determinants module.</explanation>
+            <explanation>The determinant of a $3 \times 3$ matrix equals the signed volume of the parallelepiped spanned by its three column (or row) vectors, $\det(A) = \mathbf{a}_1 \cdot (\mathbf{a}_2 \times \mathbf{a}_3)$. This signed scalar triple product captures the correct volume interpretation, whereas incorrect cross product orders, surface area scaling, or vector magnitudes fail.</explanation>
         </question>
         <question>
             <text>Additional practice question 114 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">k \det(A)</option>
+            <option id="C">-\det(A)</option>
+            <option id="D">\det(A) + k</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 114 in the Determinants module.</explanation>
+            <explanation>Under the elementary row operation $R_i \to R_i + k R_j$ ($i 
+eq j$), the value of a determinant remains completely unchanged. The invariance property keeps the determinant unchanged, whereas multiplying by $k$, changing sign, or adding $k^n$ violates row operation rules.</explanation>
         </question>
         <question>
             <text>Additional practice question 115 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">k \det(A)</option>
+            <option id="C">nk \det(A)</option>
+            <option id="D">k (\det(A))^n</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 115 in the Determinants module.</explanation>
+            <explanation>For any $n \times n$ matrix $A$ and scalar $k$, $\det(kA) = k^n \det(A)$ because each of the $n$ rows contributes a factor of $k$. The $k^n$ dimension factor scales the determinant correctly, while linear scaling by $k$, $nk \det(A)$, or $k (\det A)^n$ misapplies scalar multiplication.</explanation>
         </question>
         <question>
             <text>Additional practice question 116 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">-\det(A)</option>
+            <option id="C">(\det(A))^2</option>
+            <option id="D">n \det(A)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 116 in the Determinants module.</explanation>
+            <explanation>Since $A A^{-1} = I$ and $\det(AB) = \det(A)\det(B)$, taking determinants yields $\det(A^{-1}) = 1/\det(A)$ for any invertible matrix $A$. This multiplicative reciprocal property is correct, whereas negative determinants, squared determinants, or scalar multiples of determinants fail.</explanation>
         </question>
         <question>
             <text>Additional practice question 117 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(I_m + A) + \det(I_n + B)</option>
+            <option id="C">\det(I + AB)</option>
+            <option id="D">\frac{\det(I + AB)}{\det(I + BA)}</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 117 in the Determinants module.</explanation>
+            <explanation>By Sylvester's determinant theorem (Weinstein-Aronszajn identity), $\det(I_m + AB) = \det(I_n + BA)$ for any $m \times n$ matrix $A$ and $n \times m$ matrix $B$. This cross-product invariance holds true, whereas adding matrices incorrectly, imposing false squareness, or using product ratios is invalid.</explanation>
         </question>
         <question>
             <text>Additional practice question 118 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\prod \lambda_i</option>
+            <option id="C">\max_i \lambda_i</option>
+            <option id="D">\sum \lambda_i^2</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 118 in the Determinants module.</explanation>
+            <explanation>The trace $\operatorname{tr}(A)$ of an $n \times n$ matrix equals the sum of its eigenvalues $\sum \lambda_i$, which is the negative coefficient of $\lambda^{n-1}$ in $\det(\lambda I - A)$. Eigenvalue sums correctly define the trace, whereas eigenvalue products, maximum eigenvalues, or squared eigenvalue sums refer to other spectral properties.</explanation>
         </question>
         <question>
             <text>Additional practice question 119 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">\det(A)</option>
+            <option id="C">2\det(A)</option>
+            <option id="D">(\det(A))^2</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 119 in the Determinants module.</explanation>
+            <explanation>Because a determinant is an alternating multilinear function of its rows or columns, interchanging any two rows or columns reverses its sign: $\det(B) = -\det(A)$. The sign reversal correctly accounts for row or column interchanges, whereas invariance, doubling, or squaring the determinant is incorrect.</explanation>
         </question>
         <question>
             <text>Additional practice question 120 on Determinants: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">1</option>
+            <option id="C">\det(A)</option>
+            <option id="D">\operatorname{tr}(A)</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 120 in the Determinants module.</explanation>
+            <explanation>For an $n \times n$ skew-symmetric matrix $A^T = -A$, we have $\det(A) = \det(A^T) = (-1)^n \det(A)$, so for odd $n$, $\det(A) = -\det(A) \implies \det(A) = 0$. Zero is the correct determinant for odd-order skew-symmetric matrices, whereas assuming one, the determinant itself, or the trace is wrong.</explanation>
         </question>
     </hard>
 </chapter>

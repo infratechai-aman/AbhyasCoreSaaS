@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fafafc" />
+  <title>You're offline · AbhyasCore</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #fafafc; color: #0f172a;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px; text-align: center; box-sizing: border-box; }
+    img { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 8px 24px rgba(79,70,229,.15); }
+    h1 { font-size: 22px; margin: 24px 0 8px; }
+    p { font-size: 15px; line-height: 1.5; color: #475569; max-width: 320px; margin: 0 0 24px; }
+    button { min-height: 48px; padding: 0 28px; border: 0; border-radius: 14px; background: #4f46e5;
+      color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icons/icon-192.png" alt="AbhyasCore" />
+    <h1>You're offline</h1>
+    <p>AbhyasCore needs an internet connection. Check your Wi-Fi or mobile data, then try again.</p>
+    <button type="button" onclick="location.reload()">Try again</button>
+  </main>
+</body>
+</html>

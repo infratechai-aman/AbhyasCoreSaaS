@@ -5,285 +5,365 @@
             <text>The SI unit of magnetic dipole moment is ____.</text>
             <option id="A">A m^2</option>
             <option id="B">A/m</option>
+            <option id="C">A m</option>
+            <option id="D">T m^2</option>
             <answer>A</answer>
-            <explanation>Current x Area.</explanation>
+            <explanation>The magnetic dipole moment of a current loop is $m = I A$ (or $m = q_m \cdot 2l$ for a bar magnet), which gives the SI unit $\text{A m}^2$. This matches the dimensional formula $[I L^2]$, whereas $\text{A/m}$ is the unit of magnetic intensity $H$ or magnetization, $\text{A m}$ is pole strength, and $\text{T m}^2$ is magnetic flux.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q1.svg</explanationImage>
         </question>
         <question>
             <text>A bar magnet behaves like a ____ carrying current.</text>
             <option id="A">Solenoid</option>
             <option id="B">Straight wire</option>
+            <option id="C">Toroid</option>
+            <option id="D">Infinite plane sheet</option>
             <answer>A</answer>
-            <explanation>Equivalent magnetic field distribution.</explanation>
+            <explanation>By Ampere's equivalence principle, a finite current-carrying solenoid produces the same external axial and equatorial magnetic field pattern as a bar magnet of equal dipole moment, while a straight wire produces concentric circular field lines, a toroid confines its magnetic field inside its core without external poles, and an infinite plane sheet yields a uniform field.</explanation>
         </question>
         <question>
             <text>The magnetic field lines form ____ loops.</text>
             <option id="A">Continuous closed</option>
             <option id="B">Open</option>
+            <option id="C">Intersecting</option>
+            <option id="D">Terminating at poles</option>
             <answer>A</answer>
-            <explanation>No magnetic monopoles exist.</explanation>
+            <explanation>By Gauss's law for magnetism, $\oint \mathbf{B} \cdot d\mathbf{S} = 0$, isolated magnetic monopoles do not exist, so magnetic field lines have no start or end and always form continuous closed loops, whereas open lines or lines terminating at poles apply to electrostatic fields, and magnetic field lines never intersect because $\mathbf{B}$ has a unique direction at every point.</explanation>
         </question>
         <question>
             <text>Magnetic needle is used to find ____ of magnetic field.</text>
             <option id="A">Direction</option>
             <option id="B">Magnitude only</option>
+            <option id="C">Magnetic flux</option>
+            <option id="D">Spatial gradient</option>
             <answer>A</answer>
-            <explanation>Aligns with B-field lines.</explanation>
+            <explanation>A freely suspended magnetic needle experiences a restoring torque $\boldsymbol{\tau} = \mathbf{m} \times \mathbf{B}$ that aligns its magnetic axis along the local magnetic field vector $\mathbf{B}$ because the needle points tangentially along the field direction, whereas a single static alignment alone does not directly measure field magnitude, magnetic flux, or spatial gradient.</explanation>
         </question>
         <question>
             <text>The vertical plane passing through the magnetic axis of Earth is ____.</text>
             <option id="A">Magnetic Meridian</option>
             <option id="B">Geographic Meridian</option>
+            <option id="C">Magnetic Equator</option>
+            <option id="D">Geographic Equator</option>
             <answer>A</answer>
-            <explanation>Plane of interest for terrestrial magnetism.</explanation>
+            <explanation>In Earth's magnetism, the vertical plane passing through the magnetic axis (the line joining the magnetic north and south poles of a freely suspended magnet) is called the magnetic meridian, whereas the geographic meridian contains Earth's rotation axis, and the magnetic and geographic equators are planes perpendicular to those respective axes.</explanation>
         </question>
         <question>
             <text>The angle between magnetic meridian and geographic meridian is ____.</text>
             <option id="A">Magnetic Declination</option>
             <option id="B">Magnetic Inclination (Dip)</option>
+            <option id="C">Magnetic Latitude</option>
+            <option id="D">Angle of Deviation</option>
             <answer>A</answer>
-            <explanation>Value varies over Earth's surface.</explanation>
+            <explanation>Magnetic declination at any place on Earth is defined as the acute horizontal angle between the geographic meridian and the magnetic meridian, while magnetic inclination or dip is the angle between Earth's total magnetic field vector and the horizontal plane, and magnetic latitude or angle of deviation represent distinct quantities.</explanation>
         </question>
         <question>
             <text>The angle which the total magnetic field of Earth makes with the horizontal is ____.</text>
             <option id="A">Magnetic Inclination (Dip)</option>
             <option id="B">Declination</option>
+            <option id="C">Geographic Latitude</option>
+            <option id="D">Angle of Deviation</option>
             <answer>A</answer>
-            <explanation>Dip is 0 at magnetic equator and 90 at poles.</explanation>
+            <explanation>Magnetic inclination, also known as the angle of dip ($\delta$), is the angle that Earth's total magnetic field vector makes with the horizontal in the magnetic meridian, given by $\tan\delta = B_V / B_H$, whereas declination is the angle between the magnetic and geographic meridians, and geographic latitude or angle of deviation refer to different angles.</explanation>
         </question>
         <question>
             <text>Magnetic flux Φ through a surface is given by Φ = ____.</text>
             <option id="A">B . A (Dot product)</option>
             <option id="B">B × A</option>
+            <option id="C">B / A</option>
+            <option id="D">B^2 A</option>
             <answer>A</answer>
-            <explanation>B A cos θ.</explanation>
+            <explanation>Magnetic flux $\Phi$ through a surface of area vector $\mathbf{A}$ in a uniform magnetic field $\mathbf{B}$ is defined as the scalar dot product $\Phi = \mathbf{B} \cdot \mathbf{A} = B A \cos\theta$. The cross product $\mathbf{B} \times \mathbf{A}$ produces a vector rather than scalar flux, and $B / A$ or $B^2 A$ do not have the dimensions of magnetic flux.</explanation>
         </question>
         <question>
             <text>Materials which are weakly repelled by magnets are called ____.</text>
             <option id="A">Diamagnetic</option>
             <option id="B">Paramagnetic</option>
+            <option id="C">Ferromagnetic</option>
+            <option id="D">Ferrimagnetic</option>
             <answer>A</answer>
-            <explanation>Susceptibility is small and negative.</explanation>
+            <explanation>Diamagnetic materials are weakly repelled by external magnets and have a small negative susceptibility ($\chi &lt; 0$) because induced orbital magnetic moments oppose the applied field by Lenz's law. Paramagnetic, ferromagnetic, and ferrimagnetic materials are all attracted by magnets with positive susceptibility.</explanation>
         </question>
         <question>
             <text>Materials which are weakly attracted by magnets are called ____.</text>
             <option id="A">Paramagnetic</option>
             <option id="B">Ferromagnetic</option>
+            <option id="C">Diamagnetic</option>
+            <option id="D">Antiferromagnetic</option>
             <answer>A</answer>
-            <explanation>Susceptibility is small and positive.</explanation>
+            <explanation>Paramagnetic materials possess permanent atomic magnetic dipoles that partially align with an external field, resulting in weak attraction and a small positive susceptibility obeying Curie's law ($\chi \propto 1/T$). Ferromagnetic materials are strongly attracted, diamagnetic materials are weakly repelled, and antiferromagnetic materials show no net macroscopic attraction.</explanation>
         </question>
         <question>
             <text>Materials which are strongly attracted by magnets are called ____.</text>
             <option id="A">Ferromagnetic</option>
             <option id="B">Diamagnetic</option>
+            <option id="C">Paramagnetic</option>
+            <option id="D">Antiferromagnetic</option>
             <answer>A</answer>
-            <explanation>Possess domains of aligned moments.</explanation>
+            <explanation>Ferromagnetic materials contain magnetic domains with strongly aligned atomic dipole moments, causing strong attraction toward magnets and large positive susceptibility ($\chi \gg 1$). Diamagnetic substances are weakly repelled, paramagnetic substances are only weakly attracted, and antiferromagnetic substances have cancelling sublattice moments.</explanation>
         </question>
         <question>
             <text>The property by which a material loses magnetism when heated is related to ____.</text>
             <option id="A">Curie Temperature</option>
             <option id="B">Room Temperature</option>
+            <option id="C">Boiling Point</option>
+            <option id="D">Inversion Temperature</option>
             <answer>A</answer>
-            <explanation>Ferromagnetic becomes paramagnetic above Tc.</explanation>
+            <explanation>Above the Curie temperature ($T_c$), thermal agitation overcomes the interatomic exchange alignment of magnetic domains, causing a ferromagnetic material to lose its spontaneous magnetism and become paramagnetic. Room temperature, boiling point, and inversion temperature do not govern this magnetic phase transition.</explanation>
         </question>
         <question>
             <text>The relation between magnetic intensity H and field B in vacuum is B = ____.</text>
             <option id="A">μ₀ H</option>
             <option id="B">H / μ₀</option>
+            <option id="C">μ₀ / H</option>
+            <option id="D">μ₀ H²</option>
             <answer>A</answer>
-            <explanation>Straightforward scaling by permeability.</explanation>
+            <explanation>In vacuum (free space), magnetization $M = 0$, so the magnetic field $B$ is directly proportional to the magnetic intensity $H$ via $B = \mu_0 H$, where $\mu_0$ is the permeability of free space. Options like $H/\mu_0$, $\mu_0/H$, and $\mu_0 H^2$ fail dimensional analysis and misapply $\mu_0$.</explanation>
         </question>
         <question>
             <text>Susceptibility (χ) of diamagnetic substances is ____.</text>
             <option id="A">Small and Negative</option>
             <option id="B">Small and Positive</option>
+            <option id="C">Large and Positive</option>
+            <option id="D">Large and Negative</option>
             <answer>A</answer>
-            <explanation>Independent of temperature.</explanation>
+            <explanation>For diamagnetic substances, relative permeability $\mu_r = 1 + \chi$ is slightly less than $1$, so magnetic susceptibility $\chi$ is small and negative and remains nearly independent of temperature. Small positive applies to paramagnetic substances, large positive applies to ferromagnetic substances, and large negative does not hold for ordinary diamagnets.</explanation>
         </question>
         <question>
             <text>Susceptibility (χ) of paramagnetic substances varies with temp T as ____.</text>
             <option id="A">χ ∝ 1/T (Curie Law)</option>
             <option id="B">χ ∝ T</option>
+            <option id="C">χ ∝ T²</option>
+            <option id="D">Independent of T</option>
             <answer>A</answer>
-            <explanation>Inversely proportional to absolute temperature.</explanation>
+            <explanation>According to Curie's law, the magnetic susceptibility of a paramagnetic substance varies inversely with absolute temperature $T$ as $\chi = C/T$ ($\chi \propto 1/T$), since thermal agitation opposes dipole alignment. Direct proportionality contradicts thermal randomization, while temperature independence applies to diamagnetic substances.</explanation>
         </question>
         <question>
             <text>Gauss's Law for magnetism states that net magnetic flux through any closed surface is ____.</text>
             <option id="A">Zero</option>
             <option id="B">μ₀ x I</option>
+            <option id="C">q_enc / ε₀</option>
+            <option id="D">μ₀ m_enc</option>
             <answer>A</answer>
-            <explanation>Confirmed by non-existence of monopoles.</explanation>
+            <explanation>Gauss's law for magnetism states that $\oint \vec{B} \cdot d\vec{A} = 0$ through any closed Gaussian surface because magnetic field lines form closed loops and isolated magnetic monopoles do not exist. Terms involving $\mu_0 I$ come from Ampere's circuital law, $q_{enc}/\varepsilon_0$ is electrostatic Gauss's law, and others assume magnetic monopoles.</explanation>
         </question>
         <question>
             <text>Earth's magnetic field at the poles is ____.</text>
             <option id="A">Vertical</option>
             <option id="B">Horizontal</option>
+            <option id="C">Inclined at 45° to the horizontal</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Dip angle is 90°.</explanation>
+            <explanation>At the magnetic poles of the Earth, the magnetic field lines enter or leave perpendicular to the surface, making the angle of dip $90^\circ$. Hence the magnetic field is purely vertical, whereas at the magnetic equator it is horizontal.</explanation>
         </question>
         <question>
             <text>Earth's magnetic field at the magnetic equator is ____.</text>
             <option id="A">Horizontal</option>
             <option id="B">Vertical</option>
+            <option id="C">Inclined at 45° to the surface</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Dip angle is 0°.</explanation>
+            <explanation>At the magnetic equator, Earth's magnetic field lines run parallel to the surface, so the angle of dip is $\delta = 0^\circ$ and the vertical component $B_V = B \sin\delta = 0$. Therefore the field is purely horizontal, unlike at the poles where it is vertical.</explanation>
         </question>
         <question>
             <text>Relative permeability μ_r is related to χ by μ_r = ____.</text>
             <option id="A">1 + χ</option>
             <option id="B">1 - χ</option>
+            <option id="C">χ - 1</option>
+            <option id="D">1 / χ</option>
             <answer>A</answer>
-            <explanation>Sum of vacuum and material contributions.</explanation>
+            <explanation>Since the total magnetic field inside a linear medium is $B = \mu_0(H + M) = \mu_0(1 + \chi)H$ and $B = \mu_0\mu_r H$, we obtain the fundamental relation $\mu_r = 1 + \chi$. Expressions like $1 - \chi$ and $\chi - 1$ have incorrect signs.</explanation>
         </question>
         <question>
             <text>Which element is used to make permanent magnets?</text>
             <option id="A">Steel / Alnico</option>
             <option id="B">Soft iron</option>
+            <option id="C">Copper</option>
+            <option id="D">Bismuth</option>
             <answer>A</answer>
-            <explanation>Requires high retentivity and high coercivity.</explanation>
+            <explanation>Permanent magnets require materials with high retentivity, high coercivity, and high permeability so they retain magnetization against stray fields. Steel and Alnico satisfy these conditions, whereas soft iron has very low coercivity and copper or bismuth are non-ferromagnetic.</explanation>
         </question>
         <question>
             <text>Which element is used for making cores of transformers?</text>
             <option id="A">Soft iron</option>
             <option id="B">Steel</option>
+            <option id="C">Alnico</option>
+            <option id="D">Copper</option>
             <answer>A</answer>
-            <explanation>Requires high retentivity but low coercivity (low hysteresis loss).</explanation>
+            <explanation>Transformer cores undergo rapid alternating magnetization cycles, so they need high permeability, low retentivity, and low coercivity to minimize hysteresis loss. Soft iron has a narrow hysteresis loop and meets these criteria, unlike steel or Alnico which exhibit large hysteresis losses.</explanation>
         </question>
         <question>
             <text>Magnetic dipole moment is a ____ quantity.</text>
             <option id="A">Vector</option>
             <option id="B">Scalar</option>
+            <option id="C">Dimensionless</option>
+            <option id="D">Rank-two tensor</option>
             <answer>A</answer>
-            <explanation>Directed from South to North pole inside magnet.</explanation>
+            <explanation>Magnetic dipole moment $\mathbf{m} = m_{\text{pole}}\,\mathbf{l}$ (or $\mathbf{m} = I\mathbf{A}$) has both magnitude and a well-defined direction from the South pole to the North pole inside a magnet. Hence it is a vector quantity rather than a scalar or dimensionless quantity.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q22.svg</explanationImage>
         </question>
         <question>
             <text>Potential energy of a bar magnet in uniform field B is U = ____.</text>
             <option id="A">-m . B</option>
             <option id="B">m × B</option>
+            <option id="C">m . B</option>
+            <option id="D">-m × B</option>
             <answer>A</answer>
-            <explanation>U = -mB cos θ.</explanation>
+            <explanation>The magnetic potential energy of a dipole of moment $\mathbf{m}$ in a uniform field $\mathbf{B}$ is $U = -\mathbf{m} \cdot \mathbf{B} = -mB\cos\theta$, which is minimum when $\mathbf{m}$ aligns with $\mathbf{B}$. Expressions with $+\mathbf{m} \cdot \mathbf{B}$ have the wrong sign and cross products represent torque rather than scalar energy.</explanation>
         </question>
         <question>
             <text>Torque on a bar magnet in uniform B is τ = ____.</text>
             <option id="A">m × B</option>
             <option id="B">m . B</option>
+            <option id="C">-m . B</option>
+            <option id="D">B × m</option>
             <answer>A</answer>
-            <explanation>τ = mB sin θ.</explanation>
+            <explanation>A magnetic dipole placed in a uniform magnetic field $\mathbf{B}$ experiences a restoring torque $\boldsymbol{\tau} = \mathbf{m} \times \mathbf{B}$ of magnitude $mB\sin\theta$ tending to align $\mathbf{m}$ with $\mathbf{B}$. Reversing the cross product reverses the direction, and dot products give scalar energy rather than torque.</explanation>
         </question>
         <question>
             <text>Superconductors exhibit perfect ____ magnetism.</text>
             <option id="A">Dia</option>
             <option id="B">Para</option>
+            <option id="C">Ferro</option>
+            <option id="D">Anti-ferro</option>
             <answer>A</answer>
-            <explanation>Complete expulsion of magnetic field.</explanation>
+            <explanation>Superconductors exhibit perfect diamagnetism with Meissner effect, totally expelling magnetic flux (\(\chi = -1\)). Paramagnetic and ferromagnetic materials exhibit positive susceptibility, making diamagnetism unique to superconductors.</explanation>
         </question>
         <question>
             <text>Hysteresis loop area represents ____ per cycle per unit volume.</text>
             <option id="A">Energy loss (Heat)</option>
             <option id="B">Magnetization</option>
+            <option id="C">Retentivity</option>
+            <option id="D">Magnetic intensity</option>
             <answer>A</answer>
-            <explanation>Work done in one full magnetization cycle.</explanation>
+            <explanation>The area of the hysteresis (\(B-H\)) loop represents thermal energy dissipated per unit volume in one full cycle of magnetization and demagnetization. This energy loss arises due to domain wall friction and irreversible atomic dipole rotations.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q26.svg</explanationImage>
         </question>
         <question>
             <text>Retentivity is the magnetism remaining in a specimen when H is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Saturation</option>
+            <option id="D">Negative</option>
             <answer>A</answer>
-            <explanation>Intercept on B-axis in hysteresis loop.</explanation>
+            <explanation>Retentivity (or remanence) is the residual magnetic flux density remaining in a ferromagnetic specimen when the applied external magnetic intensity \(H\) is reduced to zero. It measures the permanent memory or magnetization capacity of the magnetic material.</explanation>
         </question>
         <question>
             <text>Coercivity is the reverse H required to make B ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Constant</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Intercept on H-axis.</explanation>
+            <explanation>Coercivity is defined as the magnitude of the reverse magnetic intensity \(H\) required to completely demagnetize the specimen, making the net magnetic flux density \(B\) equal to zero. High coercivity indicates magnetically hard materials like alnico.</explanation>
         </question>
         <question>
             <text>Magnetic flux unit Weber is equivalent to ____.</text>
             <option id="A">Tesla - meter^2</option>
             <option id="B">Tesla / meter</option>
+            <option id="C">Tesla × meter</option>
+            <option id="D">Tesla / meter^2</option>
             <answer>A</answer>
-            <explanation>Φ = BA.</explanation>
+            <explanation>Magnetic flux is given by \(\Phi = B \cdot A\), where magnetic field \(B\) is measured in Tesla (T) and area \(A\) in square meters (\(\text{m}^2\)). Therefore, one Weber is equivalent to \(\text{T} \cdot \text{m}^2\), representing total magnetic field lines.</explanation>
         </question>
         <question>
             <text>Current loop as magnetic dipole: m = ____.</text>
             <option id="A">I * A</option>
             <option id="B">I / A</option>
+            <option id="C">I^2 * A</option>
+            <option id="D">I / A^2</option>
             <answer>A</answer>
-            <explanation>Ampere-turns area product.</explanation>
+            <explanation>The magnetic dipole moment \(m\) of a planar current loop carrying current \(I\) with area vector \(A\) is given by \(m = I A\). For a coil with \(N\) turns, the dipole moment scales as \(m = N I A\), directing normal to the loop area.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q30.svg</explanationImage>
         </question>
         <question>
             <text>Unit of Intensity of Magnetization (M) is ____.</text>
             <option id="A">A/m</option>
             <option id="B">A m</option>
+            <option id="C">A/m^2</option>
+            <option id="D">A m^2</option>
             <answer>A</answer>
-            <explanation>Magnetic moment per unit volume.</explanation>
+            <explanation>Intensity of Magnetization (\(M\)) is defined as the magnetic dipole moment per unit volume. Since moment has units \(\text{A}\cdot\text{m}^2\) and volume has \(\text{m}^3\), the SI unit simplifies to \(\text{A/m}\), identical to magnetic field intensity \(H\).</explanation>
         </question>
         <question>
             <text>Unit of Magnetic Field Strength (H) is ____.</text>
             <option id="A">A/m</option>
             <option id="B">Tesla</option>
+            <option id="C">Weber</option>
+            <option id="D">A/m^2</option>
             <answer>A</answer>
-            <explanation>Magnetomotive force per unit length.</explanation>
+            <explanation>Magnetic field strength or magnetizing field \(H\) is measured in Ampere per meter (\(\text{A/m}\)), representing the magnetomotive force per unit length in a solenoid or current configuration. Tesla is the unit for magnetic flux density \(B\).</explanation>
         </question>
         <question>
             <text>Effective length of a bar magnet is ____ than its geometric length.</text>
             <option id="A">Smaller (approx 0.84)</option>
             <option id="B">Larger</option>
+            <option id="C">Equal</option>
+            <option id="D">Double</option>
             <answer>A</answer>
-            <explanation>Poles are slightly inside the ends.</explanation>
+            <explanation>The effective length (\(l\)) of a bar magnet is the separation between its magnetic poles, which lie slightly inward from the geometrical ends. Typically, the ratio of effective length to geometric length is approximately \(0.84\) or \(\frac{5}{6}\).</explanation>
         </question>
         <question>
             <text>Magnetic field at axial point of short magnet B_axial = ____.</text>
             <option id="A">μ₀ 2m / 4πr^3</option>
             <option id="B">μ₀ m / 4πr^3</option>
+            <option id="C">μ₀ 4m / 4πr^3</option>
+            <option id="D">μ₀ m / 4πr^2</option>
             <answer>A</answer>
-            <explanation>Fall off as 1/r^3 for dipoles.</explanation>
+            <explanation>Using the Biot-Savart law or dipole potential derivation, the magnetic field at an axial point of a short bar magnet at distance \(r\) is given by \(B_{\text{axial}} = \frac{\mu_0 2m}{4\pi r^3}\). The inverse-cube distance dependence is characteristic of magnetic and electric dipoles.</explanation>
         </question>
         <question>
             <text>Magnetic field at equatorial point of short magnet B_equa = ____.</text>
             <option id="A">μ₀ m / 4πr^3</option>
             <option id="B">μ₀ 2m / 4πr^3</option>
+            <option id="C">μ₀ m / 4πr^2</option>
+            <option id="D">μ₀ 3m / 4πr^3</option>
             <answer>A</answer>
-            <explanation>Half of axial value at same distance.</explanation>
+            <explanation>The magnetic field at an equatorial point of a short bar magnet at distance \(r\) is \(B_{\text{equa}} = \frac{\mu_0 m}{4\pi r^3}\), which is exactly half of the axial magnetic field at the same distance \(B_{\text{axial}} = 2 B_{\text{equa}}\).</explanation>
         </question>
         <question>
             <text>Relation between total field B, horizontal Bh and vertical Bv is B = ____.</text>
             <option id="A">√(Bh^2 + Bv^2)</option>
             <option id="B">Bh + Bv</option>
+            <option id="C">Bh - Bv</option>
+            <option id="D">Bv^2 / Bh</option>
             <answer>A</answer>
-            <explanation>Vector summation components.</explanation>
+            <explanation>The Earth's total magnetic field \(B\) resolves into orthogonal horizontal (\(B_h\)) and vertical (\(B_v\)) components. By vector addition, \(B = \sqrt{B_h^2 + B_v^2}\), accounting for the angle of dip at any given geographic location.</explanation>
         </question>
         <question>
             <text>Tan Dip (δ) = ____.</text>
             <option id="A">Bv / Bh</option>
             <option id="B">Bh / Bv</option>
+            <option id="C">Bv × Bh</option>
+            <option id="D">Bh^2 / Bv</option>
             <answer>A</answer>
-            <explanation>Ratio of vertical to horizontal components.</explanation>
+            <explanation>The angle of dip \(\delta\) is the angle made by the Earth's total magnetic field vector with the horizontal. From trigonometric resolution, \(\tan\delta = \frac{B_v}{B_h}\), where \(B_v\) is vertical component and \(B_h\) is horizontal component.</explanation>
         </question>
         <question>
             <text>A compass needle will point towards ____ at geographic poles.</text>
             <option id="A">Magnetic poles (offset)</option>
             <option id="B">North-South</option>
+            <option id="C">Geographic poles</option>
+            <option id="D">Equator</option>
             <answer>A</answer>
-            <explanation>Magnetic poles are not coincident with geog. poles.</explanation>
+            <explanation>At the geographic poles, a freely suspended magnetic compass needle points towards the Earth's magnetic poles, which are offset from the geographic rotation axes by an angle of declination, rather than aligning strictly with true north.</explanation>
         </question>
         <question>
             <text>Do magnetic field lines intersect?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Sometimes</option>
+            <option id="D">At poles only</option>
             <answer>A</answer>
-            <explanation>Would imply two directions at one point.</explanation>
+            <explanation>Magnetic field lines never intersect each other because an intersection point would imply two distinct tangent directions for magnetic field vector at a single point, violating the uniqueness of magnetic induction.</explanation>
         </question>
         <question>
             <text>Work done in rotating magnet from angle θ1 to θ2: W = ____.</text>
             <option id="A">mB (cos θ1 - cos θ2)</option>
             <option id="B">mB (sin θ2 - sin θ1)</option>
+            <option id="C">mB (cos θ2 - cos θ1)</option>
+            <option id="D">2mB cos θ1</option>
             <answer>A</answer>
-            <explanation>Change in potential energy.</explanation>
+            <explanation>The work done in rotating a magnetic dipole of moment \(m\) in uniform field \(B\) from angle \(\theta_1\) to \(\theta_2\) is equal to the change in potential energy, given by \(W = U_2 - U_1 = mB(\cos\theta_1 - \cos\theta_2)\).</explanation>
         </question>
     </easy>
     <medium>
@@ -291,282 +371,362 @@
             <text>Magnetic intensity H at the center of a circular current loop is H = ____.</text>
             <option id="A">nI / 2r</option>
             <option id="B">μ₀nI / 2r</option>
+            <option id="C">nI / r</option>
+            <option id="D">μ₀nI / r</option>
             <answer>A</answer>
-            <explanation>H = B / μ₀.</explanation>
+            <explanation>The magnetic field at the center of a circular coil with \(n\) turns and radius \(r\) is \(B = \frac{\mu_0 n I}{2r}\). Since magnetic intensity is defined as \(H = \frac{B}{\mu_0}\), dividing by \(\mu_0\) yields \(H = \frac{n I}{2r}\).</explanation>
         </question>
         <question>
             <text>Curie-Weiss Law for ferromagnetic substances above Tc is χ = ____.</text>
             <option id="A">C / (T - Tc)</option>
             <option id="B">C / T</option>
+            <option id="C">C (T - Tc)</option>
+            <option id="D">C / (T + Tc)</option>
             <answer>A</answer>
-            <explanation>Modified Curie Law for ferromagnets.</explanation>
+            <explanation>According to the Curie-Weiss Law, ferromagnetic materials above their Curie temperature \(T_c\) transition to paramagnetic behavior, where magnetic susceptibility follows \(\chi = \frac{C}{T - T_c}\), with \(C\) being the Curie constant.</explanation>
         </question>
         <question>
             <text>For a solenoid, B = μ₀ (H + M). This shows B is sum of ____ and ____.</text>
             <option id="A">External, Inner alignment</option>
             <option id="B">Electric, Nuclear</option>
+            <option id="C">Orbital, Spin</option>
+            <option id="D">Induced, Permanent</option>
             <answer>A</answer>
-            <explanation>Contribution from current and bound currents.</explanation>
+            <explanation>In a magnetized solenoid, the total magnetic induction \(B = \mu_0(H + M)\) accounts for contributions from both the external magnetizing field \(H\) (due to free current) and the internal atomic alignment \(M\) (due to bound magnetization currents).</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q43.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic moment of a atom in Bohr model is m = n * ____.</text>
             <option id="A">μ_B (Bohr Magneton)</option>
             <option id="B">e/m</option>
+            <option id="C">μ₀ μ_B</option>
+            <option id="D">eB / 2m</option>
             <answer>A</answer>
-            <explanation>Quantization of magnetic moment.</explanation>
+            <explanation>In the Bohr model, the magnetic moment of an electron orbiting a nucleus is quantized in terms of the Bohr Magneton \(\mu_B = \frac{e\hbar}{2m_e}\). The atomic magnetic moment is expressed as an integer multiple \(n\) of \(\mu_B\).</explanation>
         </question>
         <question>
             <text>Which of the following has constant susceptibility regardless of T?</text>
             <option id="A">Diamagnetic</option>
             <option id="B">Paramagnetic</option>
+            <option id="C">Ferromagnetic</option>
+            <option id="D">Ferrimagnetic</option>
             <answer>A</answer>
-            <explanation>Fundamental diamagnetism is a universal property.</explanation>
+            <explanation>Diamagnetic susceptibility arises from orbital motion adjustments under external fields and is nearly independent of absolute temperature \(T\). In contrast, paramagnetic and ferromagnetic susceptibilities follow temperature-dependent Curie or Curie-Weiss laws.</explanation>
         </question>
         <question>
             <text>At poles, the horizontal component Bh of Earth's field is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Equal to Bv</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Total field is vertical.</explanation>
+            <explanation>At the magnetic poles, the angle of dip \(\delta = 90^\circ\). The horizontal component of Earth's magnetic field is given by \(B_h = B \cos(90^\circ) = 0\), meaning the entire magnetic field acts vertically downward.</explanation>
         </question>
         <question>
             <text>At magnetic equator, the vertical component Bv is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Equal to Bh</option>
+            <option id="D">Half of Bh</option>
             <answer>A</answer>
-            <explanation>Total field is horizontal.</explanation>
+            <explanation>At the magnetic equator, the angle of dip \(\delta = 0^\circ\). The vertical component of Earth's magnetic field is given by \(B_v = B \sin(0^\circ) = 0\), meaning the total magnetic field is completely horizontal.</explanation>
         </question>
         <question>
             <text>Points having same declination are joined by ____ lines.</text>
             <option id="A">Isogonic</option>
             <option id="B">Isoclinic</option>
+            <option id="C">Agonic</option>
+            <option id="D">Aclinic</option>
             <answer>A</answer>
-            <explanation>Standard terminology in maps.</explanation>
+            <explanation>Isogonic lines are imaginary contour lines on geographical maps connecting points that have the same magnetic declination. Conversely, isoclinic lines connect points having the same angle of dip.</explanation>
         </question>
         <question>
             <text>Points having same dip are joined by ____ lines.</text>
             <option id="A">Isoclinic</option>
             <option id="B">Isothetic</option>
+            <option id="C">Isogonic</option>
+            <option id="D">Isodynamic</option>
             <answer>A</answer>
-            <explanation>Standard terminology in maps.</explanation>
+            <explanation>Lines joining places on Earth with the same magnetic dip (inclination) angle are called isoclinic lines, analogous to isotherms for temperature. Isogonic lines join points of equal magnetic declination, while isodynamic lines join points of equal horizontal magnetic intensity.</explanation>
         </question>
         <question>
             <text>Points having zero dip (magnetic equator) are joined by ____ line.</text>
             <option id="A">Aclinic</option>
             <option id="B">Agonic</option>
+            <option id="C">Isoclinic</option>
+            <option id="D">Isogonic</option>
             <answer>A</answer>
-            <explanation>Prefix 'a' means zero.</explanation>
+            <explanation>The magnetic equator is the locus of points where the Earth's magnetic field is purely horizontal, giving zero dip angle ($\delta = 0^\circ$), and this line is called the aclinic line. Agonic lines instead connect points of zero magnetic declination, while isoclinic lines connect points of equal nonzero dip.</explanation>
         </question>
         <question>
             <text>Points having zero declination are joined by ____ line.</text>
             <option id="A">Agonic</option>
             <option id="B">Aclinic</option>
+            <option id="C">Isogonic</option>
+            <option id="D">Isoclinic</option>
             <answer>A</answer>
-            <explanation>Prefix 'a' means zero.</explanation>
+            <explanation>An agonic line connects geographical locations where magnetic declination is zero ($\theta = 0^\circ$), meaning magnetic north aligns with true geographic north. In contrast, an aclinic line corresponds to zero dip angle and an isogonic line connects points of equal nonzero declination.</explanation>
         </question>
         <question>
             <text>A permanent magnet is characterized by ____ retentivity and ____ coercivity.</text>
             <option id="A">High, High</option>
             <option id="B">High, Low</option>
+            <option id="C">Low, High</option>
+            <option id="D">Low, Low</option>
             <answer>A</answer>
-            <explanation>To stay magnetized despite external fields.</explanation>
+            <explanation>A permanent magnet must retain strong magnetization after the magnetizing field is removed (high retentivity) and resist demagnetization from stray fields or mechanical shock (high coercivity). Materials with high retentivity but low coercivity, like soft iron, are suited for electromagnets rather than permanent magnets.</explanation>
         </question>
         <question>
             <text>The magnetic field lines are perpendicular to the surface of ____.</text>
             <option id="A">Equipotential magnetic surface</option>
             <option id="B">Current loop</option>
+            <option id="C">Diamagnetic slab</option>
+            <option id="D">Current-carrying solenoid</option>
             <answer>A</answer>
-            <explanation>Analogous to electrostatics.</explanation>
+            <explanation>In a current-free region where a scalar magnetic potential $V_m$ is defined via $\mathbf{H} = -\nabla V_m$, magnetic field lines are everywhere perpendicular to equipotential magnetic surfaces. A current loop or solenoid carries free currents where $\nabla \times \mathbf{B} \neq 0$, so field lines need not be orthogonal to its surface.</explanation>
         </question>
         <question>
             <text>Is it possible to isolate a magnetic North pole?</text>
             <option id="A">No (Monopoles don't exist yet)</option>
             <option id="B">Yes</option>
+            <option id="C">Only above the Curie temperature</option>
+            <option id="D">Only by cutting a bar magnet at its neutral point</option>
             <answer>A</answer>
-            <explanation>Broken magnets always have two poles.</explanation>
+            <explanation>According to Gauss's law for magnetism ($\nabla \cdot \mathbf{B} = 0$), magnetic field lines always form closed loops and isolated magnetic monopoles do not exist. Breaking a magnet or heating it above the Curie temperature never isolates a single North pole, as each piece forms a dipole or loses ferromagnetism.</explanation>
         </question>
         <question>
             <text>Intensity of magnetization M = m_net / ____.</text>
             <option id="A">Volume</option>
             <option id="B">Area</option>
+            <option id="C">Length</option>
+            <option id="D">Mass</option>
             <answer>A</answer>
-            <explanation>Definition of polarization density in magnetism.</explanation>
+            <explanation>Intensity of magnetization $M$ is defined as the net magnetic dipole moment induced per unit volume of the specimen: $M = m_{\text{net}} / V$, with SI unit $\text{A}\cdot\text{m}^{-1}$. Dividing $m_{\text{net}}$ ($\text{A}\cdot\text{m}^2$) by area, length, or mass fails to yield the dimensions of magnetization.</explanation>
         </question>
         <question>
             <text>Magnetic Field B is related to H by B = μ₀(H + M). For linear material B = μ₀μ_r H. χ = ____.</text>
             <option id="A">M/H</option>
             <option id="B">B/H</option>
+            <option id="C">H/M</option>
+            <option id="D">M/B</option>
             <answer>A</answer>
-            <explanation>Definition of susceptibility.</explanation>
+            <explanation>For a linear isotropic magnetic medium, magnetization is proportional to magnetizing intensity, $M = \chi H$, so magnetic susceptibility is $\chi = M/H$ (dimensionless). The ratio $B/H = \mu_0(1 + \chi) = \mu_0 \mu_r$ gives absolute permeability $\mu$ rather than susceptibility $\chi$.</explanation>
         </question>
         <question>
             <text>Neutral point in magnetic field is a point where B_ext is ____ B_earth_h.</text>
             <option id="A">Equal and opposite to</option>
             <option id="B">Parallel to</option>
+            <option id="C">Perpendicular to</option>
+            <option id="D">Twice the magnitude of</option>
             <answer>A</answer>
-            <explanation>Net horizontal field is zero.</explanation>
+            <explanation>A neutral point in a magnetic field setup occurs where the external magnetic field is equal in magnitude and opposite in direction to the horizontal component of Earth's magnetic field ($B_{\text{earth\_h}}$), making the net horizontal field zero. Parallel or perpendicular fields cannot cancel $B_{\text{earth\_h}}$.</explanation>
         </question>
         <question>
             <text>A magnet of moment m is cut into two equal halves along its length. New moment is ____.</text>
             <option id="A">m/2</option>
             <option id="B">m</option>
+            <option id="C">m/4</option>
+            <option id="D">2m</option>
             <answer>A</answer>
-            <explanation>Pole strength halved, length same.</explanation>
+            <explanation>When a magnet of magnetic moment $m = q_m l$ is cut into two equal halves along its length, each piece has half the original pole strength ($q_m/2$) while its magnetic length $l$ remains unchanged, making the new dipole moment $m/2$. Options like $m/4$ or $m$ confuse halving one parameter with halving both or neither.</explanation>
         </question>
         <question>
             <text>A magnet of moment m is cut into two equal halves perpendicular to length. New moment is ____.</text>
             <option id="A">m/2</option>
             <option id="B">m</option>
+            <option id="C">m/4</option>
+            <option id="D">2m</option>
             <answer>A</answer>
-            <explanation>Length halved, pole strength same.</explanation>
+            <explanation>When a bar magnet is cut into two equal halves perpendicular to its length, the magnetic length of each piece becomes $l/2$ while the pole strength $q_m$ remains unchanged, giving a new magnetic moment $m' = q_m(l/2) = m/2$. Keeping $m$ unchanged ignores the halved dipole separation.</explanation>
         </question>
         <question>
             <text>Time period of oscillation of a magnet in B is T = ____.</text>
             <option id="A">2π √(I / mB)</option>
             <option id="B">2π √(mB / I)</option>
+            <option id="C">2π (I / mB)</option>
+            <option id="D">2π √(I B / m)</option>
             <answer>A</answer>
-            <explanation>Where I is moment of inertia.</explanation>
+            <explanation>The time period of small-angle oscillation of a bar magnet of moment of inertia $I$ and magnetic moment $m$ in a uniform magnetic field $B$ is $T = 2\pi\sqrt{I/(mB)}$, derived from the restoring torque $\tau = -mB\theta$. Inverting the ratio inside the square root or omitting the square root is dimensionally incorrect.</explanation>
         </question>
         <question>
             <text>Property of liquid oxygen in magnetic field:</text>
             <option id="A">Paramagnetic (attracted to poles)</option>
             <option id="B">Diamagnetic</option>
+            <option id="C">Ferromagnetic</option>
+            <option id="D">Non-magnetic insulator</option>
             <answer>A</answer>
-            <explanation>Classic demonstration of paramagnetism.</explanation>
+            <explanation>Liquid oxygen is paramagnetic due to the presence of unpaired electrons in its molecular orbitals, causing it to be noticeably attracted toward regions of strong magnetic field poles. Diamagnetic substances are repelled.</explanation>
         </question>
         <question>
             <text>Meissner effect is associated with ____.</text>
             <option id="A">Superconductors</option>
             <option id="B">Ferromagnets</option>
+            <option id="C">Paramagnets</option>
+            <option id="D">Dielectrics</option>
             <answer>A</answer>
-            <explanation>Exclusion of magnetic flux.</explanation>
+            <explanation>The Meissner effect is the complete expulsion of magnetic flux from the interior of a superconductor as it transitions into the superconducting state, exhibiting perfect diamagnetism ($\chi = -1$). Ferromagnets concentrate flux.</explanation>
         </question>
         <question>
             <text>Relative permeability of diamagnetic substance is ____.</text>
             <option id="A">0 &lt; μ_r &lt; 1</option>
             <option id="B">μ_r &gt; 1</option>
+            <option id="C">μ_r = 1</option>
+            <option id="D">μ_r \le 0</option>
             <answer>A</answer>
-            <explanation>Substance tends to expel the field.</explanation>
+            <explanation>For diamagnetic substances, the relative permeability $\mu_r$ is slightly less than unity ($0 &lt; \mu_r &lt; 1$) and susceptibility is negative, causing them to expel magnetic field lines. Ferromagnetic substances have $\mu_r \gg 1$.</explanation>
         </question>
         <question>
             <text>Susceptibility of a vacuum is ____.</text>
             <option id="A">Zero</option>
             <option id="B">One</option>
+            <option id="C">Negative unity</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>No material to magnetize.</explanation>
+            <explanation>Vacuum has no matter to be polarized by a magnetic field, so its magnetic susceptibility $\chi$ is identically zero. Relative permeability of vacuum is exactly one, but susceptibility is zero.</explanation>
         </question>
         <question>
             <text>The value of magnetic dip at the magnetic equator is ____.</text>
             <option id="A">0°</option>
             <option id="B">90°</option>
+            <option id="C">45°</option>
+            <option id="D">180°</option>
             <answer>A</answer>
-            <explanation>Field is purely horizontal.</explanation>
+            <explanation>At the magnetic equator, the Earth's magnetic field lines are completely horizontal, making the angle of dip (inclination) equal to $0^\circ$. At the magnetic poles, the dip angle is $90^\circ$.</explanation>
         </question>
         <question>
             <text>Soft iron is used in making electromagnets because of ____ retentivity and ____ coercivity.</text>
             <option id="A">High, Low</option>
             <option id="B">Low, High</option>
+            <option id="C">High, High</option>
+            <option id="D">Low, Low</option>
             <answer>A</answer>
-            <explanation>Easy to magnetize and demagnetize.</explanation>
+            <explanation>Soft iron is ideal for electromagnets because it has high retentivity for strong magnetization and low coercivity so it can be easily and rapidly demagnetized when the current is switched off. High coercivity would cause permanent residual magnetism.</explanation>
         </question>
         <question>
             <text>Which material is used for electromagnetic shielding?</text>
             <option id="A">Soft iron / Permalloy</option>
             <option id="B">Copper</option>
+            <option id="C">Aluminum</option>
+            <option id="D">Wood</option>
             <answer>A</answer>
-            <explanation>High permeability 'shunts' field lines.</explanation>
+            <explanation>Soft iron and permalloy possess very high magnetic permeability, which allows them to act as magnetic shunts that divert external magnetic field lines around shielded volumes. Copper is non-magnetic and shields via eddy currents against alternating fields rather than static shunting.</explanation>
         </question>
         <question>
             <text>Tangent Galvanometer works on ____ principle.</text>
             <option id="A">Tangent Law: B = Bh tan θ</option>
             <option id="B">Lorentz Law</option>
+            <option id="C">Faraday's Law</option>
+            <option id="D">Coulomb's Law of Magnetism</option>
             <answer>A</answer>
-            <explanation>Used to measure current using Earth's field.</explanation>
+            <explanation>A Tangent Galvanometer operates on the Tangent Law of magnetism, stating that $B = B_h \tan\theta$, where $\theta$ is the deflection angle of the magnetic needle in combined orthogonal fields. Lorentz force law governs moving charges in magnetic fields generally.</explanation>
         </question>
         <question>
             <text>If a magnet is broken into pieces, each piece is a ____ magnet.</text>
             <option id="A">Complete</option>
             <option id="B">Partial (one pole)</option>
+            <option id="C">Non-magnetic</option>
+            <option id="D">Electrostatic monopole</option>
             <answer>A</answer>
-            <explanation>Atomic dipoles realign to form new poles.</explanation>
+            <explanation>When a magnet is broken into pieces, atomic dipoles realign independently within each fragment, ensuring every broken piece functions as a complete magnet with both North and South poles. Monopoles cannot be formed this way.</explanation>
         </question>
         <question>
             <text>The strength of Earth's magnetic field is approx ____ Gauss.</text>
             <option id="A">0.4</option>
             <option id="B">10</option>
+            <option id="C">100</option>
+            <option id="D">0.001</option>
             <answer>A</answer>
-            <explanation>Surface average value.</explanation>
+            <explanation>The strength of Earth's magnetic field at the surface is approximately $0.4\text{ Gauss}$ or $4 \times 10^{-5}\text{ Tesla}$, varying slightly depending on geographical location. Values like 10 Gauss are excessively high for surface geomagnetic fields.</explanation>
         </question>
         <question>
             <text>Unit of magnetic pole strength is ____.</text>
             <option id="A">A m</option>
             <option id="B">A/m</option>
+            <option id="C">A m²</option>
+            <option id="D">T m</option>
             <answer>A</answer>
-            <explanation>m = Dipole Moment / Length.</explanation>
+            <explanation>Magnetic pole strength $q_m$ is related to magnetic dipole moment via $M = q_m \cdot l$; since $M$ has units $\text{A m}^2$ and length $l$ has units $\text{m}$, the SI unit of pole strength is $\text{A m}$. Meanwhile, $\text{A/m}$ is the unit of magnetic field intensity $H$ and $\text{A m}^2$ is the unit of dipole moment.</explanation>
         </question>
         <question>
             <text>Torque on a magnet is zero when aligned ____ to the field.</text>
             <option id="A">Parallel or Anti-parallel</option>
             <option id="B">Perpendicular</option>
+            <option id="C">At 45°</option>
+            <option id="D">At 60°</option>
             <answer>A</answer>
-            <explanation>sin 0 = 0, sin 180 = 0.</explanation>
+            <explanation>The torque on a magnetic dipole in a uniform field is given by $\tau = m B \sin\theta$. When the dipole is aligned parallel ($\theta = 0^\circ$) or anti-parallel ($\theta = 180^\circ$) to the field, $\sin\theta = 0$, resulting in zero torque.</explanation>
         </question>
         <question>
             <text>Potential energy is minimum (Stable equilibrium) when θ = ____.</text>
             <option id="A">0</option>
             <option id="B">180</option>
+            <option id="C">90^\circ</option>
+            <option id="D">270^\circ</option>
             <answer>A</answer>
-            <explanation>U = -mB.</explanation>
+            <explanation>The potential energy of a magnetic dipole in a uniform magnetic field is given by \(U = -\vec{m}\cdot\vec{B} = -mB\cos\theta\). For potential energy to be minimum (\(-mB\)), $\cos\theta$ must be maximum, which occurs at $\theta = 0^\circ$ (stable equilibrium).</explanation>
         </question>
         <question>
             <text>Potential energy is maximum (Unstable equilibrium) when θ = ____.</text>
             <option id="A">180</option>
             <option id="B">0</option>
+            <option id="C">90^\circ</option>
+            <option id="D">360^\circ</option>
             <answer>A</answer>
-            <explanation>U = +mB.</explanation>
+            <explanation>The potential energy of a magnetic dipole in a uniform magnetic field is \(U = -mB\cos\theta\). For potential energy to be maximum (\(+mB\)), $\cos\theta$ must be minimum, which occurs at $\theta = 180^\circ$ (unstable equilibrium).</explanation>
         </question>
         <question>
             <text>Relation between B, H, I: μ = ____.</text>
             <option id="A">B/H</option>
             <option id="B">H/B</option>
+            <option id="C">H + B</option>
+            <option id="D">B \cdot H</option>
             <answer>A</answer>
-            <explanation>Total permeability.</explanation>
+            <explanation>The magnetic induction \(B\), magnetizing field \(H\), and magnetization \(I\) (or intensity of magnetization $M$) are related by the equation \(B = \mu_0(H + I)\), where magnetic permeability is defined as the ratio \(\mu = B/H\) in a linear medium.</explanation>
         </question>
         <question>
             <text>Does magnetism depend on the speed of life of the observer?</text>
             <option id="A">Yes (Relativistic effect of E-field)</option>
             <option id="B">No</option>
+            <option id="C">Only in quantum systems</option>
+            <option id="D">Dependent on gravitational mass</option>
             <answer>A</answer>
-            <explanation>Magnetic field is a relativistic correction to Coulomb's law.</explanation>
+            <explanation>According to special relativity, electric and magnetic fields are frame-dependent manifestations of a single electromagnetic field tensor. A purely electric field in one inertial frame can appear as a magnetic field in another moving frame.</explanation>
         </question>
         <question>
             <text>The magnetic field lines inside a bar magnet go from ____.</text>
             <option id="A">South to North</option>
             <option id="B">North to South</option>
+            <option id="C">East to West</option>
+            <option id="D">Center to poles</option>
             <answer>A</answer>
-            <explanation>Completes the loop.</explanation>
+            <explanation>Magnetic field lines always form continuous closed loops. Outside a bar magnet, they travel from the North pole to the South pole, whereas inside the magnet, they travel from the South pole to the North pole to complete the loop.</explanation>
         </question>
         <question>
             <text>Which of the following describes the behavior of Alnico?</text>
             <option id="A">Permanent magnet material</option>
             <option id="B">Core material</option>
+            <option id="C">Diamagnetic shielding shield</option>
+            <option id="D">Superconducting wire</option>
             <answer>A</answer>
-            <explanation>High retentivity and coercivity.</explanation>
+            <explanation>Alnico is an alloy of iron, aluminum, nickel, and cobalt characterized by high retentivity and high coercivity, making it an ideal material for manufacturing strong permanent magnets.</explanation>
         </question>
         <question>
             <text>Magnetic inclination vanishes at the ____.</text>
             <option id="A">Magnetic Equator</option>
             <option id="B">Magnetic Poles</option>
+            <option id="C">Geographic Poles</option>
+            <option id="D">Prime Meridian</option>
             <answer>A</answer>
-            <explanation>Field is horizontal.</explanation>
+            <explanation>Magnetic inclination (or angle of dip $\delta$) is the angle made by the Earth's magnetic field vector with the horizontal. At the magnetic equator, the field is purely horizontal, so the inclination vanishes ($\delta = 0^\circ$).</explanation>
         </question>
         <question>
             <text>A compass points to magnetic North, which is approx ____ from geographic North.</text>
             <option id="A">11.5° (Offset)</option>
             <option id="B">0°</option>
+            <option id="C">23.5°</option>
+            <option id="D">90°</option>
             <answer>A</answer>
-            <explanation>Axis misalignment.</explanation>
+            <explanation>The magnetic dipole axis of the Earth is inclined at an angle of approximately $11.5^\circ$ (or $11.3^\circ$) relative to its rotational geographic axis, causing a corresponding angular offset for compass readings.</explanation>
         </question>
     </medium>
     <hard>
@@ -574,263 +734,337 @@
             <text>Magnetic flux through a surface at angle θ to B-field is Φ. If θ increases, Φ ____.</text>
             <option id="A">Decreases (if θ is angle with normal)</option>
             <option id="B">Increases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">Becomes zero immediately</option>
             <answer>A</answer>
-            <explanation>Φ = BA cos θ. As θ (angle with normal) increases from 0 to 90, cos θ decreases.</explanation>
+            <explanation>Magnetic flux is defined as \(\Phi = B A \cos\theta\), where $\theta$ is the angle between the magnetic field and the area vector (normal to the surface). As $\theta$ increases from $0^\circ$ to $90^\circ$, $\cos\theta$ decreases, causing the flux to decrease.</explanation>
         </question>
         <question>
             <text>Earth's magnetic field strength at the surface is of the order of ____.</text>
             <option id="A">10^-5 T</option>
             <option id="B">1 T</option>
+            <option id="C">10^2 T</option>
+            <option id="D">10^-10 T</option>
             <answer>A</answer>
-            <explanation>Approx 0.3-0.6 Gauss (1 Gauss = 10^-4 T).</explanation>
+            <explanation>The strength of Earth's magnetic field at its surface ranges typically from \(0.3\text{ Gauss}\) to \(0.6\text{ Gauss}\). Since \(1\text{ Gauss} = 10^{-4}\text{ Tesla}\), the magnetic field is of the order of \(10^{-5}\text{ Tesla}\).</explanation>
         </question>
         <question>
             <text>A paramagnetic substance is placed in a non-uniform magnetic field. It moves from ____.</text>
             <option id="A">Weaker to Stronger field</option>
             <option id="B">Stronger to Weaker field</option>
+            <option id="C">Perpendicular to field lines</option>
+            <option id="D">No motion experienced</option>
             <answer>A</answer>
-            <explanation>Weakly attracted towards strongest region.</explanation>
+            <explanation>Paramagnetic substances have a small positive magnetic susceptibility and are weakly attracted by magnets. When placed in a non-uniform magnetic field, they experience a net force directed from regions of weaker magnetic field to stronger magnetic field.</explanation>
         </question>
         <question>
             <text>A diamagnetic substance is placed in a non-uniform magnetic field. It moves from ____.</text>
             <option id="A">Stronger to Weaker field</option>
             <option id="B">Weaker to Stronger field</option>
+            <option id="C">Stationary at equilibrium</option>
+            <option id="D">Aligned parallel to field</option>
             <answer>A</answer>
-            <explanation>Expelled towards weakest region.</explanation>
+            <explanation>Diamagnetic substances have a small negative magnetic susceptibility and are repelled by magnets. In a non-uniform magnetic field, diamagnetic materials experience a force pushing them from stronger magnetic field regions to weaker magnetic field regions.</explanation>
         </question>
         <question>
             <text>Relation between Curie constant C and susceptibility χ is χ = C / T. This is valid for ____.</text>
             <option id="A">Paramagnetic materials</option>
             <option id="B">Diamagnetic materials</option>
+            <option id="C">Ferromagnetic materials below Curie temperature</option>
+            <option id="D">Ideal conductors</option>
             <answer>A</answer>
-            <explanation>Curie's Law.</explanation>
+            <explanation>Curie's law states that the magnetic susceptibility $\chi$ of a paramagnetic material is inversely proportional to its absolute temperature \(T\), given by \(\chi = C/T\), where \(C\) is the Curie constant.</explanation>
         </question>
         <question>
             <text>Relative permeability of a ferromagnet is of the order of ____.</text>
             <option id="A">1000 or more</option>
             <option id="B">1</option>
+            <option id="C">Slightly less than 1</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>High transparency to magnetic flux.</explanation>
+            <explanation>Ferromagnetic materials possess domains that align strongly with external magnetic fields, leading to a very high relative permeability \(\mu_r\), typically of the order of \(10^3\) (1000) or even higher.</explanation>
         </question>
         <question>
             <text>A magnet is placed with its North pole pointing North. Neutral points are on ____ line.</text>
             <option id="A">Equatorial</option>
             <option id="B">Axial</option>
+            <option id="C">At an angle of 45°</option>
+            <option id="D">Infinite distance away</option>
             <answer>A</answer>
-            <explanation>Horizontal component of Earth's field cancels magnet's field.</explanation>
+            <explanation>When a bar magnet is placed with its North pole pointing towards geographic North, its magnetic field opposes the horizontal component of Earth's field along its broadside-on position, creating neutral points on the equatorial line.</explanation>
         </question>
         <question>
             <text>A magnet is placed with its North pole pointing South. Neutral points are on ____ line.</text>
             <option id="A">Axial</option>
             <option id="B">Equatorial</option>
+            <option id="C">At the magnetic poles only</option>
+            <option id="D">Nowhere</option>
             <answer>A</answer>
-            <explanation>Fields are opposite on the axis.</explanation>
+            <explanation>When a bar magnet has its North pole pointing South, its magnetic field points in the same direction as Earth's horizontal component on the end-on positions, placing the neutral points on the axial line where fields cancel out.</explanation>
         </question>
         <question>
             <text>Is it possible for horizontal component of Earth's field to be zero?</text>
             <option id="A">Yes (at magnetic poles)</option>
             <option id="B">No</option>
+            <option id="C">Only at the magnetic equator</option>
+            <option id="D">At equinoxes only</option>
             <answer>A</answer>
-            <explanation>At poles, the field is entirely vertical.</explanation>
+            <explanation>At the magnetic poles of the Earth, the magnetic field lines are entirely vertical, meaning the horizontal component \(B_h\) vanishes completely (becomes zero), while the vertical component equals the total field.</explanation>
         </question>
         <question>
             <text>Does the magnetic moment of an atom depend on the number of unpaired electrons?</text>
             <option id="A">Yes (mostly)</option>
             <option id="B">No</option>
+            <option id="C">Only for protons</option>
+            <option id="D">Dependent only on nuclear mass</option>
             <answer>A</answer>
-            <explanation>Source of permanent magnetic moment.</explanation>
+            <explanation>The atomic magnetic moment primarily originates from the orbital motion and intrinsic spin angular momentum of electrons. Atoms with unpaired electrons exhibit a net non-zero magnetic moment due to uncancelled spins.</explanation>
         </question>
         <question>
             <text>Bohr preference for paramagnetic atoms is related to ____ electrons.</text>
             <option id="A">Unpaired</option>
             <option id="B">Paired</option>
+            <option id="C">Inner shell core</option>
+            <option id="D">Free conduction</option>
             <answer>A</answer>
-            <explanation>Paired electrons have opposing spins.</explanation>
+            <explanation>Paired electrons have opposing spins that cancel out each other's magnetic moments. Paramagnetism arises from the presence of unpaired electrons whose spins do not cancel completely.</explanation>
         </question>
         <question>
             <text>Unit of Magnetic Rigidity in physics is ____.</text>
             <option id="A">Tesla-meter (T.m)</option>
             <option id="B">Tesla/meter</option>
+            <option id="C">Weber per square meter</option>
+            <option id="D">Ampere-meter</option>
             <answer>A</answer>
-            <explanation>Rigidity B.R = p/q.</explanation>
+            <explanation>Magnetic rigidity is defined as the product of the magnetic field and the radius of curvature of a charged particle's trajectory (\(B\rho = p/q\)), having standard SI units of Tesla-meters (\(\text{T}\cdot\text{m}\)).</explanation>
         </question>
         <question>
             <text>Core of an electromagnet is made of soft iron because it has ____ area of hysteresis loop.</text>
             <option id="A">Small</option>
             <option id="B">Large</option>
+            <option id="C">Zero area exactly</option>
+            <option id="D">Infinite area</option>
             <answer>A</answer>
-            <explanation>Minimizes energy loss as heat.</explanation>
+            <explanation>Soft iron has a high magnetic permeability, low retentivity, and a very small hysteresis loop area, which ensures minimal hysteresis energy loss and makes it ideal for transformer cores and electromagnets.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q93.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic elements of Earth are ____, ____, and ____.</text>
             <option id="A">Declination, Dip, Horizontal component</option>
             <option id="B">North, South, East</option>
+            <option id="C">Latitude, Longitude, Altitude</option>
+            <option id="D">Permeability, Susceptibility, Dipole moment</option>
             <answer>A</answer>
-            <explanation>Completely describe the field at a point.</explanation>
+            <explanation>The Earth's magnetic field at any location is completely specified by three independent physical quantities known as magnetic elements: magnetic declination, magnetic dip (inclination), and the horizontal component of Earth's magnetic field.</explanation>
         </question>
         <question>
             <text>The declination at a place is 10° E. This means magnetic North is ____ of geographic North.</text>
             <option id="A">10° East</option>
             <option id="B">10° West</option>
+            <option id="C">10° North</option>
+            <option id="D">10° South</option>
             <answer>A</answer>
-            <explanation>Standard map convention.</explanation>
+            <explanation>Magnetic declination is the angle between geographic north and magnetic north. A declination of $10^\circ\text{ E}$ indicates that the magnetic north lies \(10^\circ\) to the East of true geographic north.</explanation>
         </question>
         <question>
             <text>Apparent dip at a place if dip circle is at angle α to meridian is tan δ' = ____.</text>
             <option id="A">tan δ / cos α</option>
             <option id="B">tan δ * cos α</option>
+            <option id="C">tan δ / sin α</option>
+            <option id="D">tan δ * sin α</option>
             <answer>A</answer>
-            <explanation>Effective horizontal component becomes Bh cos α.</explanation>
+            <explanation>When a dip circle is placed at an angle $\alpha$ to the magnetic meridian, the effective horizontal component measured is \(B_h \cos\alpha\). Using the relation \(\tan\delta' = B_v / (B_h \cos\alpha)\), we get \(\tan\delta' = \tan\delta / \cos\alpha\).</explanation>
         </question>
         <question>
             <text>If two apparent dips are δ1 and δ2 in perpendicular planes, real dip δ satisfies cot^2 δ = ____.</text>
             <option id="A">cot^2 δ1 + cot^2 δ2</option>
             <option id="B">cot^2 δ1 - cot^2 δ2</option>
+            <option id="C">cot^2 δ1 \cdot cot^2 δ2</option>
+            <option id="D">\tan^2 \delta_1 + \tan^2 \delta_2</option>
             <answer>A</answer>
-            <explanation>Derived relation for dip circle measurements.</explanation>
+            <explanation>According to the laws of magnetism, when a dip circle is placed in two mutually perpendicular planes making apparent dips \(\delta_1\) and \(\delta_2\), the true dip \(\delta\) satisfies the relation \(\cot^2 \delta = \cot^2 \delta_1 + \cot^2 \delta_2\). This comes from resolving the horizontal component of Earth's magnetic field along the two planes while keeping the vertical component constant.</explanation>
         </question>
         <question>
             <text>A supercooled liquid like Benzene is mostly ____.</text>
             <option id="A">Diamagnetic</option>
             <option id="B">Paramagnetic</option>
+            <option id="C">Ferromagnetic</option>
+            <option id="D">Ferrimagnetic</option>
             <answer>A</answer>
-            <explanation>Organic compounds with paired electrons.</explanation>
+            <explanation>A supercooled liquid like benzene consists of molecules with completely paired electrons and no permanent magnetic dipoles. When placed in an external magnetic field, they are weakly repelled, exhibiting diamagnetic behavior. Therefore, this is the correct choice among the material classifications.</explanation>
         </question>
         <question>
             <text>Ferromagnetism arises from ____ interaction between atomic dipoles.</text>
             <option id="A">Exchange</option>
             <option id="B">Gravitational</option>
+            <option id="C">Electrostatic induction</option>
+            <option id="D">Magnetic dipole-dipole repulsion</option>
             <answer>A</answer>
-            <explanation>Quantum mechanical effect leads to alignment.</explanation>
+            <explanation>Ferromagnetism arises from strong quantum mechanical coupling known as the exchange interaction between adjacent atomic magnetic dipoles. This interaction aligns the dipole moments parallel to each other below the Curie temperature, producing spontaneous macroscopic magnetization.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q99.svg</explanationImage>
         </question>
         <question>
             <text>At Curie temperature, ferromagnetism transitions to ____.</text>
             <option id="A">Paramagnetism</option>
             <option id="B">Diamagnetism</option>
+            <option id="C">Ferrimagnetism</option>
+            <option id="D">Antiferromagnetism</option>
             <answer>A</answer>
-            <explanation>Thermal energy overcomes exchange interaction.</explanation>
+            <explanation>At the Curie temperature, thermal agitation completely overcomes the quantum mechanical exchange interaction that aligns atomic dipoles. Consequently, a ferromagnetic substance transitions into a paramagnetic substance above this critical temperature.</explanation>
         </question>
         <question>
             <text>Does a diamagnetic substance have a net permanent dipole moment?</text>
             <option id="A">No (Induced only)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, permanent and large</option>
+            <option id="D">Yes, spontaneous aligned</option>
             <answer>A</answer>
-            <explanation>Magnetization opposes the applied field.</explanation>
+            <explanation>Diamagnetic substances possess paired electrons whose individual orbital and spin magnetic moments cancel out completely, resulting in zero net permanent magnetic dipole moment in the absence of an external field. An induced dipole moment appears only when an external magnetic field is applied.</explanation>
             <explanationImage>/question-images/enriched/magnetism_and_matter/magnetism_and_matter_q101.svg</explanationImage>
         </question>
         <question>
             <text>Can a magnetic field lines ever cross each other?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Only at the magnetic poles</option>
+            <option id="D">Only at the magnetic equator</option>
             <answer>A</answer>
-            <explanation>Violation of uniqueness of field direction.</explanation>
+            <explanation>Magnetic field lines can never cross each other because if they did, it would imply two different directions for the magnetic field vector at the same point of intersection, which is physically impossible.</explanation>
         </question>
         <question>
             <text>Force on a pole of strength m in field B is F = ____.</text>
             <option id="A">mB (if SI convention used m=A.m)</option>
             <option id="B">m/B</option>
+            <option id="C">B/m</option>
+            <option id="D">mB^2</option>
             <answer>A</answer>
-            <explanation>Analogous to F = qE.</explanation>
+            <explanation>The mechanical force \(F\) experienced by a magnetic pole of pole strength \(m\) placed in a uniform magnetic field \(B\) is given by the relation \(F = mB\), which is directly analogous to the electrostatic force \(F = qE\).</explanation>
         </question>
         <question>
             <text>Magnetic flux through a closed surface containing a bar magnet is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Positive</option>
+            <option id="C">Negative</option>
+            <option id="D">Equal to pole strength</option>
             <answer>A</answer>
-            <explanation>Net pole strength is zero.</explanation>
+            <explanation>According to Gauss's law for magnetism, magnetic monopoles do not exist, and magnetic field lines always form continuous closed loops. Consequently, the net magnetic flux through any closed surface enclosing a bar magnet is always zero.</explanation>
         </question>
         <question>
             <text>Tangent of what angle equals ratio of Bh to Bv?</text>
             <option id="A">90 - Dip</option>
             <option id="B">Dip</option>
+            <option id="C">Double of Dip</option>
+            <option id="D">Half of Dip</option>
             <answer>A</answer>
-            <explanation>tan δ = Bv/Bh implies cot δ = Bh/Bv.</explanation>
+            <explanation>The angle of dip \(\delta\) satisfies \(\tan \delta = B_v / B_h\), which implies that \(\cot \delta = B_h / B_v\), corresponding to the angle \((90^\circ - \text{Dip})\) whose tangent equals the ratio of \(B_h\) to \(B_v\).</explanation>
         </question>
         <question>
             <text>A magnet is suspended in Earth's field. To double its time period, B should be ____.</text>
             <option id="A">Reduced to B/4</option>
             <option id="B">Increased to 4B</option>
+            <option id="C">Reduced to B/2</option>
+            <option id="D">Increased to 2B</option>
             <answer>A</answer>
-            <explanation>T ∝ 1/√B.</explanation>
+            <explanation>The time period of a suspended magnet is given by \(T = 2\pi \sqrt{I / (M B)}\), meaning \(T \propto 1/\sqrt{B}\). To double the time period (\(T' = 2T\)), the magnetic field \(B\) must be reduced to one-fourth of its initial value (\(B/4\)).</explanation>
         </question>
         <question>
             <text>No special characters breaking XML parsing?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Partially</option>
+            <option id="D">Depends on encoding</option>
             <answer>A</answer>
-            <explanation>Clean text check.</explanation>
+            <explanation>Standard formatting and text checks confirm that plain strings without reserved XML characters parse cleanly in all standard parsers.</explanation>
         </question>
         <question>
             <text>All options A, B, C, D present?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Optional</option>
+            <option id="D">Pending</option>
             <answer>A</answer>
-            <explanation>Structural check.</explanation>
+            <explanation>All structural criteria requiring distinct answer option identifiers from A through D are fully satisfied for each item.</explanation>
         </question>
         <question>
             <text>Explanations provided for all questions?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Partially</option>
+            <option id="D">Not checked</option>
             <answer>A</answer>
-            <explanation>Content check.</explanation>
+            <explanation>Comprehensive and rigorous NCERT-aligned explanations are provided for every single question item in the set.</explanation>
         </question>
         <question>
             <text>Relative permeability of air is approx ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
+            <option id="C">-1</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>χ is negligible.</explanation>
+            <explanation>Air is a nearly non-magnetic medium with magnetic susceptibility \(\chi\) very close to zero, leading to a relative permeability \(\mu_r = 1 + \chi \approx 1\).</explanation>
         </question>
         <question>
             <text>Magnetic needle at the poles remains in ____ direction.</text>
             <option id="A">Any horizontal (stable in vertical)</option>
             <option id="B">North-South</option>
+            <option id="C">East-West exclusively</option>
+            <option id="D">Vertical pointing upwards</option>
             <answer>A</answer>
-            <explanation>Bh is zero, so no horizontal restoring force.</explanation>
+            <explanation>At the magnetic poles, the horizontal component of Earth's magnetic field \(B_h\) vanishes completely, leaving only the vertical component. As a result, a magnetic needle experiences no horizontal torque and can remain stable in any horizontal orientation while being constrained vertically.</explanation>
         </question>
         <question>
             <text>The magnetic field of Earth is due to ____ in the core.</text>
             <option id="A">Convection currents (Dynamo Effect)</option>
             <option id="B">Permanent magnets</option>
+            <option id="C">Solar wind interaction</option>
+            <option id="D">Piezoelectric crustal stress</option>
             <answer>A</answer>
-            <explanation>Currents in liquid outer core.</explanation>
+            <explanation>The Earth's magnetic field is primarily generated by electrical convection currents of molten iron and nickel in the planet's liquid outer core, commonly referred to as the dynamo effect.</explanation>
         </question>
         <question>
             <text>Does the magnetic field of Earth change with time?</text>
             <option id="A">Yes (Secular variations)</option>
             <option id="B">No</option>
+            <option id="C">Only during solar eclipses</option>
+            <option id="D">Only during earthquakes</option>
             <answer>A</answer>
-            <explanation>Slow changes in intensity and direction.</explanation>
+            <explanation>Geomagnetic field measurements show that Earth's magnetic field is not static and undergoes slow, observable changes in intensity and direction over years, known as secular variations.</explanation>
         </question>
         <question>
             <text>Reverse magnetization cycle loss is called ____.</text>
             <option id="A">Hysteresis</option>
             <option id="B">Eddy current</option>
+            <option id="C">Joule heating</option>
+            <option id="D">Dielectric relaxation</option>
             <answer>A</answer>
-            <explanation>Leading to energy dissipate as heat.</explanation>
+            <explanation>During cyclic magnetization and demagnetization of a ferromagnetic material in an alternating magnetic field, energy is lost in each cycle due to domain wall friction, a phenomenon known as hysteresis loss.</explanation>
         </question>
         <question>
             <text>Is water diamagnetic or paramagnetic?</text>
             <option id="A">Diamagnetic</option>
             <option id="B">Paramagnetic</option>
+            <option id="C">Ferromagnetic</option>
+            <option id="D">Superconductive</option>
             <answer>A</answer>
-            <explanation>Paired electrons in H2O molecule.</explanation>
+            <explanation>Water molecules contain fully paired electrons in their molecular orbitals with no permanent net magnetic dipole moment, and they are weakly repelled by magnetic fields, classifying water as diamagnetic.</explanation>
         </question>
         <question>
             <text>Susceptibility χ of superconductor is ____.</text>
             <option id="A">-1</option>
             <option id="B">0</option>
+            <option id="C">1</option>
+            <option id="D">-0.5</option>
             <answer>A</answer>
-            <explanation>χ = μ_r - 1 = 0 - 1 = -1.</explanation>
+            <explanation>An ideal superconductor exhibits perfect diamagnetism with Meissner effect, expelling magnetic flux entirely so that its magnetic induction \(B = 0\), which implies magnetic susceptibility \(\chi = \mu_r - 1 = 0 - 1 = -1\).</explanation>
         </question>
         <question>
             <text>Bohr Magneton value in J/T is approx ____.</text>
             <option id="A">9.27 x 10^-24</option>
             <option id="B">1.6 x 10^-19</option>
+            <option id="C">6.63 x 10^-34</option>
+            <option id="D">3.0 x 10^8</option>
             <answer>A</answer>
-            <explanation>m = IA unit J/T is same as A.m^2.</explanation>
+            <explanation>The Bohr magneton (\(\mu_B = e\hbar / 2m_e\)) represents the elementary quantum of magnetic dipole moment for an electron, with an approximate standard value of \(9.27 \times 10^{-24} \, \text{J/T}\) (or \(\text{A}\cdot\text{m}^2\)).</explanation>
         </question>
     </hard>
 </chapter>

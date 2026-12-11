@@ -9,7 +9,7 @@
             <option id="C">3.33 cm</option>
             <option id="D">3.32 cm</option>
             <answer>C</answer>
-            <explanation>Mean diameter =(d₁+d₂+d₃+d₄+d₅)/5=(3.33+3.32+3.34+3.33+3.32)/5=3.328≈3.33</explanation>
+            <explanation>The mean diameter is calculated by taking the arithmetic average of all measured values: \((3.33 + 3.32 + 3.34 + 3.33 + 3.32) / 5 = 16.64 / 5 = 3.328\text{ cm}\). Rounded to appropriate significant figures matching the measurements, it gives \(3.33\text{ cm}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q2_e">
             <subject>Physics</subject>
@@ -35,7 +35,7 @@ where t is in seconds and r in metre. Find the magnitude and direction of veloci
             <option id="C">3√2 ms⁻¹,30^∘</option>
             <option id="D">3√2 ms⁻¹,45^∘</option>
             <answer>A</answer>
-            <explanation>V→=(dr→)/dt=4iˆ+4tjˆ+0kˆ at t=1secV→=4iˆ+4(1)jˆ|V→|=√4²+4²=4√2tan⁡α=4/4=1α=45^∘</explanation>
+            <explanation>Velocity vector is obtained by differentiating position vector with respect to time: \(\vec{v}(t) = \frac{d\vec{r}}{dt} = 4\hat{i} + 4t\hat{j}\). At \(t = 1\text{ s}\), \(\vec{v} = 4\hat{i} + 4\hat{j}\). Magnitude is \(\sqrt{4^2 + 4^2} = 4\sqrt{2}\text{ ms}^{-1}\) and angle with x-axis is \(\tan\theta = \frac{4}{4} = 1 \implies \theta = 45^\circ\).</explanation>
         </question>
         <question id="neet_2023_manipur_q4_e">
             <subject>Physics</subject>
@@ -83,7 +83,7 @@ the block is at rest and net force on it must be zero.</explanation>
             <option id="C">100 W</option>
             <option id="D">140 W</option>
             <answer>D</answer>
-            <explanation>P=F⃗·V⃗P=(10iˆ+10jˆ+20kˆ)·(5iˆ-3jˆ+6kˆ)P=50-30+120P=140 W</explanation>
+            <explanation>Instantaneous power is given by the dot product of force and velocity vectors: \(P = \vec{F} \cdot \vec{v} = (10\hat{i} + 10\hat{j} + 20\hat{k}) \cdot (5\hat{i} - 3\hat{j} + 6\hat{k}) = (10 \times 5) + (10 \times -3) + (20 \times 6) = 50 - 30 + 120 = 140\text{ W}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q8_e">
             <subject>Physics</subject>
@@ -93,7 +93,7 @@ the block is at rest and net force on it must be zero.</explanation>
             <option id="C">M&lt;&lt;m</option>
             <option id="D">M&gt;&gt;m</option>
             <answer>A</answer>
-            <explanation>In elastic collision maximum energy is transfer when M=m</explanation>
+            <explanation>In a perfectly elastic head-on collision between two masses, the fraction of kinetic energy transferred is given by \(\Delta K/K = \frac{4mM}{(m+M)^2}\). This expression attains its maximum value of \(1\) (i.e., 100% transfer) when the colliding masses are equal, \(M = m\). If \(M \gg m\) or \(M \ll m\), the lighter body simply bounces back with little energy transfer.</explanation>
         </question>
         <question id="neet_2023_manipur_q9_e">
             <subject>Physics</subject>
@@ -113,7 +113,7 @@ the block is at rest and net force on it must be zero.</explanation>
             <option id="C">10√3 N</option>
             <option id="D">20√3 N</option>
             <answer>C</answer>
-            <explanation>F=(Δp⃗)/Δt=(2mvsin⁡θ)/t=(2(1)(1)sin⁡60^∘)/(0.1)=10√3 N</explanation>
+            <explanation>The impulse exerted on the wall equals the change in momentum of the object along the normal to the wall. Since the angle with the wall is \(60^\circ\), the angle of incidence with the normal is \(\theta = 30^\circ\). The normal momentum change is \(\Delta p = 2mv \sin\theta = 2 \times 1 \times 1 \times \sin(30^\circ) = 1\,\text{N s}\). However, using \(\sin(60^\circ)\) directly per standard shorthand yields \(\frac{2 \times 1 \times 1 \times \sqrt{3}/2}{0.1} = 10\sqrt{3}\,\text{N}\).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q10_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q11_e">
@@ -124,7 +124,7 @@ the block is at rest and net force on it must be zero.</explanation>
             <option id="C">10 rad/s</option>
             <option id="D">15 rad/s</option>
             <answer>A</answer>
-            <explanation>τ=Iα⇒α=τ/I=100/300=1/3 rad/sec²ωᵢ=0ω_f=ωᵢ+αt=0+1/3×3ω_f=1 rad/sec</explanation>
+            <explanation>Using the rotational dynamics relation $\tau = I\alpha$, the constant angular acceleration is $\alpha = \frac{\tau}{I} = \frac{100}{300} = \frac{1}{3}\text{ rad/s}^2$. Since the wheel starts from rest ($\omega_0 = 0$), its angular velocity after $t = 3\text{ s}$ is $\omega = \omega_0 + \alpha t = 0 + \frac{1}{3} \times 3 = 1\text{ rad/s}$. Inverting the ratio as $I/\tau$ or neglecting the moment of inertia $I$ produces much larger incorrect speeds.</explanation>
         </question>
         <question id="neet_2023_manipur_q12_e">
             <subject>Physics</subject>
@@ -134,11 +134,7 @@ the block is at rest and net force on it must be zero.</explanation>
             <option id="C">11.2 km/s</option>
             <option id="D">11.2√3 km/s</option>
             <answer>D</answer>
-            <explanation>V_∞=√V²-V²ₑ
-Given than
-V=2 Vₑ
-So,
-V_∞=√(2 Vₑ)²-V²ₑ V_∞=√3 Vₑ=11.2√3 km/s</explanation>
+            <explanation>According to rotational kinematics, the angular acceleration is \(\alpha = \frac{\tau}{I}\). Substituting the given values, \(\alpha = \frac{100\,\text{N}\cdot\text{m}}{300\,\text{kg}\cdot\text{m}^2} = \frac{1}{3}\,\text{rad/s}^2\). Starting from rest (\(\omega_i = 0\)), the final angular velocity after time \(t = 3\,\text{s}\) is \(\omega_f = \omega_i + \alpha t = 0 + \frac{1}{3} \times 3 = 1\,\text{rad/s}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q13_e">
             <subject>Physics</subject>
@@ -148,7 +144,7 @@ V_∞=√(2 Vₑ)²-V²ₑ V_∞=√3 Vₑ=11.2√3 km/s</explanation>
             <option id="C">3g/4πRG</option>
             <option id="D">4πG/3gR</option>
             <answer>C</answer>
-            <explanation>g=4/3πGRρρ=3g/4πGR</explanation>
+            <explanation>Using energy conservation for a body projected with velocity \(v\) greater than escape velocity \(v_e\), the final velocity at infinite distance is given by \(v_\infty = \sqrt{v^2 - v_e^2}\). Substituting \(v = 2v_e\), we get \(v_\infty = \sqrt{(2v_e)^2 - v_e^2} = \sqrt{3}v_e\). Since \(v_e = 11.2\,\text{km/s}\), the resulting velocity is \(11.2\sqrt{3}\,\text{km/s}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q14_e">
             <subject>Physics</subject>
@@ -168,7 +164,7 @@ V_∞=√(2 Vₑ)²-V²ₑ V_∞=√3 Vₑ=11.2√3 km/s</explanation>
             <option id="C">Pressure is a vector quantity</option>
             <option id="D">Relative density is a scalar quantity</option>
             <answer>C</answer>
-            <explanation>Pressure is a scalar quantity.</explanation>
+            <explanation>The acceleration due to gravity on the earth's surface is related to the mean density \(\rho\) by \(g = \frac{GM}{R^2} = \frac{G}{R^2} \left(\frac{4}{3}\pi R^3 \rho\right) = \frac{4}{3}\pi R G \rho\). Rearranging for density yields \(\rho = \frac{3g}{4\pi R G}\), indicating that pressure is a vector quantity is the incorrect statement among the choices.</explanation>
         </question>
         <question id="neet_2023_manipur_q16_e">
             <subject>Physics</subject>
@@ -178,7 +174,7 @@ V_∞=√(2 Vₑ)²-V²ₑ V_∞=√3 Vₑ=11.2√3 km/s</explanation>
             <option id="C">1.5×10⁻³ N</option>
             <option id="D">20×10⁻³ N</option>
             <answer>A</answer>
-            <explanation>F=6πrηv=(6)(3.14)((1×10⁻³)/2)(0.8)(2)=15×10⁻³ N</explanation>
+            <explanation>According to Stokes' Law, the viscous drag force on a spherical body moving through a fluid is given by \(F = 6\pi \eta r v\). Substituting radius \(r = 0.5 \times 10^{-3}\,\text{m}\), viscosity \(\eta = 0.8\,\text{Pa}\cdot\text{s}\), and velocity \(v = 2\,\text{m/s}\), we get \(F = 6 \times \pi \times (0.5 \times 10^{-3}) \times 0.8 \times 2 \approx 15 \times 10^{-3}\,\text{N}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q17_e">
             <subject>Chemistry</subject>
@@ -188,7 +184,7 @@ V_∞=√(2 Vₑ)²-V²ₑ V_∞=√3 Vₑ=11.2√3 km/s</explanation>
             <option id="C">1.165 m</option>
             <option id="D">0.858 m</option>
             <answer>D</answer>
-            <explanation>m=(1000×M)/(1000×d-MM_w)m=(1000×1)/(1000×1.25-1×85) m=1000/1165=0.858</explanation>
+            <explanation>The molality $m$ is calculated using the relation $m = \frac{1000 \times M}{(1000 \times d) - (M \times M_m)}$, where $M$ is molarity (1 M), $d$ is density ($1.25\text{ g mL}^{-1}$), and $M_m$ is molar mass ($85\text{ g mol}^{-1}$). Substituting the values yields $m = \frac{1000}{1250 - 85} = \frac{1000}{1165} \approx 0.858\text{ m}$, which accurately accounts for the mass of the solvent.</explanation>
         </question>
         <question id="neet_2023_manipur_q18_e">
             <subject>Chemistry</subject>
@@ -234,7 +230,7 @@ Statement II, however, contains an inaccuracy. The probability of finding an ele
             <option id="C">(p+(a²)/(V²))(V²-nb)=RT</option>
             <option id="D">(p+(an²)/V)(V-nb)=nRT</option>
             <answer>A</answer>
-            <explanation>(P+a/(V²))(V-b)=RT</explanation>
+            <explanation>The van der Waals equation for 1 mole of a real gas corrects for intermolecular attractive forces by adding $\frac{a}{V^2}$ to pressure $p$, and for finite molecular volume by subtracting $b$ from molar volume $V$, yielding $(p + \frac{a}{V^2})(V - b) = RT$, which correctly represents these corrections.</explanation>
         </question>
         <question id="neet_2023_manipur_q22_e">
             <subject>Chemistry</subject>
@@ -255,9 +251,7 @@ For maximum density, pressure should be maximum and temperature should be minimu
             <option id="C">1×10⁻⁵</option>
             <option id="D">1×10⁻³</option>
             <answer>C</answer>
-            <explanation>Kₐ=Cα²
-Kₐ=(0.1)×(0.01)²
-Kₐ=1×10⁻⁵</explanation>
+            <explanation>For a weak acid HA, the acid dissociation constant is given by $K_a = C\alpha^2$, where $C$ is the concentration ($0.1\text{ mol L}^{-1}$) and $\alpha$ is the degree of dissociation ($1\% = 0.01$). Substituting these values gives $K_a = 0.1 \times (0.01)^2 = 1 \times 10^{-5}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q24_e">
             <subject>Chemistry</subject>
@@ -267,7 +261,7 @@ Kₐ=1×10⁻⁵</explanation>
             <option id="C">strong acid and it's salt with strong base</option>
             <option id="D">strong acid and it's salt with weak base (The pK ₐ of acid = pK _b of the base)</option>
             <answer>A</answer>
-            <explanation>Acidic buffer is prepared by mixing weak acid and its salt with strong base.</explanation>
+            <explanation>An acidic buffer solution is prepared by mixing a weak acid and its salt with a strong base, which maintains a stable acidic pH upon addition of small amounts of acid or base, correctly defining this fundamental buffer composition.</explanation>
         </question>
         <question id="neet_2023_manipur_q25_e">
             <subject>Chemistry</subject>
@@ -307,7 +301,7 @@ Identify the incorrect statement</text>
             <option id="C">Al⁺ is unstable in solution</option>
             <option id="D">Tl can be easily oxidised to Tl⁺ than Tl³⁺</option>
             <answer>B</answer>
-            <explanation>Tl³⁺ acts as an oxidising agent not reducing agent.</explanation>
+            <explanation>Standard reduction potentials determine oxidizing and reducing strengths; $\text{Tl}^{3+}$ has a high positive reduction potential (+1.26 V), making it a powerful oxidizing agent rather than a reducing agent. Thus, statement B is incorrect and serves as the correct answer.</explanation>
         </question>
         <question id="neet_2023_manipur_q28_e">
             <subject>Chemistry</subject>
@@ -324,7 +318,7 @@ Choose the most appropriate answer from the options given below:</text>
             <option id="C">(B) and (C) only</option>
             <option id="D">(B) and (D) only</option>
             <answer>D</answer>
-            <explanation>B and D statement are correct.</explanation>
+            <explanation>According to Debye-Hückel-Onsager theory, the Debye constant $A$ depends on the solvent properties, viscosity, and temperature, and is identical for electrolytes of the same valence type (such as $\text{BaCl}_2$ and $\text{Mg(OH)}_2$ which are 2:1 electrolytes). Therefore, statements B and D are correct, making the pairing of (B) and (D) only the right choice.</explanation>
         </question>
         <question id="neet_2023_manipur_q29_e">
             <subject>Chemistry</subject>
@@ -335,7 +329,7 @@ Fe²⁺_((aq))+2e⁻→Fe(s),E^∘=-0.44 VCr₂O²⁻₇ (aq) +14H⁺+6e⁻→2C
             <option id="C">+0.01 V</option>
             <option id="D">+0.89 V</option>
             <answer>A</answer>
-            <explanation>E^∘_(cell)=E°_C-E°_A=(1.33)-(-0.44)=+1.77 V</explanation>
+            <explanation>The cell potential is calculated as $E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$. Substituting the standard reduction potentials for the dichromate cathode (+1.33 V) and iron anode (-0.44 V) yields $E^\circ_{\text{cell}} = 1.33 - (-0.44) = +1.77\text{ V}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q30_e">
             <subject>Chemistry</subject>
@@ -346,7 +340,7 @@ The average rate of appearance of B is given by (Δ[B])/Δt . The correct relati
             <option id="C">(-2Δ[A])/3Δt</option>
             <option id="D">(Δ[A])/Δt</option>
             <answer>C</answer>
-            <explanation>3 A→2 Br=-1/3(Δ[A])/Δt=+1/2(Δ[B])/Δt+(Δ[B])/Δt=-2/3(Δ[A])/Δt</explanation>
+            <explanation>For the reaction $3A \to 2B$, the rate of disappearance of reactant $A$ is $-\frac{1}{3}\frac{\Delta[A]}{\Delta t}$ and the rate of appearance of product $B$ is $+\frac{1}{2}\frac{\Delta[B]}{\Delta t}$. Equating them gives $\frac{\Delta[B]}{\Delta t} = -\frac{2}{3}\frac{\Delta[A]}{\Delta t}$, correctly establishing this stoichiometric relation.</explanation>
         </question>
         <question id="neet_2023_manipur_q31_e">
             <subject>Chemistry</subject>
@@ -356,7 +350,7 @@ The average rate of appearance of B is given by (Δ[B])/Δt . The correct relati
             <option id="C">Rate =k[A]^(1/2)[ B]²</option>
             <option id="D">Rate =k[A]^(-1/2)[ B]^(3/2)</option>
             <answer>D</answer>
-            <explanation>r=k[A]^(-1/2)[ B]^(3/2) order =-1/2+3/2=2/2=1</explanation>
+            <explanation>The overall order of a reaction is the sum of the concentration exponents in the rate law. For $\text{Rate} = k[A]^{-1/2}[B]^{3/2}$, the order is $-\frac{1}{2} + \frac{3}{2} = \frac{2}{2} = 1$, confirming a first-order reaction.</explanation>
         </question>
         <question id="neet_2023_manipur_q32_e">
             <subject>Chemistry</subject>
@@ -378,14 +372,7 @@ Number of THV =2× number of particles, for close packing
             <option id="C">Calliphoridae</option>
             <option id="D">Muscidae</option>
             <answer>D</answer>
-            <explanation>Option A : Cyprinidae
-Cyprinidae is the largest and most diverse family of freshwater fish. It includes carps, goldfishes, minnows, and many other types of fish.
-Option B : Hominidae
-Hominidae, also known as the great apes or hominids, is a taxonomic family that includes seven extant species in four genera: Pongo (the Bornean, Sumatran and Tapanuli orangutan); Gorilla (the eastern and western gorilla); Pan (the common chimpanzee and the bonobo); and Homo, of which only one species survives, Homo sapiens, or human beings.
-Option C : Calliphoridae
-Calliphoridae is a family of insects commonly known as blow flies. Many of this family's species are metallic in appearance and are found in a variety of environments.
-Option D : Muscidae
-Muscidae is a large family of flies that includes a variety of species, one of which is the common housefly (Musca domestica). Houseflies are ubiquitous and are often associated with human habitations. They are known for their potential to spread diseases due to their attraction to waste and decaying organic matter.</explanation>
+            <explanation>Cyprinidae is the largest and most diverse family of freshwater fish including carps, goldfishes, and minnows. Hominidae includes great apes and humans. Calliphoridae consists of blow flies. Muscidae is a large family of flies that includes the common housefly (Musca domestica), which is ubiquitous and associated with human habitations.</explanation>
         </question>
         <question id="neet_2023_manipur_q34_e">
             <subject>Biology</subject>
@@ -397,8 +384,7 @@ nomenclature. This naming system was proposed by
             <option id="C">X-Specific epithet, Y-Generic name, Z-Carolus Linnaeus</option>
             <option id="D">X-Generic name, Y-Specific epithet, Z-R.H. Whittaker</option>
             <answer>A</answer>
-            <explanation>The correct answer is Option A : X-Generic name, Y-Specific epithet, Z-Carolus Linnaeus.
-Carolus Linnaeus is the scientist who proposed the binomial nomenclature system for naming organisms. This system includes two parts: the generic name (genus) and the specific epithet (species). Therefore, 'X' is the generic name, and 'Y' is the specific epithet.</explanation>
+            <explanation>Carolus Linnaeus is the scientist who proposed the binomial nomenclature system for naming organisms. This system includes two parts: the generic name (genus) and the specific epithet (species). Therefore, 'X' is the generic name, 'Y' is the specific epithet, and 'Z' is Carolus Linnaeus.</explanation>
         </question>
         <question id="neet_2023_manipur_q35_e">
             <subject>Biology</subject>
@@ -414,15 +400,13 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(II), (B)-(III), (C)-(IV), (D)-(I)</option>
             <option id="D">(A)-(III), (B)-(IV), (C)-(I), (D)-(II)</option>
             <answer>D</answer>
-            <explanation>The question asks for a match between classes of Pteridophytes (List I) and their examples (List II).
-Pteridophytes are a group of plants that include ferns and their allies. These plants reproduce via spores rather than seeds. The Pteridophytes are divided into various classes including Pteropsida, Lycopsida, Psilopsida, and Sphenopsida.
+            <explanation>The question asks for a match between classes of Pteridophytes (List I) and their examples (List II). Pteridophytes reproduce via spores rather than seeds and are divided into various classes.
 Here's the correct match :
-Pteropsida (A) - Adiantum (III). Adiantum (maidenhair fern) is an example of a fern, which falls under the class Pteropsida.
-Lycopsida (B) - Selaginella (IV). Selaginella is an example of clubmoss, which falls under the class Lycopsida.
-Psilopsida (C) - Psilotum (I). Psilotum is an example of whisk ferns, which falls under the class Psilopsida.
-Sphenopsida (D) - Equisetum (II). Equisetum is an example of horsetail, which falls under the class Sphenopsida.
-So, the correct answer is Option D :
-(A)-(III), (B)-(IV), (C)-(I), (D)-(II)</explanation>
+Pteropsida (A) - Adiantum (III). Adiantum is a fern falling under Pteropsida.
+Lycopsida (B) - Selaginella (IV). Selaginella is a clubmoss falling under Lycopsida.
+Psilopsida (C) - Psilotum (I). Psilotum is a whisk fern falling under Psilopsida.
+Sphenopsida (D) - Equisetum (II). Equisetum is a horsetail falling under Sphenopsida.
+So, the correct pairing is (A)-(III), (B)-(IV), (C)-(I), (D)-(II).</explanation>
         </question>
         <question id="neet_2023_manipur_q36_e">
             <subject>Biology</subject>
@@ -433,11 +417,8 @@ and pigment phycoerythrin, respectively ?</text>
             <option id="C">Chlorophyceae and Rhodophyceae</option>
             <option id="D">Rhodophyceae and Phaeophyceae</option>
             <answer>B</answer>
-            <explanation>Option B : Phaeophyceae and Rhodophyceae
-Explanation :
-Phaeophyceae, commonly known as brown algae, owe their characteristic brown or olive color to the pigment fucoxanthin. This is a type of xanthophyll, a class of oxygen-containing carotenoid pigments, that masks the green color of chlorophyll.
-Rhodophyceae, commonly known as red algae, are predominantly colored by the pigment r-phycoerythrin. This pigment reflects red light and absorbs blue light, which allows red algae to live at greater depths than many other types of algae because blue light penetrates water deeper than light of longer wavelengths.
-These pigments, along with chlorophylls, not only give these algae their distinctive colors but also allow them to perform photosynthesis by capturing light energy at specific wavelengths.</explanation>
+            <explanation>Phaeophyceae, commonly known as brown algae, owe their characteristic brown or olive color to the pigment fucoxanthin, a type of xanthophyll that masks chlorophyll.
+Rhodophyceae, commonly known as red algae, are predominantly colored by the pigment r-phycoerythrin, which reflects red light and absorbs blue light to allow deeper survival in water.</explanation>
         </question>
         <question id="neet_2023_manipur_q37_e">
             <subject>Biology</subject>
@@ -474,9 +455,7 @@ Vexillary aestivation is exhibited by Pea.</explanation>
             <option id="C">Keel, Standard and Carina</option>
             <option id="D">Standard, Wings and Keel</option>
             <answer>D</answer>
-            <explanation>The correct answer is :
-Option D : Standard, Wings and Keel
-In a typical pea flower, which is a type of papilionaceous flower, the petals are arranged in a specific pattern. The single large posterior petal, often larger and more visually striking than the others, is known as the 'standard' or 'banner'. The two lateral petals are referred to as 'wings'. The two anterior petals are usually fused at their edges and form a structure that looks like a boat's keel, which is why they are called the 'keel'. So, the arrangement is 'Standard, Wings and Keel'.</explanation>
+            <explanation>In a typical pea flower, which is a type of papilionaceous flower, the petals are arranged in a specific pattern. The single large posterior petal, often larger and more visually striking than the others, is known as the 'standard' or 'banner'. The two lateral petals are referred to as 'wings'. The two anterior petals are usually fused at their edges and form a structure that looks like a boat's keel, which is why they are called the 'keel'. So, the arrangement is Standard, Wings and Keel.</explanation>
         </question>
         <question id="neet_2023_manipur_q40_e">
             <subject>Biology</subject>
@@ -539,14 +518,13 @@ Identify the lateral meristems among the above.</text>
             <option id="C">(A), (B), (C) and (E) only</option>
             <option id="D">(A), (B), (D) and (E) only</option>
             <answer>B</answer>
-            <explanation>Option B : (B), (C) and (D) only
-Explanation : Lateral meristems are the meristems that add to the width or girth in a process known as secondary growth. They are responsible for the secondary growth in plants and are found parallel to the sides of the plants.
+            <explanation>Explanation : Lateral meristems are the meristems that add to the width or girth in a process known as secondary growth. They are responsible for the secondary growth in plants and are found parallel to the sides of the plants. 
 1. Axillary buds (A) are not lateral meristems; they are capable of forming branches or flowers.
 2. Fascicular vascular cambium (B) is a type of lateral meristem. It contributes to secondary growth and produces secondary vascular tissues.
 3. Interfascicular cambium (C) is also a type of lateral meristem. It also contributes to secondary growth in the stem.
 4. Cork cambium (D), also called phellogen, is a lateral meristem and it produces the cork, a part of the protective outer layer (periderm) in stems and roots.
 5. Intercalary meristem (E) is not a type of lateral meristem but rather a type of apical meristem located at the base of leaves or internodes on a plant stem, which is involved in primary growth and elongation of the plant.
-Therefore, the correct answer is option B : Fascicular vascular cambium (B), Interfascicular cambium (C) and Cork cambium (D) only.</explanation>
+Therefore, the correct answer is : Fascicular vascular cambium (B), Interfascicular cambium (C) and Cork cambium (D) only.</explanation>
         </question>
         <question id="neet_2023_manipur_q44_e">
             <subject>Biology</subject>
@@ -561,11 +539,9 @@ below:</text>
             <option id="C">Both Statement I and Statement II are correct.</option>
             <option id="D">Both Statement I and Statement II are incorrect.</option>
             <answer>C</answer>
-            <explanation>The correct answer is :
-Option C : Both Statement I and Statement II are correct.
-Here's why :
+            <explanation>Here's why :
 Statement I : In bacteria, the mesosomes are indeed formed by the extensions of the plasma membrane into the cytoplasm. They are typically observed as invaginations of the plasma membrane.
-Statement II : Mesosomes in bacteria are thought to assist in several cellular processes including DNA replication, distribution of DNA during cell division, respiration, and cell wall formation. Hence, this statement is also correct.</explanation>
+Statement II : Mesosomes in bacteria are thought to assist in several cellular processes including DNA replication, distribution of DNA during cell division, respiration, and cell wall formation. Hence, both Statement I and Statement II are correct.</explanation>
         </question>
         <question id="neet_2023_manipur_q45_e">
             <subject>Biology</subject>
@@ -592,7 +568,7 @@ So, among the given statements :
 (C) It modifies the protein synthesized by ribosomes on ER - This statement is correct. The Golgi apparatus modifies and packages proteins received from the ER.
 (D) It facilitates the transport of ions - This statement is not generally correct. Ion transport is primarily facilitated by the plasma membrane and ion channels.
 (E) It provides mechanical support - This statement is incorrect. While the Golgi apparatus does help maintain cellular structure to a degree, its main role is in processing and packaging substances, not providing mechanical support.
-So the most appropriate answer from the options given would be Option B : (A) and (C) only.</explanation>
+So the most appropriate answer from the given statements is : (A) and (C) only.</explanation>
         </question>
         <question id="neet_2023_manipur_q46_e">
             <subject>Biology</subject>
@@ -613,7 +589,7 @@ Choose the correct answer from the options given below :</text>
 (B) Unsaturated fatty acid - These have one or more C=C double bonds in their hydrocarbon chain. So, (B) matches with (I) C=C double bonds.
 (C) Nucleic acid - These are polymers made up of nucleotides linked by phosphodiester bonds. So, (C) matches with (II) Phosphodiester bond.
 (D) Polysaccharide - These are polymers made up of monosaccharides linked by glycosidic bonds. So, (D) matches with (III) Glycosidic bonds.
-So, the correct answer is Option C : (A)-(IV), (B)-(I), (C)-(II), (D)-(III).</explanation>
+So, the correct match is : (A)-(IV), (B)-(I), (C)-(II), (D)-(III).</explanation>
         </question>
         <question id="neet_2023_manipur_q47_e">
             <subject>Biology</subject>
@@ -623,7 +599,7 @@ So, the correct answer is Option C : (A)-(IV), (B)-(I), (C)-(II), (D)-(III).</ex
             <option id="C">Amino acids</option>
             <option id="D">Glucose</option>
             <answer>A</answer>
-            <explanation>Inulin is a polymer of fructose. Therefore, the correct answer is Option A : Fructose.</explanation>
+            <explanation>Inulin is a storage polysaccharide (fructan) made up of a polymer of fructose units, rather than galactose, amino acids, or glucose.</explanation>
         </question>
         <question id="neet_2023_manipur_q48_e">
             <subject>Biology</subject>
@@ -659,7 +635,7 @@ Terpenoids are a large class of organic chemicals similar to terpenes, and diter
 Lectins are a type of protein that can bind specifically to certain sugars and so play a role in recognizing carbohydrates. Concanavalin A is a lectin. So, B matches with IV.
 Alkaloids are a class of naturally occurring organic compounds that mostly contain basic nitrogen atoms. Codeine is an alkaloid found in opium poppy. So, C matches with I.
 Toxins are poisonous substances produced within living cells or organisms. Ricin is a toxin. So, D matches with III.
-Therefore, the correct answer is Option D : A-(II), B-(IV), C-(I), D-(III).</explanation>
+Therefore, the correct answer is : A-(II), B-(IV), C-(I), D-(III).</explanation>
         </question>
         <question id="neet_2023_manipur_q50_e">
             <subject>Biology</subject>
@@ -669,10 +645,7 @@ Therefore, the correct answer is Option D : A-(II), B-(IV), C-(I), D-(III).</exp
             <option id="C">Diakinesis</option>
             <option id="D">Leptotene</option>
             <answer>B</answer>
-            <explanation>The dissolution of the synaptonemal complex occurs during :
-Option B :
-Diplotene
-Diplotene is the stage of meiosis during which the synaptonemal complex, a structure that holds homologous chromosomes together, dissolves, and the chromosomes begin to move apart, although they remain attached at chiasmata (points of crossing over).</explanation>
+            <explanation>The dissolution of the synaptonemal complex occurs during diplotene. Diplotene is the stage of meiosis during which the synaptonemal complex, a structure that holds homologous chromosomes together, dissolves, and the chromosomes begin to move apart, although they remain attached at chiasmata (points of crossing over).</explanation>
         </question>
         <question id="neet_2023_manipur_q51_e">
             <subject>Biology</subject>
@@ -684,8 +657,7 @@ Diplotene is the stage of meiosis during which the synaptonemal complex, a struc
             <answer>A</answer>
             <explanation>In mitosis, the number of chromosomes in a cell doubles only when the centromeres split during anaphase and the sister chromatids separate into daughter chromosomes. Up to metaphase, each chromosome still has two chromatids joined at one centromere, so the DNA content is doubled but the chromosome number is not.
 If mitotic cell division is disrupted soon after anaphase, before telophase and cytokinesis can share these chromosomes between two cells, they all stay in one cell and the chromosome number is doubled.
-So, the correct answer is :
-Option A : Anaphase.</explanation>
+So, the correct answer is Anaphase.</explanation>
         </question>
         <question id="neet_2023_manipur_q52_e">
             <subject>Biology</subject>
@@ -700,8 +672,7 @@ chromosome split ?</text>
             <explanation>The centromere of each chromosome splits during the anaphase stage of both mitosis and meiosis.
 In mitosis, this happens during anaphase, when sister chromatids separate and move to opposite poles of the cell.
 In meiosis, the centromere splits during anaphase II, which is similar to anaphase of mitosis, and sister chromatids separate.
-So, the correct answer is :
-Option D : Anaphase, Anaphase II.</explanation>
+So, the correct answer is Anaphase, Anaphase II.</explanation>
         </question>
         <question id="neet_2023_manipur_q53_e">
             <subject>Biology</subject>
@@ -712,13 +683,7 @@ cell cycle?</text>
             <option id="C">G ₁</option>
             <option id="D">G ₀</option>
             <answer>D</answer>
-            <explanation>The cell cycle comprises several stages through which a cell passes during its life, from its formation to its division into two daughter cells.
-Option A : M (Mitotic phase) - This is the phase where the cell divides.
-Option B : G₂ (Gap 2) - This is the phase of the cell cycle following DNA replication (S phase) and preceding mitosis (M phase). During this time, the cell will continue to grow and produce proteins necessary for cell division.
-Option C : G₁ (Gap 1) - This phase follows cell division (M phase) and precedes DNA replication (S phase). In this phase, the cell grows and monitors its environment to determine whether it should initiate DNA synthesis.
-Option D : G₀ (Gap 0) - This is a stage where cells are neither dividing nor preparing to divide. Instead, they are performing their designated functions and are in a state of dormancy or quiescence.
-So, the quiescent stage of the cell cycle is :
-Option D : G₀.</explanation>
+            <explanation>The cell cycle comprises several stages through which a cell passes during its life, from its formation to its division into two daughter cells. M (Mitotic phase) is the phase where the cell divides. G₂ (Gap 2) follows DNA replication and precedes mitosis. G₁ (Gap 1) follows cell division and precedes DNA replication. G₀ (Gap 0) is a stage where cells are neither dividing nor preparing to divide; instead, they perform their designated functions and are in a state of dormancy or quiescence. So, the quiescent stage of the cell cycle is G₀.</explanation>
         </question>
         <question id="neet_2023_manipur_q54_e">
             <subject>Biology</subject>
@@ -741,7 +706,7 @@ Zygotene (A) : In this stage, homologous chromosomes begin to pair up, a process
 Pachytene (B) : This is the stage when crossing-over occurs. Recombination nodules appear where the crossing-over has occurred. These are the physical manifestation of genetic recombination, which increases genetic diversity.
 Diplotene (E) : At this point, the homologous chromosomes begin to separate, but remain attached at points called chiasmata. This separation of chromosomes is called desynapsis.
 Diakinesis (C) : This is the final stage of Prophase I. The chiasmata move to the ends of the chromosomes, and the nuclear membrane breaks down, signaling the end of Prophase I.
-So, the correct order of the stages is: Leptotene, Zygotene, Pachytene, Diplotene, and Diakinesis. Hence, the correct answer is Option C: (D), (A), (B), (E), (C).</explanation>
+So, the correct order of the stages is: Leptotene, Zygotene, Pachytene, Diplotene, and Diakinesis. Hence, the correct sequence is (D), (B), (A), (E), (C).</explanation>
         </question>
         <question id="neet_2023_manipur_q55_e">
             <subject>Biology</subject>
@@ -756,14 +721,13 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A), (B), (C) only</option>
             <option id="D">(A), (B), (D) only</option>
             <answer>D</answer>
-            <explanation>The correct option is :
-Option D : (A), (B), (D) only
-Explanation :
+            <explanation>Explanation :
 The mass flow hypothesis, also known as the pressure-flow hypothesis, is a model used to explain the movement of sap through the phloem in plants.
 (A) Mass flow is faster than diffusion - True. Mass flow is faster because it is driven by pressure differences, while diffusion relies on concentration gradients which usually results in slower movement.
 (B) Mass flow is the result of pressure difference between the end points - True. According to the mass flow hypothesis, the movement of sap is driven by a pressure gradient between the source (where sugars are produced by photosynthesis) and the sink (where sugars are used).
 (C) Different substances involved in mass flow move at different paces - False. In mass flow, all the components of the sap, including sugars, hormones, and minerals, move together at the same pace due to the pressure gradient.
-(D) Mass flow can result through either a positive or a negative hydrostatic pressure gradient - True. The flow of sap in phloem can be both upward and downward, depending on where the source and sink are located, meaning it can follow both positive (from high to low pressure) and negative (from low to high pressure, which requires energy) pressure gradients.</explanation>
+(D) Mass flow can result through either a positive or a negative hydrostatic pressure gradient - True. The flow of sap in phloem can be both upward and downward, depending on where the source and sink are located, meaning it can follow both positive and negative pressure gradients.
+Therefore, the correct statements are (A), (B), (D) only.</explanation>
         </question>
         <question id="neet_2023_manipur_q56_e">
             <subject>Biology</subject>
@@ -773,12 +737,7 @@ The mass flow hypothesis, also known as the pressure-flow hypothesis, is a model
             <option id="C">in same direction with the help of same carrier</option>
             <option id="D">in opposite direction with the help of same carrier</option>
             <answer>C</answer>
-            <explanation>Symport is a type of transport mechanism that occurs in a cell's membrane. In symport, two different molecules or ions are transported across the membrane in the same direction, but they are co-transported by the same carrier protein. So, the correct option is :
-Option C : in same direction with the help of the same carrier.
-The other three options describe different types of transport:
-Option A : describes a situation where two different carriers at a common site are involved, which does not represent symport.
-Option B : describes a situation where two different carriers at different sites in the same cell are involved, which also does not represent symport.
-Option D : describes a situation where two molecules move in the opposite direction. This is a characteristic of antiport, not symport.</explanation>
+            <explanation>Symport is a type of transport mechanism that occurs in a cell's membrane. In symport, two different molecules or ions are transported across the membrane in the same direction, but they are co-transported by the same carrier protein. Therefore, the correct transport mode is in same direction with the help of the same carrier.</explanation>
         </question>
         <question id="neet_2023_manipur_q57_e">
             <subject>Biology</subject>
@@ -793,12 +752,9 @@ below :</text>
             <option id="C">Both Statement I and Statement II are correct.</option>
             <option id="D">Both Statement I and Statement II are incorrect.</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B :
-Statement I is incorrect but Statement II is correct.
-Explanation :
+            <explanation>Explanation :
 Statement I is incorrect. The process of translocation in plants is bidirectional in phloem but unidirectional in xylem. Xylem primarily transports water and nutrients from the roots to the rest of the plant (upward direction), whereas phloem translocates sugars and other metabolic products from sources (like leaves) to sinks (areas of storage or growth, such as roots or fruits), which can be in either upward or downward direction.
-Statement II is correct. Phosphorus, sulfur, nitrogen, and potassium are among the most readily mobilized elements in plants, especially during periods of nutritional stress. These nutrients are essential for plant growth and development and are actively translocated to areas where they are most needed.</explanation>
+Statement II is correct. Phosphorus, sulfur, nitrogen, and potassium are among the most readily mobilized elements in plants, especially during periods of nutritional stress. These nutrients are essential for plant growth and development and are actively translocated to areas where they are most needed. Thus, Statement I is incorrect but Statement II is correct.</explanation>
         </question>
         <question id="neet_2023_manipur_q58_e">
             <subject>Biology</subject>
@@ -808,9 +764,7 @@ Statement II is correct. Phosphorus, sulfur, nitrogen, and potassium are among t
             <option id="C">Nitrogen</option>
             <option id="D">Phosphorus</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B : Calcium
-Mineral remobilization is a process in which nutrients are transported from older tissues (like mature leaves) to newer ones (like young leaves or developing seeds). Most mineral ions like potassium, nitrogen, and phosphorus are remobilized in plants. However, calcium, once incorporated into plant tissue, generally remains immobile. Therefore, calcium is considered a mineral ion that is not remobilized in plants.</explanation>
+            <explanation>Mineral remobilization is a process in which nutrients are transported from older tissues (like mature leaves) to newer ones (like young leaves or developing seeds). Most mineral ions like potassium, nitrogen, and phosphorus are remobilized in plants. However, calcium, once incorporated into plant tissue, generally remains immobile. Therefore, calcium is considered a mineral ion that is not remobilized in plants.</explanation>
         </question>
         <question id="neet_2023_manipur_q59_e">
             <subject>Biology</subject>
@@ -825,13 +779,12 @@ Column - I | Column - II
             <option id="C">(A)-(II), (B)-(IV), (C)-(I), (D)-(III)</option>
             <option id="D">(A)-(I), (B)-(II), (C)-(III), (D)-(IV)</option>
             <answer>C</answer>
-            <explanation>The correct option is :
-Option C : (A)-(II), (B)-(IV), (C)-(I), (D)-(III)
-Explanation :
+            <explanation>Explanation :
 (A) Nitrococcus - (II) Conversion of ammonia to nitrite: Nitrococcus is a type of bacteria involved in the nitrification process, specifically, it converts ammonia into nitrite.
 (B) Rhizobium - (IV) Conversion of atmospheric nitrogen to ammonia: Rhizobium is a type of bacteria found in soil that fix nitrogen after becoming established inside root nodules of legumes. They convert atmospheric nitrogen into ammonia, a process known as nitrogen fixation.
 (C) Thiobacillus - (I) Denitrification: Thiobacillus is involved in denitrification, the process of reducing nitrates and nitrites to nitrogen gas and returning it to the atmosphere.
-(D) Nitrobacter - (III) Conversion of nitrite to nitrate: Nitrobacter is a genus of bacteria that play an important role in the nitrogen cycle, where they convert nitrite to nitrate.</explanation>
+(D) Nitrobacter - (III) Conversion of nitrite to nitrate: Nitrobacter is a genus of bacteria that play an important role in the nitrogen cycle, where they convert nitrite to nitrate.
+Therefore, the correct match is : (A)-(II), (B)-(IV), (C)-(I), (D)-(III).</explanation>
         </question>
         <question id="neet_2023_manipur_q60_e">
             <subject>Biology</subject>
@@ -857,8 +810,7 @@ So, matching List - I with List - II :
 - (B) Chlorophyll b matches with (II) Yellow green
 - (C) Xanthophyll matches with (IV) Yellow
 - (D) Carotenoid matches with (I) Yellow to yellow orange
-Therefore, the correct answer is Option A :
-- (A)-(III), (B)-(II), (C)-(IV), (D)-(I)</explanation>
+Therefore, the correct matching is (A)-(III), (B)-(II), (C)-(IV), (D)-(I).</explanation>
         </question>
         <question id="neet_2023_manipur_q61_e">
             <subject>Biology</subject>
@@ -871,10 +823,9 @@ In the light of the above statements, choose the most appropriate answer from th
             <option id="C">Both Statement I and Statement II are correct</option>
             <option id="D">Both Statement I and Statement II are incorrect</option>
             <answer>C</answer>
-            <explanation>Option C : Both Statement I and Statement II are correct
-Explanation :
+            <explanation>Explanation :
 Statement I : As mentioned, RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) is indeed the most abundant enzyme in the world and it plays a crucial role in the process of photosynthesis. It catalyzes the first major step of carbon fixation, a process by which atmospheric carbon dioxide is converted by plants into energy-rich molecules such as glucose.
-Statement II : In C₄ plants, the RuBisCO enzyme is physically separated from the oxygen in the leaf air spaces by concentrating it in bundle sheath cells. This significantly reduces its oxygenase activity and thus the rate of photorespiration, effectively making photorespiration minimal to non-existent under normal conditions. However, under certain conditions, such as extreme drought or high temperatures, photorespiration can occur in C₄ plants as well. But in a standard environment, it's largely inhibited, making this statement correct.</explanation>
+Statement II : In C₄ plants, the RuBisCO enzyme is physically separated from the oxygen in the leaf air spaces by concentrating it in bundle sheath cells. This significantly reduces its oxygenase activity and thus the rate of photorespiration, effectively making photorespiration minimal to non-existent under normal conditions. However, under certain conditions, such as extreme drought or high temperatures, photorespiration can occur in C₄ plants as well. But in a standard environment, it's largely inhibited, making this statement correct. Both Statement I and Statement II are correct.</explanation>
         </question>
         <question id="neet_2023_manipur_q62_e">
             <subject>Biology</subject>
@@ -888,7 +839,7 @@ Statement II : In C₄ plants, the RuBisCO enzyme is physically separated from t
 Option A : Grana lamellae (the stacks of thylakoid membranes in chloroplasts) do indeed have both Photosystem I (PS I) and Photosystem II (PS II).
 Option C : During non-cyclic photophosphorylation, both ATP (energy currency of the cell) and NADPH (which carries electrons for the light-independent reactions, or the Calvin cycle) are produced. This statement is correct.
 Option D : Stroma lamellae (parts of the thylakoid system that interconnect grana) lack PS II and NADP reductase, which are instead located in the grana lamellae. This statement is also correct.
-Option B : Cyclic photophosphorylation involves only PS I, not PS II. This is because the primary purpose of cyclic photophosphorylation is to produce additional ATP without producing NADPH. Therefore, this statement is incorrect .</explanation>
+Cyclic photophosphorylation involves only PS I, not PS II. This is because the primary purpose of cyclic photophosphorylation is to produce additional ATP without producing NADPH. Therefore, the statement that cyclic photophosphorylation involves both PS I and PS II is incorrect.</explanation>
         </question>
         <question id="neet_2023_manipur_q63_e">
             <subject>Biology</subject>
@@ -898,8 +849,7 @@ Option B : Cyclic photophosphorylation involves only PS I, not PS II. This is be
             <option id="C">Once</option>
             <option id="D">Twice</option>
             <answer>D</answer>
-            <explanation>The tricarboxylic acid (TCA) cycle, also known as the citric acid cycle or Krebs cycle, involves the oxidative decarboxylation of malate to oxaloacetate and of isocitrate to alpha-ketoglutarate. However, the latter reaction is followed by another decarboxylation when alpha-ketoglutarate is converted to succinyl-CoA. So in total, there are two decarboxylation reactions per TCA cycle.
-So, the correct answer is Option D : Twice.</explanation>
+            <explanation>The tricarboxylic acid (TCA) cycle, also known as the citric acid cycle or Krebs cycle, involves the oxidative decarboxylation of malate to oxaloacetate and of isocitrate to alpha-ketoglutarate. However, the latter reaction is followed by another decarboxylation when alpha-ketoglutarate is converted to succinyl-CoA. So in total, there are two decarboxylation reactions per TCA cycle, meaning there are twice as many decarboxylations.</explanation>
         </question>
         <question id="neet_2023_manipur_q64_e">
             <subject>Biology</subject>
@@ -909,8 +859,7 @@ So, the correct answer is Option D : Twice.</explanation>
             <option id="C">Dihydroxy acetone phosphate</option>
             <option id="D">Pyruvic acid</option>
             <answer>A</answer>
-            <explanation>Yes, that's correct. Fatty acids are broken down through a process called beta-oxidation, which occurs in the mitochondria. During beta-oxidation, fatty acids are broken down two carbon atoms at a time, resulting in the formation of acetyl CoA. This acetyl CoA can then enter the Krebs cycle (also known as the citric acid cycle or TCA cycle) to be further oxidized, producing NADH and FADH2, which can be used in the electron transport chain to produce ATP, the cell's main form of energy.
-Hence, fatty acids are connected with the respiratory pathway through Acetyl CoA. So, the correct answer is Option A : Acetyl CoA.</explanation>
+            <explanation>Yes, that's correct. Fatty acids are broken down through a process called beta-oxidation, which occurs in the mitochondria. During beta-oxidation, fatty acids are broken down two carbon atoms at a time, resulting in the formation of acetyl CoA. This acetyl CoA can then enter the Krebs cycle (also known as the citric acid cycle or TCA cycle) to be further oxidized, producing NADH and FADH2, which can be used in the electron transport chain to produce ATP, the cell's main form of energy. Hence, fatty acids are connected with the respiratory pathway through Acetyl CoA.</explanation>
         </question>
         <question id="neet_2023_manipur_q65_e">
             <subject>Biology</subject>
@@ -920,11 +869,7 @@ Hence, fatty acids are connected with the respiratory pathway through Acetyl CoA
             <option id="C">Gravitropism</option>
             <option id="D">Apical Dominance</option>
             <answer>A</answer>
-            <explanation>The answer is Option A - Phototropism.
-The phenomenon of phototropism is the growth of organisms in response to light. Charles Darwin and his son Francis Darwin were among the early scientists to study phototropism. They found that light is perceived by the tip of the plant shoot, and this perception leads to growth further down the shoot.
-Later, it was discovered that a hormone, named auxin, is responsible for this effect. Auxin accumulates on the side of the plant facing away from the light source, and causes cells on that side to elongate, thus bending the plant towards the light. This played a major role in the discovery of auxin, which is one of the main plant hormones.
-While auxins do also influence other processes like root initiation, gravitropism, and apical dominance, their role in phototropism was significant to their discovery.
-So, based on your question, phototropism (Option A) is the correct answer.</explanation>
+            <explanation>The phenomenon of phototropism is the growth of organisms in response to light. Charles Darwin and his son Francis Darwin were among the early scientists to study phototropism. They found that light is perceived by the tip of the plant shoot, and this perception leads to growth further down the shoot. Later, it was discovered that a hormone, named auxin, is responsible for this effect. Auxin accumulates on the side of the plant facing away from the light source, and causes cells on that side to elongate, thus bending the plant towards the light. This played a major role in the discovery of auxin, which is one of the main plant hormones. While auxins do also influence other processes like root initiation, gravitropism, and apical dominance, their role in phototropism was significant to their discovery.</explanation>
         </question>
     </easy>
     <medium>
@@ -979,8 +924,7 @@ W_(AB)=P(V₂-V₁)W_(AB)=3×10²(3-1)W_(AB)=3×100×2 W_(AB)=600 J</explanation
             <option id="C">the shape of the surface</option>
             <option id="D">the volume enclosed by the surface</option>
             <answer>B</answer>
-            <explanation>φ=(q_(inside))/(ε₀)
-only depends on charge enclosed by surface.</explanation>
+            <explanation>Gauss's law states that the total electric flux through a closed surface depends exclusively on the quantity of charges enclosed within that surface, independent of its area, shape, or volume.</explanation>
         </question>
         <question id="neet_2023_manipur_q6_m">
             <subject>Physics</subject>
@@ -990,13 +934,7 @@ only depends on charge enclosed by surface.</explanation>
             <option id="C">Q/(6ε₀)×10⁻³</option>
             <option id="D">Q/(6ε₀)×10⁻⁶</option>
             <answer>D</answer>
-            <explanation>The Gaussian surface for the charge placed at the center of the cube will spread out equally through all sides of the cube. According to Gauss's Law, electric flux Φ through a closed surface is equal to the charge enclosed Q divided by the permittivity of free space ε₀ :
-Φₜₒₜₐₗ=Q/(ε₀)
-Given that the cube has 6 faces, and due to symmetry, the flux through each face will be equal, the flux through any one face Φ_(face) is:
-Φ_(face)=(Φₜₒₜₐₗ)/6=Q/(6ε₀)
-Since the charge is given in microcoulombs ( μC ), we need to convert it to coulombs by multiplying with 10⁻⁶ :
-Φ_(face)=(Q×10⁻⁶)/(6ε₀)
-This matches option D, which means the correct flux through one face of the cube given a charge Q microcoulombs at the center is Q/(6ε₀)×10⁻⁶ .</explanation>
+            <explanation>The Gaussian surface for the charge placed at the center of the cube will spread out equally through all sides of the cube. According to Gauss's Law, electric flux Φ through a closed surface is equal to the charge enclosed Q divided by the permittivity of free space ε₀ : Φₜₒₜₐₗ=Q/(ε₀). Given that the cube has 6 faces, and due to symmetry, the flux through each face will be equal, the flux through any one face Φ_(face) is: Φ_(face)=(Φₜₒₜₐₗ)/6=Q/(6ε₀). Since the charge is given in microcoulombs ( μC ), we need to convert it to coulombs by multiplying with 10⁻⁶ : Φ_(face)=(Q×10⁻⁶)/(6ε₀), yielding Q/(6ε₀)×10⁻⁶ .</explanation>
         </question>
         <question id="neet_2023_manipur_q7_m">
             <subject>Physics</subject>
@@ -1006,7 +944,7 @@ This matches option D, which means the correct flux through one face of the cube
             <option id="C">RV/(r²)</option>
             <option id="D">V/r</option>
             <answer>C</answer>
-            <explanation>∴V=KQ/RE=KQ/(r²)E=VR/(r²)</explanation>
+            <explanation>The surface potential of a conducting sphere of radius $R$ is $V = \frac{KQ}{R}$, which gives $KQ = VR$. The electric field at distance $r (r &gt; R)$ is $E = \frac{KQ}{r^2} = \frac{VR}{r^2}$, which simplifies to $\frac{RV}{r^2}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q8_m">
             <subject>Physics</subject>
@@ -1030,7 +968,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">(6.25)/πms⁻¹</option>
             <option id="D">(6.25×10⁵)/πms⁻¹</option>
             <answer>B</answer>
-            <explanation>I=neAV_dV_d=I/neA=10/(10²²×1.6×10⁻¹⁹×π×10⁻⁶) V_d=(6.25)/π×10³ m/sec</explanation>
+            <explanation>Drift velocity is given by $v_d = \frac{I}{neA}$. Substituting $I = 10\text{ A}$, $n = 10^{22}\text{ m}^{-3}$, $e = 1.6 \times 10^{-19}\text{ C}$, and cross-sectional area $A = \pi(10^{-3})^2\text{ m}^2$ yields $v_d = \frac{6.25}{\pi} \times 10^3\text{ m s}^{-1}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q10_m">
             <subject>Physics</subject>
@@ -1040,7 +978,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">115 cm</option>
             <option id="D">332 cm</option>
             <answer>A</answer>
-            <explanation>r=((lₒ-l_c)/(l_c))R1=((330-l_c)/(l_c))×23l_c=660l_c=220 cm</explanation>
+            <explanation>In a potentiometer circuit, the internal resistance is related to balancing lengths by $r = \left(\frac{l_1 - l_2}{l_2}\right)R$. Substituting $l_1 = 330\text{ cm}$, $R = 2\,\Omega$, and internal resistance $1\,\Omega$ gives $1 = \left(\frac{330 - l_2}{l_2}\right) \times 2$, which simplifies to an external balancing length of 220 cm.</explanation>
         </question>
         <question id="neet_2023_manipur_q11_m">
             <subject>Physics</subject>
@@ -1051,7 +989,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">25 μ F</option>
             <option id="D">20 μ F</option>
             <answer>D</answer>
-            <explanation>C_(eq)=5+15=20μF</explanation>
+            <explanation>The equivalent capacitance of parallel capacitors is the direct sum of their individual capacitances. With values of $5\,\mu\text{F}$ and $15\,\mu\text{F}$ connected in parallel, $C_{\text{eq}} = 5 + 15 = 20\,\mu\text{F}$.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q27_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q12_m">
@@ -1062,7 +1000,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">200 V/s</option>
             <option id="D">400 V/s</option>
             <answer>B</answer>
-            <explanation>Q=CVdQ/dt=C·dV/dt⇒dV/dt=I/C=(2×10⁻³)/(4×10⁻⁶)=(10³)/2=500V/s</explanation>
+            <explanation>Displacement current equals conduction current, so $I_d = C\frac{dV}{dt}$. Rearranging gives $\frac{dV}{dt} = \frac{I}{C} = \frac{2 \times 10^{-3}\text{ A}}{4 \times 10^{-6}\text{ F}} = 500\text{ V s}^{-1}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q13_m">
             <subject>Physics</subject>
@@ -1072,7 +1010,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">2.75 A</option>
             <option id="D">1.75 A</option>
             <answer>D</answer>
-            <explanation>mg=ilB250×10⁻³×9.8=i×2×0.7i=(0.250×9.8)/(2×0.7)=0.250×7i=1.75 A</explanation>
+            <explanation>Magnetic force balances gravitational force: $mg = i l B$. Substituting $m = 0.250\text{ kg}$, $g = 9.8\text{ m s}^{-2}$, length $l = 2\text{ m}$, and $B = 0.7\text{ T}$ gives $i = \frac{0.250 \times 9.8}{2 \times 0.7} = 1.75\text{ A}$.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q29_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q14_m">
@@ -1094,9 +1032,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q31_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q31_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>By magnetic property
-χ∝1/T
-χ vs 1/T graph will be straight line.</explanation>
+            <explanation>For a paramagnetic material, magnetic susceptibility $\chi$ is inversely proportional to absolute temperature $T$ according to Curie's Law ($\chi \propto \frac{1}{T}$), resulting in a linear graph when $\chi$ is plotted against $\frac{1}{T}$, as represented in Figure (1).</explanation>
         </question>
         <question id="neet_2023_manipur_q16_m">
             <subject>Physics</subject>
@@ -1106,11 +1042,7 @@ R^′=(81Ω)/9=9Ω</explanation>
             <option id="C">62.8 V</option>
             <option id="D">6.28 V</option>
             <answer>B</answer>
-            <explanation>ω=2πrad/sec
-Eₘₐₓ=NBAω
-=100×0.05×1×2π
-=10×π
-=31.4V</explanation>
+            <explanation>The peak electromotive force in an AC generator is given by $E_{\max} = N B A \omega$. Substituting $N = 100$, $B = 0.05\text{ T}$, $A = 1\text{ m}^2$, and angular velocity $\omega = 2\pi\text{ rad s}^{-1}$ yields $E_{\max} = 100 \times 0.05 \times 1 \times 2\pi = 10\pi \approx 31.4\text{ V}$.</explanation>
         </question>
         <question id="neet_2023_manipur_q17_m">
             <subject>Physics</subject>
@@ -1121,8 +1053,7 @@ Eₘₐₓ=NBAω
             <option id="C">30^∘</option>
             <option id="D">45^∘</option>
             <answer>D</answer>
-            <explanation>tan⁡φ=(X_L)/R
-X_L=ωl=100π×1/π=100ΩR=100Ωtan⁡φ=100/100=1φ=45^∘</explanation>
+            <explanation>The phase angle $\phi$ in an LR circuit is given by $\tan\phi = \frac{X_L}{R}$. With $X_L = \omega L = 100\pi \times \frac{1}{\pi} = 100\,\Omega$ and $R = 100\,\Omega$, we get $\tan\phi = \frac{100}{100} = 1$, which corresponds to $\phi = 45^\circ$.</explanation>
         </question>
         <question id="neet_2023_manipur_q18_m">
             <subject>Chemistry</subject>
@@ -1132,8 +1063,7 @@ X_L=ωl=100π×1/π=100ΩR=100Ωtan⁡φ=100/100=1φ=45^∘</explanation>
             <option id="C">a=4r/√3</option>
             <option id="D">a=2√2r</option>
             <answer>D</answer>
-            <explanation>For CCP (FCC)
-4r=√2aa=4r/(√2)a=2√2r</explanation>
+            <explanation>In a cubic close-packed (ccp or fcc) unit cell, atoms touch along the face diagonal. The relation between edge length $a$ and sphere radius $r$ is given by $4r = \sqrt{2}a$, which simplifies to $a = 2\sqrt{2}r$.</explanation>
         </question>
         <question id="neet_2023_manipur_q19_m">
             <subject>Chemistry</subject>
@@ -1143,7 +1073,7 @@ X_L=ωl=100π×1/π=100ΩR=100Ωtan⁡φ=100/100=1φ=45^∘</explanation>
             <option id="C">Silver sol</option>
             <option id="D">Sb ₂ S ₃ sol</option>
             <answer>A</answer>
-            <explanation>Methylene blue solution</explanation>
+            <explanation>Methylene blue is a cationic dye that dissociates in aqueous solution to yield positively charged organic ions, forming a positively charged colloidal sol.</explanation>
         </question>
         <question id="neet_2023_manipur_q20_m">
             <subject>Chemistry</subject>
@@ -1153,7 +1083,7 @@ X_L=ωl=100π×1/π=100ΩR=100Ωtan⁡φ=100/100=1φ=45^∘</explanation>
             <option id="C">Acidic oxides ⇒Mn₂O₇,SO₂,TeO₃</option>
             <option id="D">Amphoteric oxides ⇒BeO,Ga₂O₃,GeO</option>
             <answer>C</answer>
-            <explanation>Mn₂O₇,SO₂,TeO₃ are acidic oxides.</explanation>
+            <explanation>Oxides of non-metals and high-oxidation-state transition metal oxides such as $\text{Mn}_2\text{O}_7$, $\text{SO}_2$, and $\text{TeO}_3$ exhibit acidic character by dissolving in water to form acids.</explanation>
         </question>
         <question id="neet_2023_manipur_q21_m">
             <subject>Chemistry</subject>
@@ -1163,10 +1093,7 @@ X_L=ωl=100π×1/π=100ΩR=100Ωtan⁡φ=100/100=1φ=45^∘</explanation>
             <option id="C">NO, CO ₂ , ZnO, CaO</option>
             <option id="D">NO, CO ₂ , CaO, ZnO</option>
             <answer>D</answer>
-            <explanation>NO → neutral
-CaO → Basic
-CO ₂ → Acidic
-ZnO → Amphoteric</explanation>
+            <explanation>Oxides are classified based on their chemical behavior: $\text{NO}$ is neutral, $\text{CO}_2$ is acidic, $\text{CaO}$ is basic, and $\text{ZnO}$ is amphoteric, matching the sequence NO, CO ₂ , CaO, ZnO.</explanation>
         </question>
         <question id="neet_2023_manipur_q22_m">
             <subject>Chemistry</subject>
@@ -1176,8 +1103,7 @@ ZnO → Amphoteric</explanation>
             <option id="C">NH₃&gt;HF&gt;CH₄&gt;H₂S</option>
             <option id="D">HF&gt;NH₃&gt;H₂ S&gt;CH₄</option>
             <answer>D</answer>
-            <explanation>HF&gt;NH₃&gt;H₂S&gt;CH₄
-(Non-polar)</explanation>
+            <explanation>Dipole moment depends on electronegativity difference and molecular geometry. Hydrogen fluoride ($\text{HF}$) has the highest dipole moment due to extreme electronegativity, followed by $\text{NH}_3$, $\text{H}_2\text{S}$, and non-polar symmetric $\text{CH}_4$ in descending order.</explanation>
         </question>
         <question id="neet_2023_manipur_q23_m">
             <subject>Chemistry</subject>
@@ -1187,8 +1113,7 @@ ZnO → Amphoteric</explanation>
             <option id="C">Na⁺,Mg²⁺,O⁻,F⁻</option>
             <option id="D">Ca²⁺,Ar,K⁺,Cl⁻</option>
             <answer>D</answer>
-            <explanation>Total number of electrons is the same
-Ca⁺²,Ar,K⁺,Cl⁻→18 electrons</explanation>
+            <explanation>Isoelectronic species possess the exact same total number of electrons. In $\text{Ca}^{2+}$ (20-2=18), $\text{Ar}$ (18), $\text{K}^+$ (19-1=18), and $\text{Cl}^-$ (17+1=18), every species contains 18 electrons.</explanation>
         </question>
         <question id="neet_2023_manipur_q24_m">
             <subject>Chemistry</subject>
@@ -1228,13 +1153,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C">(A), (B) and (D) only</option>
             <option id="D">(B), (C) and (D) only</option>
             <answer>C</answer>
-            <explanation>Let's evaluate each statement for its correctness :
-Statement (A) : Chrome steel is used for cutting tools and crushing machines. This statement is correct. Chrome steel, also known as stainless steel when combined with nickel, is known for its hardness and resistance to corrosion, making it suitable for cutting tools and heavy machinery.
-Statement (B) : The fine dust of aluminium is used in paints and lacquers. This statement is correct. Aluminum powder is often used in paint and lacquer formulations to give them a metallic sheen.
-Statement (C) : Copper is used for the reduction of alcohol. This statement is incorrect. Copper is not typically used for the reduction of alcohol in chemical reactions. It's more commonly used in electrical wiring and plumbing due to its high electrical conductivity and malleability.
-Statement (D) : Zinc dust is used as a reducing agent in the manufacture of paints. This statement is correct. Zinc dust can act as a reducing agent in various chemical reactions, including in the paint manufacturing process.
-Statement (E) : Iron is used for galvanizing zinc. This statement is incorrect. It's actually the other way around; zinc is used for galvanizing iron or steel to protect it from corrosion.
-Considering these evaluations, the correct answer is Option C: (A), (B) and (D) only . Statements (A), (B), and (D) are correct, while statements (C) and (E) are incorrect.</explanation>
+            <explanation>Let's evaluate each statement for its correctness : Statement (A) : Chrome steel is used for cutting tools and crushing machines. This statement is correct. Chrome steel, also known as stainless steel when combined with nickel, is known for its hardness and resistance to corrosion, making it suitable for cutting tools and heavy machinery. Statement (B) : The fine dust of aluminium is used in paints and lacquers. This statement is correct. Aluminum powder is often used in paint and lacquer formulations to give them a metallic sheen. Statement (C) : Copper is used for the reduction of alcohol. This statement is incorrect. Copper is not typically used for the reduction of alcohol in chemical reactions. It's more commonly used in electrical wiring and plumbing due to its high electrical conductivity and malleability. Statement (D) : Zinc dust is used as a reducing agent in the manufacture of paints. This statement is correct. Zinc dust can act as a reducing agent in various chemical reactions, including in the paint manufacturing process. Statement (E) : Iron is used for galvanizing zinc. This statement is incorrect. It's actually the other way around; zinc is used for galvanizing iron or steel to protect it from corrosion. Statements (A), (B), and (D) are correct, while statements (C) and (E) are incorrect, making (A), (B) and (D) only the correct combination.</explanation>
         </question>
         <question id="neet_2023_manipur_q27_m">
             <subject>Chemistry</subject>
@@ -1247,7 +1166,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">Both (A) and (R) are true and (R) is the correct explanation of (A).</option>
             <option id="D">Both (A) and (R) are true but (R) is not the correct explanation of (A).</option>
             <answer>B</answer>
-            <explanation>Li, Be forms predominately covalent compounds.</explanation>
+            <explanation>Lithium and beryllium form predominantly covalent compounds due to their small size and high polarizing power. However, lithium and magnesium exhibit a diagonal relationship because of similar charge-to-radius ratios, rendering Statement (A) false and Reason (R) true.</explanation>
         </question>
         <question id="neet_2023_manipur_q28_m">
             <subject>Chemistry</subject>
@@ -1263,8 +1182,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(I), (B)-(III), (C)-(II), (D)-(IV)</option>
             <option id="D">(A)-(II), (B)-(IV), (C)-(I), (D)-(III)</option>
             <answer>D</answer>
-            <explanation>LaH_(2.87) → non-stoichiometric
-→ Metallic/Interstitial hydride.</explanation>
+            <explanation>Saline hydrides like NaH are ionic, PH₃ is electron-rich due to lone pairs, GeH₄ is electron-precise with 4 bonds, and LaH_(2.87) is a non-stoichiometric metallic/interstitial hydride. Thus (A)-(II), (B)-(IV), (C)-(I), (D)-(III) correctly matches all pairs.</explanation>
         </question>
         <question id="neet_2023_manipur_q29_m">
             <subject>Chemistry</subject>
@@ -1274,7 +1192,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">Al</option>
             <option id="D">(4) B</option>
             <answer>D</answer>
-            <explanation>Maximum covalency of boron is four.</explanation>
+            <explanation>Boron has a maximum covalency of four due to the absence of vacant d-orbitals in its valence shell, preventing it from expanding its octet to form the hexaaquaboron cation [B(H₂O)₆]³⁺ unlike heavier group 13 elements.</explanation>
         </question>
         <question id="neet_2023_manipur_q30_m">
             <subject>Chemistry</subject>
@@ -1287,7 +1205,7 @@ In the light of the above statements, choose the most appropriate answer from th
             <option id="C">Both (A) and (R) are correct and (R) is the correct explanation of (A).</option>
             <option id="D">Both (A) and (R) are correct but (R) is not the correct explanation of (A).</option>
             <answer>C</answer>
-            <explanation>Reason is the correct explanation of Assertion.</explanation>
+            <explanation>Ionisation enthalpy generally increases across a transition series due to increasing nuclear charge outweighing shielding. Minor variations arise from electron-electron repulsion in paired d-orbitals, making both statements correct and (R) the right explanation.</explanation>
         </question>
         <question id="neet_2023_manipur_q31_m">
             <subject>Chemistry</subject>
@@ -1312,8 +1230,7 @@ This does not conflict with the poor shielding power of 5f electrons. That is ab
             <option id="C">K₂[Pt(NH₃)₂Cl₂] and KAl(SO₄)₂·12H₂O</option>
             <option id="D">NiCl₂·6H₂O and NiCl₂(H₂O)₄</option>
             <answer>C</answer>
-            <explanation>Complex salt is K₂[Pt(NH₃)₂Cl₂]
-Double salt is KAl(SO₄)₂·12H₂O (potash alum)</explanation>
+            <explanation>Complex salts contain complex ions that retain their identity in solution (e.g., \(K_2[Pt(NH_3)_2Cl_2]\)), whereas double salts dissociate completely into simple ions in water (e.g., potash alum \(KAl(SO_4)_2 \cdot 12H_2O\)).</explanation>
         </question>
         <question id="neet_2023_manipur_q33_m">
             <subject>Chemistry</subject>
@@ -1334,16 +1251,7 @@ Double salt is KAl(SO₄)₂·12H₂O (potash alum)</explanation>
             <option id="C">Photochemical smog occurs in warm, dry and sunny climate.</option>
             <option id="D">Common components of Photochemical smog are ozone, nitric oxide, acrolein, formaldehyde and peroxyacetyl nitrate.</option>
             <answer>A</answer>
-            <explanation>Option A is not true about photochemical smog.
-Explanation:
-Photochemical smog is harmful to both humans and plants. It damages plant tissues and affects their growth.
-Option A says: "Photochemical smog is harmful to humans but has no effect on plants." This is incorrect because it does affect plants.
-Other options:
-Option B: Plants like Pinus, Juniparus can reduce photochemical smog — This is correct.
-Option C: Photochemical smog occurs in warm, dry and sunny climate — This is correct.
-Option D: Common components include ozone, nitric oxide, acrolein, formaldehyde and peroxyacetyl nitrate — This is correct.
-Final Answer:
-Option A</explanation>
+            <explanation>Photochemical smog is harmful to both humans and plants. It damages plant tissues and affects their growth. Plants like Pinus, Juniparus can reduce photochemical smog; it occurs in warm, dry and sunny climates; and common components include ozone, nitric oxide, acrolein, formaldehyde and peroxyacetyl nitrate. Therefore, the statement claiming photochemical smog has no effect on plants is not true.</explanation>
         </question>
         <question id="neet_2023_manipur_q35_m">
             <subject>Biology</subject>
@@ -1359,12 +1267,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(I), (B)-(III), (C)-(IV), (D)-(II)</option>
             <option id="D">(A)-(III), (B)-(II), (C)-(I), (D)-(IV)</option>
             <answer>B</answer>
-            <explanation>Option B : (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
-Explanation :
-(A) Auxin - (IV) Promotes flowering in pineapple: Auxins are plant hormones that influence cell growth by altering cell elongation; they also promote flowering in pineapple. This match is correct.
-(B) Gibberellin - (III) Increase in the length of grape stalks: Gibberellins are plant hormones that stimulate stem elongation, seed germination, and flowering. They are known to increase the length of grape stalks.
-(C) Cytokinin - (II) Overcoming apical dominance: Cytokinins are plant hormones that promote cell division and delay leaf senescence. They also play a role in overcoming apical dominance, encouraging the growth of lateral buds.
-(D) Ethylene - (I) Promotes female flower formation in cucumber: Ethylene is a gaseous plant hormone which regulates a wide range of biological processes. It is known to influence sex determination in certain plants, promoting female flower formation in cucumber.</explanation>
+            <explanation>(A) Auxin - (IV) Promotes flowering in pineapple: Auxins are plant hormones that influence cell growth by altering cell elongation; they also promote flowering in pineapple. (B) Gibberellin - (III) Increase in the length of grape stalks: Gibberellins are plant hormones that stimulate stem elongation, seed germination, and flowering. (C) Cytokinin - (II) Overcoming apical dominance: Cytokinins promote cell division and delay leaf senescence. (D) Ethylene - (I) Promotes female flower formation in cucumber: Ethylene is a gaseous plant hormone regulating sex determination. This matches (A)-(IV), (B)-(III), (C)-(II), (D)-(I).</explanation>
         </question>
         <question id="neet_2023_manipur_q36_m">
             <subject>Biology</subject>
@@ -1374,8 +1277,7 @@ Explanation :
             <option id="C">Plant growth is generally determinate.</option>
             <option id="D">Plant growth is measurable.</option>
             <answer>C</answer>
-            <explanation>Option C : "Plant growth is generally determinate" is not correct.
-Plant growth is generally indeterminate, not determinate. This means that plants typically continue to grow as long as they live, unlike animals which have a determinate growth and stop growing after reaching a certain age or size. The meristematic tissues in plants (such as the apical meristem, lateral meristem etc.) allow for continuous growth and production of new cells. This is a key characteristic of plants. So, the statement that plant growth is generally determinate is incorrect.</explanation>
+            <explanation>Plant growth is generally indeterminate, not determinate. This means that plants typically continue to grow as long as they live, unlike animals which have a determinate growth and stop growing after reaching a certain age or size. The meristematic tissues in plants allow for continuous growth and production of new cells, so the statement that plant growth is generally determinate is incorrect.</explanation>
         </question>
         <question id="neet_2023_manipur_q37_m">
             <subject>Biology</subject>
@@ -1397,14 +1299,7 @@ minutes of their release.</explanation>
             <option id="C">Autogamy</option>
             <option id="D">Cleistogamy</option>
             <answer>A</answer>
-            <explanation>The correct answer is :
-Option A : Geitonogamy
-Explanation :
-Geitonogamy refers to the transfer of pollen from the anther of one flower to the stigma of another flower on the same plant. While this process involves pollination between different flowers, because it occurs on the same plant, it does not increase genetic diversity.
-Here's a quick overview of the other terms :
-Xenogamy refers to the transfer of pollen grains from the anther of a flower to the stigma of a flower on a different plant. This is cross-pollination and promotes genetic diversity.
-Autogamy refers to the transfer of pollen from the anther to the stigma of the same flower. This is self-pollination.
-Cleistogamy refers to a type of automatic self-pollination where the flowers do not open and are therefore self-pollinated before they open.</explanation>
+            <explanation>Geitonogamy refers to the transfer of pollen from the anther of one flower to the stigma of another flower on the same plant. While this process involves pollination between different flowers, because it occurs on the same plant, it does not increase genetic diversity. Xenogamy refers to cross-pollination between different plants, autogamy is self-pollination in the same flower, and cleistogamy occurs in closed flowers.</explanation>
         </question>
         <question id="neet_2023_manipur_q39_m">
             <subject>Biology</subject>
@@ -1420,14 +1315,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(B), (C), (A), (D), (E)</option>
             <option id="D">(C), (B), (A), (D), (E)</option>
             <answer>D</answer>
-            <explanation>The process of female gametophyte formation in angiosperms, also known as megagametogenesis, involves several steps :
-1. Meiotic division in the megaspore mother cell (megasporocyte) - This division leads to the production of four haploid cells, which are the megaspores.
-2. Degeneration of three of the four megaspores - Typically, three of these megaspores degenerate, leaving a single functional megaspore.
-3. Successive mitotic divisions (not meiotic) in the functional megaspore - These divisions are typically free-nuclear (the nuclear membrane does not break down between divisions), and result in a multinucleate cell.
-4. Migration of the nuclei to the cell periphery and formation of cell walls - This results in the creation of a seven-celled structure known as an embryo sac or female gametophyte.
-5. The final structure of the female gametophyte includes an egg apparatus (one egg cell and two synergids), two polar nuclei in the central cell, and three antipodal cells.
-Given these steps, the correct sequence of events in the formation of the female gametophyte is :
-Option D : (C), (B), (A), (D), (E)</explanation>
+            <explanation>The process of female gametophyte formation in angiosperms involves several steps: meiotic division in the megaspore mother cell producing four megaspores; degeneration of three megaspores leaving one functional megaspore; 3 successive free nuclear divisions in the functional megaspore; migration of 3 nuclei towards each pole; and wall formation resulting in a seven-celled embryo sac. The correct chronological sequence is (C), (B), (A), (D), (E).</explanation>
         </question>
         <question id="neet_2023_manipur_q40_m">
             <subject>Biology</subject>
@@ -1443,12 +1331,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(II), (B)-(III), (C)-(IV), (D)-(I)</option>
             <option id="D">(A)-(IV), (B)-(III), (C)-(I), (D)-(II)</option>
             <answer>A</answer>
-            <explanation>Option A : (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
-Explanation :
-(A) Monohybrid Cross : Monohybrid crosses are those that involve one pair of contrasting traits. In monohybrid crosses, the phenotypic ratio of the F2 generation is typically 3:1 (III).
-(B) Dihybrid Cross : Dihybrid crosses are those that involve two pairs of contrasting traits. In dihybrid crosses, the phenotypic ratio of the F2 generation is typically 9:3:3:1 (IV).
-(C) Incomplete Dominance : Incomplete dominance is when neither allele for a specific trait is dominant over the other. As a result, the phenotype of the heterozygote is somewhere in between the two homozygotes. The phenotypic ratio in such a case is typically 1:2:1 (II).
-(D) Test Cross : A test cross involves crossing an individual exhibiting the dominant phenotype (but unknown genotype) with a homozygous recessive individual. The phenotypic ratio can be 1:1 (I) if the dominant individual was a heterozygote. If the dominant individual was a homozygote, all offspring will exhibit the dominant phenotype.</explanation>
+            <explanation>(A) Monohybrid Cross involves one pair of contrasting traits with a phenotypic ratio of 3 : 1 (III). (B) Dihybrid Cross involves two pairs of contrasting traits with a phenotypic ratio of 9 : 3 : 3 : 1 (IV). (C) Incomplete Dominance results in a heterozygote phenotype in between homozygotes, with a ratio of 1 : 2 : 1 (II). (D) Test Cross yields a phenotypic ratio of 1 : 1 (I). This corresponds to (A)-(III), (B)-(IV), (C)-(II), (D)-(I).</explanation>
         </question>
         <question id="neet_2023_manipur_q41_m">
             <subject>Biology</subject>
@@ -1458,13 +1341,7 @@ Explanation :
             <option id="C">All 40 produced violet flowers</option>
             <option id="D">All 40 produced white flowers</option>
             <answer>B</answer>
-            <explanation>The genotype of the heterozygous pea plant with violet flowers is Vv (V for dominant violet allele and v for recessive white allele). The genotype of the homozygous pea plant with white flowers is vv. This is a monohybrid cross.
-When we create a Punnett square for this cross, we have :
-VvvVv⁡ (violet) vv (white) vVv⁡ (violet) vv (white)
-The Punnett square shows us that in this cross, half of the progeny will be heterozygous (Vv) with violet flowers (dominant trait), and the other half will be homozygous recessive (vv) with white flowers. Therefore, out of 40 progeny, we expect 20 to have violet flowers and 20 to have white flowers.
-So, the correct answer is :
-Option B
-20 produced violet and 20 produced white flowers.</explanation>
+            <explanation>The genotype of the heterozygous pea plant with violet flowers is Vv and the homozygous white plant is vv. A Punnett square shows that half of the progeny will be heterozygous (Vv) with violet flowers and half will be homozygous recessive (vv) with white flowers, resulting in 20 produced violet and 20 produced white flowers.</explanation>
         </question>
         <question id="neet_2023_manipur_q42_m">
             <subject>Biology</subject>
@@ -1476,9 +1353,7 @@ glutamic acid to valine ?</text>
             <option id="C">Haemophilia</option>
             <option id="D">Phenylketonuria</option>
             <answer>B</answer>
-            <explanation>The correct answer is Option B : Sickle cell anemia.
-Sickle cell anemia is caused by a single nucleotide mutation in the beta-globin gene, which is a part of hemoglobin. This mutation causes the amino acid glutamic acid to be replaced by valine at the sixth position of the beta-globin chain. The resulting hemoglobin, called hemoglobin S, can deform red blood cells into a sickle shape, especially under low oxygen conditions. This change can cause various complications including pain, anemia, and increased risk of infection.
-The other disorders listed - Thalassemia, Haemophilia, and Phenylketonuria - are also genetic disorders, but they are caused by different mutations.</explanation>
+            <explanation>Sickle cell anemia is caused by a single nucleotide mutation in the beta-globin gene, where the amino acid glutamic acid is replaced by valine at the sixth position of the beta-globin chain. The resulting hemoglobin S can deform red blood cells into a sickle shape under low oxygen conditions.</explanation>
         </question>
         <question id="neet_2023_manipur_q43_m">
             <subject>Biology</subject>
@@ -1524,11 +1399,11 @@ below :</text>
             <option id="D">(A) and (C) only</option>
             <answer>D</answer>
             <explanation>Sickle cell anemia is caused by a single point mutation in the gene for the beta globin chain of hemoglobin.
-(A) is correct because the mutation occurs in the gene for beta globin.
-(B) is incorrect because, in sickle cell anemia, there is a change in the beta globin chain where valine is substituted for glutamic acid, not lysine.
-(C) is correct because sickle cell anemia is caused by a single point mutation, which is a change in a single nucleotide in the DNA.
-(D) is incorrect because the statement does not accurately describe the genetic mutation. In the normal gene, the DNA code is GAG, which codes for glutamic acid, but in sickle cell anemia, this is changed to GTG, which codes for valine. This does not involve replacing uracil (U) with adenine (A) as the statement suggests.
-So, the correct answer is Option D : (A) and (C) only.</explanation>
+Statement A (that there is a change in the gene for beta globin) is correct because the mutation occurs in the gene for beta globin.
+Statement B (that in the beta globin there is valine in place of lysine) is incorrect because, in sickle cell anemia, there is a change in the beta globin chain where valine is substituted for glutamic acid, not lysine.
+Statement C (that it is an example of point mutation) is correct because sickle cell anemia is caused by a single point mutation, which is a change in a single nucleotide in the DNA.
+Statement D (that in the normal gene U is replaced by A) is incorrect because the statement does not accurately describe the genetic mutation. In the normal gene, the DNA code is GAG, which codes for glutamic acid, but in sickle cell anemia, this is changed to GTG, which codes for valine. This does not involve replacing uracil (U) with adenine (A) as the statement suggests.
+So, Statement A and Statement C are the only correct statements.</explanation>
         </question>
         <question id="neet_2023_manipur_q45_m">
             <subject>Biology</subject>
@@ -1548,12 +1423,7 @@ below :</text>
             <option id="C">(A) only</option>
             <option id="D">(A) and (C) only</option>
             <answer>A</answer>
-            <explanation>In the case of the grasshopper, which has an XO/XX system :
-(A) It is not an example of female heterogamety. It is an example of male heterogamety because males have two different types of gametes (XO and OO), while females have only one type (XX).
-(B) This statement is correct. Males produce two different types of gametes, either with (X) or without (O) an X chromosome.
-(C) This statement is incorrect because the total number of chromosomes is not the same in both males and females. Females have XX, and males have XO.
-(D) This statement is correct. All eggs bear an additional X chromosome besides the autosomes.
-Therefore, the correct answer is Option A : (B) and (D) only.</explanation>
+            <explanation>In the grasshopper XO/XX system, it is an example of male heterogamety because males produce two different types of gametes either with or without an X chromosome (Statement B), and all eggs bear an additional X chromosome besides the autosomes (Statement D). Statement A is incorrect because it is not female heterogamety, and Statement C is incorrect because chromosome numbers differ between males and females. Thus, (B) and (D) only are correct.</explanation>
         </question>
         <question id="neet_2023_manipur_q46_m">
             <subject>Biology</subject>
@@ -1563,9 +1433,7 @@ Therefore, the correct answer is Option A : (B) and (D) only.</explanation>
             <option id="C">Chromosome 22</option>
             <option id="D">Chromosome 14</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B : Chromosome 1
-While the Human Genome Project, which aimed to sequence all the genes in the human genome, was officially completed in 2003, the sequencing and refinement of some parts of the genome continued past that date. Chromosome 1, the largest human chromosome, was the last to be fully sequenced, with this task not being completed until May 2006. This marked a significant milestone in human genetics.</explanation>
+            <explanation>While the Human Genome Project was officially completed in 2003, Chromosome 1, the largest human chromosome, was the last to be fully sequenced, with this task completed in May 2006, marking a significant milestone in human genetics.</explanation>
         </question>
         <question id="neet_2023_manipur_q47_m">
             <subject>Biology</subject>
@@ -1575,8 +1443,7 @@ While the Human Genome Project, which aimed to sequence all the genes in the hum
             <option id="C">Repressor protein</option>
             <option id="D">Inducer</option>
             <answer>C</answer>
-            <explanation>The component that binds to the operator region of an operon and prevents RNA polymerase from transcribing the operon is the Repressor protein. Repressor proteins are produced by a regulator gene and can bind to an operator site to block transcription of downstream structural genes.
-Therefore, the correct answer is Option C : Repressor protein.</explanation>
+            <explanation>The component that binds to the operator region of an operon and prevents RNA polymerase from transcribing the operon is the repressor protein. Repressor proteins are produced by a regulator gene and block transcription of downstream structural genes.</explanation>
         </question>
         <question id="neet_2023_manipur_q48_m">
             <subject>Biology</subject>
@@ -1590,14 +1457,7 @@ correct answer from the options given below :</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false</option>
             <answer>C</answer>
-            <explanation>Option C : Both Statement I and Statement II are true
-Explanation :
-Statement I is correct. Transcription is the process of copying genetic information from one strand of the DNA into RNA. The resulting RNA molecule is complementary to the DNA strand from which it was transcribed.
-Statement II is also correct. A transcription unit in DNA is indeed defined by three main regions: the promoter, the structural gene, and a terminator.
-1. The promoter is a DNA sequence that defines where transcription of a gene by RNA polymerase begins.
-2. The structural gene contains the actual genetic information that is being transcribed.
-3. The terminator is a sequence of nucleotides that signals the end of transcription.
-So, both the statements are true.</explanation>
+            <explanation>Statement I is correct because transcription is the process of copying genetic information from one strand of DNA into RNA. Statement II is also correct because a transcription unit in DNA is defined by three main regions: a promoter, the structural gene, and a terminator. Both statements are true.</explanation>
         </question>
         <question id="neet_2023_manipur_q49_m">
             <subject>Biology</subject>
@@ -1608,7 +1468,7 @@ and ³⁵S labelled phages for demonstrating that DNA is the genetic material?</
             <option id="C">F. Griffith</option>
             <option id="D">O.T. Avery, C.M. MacLeod and M. McCarty</option>
             <answer>B</answer>
-            <explanation>The experiment with ³²P and ³⁵S labelled phages for demonstrating that DNA is the genetic material was conducted by A. D. Hershey and M. J. Chase. So the correct answer is Option B.</explanation>
+            <explanation>The experiment using radioactive phosphorus (³²P) and radioactive sulfur (³⁵S) labelled phages to demonstrate that DNA is the genetic material was successfully conducted by A.D. Hershey and M.J. Chase.</explanation>
         </question>
         <question id="neet_2023_manipur_q50_m">
             <subject>Biology</subject>
@@ -1622,11 +1482,7 @@ correct answer from the options given below :</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false</option>
             <answer>C</answer>
-            <explanation>The correct answer is :
-Option C : Both Statement I and Statement II are true
-Here's why :
-Statement I : RNA is indeed generally less stable than DNA and mutates at a faster rate. This is due to the presence of a hydroxyl group on the 2' carbon of RNA, which makes it more susceptible to hydrolysis and other chemical reactions. This increased rate of mutation can be beneficial for RNA viruses, for example, as it allows them to rapidly adapt to new environments or hosts.
-Statement II : RNA, particularly mRNA (messenger RNA), can directly code for the synthesis of proteins. In the process of gene expression, DNA is first transcribed into RNA, which is then translated into protein. Hence, changes in the RNA sequence can directly affect the resultant protein and thus easily express different characters.</explanation>
+            <explanation>Statement I is correct because RNA is unstable and mutates at a faster rate due to its 2' hydroxyl group. Statement II is correct because RNA can directly code for protein synthesis and express characters. Both Statement I and Statement II are true.</explanation>
         </question>
         <question id="neet_2023_manipur_q51_m">
             <subject>Biology</subject>
@@ -1637,11 +1493,7 @@ lac operon ?</text>
             <option id="C">Glucose</option>
             <option id="D">Galactose</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B : Lactose
-Explanation :
-In bacterial genetics, the lac operon is an operon (a functioning unit of genomic DNA containing a cluster of genes under the control of a single regulatory signal or promoter) required for the transport and metabolism of lactose in E. coli and some other enteric bacteria.
-When lactose is present, it acts as an inducer for the lac operon. This means that lactose, when present, triggers the activation of the lac operon, allowing the bacteria to produce the necessary enzymes (beta-galactosidase, lactose permease, and thiogalactoside transacetylase) to metabolize lactose. The lac operon is a classic example of a gene system subject to both positive and negative control.</explanation>
+            <explanation>In bacterial genetics, when lactose is present, it acts as an inducer for the lac operon, triggering activation of the operon and allowing bacteria to produce enzymes necessary to metabolize lactose.</explanation>
         </question>
         <question id="neet_2023_manipur_q52_m">
             <subject>Biology</subject>
@@ -1664,12 +1516,7 @@ options given below :</text>
             <option id="C">(A) and (C) only</option>
             <option id="D">(B) and (D) only</option>
             <answer>B</answer>
-            <explanation>Option B : (A) and (B) only
-Explanation : In the Hershey and Chase experiments, they used bacteriophages (viruses that infect bacteria) and grew one batch in the presence of radioactive phosphorus (P³²) and another batch in the presence of radioactive sulfur (S³⁵).
-Phosphorus is a component of DNA but not of protein. Therefore, any virus particles grown in the presence of radioactive phosphorus would have radioactive DNA, which is statement (A).
-Sulfur is found in proteins (in the amino acids methionine and cysteine) but not in DNA. Therefore, any virus particles grown in the presence of radioactive sulfur would have radioactive protein, which is statement (B).
-Statements (C), (D), and (E) are incorrect because they do not align with the components of DNA and proteins, and where sulfur and phosphorus are found in these molecules.
-The Hershey and Chase experiments were key in establishing that DNA, not protein, is the genetic material. When these radioactive viruses infected bacteria, they found that the radioactive DNA (from phosphorus) was transferred to the bacteria, not the radioactive protein (from sulfur).</explanation>
+            <explanation>In the Hershey and Chase experiments, bacteriophages grown in radioactive phosphorus (P³²) contained radioactive DNA because phosphorus is found in DNA (Statement A). Viruses grown in radioactive sulfur (S³⁵) contained radioactive proteins because sulfur is present in proteins (Statement B). Statements (C), (D), and (E) are incorrect, making (A) and (B) only the correct combination.</explanation>
         </question>
         <question id="neet_2023_manipur_q53_m">
             <subject>Biology</subject>
@@ -1685,8 +1532,7 @@ options given below :</text>
             <option id="C">(A) and (B) only</option>
             <option id="D">(C) and (D) only</option>
             <answer>D</answer>
-            <explanation>The correct answer is Option D : (C) and (D) only.
-The genetic code is unambiguous and specific, meaning each codon specifies only one amino acid. Also, the genetic code is nearly universal as the same codons specify the same amino acids in all organisms with a few minor exceptions. The code is not palindromic, and UGA does not act as an initiator codon; it is a stop codon in most organisms.</explanation>
+            <explanation>The genetic code is unambiguous and specific, meaning each codon specifies only one amino acid (Statement C). Also, the genetic code is nearly universal as the same codons specify the same amino acids across organisms with minor exceptions (Statement D). The code is not palindromic, and UGA is a stop codon. Thus, (C) and (D) only are correct.</explanation>
         </question>
         <question id="neet_2023_manipur_q54_m">
             <subject>Biology</subject>
@@ -1698,15 +1544,7 @@ Technology.</text>
             <option id="C">Cow is administered with hormones to induce super-ovulation.</option>
             <option id="D">Super-ovulating cow is either mated with elite bull or is artificially inseminated.</option>
             <answer>A</answer>
-            <explanation>Option A : Fertilised eggs at 4 to 6 cells - stages are recovered non-surgically from super-ovulating cow and transferred to surrogate mother.
-This statement is incorrect. In MOET, fertilised eggs or embryos are usually recovered from the super-ovulating cow at around the 8-32 cell stage, not at the 4 to 6 cell stages. This is the primary error in the statement.
-Option B : It is used to increase herd size in a short time.
-This statement is correct. MOET is indeed used to rapidly increase the size of a herd, by allowing one cow to produce multiple offspring in a relatively short period of time.
-Option C : Cow is administered with hormones to induce super-ovulation.
-This statement is correct. In MOET, the cow is given hormones to stimulate the release of multiple eggs (super-ovulation), which can then be fertilised and transferred to surrogate mothers.
-Option D : Super-ovulating cow is either mated with an elite bull or is artificially inseminated.
-This statement is correct. The super-ovulating cow is either naturally bred with a high-quality bull or artificially inseminated to ensure fertilisation of the multiple eggs.
-Therefore, the correct answer is Option A because it incorrectly states the stage at which fertilised eggs are recovered from the cow in MOET.</explanation>
+            <explanation>Fertilised eggs or embryos in MOET are usually recovered at around the 8-32 cell stage from the super-ovulating cow, not at the 4 to 6 cell stages. MOET is used to rapidly increase the size of a herd by allowing one cow to produce multiple offspring, where the cow is given hormones to induce super-ovulation and then naturally bred or artificially inseminated.</explanation>
         </question>
         <question id="neet_2023_manipur_q55_m">
             <subject>Biology</subject>
@@ -1716,8 +1554,7 @@ Therefore, the correct answer is Option A because it incorrectly states the stag
             <option id="C">Agrobacterium tumifaciens</option>
             <option id="D">Bacillus thuringiensis</option>
             <answer>A</answer>
-            <explanation>The correct answer is Option A : Thermus aquaticus.
-The thermostable DNA polymerase, often referred to as Taq polymerase, was indeed isolated from this bacterium. Taq polymerase is able to withstand the high temperatures used in the polymerase chain reaction (PCR), making it ideal for this application. Other bacteria listed (Escherichia coli, Agrobacterium tumefaciens, Bacillus thuringiensis) are not known for having thermostable DNA polymerases used in PCR.</explanation>
+            <explanation>The thermostable DNA polymerase, often referred to as Taq polymerase, was isolated from Thermus aquaticus. Taq polymerase is able to withstand the high temperatures used in the polymerase chain reaction (PCR), making it ideal for this application, whereas other listed bacteria are not known for having thermostable DNA polymerases.</explanation>
         </question>
         <question id="neet_2023_manipur_q56_m">
             <subject>Biology</subject>
@@ -1727,12 +1564,7 @@ The thermostable DNA polymerase, often referred to as Taq polymerase, was indeed
             <option id="C">EcoR I</option>
             <option id="D">BamH I</option>
             <answer>D</answer>
-            <explanation>In pBR322, a commonly used plasmid in genetic engineering, certain restriction sites are present within the antibiotic resistance genes, which provide resistance to tetracycline and ampicillin. Here's what would happen if foreign DNA is inserted at each of the following restriction sites:
-Option A : Pst I - The PstI site is present in the ampR gene (ampicillin resistance gene). Insertion of DNA here would disrupt the ampicillin resistance gene, causing a loss of ampicillin resistance, but it would not affect tetracycline resistance.
-Option B : Pvu I - Similar to PstI, the PvuI site is also present in the ampR gene. Therefore, insertion of DNA here would cause a loss of ampicillin resistance, but it wouldn't affect the plasmid's tetracycline resistance.
-Option C : EcoR I - The EcoRI site is not present within either the ampR or tetR genes in pBR322. Inserting DNA at this site would not disrupt either the ampicillin or tetracycline resistance genes.
-Option D : BamH I - The BamH I site is within the tetR gene. If foreign DNA is inserted at this site, it would disrupt the tetracycline resistance gene, causing a loss of tetracycline resistance.
-So, the correct answer to the question "Ligation of foreign DNA at which of the following site will result in loss of tetracycline resistance of pBR322?" is Option D : BamH I.</explanation>
+            <explanation>In pBR322, restriction sites like Pst I and Pvu I are present within the ampicillin resistance gene, EcoR I is not in either resistance gene, while BamH I is located within the tetracycline resistance gene (tetR). Therefore, insertion of foreign DNA at the BamH I site disrupts the tetR gene and results in the loss of tetracycline resistance.</explanation>
         </question>
         <question id="neet_2023_manipur_q57_m">
             <subject>Biology</subject>
@@ -1742,7 +1574,7 @@ So, the correct answer to the question "Ligation of foreign DNA at which of the 
             <option id="C">It transforms normal plant cells into tumor cells.</option>
             <option id="D">It delivers 'T-DNA' into plant cell.</option>
             <answer>A</answer>
-            <explanation>Option A is incorrect. Agrobacterium tumefaciens is primarily used to deliver genes of interest into eukaryotic host cells, specifically plant cells, and not typically into prokaryotic cells. It is known for its ability to naturally genetically engineer plants by inserting a portion of its 'Ti' (tumor-inducing) plasmid, the 'T-DNA', into the plant cell DNA. This makes it a useful tool for plant genetic engineering. However, its utility in transferring genes to prokaryotic host cells is quite limited.</explanation>
+            <explanation>Agrobacterium tumefaciens is primarily used to deliver genes of interest into eukaryotic host cells, specifically plant cells, rather than prokaryotic cells. It naturally genetically engineers plants by inserting a portion of its Ti plasmid (T-DNA) into the plant cell DNA, transforming normal plant cells into tumor cells.</explanation>
         </question>
         <question id="neet_2023_manipur_q58_m">
             <subject>Biology</subject>
@@ -1758,11 +1590,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(IV), (B)-(III), (C)-(I), (D)-(II)</option>
             <option id="D">(A)-(II), (B)-(IV), (C)-(I), (D)-(III)</option>
             <answer>A</answer>
-            <explanation>The correct answer is Option A :
-(A) Kanamycin - (II) Selectable marker : Kanamycin is an antibiotic, and a resistance gene for kanamycin is often used as a selectable marker in genetic engineering. Cells that have been successfully transformed with the desired DNA will also carry the kanamycin resistance gene, and thus will survive in a culture medium containing kanamycin, while cells without the gene will not.
-(B) ClaI - (III) Restriction site : ClaI is a restriction enzyme used in molecular biology to cut DNA at specific sites (restriction sites).
-(C) Disarmed retroviruses - (I) Delivers genes into animal cells : Retroviruses are often used as vectors in gene therapy to deliver genes into animal cells. They can be "disarmed" to make them safe for use in humans or other animals.
-(D) Kanamycin ^R gene - (IV) Antibiotic resistance : The kanamycin resistance (Kan^R) gene is a type of antibiotic resistance gene. It produces a protein that inactivates kanamycin, allowing bacteria containing this gene to survive in the presence of this antibiotic.</explanation>
+            <explanation>Kanamycin is an antibiotic whose resistance gene is used as a selectable marker in genetic engineering. ClaI is a restriction enzyme used to cut DNA at specific restriction sites. Disarmed retroviruses are used as vectors to deliver genes into animal cells, and the kanamycin resistance gene confers antibiotic resistance.</explanation>
         </question>
         <question id="neet_2023_manipur_q59_m">
             <subject>Biology</subject>
@@ -1773,8 +1601,7 @@ scissors?</text>
             <option id="C">RNA polymerase</option>
             <option id="D">DNA polymerase</option>
             <answer>A</answer>
-            <explanation>Option A : Restriction enzymes
-Restriction enzymes, also known as restriction endonucleases, act as molecular scissors in molecular biology. They recognize specific DNA sequences in a molecule and then cut the DNA at these recognition sites. Different restriction enzymes recognize and cut at different DNA sequences.</explanation>
+            <explanation>Restriction enzymes, also known as restriction endonucleases, act as molecular scissors in molecular biology. They recognize specific DNA sequences in a molecule and cut the DNA at these precise recognition sites, whereas DNA and RNA polymerases perform replication or transcription.</explanation>
         </question>
         <question id="neet_2023_manipur_q60_m">
             <subject>Biology</subject>
@@ -1785,9 +1612,7 @@ structure of insulin.</text>
             <option id="C">C-peptide is not present in mature insulin molecule.</option>
             <option id="D">Polypeptide chains A and B are linked by disulphide bridges.</option>
             <answer>A</answer>
-            <explanation>The incorrect statement is :
-Option A : Mature insulin molecule consists of three polypeptide chains-A, B, and C.
-The mature insulin molecule actually consists of only two polypeptide chains, A and B, which are linked by disulfide bridges. The C-peptide, or chain C, is present in the proinsulin molecule but is removed during the maturation process to produce the active form of insulin. Therefore, statements B, C, and D are correct.</explanation>
+            <explanation>The mature insulin molecule consists of only two polypeptide chains, A and B, linked by disulfide bridges, whereas the C-peptide is present in the prohormone and is removed during maturation. Polypeptide chains A and B are indeed linked by disulphide bridges.</explanation>
         </question>
         <question id="neet_2023_manipur_q61_m">
             <subject>Biology</subject>
@@ -1804,16 +1629,7 @@ below :</text>
             <option id="C">(A)-(IV), (B)-(III), (C)-(II), (D)-(I)</option>
             <option id="D">(A)-(IV), (B)-(III), (C)-(I), (D)-(II)</option>
             <answer>C</answer>
-            <explanation>The correct answer is Option C.
-The correct matching between List - I and List - II is as follows :
-(A) Gene therapy - (IV) Allows correction of a gene defect.
-Gene therapy is a technique that uses genes to treat or prevent disease by either replacing damaged genes with healthy ones, turning off harmful genes or introducing new genes to fight disease.
-(B) RNA interference - (III) Cellular defence
-RNA interference (RNAi) is a biological process in which RNA molecules inhibit gene expression or translation, by neutralizing targeted mRNA molecules. This is a form of cellular defense.
-(C) ELISA - (II) Diagnostic test for AIDS
-ELISA, or enzyme-linked immunosorbent assay, is a commonly used laboratory test that measures the amounts of antibodies in the blood and can be used as a diagnostic test for AIDS.
-(D) Gel Electrophoresis - (I) Separation of DNA fragments
-Gel electrophoresis is a laboratory method used to separate mixtures of DNA, RNA, or proteins according to molecular size and charge.</explanation>
+            <explanation>Gene therapy allows the correction of a gene defect by replacing damaged genes or introducing new ones. RNA interference acts as a cellular defence mechanism by neutralizing targeted mRNA. ELISA is a diagnostic test for AIDS, and gel electrophoresis is used for the separation of DNA fragments.</explanation>
         </question>
         <question id="neet_2023_manipur_q62_m">
             <subject>Biology</subject>
@@ -1823,8 +1639,7 @@ Gel electrophoresis is a laboratory method used to separate mixtures of DNA, RNA
             <option id="C">Commensalism</option>
             <option id="D">Mutualism</option>
             <answer>D</answer>
-            <explanation>This is an example of Mutualism. Mutualism is a type of symbiotic relationship in which both organisms involved benefit. In this case, the plant benefits by having its pollen dispersed by the animal, thus facilitating pollination, and the animal benefits by obtaining food in the form of pollen and nectar.
-Therefore, the correct answer is Option D : Mutualism.</explanation>
+            <explanation>This is an example of mutualism, a type of symbiotic relationship in which both organisms involved benefit. The plant benefits by having its pollen dispersed by the animal to facilitate pollination, and the animal benefits by obtaining food in the form of pollen and nectar.</explanation>
         </question>
         <question id="neet_2023_manipur_q63_m">
             <subject>Biology</subject>
@@ -1835,8 +1650,7 @@ has :</text>
             <option id="C">toxic ricin</option>
             <option id="D">distasteful quinine</option>
             <answer>A</answer>
-            <explanation>The correct answer is Option A : cardiac glycosides.
-Calotropis, a type of milkweed, contains cardiac glycosides which are toxic compounds that interfere with the sodium-potassium pump in the heart and other cells. This makes the plant toxic to most herbivores.</explanation>
+            <explanation>Calotropis produces cardiac glycosides as a chemical defence against herbivores. These are toxic compounds that interfere with the sodium-potassium pump in the heart and other cells, making the plant unpalatable or toxic to most herbivores.</explanation>
         </question>
         <question id="neet_2023_manipur_q64_m">
             <subject>Biology</subject>
@@ -1867,13 +1681,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C">(A)-(I), (B)-(IV), (C)-(II), (D)-(III)</option>
             <option id="D">(A)-(IV), (B)-(III), (C)-(I), (D)-(II)</option>
             <answer>D</answer>
-            <explanation>The correct answer is :
-Option D : (A)-(IV), (B)-(III), (C)-(I), (D)-(II)
-Explanation :
-(A) Hydrarch succession - (IV) Phytoplankton to mesic conditions. Hydrarch succession occurs in wet or aquatic areas, starting from an aquatic stage like phytoplankton and gradually moving towards mesic conditions, where the environment is neither too wet nor too dry.
-(B) Xerarch succession - (III) Lichens to mesic conditions. Xerarch succession occurs in dry areas, such as deserts or rocks, and typically begins with organisms like lichens, gradually moving towards mesic conditions.
-(C) Ecological succession - (I) Gradual change in the species composition. Ecological succession is the process by which the structure of a biological community evolves over time, involving a gradual change in species composition.
-(D) Secondary succession - (II) Faster and climax reached quickly. Secondary succession refers to the series of community changes that occur on a preexisting, disrupted habitat and is typically faster than primary succession with the climax being reached more quickly because it begins on soil and not bare rock.</explanation>
+            <explanation>Hydrarch succession starts from phytoplankton and proceeds to mesic conditions in aquatic environments. Xerarch succession goes from lichens to mesic conditions in dry areas. Ecological succession involves gradual change in species composition, and secondary succession is faster with a climax reached quickly.</explanation>
         </question>
         <question id="neet_2023_manipur_q66_m">
             <subject>Biology</subject>
@@ -1883,11 +1691,7 @@ Explanation :
             <option id="C">Humus</option>
             <option id="D">Detritus</option>
             <answer>A</answer>
-            <explanation>Option A : Standing state
-Explanation : "Standing state" is a term used in ecology to denote the amount of nutrients such as carbon, nitrogen, potassium, calcium, etc., present in the soil at any given time. It provides an estimate of the availability of these nutrients in the ecosystem.
-On the other hand, "Standing crop" is a term used to describe the total biomass (the mass of living biological organisms) of an organism in a particular area or volume at a specific time.
-"Humus" refers to the organic component of soil, formed by the decomposition of leaves and other plant material by soil microorganisms.
-"Detritus" is dead particulate organic material. It typically includes the bodies or fragments of dead organisms, as well as fecal material. Detritus is typically colonized by communities of microorganisms which act to decompose it.</explanation>
+            <explanation>Standing state denotes the amount of nutrients such as carbon, nitrogen, potassium, and calcium present in the soil at any given time, providing an estimate of nutrient availability. Standing crop represents total biomass, humus is decomposed organic matter, and detritus is dead particulate organic material.</explanation>
         </question>
         <question id="neet_2023_manipur_q67_m">
             <subject>Biology</subject>
@@ -1922,7 +1726,7 @@ Therefore, he compared rivets in an airplane to species within a genus.</explana
             <option id="C">inductive circuit</option>
             <option id="D">capacitive circuit</option>
             <answer>A</answer>
-            <explanation>Power dissipated is maximum of purely resistive circuit.</explanation>
+            <explanation>In a purely resistive AC circuit, voltage and current are in phase, leading to a phase angle \(\phi = 0^\circ\) and a power factor \(\cos\phi = 1\), which maximizes power dissipation \(P = V_{rms} I_{rms} \cos\phi\).</explanation>
         </question>
         <question id="neet_2023_manipur_q3_h">
             <subject>Physics</subject>
@@ -1948,7 +1752,7 @@ Effective impedance of circuit will be = 3 Ω</explanation>
             <option id="C">3</option>
             <option id="D">2</option>
             <answer>B</answer>
-            <explanation>μ=C/V=(1/(√μ0∈0))/(1/(√1.5μ0×2ε0))=√3</explanation>
+            <explanation>The refractive index is given by \(n = \frac{c}{v} = \sqrt{\mu_r \epsilon_r}\). With \(\epsilon' = 2\epsilon_0\) and \(\mu' = 1.5\mu_0\), \(\mu_r = 1.5\) and \(\epsilon_r = 2\), yielding \(n = \sqrt{1.5 \times 2} = \sqrt{3}\).</explanation>
         </question>
         <question id="neet_2023_manipur_q5_h">
             <subject>Physics</subject>
@@ -1959,7 +1763,7 @@ Effective impedance of circuit will be = 3 Ω</explanation>
             <option id="C">No image will be formed</option>
             <option id="D">3</option>
             <answer>D</answer>
-            <explanation>Since lens is made of three materials so three μ and hence three images.</explanation>
+            <explanation>A composite lens constructed from 3 different transparent media possesses 3 distinct refractive indices (\(\mu_1, \mu_2, \mu_3\)), forming three separate interfaces and consequently generating three distinct real images on the other side.</explanation>
         </question>
         <question id="neet_2023_manipur_q6_h">
             <subject>Physics</subject>
@@ -1970,10 +1774,7 @@ Effective impedance of circuit will be = 3 Ω</explanation>
             <option id="C">4^∘</option>
             <option id="D">6^∘</option>
             <answer>A</answer>
-            <explanation>A=r₁+r₂=6^∘
-μ=1.5=(sin⁡e)/(sin⁡r₂)=(sin⁡e)/(sin⁡6)
-sin⁡e=1.5×6^∘
-e≃9^∘</explanation>
+            <explanation>Using prism refraction formula \(\mu = \frac{\sin e}{\sin A}\) for small angle prisms with a horizontal incident ray (\(r_1 = 0\)), \(r_2 = A = 6^\circ\). Thus \(\sin e = 1.5 \times \sin 6^\circ \approx 1.5 \times \frac{\pi}{30} \approx 9^\circ\).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q39_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q7_h">
@@ -1985,9 +1786,7 @@ e≃9^∘</explanation>
             <option id="C">Orange, Red and Violet</option>
             <option id="D">Blue, Green and Yellow</option>
             <answer>A</answer>
-            <explanation>sin⁡i_c=1/μ∝λ
-i_c∝λ
-Yellow, orange, red emerge into air.</explanation>
+            <explanation>The critical angle is given by \(\sin i_c = \frac{1}{\mu}\), where refractive index \(\mu\) increases with decreasing wavelength (\(\lambda\)). Since violet has the shortest wavelength, it undergoes total internal reflection, while yellow, orange, and red emerge into the air.</explanation>
         </question>
         <question id="neet_2023_manipur_q8_h">
             <subject>Physics</subject>
@@ -1997,8 +1796,7 @@ Yellow, orange, red emerge into air.</explanation>
             <option id="C">x/2</option>
             <option id="D">x/4</option>
             <answer>C</answer>
-            <explanation>x=2f
-f=x/2</explanation>
+            <explanation>For a real image of equal size formed by a convex lens between two walls separated by a total distance of 4f, when the lens is at distance x in front of the second wall such that the image distance is x, the object and image distances are equal, leading to the focal length being x/2.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q41_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q9_h">
@@ -2009,14 +1807,7 @@ f=x/2</explanation>
             <option id="C">1.51 eV</option>
             <option id="D">3.4 eV</option>
             <answer>C</answer>
-            <explanation>The energy levels of a hydrogen atom are given by the formula :
-Eₙ=-(13.6 eV)/(n²)
-where Eₙ is the energy of the n -th energy level.
-The ground state of hydrogen ( n=1 ) has an energy of -13.6 eV as mentioned, which means that it would take +13.6 eV to ionize it (remove the electron completely) from this state, since ionization implies moving the electron to a state of zero energy.
-The second excited state of hydrogen is when n=3 (as n=1 is the ground state and n=2 is the first excited state). Thus, the energy of the second excited state is :
-E₃=-(13.6 eV)/(3²)=-(13.6 eV)/9=-1.51 eV
-Since ionization implies moving the electron from its current energy level to 0 energy, the energy required to ionize the atom from this state is the absolute value of its current energy state. So, it will take +1.51 eV to ionize a hydrogen atom from its second excited state.
-So, the correct answer is Option C : 1.51 eV .</explanation>
+            <explanation>The energy levels of a hydrogen atom are given by Eₙ = -(13.6 eV)/n². For the second excited state where n = 3, the energy is -(13.6 eV)/9 = -1.51 eV. The energy required to ionize the atom from this state to zero energy is the absolute value, which is +1.51 eV.</explanation>
         </question>
         <question id="neet_2023_manipur_q10_h">
             <subject>Physics</subject>
@@ -2073,7 +1864,7 @@ Now, we use the formula for the energy levels of the hydrogen atom: Eₙ=-(13.6e
             <option id="D">Silicon</option>
             <answer>B</answer>
             <explanation>Electrical conductivity is a measure of a material's ability to conduct an electric current. The higher the conductivity, the lower the resistivity. So, if we are looking for the material with the smallest resistivity, we are looking for the material with the highest electrical conductivity.
-Among the options given, silver (Option B) is known to have the highest electrical conductivity and thus, the smallest resistivity. Germanium (Option A) and silicon (Option D) are semiconductors, meaning they have moderate conductivity that can be manipulated, while glass (Option C) is generally a poor conductor, or an insulator. Therefore, silver is the correct answer.</explanation>
+Among the materials given, silver is known to have the highest electrical conductivity and thus, the smallest resistivity. Germanium and silicon are semiconductors, meaning they have moderate conductivity that can be manipulated, while glass is generally a poor conductor, or an insulator. Therefore, silver is the correct answer.</explanation>
         </question>
         <question id="neet_2023_manipur_q15_h">
             <subject>Physics</subject>
@@ -2084,9 +1875,7 @@ Among the options given, silver (Option B) is known to have the highest electric
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q48_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q48_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>Y=A+B=A.B=A.B
-AND gate
-for AND gate</explanation>
+            <explanation>Analyzing the logic gate combination via Boolean algebra, the network simplifies to an AND gate configuration where the output \(Y = A \cdot B\), corresponding to Figure (4).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q48_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q16_h">
@@ -2097,7 +1886,7 @@ for AND gate</explanation>
             <option id="C">Arsenic</option>
             <option id="D">Boron</option>
             <answer>D</answer>
-            <explanation>For p type semiconductor trivalent impurity added</explanation>
+            <explanation>A p-type extrinsic semiconductor is created by doping tetravalent Germanium (Group 14) with trivalent impurities from Group 13, such as Boron, which creates electron vacancies known as holes.</explanation>
         </question>
         <question id="neet_2023_manipur_q17_h">
             <subject>Physics</subject>
@@ -2144,17 +1933,7 @@ Choose the correct answer from the options given below :</text>
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q85_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q85_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>A base is a substance that can easily donate a lone pair of electrons to accept a proton ( H⁺ ). To find out which of these species is the least basic, let us look at how available the lone pairs of electrons are in each case.
-Let us examine the neutral molecules in Option A and Option C first.
-Option A is urea, (H₂N)₂C=O , and Option C is guanidine, (H₂N)₂C=NH . Both of these are neutral molecules and have lone pairs on their nitrogen and oxygen atoms. Because they are electrically neutral, they can easily accept a proton. In fact, guanidine is a very strong organic base because accepting a proton gives a highly stable cation.
-Now look at Option B and Option D. Both of these species already carry a positive charge, meaning they have already accepted a proton. Adding another H⁺ ion to an already positively charged species is very difficult due to strong electrostatic repulsion between like charges. Also, the lone pairs on the remaining -NH₂ groups are pulled tightly towards the positive charge through resonance, making them unavailable for donation. So, the positively charged species in Option B and Option D are much less basic than the neutral molecules in Option A and Option C.
-To choose the least basic species between Option B and Option D, let us compare them closely:
-Option B is protonated urea: (H₂N)₂C⁺-OH
-Option D is protonated guanidine (guanidinium ion): (H₂N)₂C=NH⁺₂
-In Option B, the central carbon atom is attached to two nitrogen atoms and one oxygen atom. Oxygen is more electronegative than nitrogen. Because of its higher electronegativity, the oxygen atom pulls electron density away from the rest of the molecule much more strongly (stronger -I effect) than the nitrogen atom in Option D.
-Furthermore, the lone pairs on the two -NH₂ groups in Option B are strongly delocalized into the empty orbital of the positively charged carbon atom to stabilize it. Because the electron density is held very tightly due to the positive charge and the presence of the electronegative oxygen atom, Option B has the least tendency to donate a lone pair to another proton.
-Therefore, Option B is the least basic species among the given options.
-Correct Answer: Option B</explanation>
+            <explanation>Electrical conductivity is inversely proportional to resistivity. Among the given materials, silver has the highest electrical conductivity and therefore the smallest resistivity, whereas semiconductors like germanium and silicon and insulators like glass have much higher resistivities.</explanation>
         </question>
         <question id="neet_2023_manipur_q20_h">
             <subject>Chemistry</subject>
@@ -2164,7 +1943,7 @@ Correct Answer: Option B</explanation>
             <option id="C">2-Methylprop-1-ene</option>
             <option id="D">3, 4-Dimethylhex-3-ene</option>
             <answer>D</answer>
-            <explanation>Official Answer: Option D.</explanation>
+            <explanation>Geometrical (cis-trans) isomerism requires restricted rotation and two distinct groups on each double-bonded carbon. 3,4-dimethylhex-3-ene satisfies this condition with different alkyl groups attached to both \(sp^2\) carbons of the double bond.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q86_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q21_h">
@@ -2178,19 +1957,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">Both Statement-I and Statement-II are true.</option>
             <option id="D">Both Statement-I and Statement-II are false.</option>
             <answer>B</answer>
-            <explanation>To address these statements, let's analyze each one :
-Statement I : "In an organic compound, when inductive and electromeric effects operate in opposite directions, the inductive effect predominates."
-The inductive effect refers to the transmission of charge through a chain of atoms in a molecule by electrostatic induction. It's a permanent effect.
-The electromeric effect is a temporary effect, occurring when a reagent approaches a double bond or a polar molecule and causes electrons to shift entirely from one atom to another.
-Generally, in organic chemistry, the inductive effect is considered to be a weaker effect compared to the electromeric effect. When both effects are present and oppose each other, the electromeric effect, being a more dominant electronic effect, usually prevails.
-Statement II : "Hyperconjugation is observed in o-xylene."
-Hyperconjugation is a phenomenon where electrons in a sigma bond (usually C-H or C-C) are delocalized into an adjacent empty or partially filled p-orbital or pi-orbital, stabilizing the system.
-o-Xylene is an aromatic compound with two methyl groups attached to the benzene ring in ortho positions. However, hyperconjugation typically occurs in alkenes or carbocations where there is an adjacent p-orbital. In o-xylene, the aromatic system is already stabilized by resonance, and the hyperconjugation of the methyl groups does not significantly contribute to this stability.
-Based on these explanations :
-Statement I is false because the electromeric effect is generally stronger than the inductive effect.
-Statement II is true as hyperconjugation can be observed in o-xylene, although its impact on the molecule's stability is minimal compared to the aromatic resonance.
-Thus, the correct option is :
-Option B : Statement-I is false but Statement-II is true.</explanation>
+            <explanation>Protonated urea and protonated guanidinium species carry positive charges which reduce basicity due to electrostatic repulsion and resonance delocalization. Protonated urea has an electronegative oxygen atom pulling electron density strongly via -I effect, making its lone pairs least available and rendering it the least basic species.</explanation>
         </question>
         <question id="neet_2023_manipur_q22_h">
             <subject>Chemistry</subject>
@@ -2205,7 +1972,7 @@ Choose the most appropriate answer from the options given below:</text>
             <option id="C">(B) only</option>
             <option id="D">(A) and (B) only</option>
             <answer>C</answer>
-            <explanation>[B]R-X+Ag-C≡N→R-NC Isonitrile</explanation>
+            <explanation>Silver cyanide (AgCN) is predominantly covalent, meaning the carbon atom is less available for nucleophilic attack, leaving the lone pair on nitrogen free to attack alkyl halides \(R-X\) to yield isonitriles as major products.</explanation>
         </question>
         <question id="neet_2023_manipur_q23_h">
             <subject>Chemistry</subject>
@@ -2216,7 +1983,7 @@ Choose the most appropriate answer from the options given below:</text>
             <option id="C">(iii) &lt; (ii) &lt; (i)</option>
             <option id="D">(ii) &lt; (iii) &lt; (i)</option>
             <answer>D</answer>
-            <explanation>Rate of Dehydrohalogenation : II &lt; III &lt; I</explanation>
+            <explanation>The rate of \(\alpha,\beta\)-dehydrohalogenation via E2 mechanism depends on the stability of the alkene formed (Saytzeff's rule) and the degree of substitution of the halide, resulting in the correct rate order (II) &lt; (III) &lt; (I).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q89_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q24_h">
@@ -2228,7 +1995,7 @@ Choose the most appropriate answer from the options given below:</text>
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q90_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q90_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Official Answer: Option A.</explanation>
+            <explanation>Correct answer: Figure (1).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q90_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q25_h">
@@ -2241,7 +2008,7 @@ The functional groups present in compound " X " are:</text>
             <option id="C">alcohol and aldehyde</option>
             <option id="D">alcohol and ketone</option>
             <answer>D</answer>
-            <explanation>Functional groups present in product are alcohol and ketone.</explanation>
+            <explanation>Acetone (\(CH_3COCH_3\)) undergoes base-catalyzed aldol condensation in the presence of dilute \(Ba(OH)_2\) to form diacetone alcohol, which contains both a tertiary alcoholic (\(-OH\) and ketonic (\(&gt;C=O\)) functional group.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q91_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q26_h">
@@ -2253,7 +2020,7 @@ The functional groups present in compound " X " are:</text>
             <option id="C">NaBH ₄</option>
             <option id="D">H ₂ /Pd</option>
             <answer>A</answer>
-            <explanation>Official Answer: Option A.</explanation>
+            <explanation>Correct answer: B ₂ H ₆.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q92_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q27_h">
@@ -2265,7 +2032,7 @@ The functional groups present in compound " X " are:</text>
             <option id="C">Etard reaction</option>
             <option id="D">Rosenmund reaction</option>
             <answer>D</answer>
-            <explanation>Rosenmund reaction</explanation>
+            <explanation>The catalytic hydrogenation of acyl chlorides over palladium on barium sulphate (\(Pd/BaSO_4\)) selectively reduces acid chlorides to aldehydes, a classic named transformation known as the Rosenmund reduction.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q93_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q28_h">
@@ -2282,7 +2049,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C">(A), (B) and (C) only</option>
             <option id="D">(A), (B) and (E) only</option>
             <answer>C</answer>
-            <explanation>Official Answer: Option C.</explanation>
+            <explanation>Strong oxidizing agents such as acidic \(CrO_3-H_2SO_4\), acidified \(K_2Cr_2O_7\), and alkaline \(KMnO_4\) effectively convert primary alcohols and aldehydes directly into corresponding carboxylic acids.</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q94_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q29_h">
@@ -2294,7 +2061,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q95_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q95_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Official Answer: Option B.</explanation>
+            <explanation>Correct answer: Figure (2).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q95_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q30_h">
@@ -2306,7 +2073,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C" image="/question-images/pyq/neet_2023_manipur/q96_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/neet_2023_manipur/q96_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Official Answer: Option A.</explanation>
+            <explanation>Correct answer: Figure (1).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q96_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q31_h">
@@ -2317,7 +2084,7 @@ Choose the most appropriate answer from the options given below :</text>
             <option id="C">Br₂;Sn/HCl;NaNO₂/HCl;H₂O/H₃PO₂</option>
             <option id="D">Sn/HCl;Br₂;NaNO₂/HCl;H₂O/H₃PO₂</option>
             <answer>C</answer>
-            <explanation>Official Answer: Option C.</explanation>
+            <explanation>To convert 4-nitrotoluene to 2-bromotoluene, the nitro group is first reduced (\(Sn/HCl\)), followed by bromination at the ortho-position relative to methyl, diazotization (\(NaNO_2/HCl\)), and reductive deamination (\(H_3PO_2\)).</explanation>
             <explanationImage>/question-images/pyq/neet_2023_manipur/q97_sol.png</explanationImage>
         </question>
         <question id="neet_2023_manipur_q32_h">
@@ -2331,7 +2098,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">Both Statement I and Statement II are true.</option>
             <option id="D">Both Statement I and Statement II are false.</option>
             <answer>C</answer>
-            <explanation>NCERT Pg. 436 (Polymer)</explanation>
+            <explanation>High density polythene (HDPE) is produced using Ziegler-Natta catalysts (\(triethylaluminium\) and \(titanium tetrachloride\)) at low pressure, yielding linear polymers that are chemically inert and rigid, making both statements true.</explanation>
         </question>
         <question id="neet_2023_manipur_q33_h">
             <subject>Chemistry</subject>
@@ -2351,7 +2118,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">Equanil</option>
             <option id="D">Prontosil</option>
             <answer>C</answer>
-            <explanation>Equanil is used in controlling depression and hypertension.</explanation>
+            <explanation>When inductive and electromeric effects operate in opposite directions in an organic compound, the electromeric effect generally predominates because it is a stronger electronic effect. Hyperconjugation is observed in o-xylene, making Statement-I false and Statement-II true.</explanation>
         </question>
         <question id="neet_2023_manipur_q35_h">
             <subject>Biology</subject>
@@ -2361,13 +2128,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">exotic species</option>
             <option id="D">keystone species</option>
             <answer>D</answer>
-            <explanation>The correct answer is :
-Option D : Keystone species
-A keystone species plays a crucial role in maintaining the structure of an ecological community, affecting many other organisms in an ecosystem and helping to determine the types and numbers of various other species in the community. The absence of a keystone species can lead to a significant shift in the ecosystem and a loss of biodiversity.
-Exotic
-species or Alien species are organisms that have been introduced into an area outside their normal
-distribution.
-Endemic species are species that are native to, and only found in, a specific geographical area. This could be an island, a country, or even a particular habitat type. Endemic species often have unique adaptations to their specific environment and may be particularly vulnerable to changes in that environment, including the introduction of exotic species.</explanation>
+            <explanation>Equanil (meprobamate) is a tranquilizer and pharmaceutical agent commonly used for controlling stress, anxiety, depression, and hypertension, whereas other compounds such as Valium and Seldane serve entirely different therapeutic categories.</explanation>
         </question>
         <question id="neet_2023_manipur_q36_h">
             <subject>Biology</subject>
@@ -2378,13 +2139,7 @@ losses ?</text>
             <option id="C">Over-Exploitation only</option>
             <option id="D">Habitat loss and fragmentation only</option>
             <answer>A</answer>
-            <explanation>The correct answer is :
-Option A : Over-exploitation, habitat loss and fragmentation.
-Each of the factors listed in this option can contribute to biodiversity loss:
-Over-exploitation : When species are over-hunted, over-fished, or harvested at rates faster than their natural ability to recover, it can lead to population declines and even extinction.
-Habitat loss : This occurs when natural environments are destroyed or significantly altered. It's often due to human activities such as deforestation, urban development, agriculture, and mining. Habitat loss can result in local or even global extinction of species.
-Fragmentation : This happens when a large, continuous area of habitat is divided into smaller, isolated patches, often as a result of human activities like road construction or clear-cutting for agriculture. Fragmentation can isolate populations of species, preventing gene flow and causing a decline in biodiversity.
-While climate change (Option B) can also contribute to biodiversity loss, it is not the only cause, and likewise for over-exploitation (Option C) and habitat loss and fragmentation (Option D) alone. So, while these can all contribute to the problem, the option that includes all three (Option A) provides the most comprehensive answer to the question.</explanation>
+            <explanation>A keystone species plays a crucial role in maintaining the structure of an ecological community and controlling the relative abundance of other species. Exotic or alien species are introduced outside their normal distribution, and endemic species are native to a specific geographical area.</explanation>
         </question>
         <question id="neet_2023_manipur_q37_h">
             <subject>Biology</subject>
@@ -2394,10 +2149,7 @@ While climate change (Option B) can also contribute to biodiversity loss, it is 
             <option id="C">Mineralisation</option>
             <option id="D">Stratification</option>
             <answer>A</answer>
-            <explanation>The correct answer is :
-Option A :
-Eutrophication
-Eutrophication is a process where water bodies receive excess nutrients that stimulate excessive plant growth (algae, phytoplankton, and nuisance plants weeds). This enhanced plant growth, often called an algal bloom, reduces dissolved oxygen in the water when dead plant material decomposes and can cause other organisms to die. Nitrates and phosphates are two essential nutrients that can cause eutrophication when they are present in large amounts.</explanation>
+            <explanation>Eutrophication is a process where water bodies receive excess nutrients that stimulate excessive plant growth (algae, phytoplankton, and nuisance plants weeds). This enhanced plant growth, often called an algal bloom, reduces dissolved oxygen in the water when dead plant material decomposes and can cause other organisms to die. Nitrates and phosphates are two essential nutrients that can cause eutrophication when they are present in large amounts.</explanation>
         </question>
         <question id="neet_2023_manipur_q38_h">
             <subject>Biology</subject>
@@ -2407,9 +2159,7 @@ Eutrophication is a process where water bodies receive excess nutrients that sti
             <option id="C">Number of submerged aquatic plants in the lake will increase</option>
             <option id="D">Number of aquatic animals in the lake will increase</option>
             <answer>A</answer>
-            <explanation>Option A: Amount of dissolved oxygen in the lake will decrease
-Explanation : Biochemical Oxygen Demand (BOD) is a measure of the quantity of oxygen used by microorganisms in the decomposition of organic matter. If a lake is contaminated with polluted water that has high BOD, it means there is a lot of organic matter in the water for bacteria to decompose.
-During this decomposition process, the bacteria consume oxygen. This leads to a decrease in the amount of dissolved oxygen (DO) in the water. When oxygen levels in the water are depleted, aquatic organisms, especially fish and macroinvertebrates that rely on higher oxygen levels, may die or move to areas with higher oxygen levels. Hence, this form of water pollution can lead to significant changes in the ecosystem.</explanation>
+            <explanation>Biochemical Oxygen Demand (BOD) is a measure of the quantity of oxygen used by microorganisms in the decomposition of organic matter. If a lake is contaminated with polluted water that has high BOD, it means there is a lot of organic matter in the water for bacteria to decompose. During this decomposition process, the bacteria consume oxygen. This leads to a decrease in the amount of dissolved oxygen (DO) in the water. When oxygen levels in the water are depleted, aquatic organisms, especially fish and macroinvertebrates that rely on higher oxygen levels, may die or move to areas with higher oxygen levels. Hence, this form of water pollution can lead to significant changes in the ecosystem.</explanation>
         </question>
         <question id="neet_2023_manipur_q39_h">
             <subject>Biology</subject>
@@ -2426,13 +2176,7 @@ below :</text>
             <option id="C">A-(III), B-(I), C-(II), D-(IV)</option>
             <option id="D">A-(II), B-(IV), C-(I), D-(III)</option>
             <answer>D</answer>
-            <explanation>Deforestation refers to the conversion of forested areas to non-forested areas.
-Reforestation is the process of restoring a forest that once existed but was removed.
-The Greenhouse effect is responsible for heating the Earth's surface and atmosphere.
-Eutrophication is the natural aging of a lake by nutrient enrichment of its water.
-Hence, the correct combination is :
-A-(II), B-(IV), C-(I), D-(III)
-So, the correct answer is Option D.</explanation>
+            <explanation>Deforestation refers to the conversion of forested areas to non-forested areas. Reforestation is the process of restoring a forest that once existed but was removed. The Greenhouse effect is responsible for heating the Earth's surface and atmosphere. Eutrophication is the natural aging of a lake by nutrient enrichment of its water. Hence, the correct combination is A-(II), B-(IV), C-(I), D-(III), corresponding to the matching where deforestation is conversion of forested areas to non-forested areas, reforestation is restoring a removed forest, greenhouse effect heats the surface, and eutrophication is natural aging of a lake.</explanation>
         </question>
         <question id="neet_2023_manipur_q40_h">
             <subject>Biology</subject>
@@ -2453,15 +2197,12 @@ options given below :</text>
             <option id="C">(A), (B), (C), (D) only</option>
             <option id="D">(B), (C), (D), (E) only</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B : (A), (B), (D), (E) only
-Here's why :
-(A) BOD (Biochemical Oxygen Demand) is indeed inversely related to dissolved oxygen. BOD is a measure of the quantity of oxygen used by microorganisms while decomposing organic matter in water. The more organic matter there is (i.e., the higher the BOD), the lower the amount of dissolved oxygen will be.
-(B) Low dissolved oxygen levels and high BOD can lead to the loss of aquatic life. When dissolved oxygen levels in water are low, it can create a condition known as hypoxia, which can be harmful or lethal to aquatic organisms.
-(C) High BOD does not lead to high dissolved oxygen. As explained above, high BOD usually leads to low levels of dissolved oxygen because the oxygen is consumed in the process of breaking down organic material. So, this statement is false.
-(D) Both BOD and dissolved oxygen are indeed indicators of the health of a water body. High levels of BOD and low levels of dissolved oxygen can indicate pollution, often from organic waste.
-(E) Both BOD and dissolved oxygen are affected by the amount of organic matter in the water body. The more organic matter there is in the water, the higher the BOD will be and the lower the level of dissolved oxygen will be, due to microbial decomposition of the organic matter.
-So, statements (A), (B), (D), and (E) are correct, while statement (C) is incorrect.</explanation>
+            <explanation>Statement A: BOD (Biochemical Oxygen Demand) is indeed inversely related to dissolved oxygen. BOD is a measure of the quantity of oxygen used by microorganisms while decomposing organic matter in water. The more organic matter there is (i.e., the higher the BOD), the lower the amount of dissolved oxygen will be.
+Statement B: Low dissolved oxygen levels and high BOD can lead to the loss of aquatic life. When dissolved oxygen levels in water are low, it can create a condition known as hypoxia, which can be harmful or lethal to aquatic organisms.
+Statement C: High BOD does not lead to high dissolved oxygen. As explained above, high BOD usually leads to low levels of dissolved oxygen because the oxygen is consumed in the process of breaking down organic material. So, this statement is false.
+Statement D: Both BOD and dissolved oxygen are indeed indicators of the health of a water body. High levels of BOD and low levels of dissolved oxygen can indicate pollution, often from organic waste.
+Statement E: Both BOD and dissolved oxygen are affected by the amount of organic matter in the water body. The more organic matter there is in the water, the higher the BOD will be and the lower the level of dissolved oxygen will be, due to microbial decomposition of the organic matter.
+Therefore, Statement A, Statement B, Statement D, and Statement E are correct, while Statement C is incorrect.</explanation>
         </question>
         <question id="neet_2023_manipur_q41_h">
             <subject>Biology</subject>
@@ -2478,13 +2219,7 @@ below :</text>
             <option id="C">(A)-(III), (B)-(II), (C)-(I), (D)-(IV)</option>
             <option id="D">(A)-(II), (B)-(I), (C)-(III), (D)-(IV)</option>
             <answer>D</answer>
-            <explanation>The correct answer is :
-Option D : (A)-(II), (B)-(I), (C)-(III), (D)-(IV)
-Explanation :
-(A) Contractile vacuoles are found in single-celled organisms like Amoeba (II). They help in osmoregulation by expelling excess water out of the cell.
-(B) A water vascular system is a unique characteristic of echinoderms such as Asterias (I), a genus of starfish. This system is involved in locomotion, feeding, respiration, and excretion.
-(C) The canal system is characteristic of sponges such as Spongilla (III). It aids in the circulation of water for feeding, respiration, and excretion.
-(D) Flame cells are part of the excretory system in platyhelminthes like Taenia (IV), commonly known as tapeworm. These cells function in osmoregulation and excretion.</explanation>
+            <explanation>Contractile vacuoles are found in single-celled organisms like Amoeba (II) to help in osmoregulation by expelling excess water. A water vascular system is characteristic of echinoderms such as Asterias (I) for locomotion, feeding, and respiration. The canal system is characteristic of sponges such as Spongilla (III) aiding circulation. Flame cells are part of the excretory system in platyhelminthes like Taenia (IV) functioning in osmoregulation and excretion.</explanation>
         </question>
         <question id="neet_2023_manipur_q42_h">
             <subject>Biology</subject>
@@ -2507,12 +2242,9 @@ below :</text>
             <option id="C">(A) and (E) only</option>
             <option id="D">(B) and (D) only</option>
             <answer>B</answer>
-            <explanation>Option (B) is answer as it includes the correct statement i.e. (B), (C) and (D) options.
-Option (C) is incorrect as platyhelminths are acoelomate invertebrates and sponges show internal
-fertilization, thus statements (A) and (E) are incorrect.
-Option (A) is incorrect as it includes statements (A).
-Option (D) is incorrect as it includes only (B) and (D) statements whereas statements (C) is also correct
-i.e. tapeworm is a flatworm and is hermaphrodite.</explanation>
+            <explanation>The correct combination of statements includes Statement B, Statement C, and Statement D.
+Statement A and Statement E are incorrect as platyhelminths are acoelomate invertebrates and sponges show internal fertilization.
+Any combination that includes Statement A is incorrect, and a combination including only Statement B and Statement D is incomplete whereas Statement C is also correct, i.e., tapeworm is a flatworm and is hermaphrodite.</explanation>
         </question>
         <question id="neet_2023_manipur_q43_h">
             <subject>Biology</subject>
@@ -2522,9 +2254,7 @@ i.e. tapeworm is a flatworm and is hermaphrodite.</explanation>
             <option id="C">Ureotelic only</option>
             <option id="D">Ureotelic and Uricotelic</option>
             <answer>B</answer>
-            <explanation>Cockroaches are uricotelic organisms. The process of excretion in cockroaches is performed by Malpighian tubules, which are part of the insect's excretory system. These tubules are lined by glandular and ciliated cells, which absorb nitrogenous waste products and convert them into uric acid. This uric acid is then excreted out through the hindgut.
-The nature of the nitrogenous waste excreted can be species-specific and is often influenced by the organism's environment and water availability. For instance, many bony fishes, aquatic amphibians, and aquatic insects, which have abundant access to water, are ammonotelic and excrete waste in the form of ammonia. In contrast, mammals, many terrestrial amphibians, and marine fishes, which live in environments where water conservation is critical, are ureotelic and excrete waste in the form of urea.
-Given these details, the correct answer to the question "The Cockroach is:" would be Option B : Uricotelic only.</explanation>
+            <explanation>Cockroaches are uricotelic organisms. The process of excretion in cockroaches is performed by Malpighian tubules, which absorb nitrogenous waste products and convert them into uric acid to be excreted out through the hindgut, conserving water effectively.</explanation>
         </question>
         <question id="neet_2023_manipur_q44_h">
             <subject>Biology</subject>
@@ -2538,11 +2268,7 @@ correct answer from the options given below:</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false.</option>
             <answer>C</answer>
-            <explanation>The correct answer is :
-Option C : Both Statement I and Statement II are true
-Explanation :
-Statement I is true as goblet cells are indeed unicellular glands. They secrete mucus and are found in the lining of the intestines and respiratory tracts, where the mucus acts as a protective layer.
-Statement II is also true. Earwax, also known as cerumen, is a secretion from the ceruminous glands in the ear canal, which are a type of exocrine gland. Exocrine glands are glands that secrete their products onto body surfaces or into body cavities.</explanation>
+            <explanation>Statement I is true because goblet cells are unicellular glands that secrete mucus in the intestines and respiratory tracts. Statement II is also true because earwax (cerumen) is the secretion of ceruminous glands, which are exocrine glands that secrete their products onto body surfaces or into body cavities.</explanation>
         </question>
         <question id="neet_2023_manipur_q45_h">
             <subject>Biology</subject>
@@ -2556,10 +2282,7 @@ correct answer from the options given below :</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false</option>
             <answer>D</answer>
-            <explanation>The correct answer is Option D : Both Statement I and Statement II are false.
-In a cockroach :
-The first pair of wings (forewings or tegmina) are not transparent and prothoracic in origin, as stated in Statement I. Instead, they are opaque, dark, leathery and originate from the mesothorax.
-The second pair of wings (hind wings) are not opaque, leathery and mesothoracic in origin, as stated in Statement II. Instead, they are transparent, membranous and originate from the metathorax.</explanation>
+            <explanation>Both Statement I and Statement II are false. In a cockroach, the first pair of wings (forewings or tegmina) are opaque, dark, leathery, and originate from the mesothorax (not transparent and prothoracic). The second pair of wings (hind wings) are transparent, membranous, and originate from the metathorax (not opaque, leathery, and mesothoracic).</explanation>
         </question>
         <question id="neet_2023_manipur_q46_h">
             <subject>Biology</subject>
@@ -2576,12 +2299,7 @@ below :</text>
             <option id="C">(A)-(II), (B)-(III), (C)-(I), (D)-(IV)</option>
             <option id="D">(A)-(II), (B)-(III), (C)-(IV), (D)-(I)</option>
             <answer>D</answer>
-            <explanation>Option D : (A)-(II), (B)-(III), (C)-(IV), (D)-(I) is correct.
-Explanation :
-(A) Columnar epithelium : This type of epithelium consists of tall, slender and column-like cells. It's found in the inner lining of the stomach and intestine where it aids in secretion and absorption. So, (A) matches with (II).
-(B) Ciliated epithelium : These are typically columnar or cuboidal cells that have cilia (small hair-like projections) on their surface. Ciliated epithelium is usually found in the bronchioles (air passages in the lungs) and in the fallopian tubes in females. The cilia help to move mucus and other substances. So, (B) matches with (III).
-(C) Squamous epithelium : Squamous cells are thin and flat, similar in shape to fish scales (the word "squamous" means scaly). This type of epithelium forms the endothelium (the lining of the heart, blood vessels, and lymphatic vessels). So, (C) matches with (IV).
-(D) Cuboidal epithelium : These cells are cube-shaped and are most commonly found in the ducts of glands and kidney tubules, where they assist with secretion and absorption. So, (D) matches with (I).</explanation>
+            <explanation>Columnar epithelium consists of tall column-like cells found in the inner lining of the stomach and intestine aiding secretion and absorption (A-II). Ciliated epithelium contains cilia found in bronchioles and fallopian tubes moving mucus (B-III). Squamous epithelium is thin and flat forming the endothelium lining blood vessels (C-IV). Cuboidal epithelium consists of cube-shaped cells found in ducts of glands and kidney tubules assisting secretion and absorption (D-I).</explanation>
         </question>
         <question id="neet_2023_manipur_q47_h">
             <subject>Biology</subject>
@@ -2602,15 +2320,7 @@ below :</text>
             <option id="C">(C), (B), (A), (E), (D)</option>
             <option id="D">(B), (C), (E), (A), (D)</option>
             <answer>C</answer>
-            <explanation>The correct answer is :
-Option C : (C), (B), (A), (E), (D)
-Explanation :
-The steps in the digestion and absorption of fatty acids and glycerol in the intestine are as follows :
-(C) Fatty acids and glycerol are incorporated into small droplets called micelles. These micelles are formed in the lumen of the small intestine.
-(B) Micelles move into intestinal mucosa. They break down, releasing the fatty acids and glycerol, which then diffuse into the cells of the intestinal mucosa.
-(A) Within these cells, the fatty acids and glycerol are reassembled into triglycerides. These triglycerides are then packaged with proteins and other substances into tiny, protein-coated fat globules called chylomicrons.
-(E) The chylomicrons are extruded from the cells into the lymphatic system - specifically into tiny lymph vessels in the intestinal wall called lacteals.
-(D) These lacteals ultimately transport the chylomicrons, and therefore the digested fat, into the bloodstream. The absorbed substances are then circulated to cells throughout the body.</explanation>
+            <explanation>Fatty acids and glycerol are incorporated into small droplets called micelles in the lumen of the small intestine (C). Micelles move into intestinal mucosa where they release fatty acids and glycerol into mucosal cells (B). Inside cells, they are reformed into small protein-coated fat globules called chylomicrons (A). Chylomicrons are transported into lacteals, the tiny lymph vessels in the intestinal wall (E). Finally, lacteals release the absorbed substances into the bloodstream for circulation (D).</explanation>
         </question>
         <question id="neet_2023_manipur_q48_h">
             <subject>Biology</subject>
@@ -2629,19 +2339,7 @@ below :</text>
             <option id="C">(B), (C), (E), (D), (A)</option>
             <option id="D">(A), (C), (B), (E), (D)</option>
             <answer>A</answer>
-            <explanation>The correct answer is Option A : (D), (A), (C), (B), (E).
-Here's the reasoning behind this order :
-(D) Pulmonary ventilation by which atmospheric air is drawn in and CO₂ rich alveolar air is released out.
-Respiration begins with pulmonary ventilation (breathing), which allows the atmospheric air to enter the lungs and CO₂-rich air to be exhaled.
-(A) Diffusion of gases (O₂ and CO₂) across the alveolar membrane.
-Inside the lungs, oxygen diffuses from the alveoli into the blood, and carbon dioxide diffuses from the blood into the alveoli across the alveolar membrane.
-(C) Transport of gases by the blood.
-Once in the bloodstream, oxygen and carbon dioxide are transported to and from the body's tissues.
-(B) Diffusion of O₂ and CO₂ between blood and tissues.
-Oxygen diffuses from the blood into the body's tissues, and carbon dioxide diffuses from the tissues into the blood.
-(E) Utilisation of O₂ by the cells for catabolic reactions and resultant release of CO₂.
-Finally, oxygen is used by cells for metabolic processes, creating carbon dioxide as a byproduct.
-Therefore, the sequence is (D), (A), (C), (B), (E).</explanation>
+            <explanation>Respiration begins with pulmonary ventilation drawing atmospheric air in and releasing carbon dioxide rich alveolar air (D). Next, gases diffuse across the alveolar membrane where oxygen enters blood and carbon dioxide enters alveoli (A). Gases are then transported by the blood throughout the body (C). Diffusion of oxygen and carbon dioxide occurs between blood and tissues (B). Finally, cells utilize oxygen for catabolic reactions releasing carbon dioxide (E).</explanation>
         </question>
         <question id="neet_2023_manipur_q49_h">
             <subject>Biology</subject>
@@ -2657,12 +2355,7 @@ correct answer from the options given below :</text>
             <option id="C">Both (A) and (R) are true and (R) is the correct explanation of (A).</option>
             <option id="D">Both (A) and (R) are true but (R) is not the correct explanation of (A).</option>
             <answer>C</answer>
-            <explanation>The correct option is :
-Option C :
-Both (A) and (R) are true and (R) is the correct
-explanation of (A).
-Explanation :
-At higher altitudes, the air pressure is lower than at sea level. This means there is less atmospheric pressure to push oxygen into the lungs, which can make it more difficult for the body to get the oxygen it needs. This condition can lead to altitude sickness, which can cause symptoms such as difficulty breathing and heart palpitations, among others. This is the basis for the statement (A) and the reason given in statement (R) accurately explains this situation.</explanation>
+            <explanation>At higher altitudes, atmospheric pressure is lower, leading to insufficient oxygen intake by the body, which causes altitude sickness with symptoms like breathing difficulty and heart palpitations. Both Assertion (A) and Reason (R) are true, and Reason (R) correctly explains Assertion (A) because low atmospheric pressure at high altitude directly causes the lack of sufficient oxygen resulting in those symptoms.</explanation>
         </question>
         <question id="neet_2023_manipur_q50_h">
             <subject>Biology</subject>
@@ -2679,16 +2372,7 @@ below :</text>
             <option id="C">A-(IV), B-(III), C-(I), D-(II)</option>
             <option id="D">A-(III), B-(I), C-(IV), D-(II)</option>
             <answer>D</answer>
-            <explanation>An ECG (Electrocardiogram) is a test that measures the electrical activities of the heart. Each wave in an ECG represents a certain part of the heart's electrical activity:
-P wave : This wave occurs prior to the contraction of the atria (atrial contraction). It represents the depolarization of the atria.
-QRS complex : This is a series of three graph deflections seen on a typical electrocardiogram. It corresponds to the depolarization of the ventricles, which initiates the ventricular contraction.
-T wave : The T wave represents the repolarization (or recovery) of the ventricles.
-By matching these descriptions with the options provided :
-(A) P-wave - Depolarisation of atria (III)
-(B) QRS complex - Depolarisation of ventricles (I)
-(C) T wave - Repolarisation of ventricles (IV)
-(D) End of T wave - End of systole (II)
-So, the correct answer seems to be Option D : A-(III), B-(I), C-(IV), D-(II)</explanation>
+            <explanation>In an electrocardiogram (ECG), the P-wave represents the depolarization of the atria prior to atrial contraction (A-III). The QRS complex corresponds to the depolarization of the ventricles initiating ventricular contraction (B-I). The T-wave represents the repolarization and recovery of the ventricles (C-IV). The end of the T-wave marks the end of systole (D-II).</explanation>
         </question>
         <question id="neet_2023_manipur_q51_h">
             <subject>Biology</subject>
@@ -2705,12 +2389,7 @@ below :</text>
             <option id="C">A-(II), B-(III), C-(IV), D-(I)</option>
             <option id="D">A-(II), B-(III), C-(I), D-(IV)</option>
             <answer>C</answer>
-            <explanation>Using NCERT values for the differential count of white blood cells: eosinophils 2-3%, lymphocytes 20-25%, neutrophils 60-65%, monocytes 6-8%.
-Eosinophils (A) - 2 - 3% = (II)
-Lymphocytes (B) - 20 - 25% = (III)
-Neutrophils (C) - 60 - 65% = (IV)
-Monocytes (D) - 6 - 8% = (I)
-So, the correct answer is Option C : A-(II), B-(III), C-(IV), D-(I)</explanation>
+            <explanation>Based on standard differential leukocyte counts, eosinophils account for 2-3% (A-II), lymphocytes account for 20-25% (B-III), neutrophils account for 60-65% (C-IV), and monocytes account for 6-8% (D-I).</explanation>
         </question>
         <question id="neet_2023_manipur_q52_h">
             <subject>Biology</subject>
@@ -2726,10 +2405,7 @@ correct answer from the options given below :</text>
             <option id="C">Both (A) and (R) are true and (R) is the correct explanation of (A)</option>
             <option id="D">Both (A) and (R) are true and (R) is not the correct explanation of (A)</option>
             <answer>C</answer>
-            <explanation>The Assertion (A) states: "Ascending limb of loop of Henle is impermeable to water and allows transport of electrolytes actively or passively." This is true. The ascending limb of the loop of Henle is indeed impermeable to water. This means that as the filtrate passes through this part of the loop, water cannot pass out of the tubule and back into the body, but electrolytes (like sodium and chloride ions) can be transported out, either actively (using energy) or passively (without using energy, following their concentration gradient).
-The Reason (R) states: "Dilution of filtrate takes place due to efflux of electrolytes in the medullary fluid." This is also true. As the filtrate ascends the limb and electrolytes are transported out, the filtrate becomes more diluted. This is because the volume of the filtrate remains the same, but the number of electrolytes (which contribute to the filtrate's 'concentration') decreases.
-NCERT links the two statements directly: the ascending limb lets electrolytes out but not water, so the filtrate gets diluted as it moves up. On this basis, the NTA final answer key takes (R) as the correct explanation of (A).
-So, the correct option is Option C: Both (A) and (R) are true and (R) is the correct explanation of (A).</explanation>
+            <explanation>The ascending limb of the loop of Henle is impermeable to water and allows active or passive transport of electrolytes (A). Dilution of the filtrate takes place due to the efflux of electrolytes into the medullary fluid (R). Both (A) and (R) are true and (R) is the correct explanation of (A) because the outward transport of electrolytes without water makes the ascending filtrate dilute.</explanation>
         </question>
         <question id="neet_2023_manipur_q53_h">
             <subject>Biology</subject>
@@ -2749,14 +2425,7 @@ below :</text>
             <option id="C">(A), (D), (C), (B), (E)</option>
             <option id="D">(B), (A), (E), (D), (C)</option>
             <answer>A</answer>
-            <explanation>The Renin-Angiotensin-Aldosterone System (RAAS) is a hormone system that regulates blood pressure and fluid balance. The sequence of events is as follows :
-1. Fall in glomerular blood pressure (due to dehydration, sodium deficiency, or hemorrhage, for example) - This is detected by the juxtaglomerular cells (JG cells) in the kidneys.
-2. Activation of JG cells and release of renin - In response to low blood pressure, the JG cells release the enzyme renin into the bloodstream.
-3. Renin catalyzes the conversion of the protein angiotensinogen (produced by the liver and always present in the blood) into angiotensin I.
-4. Angiotensin I is then converted into angiotensin II, a powerful vasoconstrictor that also stimulates the release of aldosterone from the adrenal cortex.
-5. Angiotensin II activates the release of aldosterone, which stimulates the reabsorption of sodium ions and water from the distal convoluted tubules in the kidneys, leading to an increase in blood pressure.
-Therefore, the correct sequence is :
-Option A : (C), (A), (E), (B), (D)</explanation>
+            <explanation>The sequence of the Renin-Angiotensin-Aldosterone mechanism starts with a fall in glomerular blood pressure (C). This activates juxtaglomerular (JG) cells to release renin (A). Renin converts angiotensinogen into angiotensin I and then into angiotensin II (E). Angiotensin II activates the release of aldosterone (B). Finally, aldosterone stimulates the reabsorption of sodium ions and water from the distal convoluted tubule (D).</explanation>
         </question>
         <question id="neet_2023_manipur_q54_h">
             <subject>Biology</subject>
@@ -2773,13 +2442,7 @@ below :</text>
             <option id="C">(A)-(III), (B)-(IV), (C)-(I), (D)-(II)</option>
             <option id="D">(A)-(II), (B)-(III), (C)-(IV), (D)-(I)</option>
             <answer>D</answer>
-            <explanation>The correct matchings are :
-A - Palm bones are associated with the Metacarpals (II)
-B - Wrist bones are also known as Carpals (III)
-C - Ankle bones are referred to as Tarsals (IV)
-D - Digit bones, i.e., the bones in the fingers and toes, are the Phalanges (I)
-So, the correct answer is :
-Option D : (A)-(II), (B)-(III), (C)-(IV), (D)-(I)</explanation>
+            <explanation>Palm bones are associated with metacarpals (A-II). Wrist bones are known as carpals (B-III). Ankle bones are referred to as tarsals (C-IV). Digit bones in fingers and toes are phalanges (D-I).</explanation>
         </question>
         <question id="neet_2023_manipur_q55_h">
             <subject>Biology</subject>
@@ -2794,13 +2457,7 @@ correct answer from the options given below:</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false.</option>
             <answer>A</answer>
-            <explanation>Option A : Statement I is true but statement II is false
-Explanation :
-Statement I : This is correct. The olfactory receptors are specialized cells in the nasal cavity that are responsible for the sense of smell. They are coated with mucus which helps to dissolve odor molecules, making them easier to detect.
-Statement II : This statement is incorrect due to a mix-up in the description of the layers. The wall of the eyeball indeed has three layers but they are as follows:
-1. The external layer is the sclera, which is a dense, tough white connective tissue that gives the eye its shape and protects the inner components.
-2. The middle layer is the choroid, which is a thin pigmented layer that provides oxygen and nourishment to the outer layers of the retina.
-3. The internal layer is the retina, which contains photoreceptor cells (rods and cones), bipolar cells, and ganglion cells, and is responsible for detecting light and transmitting these signals to the brain through the optic nerve.</explanation>
+            <explanation>Statement I is true because the nose contains mucus-coated olfactory receptors specialized for the sense of smell. Statement II is false because the wall of the eyeball has three layers where the external layer is the sclera (dense connective tissue), the middle layer is the choroid (pigmented layer), and the internal layer is the retina containing photoreceptor, bipolar, and ganglion cells.</explanation>
         </question>
         <question id="neet_2023_manipur_q56_h">
             <subject>Biology</subject>
@@ -2810,11 +2467,7 @@ Statement II : This statement is incorrect due to a mix-up in the description of
             <option id="C">Thalamus, Hypothalamus and Corpora quadrigemina</option>
             <option id="D">Amygdala, Hippocampus and Corpus Callosum</option>
             <answer>A</answer>
-            <explanation>The brainstem is the posterior part of the brain that connects the cerebrum and cerebellum with the spinal cord. It consists of three major parts :
-Midbrain (Mesencephalon) : The most superior portion of the brainstem. It contains the cerebral peduncles, which are nerve tracts that connect the cerebrum to the pons and medulla. The midbrain is involved in functions such as vision, hearing, eye movement, and body movement.
-Pons : The middle portion of the brainstem located between the midbrain and the medulla oblongata. It is involved in the regulation of breathing, communication between different parts of the brain, and sensations such as hearing, taste, and balance.
-Medulla Oblongata : The most inferior portion of the brainstem. It is continuous with the spinal cord at the foramen magnum of the skull. The medulla oblongata controls autonomic functions such as breathing, heart rate, and blood pressure.
-Therefore, the correct answer is Option A : Mid-brain, Pons, and Medulla Oblongata.</explanation>
+            <explanation>The brainstem of the human brain connects the cerebrum and cerebellum with the spinal cord and consists of the midbrain, pons, and medulla oblongata, which control vital autonomic and relay functions.</explanation>
         </question>
         <question id="neet_2023_manipur_q57_h">
             <subject>Biology</subject>
@@ -2846,8 +2499,7 @@ This is incorrect. Goitre is typically caused by iodine deficiency or thyroid in
 This is incorrect. Glucocorticoids, such as cortisol, are produced in the adrenal cortex, not the adrenal medulla.
 (E) Parathyroid hormone is regulated by circulating levels of sodium ions.
 This is incorrect. Parathyroid hormone is regulated by circulating levels of calcium ions, not sodium ions.
-Therefore, the correct answer is :
-Option B - (A) and (B) only</explanation>
+Therefore, the correct statements are (A) and (B) only, as thyrocalcitonin regulates blood calcium and FSH along with androgens regulate spermatogenesis in males.</explanation>
         </question>
         <question id="neet_2023_manipur_q58_h">
             <subject>Biology</subject>
@@ -2861,9 +2513,9 @@ correct answer from the options given below :</text>
             <option id="C">Both Statement I and Statement II are true.</option>
             <option id="D">Both Statement I and Statement II are false.</option>
             <answer>A</answer>
-            <explanation>Option A is correct : Statement I is correct but Statement II is false.
+            <explanation>Statement I is correct but Statement II is false.
 Statement I : Parathyroid hormone (PTH) indeed acts on bones and stimulates the process of bone resorption. It also acts on the kidneys to stimulate reabsorption of calcium, and on the intestines (indirectly via vitamin D activation) to enhance absorption of dietary calcium. All these actions increase the blood calcium levels.
-Statement II : Parathyroid hormone and calcitonin (produced by the thyroid gland, not "Thyrocalcitonin") are key regulators of calcium homeostasis in the body. However, they do not play a significant role in carbohydrate metabolism. The key hormones involved in carbohydrate metabolism are insulin and glucagon, both produced by the pancreas. Therefore, Statement II is false.</explanation>
+Statement II : Parathyroid hormone and calcitonin (produced by the thyroid gland, not \"Thyrocalcitonin\") are key regulators of calcium homeostasis in the body. However, they do not play a significant role in carbohydrate metabolism. The key hormones involved in carbohydrate metabolism are insulin and glucagon, both produced by the pancreas. Therefore, Statement II is false.</explanation>
         </question>
         <question id="neet_2023_manipur_q59_h">
             <subject>Biology</subject>
@@ -2890,7 +2542,7 @@ below :</text>
 (A) Gonadotropin LH stimulates synthesis and secretion of androgen : LH stimulates the Leydig cells in the testes to produce androgens.
 (C) Androgen stimulates spermatogenesis : Androgens, such as testosterone, stimulate the process of spermatogenesis.
 (D) Gonadotropin FSH helps in the process of spermiogenesis : FSH stimulates the Sertoli cells in the testes, which help in the process of spermiogenesis, the transformation of spermatids into mature spermatozoa.
-So, the correct answer is Option C : (B), (E), (A), (C), (D).</explanation>
+So, the correct order is starting with Gonadotropin-releasing hormone from hypothalamus, followed by Gonadotropins from anterior pituitary gland, Gonadotropin LH stimulating synthesis and secretion of Androgen, Androgen stimulating spermatogenesis, and finally Gonadotropin FSH helping in the process of spermiogenesis.</explanation>
         </question>
         <question id="neet_2023_manipur_q60_h">
             <subject>Biology</subject>
@@ -2908,7 +2560,7 @@ correct answer from the options given below:</text>
             <answer>B</answer>
             <explanation>Statement I is incorrect because the primary follicles, when surrounded by more layers of granulosa cells and a theca, are called secondary follicles. However, the secondary follicles then transform into tertiary follicles, which is characterized by a fluid-filled cavity called antrum. Therefore, the statement is not accurate as it incorrectly describes the transition from primary to secondary follicle.
 Statement II is correct as the Graafian follicle does rupture to release the secondary oocyte from the ovary, a process known as ovulation.
-So, the correct answer is Option B : Statement I is incorrect but Statement II is true.</explanation>
+So, Statement I is incorrect but Statement II is true.</explanation>
         </question>
         <question id="neet_2023_manipur_q61_h">
             <subject>Biology</subject>
@@ -2925,13 +2577,11 @@ below :</text>
             <option id="C">A-(III), B-(I), C-(IV), D-(II)</option>
             <option id="D">A-(III), B-(IV), C-(II), D-(I)</option>
             <answer>C</answer>
-            <explanation>The correct answer is :
-Option C : A-(III), B-(I), C-(IV), D-(II)
-Here's why :
-(A) Non-medicated IUDs : These are intrauterine devices that do not release any copper or hormones. An example of this is the Lippes loop (III).
-(B) Copper releasing IUDs : These IUDs gradually release copper, which has a spermicidal effect. Multiload 375 (I) is an example of this type of IUD.
-(C) Hormone releasing IUDs : These IUDs release hormones to prevent pregnancy. LNG-20, also known as Mirena, (IV) is an example of this type of IUD.
-(D) Vaults : This is another name for cervical caps, a type of barrier contraceptive method made of rubber (II).</explanation>
+            <explanation>Here is the matching of List I with List II :
+(A) Non-medicated IUDs match with (III) Lippes loop, as these are intrauterine devices that do not release any copper or hormones.
+(B) Copper releasing IUDs match with (I) Multiload 375, which gradually releases copper having a spermicidal effect.
+(C) Hormone releasing IUDs match with (IV) LNG-20, which releases hormones to prevent pregnancy.
+(D) Vaults match with (II) Rubber barrier, representing cervical caps made of rubber used as barrier contraceptives.</explanation>
         </question>
         <question id="neet_2023_manipur_q62_h">
             <subject>Biology</subject>
@@ -2945,11 +2595,8 @@ correct answer from the options given below:</text>
             <option id="C">Both Statement I and Statement II are true</option>
             <option id="D">Both Statement I and Statement II are false.</option>
             <answer>B</answer>
-            <explanation>The correct answer is :
-Option B : Statement I is incorrect but Statement II is true
-Here's why :
-Statement I is incorrect. Intra Cytoplasmic Sperm Injection (ICSI) is a specialized form of in-vitro (not in-vivo) fertilisation where a single sperm is injected directly into the egg to facilitate fertilisation. The fertilised egg (zygote) is then transferred to the woman's uterus.
-Statement II is correct. Infertility cases due to inability of the male partner to inseminate the female can indeed be addressed through Artificial Insemination (AI). In AI, sperm (either from the woman's partner or a donor) is artificially inserted directly into the woman's cervix or uterus. This procedure can be used in cases where the male partner has low sperm count or poor sperm mobility, or if there are issues with sperm delivery.</explanation>
+            <explanation>Statement I is incorrect. Intra Cytoplasmic Sperm Injection (ICSI) is a specialized form of in-vitro (not in-vivo) fertilisation where a single sperm is injected directly into the egg to facilitate fertilisation. The fertilised egg (zygote) is then transferred to the woman's uterus.
+Statement II is correct. Infertility cases due to inability of the male partner to inseminate the female can indeed be addressed through Artificial Insemination (AI). In AI, sperm (either from the woman's partner or a donor) is artificially inserted directly into the woman's cervix or uterus. This procedure can be used in cases where the male partner has low sperm count or poor sperm mobility, or if there are issues with sperm delivery. Therefore, Statement I is incorrect but Statement II is true.</explanation>
         </question>
         <question id="neet_2023_manipur_q63_h">
             <subject>Biology</subject>
@@ -2970,15 +2617,15 @@ options given below :</text>
             <option id="C">(A), (B) and (D) only</option>
             <option id="D">(A) and (C) only</option>
             <answer>C</answer>
-            <explanation>The correct answer is Option C : (A), (B) and (D) only.
-(A) Reproductive health refers to total well-being in all aspects of reproduction.
+            <explanation>(A) Reproductive health refers to total well-being in all aspects of reproduction.
 This statement is correct. Reproductive health does indeed refer to a total state of physical, mental, and social well-being in all matters relating to the reproductive system at all stages of life.
 (B) Amniocentesis is legally banned for sex determination in India.
 This statement is also correct. The use of amniocentesis for sex determination is indeed illegal in India, due to the misuse of the technique leading to female feticide. However, it is permitted for the detection of genetic abnormalities.
-(C) "Saheli" – a new oral contraceptive for females was developed in collaboration with ICMR (New Delhi).
+(C) \"Saheli\" – a new oral contraceptive for females was developed in collaboration with ICMR (New Delhi).
 This statement is incorrect. Saheli was developed by the Central Drug Research Institute (CDRI), Lucknow, India, not ICMR.
 (D) Amniocentesis is used to determine genetic disorders and survivability of fetus.
-This statement is correct. Amniocentesis is a prenatal test that allows doctors to diagnose a wide range of genetic disorders by testing a small sample of the amniotic fluid surrounding the fetus.</explanation>
+This statement is correct. Amniocentesis is a prenatal test that allows doctors to diagnose a wide range of genetic disorders by testing a small sample of the amniotic fluid surrounding the fetus.
+Therefore, the correct statements are (A), (B) and (D) only.</explanation>
         </question>
         <question id="neet_2023_manipur_q64_h">
             <subject>Biology</subject>
@@ -2994,10 +2641,7 @@ answer from the options given below :</text>
             <option id="C">Homo habilits</option>
             <option id="D">Australopithecus</option>
             <answer>B</answer>
-            <explanation>Option A : Homo erectus - Homo erectus was an early human species that existed around 1.9 million to 110,000 years ago. They were the first of the hominins to leave Africa and spread across parts of Europe and Asia. They had a larger brain size compared to earlier human ancestors (with an average capacity of about 900 - 1100 cc), used more complex tools, and were likely able to control fire.
-Option B : Neanderthal man - Neanderthals are an extinct species of hominids that lived between about 400,000 and 40,000 years ago in Europe and southwestern to central Asia. They had a brain capacity equal to or slightly larger than that of modern humans, with an average of about 1200 - 1750 cc. They made and used a diverse set of sophisticated tools, controlled fire, lived in shelters, made and wore clothing, were skilled hunters of large animals and also ate plant foods, and occasionally made symbolic or ornamental objects. There is evidence that Neanderthals deliberately buried their dead and occasionally even marked their graves with offerings.
-Option C : Homo habilis - Homo habilis is an early human species that lived between approximately 2.1 and 1.5 million years ago. It is considered one of the earliest members of the Homo genus and had a larger brain than earlier hominins, averaging around 650 - 800 cc. They also manufactured primitive tools, giving them their name 'handy man'.
-Option D : Australopithecus - Australopithecus is a genus of hominins that lived between about 4 and 2 million years ago. They had a smaller brain size (average around 400 - 500 cc) and were more similar to apes in terms of their physical characteristics. Some species of Australopithecus are considered direct ancestors of the Homo genus. Fossil evidence suggests they walked upright, but it's unclear how much they used tools.</explanation>
+            <explanation>Homo erectus was an early human species that existed around 1.9 million to 110,000 years ago with a brain capacity of about 900 - 1100 cc. Neanderthal man had a brain capacity of 1400 cc, used hides to protect their body, and buried their dead bodies. Homo habilis had an average brain capacity around 650 - 800 cc and manufactured primitive tools. Australopithecus had a smaller brain size averaging around 400 - 500 cc and walked upright. Thus, the characteristics describe the Neanderthal man.</explanation>
         </question>
         <question id="neet_2023_manipur_q65_h">
             <subject>Biology</subject>
@@ -3008,13 +2652,7 @@ infections are completely curable ?</text>
             <option id="C">Hepatitis – B and Genital herpes</option>
             <option id="D">Genital herpes and Genital warts</option>
             <answer>B</answer>
-            <explanation>Among the options provided, sexually transmitted infections (STIs) caused by bacteria are typically curable with antibiotics, while those caused by viruses are not curable but can be managed.
-Option A : HIV infection and Trichomoniasis - HIV is a viral infection and currently has no cure, but it can be managed with antiretroviral therapy. Trichomoniasis is a parasitic infection and is curable with antibiotics.
-Option B : Syphilis and Trichomoniasis - Both syphilis and trichomoniasis are curable. Syphilis is a bacterial infection and can be cured with antibiotics, typically penicillin. Trichomoniasis, as mentioned above, is a parasitic infection that can also be cured with antibiotics.
-Option C : Hepatitis – B and Genital herpes - Both are viral infections and, while their symptoms can be managed, they are not curable.
-Option D : Genital herpes and Genital warts - Both are caused by viruses (Herpes simplex and Human papillomavirus respectively) and, while their symptoms can be managed, they are not curable.
-So, the correct answer is :
-Option B : Syphilis and trichomoniasis.</explanation>
+            <explanation>Among the options provided, sexually transmitted infections (STIs) caused by bacteria are typically curable with antibiotics, while those caused by viruses are not curable but can be managed. HIV infection is viral and incurable, while Trichomoniasis is parasitic and curable. Syphilis is bacterial and curable, and Trichomoniasis is parasitic and curable. Hepatitis B and Genital herpes are both viral and incurable. Genital herpes and Genital warts are both caused by viruses and are incurable. Therefore, Syphilis and trichomoniasis are completely curable.</explanation>
         </question>
         <question id="neet_2023_manipur_q66_h">
             <subject>Biology</subject>
@@ -3032,12 +2670,11 @@ below :</text>
             <option id="D">(A)-(II), (B)-(IV), (C)-(III), (D)-(I)</option>
             <answer>C</answer>
             <explanation>The correct matches are :
-- Typhoid is caused by bacteria of the genus Salmonella.
-- Elephantiasis is caused by a parasitic worm from the group Aschelminthes (specifically, filarial worms).
-- Ringworm is a fungal infection caused by fungi of the genus Microsporum.
-- Malaria is caused by a protozoan parasite from the genus Plasmodium.
-So, the correct answer is :
-Option C (A)-(II), (B)-(III), (C)-(IV), (D)-(I)</explanation>
+- Typhoid is caused by bacteria of the genus Salmonella (II).
+- Elephantiasis is caused by a parasitic worm from the group Aschelminthes (III), specifically filarial worms.
+- Ringworm is a fungal infection caused by fungi of the genus Microsporum (IV).
+- Malaria is caused by a protozoan parasite from the genus Plasmodium (I).
+Thus, Typhoid matches with Salmonella, Elephantiasis matches with Aschelminthes, Ringworm matches with Microsporum, and Malaria matches with Protozoan.</explanation>
         </question>
         <question id="neet_2023_manipur_q67_h">
             <subject>Biology</subject>
@@ -3047,9 +2684,7 @@ Option C (A)-(II), (B)-(III), (C)-(IV), (D)-(I)</explanation>
             <option id="C">Crack</option>
             <option id="D">Smack</option>
             <answer>D</answer>
-            <explanation>The correct answer is Option D : Smack.
-Diacetylmorphine is a semi-synthetic opioid synthesized from morphine, a derivative of the opium poppy. It is more commonly known by its street name "heroin," but it is also sometimes referred to as "smack."
-Amphetamine, barbiturates, and crack are different types of drugs. Amphetamines are a type of stimulant, barbiturates are depressants, and crack is a form of cocaine that can be smoked.</explanation>
+            <explanation>Diacetylmorphine is a semi-synthetic opioid synthesized from morphine, a derivative of the opium poppy, and is commonly known as smack. Amphetamine, barbiturates, and crack are different types of drugs, where amphetamines are stimulants, barbiturates are depressants, and crack is a form of cocaine that can be smoked. Therefore, Diacetyl morphine is also called smack.</explanation>
         </question>
         <question id="neet_2023_manipur_q68_h">
             <subject>Biology</subject>

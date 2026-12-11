@@ -390,21 +390,21 @@ export function ArcadeSprintGame({
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mt-5 sm:mt-6 max-w-2xl mx-auto">
             <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-3 sm:p-4">
               <div className="text-[22px] sm:text-[24px] font-mono font-bold text-indigo-700">{score}</div>
-              <div className="text-[10px] font-bold uppercase tracking-wider text-indigo-500">Final Score</div>
+              <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-500">Final Score</div>
             </div>
             <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-3 sm:p-4">
               <div className="text-[22px] sm:text-[24px] font-mono font-bold text-emerald-700">{accuracy}%</div>
-              <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-600">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-600">
                 Accuracy ({hits}/{attempts})
               </div>
             </div>
             <div className="bg-amber-50 border border-amber-100 rounded-2xl p-3 sm:p-4">
               <div className="text-[22px] sm:text-[24px] font-mono font-bold text-amber-700">{maxStreak}</div>
-              <div className="text-[10px] font-bold uppercase tracking-wider text-amber-600">Best Streak</div>
+              <div className="text-[11px] font-bold uppercase tracking-wider text-amber-600">Best Streak</div>
             </div>
             <div className="bg-violet-50 border border-violet-100 rounded-2xl p-3 sm:p-4">
               <div className="text-[22px] sm:text-[24px] font-mono font-bold text-violet-700">+{earnedXp}</div>
-              <div className="text-[10px] font-bold uppercase tracking-wider text-violet-600">XP Gained</div>
+              <div className="text-[11px] font-bold uppercase tracking-wider text-violet-600">XP Gained</div>
             </div>
           </div>
 
@@ -491,7 +491,7 @@ export function ArcadeSprintGame({
         </div>
 
         <div className="text-center border-x border-slate-100">
-          <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Score</div>
+          <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Score</div>
           <div className="text-[20px] font-mono font-bold text-indigo-600">{score}</div>
         </div>
 
@@ -576,7 +576,7 @@ export function ArcadeSprintGame({
       ) : !isSwipe && currentMcq ? (
         <div className="bg-white rounded-2xl sm:rounded-[28px] border border-slate-200 p-4 sm:p-7 shadow-sm space-y-4 sm:space-y-6">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 sm:px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
+            <span className="text-[11px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 sm:px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/70">
               {currentMcq.subject} • {currentMcq.badge}
             </span>
             <span className="hidden md:inline text-[11px] font-semibold text-slate-400">Press 1–4</span>

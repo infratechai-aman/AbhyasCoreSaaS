@@ -6,24 +6,28 @@
             <option id="A">Differentiation</option>
             <option id="B">Multiplication</option>
             <option id="C">Addition</option>
+            <option id="D">Division</option>
             <answer>A</answer>
-            <explanation>Definition of integration.</explanation>
+            <explanation>Integration is defined as the reverse or inverse process of differentiation, recovering the original function from its derivative up to an arbitrary constant of integration.</explanation>
         </question>
         <question>
             <text>Integral of x^n dx (where n != -1) is:</text>
             <option id="A">x^{n+1}/(n+1) + C</option>
             <option id="B">nx^{n-1} + C</option>
             <option id="C">x^n + C</option>
+            <option id="D">nx^{n+1} + C</option>
             <answer>A</answer>
-            <explanation>Standard power rule for integrals.</explanation>
+            <explanation>According to the standard power rule for integration, \(\int x^n \, dx = \frac{x^{n+1}}{n+1} + C\) for any rational exponent \(n 
+eq -1\).</explanation>
         </question>
         <question>
             <text>Integral of 1/x dx is:</text>
             <option id="A">log |x| + C</option>
             <option id="B">x^0 + C</option>
             <option id="C">1 + C</option>
+            <option id="D">e^x + C</option>
             <answer>A</answer>
-            <explanation>Standard logarithmic integral.</explanation>
+            <explanation>The integral of \(\frac{1}{x}\) with respect to \(x\) is given by \(\ln|x| + C\), which follows from the derivative of natural logarithm being \(\frac{1}{x}\).</explanation>
         </question>
         <question>
             <text>Integral of sin x dx is:</text>
@@ -32,7 +36,7 @@
             <option id="C">sin x + C</option>
             <option id="D">-sin x + C</option>
             <answer>A</answer>
-            <explanation>Standard trig integral.</explanation>
+            <explanation>The integral of \(\sin x\) with respect to \(\in x\) is \(-\cos x + C\), since the derivative of \(-\cos x\) yields \(\sin x\). In contrast, the alternative cos x + C represents the derivative of \(\sin x\), not its integral.</explanation>
         </question>
         <question>
             <text>Integral of cos x dx is:</text>
@@ -41,282 +45,323 @@
             <option id="C">cos x + C</option>
             <option id="D">-cos x + C</option>
             <answer>A</answer>
-            <explanation>Standard trig integral.</explanation>
+            <explanation>The integral of \(\cos x\) with respect to \(x\) is \(\sin x + C\), because differentiating \(\sin x\) gives \(\cos x\). The alternative -sin x + C is the integral of \(-\sin x\).</explanation>
         </question>
         <question>
             <text>Integral of e^x dx is:</text>
             <option id="A">e^x + C</option>
             <option id="B">xe^{x-1} + C</option>
             <option id="C">log x + C</option>
+            <option id="D">xe^x + C</option>
             <answer>A</answer>
-            <explanation>Exponential integral property.</explanation>
+            <explanation>The exponential function \(e^x\) is unique in calculus because its derivative and integral are both equal to itself, yielding \(\int e^x \, dx = e^x + C\).</explanation>
         </question>
         <question>
             <text>Integral of sec^2 x dx is:</text>
             <option id="A">tan x + C</option>
             <option id="B">cot x + C</option>
             <option id="C">sec x + C</option>
+            <option id="D">-cosec^2 x + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The integral of \(\sec^2 x\) is \(\tan x + C\) because \(\frac{d}{dx}(\tan x) = \sec^2 x\). Other options confuse it with derivatives of cosecant or cotangent.</explanation>
         </question>
         <question>
             <text>Integral of cosec^2 x dx is:</text>
             <option id="A">-cot x + C</option>
             <option id="B">cot x + C</option>
             <option id="C">-tan x + C</option>
+            <option id="D">csc x + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The integral of \(\csc^2 x\) is \(-\cot x + C\) since the derivative of \(-\cot x\) equals \(\csc^2 x\). Confusing signs is a common trap in trigonometric integrations.</explanation>
         </question>
         <question>
             <text>Integral of sec x tan x dx is:</text>
             <option id="A">sec x + C</option>
             <option id="B">tan x + C</option>
             <option id="C">sec^2 x + C</option>
+            <option id="D">-cosec x + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard anti-derivative of $\sec x \tan x$ is $\sec x + C$ because the derivative of $\sec x$ with respect to $x$ is $\sec x \tan x$. The alternative $\tan x + C$ gives the integral of $\sec^2 x$, while the other option gives the derivative rather than integral.</explanation>
         </question>
         <question>
             <text>Integral of cosec x cot x dx is:</text>
             <option id="A">-cosec x + C</option>
             <option id="B">cosec x + C</option>
             <option id="C">cot x + C</option>
+            <option id="D">-sec x + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard formula for the integral of $\csc x \cot x$ is $-\csc x + C$, as differentiating $-\csc x$ yields $\csc x \cot x$. The alternative $\csc x + C$ incorrectly misses the negative sign, which is a common sign error in trigonometric anti-derivatives.</explanation>
         </question>
         <question>
             <text>Integral of 1 / sqrt(1 - x^2) dx is:</text>
             <option id="A">sin^{-1} x + C</option>
             <option id="B">cos^{-1} x + C</option>
             <option id="C">tan^{-1} x + C</option>
+            <option id="D">sec^{-1} x + C</option>
             <answer>A</answer>
-            <explanation>Inverse trig integral.</explanation>
+            <explanation>The standard integral of $\frac{1}{\sqrt{1-x^2}}$ is $\sin^{-1} x + C$ by definition of inverse trigonometric derivatives. The alternative $\cos^{-1} x + C$ differs by a negative sign, and the other option gives the integral for $\frac{1}{1+x^2}$.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (1 + x^2) dx is:</text>
             <option id="A">tan^{-1} x + C</option>
             <option id="B">sin^{-1} x + C</option>
             <option id="C">cos^{-1} x + C</option>
+            <option id="D">cot^{-1} x + C</option>
             <answer>A</answer>
-            <explanation>Inverse trig integral.</explanation>
+            <explanation>The standard anti-derivative of $\frac{1}{1+x^2}$ is $\tan^{-1} x + C$ since the derivative of $\tan^{-1} x$ is $\frac{1}{1+x^2}$. The alternatives corresponding to inverse sine and cosine integrals involve square roots in the denominator.</explanation>
         </question>
         <question>
             <text>Integral of a^x dx is:</text>
             <option id="A">a^x / log a + C</option>
             <option id="B">a^x log a + C</option>
             <option id="C">x a^{x-1} + C</option>
+            <option id="D">a^x / x + C</option>
             <answer>A</answer>
-            <explanation>General exponential integral.</explanation>
+            <explanation>The integral of an exponential function $a^x$ where $a &gt; 0, a 
+eq 1$ is $\frac{a^x}{\log_e a} + C$. The alternative multiplies by $\log a$ instead of dividing, confusing integration with differentiation rules for exponential functions.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x sqrt(x^2 - 1)) dx is:</text>
             <option id="A">sec^{-1} x + C</option>
             <option id="B">cosec^{-1} x + C</option>
             <option id="C">cos^{-1} x + C</option>
+            <option id="D">sin^{-1} x + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard integral of $\frac{1}{x\sqrt{x^2-1}}$ is $\sec^{-1} x + C$ for $|x| &gt; 1$. The alternative $\csc^{-1} x + C$ carries a negative sign, and the other gives the integral for inverse cosine involving square roots in the numerator.</explanation>
         </question>
         <question>
             <text>Integral of constant k dx is:</text>
             <option id="A">kx + C</option>
             <option id="B">k + C</option>
             <option id="C">x + C</option>
+            <option id="D">kx^2 / 2 + C</option>
             <answer>A</answer>
-            <explanation>Basic property.</explanation>
+            <explanation>Integrating a constant $k$ with respect to $x$ yields $kx + C$ because $\frac{d}{dx}(kx) = k$. The alternative $k + C$ forgets the variable $x$, while the other option omits the constant factor $k$ entirely.</explanation>
         </question>
         <question>
             <text>The constant 'C' in indefinite integrals is called:</text>
             <option id="A">Arbitrary constant</option>
             <option id="B">Fixed constant</option>
             <option id="C">Variable</option>
+            <option id="D">Integration coefficient</option>
             <answer>A</answer>
-            <explanation>Terminology.</explanation>
+            <explanation>In indefinite integration, the constant '$C$' is called an arbitrary constant or constant of integration because it can take any real value. '$C$' is not fixed to a single specific value across different anti-derivatives.</explanation>
         </question>
         <question>
             <text>Integral of [f(x) + g(x)] dx = :</text>
             <option id="A">Integral f(x) dx + Integral g(x) dx</option>
             <option id="B">Integral f(x) dx * Integral g(x) dx</option>
+            <option id="C">Integral f(x) dx - Integral g(x) dx</option>
+            <option id="D">f(x) + g(x) + C</option>
             <answer>A</answer>
-            <explanation>Additivity of integrals.</explanation>
+            <explanation>Integration is a linear operator, meaning the integral of a sum of two functions is the sum of their individual integrals: $\int [f(x) + g(x)] dx = \int f(x) dx + \int g(x) dx$. Replacing addition with multiplication violates basic linearity properties.</explanation>
         </question>
         <question>
             <text>Integral of tan x dx is:</text>
             <option id="A">log |sec x| + C</option>
             <option id="B">sec^2 x + C</option>
             <option id="C">-log |sec x| + C</option>
+            <option id="D">log |sin x| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The integral of $\tan x$ is $\log|\sec x| + C$ (or $-\log|\cos x| + C$). $\sec^2 x$ is the derivative of $\tan x$, and an incorrect negative sign introduces an error.</explanation>
         </question>
         <question>
             <text>Integral of cot x dx is:</text>
             <option id="A">log |sin x| + C</option>
             <option id="B">log |cos x| + C</option>
             <option id="C">-cosec^2 x + C</option>
+            <option id="D">-log |sin x| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard integral of $\cot x$ is $\log|\sin x| + C$ since $\frac{d}{dx}(\log|\sin x|) = \cot x$. Using cosine instead of sine and giving the derivative of $\cot x$ are incorrect.</explanation>
         </question>
         <question>
             <text>Integral of sec x dx is:</text>
             <option id="A">log |sec x + tan x| + C</option>
             <option id="B">log |sec x| + C</option>
             <option id="C">tan x + C</option>
+            <option id="D">log |cosec x - cot x| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The integral of $\sec x$ is standardly evaluated as $\log|\sec x + \tan x| + C$ by multiplying numerator and denominator by $\sec x + \tan x$. Omitting the tangent term is a common memory trap.</explanation>
         </question>
         <question>
             <text>Integral of cosec x dx is:</text>
             <option id="A">log |cosec x - cot x| + C</option>
             <option id="B">log |sec x| + C</option>
             <option id="C">-cot x + C</option>
+            <option id="D">log |cosec x + cot x| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The integral of $\csc x$ is $\log|\csc x - \cot x| + C$ (equivalently $\log|\tan(x/2)| + C$). Incorrectly referencing secant and giving the derivative or cotangent relation without logarithmic scaling are wrong.</explanation>
         </question>
         <question>
             <text>Definite integral from a to a of f(x) dx is:</text>
             <option id="A">0</option>
             <option id="B">f(a)</option>
             <option id="C">2f(a)</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Integral over zero width interval is zero.</explanation>
+            <explanation>By definite integral properties, the integral of any integrable function over an interval of zero length $\int_a^a f(x)dx$ is always $0$. Options B and C fail to recognize that the upper and lower limits coincide.</explanation>
         </question>
         <question>
             <text>Definite integral from a to b of f(x) dx is the negative of:</text>
             <option id="A">Integral from b to a of f(x) dx</option>
             <option id="B">Integral from a to b of -f(x) dx</option>
+            <option id="C">Integral from a to a of f(x) dx</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Property of limits swap.</explanation>
+            <explanation>Swapping the limits of a definite integral reverses its sign: $\int_b^a f(x)dx = -\int_a^b f(x)dx$, meaning $\int_a^b f(x)dx = -\int_b^a f(x)dx$. Negating the integrand instead of the integral bounds is incorrect.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x^2 - a^2) dx is:</text>
             <option id="A">1/2a log |(x-a)/(x+a)| + C</option>
             <option id="B">1/a tan^{-1}(x/a) + C</option>
             <option id="C">sin^{-1}(x/a) + C</option>
+            <option id="D">1/2a log |(x+a)/(x-a)| + C</option>
             <answer>A</answer>
-            <explanation>Special integral formula.</explanation>
+            <explanation>The standard special integral formula is $\int \frac{1}{x^2-a^2} dx = \frac{1}{2a}\log\left|\frac{x-a}{x+a}\right| + C$. Missing the $\frac{1}{2a}$ scaling factor and applying an inverse trig form are incorrect.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (a^2 - x^2) dx is:</text>
             <option id="A">1/2a log |(a+x)/(a-x)| + C</option>
             <option id="B">1/2a log |(x-a)/(x+a)| + C</option>
+            <option id="C">1/a tan^{-1}(x/a) + C</option>
+            <option id="D">sin^{-1}(x/a) + C</option>
             <answer>A</answer>
-            <explanation>Special integral formula.</explanation>
+            <explanation>The standard integral is $\int \frac{1}{a^2-x^2} dx = \frac{1}{2a}\log\left|\frac{a+x}{a-x}\right| + C$. Having the logarithmic argument inverted as $\frac{x-a}{x+a}$ corresponds to $\frac{1}{x^2-a^2}$.</explanation>
         </question>
         <question>
             <text>Integral of 1 / sqrt(x^2 - a^2) dx is:</text>
             <option id="A">log |x + sqrt(x^2 - a^2)| + C</option>
             <option id="B">sin^{-1}(x/a) + C</option>
             <option id="C">cos^{-1}(x/a) + C</option>
+            <option id="D">1/2a log |(x-a)/(x+a)| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard integral $\int \frac{1}{\sqrt{x^2-a^2}} dx = \log|x + \sqrt{x^2-a^2}| + C$. Options B and C confuse this with inverse trigonometric integrals which have constants minus variables under the radical.</explanation>
         </question>
         <question>
             <text>Integral of 1 / sqrt(x^2 + a^2) dx is:</text>
             <option id="A">log |x + sqrt(x^2 + a^2)| + C</option>
             <option id="B">tan^{-1}(x/a) + C</option>
+            <option id="C">sin^{-1}(x/a) + C</option>
+            <option id="D">log |x - sqrt(x^2 + a^2)| + C</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The standard integral is $\int \frac{1}{\sqrt{x^2+a^2}} dx = \log|x + \sqrt{x^2+a^2}| + C$. $\tan^{-1}(x/a)$ lacks the square root in the denominator's denominator.</explanation>
         </question>
         <question>
             <text>Fundamental Theorem of Calculus Part 2: Integral a to b of f(x) dx = :</text>
             <option id="A">F(b) - F(a)</option>
             <option id="B">F(a) - F(b)</option>
-            <option id="C">f(b) - f(a)</option>
+            <option id="C">F(b) - F(a) + C</option>
+            <option id="D">F(b) + F(a)</option>
             <answer>A</answer>
-            <explanation>Evaluation of definite integrals using antiderivatives.</explanation>
+            <explanation>According to the Fundamental Theorem of Calculus Part 2, \(\int_a^b f(x)\,dx = F(b) - F(a)\) where \(F'(x) = f(x)\). Taking the difference \(F(b) - F(a)\) evaluates the net change across the interval, whereas \(F(a) - F(b)\) reverses the limits, adding an arbitrary constant \(+C\) applies only to indefinite integrals, and \(F(b) + F(a)\) incorrectly sums the endpoint antiderivatives.</explanation>
         </question>
         <question>
             <text>Substitution x = a sin theta is used for integrals involving:</text>
             <option id="A">sqrt(a^2 - x^2)</option>
             <option id="B">sqrt(a^2 + x^2)</option>
             <option id="C">sqrt(x^2 - a^2)</option>
+            <option id="D">x^2 + a^2</option>
             <answer>A</answer>
-            <explanation>Trig substitution rule.</explanation>
+            <explanation>Trigonometric substitution $x = a \sin\theta$ is standard for expressions of the form $\sqrt{a^2-x^2}$ using the identity $1-\sin^2\theta = \cos^2\theta$. Options B and C require tangent or secant substitutions instead.</explanation>
         </question>
         <question>
             <text>Integration by parts: Integral u v dx = :</text>
             <option id="A">u * Integral v dx - Integral (u' * Integral v dx) dx</option>
             <option id="B">u' v + u v'</option>
+            <option id="C">u * v - Integral u' v' dx</option>
+            <option id="D">Integral u dx * Integral v dx</option>
             <answer>A</answer>
-            <explanation>Standard product rule for integration.</explanation>
+            <explanation>Integration by parts follows the formula $\int u v \, dx = u \int v \, dx - \int \left(u' \int v \, dx\right) dx$. Using the product rule for differentiation instead of integration by parts is incorrect.</explanation>
         </question>
         <question>
             <text>Integral of 0 dx is:</text>
             <option id="A">Constant C</option>
             <option id="B">0</option>
             <option id="C">x</option>
+            <option id="D">x + C</option>
             <answer>A</answer>
-            <explanation>Derivative of constant is zero.</explanation>
+            <explanation>The integral of the zero function $\int 0 \, dx$ is an arbitrary constant $C$ because the derivative of any constant is zero. Options B and C fail to account for the constant of integration.</explanation>
         </question>
         <question>
             <text>If f(x) is even, Integral from -a to a of f(x) dx is:</text>
             <option id="A">2 * Integral from 0 to a of f(x) dx</option>
             <option id="B">0</option>
             <option id="C">Integral from 0 to a of f(x) dx</option>
+            <option id="D">-2 * Integral from 0 to a of f(x) dx</option>
             <answer>A</answer>
-            <explanation>Symmetry property for even functions.</explanation>
+            <explanation>If $f(x)$ is an even function ($f(-x) = f(x)$), the integral over symmetric limits simplifies to twice the integral from $0$ to $a$: $\int_{-a}^a f(x)dx = 2\int_0^a f(x)dx$. Integrating odd functions results in zero.</explanation>
         </question>
         <question>
             <text>If f(x) is odd, Integral from -a to a of f(x) dx is:</text>
             <option id="A">0</option>
             <option id="B">2 * Integral from 0 to a of f(x) dx</option>
             <option id="C">f(a)</option>
+            <option id="D">-2 * Integral from 0 to a of f(x) dx</option>
             <answer>A</answer>
-            <explanation>Symmetry property for odd functions.</explanation>
+            <explanation>By the standard definite integral symmetry property, when \(f(x)\) is an odd function (\(f(-x) = -f(x)\)), the integral over symmetric limits \([-a, a]\) evaluates identically to zero because the areas above and below the x-axis cancel out completely. Symmetry scalings fail.</explanation>
         </question>
         <question>
             <text>The ILATE rule is used to select ____ in integration by parts.</text>
             <option id="A">First function (u)</option>
             <option id="B">Second function (v)</option>
             <option id="C">Limits</option>
+            <option id="D">Arbitrary constant C</option>
             <answer>A</answer>
-            <explanation>Preference order: Inverse, Log, Algebric, Trig, Exp.</explanation>
+            <explanation>The ILATE acronym (Inverse, Logarithmic, Algebraic, Trigonometric, Exponential) dictates the standard priority order for selecting the first function \(u\) when integrating by parts using the product rule formula \(\int u \, dv = u v - \int v \, du\). Selecting the wrong function order leads to non-terminating expansions.</explanation>
         </question>
         <question>
             <text>Integral of 1 / sqrt(a^2 - x^2) dx is:</text>
             <option id="A">sin^{-1}(x/a) + C</option>
             <option id="B">1/a sin^{-1}(x/a) + C</option>
             <option id="C">cos^{-1}(x/a) + C</option>
+            <option id="D">\log|a^2 - x^2| + C</option>
             <answer>A</answer>
-            <explanation>Standard inverse trig formula.</explanation>
+            <explanation>Standard calculus integration formulas state that \(\int \frac{1}{\sqrt{a^2 - x^2}} \, dx = \sin^{-1}\left(\frac{x}{a}\right) + C\). Missing the reciprocal factor \(1/a\) or confusing it with the inverse cosine formula results in standard algebraic dimension mismatches.</explanation>
         </question>
         <question>
             <text>Integral of e^x [f(x) + f'(x)] dx is:</text>
             <option id="A">e^x f(x) + C</option>
             <option id="B">e^x + f(x) + C</option>
             <option id="C">f(x) + C</option>
+            <option id="D">e^x f'(x) + C</option>
             <answer>A</answer>
-            <explanation>Special property of exponential integration.</explanation>
+            <explanation>Using the linearity and exponential derivative property, \(\int e^x [f(x) + f'(x)] \, dx = e^x f(x) + C\) by recognizing the exact expansion of the product rule derivative \(\frac{d}{dx}[e^x f(x)]\). This identifies a standard JEE integration shortcut.</explanation>
         </question>
         <question>
             <text>Value of h in limit of sum definition of integral:</text>
             <option id="A">(b - a) / n</option>
             <option id="B">(a - b) / n</option>
             <option id="C">n / (b - a)</option>
+            <option id="D">(b + a) / n</option>
             <answer>A</answer>
-            <explanation>Step size calculation.</explanation>
+            <explanation>In the limit of a sum definition for definite integrals, the subinterval width \(h\) is defined as \(\frac{b - a}{n}\) as the partition number \(n \to \infty\). Inverting the numerator terms \(a - b\) or \(n\) represents a common setup sign or reciprocal error.</explanation>
         </question>
         <question>
             <text>In partial fraction, if factor is (x - a)^2, we use:</text>
             <option id="A">A/(x-a) + B/(x-a)^2</option>
             <option id="B">A/(x-a) + B</option>
             <option id="C">Ax+B / (x-a)^2</option>
+            <option id="D">A/(x-a)^2</option>
             <answer>A</answer>
-            <explanation>Rule for repeated linear factors.</explanation>
+            <explanation>For partial fraction decomposition, a repeated linear factor of the form \((x - a)^2\) generates terms corresponding to each power up to the exponent, specifically \(\frac{A}{x - a} + \frac{B}{(x - a)^2}\). Using a single power or quadratic numerator is structurally invalid.</explanation>
         </question>
         <question>
             <text>Integration of absolute value |x| from -1 to 1 is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">2</option>
+            <option id="D">-1</option>
             <answer>A</answer>
-            <explanation>Sum of areas of two triangles (1/2 + 1/2).</explanation>
+            <explanation>The absolute value function \(\int_{-1}^{1} |x| \, dx\) splits at \(x = 0\) into \(\int_{-1}^{0} (-x) dx + \int_{0}^{1} x \, dx\), each evaluating to \(\frac{1}{2}\), yielding a total sum of \(1\). Assuming zero ignores the positive area accumulation in both intervals.</explanation>
         </question>
         <question>
             <text>Derivative of integral a to x of f(t) dt is:</text>
             <option id="A">f(x)</option>
-            <option id="B">F(x)</option>
+            <option id="B">F(x) + C</option>
             <option id="C">f'(x)</option>
+            <option id="D">f(x) - f(a)</option>
             <answer>A</answer>
-            <explanation>Fundamental Theorem of Calculus Part 1.</explanation>
+            <explanation>By the Fundamental Theorem of Calculus Part 1, \(\frac{d}{dx}\int_a^x f(t)\,dt = f(x)\) because differentiation reverses integration with respect to the variable upper limit \(x\). Writing \(F(x) + C\) gives an indefinite antiderivative instead of differentiating, \(f'(x)\) differentiates one step too far, and \(f(x) - f(a)\) wrongly retains a constant lower-limit term.</explanation>
         </question>
     </easy>
     <medium>
@@ -325,40 +370,45 @@
             <option id="A">x log x - x + C</option>
             <option id="B">1/x + C</option>
             <option id="C">x log x + C</option>
+            <option id="D">x^2 / 2 \log x + C</option>
             <answer>A</answer>
-            <explanation>By parts: u=log x, v=1.</explanation>
+            <explanation>Evaluating \(\int \log x \, dx\) using integration by parts with \(u = \log x\) and \(dv = dx\) yields \(x \log x - \int x \cdot \frac{1}{x} dx = x \log x - x + C\). Omitting the subtracted linear term is a frequent integration by parts error.</explanation>
         </question>
         <question>
             <text>Integral of sin^2 x dx is:</text>
             <option id="A">x/2 - (sin 2x)/4 + C</option>
             <option id="B">x/2 + (sin 2x)/4 + C</option>
             <option id="C">-cos^2 x + C</option>
+            <option id="D">-(cos 2x)/2 + C</option>
             <answer>A</answer>
-            <explanation>Use identity: sin^2 x = (1 - cos 2x)/2.</explanation>
+            <explanation>Using the trigonometric half-angle identity \(\sin^2 x = \frac{1 - \cos 2x}{2}\), the integration yields \(\frac{x}{2} - \frac{\sin 2x}{4} + C\). Using a plus sign corresponds incorrectly to the integration of \(\cos^2 x\).</explanation>
         </question>
         <question>
             <text>Integral of cos^2 x dx is:</text>
             <option id="A">x/2 + (sin 2x)/4 + C</option>
             <option id="B">x/2 - (sin 2x)/4 + C</option>
             <option id="C">sin^2 x + C</option>
+            <option id="D">(cos 2x)/4 + C</option>
             <answer>A</answer>
-            <explanation>Use identity: cos^2 x = (1 + cos 2x)/2.</explanation>
+            <explanation>Applying the half-angle identity \(\cos^2 x = \frac{1 + \cos 2x}{2}\), the resulting integral evaluates to \(\frac{x}{2} + \frac{\sin 2x}{4} + C\). A negative sign on the sine term incorrectly corresponds to the integral of \(\sin^2 x\).</explanation>
         </question>
         <question>
             <text>Integral of x e^x dx is:</text>
             <option id="A">e^x (x - 1) + C</option>
             <option id="B">e^x (x + 1) + C</option>
             <option id="C">x e^x + C</option>
+            <option id="D">e^{2x}(x - 1) + C</option>
             <answer>A</answer>
-            <explanation>By parts: u=x, v=e^x.</explanation>
+            <explanation>Integrating \(\int x e^x \, dx\) via integration by parts with \(u = x\) and \(dv = e^x dx\) gives \(x e^x - \int e^x dx = e^x(x - 1) + C\). A positive sign inside the parenthesis is a common sign error during integration by parts. Introducing a positive sign error, missing the integral term of the derivative, and giving a quadratic exponent slip are incorrect.</explanation>
         </question>
         <question>
             <text>Evaluate Integral 1 / (x^2 + 2x + 2) dx:</text>
             <option id="A">tan^{-1}(x+1) + C</option>
             <option id="B">log |x^2+2x+2| + C</option>
             <option id="C">tan^{-1} x + C</option>
+            <option id="D">-\frac{1}{x+1} + C</option>
             <answer>A</answer>
-            <explanation>Complete the square: (x+1)^2 + 1.</explanation>
+            <explanation>Completing the square in the denominator gives \(\int \frac{1}{(x+1)^2 + 1} \, dx\), which directly matches the standard inverse tangent form \(\tan^{-1}(x+1) + C\). Using logarithmic forms fails because the discriminant of the quadratic denominator is negative. Applying a logarithmic integral, forgetting the horizontal shift, and using a reciprocal power rule error are incorrect.</explanation>
         </question>
         <question>
             <text>Find Integral from 0 to pi/2 of sin x / (sin x + cos x) dx:</text>
@@ -367,109 +417,124 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Use property: Integral f(x) = Integral f(a-x). 2I = Integral 1 dx = pi/2.</explanation>
+            <explanation>Using the king property \(\int_{a}^{b} f(x) dx = \int_{a}^{b} f(a+b-x) dx\), let \(I = \int_{0}^{\pi/2} \frac{\sin x}{\sin x + \cos x} dx\). Adding the two identical expressions for \(2I\) yields \(\int_{0}^{\pi/2} 1 \, dx = \frac{\pi}{2}\), so \(I = \frac{\pi}{4}\).</explanation>
         </question>
         <question>
             <text>Integral of tan^2 x dx is:</text>
             <option id="A">tan x - x + C</option>
             <option id="B">tan x + x + C</option>
             <option id="C">sec^2 x + C</option>
+            <option id="D">\frac{1}{3}\tan^3 x + C</option>
             <answer>A</answer>
-            <explanation>Use identity: tan^2 x = sec^2 x - 1.</explanation>
+            <explanation>Using the identity \(\tan^2 x = \sec^2 x - 1\), the integral becomes \(\int (\sec^2 x - 1) dx = \tan x - x + C\). Omitting the linear term or retaining \(\sec^2 x\) without integrating violates basic trigonometric antiderivative rules. Adding the linear term incorrectly, forgetting to integrate \(\sec^2 x\), and using a wrong power reduction are incorrect.</explanation>
         </question>
         <question>
             <text>Integral of cot^2 x dx is:</text>
             <option id="A">-cot x - x + C</option>
             <option id="B">-cot x + x + C</option>
             <option id="C">cosec^2 x + C</option>
+            <option id="D">-\frac{1}{3}\cot^3 x + C</option>
             <answer>A</answer>
-            <explanation>Use identity: cot^2 x = cosec^2 x - 1.</explanation>
+            <explanation>Using the identity \(\cot^2 x = \csc^2 x - 1\), integration yields \(\int (\csc^2 x - 1) dx = -\cot x - x + C\). Incorrect sign placement on the cotangent term is a standard trap in trigonometric integration. Using a wrong sign on the cotangent term, omitting the linear term, and applying incorrect trigonometric derivatives are incorrect.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x log x) dx is:</text>
             <option id="A">log |log x| + C</option>
             <option id="B">1 / (log x)^2 + C</option>
             <option id="C">log x + C</option>
+            <option id="D">\frac{1}{2}(\log x)^2 + C</option>
             <answer>A</answer>
-            <explanation>Substitution u = log x, du = 1/x dx.</explanation>
+            <explanation>Using substitution with \(u = \log x\) and \(du = \frac{1}{x} dx\), the integral transforms into \(\int \frac{1}{u} du = \log|u| + C = \log|\log x| + C\). Differentiating the inner logarithmic function correctly validates this substitution result. Applying an incorrect inverse power rule, dropping the outer logarithm, and treating it as a standard linear polynomial integration are incorrect.</explanation>
         </question>
         <question>
             <text>Integral of e^{sin x} cos x dx is:</text>
             <option id="A">e^{sin x} + C</option>
             <option id="B">e^{cos x} + C</option>
             <option id="C">cos x e^{sin x} + C</option>
+            <option id="D">e^{-\sin x} + C</option>
             <answer>A</answer>
-            <explanation>Substitution u = sin x.</explanation>
+            <explanation>Using substitution with \(u = \sin x\), the differential is \(du = \cos x \, dx\), simplifying the integral to \(\int e^u du = e^u + C = e^{\sin x} + C\). Retaining the cosine factor is a common oversight in chain-rule integration. Changing the trigonometric function in the exponent, failing to integrate the exponential function, and using a negative exponent sign error are incorrect.</explanation>
         </question>
         <question>
             <text>Integral from 2 to 3 of 1/x dx is:</text>
             <option id="A">log(3/2)</option>
             <option id="B">log(5)</option>
             <option id="C">log(1)</option>
+            <option id="D">\log(6)</option>
             <answer>A</answer>
-            <explanation>log 3 - log 2 = log(3/2).</explanation>
+            <explanation>Evaluating the definite integral \(\int_{2}^{3} \frac{1}{x} dx = [\log |x|]_{2}^{3} = \log 3 - \log 2 = \log\left(\frac{3}{2}\right)\) using standard logarithmic properties. Subtracting log values incorrectly as division inside the argument or combining limits leads to wrong answers. Mistakenly adding the boundary values into a single log argument yields incorrect results, and evaluating to log of 1 is invalid. Multiplying the log values incorrectly causes calculation errors.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x^2 - 9) dx is:</text>
             <option id="A">1/6 log |(x-3)/(x+3)| + C</option>
             <option id="B">1/3 log |(x-3)/(x+3)| + C</option>
             <option id="C">1/3 tan^{-1}(x/3) + C</option>
+            <option id="D">1/6 log |(x+3)/(x-3)| + C</option>
             <answer>A</answer>
-            <explanation>Formula 1/2a log |(x-a)/(x+a)|.</explanation>
+            <explanation>Using the standard formula \(\int \frac{1}{x^2 - a^2} dx = \frac{1}{2a} \log\left|\frac{x-a}{x+a}\right| + C\) with \(a = 3\) yields \(\frac{1}{6} \log\left|\frac{x-3}{x+3}\right| + C\). Incorrect scaling of the reciprocal constant \(1/2a\) is a frequent formula trap. Missing the factor of 2 in the denominator scaling and mistakenly applying an inverse tangent form are common errors. Inverting the logarithm argument fractions leads to incorrect signs.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (9 + x^2) dx is:</text>
             <option id="A">1/3 tan^{-1}(x/3) + C</option>
             <option id="B">tan^{-1}(x/3) + C</option>
             <option id="C">1/9 tan^{-1}(x) + C</option>
+            <option id="D">\frac{1}{3}\log|x^2+9| + C</option>
             <answer>A</answer>
-            <explanation>Formula 1/a tan^{-1}(x/a).</explanation>
+            <explanation>Using the standard integral formula \(\int \frac{1}{a^2 + x^2} dx = \frac{1}{a} \tan^{-1}\left(\frac{x}{a}\right) + C\) with \(a = 3\) yields \(\frac{1}{3} \tan^{-1}\left(\frac{x}{3}\right) + C\). Omitting the \(1/3\) scaling factor is a classic substitution oversight. Dropping the outer reciprocal scaling factor and dividing by 9 instead of 3 are common mistakes. Incorrectly applying a logarithmic integral formula leads to wrong results.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of x / (x^2 + 1) dx is:</text>
             <option id="A">1/2 log 2</option>
             <option id="B">log 2</option>
             <option id="C">pi/4</option>
+            <option id="D">\frac{1}{4}\log 2</option>
             <answer>A</answer>
-            <explanation>Substitution u = x^2 + 1, du = 2x dx.</explanation>
+            <explanation>Using substitution \(u = x^2 + 1\) so \(du = 2x \, dx\), the integral becomes \(\frac{1}{2} \int \frac{1}{u} du = \frac{1}{2} \log|x^2 + 1|\) evaluated from \(0\) to \(1\), yielding \(\frac{1}{2} \log 2\). Omitting the factor of \(1/2\) ignores the chain rule derivative constant. Missing the half factor and evaluating to an incorrect trigonometric angle are frequent errors. Introducing a power rule arithmetic slip causes wrong answers.</explanation>
         </question>
         <question>
             <text>Integral of x sin x dx is:</text>
             <option id="A">-x cos x + sin x + C</option>
             <option id="B">x cos x - sin x + C</option>
             <option id="C">-x sin x + cos x + C</option>
+            <option id="D">-x \cosh x + \sinh x + C</option>
             <answer>A</answer>
-            <explanation>By parts: u=x, dv=sin x.</explanation>
+            <explanation>Applying integration by parts with \(u = x\) and \(dv = \sin x \, dx\) gives \(-x \cos x - \int (-\cos x) dx = -x \cos x + \sin x + C\). Incorrect sign distribution during integration by parts is a standard trap. Having incorrect signs on both terms and differentiating instead of integrating the polynomial part are common pitfalls. Using a hyperbolic function confusion leads to invalid solutions.</explanation>
         </question>
         <question>
             <text>Find integral of sqrt(x^2 - a^2) dx:</text>
             <option id="A">x/2 sqrt(x^2-a^2) - a^2/2 log|x + sqrt(x^2-a^2)| + C</option>
             <option id="B">x/2 sqrt(x^2-a^2) + a^2/2 log|x + sqrt(x^2-a^2)| + C</option>
+            <option id="C">x/2 sqrt(x^2-a^2) + C</option>
+            <option id="D">x/3 (x^2-a^2)^{3/2} + C</option>
             <answer>A</answer>
-            <explanation>Standard special integral formula.</explanation>
+            <explanation>Using the standard special integral formula \(\int \sqrt{x^2 - a^2} dx = \frac{x}{2} \sqrt{x^2 - a^2} - \frac{a^2}{2} \log\left|x + \sqrt{x^2 - a^2}\right| + C\). A positive sign on the logarithmic term corresponds to the formula for \(\sqrt{x^2 + a^2}\). Using an incorrect positive sign for the log term, dropping the logarithmic term entirely, and using an incorrect fraction for the coefficient are common errors.</explanation>
         </question>
         <question>
             <text>Find integral of sqrt(a^2 - x^2) dx:</text>
             <option id="A">x/2 sqrt(a^2-x^2) + a^2/2 sin^{-1}(x/a) + C</option>
             <option id="B">x/2 sqrt(a^2-x^2) - a^2/2 sin^{-1}(x/a) + C</option>
+            <option id="C">x sqrt(a^2-x^2) + a^2 \sin^{-1}(x/a) + C</option>
+            <option id="D">-\frac{x}{2}\sqrt{a^2-x^2} + \frac{a^2}{2}\cos^{-1}\left(\frac{x}{a}\right) + C</option>
             <answer>A</answer>
-            <explanation>Standard special integral formula.</explanation>
+            <explanation>The standard special integral formula for \(\sqrt{a^2 - x^2}\) is derived using integration by parts, yielding \(\frac{x}{2}\sqrt{a^2-x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right) + C\). Introducing a sign error on the inverse sine term occurs when incorrectly applying the substitution sign during the derivation process.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of 1 / sqrt(1 - x^2) dx is:</text>
             <option id="A">pi/2</option>
             <option id="B">pi</option>
             <option id="C">1</option>
+            <option id="D">2\pi</option>
             <answer>A</answer>
-            <explanation>sin^{-1}(1) - sin^{-1}(0) = pi/2.</explanation>
+            <explanation>Evaluating the definite integral gives \(\sin^{-1}(1) - \sin^{-1}(0)\). Since \(\sin^{-1}(1) = \frac{\pi}{2}\) and \(\sin^{-1}(0) = 0\), the exact value is \(\frac{\pi}{2}\). Confusing the value with \(\pi\), which represents the full period integration result, is a common trigonometric oversight.</explanation>
         </question>
         <question>
             <text>Integral of 2x cos(x^2) dx is:</text>
             <option id="A">sin(x^2) + C</option>
             <option id="B">cos(x^2) + C</option>
             <option id="C">2 sin(x^2) + C</option>
+            <option id="D">-\cos(x^2) + C</option>
             <answer>A</answer>
-            <explanation>Substitution u = x^2.</explanation>
+            <explanation>Using substitution \(u = x^2\), the differential is \(du = 2x\,dx\), transforming the integral into \(\int \cos(u)\,du = \sin(u) + C = \sin(x^2) + C\). Missing the chain rule derivative factor entirely and forgetting to integrate the composite function properly leads to incorrect antiderivatives.</explanation>
             <explanationImage>/question-images/enriched/integrals/integrals_q59.svg</explanationImage>
         </question>
         <question>
@@ -477,101 +542,117 @@
             <option id="A">1/2 log |x^2 + 2x| + C</option>
             <option id="B">log |x^2 + 2x| + C</option>
             <option id="C">log |x+1| + C</option>
+            <option id="D">2\log|x^2 + 2x| + C</option>
             <answer>A</answer>
-            <explanation>Substitution u = x^2 + 2x, du = (2x + 2) dx.</explanation>
+            <explanation>Let \(u = x^2 + 2x\), then \(du = (2x + 2)\,dx = 2(x+1)\,dx\), so \((x+1)\,dx = \frac{1}{2}\,du\). Integrating \(\frac{1}{2}\int \frac{1}{u}\,du\) yields \(\frac{1}{2}\log|x^2 + 2x| + C\). Missing the crucial factor of \(\frac{1}{2}\) from the derivative of the denominator is a frequent oversight.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x^2 + 4x + 5) dx is:</text>
             <option id="A">tan^{-1}(x+2) + C</option>
             <option id="B">tan^{-1}(x+4) + C</option>
             <option id="C">log |x+2| + C</option>
+            <option id="D">\frac{1}{2}\tan^{-1}\left(\frac{x+2}{2}\right) + C</option>
             <answer>A</answer>
-            <explanation>Complete square: (x+2)^2 + 1.</explanation>
+            <explanation>Completing the square in the denominator gives \(x^2 + 4x + 5 = (x+2)^2 + 1^2\). Applying the standard formula \(\int \frac{dx}{x^2+a^2} = \frac{1}{a}\tan^{-1}\left(\frac{x}{a}\right)\) yields \(\tan^{-1}(x+2) + C\). Incorrectly shifting the constant inside the inverse tangent argument leads to wrong results.</explanation>
         </question>
         <question>
             <text>Integral from -1 to 1 of x^3 dx is:</text>
             <option id="A">0</option>
             <option id="B">1/2</option>
             <option id="C">1/4</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Odd function property.</explanation>
+            <explanation>The function \(f(x) = x^3\) is an odd function because \(f(-x) = (-x)^3 = -x^3 = -f(x)\). By the definite integral property over symmetric limits \([-a, a]\), the integral of an odd function is identically \(0\). A calculation slip from incorrectly integrating without symmetry rules leads to wrong values.</explanation>
         </question>
         <question>
             <text>Integral from -1 to 1 of |x| dx is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">2</option>
+            <option id="D">1/2</option>
             <answer>A</answer>
-            <explanation>2 * Integral 0 to 1 of x dx = 2 * [x^2/2] = 1.</explanation>
+            <explanation>Since \(|x|\) is an even function, \(\int_{-1}^{1} |x|\,dx = 2 \int_{0}^{1} x\,dx\). Evaluating this gives \(2 \left[\frac{x^2}{2}\right]_0^1 = 1\). Failing by assuming absolute value integrals over symmetric bounds vanish like odd functions is a common mistake.</explanation>
         </question>
         <question>
             <text>Integral of e^x (sin x + cos x) dx is:</text>
             <option id="A">e^x sin x + C</option>
             <option id="B">e^x cos x + C</option>
             <option id="C">-e^x sin x + C</option>
+            <option id="D">e^x (\cos x - \sin x) + C</option>
             <answer>A</answer>
-            <explanation>Property e^x [f(x) + f'(x)].</explanation>
+            <explanation>Using the standard integration property \(\int e^x [f(x) + f'(x)]\,dx = e^x f(x) + C\), let \(f(x) = \sin x\), so \(f'(x) = \cos x\). Thus the integral evaluates directly to \(e^x \sin x + C\). Incorrectly pairing the cosine term as the primary function causes calculation errors.</explanation>
         </question>
         <question>
             <text>Integral of e^x (1/x - 1/x^2) dx is:</text>
             <option id="A">e^x / x + C</option>
             <option id="B">-e^x / x + C</option>
             <option id="C">e^x log x + C</option>
+            <option id="D">-\frac{e^x}{x^2} + C</option>
             <answer>A</answer>
-            <explanation>Property e^x [f(x) + f'(x)].</explanation>
+            <explanation>Recognizing the standard form \(\int e^x [f(x) + f'(x)]\,dx\), let \(f(x) = \frac{1}{x}\), whose derivative is \(f'(x) = -\frac{1}{x^2}\). Applying the formula yields \(\frac{e^x}{x} + C\). Missing the correct sign for the reciprocal power rule results in an incorrect antiderivative expression.</explanation>
         </question>
         <question>
             <text>Integral of log(log x) + 1/log x dx is:</text>
             <option id="A">x log(log x) + C</option>
             <option id="B">x / log x + C</option>
+            <option id="C">log(\log x) + C</option>
+            <option id="D">x \log x - x + C</option>
             <answer>A</answer>
-            <explanation>By parts on log(log x).</explanation>
+            <explanation>Using integration by parts with \(\log(\log x)\) as the first function and \(1\) as the second, the antiderivative evaluates to \(x\log(\log x) - \int x \cdot \frac{1}{x \log x} dx = x\log(\log x) + C\). Missing the outer logarithmic factor structure leads to wrong forms.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (sin x cos x) dx is:</text>
             <option id="A">log |tan x| + C</option>
             <option id="B">log |sec x| + C</option>
             <option id="C">tan x + C</option>
+            <option id="D">-\log|\cot x| + C</option>
             <answer>A</answer>
-            <explanation>Multiply/divide by sec^2 x or use 2/sin 2x.</explanation>
+            <explanation>Rewriting \(\frac{1}{\sin x \cos x}\) as \(\frac{2}{\sin 2x} = 2\csc 2x\), or multiplying numerator and denominator by \(\sec^2 x\) gives \(\int \frac{\sec^2 x}{\tan x} dx\). Substituting \(u = \tan x\) yields \(\log|\tan x| + C\). Confusing the secant and tangent logarithmic integrals is a common error.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of e^x dx is:</text>
             <option id="A">e - 1</option>
             <option id="B">e</option>
             <option id="C">1</option>
+            <option id="D">e + 1</option>
             <answer>A</answer>
-            <explanation>e^1 - e^0 = e - 1.</explanation>
+            <explanation>The antiderivative of \(e^x\) is itself, so \(\int_0^1 e^x\,dx = [e^x]_0^1 = e^1 - e^0 = e - 1\). Forgetting to subtract the lower limit evaluation \(e^0 = 1\) is a common definite integral oversight that leads to wrong values.</explanation>
         </question>
         <question>
             <text>Integral of dx / (x^2 + a^2) satisfies:</text>
             <option id="A">Tangent form</option>
             <option id="B">Log form</option>
             <option id="C">Sine form</option>
+            <option id="D">Secant form</option>
             <answer>A</answer>
-            <explanation>Result is 1/a tan^{-1}(x/a).</explanation>
+            <explanation>The standard integral \(\int \frac{dx}{x^2+a^2}\) evaluates to \(\frac{1}{a}\tan^{-1}\left(\frac{x}{a}\right) + C\), which belongs to the standard inverse trigonometric tangent form. Incorrectly mistaking it for logarithmic partial fraction forms is a frequent classification error.</explanation>
         </question>
         <question>
             <text>Integral of dx / (x^2 - a^2) involves log of ____ in numerator:</text>
             <option id="A">x - a</option>
             <option id="B">x + a</option>
             <option id="C">a - x</option>
+            <option id="D">x^2 - a^2</option>
             <answer>A</answer>
-            <explanation>Formula: 1/2a log |(x-a)/(x+a)|.</explanation>
+            <explanation>By standard partial fraction integration formulas, \(\int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left|\frac{x-a}{x+a}\right| + C\), where the numerator of the logarithmic argument is \(x - a\). Incorrectly reversing the terms in the numerator leads to sign errors in the logarithmic expression.</explanation>
         </question>
         <question>
             <text>Partial fraction for (x-1)/(x-2)(x-3):</text>
             <option id="A">A/(x-2) + B/(x-3)</option>
             <option id="B">Ax+B / (x-2)(x-3)</option>
+            <option id="C">A/(x-2)^2 + B/(x-3)</option>
+            <option id="D">\frac{A}{x-2} + \frac{Bx+C}{x-3}</option>
             <answer>A</answer>
-            <explanation>Distinct linear factors.</explanation>
+            <explanation>For proper rational functions with distinct linear factors in the denominator, the partial fraction decomposition takes the form \(\frac{A}{x-2} + \frac{B}{x-3}\). The alternative $\frac{Ax+B}{(x-2)(x-3)}$ incorrectly assumes a linear numerator for linear factors.</explanation>
         </question>
         <question>
             <text>Determine the integral of tan^3 x dx:</text>
             <option id="A">1/2 tan^2 x + log |cos x| + C</option>
             <option id="B">1/2 tan^2 x - log |sec x| + C</option>
+            <option id="C">-\frac{1}{2}\cot^2 x + \log|\sin x| + C</option>
+            <option id="D">\tan^2 x + \log|\cos x| + C</option>
             <answer>A</answer>
-            <explanation>Write as tan x (sec^2 x - 1) = tan x sec^2 x - tan x.</explanation>
+            <explanation>Rewriting \(\tan^3 x = \tan x (\sec^2 x - 1) = \tan x \sec^2 x - \tan x\), integrating gives \(\frac{1}{2}\tan^2 x - \log|\sec x| + C = \frac{1}{2}\tan^2 x + \log|\cos x| + C\). The alternative $\frac{1}{2}\tan^2 x - \log|\sec x| + C$ has a sign confusion on the logarithmic term.</explanation>
         </question>
         <question>
             <text>Integral of sin x cos x dx using u = sin x:</text>
@@ -580,31 +661,34 @@
             <option id="C">-1/4 cos 2x + C</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>Equivalent up to a constant.</explanation>
+            <explanation>Using \(u = \sin x\), \(du = \cos x\,dx\) gives \(\frac{1}{2}\sin^2 x + C\). Using \(u = \cos x\) gives \(-\frac{1}{2}\cos^2 x + C\). Using double angle identity gives \(-\frac{1}{4}\cos 2x + C\). Since all these antiderivatives differ only by a constant, all expressions are mathematically valid and correct.</explanation>
         </question>
         <question>
             <text>If u = x^2, then Integral of x e^{x^2} dx becomes:</text>
             <option id="A">1/2 Integral e^u du</option>
             <option id="B">Integral e^u du</option>
             <option id="C">2 Integral e^u du</option>
+            <option id="D">\frac{1}{4}\int e^u\,du</option>
             <answer>A</answer>
-            <explanation>du = 2x dx -&gt; x dx = 1/2 du.</explanation>
+            <explanation>Letting \(u = x^2\) gives the differential \(du = 2x\,dx\), which implies \(x\,dx = \frac{1}{2}\,du\). Substituting this into the integral yields \(\frac{1}{2}\int e^u\,du\). Omitting the scaling factor of \(\frac{1}{2}\) from the substitution differential is incorrect.</explanation>
         </question>
         <question>
             <text>Formula for Integral from a to b of f(x) dx using midpoints:</text>
             <option id="A">Approximation only</option>
             <option id="B">Exact value always</option>
             <option id="C">Not possible</option>
+            <option id="D">Exact for all polynomials</option>
             <answer>A</answer>
-            <explanation>Riemann sum definition.</explanation>
+            <explanation>The midpoint rule for definite integrals computes a Riemann sum approximation of the area under the curve, serving as a numerical approximation method rather than yielding an exact symbolic value in general. Claiming it gives exact values universally is incorrect.</explanation>
         </question>
         <question>
             <text>Integral of dx / sqrt(4 - x^2) is:</text>
             <option id="A">sin^{-1}(x/2) + C</option>
             <option id="B">1/2 sin^{-1}(x/2) + C</option>
             <option id="C">log |x + sqrt(4-x^2)| + C</option>
+            <option id="D">2\sin^{-1}\left(\frac{x}{2}\right) + C</option>
             <answer>A</answer>
-            <explanation>sin^{-1}(x/a) with a=2.</explanation>
+            <explanation>Using the standard integral formula \(\int \frac{dx}{\sqrt{a^2 - x^2}} = \sin^{-1}\left(\frac{x}{a}\right) + C\) with \(a=2\), the result is \(\sin^{-1}\left(\frac{x}{2}\right) + C\). Introducing a reciprocal factor of \(\frac{1}{2}\) incorrectly applies properties belonging to inverse tangent integrals.</explanation>
         </question>
         <question>
             <text>Integral from 0 to pi of sin x dx is:</text>
@@ -613,31 +697,34 @@
             <option id="C">1</option>
             <option id="D">-2</option>
             <answer>A</answer>
-            <explanation>[-cos x] from 0 to pi = -(-1) - (-1) = 2.</explanation>
+            <explanation>Evaluating the definite integral \(\int_0^\pi \sin x\,dx = [-\cos x]_0^\pi = -\cos(\pi) - (-\cos(0)) = -(-1) - (-1) = 1 + 1 = 2\). Assuming sine integrates symmetrically to zero over one full period is incorrect.</explanation>
         </question>
         <question>
             <text>Derivative of (x log x - x) is log x, so Integral log x dx is:</text>
             <option id="A">x log x - x + C</option>
             <option id="B">x log x + C</option>
             <option id="C">x / log x + C</option>
+            <option id="D">\frac{x^2}{2}\log x - \frac{x^2}{4} + C</option>
             <answer>A</answer>
-            <explanation>Direct antiderivative check.</explanation>
+            <explanation>Differentiating \(x\log x - x\) using the product rule gives \(\left(1 \cdot \log x + x \cdot \frac{1}{x}\right) - 1 = \log x + 1 - 1 = \log x\). Thus, reversing this differentiation confirms that \(\int \log x\,dx = x\log x - x + C\). Missing the linear subtraction term \(-x\) is an error.</explanation>
         </question>
         <question>
             <text>Integral of x^2 / (x^3 + 1) dx is:</text>
             <option id="A">1/3 log |x^3 + 1| + C</option>
             <option id="B">log |x^3 + 1| + C</option>
             <option id="C">1/2 log |x^3 + 1| + C</option>
+            <option id="D">\frac{1}{6}\log|x^3 + 1| + C</option>
             <answer>A</answer>
-            <explanation>Substitution u = x^3 + 1.</explanation>
+            <explanation>Using substitution \(u = x^3 + 1\), the differential is \(du = 3x^2\,dx\), so \(x^2\,dx = \frac{1}{3}\,du\). Integrating \(\frac{1}{3}\int \frac{1}{u}\,du\) yields \(\frac{1}{3}\log|x^3 + 1| + C\). Missing the scaling factor of \(\frac{1}{3}\) leads to an incorrect result.</explanation>
         </question>
         <question>
             <text>Total number of indefinite integrals of a function is:</text>
             <option id="A">Infinite</option>
             <option id="B">One</option>
             <option id="C">Finite</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Due to arbitrary constant C.</explanation>
+            <explanation>An indefinite integral represents the general family of antiderivatives differing by an arbitrary constant \(C\). Since \(C\) can take infinitely many real values, there are infinitely many indefinite integrals for any integrable function. Restricting this to a unique function is incorrect.</explanation>
         </question>
     </medium>
     <hard>
@@ -646,67 +733,81 @@
             <option id="A">pi^2 / 4</option>
             <option id="B">pi^2 / 2</option>
             <option id="C">pi / 4</option>
+            <option id="D">pi^2 / 8</option>
             <answer>A</answer>
-            <explanation>Use property x -&gt; pi - x. 2I = Integral pi sin x / (1 + cos^2 x) dx = pi [ -tan^{-1}(cos x) ] 0 to pi = pi^2/2. So I = pi^2/4.</explanation>
+            <explanation>Using the definite integral property $\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx$, we obtain $2I = \pi \int_0^\pi \frac{\sin x}{1+\cos^2 x}\,dx$. Substituting $\cos x = t$ transforms the integral into $\pi \int_{-1}^1 \frac{dt}{1+t^2} = \frac{\pi^2}{2}$, yielding $I = \frac{\pi^2}{4}$.</explanation>
         </question>
         <question>
             <text>Find the integral of 1 / (x^4 + 1) dx:</text>
             <option id="A">1/(2 sqrt(2)) [ tan^{-1}((x^2-1)/(x sqrt(2))) + 1/2 log |(x^2 - x sqrt(2) + 1)/(x^2 + x sqrt(2) + 1)| ] + C</option>
             <option id="B">tan^{-1}(x^2) + C</option>
+            <option id="C">1/(sqrt(2)) tan^{-1}(x^2) + C</option>
+            <option id="D">1/2 log |x^4 + 1| + C</option>
             <answer>A</answer>
-            <explanation>Divide by x^2 and use x + 1/x substitution.</explanation>
+            <explanation>Divide numerator and denominator by $x^2$ and express $x^2 + 1/x^2$ as $(x - 1/x)^2 + 2$. Substituting $u = x - 1/x$ splits the integrand into partial fractions yielding standard logarithmic and inverse tangent terms.</explanation>
         </question>
         <question>
             <text>Evaluate Integral from 0 to pi/4 of log(1 + tan x) dx:</text>
             <option id="A">pi/8 log 2</option>
             <option id="B">pi/4 log 2</option>
             <option id="C">log 2</option>
+            <option id="D">pi/2 log 2</option>
             <answer>A</answer>
-            <explanation>Use x -&gt; pi/4 - x. tan(pi/4 - x) = (1-tan x)/(1+tan x). log terms combine to log 2.</explanation>
+            <explanation>Applying the property $\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx$, $\tan(\frac{\pi}{4}-x) = \frac{1-\tan x}{1+\tan x}$. Adding $I$ to itself gives $2I = \int_0^{\pi/4} \log 2\,dx = \frac{\pi}{4}\log 2$, hence $I = \frac{\pi}{8}\log 2$.</explanation>
         </question>
         <question>
             <text>Find the value of Integral from 0 to pi/2 of log(sin x) dx:</text>
             <option id="A">-pi/2 log 2</option>
             <option id="B">-pi log 2</option>
             <option id="C">pi/2 log 2</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Standard result for log-trig definite integrals.</explanation>
+            <explanation>Using the property $\int_0^{\pi/2} \log(\sin x)\,dx = \int_0^{\pi/2} \log(\cos x)\,dx$, summing both gives $2I = \int_0^{\pi/2} \log(\sin x \cos x)\,dx = \int_0^{\pi/2} [\log(\sin 2x) - \log 2]\,dx$, which evaluates to $-\frac{\pi}{2}\log 2$.</explanation>
         </question>
         <question>
             <text>Integral of sqrt(tan x) dx from 0 to pi/2 is:</text>
             <option id="A">pi / sqrt(2)</option>
             <option id="B">pi / 2</option>
             <option id="C">pi</option>
+            <option id="D">sqrt(2) pi</option>
             <answer>A</answer>
-            <explanation>Use x -&gt; pi/2 - x. 2I = Integral (sqrt(tan) + sqrt(cot)) dx. Map to 1/(x^4+1) type integral.</explanation>
+            <explanation>Using the substitution $x \to \pi/2 - x$, $2I = \int_0^{\pi/2} (\sqrt{\tan x} + \sqrt{\cot x})\,dx = \int_0^{\pi/2} \frac{\sqrt{2}\cos x}{\sin x + \cos x}\,dx$, resulting in $\frac{\pi}{\sqrt{2}}$.</explanation>
         </question>
         <question>
             <text>Evaluate Integral from 0 to 1 of log(1+x) / (1+x^2) dx:</text>
             <option id="A">pi/8 log 2</option>
             <option id="B">pi/4 log 2</option>
+            <option id="C">log 2</option>
+            <option id="D">pi/2 log 2</option>
             <answer>A</answer>
-            <explanation>Substitute x = tan theta. Reduces to Integral log(1+tan theta) d-theta.</explanation>
+            <explanation>Substitute $x = \tan\theta$, so $dx = \sec^2\theta d\theta$. The integral becomes $\int_0^{\pi/4} \log(1+\tan\theta)\,d\theta$, which is a standard definite integral evaluating to $\frac{\pi}{8}\log 2$.</explanation>
         </question>
         <question>
             <text>Integral of x^2 dx / (x^2+1)(x^2+4) is:</text>
             <option id="A">-1/3 tan^{-1} x + 2/3 tan^{-1}(x/2) + C</option>
             <option id="B">1/3 tan^{-1} x - 2/3 tan^{-1}(x/2) + C</option>
+            <option id="C">1/3 tan^{-1} x + 2/3 tan^{-1}(x/2) + C</option>
+            <option id="D">-2/3 tan^{-1} x + 1/3 tan^{-1}(x/2) + C</option>
             <answer>A</answer>
-            <explanation>Use partial fractions by treating x^2 as a variable momentarily.</explanation>
+            <explanation>Using partial fractions by treating $x^2$ as a variable, $\frac{x^2}{(x^2+1)(x^2+4)} = \frac{4/3}{x^2+4} - \frac{1/3}{x^2+1}$. Integrating each term yields $-\frac{1}{3}\tan^{-1}x + \frac{2}{3}\tan^{-1}(\frac{x}{2}) + C$.</explanation>
         </question>
         <question>
             <text>Evaluate Integral dx / (x(x^n + 1)):</text>
             <option id="A">1/n log |x^n / (x^n + 1)| + C</option>
             <option id="B">log |x^n + 1| + C</option>
+            <option id="C">1/n log |x^n + 1| + C</option>
+            <option id="D">-1/n log |x^n / (x^n + 1)| + C</option>
             <answer>A</answer>
-            <explanation>Multiply/divide by x^{n-1} and use u = x^n.</explanation>
+            <explanation>Multiply numerator and denominator by $x^{n-1}$ to get $\frac{x^{n-1}dx}{x^n(x^n+1)}$. Substituting $u = x^n$ ($du = n x^{n-1}dx$) transforms the integrand into $\frac{1}{n} \int \frac{du}{u(u+1)} = \frac{1}{n}\log|\frac{u}{u+1}| + C$.</explanation>
         </question>
         <question>
             <text>Integral from 0 to a of sqrt(x) / (sqrt(x) + sqrt(a-x)) dx is:</text>
             <option id="A">a/2</option>
+            <option id="B">a</option>
             <option id="C">0</option>
+            <option id="D">a / sqrt(2)</option>
             <answer>A</answer>
-            <explanation>Use property x -&gt; a-x and sum the results.</explanation>
+            <explanation>Using the standard king property $\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx$, adding $I$ to itself gives $2I = \int_0^a 1\,dx = a$, which immediately simplifies to $I = \frac{a}{2}$.</explanation>
         </question>
         <question>
             <text>Integral from 0 to pi of |cos x| dx is:</text>
@@ -715,28 +816,34 @@
             <option id="C">1</option>
             <option id="D">-2</option>
             <answer>A</answer>
-            <explanation>Integral from 0 to pi/2 (cos x) + pi/2 to pi (-cos x) = 1 + 1 = 2.</explanation>
+            <explanation>Split the integral at the zero of $\cos x$ (which is $\pi/2$). $\int_0^{\pi/2} \cos x\,dx + \int_{\pi/2}^\pi (-\cos x)\,dx = [\sin x]_0^{\pi/2} - [\sin x]_{\pi/2}^\pi = 1 - (-1) = 2$.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 2pi of sin^{100} x cos^{99} x dx is:</text>
             <option id="A">0</option>
             <option id="B">1</option>
+            <option id="C">pi/2</option>
+            <option id="D">pi</option>
             <answer>A</answer>
-            <explanation>Odd power of cosine over full period makes integral zero.</explanation>
+            <explanation>Since the integrand $f(x) = \sin^{100}x \cos^{99}x$ satisfies $f(2\pi - x) = -f(x)$ over the symmetric interval or using periodic integral properties for odd powers of cosine over full periods, the net definite integral evaluates to $0$.</explanation>
         </question>
         <question>
             <text>Find integral of dx / (5 + 4 cos x):</text>
             <option id="A">2/3 tan^{-1}(1/3 tan(x/2)) + C</option>
             <option id="B">2/3 log |tan(x/2)| + C</option>
+            <option id="C">1/3 tan^{-1}(1/3 tan(x/2)) + C</option>
+            <option id="D">tan^{-1}(3 tan(x/2)) + C</option>
             <answer>A</answer>
-            <explanation>Use Half-angle substitution tan(x/2) = t.</explanation>
+            <explanation>Using the half-angle substitution $t = \tan(x/2)$, $dx = \frac{2 dt}{1+t^2}$ and $\cos x = \frac{1-t^2}{1+t^2}$. The integral transforms into $\int \frac{2 dt}{9+t^2} = \frac{2}{3}\tan^{-1}(\frac{t}{3}) + C$.</explanation>
         </question>
         <question>
             <text>Integral from -1 to 1 of log((2-x)/(2+x)) dx is:</text>
             <option id="A">0</option>
             <option id="B">log 2</option>
+            <option id="C">2 log 2</option>
+            <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Odd function property.</explanation>
+            <explanation>Let $f(x) = \log(\frac{2-x}{2+x})$. Then $f(-x) = \log(\frac{2+x}{2-x}) = -f(x)$, making the integrand an odd function. The integral of an odd function over a symmetric interval $[-a, a]$ is identically $0$.</explanation>
         </question>
         <question>
             <text>Evaluate Integral from 0 to pi/2 of sin^2 x dx:</text>
@@ -745,140 +852,169 @@
             <option id="C">1</option>
             <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Integral of sin^2 = Integral of cos^2. Sum is pi/2, so each is pi/4.</explanation>
+            <explanation>Using the property $\int_0^{\pi/2} \sin^2 x\,dx = \int_0^{\pi/2} \cos^2 x\,dx$, their sum is $\int_0^{\pi/2} 1\,dx = \frac{\pi}{2}$. Thus, each integral equals $\frac{\pi}{4}$.</explanation>
         </question>
         <question>
             <text>Integral of (x^2 + 1) / (x^4 + 1) dx is:</text>
             <option id="A">1/sqrt(2) tan^{-1}((x^2-1)/(x sqrt(2))) + C</option>
+            <option id="B">1/(2 sqrt(2)) log |(x^2 - x sqrt(2) + 1)/(x^2 + x sqrt(2) + 1)| + C</option>
+            <option id="C">tan^{-1}(x^2) + C</option>
+            <option id="D">1/sqrt(2) log |x^2 + 1| + C</option>
             <answer>A</answer>
-            <explanation>Divide by x^2 and substitute u = x - 1/x.</explanation>
+            <explanation>Divide numerator and denominator by $x^2$ to get $\frac{1 + 1/x^2}{x^2 + 1/x^2}dx$. Substituting $u = x - 1/x$ gives $du = (1 + 1/x^2)dx$ and the integral $\int \frac{du}{u^2+2} = \frac{1}{\sqrt{2}}\tan^{-1}(\frac{u}{\sqrt{2}}) + C$.</explanation>
         </question>
         <question>
             <text>Integral of (x^2 - 1) / (x^4 + 1) dx is:</text>
             <option id="A">1/(2 sqrt(2)) log |(x^2 - x sqrt(2) + 1)/(x^2 + x sqrt(2) + 1)| + C</option>
+            <option id="B">1/sqrt(2) tan^{-1}((x^2-1)/(x sqrt(2))) + C</option>
+            <option id="C">log |x^4 + 1| + C</option>
+            <option id="D">1/2 log |(x-1)/(x+1)| + C</option>
             <answer>A</answer>
-            <explanation>Divide by x^2 and substitute u = x + 1/x.</explanation>
+            <explanation>Divide numerator and denominator by $x^2$ to obtain $\frac{1 - 1/x^2}{x^2 + 1/x^2}dx$. Substituting $u = x + 1/x$ gives $du = (1 - 1/x^2)dx$ and $\int \frac{du}{u^2-2}$, which evaluates via partial fractions to the logarithmic expression.</explanation>
         </question>
         <question>
             <text>Reduction formula for Integral sin^n x dx involves:</text>
             <option id="A">(n-1)/n I_{n-2}</option>
             <option id="B">(n-2)/n I_{n-1}</option>
+            <option id="C">n/(n-1) I_{n-2}</option>
+            <option id="D">n/(n-2) I_{n-1}</option>
             <answer>A</answer>
-            <explanation>Standard integration by parts result.</explanation>
+            <explanation>Integration by parts on $\int \sin^n x\,dx$ by writing $\sin^n x = \sin^{n-1}x \cdot \sin x$ yields the standard reduction formula coefficient $\frac{n-1}{n}I_{n-2}$.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of tan^{-1} x dx is:</text>
             <option id="A">pi/4 - 1/2 log 2</option>
             <option id="B">pi/4 + 1/2 log 2</option>
             <option id="C">pi/2</option>
+            <option id="D">log 2 - pi/4</option>
             <answer>A</answer>
-            <explanation>By parts: x tan^{-1} x - 1/2 log(1+x^2).</explanation>
+            <explanation>Integrating by parts taking $\tan^{-1}x$ as the first function: $[x \tan^{-1}x]_0^1 - \int_0^1 \frac{x}{1+x^2}dx = \frac{\pi}{4} - \frac{1}{2}[\log(1+x^2)]_0^1 = \frac{\pi}{4} - \frac{1}{2}\log 2$.</explanation>
         </question>
         <question>
             <text>Integral of e^x (x / (x+1)^2) dx is:</text>
             <option id="A">e^x / (x+1) + C</option>
             <option id="B">-e^x / (x+1) + C</option>
+            <option id="C">e^x / (x+1)^2 + C</option>
+            <option id="D">xe^x / (x+1) + C</option>
             <answer>A</answer>
-            <explanation>Write x/(x+1)^2 as 1/(x+1) - 1/(x+1)^2.</explanation>
+            <explanation>Rewrite the fraction as $\frac{x}{(x+1)^2} = \frac{x+1-1}{(x+1)^2} = \frac{1}{x+1} - \frac{1}{(x+1)^2}$. Using $\int e^x[f(x) + f'(x)]dx = e^x f(x)$, the integral evaluates to $\frac{e^x}{x+1} + C$.</explanation>
         </question>
         <question>
             <text>Integral from 0 to pi/2 of sin^3 x dx is:</text>
             <option id="A">2/3</option>
             <option id="B">1/3</option>
             <option id="C">pi/6</option>
+            <option id="D">4/3</option>
             <answer>A</answer>
-            <explanation>Integral (1 - cos^2 x) sin x dx = [ -cos x + 1/3 cos^3 x ].</explanation>
+            <explanation>Write $\sin^3 x = (1-\cos^2 x)\sin x$. Substituting $\cos x = t$, the integral becomes $\int_0^1 (1-t^2)dt = [t - \frac{t^3}{3}]_0^1 = 1 - \frac{1}{3} = \frac{2}{3}$.</explanation>
         </question>
         <question>
             <text>Evaluated value of Integral from 0 to 1 of x(1-x)^n dx:</text>
             <option id="A">1 / (n+1)(n+2)</option>
             <option id="B">1 / (n+1)</option>
             <option id="C">n / (n+1)</option>
+            <option id="D">1 / (n+2)</option>
             <answer>A</answer>
-            <explanation>Use property x -&gt; 1 - x. Integral is (1-x) x^n = x^n - x^{n+1}. Result: 1/(n+1) - 1/(n+2).</explanation>
+            <explanation>Using the property $\int_0^a f(x)\,dx = \int_0^a f(a-x)\,dx$, the integral transforms to $\int_0^1 (1-x)x^n dx = \int_0^1 (x^n - x^{n+1})dx = [\frac{x^{n+1}}{n+1} - \frac{x^{n+2}}{n+2}]_0^1 = \frac{1}{(n+1)(n+2)}$.</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x^2 + a^2)^2 dx uses substitution:</text>
             <option id="A">x = a tan theta</option>
             <option id="B">x = a sin theta</option>
+            <option id="C">x = a sec theta</option>
+            <option id="D">x = a sinh theta</option>
             <answer>A</answer>
-            <explanation>Simplifies to cos^2 theta term.</explanation>
+            <explanation>Substituting $x = a\tan\theta$ gives $dx = a\sec^2\theta d\theta$, transforming the denominator $(a^2\tan^2\theta + a^2)^2 = a^4\sec^4\theta$, which simplifies cleanly using trigonometric reduction formulas.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1.5 of [x] dx (Step function):</text>
             <option id="A">0.5</option>
             <option id="B">1.5</option>
             <option id="C">1</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Area under step function (base 0.5, height 1).</explanation>
+            <explanation>Break the integral into integer intervals: $\int_0^1 0\,dx + \int_1^{1.5} 1\,dx = 0 + 1 \times (1.5 - 1) = 0.5$.</explanation>
         </question>
         <question>
             <text>Find integral from 0 to pi/4 of tan^n x + tan^{n-2} x dx:</text>
             <option id="A">1 / (n-1)</option>
             <option id="B">1 / n</option>
             <option id="C">1 / (n+1)</option>
+            <option id="D">1 / (n+2)</option>
             <answer>A</answer>
-            <explanation>tan^{n-2} x (1 + tan^2 x) = tan^{n-2} x sec^2 x. [ tan^{n-1} x / (n-1) ] 0 to pi/4.</explanation>
+            <explanation>Factor out $\tan^{n-2}x$ to get $\int \tan^{n-2}x(\tan^2 x + 1)dx = \int \tan^{n-2}x \sec^2 x\,dx$. Substituting $u = \tan x$ gives $\int u^{n-2}du = [\frac{\tan^{n-1}x}{n-1}]_0^{\pi/4} = \frac{1}{n-1}$.</explanation>
         </question>
         <question>
             <text>Integration of cos sqrt(x) dx:</text>
             <option id="A">2 [ sqrt(x) sin sqrt(x) + cos sqrt(x) ] + C</option>
             <option id="B">sin sqrt(x) + C</option>
+            <option id="C">2 sqrt(x) cos sqrt(x) + C</option>
+            <option id="D">\(\sqrt{x}\sin\sqrt{x} + \cos\sqrt{x} + C\)</option>
             <answer>A</answer>
-            <explanation>Substitute t = sqrt(x), dx = 2t dt. Use by parts on t cos t.</explanation>
+            <explanation>Using substitution \(t = \sqrt{x}\), we have \(dx = 2t\,dt\), converting the integral into \(\int 2t \cos t\,dt\). Applying integration by parts on \(t \cos t\) yields \(2(t \sin t + \cos t) + C\), which on substituting back gives the correct result. Omitting the polynomial term generated during parts integration is incorrect.</explanation>
         </question>
         <question>
             <text>Integral from 0 to infinity of e^{-x} dx is:</text>
             <option id="A">1</option>
             <option id="B">0</option>
             <option id="C">infinity</option>
+            <option id="D">e</option>
             <answer>A</answer>
-            <explanation>Limit of -e^{-x} as x -&gt; inf is 0. 0 - (-1) = 1.</explanation>
+            <explanation>Evaluate the improper integral by taking the limit as upper bound approaches infinity: \(\lim_{b \to \infty} [-e^{-x}]_0^b = \lim_{b \to \infty} (-e^{-b} + e^0) = 0 + 1 = 1\). Other values arise from incorrectly evaluating limits at infinity or confusing exponential decay with zero integral value.</explanation>
         </question>
         <question>
             <text>Limit as n -&gt; inf of 1/n Sum (r/n)^k is:</text>
             <option id="A">1 / (k+1)</option>
             <option id="B">1 / k</option>
             <option id="C">k / (k+1)</option>
+            <option id="D">\(\frac{1}{(k+1)^2}\)</option>
             <answer>A</answer>
-            <explanation>Equal to Integral from 0 to 1 of x^k dx.</explanation>
+            <explanation>By Definite Integral as the limit of a sum, \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^n \left(\frac{r}{n}\right)^k\) converts to the standard definite integral \(\int_0^1 x^k dx\). Integrating \(x^k\) yields \(\left[\frac{x^{k+1}}{k+1}\right]_0^1 = \frac{1}{k+1}\). Other options represent incorrect application of Riemann sum limits or power rule formulas.</explanation>
         </question>
         <question>
             <text>Integral from -pi/4 to pi/4 of sin^2 x dx is:</text>
             <option id="A">pi/4 - 1/2</option>
             <option id="B">pi/8</option>
+            <option id="C">\(\frac{\pi}{4} + \frac{1}{2}\)</option>
+            <option id="D">\(\frac{\pi}{2} - 1\)</option>
             <answer>A</answer>
-            <explanation>2 * Integral 0 to pi/4 (1 - cos 2x)/2 = [ x - sin 2x / 2 ] 0 to pi/4 = pi/4 - 1/2.</explanation>
+            <explanation>Using the even function property, \(\int_{-\pi/4}^{\pi/4} \sin^2 x \, dx = 2 \int_0^{\pi/4} \sin^2 x \, dx = \int_0^{\pi/4} (1 - \cos 2x) \, dx\). Integrating this gives \([x - \frac{\sin 2x}{2}]_0^{\pi/4} = \frac{\pi}{4} - \frac{1}{2}\). Forgetting the boundary evaluation of the sine term or applying incorrect double angle halves is an error.</explanation>
         </question>
         <question>
             <text>Evaluate Integral 3x^2 dx / (x^6 + 1):</text>
             <option id="A">tan^{-1}(x^3) + C</option>
             <option id="B">log |x^3 + 1| + C</option>
+            <option id="C">\(\frac{1}{3}\tan^{-1}(x^3) + C\)</option>
+            <option id="D">\(\frac{1}{2}\log|x^6+1| + C\)</option>
             <answer>A</answer>
-            <explanation>Substitution u = x^3.</explanation>
+            <explanation>Substitute \(u = x^3\), so \(du = 3x^2 dx\), transforming the integral into \(\int \frac{du}{u^2 + 1}\). This standard form integrates directly to \(\tan^{-1}(u) + C = \tan^{-1}(x^3) + C\). Treating the denominator as a linear logarithmic form is incorrect.</explanation>
         </question>
         <question>
             <text>Integral of (log x)^n / x dx is:</text>
             <option id="A">(log x)^{n+1} / (n+1) + C</option>
             <option id="B">n (log x)^{n-1} + C</option>
+            <option id="C">\(\frac{(\log x)^n}{n} + C\)</option>
+            <option id="D">\((\log x)^n \log(\log x) + C\)</option>
             <answer>A</answer>
-            <explanation>Substitution u = log x.</explanation>
+            <explanation>Using the substitution \(u = \log x\), we get \(du = \frac{1}{x} dx\), changing the integral to \(\int u^n du\). Applying the standard power rule yields \(\frac{u^{n+1}}{n+1} + C = \frac{(\log x)^{n+1}}{n+1} + C\). Applying a derivative formula instead of integration is incorrect.</explanation>
         </question>
         <question>
             <text>If Integral from 0 to k of 1 / (1 + x^2) dx = pi/4, then k = :</text>
             <option id="A">1</option>
             <option id="B">sqrt(3)</option>
             <option id="C">0</option>
+            <option id="D">\(\frac{1}{\sqrt{3}}\)</option>
             <answer>A</answer>
-            <explanation>tan^{-1}(k) = pi/4 -&gt; k = 1.</explanation>
+            <explanation>Given \(\int_0^k \frac{dx}{1+x^2} = [\tan^{-1} x]_0^k = \tan^{-1} k - \tan^{-1} 0 = \tan^{-1} k = \frac{\pi}{4}\). Taking the tangent of both sides gives \(k = \tan(\frac{\pi}{4}) = 1\). Failing to evaluate the inverse trigonometric ratio correctly at the given angle limit is an error.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of dx / (e^x + e^{-x}) is:</text>
             <option id="A">tan^{-1} e - pi/4</option>
             <option id="B">tan^{-1} e</option>
             <option id="C">pi/4</option>
+            <option id="D">\(\tan^{-1} e + \frac{\pi}{4}\)</option>
             <answer>A</answer>
-            <explanation>Multiply by e^x. Integral e^x / (e^{2x} + 1). [ tan^{-1}(e^x) ].</explanation>
+            <explanation>Multiply numerator and denominator by \(e^x\) to get \(\int \frac{e^x}{e^{2x} + 1} dx\), then substitute \(u = e^x\) to form \(\int \frac{du}{u^2+1} = \tan^{-1}(e^x)\). Evaluating from \(0\) to \(1\) yields \(\tan^{-1}(e) - \tan^{-1}(1) = \tan^{-1}(e) - \frac{\pi}{4}\). Other options miss the lower limit subtraction or proper substitution scaling.</explanation>
         </question>
         <question>
             <text>Which of the following functions have the same integral from 0 to pi/2?</text>
@@ -887,60 +1023,70 @@
             <option id="C">log sin x and log cos x</option>
             <option id="D">All are correct</option>
             <answer>D</answer>
-            <explanation>Symmetry property f(x) -&gt; f(pi/2 - x).</explanation>
+            <explanation>By the definitive definite integral reflection property \(\int_a^b f(x) dx = \int_a^b f(a+b-x) dx\), all standard complementary pairs like \(\sin^n x\) and \(\cos^n x\), \(\tan x\) and \(\cot x\), and \(\log \sin x\) and \(\log \cos x\) yield identical values over \([0, \pi/2]\), confirming that all listed pairs share the property.</explanation>
         </question>
         <question>
             <text>Integral of sin x^degree dx is:</text>
             <option id="A">-180/pi cos(x^degree) + C</option>
             <option id="B">-cos(x^degree) + C</option>
+            <option id="C">\(\frac{\pi}{180} \cos(x^\circ) + C\)</option>
+            <option id="D">\(-\frac{\pi}{180} \sin(x^\circ) + C\)</option>
             <answer>A</answer>
-            <explanation>Convert to radians: sin(pi x / 180).</explanation>
+            <explanation>Integration requires arguments in radians, so convert \(x^\circ\) to radians as \(\frac{\pi x}{180}\). The integral of \(\sin\left(\frac{\pi x}{180}\right)\) is \(-\frac{180}{\pi} \cos\left(\frac{\pi x}{180}\right) + C = -\frac{180}{\pi} \cos(x^\circ) + C\). Omitting the chain rule conversion factor for degree-to-radian scaling is incorrect.</explanation>
         </question>
         <question>
             <text>Evaluate Integral from a to b of dx / x:</text>
             <option id="A">log(b/a)</option>
             <option id="B">log(a/b)</option>
             <option id="C">1/b - 1/a</option>
+            <option id="D">\(\log(ab)\)</option>
             <answer>A</answer>
-            <explanation>log b - log a.</explanation>
+            <explanation>The integral of \(\frac{1}{x}\) is \(\log |x|\). Applying limits from \(a\) to \(b\) gives \(\log |b| - \log |a| = \log\left(\frac{b}{a}\right)\) by logarithmic subtraction properties. Inverting the fraction results in a negative sign error.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of 1 / (1 + x) dx is:</text>
             <option id="A">log 2</option>
             <option id="B">1</option>
             <option id="C">0</option>
+            <option id="D">\(\log\left(\frac{1}{2}\right)\)</option>
             <answer>A</answer>
-            <explanation>log 2 - log 1 = log 2.</explanation>
+            <explanation>The antiderivative of \(\frac{1}{1+x}\) is \(\log|1+x|\). Evaluating from \(0\) to \(1\) gives \(\log(1+1) - \log(1+0) = \log 2 - \log 1 = \log 2 - 0 = \log 2\). Options B and C result from evaluating algebraic values instead of logarithmic difference bounds.</explanation>
         </question>
         <question>
             <text>Integral of x^2 e^x dx is:</text>
             <option id="A">e^x (x^2 - 2x + 2) + C</option>
             <option id="B">e^x (x^2 + 2x + 2) + C</option>
+            <option id="C">\(e^x(x^2 - x + 1) + C\)</option>
+            <option id="D">\(e^x(x^2 + x - 2) + C\)</option>
             <answer>A</answer>
-            <explanation>Apply integration by parts twice.</explanation>
+            <explanation>Applying integration by parts twice on \(\int x^2 e^x dx\) by treating \(x^2\) as the first function and \(e^x\) as the second yields \(x^2 e^x - 2x e^x + 2e^x + C = e^x(x^2 - 2x + 2) + C\). Containing an incorrect sign on the linear term due to alternating integration by parts signs is an error.</explanation>
         </question>
         <question>
             <text>Formula for Integral from 0 to 2a of f(x) dx depends on:</text>
             <option id="A">f(2a-x)</option>
             <option id="B">f(a-x)</option>
+            <option id="C">\(f(x)\)</option>
+            <option id="D">\(f(-x)\)</option>
             <answer>A</answer>
-            <explanation>Splits into two integrals: 0 to a of [f(x) + f(2a-x)].</explanation>
+            <explanation>The standard property for definite integrals with upper limit \(2a\) is \(\int_0^{2a} f(x) dx = \int_0^a f(x) dx + \int_0^a f(2a-x) dx\), which directly depends on evaluating and simplifying \(f(2a-x)\). Using \(f(a-x)\) is incorrect because it applies to symmetric intervals around \(a/2\).</explanation>
         </question>
         <question>
             <text>Integral of 1 / (x^2 - 1) dx is ____ as x -&gt; 1:</text>
             <option id="A">Logarithmically divergent</option>
             <option id="B">Finite</option>
             <option id="C">Zero</option>
+            <option id="D">Oscillatory</option>
             <answer>A</answer>
-            <explanation>Vertical asymptote at x=1.</explanation>
+            <explanation>The integral \(\int \frac{1}{x^2-1} dx = \frac{1}{2}\log\left|\frac{x-1}{x+1}\right|\). As \(x \to 1\), the term \(\log|x-1|\) approaches \(-\infty\), showing that the integral is logarithmically divergent near the singularity at \(x=1\). Options B and C incorrectly assume finite convergence at an infinite discontinuity boundary.</explanation>
         </question>
         <question>
             <text>Integral from 0 to 1 of x^n dx is:</text>
             <option id="A">1 / (n+1)</option>
             <option id="B">n / (n+1)</option>
             <option id="C">1 / n</option>
+            <option id="D">\(\log(n+1)\)</option>
             <answer>A</answer>
-            <explanation>Fundamental power rule result.</explanation>
+            <explanation>Using the power rule for integration, \(\int_0^1 x^n dx = \left[\frac{x^{n+1}}{n+1}\right]_0^1 = \frac{1^{n+1}}{n+1} - 0 = \frac{1}{n+1}\). Options B and C miscalculate the upper limit substitution or incorrectly apply derivative rules instead of integration.</explanation>
         </question>
     </hard>
 </chapter>

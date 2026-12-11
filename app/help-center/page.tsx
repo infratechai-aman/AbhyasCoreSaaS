@@ -18,11 +18,7 @@ export default function HelpCenterPage() {
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo.png" alt="AbhyasCore Logo" width={180} height={112} className="h-28 w-auto object-contain" />
           </Link>
-          <Link href="/">
-             <button className="flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider">
-               <ArrowLeft className="w-4 h-4" /> Back to Home
-             </button>
-          </Link>
+          <Link href="/" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-colors uppercase tracking-wider"><ArrowLeft className="w-4 h-4" /> Back to Home</Link>
         </div>
       </header>
 

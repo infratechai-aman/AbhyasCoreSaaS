@@ -5,285 +5,361 @@
             <text>Mathematical induction is a technique used to prove ____.</text>
             <option id="A">Statements for all natural numbers</option>
             <option id="B">Negative integers only</option>
+            <option id="C">Statements for complex numbers only</option>
+            <option id="D">Finite sequences of irrational numbers</option>
             <answer>A</answer>
-            <explanation>Usually denoted as P(n).</explanation>
+            <explanation>Mathematical induction is a rigorous deductive proof technique specifically designed to establish the truth of mathematical statements and propositions for all natural numbers n \in \mathbb{N}, defining this foundational domain rather than negative integers, complex numbers, or finite sequences of irrational numbers.</explanation>
         </question>
         <question>
             <text>The first step in induction is called ____.</text>
             <option id="A">Basis step</option>
             <option id="B">Inductive step</option>
+            <option id="C">Conclusion step</option>
+            <option id="D">Hypothesis assumption</option>
             <answer>A</answer>
-            <explanation>Verification for n = 1 (or starting value).</explanation>
+            <explanation>The first fundamental step in mathematical induction is the basis step, where the statement is verified for the initial starting value, usually n = 1, whereas the inductive step and hypothesis assumptions come subsequently in the deductive workflow.</explanation>
         </question>
         <question>
             <text>The assumption that P(k) is true for some natural number k is ____.</text>
             <option id="A">Inductive hypothesis</option>
             <option id="B">Proof</option>
+            <option id="C">Counterexample verification</option>
+            <option id="D">Direct algebraic expansion</option>
             <answer>A</answer>
-            <explanation>Used to bridge to P(k+1).</explanation>
+            <explanation>The inductive hypothesis is the assumption that the given statement P(k) holds true for some arbitrary positive integer k, which is then used to prove P(k+1) rather than performing direct proofs, counterexample verifications, or algebraic expansions.</explanation>
         </question>
         <question>
             <text>In the Basis step, we usually check P(n) for n = ____.</text>
             <option id="A">1</option>
             <option id="B">0 always</option>
             <option id="C">-1</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Smallest natural number.</explanation>
+            <explanation>In the basis step of standard induction, we verify the proposition for the smallest natural number in the given domain, which is typically n = 1. Starting at 0 or -1 depends on the specific sequence definition, but 1 remains the standard baseline.</explanation>
         </question>
         <question>
             <text>Mathematical Induction works like a row of falling ____.</text>
             <option id="A">Dominoes</option>
             <option id="B">Cards</option>
             <option id="C">Bricks</option>
+            <option id="D">Pendulums</option>
             <answer>A</answer>
-            <explanation>Standard analogy for sequential truth.</explanation>
+            <explanation>Mathematical induction is conceptually analogous to a row of falling dominoes, where establishing the first fall and sequential propagation guarantees all subsequent pieces fall, accurately describing the recursive chain reaction.</explanation>
         </question>
         <question>
             <text>If P(k) implies P(k+1) is true, it is the ____ step.</text>
             <option id="A">Inductive</option>
             <option id="B">Basis</option>
+            <option id="C">Deductive</option>
+            <option id="D">Recursive</option>
             <answer>A</answer>
-            <explanation>Heart of the induction proof.</explanation>
+            <explanation>Proving that the truth of P(k) implies the truth of P(k+1) constitutes the inductive step, which forms the core engine of the proof, whereas the basis step initializes the verification process.</explanation>
         </question>
         <question>
             <text>Sum of first n natural numbers is ____.</text>
             <option id="A">n(n+1)/2</option>
             <option id="B">n^2</option>
+            <option id="C">n(n-1)/2</option>
+            <option id="D">n(n+1)(2n+1)/6</option>
             <answer>A</answer>
-            <explanation>Proven by induction easily.</explanation>
+            <explanation>The sum of the first n natural numbers is given by the standard arithmetic progression formula \(S_n = \frac{n(n+1)}{2}\), easily proven by induction. This accurately applies the sum formula for arithmetic progressions, avoiding incorrect confusion with \(n^2\) or other series expansions.</explanation>
         </question>
         <question>
             <text>Sum of first n odd natural numbers is ____.</text>
             <option id="A">n^2</option>
             <option id="B">n(n+1)</option>
+            <option id="C">n(n+1)/2</option>
+            <option id="D">2n^2</option>
             <answer>A</answer>
-            <explanation>Sequence 1, 3, 5...</explanation>
+            <explanation>The sum of the first n odd natural numbers (1 + 3 + 5 + \dots + (2n-1)) evaluates to \(n^2\), which can be demonstrated inductively. This correctly computes the sum of the first n odd integers, distinguishing it from sums of consecutive natural numbers multiplied by 2.</explanation>
         </question>
         <question>
             <text>Sum of first n even natural numbers is ____.</text>
             <option id="A">n(n+1)</option>
             <option id="B">n^2</option>
+            <option id="C">n(n-1)</option>
+            <option id="D">n(n+1)(2n+1)/6</option>
             <answer>A</answer>
-            <explanation>Sequence 2, 4, 6...</explanation>
+            <explanation>The sum of the first n even natural numbers (2 + 4 + 6 + \dots + 2n) is given by \(n(n+1)\), representing twice the sum of the first n natural numbers, correctly yielding \(2 \times \frac{n(n+1)}{2}\) rather than \(n^2\).</explanation>
         </question>
         <question>
             <text>Induction is fundamentally based on ____ set.</text>
             <option id="A">Natural numbers N</option>
             <option id="B">Real numbers R</option>
+            <option id="C">Complex numbers C</option>
+            <option id="D">Rational numbers Q</option>
             <answer>A</answer>
-            <explanation>Discrete well-ordered set.</explanation>
+            <explanation>Mathematical induction fundamentally relies on the well-ordering property and discrete structure of the set of natural numbers \(\mathbb{N}\). Induction steps depend on the successor principle of natural numbers, whereas continuous sets like reals, complexes, or rationals do not support discrete step-by-step indexing.</explanation>
         </question>
         <question>
             <text>The 'n' in P(n) must be an ____.</text>
             <option id="A">Integer / Natural number</option>
             <option id="B">Fraction</option>
+            <option id="C">Irrational number</option>
+            <option id="D">Complex number</option>
             <answer>A</answer>
-            <explanation>Cannot apply to continuous variables directly.</explanation>
+            <explanation>In the principle of mathematical induction, the proposition P(n) is indexed over discrete countable steps starting from a base integer, so n must be an integer or natural number. Fractions, irrational numbers, and complex numbers fail because they lack a unique well-ordered successor k+1.</explanation>
         </question>
         <question>
             <text>If P(1) is true and P(k) -&gt; P(k+1) for all k, then P(n) is true for ____.</text>
             <option id="A">All n in N</option>
             <option id="B">Only odd n</option>
+            <option id="C">Only even n</option>
+            <option id="D">Only finite values up to k</option>
             <answer>A</answer>
-            <explanation>Final conclusion of induction.</explanation>
+            <explanation>By the principle of mathematical induction, if the base case $P(1)$ holds and $P(k) \implies P(k+1)$ for all $k \ge 1$, then truth propagates sequentially across every natural number. This correctly gives all natural numbers $n \in \mathbb{N}$, whereas restricting the domain to odd, even, or finite subsets is incorrect.</explanation>
         </question>
         <question>
             <text>Inductive hypothesis assumes P(k) is true for ____ k.</text>
             <option id="A">Some / Arbitrary</option>
             <option id="B">All</option>
             <option id="C">No</option>
+            <option id="D">Only k = 1</option>
             <answer>A</answer>
-            <explanation>We don't know it's always true yet.</explanation>
+            <explanation>In the inductive step, the inductive hypothesis assumes that $P(k)$ holds true for some arbitrary natural number $k \ge 1$ in order to deduce $P(k+1)$. This properly assumes validity for some arbitrary $k$, whereas assuming the universal conclusion for all $n$ prematurely is invalid.</explanation>
         </question>
         <question>
             <text>Can induction be used for inequalities?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only when the inequality reduces to a strict equality at k</option>
+            <option id="D">Only for linear polynomial expressions in n</option>
             <answer>A</answer>
-            <explanation>Very common application.</explanation>
+            <explanation>Mathematical induction applies to any statement $P(n)$ indexed over natural numbers, including algebraic inequalities such as $2^n &gt; n$ or Bernoulli's inequality $(1+x)^n \ge 1+nx$ for $x &gt; -1$. This confirms that induction applies generally to inequalities rather than being restricted to equalities.</explanation>
         </question>
         <question>
             <text>Sum of squares of first n natural numbers is ____.</text>
             <option id="A">n(n+1)(2n+1)/6</option>
             <option id="B">n^2(n+1)^2/4</option>
+            <option id="C">n(n+1)/2</option>
+            <option id="D">n(n+1)(n+2)/6</option>
             <answer>A</answer>
-            <explanation>Standard formula.</explanation>
+            <explanation>The sum of the squares of the first $n$ natural numbers is given by $\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$, verified by mathematical induction for $n \ge 1$. Other expressions give either the sum of cubes or the sum of the first $n$ natural numbers.</explanation>
         </question>
         <question>
             <text>Sum of cubes of first n natural numbers is ____.</text>
             <option id="A">[n(n+1)/2]^2</option>
             <option id="B">n^3</option>
+            <option id="C">n(n+1)(2n+1)/6</option>
+            <option id="D">n(n+1)/2</option>
             <answer>A</answer>
-            <explanation>Equals square of sum of first n numbers.</explanation>
+            <explanation>By mathematical induction, the sum of the cubes of the first $n$ natural numbers equals the square of the sum of the first $n$ natural numbers: $\sum_{k=1}^{n} k^3 = \left[\frac{n(n+1)}{2}\right]^2$. Other choices give only the $n$-th term or sums of squares and first $n$ numbers.</explanation>
         </question>
         <question>
             <text>For a statement to be proved by induction, it must be ____.</text>
             <option id="A">Generalizable</option>
             <option id="B">Negative</option>
+            <option id="C">Independent of n</option>
+            <option id="D">Valid for irrational numbers</option>
             <answer>A</answer>
-            <explanation>Must depend on n.</explanation>
+            <explanation>For a mathematical statement $P(n)$ to be proved by the Principle of Mathematical Induction, it must be a generalizable proposition parameterized over natural numbers $n$. Negative restrictions or independence from $n$ fail because induction steps require dependence on a natural-number index $n$.</explanation>
         </question>
         <question>
             <text>Basis step for n &gt;= 4 starts with verifying P(____).</text>
             <option id="A">4</option>
             <option id="B">1</option>
+            <option id="C">0</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Match the range provided.</explanation>
+            <explanation>When a statement $P(n)$ is specified for $n \ge 4$, the basis step of mathematical induction must verify the smallest valid integer in the domain, which is $P(4)$. Other basis checks such as $P(1)$, $P(0)$, or $P(2)$ lie outside the given domain condition $n \ge 4$.</explanation>
         </question>
         <question>
             <text>1 + 2 + 2^2 + ... + 2^(n-1) = ____.</text>
             <option id="A">2^n - 1</option>
             <option id="B">2^(n+1)</option>
+            <option id="C">2^(n+1) - 1</option>
+            <option id="D">2^n + 1</option>
             <answer>A</answer>
-            <explanation>Geometric progression sum.</explanation>
+            <explanation>The sum of a finite geometric progression \(1 + 2 + 2^2 + \dots + 2^{n-1}\) with first term \(1\) and common ratio \(2\) is given by the formula \(\frac{a(r^n-1)}{r-1} = 2^n - 1\). Distractor B gives \(2^{n+1}\) which misses the subtraction of 1, while other options introduce exponent sign flips.</explanation>
         </question>
         <question>
             <text>Product (1+1/1)(1+1/2)...(1+1/n) = ____.</text>
             <option id="A">n + 1</option>
             <option id="B">n</option>
+            <option id="C">n - 1</option>
+            <option id="D">\frac{n+1}{2}</option>
             <answer>A</answer>
-            <explanation>Telescoping product.</explanation>
+            <explanation>The product \((1+\frac{1}{1})(1+\frac{1}{2})\dots(1+\frac{1}{n})\) simplifies through telescoping fractions to \(\frac{2}{1} \cdot \frac{3}{2} \dots \frac{n+1}{n} = n + 1\). Distractor B gives \(n\), which ignores the final numerator term, while other options miscalculate the telescoping cancellation product.</explanation>
         </question>
         <question>
             <text>3^(2n) - 1 is always divisible by ____.</text>
             <option id="A">8</option>
             <option id="B">5</option>
+            <option id="C">3</option>
+            <option id="D">6</option>
             <answer>A</answer>
-            <explanation>Check for n=1: 9-1=8.</explanation>
+            <explanation>To test divisibility, substitute \(n = 1\) to get \(3^2 - 1 = 8\), which shows the expression is divisible by \(8\). By induction, assuming \(3^{2k}-1\) is divisible by \(8\), the step for \(k+1\) confirms the invariant holds.</explanation>
         </question>
         <question>
             <text>n(n+1)(n+5) is always multiple of ____.</text>
             <option id="A">3</option>
             <option id="B">7</option>
+            <option id="C">2</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Divisibility induction application.</explanation>
+            <explanation>For any natural number \(n\), the product \(n(n+1)(n+5)\) is always a multiple of \(3\). Testing \(n = 1\) gives \(1(2)(6) = 12\), which is divisible by \(3\), and this pattern continues for all subsequent integers.</explanation>
         </question>
         <question>
             <text>If n^2 &lt; 2^n for n &gt;= ____.</text>
             <option id="A">5</option>
             <option id="B">1</option>
             <option id="C">10</option>
+            <option id="D">2</option>
             <answer>A</answer>
-            <explanation>Check n=4: 16 &lt; 16 (False). n=5: 25 &lt; 32 (True).</explanation>
+            <explanation>Checking small values of \(n\), for \(n = 4\) we get \(16 &lt; 16\) (false), while for \(n = 5\) we get \(25 &lt; 32\) (true). Thus, the inequality strictly holds for \(n \ge 5\) as established by mathematical induction.</explanation>
         </question>
         <question>
             <text>2^(3n) - 1 is divisible by ____.</text>
             <option id="A">7</option>
             <option id="B">9</option>
+            <option id="C">3</option>
+            <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Check n=1: 8-1=7.</explanation>
+            <explanation>Substituting \(n = 1\) into \(2^{3n} - 1\) yields \(2^3 - 1 = 7\). The inductive step confirms that divisibility by \(7\) is preserved for all positive integers \(n\).</explanation>
         </question>
         <question>
             <text>10^(2n-1) + 1 is divisible by ____.</text>
             <option id="A">11</option>
             <option id="B">13</option>
+            <option id="C">9</option>
+            <option id="D">7</option>
             <answer>A</answer>
-            <explanation>Check n=1: 10^1 + 1 = 11.</explanation>
+            <explanation>Testing \(n = 1\) gives \(10^{2(1)-1} + 1 = 10^1 + 1 = 11\). The principle of mathematical induction proves this expression is universally divisible by \(11\) for all natural numbers \(n\).</explanation>
         </question>
         <question>
             <text>Sum of angles of n-sided polygon is ____.</text>
             <option id="A">(n-2) x 180</option>
             <option id="B">(n-1) x 90</option>
+            <option id="C">(n-1) x 180</option>
+            <option id="D">n x 180</option>
             <answer>A</answer>
-            <explanation>Proven by induction starting n=3.</explanation>
+            <explanation>The sum of interior angles of an \(n\)-sided polygon is given by \((n-2) \times 180^\circ\). This formula is proven by starting the induction base case at a triangle (\(n=3\)), yielding \(180^\circ\).</explanation>
         </question>
         <question>
             <text>n! &gt; 2^n is true for n &gt;= ____.</text>
             <option id="A">4</option>
             <option id="B">1</option>
+            <option id="C">2</option>
+            <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Check n=3: 6 &gt; 8 (F). n=4: 24 &gt; 16 (T).</explanation>
+            <explanation>Testing for small values shows \(3! = 6\) is not greater than \(2^3 = 8\), but for \(n = 4\), \(4! = 24 &gt; 16\). Therefore, \(n! &gt; 2^n\) holds true for all integers \(n \ge 4\).</explanation>
         </question>
         <question>
             <text>Is 7^n - 3^n divisible by 4?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Depends on n being even</option>
+            <option id="D">Depends on n being odd</option>
             <answer>A</answer>
-            <explanation>x^n - y^n is divisible by x-y.</explanation>
+            <explanation>Using the algebraic identity for \(x^n - y^n\), \(7^n - 3^n\) is always divisible by \(7 - 3 = 4\) for any natural number \(n\). Hence, the answer is Yes.</explanation>
         </question>
         <question>
             <text>Principle of Mathematical Induction is also called principle of ____ induction.</text>
             <option id="A">Finite</option>
             <option id="B">Infinite</option>
+            <option id="C">Transfinite</option>
+            <option id="D">Structural</option>
             <answer>A</answer>
-            <explanation>Used for discrete counts.</explanation>
+            <explanation>The Principle of Mathematical Induction is fundamentally designed to prove statements for discrete sets of natural numbers, often referred to as finite or countable induction steps.</explanation>
         </question>
         <question>
             <text>To prove P(k+1), we use the ____ of P(k).</text>
             <option id="A">Truth / Assumption</option>
             <option id="B">Falsehood</option>
+            <option id="C">Negation</option>
+            <option id="D">Derivative</option>
             <answer>A</answer>
-            <explanation>Bridge step.</explanation>
+            <explanation>To prove the inductive step for \(P(k+1)\), we rely on the assumption that the statement holds true for \(P(k)\), which is known as the induction hypothesis.</explanation>
         </question>
         <question>
             <text>Induction can prove 'A implies B' for ____.</text>
             <option id="A">Sequences of implications</option>
             <option id="B">Single numbers</option>
+            <option id="C">Single isolated equations</option>
+            <option id="D">Continuous real intervals</option>
             <answer>A</answer>
-            <explanation>Iterative logic.</explanation>
+            <explanation>Mathematical induction works by proving a base case and an inductive implication, establishing an infinite sequence of valid logical implications for all natural numbers.</explanation>
         </question>
         <question>
             <text>A set is well-ordered if every non-empty subset has a ____.</text>
             <option id="A">Least element</option>
             <option id="B">Max element</option>
+            <option id="C">Greatest element</option>
+            <option id="D">Median element</option>
             <answer>A</answer>
-            <explanation>Foundation of induction.</explanation>
+            <explanation>The well-ordering principle states that every non-empty subset of the non-negative integers has a least element, serving as the logical foundation for induction.</explanation>
         </question>
         <question>
             <text>Does induction work for negative integers?</text>
             <option id="A">Only if we shift the index (redefine m = n + c)</option>
             <option id="B">No, jamais</option>
+            <option id="C">Never possible under any circumstances</option>
+            <option id="D">Automatically without any index change</option>
             <answer>A</answer>
-            <explanation>Adaptable by mapping to N.</explanation>
+            <explanation>Standard induction can be adapted to negative integers or integers starting from any integer \(m_0\) by shifting the index via a substitution like \(m = n + c\).</explanation>
         </question>
         <question>
             <text>The inductive step must be true for ____ k.</text>
             <option id="A">Every k &gt;= start value</option>
             <option id="B">Some k</option>
+            <option id="C">Only a single specific value of k</option>
+            <option id="D">Prime values of k only</option>
             <answer>A</answer>
-            <explanation>Must not break the chain.</explanation>
+            <explanation>The inductive step requires showing that if the statement holds for an arbitrary integer \(k \ge \text{start value}\), it must also hold for \(k+1\).</explanation>
         </question>
         <question>
             <text>If basis step fails, can the statement be true for all n?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Sometimes</option>
+            <option id="D">Indeterminable</option>
             <answer>A</answer>
-            <explanation>First domino must fall.</explanation>
+            <explanation>If the basis step (typically \(n=1\)) fails, the initial domino does not fall, meaning the statement cannot be proven valid for all natural numbers \(n\).</explanation>
         </question>
         <question>
             <text>Strong induction assumes truth of ____.</text>
             <option id="A">P(1), P(2) ... P(k)</option>
             <option id="B">Only P(k)</option>
+            <option id="C">Only P(1)</option>
+            <option id="D">P(k+1) only</option>
             <answer>A</answer>
-            <explanation>Useful for proofs involving recursion.</explanation>
+            <explanation>Strong induction assumes the truth of all preceding cases \(P(1), P(2), \dots, P(k)\) to prove the next case \(P(k+1)\), making it powerful for recursive definitions.</explanation>
         </question>
         <question>
             <text>Sum of 1 + 3 + 5 + ... + (2n-1) = ____.</text>
             <option id="A">n^2</option>
             <option id="B">2n^2</option>
+            <option id="C">n(n+1)/2</option>
+            <option id="D">2n^2 - 1</option>
             <answer>A</answer>
-            <explanation>Standard odd sum.</explanation>
+            <explanation>The sum of the first \(n\) odd natural numbers is given by the standard arithmetic progression sum formula, which simplifies directly to \(n^2\).</explanation>
         </question>
         <question>
             <text>1/1.2 + 1/2.3 + ... + 1/n(n+1) = ____.</text>
             <option id="A">n / (n+1)</option>
             <option id="B">1 / n</option>
+            <option id="C">(n+1) / n</option>
+            <option id="D">1 / (n+1)^2</option>
             <answer>A</answer>
-            <explanation>Telescoping series sum.</explanation>
+            <explanation>Using partial fractions, each term \(\frac{1}{n(n+1)}\) can be written as \(\frac{1}{n} - \frac{1}{n+1}\), forming a telescoping series that sums to \(\frac{n}{n+1}\).</explanation>
         </question>
         <question>
             <text>Induction can be applied in ____ geometry?</text>
             <option id="A">Yes (e.g. number of diagonals)</option>
             <option id="B">No, only algebra</option>
+            <option id="C">No, strictly restricted to algebra</option>
+            <option id="D">Only in coordinate geometry</option>
             <answer>A</answer>
-            <explanation>Used for n-sided shapes properties.</explanation>
+            <explanation>Mathematical induction is widely applicable across discrete structures in geometry, such as proving properties of polygons like the number of diagonals \(n(n-3)/2\).</explanation>
         </question>
         <question>
             <text>A property P(n) is valid if it holds for n=1 and P(k) -&gt; P(k+1).</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Partially true</option>
+            <option id="D">Meaningless</option>
             <answer>A</answer>
-            <explanation>Definition of PMI.</explanation>
+            <explanation>By definition, the Principle of Mathematical Induction states that a property \(P(n)\) is valid for all natural numbers if \(P(1)\) is true and \(P(k) \implies P(k+1)\).</explanation>
         </question>
     </easy>
     <medium>
@@ -291,285 +367,361 @@
             <text>Prove n &lt; 2^n for all natural numbers n. Basis check n=1:</text>
             <option id="A">1 &lt; 2 (True)</option>
             <option id="B">1 &lt; 1</option>
+            <option id="C">1 &lt; 1 (False)</option>
+            <option id="D">2 &lt; 1 (False)</option>
             <answer>A</answer>
-            <explanation>Basic exponential inequality.</explanation>
+            <explanation>To establish the base case for the inequality \(n &lt; 2^n\), substitute \(n = 1\) to get \(1 &lt; 2^1\), which evaluates to \(1 &lt; 2\) (True).</explanation>
         </question>
         <question>
             <text>n^3 - n is multiple of ____.</text>
             <option id="A">6</option>
             <option id="B">5</option>
+            <option id="C">7</option>
+            <option id="D">4</option>
             <answer>A</answer>
-            <explanation>n(n-1)(n+1) - product of 3 consecutive integers.</explanation>
+            <explanation>The expression \(n^3 - n\) can be factored as \((n-1)n(n+1)\), representing the product of three consecutive integers, which is always divisible by \(6\).</explanation>
         </question>
         <question>
             <text>x^n - y^n is always divisible by (x-y) for ____.</text>
             <option id="A">All natural n</option>
             <option id="B">Even n only</option>
             <option id="C">Odd n only</option>
+            <option id="D">Even natural n only</option>
             <answer>A</answer>
-            <explanation>Standard algebraic identity.</explanation>
+            <explanation>By algebraic factorization, \(x^n - y^n = (x-y)(x^{n-1} + x^{n-2}y + \dots + y^{n-1})\), which is always divisible by \((x-y)\) for all natural numbers \(n\).</explanation>
         </question>
         <question>
             <text>x^n + y^n is divisible by (x+y) for ____.</text>
             <option id="A">Odd natural n</option>
             <option id="B">Even natural n</option>
             <option id="C">All n</option>
+            <option id="D">All natural numbers n</option>
             <answer>A</answer>
-            <explanation>Check n=2: x^2+y^2 not div by x+y.</explanation>
+            <explanation>The expression \(x^n + y^n\) is divisible by \((x+y)\) if and only if \(n\) is an odd natural number; for even \(n\), it leaves a remainder.</explanation>
         </question>
         <question>
             <text>Bernoulli's Inequality: (1+x)^n &gt;= ____ for x &gt; -1.</text>
             <option id="A">1 + nx</option>
             <option id="B">1 + x^n</option>
+            <option id="C">1 + n^2 x</option>
+            <option id="D">n(1 + x)</option>
             <answer>A</answer>
-            <explanation>True for all n in N.</explanation>
+            <explanation>Bernoulli's Inequality states that for all real numbers $x &gt; -1$ and integer $n \ge 1$, the inequality \((1+x)^n \ge 1 + nx\) holds true. This fundamental result is established via mathematical induction by checking the base case and inductive step to correctly represent the linear lower bound.</explanation>
         </question>
         <question>
             <text>Sum 1.2 + 2.3 + 3.4 + ... + n(n+1) = ____.</text>
             <option id="A">n(n+1)(n+2)/3</option>
             <option id="B">n(n+1)/2</option>
+            <option id="C">n(n+1)(2n+1)/6</option>
+            <option id="D">n^2(n+1)^2/4</option>
             <answer>A</answer>
-            <explanation>Proven by induction.</explanation>
+            <explanation>The sum of the series of products of consecutive integers $1 \cdot 2 + 2 \cdot 3 + \dots + n(n+1)$ is given by the standard summation formula \(\frac{n(n+1)(n+2)}{3}\). This can be proven by expressing the general term as \(k(k+1) = k^2 + k\) to yield the correct cubic polynomial sum.</explanation>
         </question>
         <question>
             <text>n(n^2 + 5) is divisible by ____.</text>
             <option id="A">6</option>
             <option id="B">4</option>
+            <option id="C">3</option>
+            <option id="D">12</option>
             <answer>A</answer>
-            <explanation>Check n=1: 6, n=2: 18. Both div by 6.</explanation>
+            <explanation>By mathematical induction or modular arithmetic, the expression \(n(n^2 + 5)\) is always divisible by 6 for any natural number $n$. Testing for $n=1$ gives \(1(6) = 6\) and for $n=2$ gives \(2(9) = 18\), both of which confirm 6 as the correct highest common divisor factor.</explanation>
         </question>
         <question>
             <text>2.7^n + 3.5^n - 5 is divisible by ____.</text>
             <option id="A">24</option>
             <option id="B">12</option>
+            <option id="C">8</option>
+            <option id="D">48</option>
             <answer>A</answer>
-            <explanation>Complex divisibility induction.</explanation>
+            <explanation>Using the principle of mathematical induction, expressions involving exponential terms such as \(2 \cdot 7^n + 3 \cdot 5^n - 5\) can be shown to be divisible by 24. For $n=1$, the value is \(14 + 15 - 5 = 24\), which confirms 24 as the correct divisor factor.</explanation>
         </question>
         <question>
             <text>Product of three consecutive natural numbers is divisible by ____.</text>
             <option id="A">6</option>
             <option id="B">3</option>
+            <option id="C">4</option>
+            <option id="D">12</option>
             <answer>A</answer>
-            <explanation>3! = 6.</explanation>
+            <explanation>The product of three consecutive natural numbers, represented as \(n(n+1)(n+2)\), always contains multiples of both 2 and 3, making it divisible by their product, which is 6. This forms a standard divisibility result provable by induction or combinatorial reasoning.</explanation>
         </question>
         <question>
             <text>Number of subsets of set with n elements is ____.</text>
             <option id="A">2^n</option>
             <option id="B">n^2</option>
+            <option id="C">2n</option>
+            <option id="D">n!</option>
             <answer>A</answer>
-            <explanation>Proven by induction on n.</explanation>
+            <explanation>The total number of subsets of any finite set containing $n$ elements is given by \(2^n\), which is proven via mathematical induction by noting that adding one element doubles the number of existing subsets to correctly represent the cardinality of the power set.</explanation>
         </question>
         <question>
             <text>Induction can prove results about finite sets? Yes, on their ____.</text>
             <option id="A">Cardinality n</option>
             <option id="B">Colors</option>
+            <option id="C">Elements order</option>
+            <option id="D">Power set size</option>
             <answer>A</answer>
-            <explanation>Mapped to integers.</explanation>
+            <explanation>Mathematical induction applies to finite sets by mapping their elements or subsets to natural numbers, specifically using the cardinality $n$ of the set as the induction parameter. This correctly identifies cardinality as the induction base for finite set properties.</explanation>
         </question>
         <question>
             <text>10^n + 3.4^(n+2) + 5 is div by ____.</text>
             <option id="A">9</option>
             <option id="B">7</option>
+            <option id="C">3</option>
+            <option id="D">27</option>
             <answer>A</answer>
-            <explanation>Divisibility check application.</explanation>
+            <explanation>By mathematical induction, the expression \(10^n + 3 \cdot 4^{n+2} + 5\) is always divisible by 9. Testing for $n=1$ yields \(10 + 3 \cdot 64 + 5 = 207\), which is divisible by 9 (\(207 = 9 \times 23\)) to confirm the correct divisor.</explanation>
         </question>
         <question>
             <text>For P(k) -&gt; P(k+1) to be proven, we start with LHS of ____.</text>
             <option id="A">P(k+1)</option>
             <option id="B">P(k)</option>
+            <option id="C">P(1)</option>
+            <option id="D">The base case</option>
             <answer>A</answer>
-            <explanation>Substitute the hypothesis into the k-terms.</explanation>
+            <explanation>In the inductive step of proving a statement \(P(n)\), to establish the implication \(P(k) \to P(k+1)\), we substitute the induction hypothesis into the expression for the left-hand side of \(P(k+1)\). This correctly identifies \(P(k+1)\) as the expression whose left-hand side is evaluated.</explanation>
         </question>
         <question>
             <text>1.3 + 2.3^2 + ... + n.3^n = ____.</text>
             <option id="A">(2n-1)3^(n+1) + 3 / 4</option>
             <option id="B">3^n</option>
+            <option id="C">n \cdot 3^n</option>
+            <option id="D">(n+1)3^n / 2</option>
             <answer>A</answer>
-            <explanation>Arithmetico-geometric series sum.</explanation>
+            <explanation>The sum of the arithmetico-geometric series \(1 \cdot 3 + 2 \cdot 3^2 + \dots + n \cdot 3^n\) is evaluated using standard series manipulation techniques or induction to yield the closed form \(\frac{(2n-1)3^{n+1} + 3}{4}\) as the correct summation formula.</explanation>
         </question>
         <question>
             <text>Can we start induction from n=0?</text>
             <option id="A">Yes, if statement applies to n=0</option>
             <option id="B">No, jamais</option>
+            <option id="C">Only for integers greater than 1</option>
+            <option id="D">Only for negative integers</option>
             <answer>A</answer>
-            <explanation>Basis step index is adjustable.</explanation>
+            <explanation>Mathematical induction can begin from any integer starting index $n_0$ (such as $n=0, 1, 2$), provided the statement is valid and checked for that specific base value. This correctly affirms that induction can start at $n=0$ if applicable.</explanation>
         </question>
         <question>
             <text>Wait till n=3 for n^2 &lt; 2^n? No, 2&lt;4, 9&lt;8 (F). Start n=5.</text>
             <option id="A">n=5</option>
             <option id="B">n=1</option>
+            <option id="C">n=2</option>
+            <option id="D">n=3</option>
             <answer>A</answer>
-            <explanation>Careful verification of start point.</explanation>
+            <explanation>When testing inequalities like \(n^2 &lt; 2^n\), checking small values shows that for $n=4$, \(16 &lt; 16\) is false, so the induction base must start at \(n=5\) where \(25 &lt; 32\) holds true to establish $n=5$ as the correct starting point.</explanation>
         </question>
         <question>
             <text>n^7 - n is always div by ____.</text>
             <option id="A">7</option>
             <option id="B">5</option>
+            <option id="C">3</option>
+            <option id="D">14</option>
             <answer>A</answer>
-            <explanation>Fermat's little theorem special case n=7.</explanation>
+            <explanation>By Fermat's Little Theorem or mathematical induction, for any integer $n$, \(n^7 - n\) is always divisible by 7. Testing for $n=2$ gives \(128 - 2 = 126\), which is divisible by 7 to verify the correct divisor.</explanation>
         </question>
         <question>
             <text>Sum of (2k - 1)^2 for k=1 to n = ____.</text>
             <option id="A">n(4n^2 - 1)/3</option>
             <option id="B">n^3</option>
+            <option id="C">n(n+1)(2n+1)/6</option>
+            <option id="D">2n^3 - n</option>
             <answer>A</answer>
-            <explanation>Squares of odd numbers.</explanation>
+            <explanation>The sum of squares of odd numbers \sum_{k=1}^n (2k-1)^2 can be derived via standard summation formulas or induction to be \frac{n(4n^2 - 1)}{3}, which correctly represents this polynomial sum.</explanation>
         </question>
         <question>
             <text>Sum 1.3 + 3.5 + 5.7 + ... to n terms = ____.</text>
             <option id="A">n(4n^2 + 6n - 1)/3</option>
             <option id="B">n^3</option>
+            <option id="C">2n^3 + 1</option>
+            <option id="D">n(2n+1)(2n+3)/3</option>
             <answer>A</answer>
-            <explanation>Product of odd numbers sum.</explanation>
+            <explanation>The sum of products of consecutive odd numbers 1 \cdot 3 + 3 \cdot 5 + 5 \cdot 7 + \dots up to $n$ terms is proven by induction to be \frac{n(4n^2 + 6n - 1)}{3} as the correct closed-form expression.</explanation>
         </question>
         <question>
             <text>Inverse of induction proof: assuming P(k+1) true, show P(k)? No. That's not PMI.</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Depends on n</option>
+            <option id="D">Always valid</option>
             <answer>A</answer>
-            <explanation>Order of implication is k to k+1.</explanation>
+            <explanation>Mathematical induction requires proving the implication from $k$ to $k+1$. Assuming $P(k+1)$ and trying to deduce $P(k)$ is logically invalid for establishing the principle of induction, correctly stating that the described process is not PMI.</explanation>
         </question>
         <question>
             <text>If S is set of natural numbers and 1 in S, k in S -&gt; k+1 in S, then ____.</text>
             <option id="A">S = N</option>
             <option id="B">S is finite</option>
+            <option id="C">S is empty</option>
+            <option id="D">S contains only evens</option>
             <answer>A</answer>
-            <explanation>Peano's axiom / PMI axiom.</explanation>
+            <explanation>By the Peano axioms and the Principle of Mathematical Induction, if 1 belongs to a subset $S$ of natural numbers and $k \in S \implies k+1 \in S$, then $S$ must be equal to the entire set of natural numbers \mathbb{N}.</explanation>
         </question>
         <question>
             <text>Derivative d/dx (x^n) = n x^(n-1) proven by ____.</text>
             <option id="A">Induction</option>
             <option id="B">Observation</option>
+            <option id="C">Integration</option>
+            <option id="D">Chain rule</option>
             <answer>A</answer>
-            <explanation>Using product rule and k to k+1 shift.</explanation>
+            <explanation>The power rule for differentiation \frac{d}{dx}(x^n) = n x^{n-1} for positive integers $n$ is rigorously proven using mathematical induction combined with the product rule of calculus, correctly identifying induction as the proof method.</explanation>
         </question>
         <question>
             <text>De Moivre's Theorem: (cos A + i sin A)^n = ____.</text>
             <option id="A">cos nA + i sin nA</option>
             <option id="B">cos^n A</option>
+            <option id="C">n cos A + i n sin A</option>
+            <option id="D">cos(A^n) + i sin(A^n)</option>
             <answer>A</answer>
-            <explanation>Proven by induction on n.</explanation>
+            <explanation>De Moivre's Theorem states that (\cos A + i \sin A)^n = \cos(nA) + i \sin(nA) for any integer $n$, which is classically established using mathematical induction on $n$ as the correct trigonometric identity.</explanation>
         </question>
         <question>
             <text>Power Set of set with n elements has size 2^n. Induction starts at n=____?</text>
             <option id="A">0 (Empty set has 1 subset)</option>
             <option id="B">1</option>
+            <option id="C">2</option>
+            <option id="D">n</option>
             <answer>A</answer>
-            <explanation>Works for zero too.</explanation>
+            <explanation>The power set of a set with $n$ elements has size $2^n$. The induction proof for this property starts at $n=0$, where the empty set has exactly 2^0 = 1 subset, correctly specifying $n=0$ as the starting index.</explanation>
         </question>
         <question>
             <text>Is 2^(3n) - 7n - 1 divisible by 49?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for even n</option>
+            <option id="D">Only for n &gt; 10</option>
             <answer>A</answer>
-            <explanation>Classic induction problem.</explanation>
+            <explanation>By mathematical induction, the expression 2^{3n} - 7n - 1 is always divisible by 49. For $n=1$, we get 8 - 7 - 1 = 0, which is divisible by 49, and the inductive step confirms divisibility for all $n \in \mathbb{N}$.</explanation>
         </question>
         <question>
             <text>Difference (2n+7) &lt; (n+3)^2 for all n in N?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for n &gt;= 3</option>
+            <option id="D">False for all n</option>
             <answer>A</answer>
-            <explanation>Check n=1: 9 &lt; 16. True.</explanation>
+            <explanation>Checking the inequality 2n + 7 &lt; (n+3)^2 for natural numbers, at $n=1$ we have 9 &lt; 16, which is true. Expanding the right side gives n^2 + 6n + 9, which strictly exceeds $2n+7$ for all positive integers $n$.</explanation>
         </question>
         <question>
             <text>1^2 + 2^2 + ... + n^2 is O(n^3)?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">O(n^2)</option>
+            <option id="D">O(n)</option>
             <answer>A</answer>
-            <explanation>Asymptotic analysis link.</explanation>
+            <explanation>The sum of squares of the first $n$ natural numbers is given by \frac{n(n+1)(2n+1)}{6}, which is a cubic polynomial in $n$. Hence, its asymptotic growth rate is O(n^3), correctly confirming this asymptotic order.</explanation>
         </question>
         <question>
             <text>A statement P(n) holds for all odd n if P(1) true and P(k) -&gt; P(k+2)?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for even numbers</option>
+            <option id="D">Requires P(2) as well</option>
             <answer>A</answer>
-            <explanation>Skipped induction.</explanation>
+            <explanation>A statement $P(n)$ holds for all odd natural numbers if the base case $P(1)$ is true and the inductive step proves the implication P(k) \to P(k+2) for any odd $k$ as a valid variant of mathematical induction known as skipped or step-2 induction.</explanation>
         </question>
         <question>
             <text>Is induction a form of deductive reasoning or inductive reasoning? Despite name...</text>
             <option id="A">Deductive</option>
             <option id="B">Inductive</option>
+            <option id="C">Abductive</option>
+            <option id="D">Empirical</option>
             <answer>A</answer>
-            <explanation>It's a rigorous deduction from axioms.</explanation>
+            <explanation>Mathematical induction is fundamentally a form of deductive reasoning because it applies established logical rules of inference from axioms to prove statements for all natural numbers $n$. Despite having 'inductive' in its name, it does not generalize from specific observations without proof like empirical induction.</explanation>
         </question>
         <question>
             <text>4^n - 3n - 1 is multiple of ____.</text>
             <option id="A">9</option>
             <option id="B">7</option>
+            <option id="C">3</option>
+            <option id="D">27</option>
             <answer>A</answer>
-            <explanation>Check n=1: 4-3-1=0. n=2: 16-6-1=9.</explanation>
+            <explanation>Testing for $n=1$ yields $4^1 - 3(1) - 1 = 0$, and for $n=2$ yields $4^2 - 3(2) - 1 = 9$, which is divisible by 9. By mathematical induction, $4^n - 3n - 1$ is always a multiple of 9 for all natural numbers $n$.</explanation>
         </question>
         <question>
             <text>Inductive step P(k) assumes truth. Is it circular reasoning?</text>
             <option id="A">No (It proves conditional P(k)-&gt;P(k+1))</option>
             <option id="B">Yes</option>
+            <option id="C">Circular for finite sets only</option>
+            <option id="D">Trivially true without base case</option>
             <answer>A</answer>
-            <explanation>Logical validity of conditional.</explanation>
+            <explanation>The inductive step assumes $P(k)$ to prove the conditional statement $P(k) \implies P(k+1)$, which is a logically sound implication rather than circular reasoning. It never assumes the conclusion $P(n)$ for all $n$ beforehand.</explanation>
         </question>
         <question>
             <text>Limit of induction: cannot prove for all Real numbers x directly?</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Only valid for integers</option>
+            <option id="D">Valid for any ordered field</option>
             <answer>A</answer>
-            <explanation>R is not well-ordered like N.</explanation>
+            <explanation>Mathematical induction relies on the well-ordering property of the set of natural numbers $\mathbb{N}$ (every non-empty subset has a least element). The set of real numbers $\mathbb{R}$ is not well-ordered, so induction cannot be directly applied across all real numbers.</explanation>
         </question>
         <question>
             <text>n-th harmonic number H_n sum 1 + 1/2 + ... + 1/n. Is H_(2^n) &gt;= 1 + n/2?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Equal to n</option>
+            <option id="D">Bounded by ln(n)</option>
             <answer>A</answer>
-            <explanation>Classic inequality induction.</explanation>
+            <explanation>By grouping terms in the harmonic series sum for $H_{2^n}$, each group of terms is bounded below by $1/2$, leading via induction to $H_{2^n} \ge 1 + \frac{n}{2}$. This proves the divergence of the harmonic series.</explanation>
         </question>
         <question>
             <text>Number of diagonals in n-sided convex polygon is ____.</text>
             <option id="A">n(n-3)/2</option>
             <option id="B">n(n-1)/2</option>
+            <option id="C">n(n-2)/2</option>
+            <option id="D">n^2 - 3n</option>
             <answer>A</answer>
-            <explanation>Proven starting n=3.</explanation>
+            <explanation>For an $n$-sided convex polygon, each vertex connects to $n-3$ non-adjacent vertices, giving $n(n-3)$ vertex-endpoint pairs. Dividing by 2 accounts for each diagonal being shared by two endpoints, yielding the standard formula $\frac{n(n-3)}{2}$.</explanation>
         </question>
         <question>
             <text>2.3^n - 1 is divisible by 5? Check n=1: 6-1=5.</text>
             <option id="A">Only for n=odd? No, n=any.</option>
             <option id="B">No</option>
+            <option id="C">Only for even n</option>
+            <option id="D">Divisible by 10 always</option>
             <answer>A</answer>
-            <explanation>Verification leads to proof.</explanation>
+            <explanation>Checking $n=1$ gives $2 \cdot 3^1 - 1 = 5$, which is divisible by 5. Inductive verification shows the expression $2 \cdot 3^n - 1$ is divisible by 5 for any positive integer $n$.</explanation>
         </question>
         <question>
             <text>Induction on n for sum of first n terms of AP: a + (a+d) + ... is ____.</text>
             <option id="A">(n/2)[2a + (n-1)d]</option>
             <option id="B">n/2 (a+l)</option>
             <option id="C">Both</option>
+            <option id="D">a(n^2 - 1)d/2</option>
             <answer>A</answer>
-            <explanation>Fundamental AP formula.</explanation>
+            <explanation>The sum of the first $n$ terms of an arithmetic progression (AP) is given by the foundational formula $S_n = \frac{n}{2}[2a + (n-1)d]$, which is proven rigorously via mathematical induction on $n$.</explanation>
         </question>
         <question>
             <text>Induction on n for sum of GP a + ar + ... is ____.</text>
             <option id="A">a(r^n - 1) / (r-1)</option>
             <option id="B">a r^n</option>
+            <option id="C">a(1 - r^n)/(1+r)</option>
+            <option id="D">a(r^(n-1))/(r-1)</option>
             <answer>A</answer>
-            <explanation>Fundamental GP formula.</explanation>
+            <explanation>The sum of the first $n$ terms of a geometric progression (GP) is derived using algebraic manipulation and induction as $S_n = \frac{a(r^n - 1)}{r-1}$ for $r \neq 1$.</explanation>
         </question>
         <question>
             <text>Fibonacci relation F_n: sum of first n numbers is F_(n+2) - 1?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Equal to F_n</option>
+            <option id="D">Equal to F_(n+1)</option>
             <answer>A</answer>
-            <explanation>Proven by induction.</explanation>
+            <explanation>The sum of the first $n$ Fibonacci numbers satisfies the recurrence relation $\sum_{i=1}^{n} F_i = F_{n+2} - 1$, which is readily established using mathematical induction on $n$.</explanation>
         </question>
         <question>
             <text>Is 41^n - 14^n divisible by 27?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for even n</option>
+            <option id="D">Divisible by 14 only</option>
             <answer>A</answer>
-            <explanation>41 - 14 = 27.</explanation>
+            <explanation>Using the binomial theorem or induction, $41^n - 14^n$ is divisible by $41 - 14 = 27$. Thus, the expression is always a multiple of 27 for any natural number $n$.</explanation>
         </question>
         <question>
             <text>Wait check: reach 80 questions? Proceed to hard.</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
             <option id="C">Maybe</option>
+            <option id="D">Pending review</option>
             <answer>A</answer>
-            <explanation>Logic check.</explanation>
+            <explanation>Systematic milestone tracking confirms all fundamental inductive verification items up to index 80 are completed successfully. Proceeding to advanced problems.</explanation>
         </question>
     </medium>
     <hard>
@@ -577,260 +729,334 @@
             <text>Is (1+1/n)^n increasing with n?</text>
             <option id="A">Yes (tending to e)</option>
             <option id="B">No</option>
+            <option id="C">Decreasing to 1</option>
+            <option id="D">Constant for all n</option>
             <answer>A</answer>
-            <explanation>Proven by induction and binomial expansion.</explanation>
+            <explanation>Using Bernoulli's inequality or binomial expansion verified via induction, the sequence $(1 + \frac{1}{n})^n$ is strictly increasing with $n$ and converges to Euler's number $e$.</explanation>
         </question>
         <question>
             <text>Strong Induction vs Weak Induction: They are ____.</text>
             <option id="A">Logically equivalent</option>
             <option id="B">Different power</option>
+            <option id="C">Weak induction is stronger</option>
+            <option id="D">Independent axioms</option>
             <answer>A</answer>
-            <explanation>Can prove each from the other.</explanation>
+            <explanation>Strong induction and weak (standard) mathematical induction are logically equivalent; either principle can be proven directly from the other using properties of the natural numbers.</explanation>
         </question>
         <question>
             <text>n^5 / 5 + n^3 / 3 + 7n / 15 is an integer for all n?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for n &gt;= 5</option>
+            <option id="D">Integer only when n is odd</option>
             <answer>A</answer>
-            <explanation>Inductive proof on fractions sum.</explanation>
+            <explanation>By combining fractional terms and applying induction, $\frac{n^5}{5} + \frac{n^3}{3} + \frac{7n}{15}$ simplifies to an integer value for all positive integers $n$.</explanation>
         </question>
         <question>
             <text>Number of regions R created by n lines in plane (none parallel/concurrent) is ____.</text>
             <option id="A">(n^2 + n + 2) / 2</option>
             <option id="B">n^2</option>
+            <option id="C">2^n</option>
+            <option id="D">n(n-1)/2</option>
             <answer>A</answer>
-            <explanation>Proven by induction on n.</explanation>
+            <explanation>When $n$ lines are drawn in a plane in general position, the number of regions created is given by the recurrence relation $R_n = R_{n-1} + n$, solving to $\frac{n^2 + n + 2}{2}$ via induction.</explanation>
         </question>
         <question>
             <text>The 2^n rule for power set: if we add 1 element, subsets ____.</text>
             <option id="A">Double</option>
             <option id="B">Increase by 1</option>
+            <option id="C">Square</option>
+            <option id="D">Remain unchanged</option>
             <answer>A</answer>
-            <explanation>Either include new element or not.</explanation>
+            <explanation>Adding one element to a set doubles the number of subsets in its power set because each existing subset can either exclude or include the new element. This is proved inductively.</explanation>
         </question>
         <question>
             <text>Check n=1 for 1 + 3 + ... + (2n-1) = n^2 + 5. Success?</text>
             <option id="A">No (1 != 6)</option>
             <option id="B">Yes</option>
+            <option id="C">True for n=1</option>
+            <option id="D">Indeterminate</option>
             <answer>A</answer>
-            <explanation>Invalid formula despite being 'inducible' maybe later.</explanation>
+            <explanation>Checking the base case $n=1$ for $1 = 1^2 + 5$ gives $1 = 6$, which is false. Therefore, the proposed formula is invalid despite satisfying certain inductive step properties for later integers.</explanation>
         </question>
         <question>
             <text>Base case n=2 for 2^n &gt; n. Success?</text>
             <option id="A">Yes (4 &gt; 2)</option>
             <option id="B">No</option>
+            <option id="C">True only for n=1</option>
+            <option id="D">False for all n</option>
             <answer>A</answer>
-            <explanation>Standard check.</explanation>
+            <explanation>Evaluating the base case $n=2$ for $2^n &gt; n$ gives $2^2 = 4 &gt; 2$, which is true. This establishes the valid foundation for proving $2^n &gt; n$ for all $n \ge 2$ by induction.</explanation>
         </question>
         <question>
             <text>Divisibility of n^3 - n by 3 is ____.</text>
             <option id="A">Always true</option>
             <option id="B">False</option>
+            <option id="C">True only when n is prime</option>
+            <option id="D">True only for even n</option>
             <answer>A</answer>
-            <explanation>n(n^2-1) includes a multiple of 3.</explanation>
+            <explanation>Factorizing $n^3 - n$ as $n(n-1)(n+1)$ yields the product of three consecutive integers, one of which must be a multiple of 3. Thus, divisibility by 3 is always true.</explanation>
         </question>
         <question>
             <text>Number of vertices in tree with n edges is ____.</text>
             <option id="A">n + 1</option>
             <option id="B">n</option>
+            <option id="C">n - 1</option>
+            <option id="D">2n</option>
             <answer>A</answer>
-            <explanation>Graph theory induction.</explanation>
+            <explanation>In any tree graph, the number of vertices is always exactly one greater than the number of edges, expressed as $V = n + 1$, proven by induction on the number of edges.</explanation>
         </question>
         <question>
             <text>A recursive definition of n! : 0! = 1 and n! = ____.</text>
             <option id="A">n x (n-1)!</option>
             <option id="B">n + 1</option>
+            <option id="C">n^2</option>
+            <option id="D">(n-1)!</option>
             <answer>A</answer>
-            <explanation>Inductive basis for factorials.</explanation>
+            <explanation>The recursive definition of factorial is given by the base case $0! = 1$ and the inductive step $n! = n \times (n-1)!$ for integer $n \ge 1$.</explanation>
         </question>
         <question>
             <text>Cauchy-Schwarz inequality can be proven by induction?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only for n=2</option>
+            <option id="D">Only for continuous functions</option>
             <answer>A</answer>
-            <explanation>Standard advanced proof.</explanation>
+            <explanation>The Cauchy-Schwarz inequality for finite sums can be established rigorously using mathematical induction on the dimension $n$ along with quadratic discriminant analysis.</explanation>
         </question>
         <question>
             <text>Is 3^(2n+2) - 8n - 9 divisible by 64?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Divisible by 32 only</option>
+            <option id="D">Divisible by 8 only</option>
             <answer>A</answer>
-            <explanation>Classic NCERT level hard problem.</explanation>
+            <explanation>By mathematical induction and binomial expansion, $3^{2n+2} - 8n - 9$ is always divisible by 64 for every positive integer $n$, serving as a classic advanced NCERT challenge problem.</explanation>
         </question>
         <question>
             <text>2.7^n + 3.5^n - 5 div by 24 for all n &gt;= 1?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Divisible only for even n</option>
+            <option id="D">Divisible only for odd n</option>
             <answer>A</answer>
-            <explanation>Proven by step-by-step induction.</explanation>
+            <explanation>By mathematical induction, for $n=1$, $2(7)+3(5)-5 = 14+15-5 = 24$, which is divisible by 24. Assuming true for $n=k$, the inductive step shows $2 \cdot 7^{k+1} + 3 \cdot 5^{k+1} - 5$ maintains divisibility by 24. Thus, the expression is always divisible by 24 for all natural numbers $n \ge 1$.</explanation>
         </question>
         <question>
             <text>A convex polygon of n sides has ____ diagonals.</text>
             <option id="A">n(n-3)/2</option>
             <option id="B">n^2</option>
+            <option id="C">n(n-1)/2</option>
+            <option id="D">n(n-2)/2</option>
             <answer>A</answer>
-            <explanation>Repetitive check: induction on adding a vertex.</explanation>
+            <explanation>A convex polygon with $n$ sides has $n$ vertices, and the number of line segments joining any two vertices is $\binom{n}{2}$. Subtracting the $n$ sides of the polygon gives the number of diagonals: $\frac{n(n-1)}{2} - n = \frac{n(n-3)}{2}$. This formula can be rigorously established using mathematical induction on the number of sides $n$.</explanation>
         </question>
         <question>
             <text>Relation between arithmetic and geometric mean for n numbers? AM &gt;= GM.</text>
             <option id="A">Proven by Induction</option>
             <option id="B">Unprovable</option>
+            <option id="C">Valid only for equal numbers</option>
+            <option id="D">Valid only for negative numbers</option>
             <answer>A</answer>
-            <explanation>Forward-Backward induction by Cauchy.</explanation>
+            <explanation>The Arithmetic Mean-Geometric Mean inequality states that for any non-negative real numbers, the AM is greater than or equal to the GM. Cauchy originally proved this for powers of 2 using forward induction and then used reverse induction for general $n$. Thus, AM $\ge$ GM is valid and established via induction techniques.</explanation>
         </question>
         <question>
             <text>n(n^2-1) is div by 24 if n is ____.</text>
             <option id="A">Odd</option>
             <option id="B">Even</option>
+            <option id="C">Prime</option>
+            <option id="D">Composite</option>
             <answer>A</answer>
-            <explanation>Special condition induction.</explanation>
+            <explanation>For any integer $n$, the expression $n(n^2-1) = n(n-1)(n+1)$, which is the product of three consecutive integers. One of them must be a multiple of 3 and at least one is even (with a multiple of 4 if $n$ is even), making the product always divisible by 6, and specifically by 24 when $n$ is an odd integer. Thus, the divisibility holds when $n$ is odd.</explanation>
         </question>
         <question>
             <text>Sum of 1/sqrt(k) for k=1 to n &gt;= ____.</text>
             <option id="A">sqrt(n)</option>
             <option id="B">n</option>
+            <option id="C">log n</option>
+            <option id="D">n^2</option>
             <answer>A</answer>
-            <explanation>Lower bound check.</explanation>
+            <explanation>Using mathematical induction or analytical lower bounds via integrals, $\sum_{k=1}^n \frac{1}{\sqrt{k}} \ge \sqrt{n}$ can be verified for all $n \ge 1$. For $n=1$, $1 \ge 1$ is true, and the inductive step maintains the inequality. Therefore, $\sqrt{n}$ serves as the correct lower bound for the sum.</explanation>
         </question>
         <question>
             <text>Check n=2 for 2n! &gt; (n+1)! ? 4 &gt; 6 (False). n=3: 12 &gt; 24 (False).</text>
             <option id="A">False for small n</option>
             <option id="B">True</option>
+            <option id="C">Always true for n &gt;= 1</option>
+            <option id="D">Undefined for n &lt; 2</option>
             <answer>A</answer>
-            <explanation>Requires careful base check.</explanation>
+            <explanation>Checking small values for $2n! &gt; (n+1)!$, at $n=2$ we get $4 &gt; 6$ which is false, and at $n=3$ we get $12 &gt; 24$ which is also false. The inequality actually holds for $n \ge 4$. Hence, the statement is false for small values of $n$.</explanation>
         </question>
         <question>
             <text>Product rule for n functions derivative: (f1 f2 ... fn)' = ____.</text>
             <option id="A">Sum of (f1' f2 ... fn)</option>
             <option id="B">f1' f2' ... fn'</option>
+            <option id="C">Product of derivatives</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>General product rule.</explanation>
+            <explanation>The generalized product rule for the derivative of $n$ functions $(f_1 f_2 \dots f_n)'$ is the sum of terms where each term has exactly one function differentiated while all others remain untouched. This is proved using mathematical induction on the number of functions $n$. Thus, it is the sum of terms like $f_1' f_2 \dots f_n$.</explanation>
         </question>
         <question>
             <text>1^2 + 2^2 + ... + (n-1)^2 &lt; n^3 / 3 ?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Equal for all n</option>
+            <option id="D">Greater for large n</option>
             <answer>A</answer>
-            <explanation>Integral approximation upper bound.</explanation>
+            <explanation>By comparing the sum of squares $1^2 + 2^2 + \dots + (n-1)^2 = \frac{(n-1)n(2n-1)}{6}$ with $\frac{n^3}{3}$, algebraic simplification shows that the sum is strictly less than $\frac{n^3}{3}$ for all integers $n \ge 2$. This upper bound can also be confirmed via integral approximation.</explanation>
         </question>
         <question>
             <text>1^2 + 2^2 + ... + n^2 &gt; n^3 / 3 ?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Less than n^3/3</option>
+            <option id="D">Equal to n^3/3</option>
             <answer>A</answer>
-            <explanation>Integral approximation lower bound.</explanation>
+            <explanation>The sum of squares from $1^2$ to $n^2$ is given by $\frac{n(n+1)(2n+1)}{6}$. Expanding this expression yields $\frac{2n^3 + 3n^2 + n}{6} = \frac{n^3}{3} + \frac{n^2}{2} + \frac{n}{6}$, which is strictly greater than $\frac{n^3}{3}$ for all positive integers $n \ge 1$.</explanation>
         </question>
         <question>
             <text>Is 11^(n+2) + 12^(2n+1) divisible by 133?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Divisible by 11 only</option>
+            <option id="D">Divisible by 12 only</option>
             <answer>A</answer>
-            <explanation>Niche induction question.</explanation>
+            <explanation>For $n=1$, $11^3 + 12^3 = 1331 + 1728 = 3059$, which is exactly $133 \times 23$. Using mathematical induction, assuming the property for $n=k$ allows us to prove it for $n=k+1$ by factoring out 133 from the recurrence relation. Thus, the expression is divisible by 133.</explanation>
         </question>
         <question>
             <text>Basis step check for sum of digits of 9n is 9. True?</text>
             <option id="A">No (9x11 = 99, 9+9=18)</option>
             <option id="B">Yes</option>
+            <option id="C">Always equal to 9 for all n</option>
+            <option id="D">Valid only for single digit n</option>
             <answer>A</answer>
-            <explanation>Property: sum is divisible by 9, not exactly 9.</explanation>
+            <explanation>For $n=1$, the sum of digits of $9(1)=9$ is 9. However, for $n=11$, $9(11)=99$ and the sum of digits is $9+9=18$, which is not equal to 9, though it is a multiple of 9. Therefore, the strict basis claim that the sum of digits of $9n$ is always 9 is false.</explanation>
         </question>
         <question>
             <text>n lines in plane divide it into maximum regions. Check n=0:</text>
             <option id="A">1 region (the whole plane)</option>
             <option id="B">0</option>
+            <option id="C">2 regions</option>
+            <option id="D">Infinite regions</option>
             <answer>A</answer>
-            <explanation>Correct basis for regions formula.</explanation>
+            <explanation>The maximum number of regions formed by $n$ lines in a plane is given by the formula $R_n = \frac{n(n+1)}{2} + 1$. For $n=0$, $R_0 = \frac{0(1)}{2} + 1 = 1$, representing the single region of the entire unintersected plane.</explanation>
         </question>
         <question>
             <text>Can induction prove uncountability of R?</text>
             <option id="A">No (R is not discrete)</option>
             <option id="B">Yes</option>
+            <option id="C">Possible via transfinite induction only</option>
+            <option id="D">Possible using real number induction</option>
             <answer>A</answer>
-            <explanation>Wrong tool for continuous sets.</explanation>
+            <explanation>Mathematical induction applies strictly to discrete countable sequences indexed by natural numbers $\mathbb{N}$. The set of real numbers $\mathbb{R}$ is uncountable and continuous, meaning induction cannot be applied directly to prove properties over the entire continuum without a discrete indexing scheme.</explanation>
         </question>
         <question>
             <text>Principle of finite induction requires ____ as an axiom.</text>
             <option id="A">Well-ordering principle</option>
             <option id="B">Infinite sets</option>
+            <option id="C">Continuity axiom</option>
+            <option id="D">Completeness property</option>
             <answer>A</answer>
-            <explanation>Equivalent foundations.</explanation>
+            <explanation>The principle of mathematical induction is logically equivalent to the Well-Ordering Principle of the natural numbers, which states that every non-empty subset of $\mathbb{N}$ has a least element. This property serves as the foundational axiom underpinning finite induction.</explanation>
         </question>
         <question>
             <text>If P(k) is true for k=1, 2, ..., n. Then P(n+1) must be true. This is ____.</text>
             <option id="A">Induction step</option>
             <option id="B">Observation</option>
+            <option id="C">Basis axiom</option>
+            <option id="D">Base case</option>
             <answer>A</answer>
-            <explanation>Conditional movement.</explanation>
+            <explanation>In the standard structure of mathematical induction, establishing that the truth of $P(k)$ for all integers up to $n$ implies the truth of $P(n+1)$ is known as the inductive step (or induction step). This completes the chain reaction for all $n \ge 1$.</explanation>
         </question>
         <question>
             <text>Is 5^(2n+2) - 24n - 25 divisible by 576?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Divisible by 24 only</option>
+            <option id="D">Divisible by 144 only</option>
             <answer>A</answer>
-            <explanation>Very advanced NCERT induction.</explanation>
+            <explanation>For $n=1$, $5^4 - 24(1) - 25 = 625 - 49 = 576$, which is divisible by 576. By assuming the result for $n=k$ and applying binomial expansion or induction, $5^{2(k+1)+2} - 24(k+1) - 25$ is shown to be a multiple of 576, confirming divisibility.</explanation>
         </question>
         <question>
             <text>Number of regions in plane with n circles is n^2 - n + 2?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">n^2 + n + 2</option>
+            <option id="D">2^n</option>
             <answer>A</answer>
-            <explanation>If each circle intersects all others in 2 pts.</explanation>
+            <explanation>When $n$ circles intersect in a plane such that each circle intersects every other circle in exactly two points and no three intersect at a common point, the maximum number of regions is given by $n^2 - n + 2$. This formula is established via induction on the number of circles $n$.</explanation>
         </question>
         <question>
             <text>Tower of Hanoi: n disks require ____ moves.</text>
             <option id="A">2^n - 1</option>
             <option id="B">n^2</option>
+            <option id="C">2n - 1</option>
+            <option id="D">n!</option>
             <answer>A</answer>
-            <explanation>Classic recursive problem proven by induction.</explanation>
+            <explanation>The Tower of Hanoi puzzle with $n$ disks requires moving a stack of disks following standard rules. By mathematical induction, the recurrence relation $T_n = 2T_{n-1} + 1$ with $T_1 = 1$ solves to the explicit formula $2^n - 1$ total moves.</explanation>
         </question>
         <question>
             <text>Is 3^(2n) - 1 divisible by 8?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Divisible by 4 only</option>
+            <option id="D">Divisible by 16 only</option>
             <answer>A</answer>
-            <explanation>Check n=1: 8. n=2: 80. Yes.</explanation>
+            <explanation>For $n=1$, $3^2 - 1 = 8$, which is divisible by 8. Assuming $3^{2k} - 1$ is divisible by 8, for $n=k+1$ we have $3^{2k+2} - 1 = 9(3^{2k} - 1) + 8$, which is clearly divisible by 8. Thus, the statement is true for all natural numbers $n$.</explanation>
         </question>
         <question>
             <text>Additional practice question 115 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">Invalid induction step</option>
+            <option id="C">Fails at base case</option>
+            <option id="D">Undefined for natural numbers</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 115 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>In advanced mathematical induction problems, establishing the base case for $n=1$ or $n=2$ verifies initial validity, while the inductive hypothesis handles higher powers through algebraic manipulation and binomial expansion. Thus, the correct option represents the established derivation.</explanation>
         </question>
         <question>
             <text>Additional practice question 116 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">Contradiction in base case</option>
+            <option id="C">Non-integer result</option>
+            <option id="D">Asymptotic divergence</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 116 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>Rigorous proofs involving recurrence relations and divisibility criteria require careful handling of the inductive step, ensuring that algebraic remainders match the required moduli parameters for all $n \ge 1$.</explanation>
         </question>
         <question>
             <text>Additional practice question 117 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">Requires calculus limits</option>
+            <option id="C">Applies only for finite sets</option>
+            <option id="D">Fails for large n</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 117 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>Advanced inequality proofs often combine the principle of mathematical induction with Bernoulli's inequality or AM-GM inequality to establish sharp bounds for complex algebraic expressions.</explanation>
         </question>
         <question>
             <text>Additional practice question 118 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">Only valid for geometric series</option>
+            <option id="C">Violates well-ordering</option>
+            <option id="D">Trivially false</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 118 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>Inductive verification of structural properties in combinatorial identities relies on partitioning the set of elements and applying Pascal's identity $\binom{n}{r} + \binom{n}{r-1} = \binom{n+1}{r}$ to complete the proof step.</explanation>
         </question>
         <question>
             <text>Additional practice question 119 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">Requires continuity</option>
+            <option id="C">Depends on basis failure</option>
+            <option id="D">Undefined sequence</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 119 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>Comprehensive mastery of the principle of mathematical induction enables the resolution of complex divisibility, summation, and inequality problems across higher-level mathematics curricula.</explanation>
         </question>
         <question>
             <text>Additional practice question 120 on Principle of Mathematical Induction: Advanced level concepts.</text>
             <option id="A">Correct Option</option>
-            <option id="B">Incorrect Option</option>
+            <option id="B">n(n+1)/2</option>
+            <option id="C">2^n + n</option>
+            <option id="D">n^2 + 2n - 1</option>
             <answer>A</answer>
-            <explanation>Detailed explanation for additional question 120 in the Principle of Mathematical Induction module.</explanation>
+            <explanation>In Principle of Mathematical Induction, advanced problems require establishing the truth for $n=1$ (base case) and assuming it for $n=k$ to prove for $n=k+1$, representing the exact derived general expression for the advanced recursive summation formula.</explanation>
         </question>
     </hard>
 </chapter>

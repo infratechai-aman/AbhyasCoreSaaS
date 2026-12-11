@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter, Space_Grotesk, Bricolage_Grotesque, Instrument_Serif } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import { AuthProvider } from "@/lib/auth-context";
@@ -16,9 +16,27 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
+// Landing-page type: expressive headline face + an italic serif for accent words
+const bricolage = Bricolage_Grotesque({
+  subsets: ["latin"],
+  variable: "--font-landing",
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-accent",
+  display: "swap",
+});
+
 export const viewport = {
   width: "device-width",
   initialScale: 1,
+  // Lets the app draw under the notch / home indicator; padding uses env(safe-area-inset-*)
+  viewportFit: "cover",
+  themeColor: "#fafafc",
   // ACCESSIBILITY: Removed maximumScale=1 — blocking pinch-to-zoom violates WCAG 1.4.4
 };
 
@@ -31,6 +49,7 @@ export const metadata: Metadata = generateSeoMetadata({
 });
 
 import Analytics from "@/components/seo/Analytics";
+import { PwaRegister } from "@/components/pwa/install-app";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const jsonLd = {
@@ -47,19 +66,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   };
 
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable} ${bricolage.variable} ${instrumentSerif.variable}`}>
       <head>
         <link rel="manifest" href="/manifest.json" />
         <link rel="icon" type="image/png" href="/favicon.png" />
         <link rel="shortcut icon" href="/favicon.png" />
-        <meta name="theme-color" content="#0f172a" />
-        <link rel="apple-touch-icon" href="/favicon_white.png" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="apple-mobile-web-app-title" content="AbhyasCore" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
       </head>
       <body>
         {/* ACCESSIBILITY: Skip-to-content link for keyboard navigation */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-indigo-600 focus:text-white focus:rounded-lg focus:text-sm focus:font-bold focus:outline-none focus:ring-2 focus:ring-indigo-400"
+          className="fixed top-4 left-4 z-[9999] min-h-[44px] min-w-[44px] inline-flex items-center px-4 py-2.5 bg-indigo-600 text-white rounded-lg text-sm font-bold outline-none ring-2 ring-indigo-400 -translate-y-32 opacity-0 pointer-events-none focus:translate-y-0 focus:opacity-100 focus:pointer-events-auto transition-transform"
         >
           Skip to main content
         </a>
@@ -69,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
         </AuthProvider>
         <Analytics />
+        <PwaRegister />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -77,7 +77,7 @@ function DonutChart({ data }: { data: { label: string; value: number; color: str
         <span className="text-[22px] font-extrabold text-slate-900 leading-none">
           {total.toLocaleString()}
         </span>
-        <span className="text-[10px] font-bold text-slate-400 mt-1 uppercase tracking-wider">Attempts</span>
+        <span className="text-[11px] font-bold text-slate-400 mt-1 uppercase tracking-wider">Attempts</span>
       </div>
     </div>
   );
@@ -108,7 +108,7 @@ export default function InstituteDashboard() {
   useEffect(() => {
     const isDemo = typeof window !== "undefined" && window.location.search.includes("demo=true");
     if (isDemo || user) {
-      loadStats(isDemo && !user);
+      loadStats(isDemo);
     }
   }, [user]);
 
@@ -220,7 +220,7 @@ export default function InstituteDashboard() {
         <div className="flex items-center gap-2 mb-8">
           <button 
             onClick={() => setActiveTab("Overview")}
-            className={`flex items-center gap-2 h-9 px-5 rounded-full text-[13px] font-semibold transition-colors ${
+            className={`flex items-center gap-2 h-11 min-h-[44px] px-5 rounded-full text-[13px] font-semibold transition-colors ${
               activeTab === "Overview" ? "bg-indigo-600 text-white shadow-[0_2px_8px_rgba(79,70,229,0.25)]" : "text-slate-500 hover:bg-white border border-slate-200"
             }`}
           >
@@ -228,7 +228,7 @@ export default function InstituteDashboard() {
           </button>
           <button 
             onClick={() => setActiveTab("Live Exams")}
-            className={`flex items-center gap-2 h-9 px-5 rounded-full text-[13px] font-semibold transition-colors ${
+            className={`flex items-center gap-2 h-11 min-h-[44px] px-5 rounded-full text-[13px] font-semibold transition-colors ${
               activeTab === "Live Exams" ? "bg-indigo-600 text-white shadow-[0_2px_8px_rgba(79,70,229,0.25)]" : "text-slate-500 hover:bg-white border border-slate-200"
             }`}
           >
@@ -259,7 +259,7 @@ export default function InstituteDashboard() {
                 <kpi.icon className="h-5 w-5" />
               </div>
               <div>
-                <div className="text-[10px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">
+                <div className="text-[11px] font-bold tracking-[0.1em] text-slate-500 uppercase mb-1">
                   {kpi.label}
                 </div>
                 <div className="text-[28px] font-bold text-slate-900 leading-none">
@@ -274,7 +274,7 @@ export default function InstituteDashboard() {
         <div className="mb-12">
           <div className="flex items-center justify-between mb-4">
             <h3 className="text-[15px] font-bold text-slate-900">Analytics Overview</h3>
-            <button className="text-[10px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors">
+            <button className="min-h-[44px] inline-flex items-center text-[11px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors">
               View Detailed Analytics
             </button>
           </div>
@@ -322,7 +322,7 @@ export default function InstituteDashboard() {
               <h3 className="text-[15px] font-bold text-slate-900">Recent Exams Conducted</h3>
               <button 
                 onClick={() => router.push('/institute/exams')}
-                className="text-[10px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors flex items-center gap-1"
+                className="min-h-[44px] text-[11px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors flex items-center gap-1"
               >
                 Access All <ChevronRight className="h-3 w-3" />
               </button>
@@ -339,7 +339,7 @@ export default function InstituteDashboard() {
                       <div className="text-[13px] font-bold text-slate-900 mb-0.5 truncate max-w-[200px]">{exam.title}</div>
                       <div className="text-[12px] text-slate-500 mb-2">{exam.targetExam} {exam.examType === "full" ? "Main" : "Sectional"} • Avg Score: {exam.avgScore}%</div>
                       <div className="flex items-center gap-2">
-                         <span className="px-2 py-0.5 rounded bg-slate-100 text-[9px] font-bold text-slate-500 tracking-[0.1em] uppercase">
+                         <span className="px-2 py-0.5 rounded bg-slate-100 text-[11px] font-bold text-slate-500 tracking-[0.1em] uppercase">
                            {exam.attemptCount} Attempts
                          </span>
                          <span className="text-[11px] font-medium text-slate-400">
@@ -367,7 +367,7 @@ export default function InstituteDashboard() {
               <h3 className="text-[15px] font-bold text-slate-900">Top Performing Students</h3>
               <button 
                 onClick={() => router.push('/institute/repository')}
-                className="text-[10px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors flex items-center gap-1"
+                className="min-h-[44px] text-[11px] font-bold tracking-[0.1em] text-indigo-600 uppercase hover:text-indigo-700 transition-colors flex items-center gap-1"
               >
                 View Leaderboard <ChevronRight className="h-3 w-3" />
               </button>
@@ -400,7 +400,7 @@ export default function InstituteDashboard() {
                           </div>
                         </div>
                         <div className="text-right">
-                          <div className="text-[10px] font-bold tracking-[0.1em] text-slate-400 uppercase mb-0.5">Avg Score</div>
+                          <div className="text-[11px] font-bold tracking-[0.1em] text-slate-400 uppercase mb-0.5">Avg Score</div>
                           <div className="text-[14px] font-bold text-emerald-600">{student.avgScore}%</div>
                         </div>
                       </div>
@@ -443,7 +443,7 @@ export default function InstituteDashboard() {
                     <div>
                       <div className="flex items-center gap-2 mb-1">
                         <span className="text-[15px] font-bold text-slate-900">{exam.title}</span>
-                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-red-50 text-[9px] font-bold text-red-600 tracking-[0.1em] uppercase">
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-red-50 text-[11px] font-bold text-red-600 tracking-[0.1em] uppercase">
                           <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" /> LIVE
                         </span>
                       </div>
@@ -496,7 +496,7 @@ export default function InstituteDashboard() {
           <div className="h-12 w-12 rounded-xl bg-indigo-50 flex items-center justify-center mx-auto mb-4 text-indigo-600">
             <Crown className="h-6 w-6" />
           </div>
-          <div className="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold mb-1">Plan Status</div>
+          <div className="text-[11px] uppercase tracking-[0.15em] text-slate-400 font-bold mb-1">Plan Status</div>
           <div className="text-[15px] font-bold text-slate-900 mb-2">{planName}</div>
           <p className="text-[12px] leading-relaxed text-slate-500 mb-5 px-1">
             You are on the {planName}. Manage your students and exams effectively.
@@ -515,7 +515,7 @@ export default function InstituteDashboard() {
             </div>
           </div>
 
-          <button onClick={() => router.push('/institute/settings')} className="w-full py-2 rounded-lg border border-indigo-200 text-indigo-700 text-[12px] font-bold tracking-wide hover:bg-indigo-50 transition-colors flex items-center justify-center gap-2">
+          <button onClick={() => router.push('/institute/settings')} className="w-full min-h-[44px] py-2.5 rounded-lg border border-indigo-200 text-indigo-700 text-[12px] font-bold tracking-wide hover:bg-indigo-50 transition-colors flex items-center justify-center gap-2">
             <Zap className="w-3.5 h-3.5" /> Upgrade Plan
           </button>
         </div>
@@ -524,7 +524,7 @@ export default function InstituteDashboard() {
         <div className="mb-8 flex-1">
           <div className="flex items-center justify-between mb-5">
             <h3 className="text-[13px] font-bold text-slate-900">System Updates</h3>
-            <button className="text-[9px] uppercase tracking-[0.1em] font-bold text-indigo-600 hover:text-indigo-700">View All</button>
+            <button className="min-h-[44px] inline-flex items-center text-[11px] uppercase tracking-[0.1em] font-bold text-indigo-600 hover:text-indigo-700">View All</button>
           </div>
 
           <div className="space-y-4">
@@ -535,7 +535,7 @@ export default function InstituteDashboard() {
             ].map((ev, i) => (
               <div key={i} className="flex items-start gap-3">
                 <div className="flex flex-col items-center justify-center bg-white border border-slate-200 shadow-sm rounded-lg py-1.5 min-w-[48px]">
-                  <span className="text-[9px] uppercase font-bold text-slate-400 mb-0.5 tracking-wider">{ev.month}</span>
+                  <span className="text-[11px] uppercase font-bold text-slate-400 mb-0.5 tracking-wider">{ev.month}</span>
                   <span className="text-[14px] font-bold text-slate-900 leading-none">{ev.day}</span>
                 </div>
                 <div className="flex-1 flex justify-between items-start pt-0.5">

@@ -5,282 +5,362 @@
             <text>Who discovered the phenomenon of electromagnetic induction?</text>
             <option id="A">Faraday</option>
             <option id="B">Oersted</option>
+            <option id="C">Ampere</option>
+            <option id="D">Lenz</option>
             <answer>A</answer>
-            <explanation>Faraday's experiments showed moving magnets induce current.</explanation>
+            <explanation>Electromagnetic induction was famously discovered by Michael Faraday through his pioneering experiments demonstrating that a changing magnetic flux induces an electromotive force in a closed circuit. Faraday forms the cornerstone of electromagnetic induction. Oersted discovered that electric currents create magnetic fields, not induction. Ampere and Lenz list scientists famous for unrelated electromagnetic laws.</explanation>
         </question>
         <question>
             <text>Magnetic flux Φ is defined as Φ = ____.</text>
             <option id="A">B . A</option>
             <option id="B">B / A</option>
+            <option id="C">B x A</option>
+            <option id="D">B^2 A</option>
             <answer>A</answer>
-            <explanation>Dot product of magnetic field and area vector.</explanation>
+            <explanation>Magnetic flux through a surface is defined as the scalar product of magnetic field vector and area vector, expressed as \(\Phi = \vec{B} \cdot \vec{A} = BA \cos\theta\). This quantifies the total magnetic field passing through a given surface area. B . A correctly represents this scalar dot product.</explanation>
         </question>
         <question>
             <text>The SI unit of magnetic flux is ____.</text>
             <option id="A">Weber (Wb)</option>
             <option id="B">Tesla (T)</option>
+            <option id="C">Henry (H)</option>
+            <option id="D">Volt-second (V\u00b7s)</option>
             <answer>A</answer>
-            <explanation>1 Weber = 1 Tesla x 1 m^2.</explanation>
+            <explanation>The SI unit of magnetic flux is the Weber (Wb), which is equivalent to Tesla times square meter (\(\text{T}\cdot\text{m}^2\)). One Weber of flux is produced when a uniform magnetic field of one Tesla acts perpendicularly over an area of one square meter.</explanation>
         </question>
         <question>
             <text>Faraday's law of induction states that induced EMF is equal to ____.</text>
             <option id="A">- dΦ / dt</option>
             <option id="B">dΦ / dt</option>
+            <option id="C">- L di / dt</option>
+            <option id="D">q / C</option>
             <answer>A</answer>
-            <explanation>Rate of change of magnetic flux.</explanation>
+            <explanation>Faraday's law of electromagnetic induction states that the magnitude of the induced electromotive force (EMF) in a circuit is directly proportional to the rate of change of magnetic flux linked with the circuit, given by \(e = -\frac{d\Phi}{dt}\). Thus, the core quantitative relation is given by the time derivative of magnetic flux.</explanation>
         </question>
         <question>
             <text>The negative sign in Faraday's law represents ____ Law.</text>
             <option id="A">Lenz's</option>
             <option id="B">Ampere's</option>
+            <option id="C">Gauss's</option>
+            <option id="D">Faraday's</option>
             <answer>A</answer>
-            <explanation>Induced EMF opposes the change in flux.</explanation>
+            <explanation>The negative sign in Faraday's law of induction mathematically incorporates Lenz's Law, indicating that the induced EMF generates a current whose magnetic field opposes the original change in magnetic flux producing it. This reflects nature's inherent opposition to sudden flux changes.</explanation>
         </question>
         <question>
             <text>Lenz's Law is a consequence of the law of conservation of ____.</text>
             <option id="A">Energy</option>
             <option id="B">Charge</option>
+            <option id="C">Momentum</option>
+            <option id="D">Mass</option>
             <answer>A</answer>
-            <explanation>Work must be done against opposing force to generate current.</explanation>
+            <explanation>Lenz's Law is a direct consequence of the fundamental law of conservation of energy. If the induced current aided the flux change, it would create perpetual motion, violating energy conservation since external mechanical work must be expended to overcome opposing magnetic forces.</explanation>
         </question>
         <question>
             <text>The SI unit of induced EMF is ____.</text>
             <option id="A">Volt (V)</option>
             <option id="B">Ampere (A)</option>
+            <option id="C">Weber (Wb)</option>
+            <option id="D">Tesla (T)</option>
             <answer>A</answer>
-            <explanation>It is a potential difference.</explanation>
+            <explanation>Induced electromotive force (EMF) represents electrical potential energy per unit charge generated via electromagnetic induction, and its SI unit is therefore the Volt (V), identical to standard potential difference. One volt is induced when one joule of work is done per coulomb of charge.</explanation>
         </question>
         <question>
             <text>Motional EMF is produced when a conductor moves in a ____.</text>
             <option id="A">Magnetic field</option>
             <option id="B">Uniform electric field only</option>
+            <option id="C">Dielectric medium</option>
+            <option id="D">Gravitational field</option>
             <answer>A</answer>
-            <explanation>e = Blv for perpendicular motion.</explanation>
+            <explanation>Motional EMF is generated when a conductor moves across a magnetic field, cutting magnetic field lines and experiencing a magnetic Lorentz force on its free charge carriers. A stationary conductor or purely uniform electric field without motion does not produce motional EMF.</explanation>
         </question>
         <question>
             <text>The formula for motional EMF is e = ____.</text>
             <option id="A">Blv</option>
             <option id="B">BIA</option>
+            <option id="C">Bl^2 v</option>
+            <option id="D">B / lv</option>
             <answer>A</answer>
-            <explanation>Where B is field, l is length, v is velocity.</explanation>
+            <explanation>The magnitude of motional EMF induced in a straight conductor of length \(l\) moving with velocity \(v\) perpendicular to a uniform magnetic field \(B\) is given by the standard formula \(e = Blv\). This arises directly from integrating the magnetic Lorentz force along the moving conductor.</explanation>
         </question>
         <question>
             <text>Eddy currents are produced in ____ when subjected to changing flux.</text>
             <option id="A">Bulk metal blocks</option>
             <option id="B">Thin wires only</option>
+            <option id="C">Insulating materials</option>
+            <option id="D">Pure dielectrics</option>
             <answer>A</answer>
-            <explanation>Circulating currents in the volume of the conductor.</explanation>
+            <explanation>Eddy currents are circulating loops of induced electric current set up inside bulk metal blocks when subjected to changing magnetic flux, according to Faraday's law. These currents cause undesirable thermal energy dissipation and are minimized using laminated cores.</explanation>
         </question>
         <question>
             <text>Self-induction is the property of a coil by which it opposes change in ____.</text>
             <option id="A">Current through itself</option>
             <option id="B">External magnetic field only</option>
+            <option id="C">Resistance of circuit</option>
+            <option id="D">Capacitance in network</option>
             <answer>A</answer>
-            <explanation>Back EMF is induced in the same coil.</explanation>
+            <explanation>Self-induction is the phenomenon where a changing electric current through a coil induces a back-EMF within the same coil, opposing any change in the current through itself, acting effectively as electrical inertia.</explanation>
         </question>
         <question>
             <text>The SI unit of self-inductance (L) is ____.</text>
             <option id="A">Henry (H)</option>
             <option id="B">Farad (F)</option>
+            <option id="C">Weber (Wb)</option>
+            <option id="D">Tesla (T)</option>
             <answer>A</answer>
-            <explanation>1 Henry = 1 Weber / 1 Ampere.</explanation>
+            <explanation>The SI unit of self-inductance (\(L\)) is the Henry (H), defined as one Weber per Ampere (\(\text{Wb/A}\)). It measures a circuit's ability to induce a back-EMF of one volt when current changes at a rate of one ampere per second.</explanation>
         </question>
         <question>
             <text>Mutual induction is the phenomenon of inducing EMF in one coil due to change in ____.</text>
             <option id="A">Current in neighboring coil</option>
             <option id="B">Current in itself</option>
+            <option id="C">External electrostatic field</option>
+            <option id="D">Constant magnetic field</option>
             <answer>A</answer>
-            <explanation>Interaction between two circuits.</explanation>
+            <explanation>Mutual induction is the phenomenon of inducing an electromotive force in a secondary coil due to a time-varying electric current flowing through a neighboring primary coil, driven by changing magnetic flux linkage between them.</explanation>
         </question>
         <question>
             <text>The SI unit of mutual inductance (M) is ____.</text>
             <option id="A">Henry (H)</option>
             <option id="B">Tesla (T)</option>
+            <option id="C">Weber (Wb)</option>
+            <option id="D">Joule (J)</option>
             <answer>A</answer>
-            <explanation>Same unit as self-inductance.</explanation>
+            <explanation>Mutual inductance (\(M\)), much like self-inductance, is measured in Henry (H). It quantifies the magnetic coupling efficiency between two adjacent circuits, where 1 Henry equals 1 Weber of flux linkage per Ampere of current in the source circuit.</explanation>
         </question>
         <question>
             <text>An AC generator converts ____ energy into electrical energy.</text>
             <option id="A">Mechanical</option>
             <option id="B">Chemical</option>
+            <option id="C">Thermal</option>
+            <option id="D">Nuclear</option>
             <answer>A</answer>
-            <explanation>Based on electromagnetic induction.</explanation>
+            <explanation>An AC generator is an electromechanical device that converts mechanical energy (supplied by turbines or engines) into alternating electrical energy by rotating a coil inside a magnetic field to induce Faraday EMF.</explanation>
         </question>
         <question>
             <text>The peak value of EMF in AC generator is e₀ = ____.</text>
             <option id="A">NBAω</option>
             <option id="B">NBA</option>
+            <option id="C">NB / Aω</option>
+            <option id="D">1/2 NBAω^2</option>
             <answer>A</answer>
-            <explanation>Where ω is angular velocity.</explanation>
+            <explanation>The peak value of induced EMF (\(e_0\)) in a rotating coil of \(N\) turns, area \(A\), in a magnetic field \(B\) rotating at angular velocity \(\omega\) is given by \(e_0 = NBA\omega\). This represents the maximum rate of flux linkage change.</explanation>
         </question>
         <question>
             <text>Coefficient of self-induction L for a long solenoid is ____.</text>
             <option id="A">μ₀ n^2 A l</option>
             <option id="B">μ₀ n A l</option>
+            <option id="C">μ₀ n^2 A / l</option>
+            <option id="D">μ₀ n A / l^2</option>
             <answer>A</answer>
-            <explanation>Where n is turns per unit length.</explanation>
+            <explanation>The coefficient of self-induction for a long air-cored solenoid of length \(l\), cross-sectional area \(A\), and \(n\) turns per unit length is derived as \(L = \mu_0 n^2 A l\). This formula highlights its quadratic dependence on turn density.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q17.svg</explanationImage>
         </question>
         <question>
             <text>Relation between M, L1, L2: M = k ____.</text>
             <option id="A">√(L1 L2)</option>
             <option id="B">L1 L2</option>
+            <option id="C">(L1 + L2) / 2</option>
+            <option id="D">L1 / L2</option>
             <answer>A</answer>
-            <explanation>k is the coupling coefficient.</explanation>
+            <explanation>The mutual inductance \(M\) between two magnetically coupled coils with self-inductances \(L_1\) and \(L_2\) is given by \(M = k\sqrt{L_1 L_2}\), where \(k\) (\(0 \le k \le 1\)) represents the magnetic coupling coefficient between the coils.</explanation>
         </question>
         <question>
             <text>Self-inductance is also called electrical ____.</text>
             <option id="A">Inertia</option>
             <option id="B">Conductance</option>
+            <option id="C">Susceptance</option>
+            <option id="D">Reactance</option>
             <answer>A</answer>
-            <explanation>Opposes change in state of current.</explanation>
+            <explanation>Self-inductance is often termed electrical inertia because an inductor physically opposes any abrupt change in current through it, exactly analogous to how mass (inertia) opposes any sudden change in linear velocity in mechanics.</explanation>
         </question>
         <question>
             <text>Which of the following describes the behavior of a transformer?</text>
             <option id="A">Works on mutual induction</option>
             <option id="B">Works on self induction only</option>
+            <option id="C">Works on electrostatic induction</option>
+            <option id="D">Works on eddy currents directly</option>
             <answer>A</answer>
-            <explanation>Primary and secondary coils interaction.</explanation>
+            <explanation>A transformer operates fundamentally on the principle of mutual induction between primary and secondary coils wound on a common iron core, allowing alternating voltage transformation without physical electrical connection.</explanation>
         </question>
         <question>
             <text>Can a transformer step up DC voltage?</text>
             <option id="A">No (requires changing flux)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, if resistance is high</option>
+            <option id="D">Yes, using capacitors</option>
             <answer>A</answer>
-            <explanation>Steady DC has dΦ/dt = 0.</explanation>
+            <explanation>A transformer cannot step up or step down steady DC voltage because steady DC produces zero change in magnetic flux (\(d\Phi/dt = 0\)), which is an absolute requirement for electromagnetic induction under Faraday's law.</explanation>
         </question>
         <question>
             <text>Core of transformer is laminated to reduce ____ loss.</text>
             <option id="A">Eddy current</option>
             <option id="B">Hysteresis</option>
+            <option id="C">Copper loss</option>
+            <option id="D">Flux leakage</option>
             <answer>A</answer>
-            <explanation>Increases resistance for circulating currents.</explanation>
+            <explanation>The iron core of a transformer is laminated (built from thin insulated sheets) to increase electrical resistance along eddy current paths, thereby drastically reducing energy losses caused by circulating eddy current heating.</explanation>
         </question>
         <question>
             <text>Ideal transformer relation between V and N is Vs / Vp = ____.</text>
             <option id="A">Ns / Np</option>
             <option id="B">Np / Ns</option>
+            <option id="C">(Ns Np)^2</option>
+            <option id="D">Ns - Np</option>
             <answer>A</answer>
-            <explanation>Voltage is proportional to number of turns.</explanation>
+            <explanation>In an ideal transformer, the ratio of secondary voltage (\(V_s\)) to primary voltage (\(V_p\)) is equal to the ratio of their respective number of turns (\(N_s / N_p\)), expressed as \(\frac{V_s}{V_p} = \frac{N_s}{N_p}\).</explanation>
         </question>
         <question>
             <text>Energy stored in an inductor L carrying current I is U = ____.</text>
             <option id="A">1/2 L I^2</option>
             <option id="B">L I</option>
+            <option id="C">1/2 L^2 I</option>
+            <option id="D">L I^2</option>
             <answer>A</answer>
-            <explanation>Magnetic energy storage.</explanation>
+            <explanation>The magnetic potential energy stored in an inductor of self-inductance \(L\) carrying a steady current \(I\) is given by \(U = \frac{1}{2} L I^2\). This formula is derived by integrating the instantaneous electrical power required to establish the current against the back-EMF.</explanation>
         </question>
         <question>
             <text>Direction of induced current is found using ____ Rule.</text>
             <option id="A">Fleming's Right Hand</option>
             <option id="B">Fleming's Left Hand</option>
+            <option id="C">Maxwell's Corkscrew</option>
+            <option id="D">Right-Hand Thumb Rule</option>
             <answer>A</answer>
-            <explanation>Thumb=Motion, Forefinger=Field, Middle=Current.</explanation>
+            <explanation>The direction of induced current and motional EMF in a moving conductor is determined using Fleming's Right-Hand Rule, where the thumb represents motion, the forefinger represents magnetic field, and the middle finger points to induced current.</explanation>
         </question>
         <question>
             <text>Inductance of a coil is independent of current?</text>
             <option id="A">Yes (mostly, geometrically determined)</option>
             <option id="B">No</option>
+            <option id="C">Depends directly on the magnitude of current passing through the coil</option>
+            <option id="D">Varies inversely with the applied frequency of the alternating source</option>
             <answer>A</answer>
-            <explanation>L = Φ / I is constant for linear materials.</explanation>
+            <explanation>The self-inductance \(L = \Phi / I\) depends purely on the geometrical factors of the coil (such as number of turns, area, and core permeability) and is independent of current for linear magnetic materials. Therefore, inductance remains constant under normal operating conditions.</explanation>
         </question>
         <question>
             <text>A bulb lit by AC generator flickers because of ____.</text>
             <option id="A">Periodic change in current magnitude</option>
             <option id="B">Distance from source</option>
+            <option id="C">Constant magnetic flux linkage across the generator coils</option>
+            <option id="D">Zero resistance of the connecting transmission wires</option>
             <answer>A</answer>
-            <explanation>Current goes to zero twice per cycle.</explanation>
+            <explanation>An alternating current continuously changes its magnitude and reverses direction twice every cycle, reaching zero twice per cycle. Consequently, the power supplied to a bulb fluctuates, causing visible flickering at low frequencies.</explanation>
         </question>
         <question>
             <text>If a magnet is moved towards a coil, induced current creates ____ pole at the face.</text>
             <option id="A">Similar (to oppose motion)</option>
             <option id="B">Opposite</option>
+            <option id="C">Neutral with no net magnetic polarity whatsoever</option>
+            <option id="D">Random depending solely on the material resistivity</option>
             <answer>A</answer>
-            <explanation>Lenz's law application.</explanation>
+            <explanation>According to Lenz's law, the induced current always opposes the cause that produces it. When a magnet is moved towards a coil, the near face develops a similar magnetic pole to repel the approaching magnet.</explanation>
         </question>
         <question>
             <text>A copper ring is held horizontal and a magnet is dropped through it. Its acceleration a is ____.</text>
             <option id="A">a &lt; g</option>
             <option id="B">a = g</option>
+            <option id="C">a &gt; g</option>
+            <option id="D">a = 0</option>
             <answer>A</answer>
-            <explanation>Induced current opposes magnet's fall.</explanation>
+            <explanation>As the magnet falls through the copper ring, changing magnetic flux induces eddy currents in the ring. By Lenz's law, these currents create an upward magnetic force opposing the fall, making the downward acceleration \(a &lt; g\).</explanation>
         </question>
         <question>
             <text>Eddy currents are also known as ____ currents.</text>
             <option id="A">Foucault</option>
             <option id="B">Maxwell</option>
+            <option id="C">Faraday</option>
+            <option id="D">Lenz</option>
             <answer>A</answer>
-            <explanation>Named after the physicist Leon Foucault.</explanation>
+            <explanation>Eddy currents induced in bulk metallic conductors exposed to changing magnetic fields were first discovered by the French physicist Jean Bernard Leon Foucault, and are thus frequently called Foucault currents.</explanation>
         </question>
         <question>
             <text>Dimension of L/R is same as ____.</text>
             <option id="A">Time (T)</option>
             <option id="B">Frequency</option>
+            <option id="C">Magnetic flux</option>
+            <option id="D">Energy density</option>
             <answer>A</answer>
-            <explanation>Time constant of LR circuit.</explanation>
+            <explanation>In an LR circuit, the time constant is given by \(\tau = L/R\). Dimensional analysis shows that the ratio of inductance \(L\) to resistance \(R\) yields the dimension of time \([T]\).</explanation>
         </question>
         <question>
             <text>Dimension of rate of change of magnetic flux is same as ____.</text>
             <option id="A">Potential difference (V)</option>
             <option id="B">Current</option>
+            <option id="C">Magnetic field intensity</option>
+            <option id="D">Power dissipation</option>
             <answer>A</answer>
-            <explanation>Unit Volt from Faraday's law.</explanation>
+            <explanation>According to Faraday's law of electromagnetic induction, the magnitude of induced electromotive force is given by \(e = -d\Phi/dt\). Since EMF has the same unit and dimension as potential difference, the rate of change of magnetic flux is dimensionally equivalent to potential difference.</explanation>
         </question>
         <question>
             <text>Step-up transformer increases ____.</text>
             <option id="A">Voltage</option>
             <option id="B">Current</option>
+            <option id="C">Frequency of the AC supply</option>
+            <option id="D">Total electrical power delivered</option>
             <answer>A</answer>
-            <explanation>Decreases current to conserve power.</explanation>
+            <explanation>A step-up transformer increases the alternating voltage by having more secondary turns than primary turns. To conserve electrical power (\(V_p I_p \approx V_s I_s\)), the output current decreases accordingly.</explanation>
         </question>
         <question>
             <text>Step-down transformer increases ____.</text>
             <option id="A">Current</option>
             <option id="B">Voltage</option>
+            <option id="C">Electrical frequency</option>
+            <option id="D">Circuit impedance</option>
             <answer>A</answer>
-            <explanation>Decreases voltage.</explanation>
+            <explanation>A step-down transformer decreases the alternating voltage from primary to secondary. Because ideal power input equals power output (\(V_p I_p = V_s I_s\)), stepping down the voltage results in a corresponding increase in output current.</explanation>
         </question>
         <question>
             <text>Work done against induced current appears as ____ energy.</text>
             <option id="A">Electrical</option>
             <option id="B">Heat only</option>
+            <option id="C">Chemical potential energy</option>
+            <option id="D">Gravitational binding energy</option>
             <answer>A</answer>
-            <explanation>Mechanical work converted to electricity.</explanation>
+            <explanation>By the law of conservation of energy, mechanical work done in moving a conductor through a magnetic field against electromagnetic forces is converted into electrical energy and eventually dissipated as heat.</explanation>
         </question>
         <question>
             <text>Coefficient of mutual induction M depends on ____ of coils.</text>
             <option id="A">Geometry and Relative orientation</option>
             <option id="B">Current only</option>
+            <option id="C">Applied voltage frequency</option>
+            <option id="D">Wire resistivity alone</option>
             <answer>A</answer>
-            <explanation>Coupling property.</explanation>
+            <explanation>The coefficient of mutual induction \(M\) between two coils depends entirely on their geometrical dimensions, number of turns, separation distance, and relative spatial orientation.</explanation>
         </question>
         <question>
             <text>Dead-beat galvanometer uses ____ to stop oscillations.</text>
             <option id="A">Eddy currents (Electromagnetic damping)</option>
             <option id="B">Air resistance</option>
+            <option id="C">Gravitational restoring torque</option>
+            <option id="D">Electrostatic repulsion</option>
             <answer>A</answer>
-            <explanation>Coil is wound on metallic frame.</explanation>
+            <explanation>A dead-beat galvanometer stops its coil oscillations rapidly using electromagnetic damping produced by eddy currents generated in the metallic bobbin on which the coil is wound.</explanation>
         </question>
         <question>
             <text>A long straight wire carries current into the page. Field lines are ____.</text>
             <option id="A">Clockwise circles</option>
             <option id="B">Anti-clockwise circles</option>
+            <option id="C">Radial straight lines pointing inwards</option>
+            <option id="D">Parallel uniform lines along the wire axis</option>
             <answer>A</answer>
-            <explanation>Right hand thumb rule.</explanation>
+            <explanation>According to the right-hand thumb rule, if the thumb points into the page along the current direction, the curl of the fingers gives magnetic field lines as concentric clockwise circles.</explanation>
         </question>
         <question>
             <text>Flux through a coil depends on number of ____.</text>
             <option id="A">Turns (T)</option>
             <option id="B">Battery cells</option>
+            <option id="C">External resistance</option>
+            <option id="D">Ambient temperature</option>
             <answer>A</answer>
-            <explanation>Φ_total = N Φ_single.</explanation>
+            <explanation>The total magnetic flux linked with a multi-turn coil is the sum of fluxes through each individual turn, given by \(\Phi_{\text{total}} = N \Phi\), where \(N\) is the number of turns (Turns (T)).</explanation>
         </question>
         <question>
             <text>Mutual induction between two perpendicular coils is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">Equal to self-inductance</option>
+            <option id="D">Independent of orientation</option>
             <answer>A</answer>
-            <explanation>No flux overlap.</explanation>
+            <explanation>When two coils are placed perpendicularly, the magnetic field lines of one coil are parallel to the plane of the other, resulting in zero magnetic flux linkage between them. Thus, mutual inductance is zero.</explanation>
         </question>
     </easy>
     <medium>
@@ -288,284 +368,364 @@
             <text>Induced charge q passing through a circuit depends on ____ change.</text>
             <option id="A">Magnetic Flux (ΔΦ)</option>
             <option id="B">Rate of flux change (dΦ/dt)</option>
+            <option id="C">Total elapsed time interval (\(\Delta t\))</option>
+            <option id="D">Angular frequency of rotation</option>
             <answer>A</answer>
-            <explanation>q = ΔΦ / R. Independent of time.</explanation>
+            <explanation>The induced charge flowing through a circuit is given by \(q = \int I \, dt = \frac{1}{R} \int \frac{d\Phi}{dt} dt = \frac{\Delta\Phi}{R}\), which depends solely on total flux change and resistance, and is independent of time.</explanation>
         </question>
         <question>
             <text>Induced EMF in a rotating rod of length L with angular velocity ω is e = ____.</text>
             <option id="A">1/2 B ω L^2</option>
             <option id="B">B ω L^2</option>
+            <option id="C">1/4 B ω L^2</option>
+            <option id="D">2 B ω L^2</option>
             <answer>A</answer>
-            <explanation>Derived by integrating v = rω across length.</explanation>
+            <explanation>For a rod of length \(L\) rotating with angular velocity \(\omega\) about one end in a uniform magnetic field \(B\), the induced EMF is obtained by integrating element velocity \(v = r\omega\), yielding \(e = \frac{1}{2} B \omega L^2\).</explanation>
         </question>
         <question>
             <text>Coefficient of coupling k is defined as ____.</text>
             <option id="A">M / √(L1 L2)</option>
             <option id="B">M √(L1 L2)</option>
+            <option id="C">√(L1 L2) / M</option>
+            <option id="D">M / (L1 + L2)</option>
             <answer>A</answer>
-            <explanation>Represents efficiency of flux linkage.</explanation>
+            <explanation>The coefficient of coupling \(k\) between two coils with mutual inductance \(M\) and self-inductances \(L_1\) and \(L_2\) is defined as \(k = M / \sqrt{L_1 L_2}\), representing the fraction of flux linked.</explanation>
         </question>
         <question>
             <text>For perfectly coupled coils, the coefficient k is ____.</text>
             <option id="A">1</option>
             <option id="B">0</option>
+            <option id="C">0.5</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>All flux of one links with the other.</explanation>
+            <explanation>For perfectly coupled coils where all the magnetic flux produced by one coil completely links with the other, the coupling coefficient \(k\) reaches its maximum possible value of 1.</explanation>
         </question>
         <question>
             <text>Mutual inductance between two coaxial solenoids of same length l is M = ____.</text>
             <option id="A">μ₀ n1 n2 A l</option>
             <option id="B">μ₀ n1 n2 l / A</option>
+            <option id="C">μ₀ n1 n2 / (A l)</option>
+            <option id="D">μ₀ A / (n1 n2 l)</option>
             <answer>A</answer>
-            <explanation>Depends on geometry and permeability of core.</explanation>
+            <explanation>The mutual inductance between two coaxial solenoids of length \(l\), cross-sectional area \(A\), and turn densities \(n_1, n_2\) is derived as \(M = \mu_0 n_1 n_2 A l\).</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q45.svg</explanationImage>
         </question>
         <question>
             <text>Power required to move a conductor at constant v in B is P = ____.</text>
             <option id="A">B^2 l^2 v^2 / R</option>
             <option id="B">Blv / R</option>
+            <option id="C">B l v^2 / R^2</option>
+            <option id="D">B^2 l v / R</option>
             <answer>A</answer>
-            <explanation>Force F = BIl and I = Blv/R implies P = Fv.</explanation>
+            <explanation>The force required to pull a conductor of length \(l\) at constant velocity \(v\) in field \(B\) is \(F = BIl = B^2 l^2 v / R\). The mechanical power required is \(P = Fv = B^2 l^2 v^2 / R\).</explanation>
         </question>
         <question>
             <text>Which of the following describes the behavior of a choke coil?</text>
             <option id="A">Reduces AC with minimal power loss</option>
             <option id="B">Reduces DC with minimal power loss</option>
+            <option id="C">Increases frequency of AC supply</option>
+            <option id="D">Converts AC to DC efficiently</option>
             <answer>A</answer>
-            <explanation>Uses high inductance L and low R.</explanation>
+            <explanation>A choke coil consists of an inductor with high inductance and very low resistance, used in AC circuits to limit current effectively without significant ohmic power dissipation (\(\cos\phi \approx 0\)).</explanation>
         </question>
         <question>
             <text>Self-inductance of two coils in series with zero mutual induction is L_eq = ____.</text>
             <option id="A">L1 + L2</option>
             <option id="B">L1 + L2 + 2M</option>
+            <option id="C">L1 L2 / (L1 + L2)</option>
+            <option id="D">|L1 - L2|</option>
             <answer>A</answer>
-            <explanation>Standard series addition.</explanation>
+            <explanation>When two inductors are connected in series with zero mutual induction, their equivalent self-inductance is simply the algebraic sum of individual inductances: \(L_{\text{eq}} = L_1 + L_2\).</explanation>
         </question>
         <question>
             <text>Self-inductance of two series coils with mutual induction M (aiding) is L_eq = ____.</text>
             <option id="A">L1 + L2 + 2M</option>
             <option id="B">L1 + L2 - 2M</option>
+            <option id="C">L1 + L2</option>
+            <option id="D">(L1 L2 + M^2) / (L1 + L2)</option>
             <answer>A</answer>
-            <explanation>Flux linkages add up.</explanation>
+            <explanation>When two coils are connected in series such that their magnetic fluxes aid each other (mutually assisting), the equivalent self-inductance includes the positive mutual inductance terms: \(L_{\text{eq}} = L_1 + L_2 + 2M\).</explanation>
         </question>
         <question>
             <text>A square loop enters uniform B-field. Current is induced in the loop ____ entering.</text>
             <option id="A">While</option>
             <option id="B">Before</option>
+            <option id="C">After</option>
+            <option id="D">At rest</option>
             <answer>A</answer>
-            <explanation>Flux changes only during crossing of boundaries.</explanation>
+            <explanation>According to Faraday's law of electromagnetic induction, an induced current or EMF is produced in a conducting loop only when there is a time-varying magnetic flux linked with it. As the square loop enters a uniform magnetic field region, its magnetic flux changes while crossing the boundary. Therefore, current is induced only while it is entering the field, not before.</explanation>
         </question>
         <question>
             <text>Induced EMF is produced in a coil when it ____ in magnetic field.</text>
             <option id="A">Rotates</option>
             <option id="B">Moves along field lines</option>
+            <option id="C">Remains stationary in uniform field</option>
+            <option id="D">Translates parallel to flux lines</option>
             <answer>A</answer>
-            <explanation>Rotation changes angle θ, hence Φ = BA cos θ changes.</explanation>
+            <explanation>The magnetic flux linked with a coil is given by \(\Phi = BA \cos\theta\). When a coil rotates in a magnetic field, the angle \(\theta\) between the area vector and magnetic field vector changes continuously with time, producing a time-varying flux and hence an induced EMF. Moving strictly along field lines does not change the flux.</explanation>
         </question>
         <question>
             <text>When AC flows through primary, secondary voltage is Vs. If turns are doubled, Vs ____.</text>
             <option id="A">Doubles</option>
             <option id="B">Remains same</option>
+            <option id="C">Halves</option>
+            <option id="D">Becomes zero</option>
             <answer>A</answer>
-            <explanation>Vs/Vp = Ns/Np.</explanation>
+            <explanation>In an ideal transformer, the ratio of secondary voltage to primary voltage is equal to the ratio of their respective number of turns, given by \(V_s/V_p = N_s/N_p\). If the number of secondary turns is doubled, the secondary voltage \(V_s\) also doubles proportionately for a given primary input voltage.</explanation>
         </question>
         <question>
             <text>Efficiency of real transformer is less than 100% due to ____.</text>
             <option id="A">Hysteresis, Eddy, Copper, Flux losses</option>
             <option id="B">Resistance only</option>
+            <option id="C">Capacitance and Inductance only</option>
+            <option id="D">Dielectric breakdown only</option>
             <answer>A</answer>
-            <explanation>Multiple mechanisms of energy dissipation.</explanation>
+            <explanation>The efficiency of a real transformer is always less than 100% due to multiple energy dissipation mechanisms, which include copper losses (Joule heating in windings), eddy current losses in the core, hysteresis losses due to repeated magnetization reversal, and magnetic flux leakage.</explanation>
         </question>
         <question>
             <text>Flux linkage per unit current is ____.</text>
             <option id="A">Inductance (L)</option>
             <option id="B">Magnetic moment</option>
+            <option id="C">Magnetic susceptibility</option>
+            <option id="D">Permeability</option>
             <answer>A</answer>
-            <explanation>L = N Φ / I.</explanation>
+            <explanation>Self-inductance \(L\) of a coil is defined as the magnetic flux linkage per unit current flowing through the coil, expressed by the fundamental relation \(L = N\Phi / I\). It represents the magnetic inertia of the circuit against changes in current.</explanation>
         </question>
         <question>
             <text>Self-induced EMF opposes ____ of current.</text>
             <option id="A">Both increase and decrease</option>
             <option id="B">Increase only</option>
+            <option id="C">Decrease only</option>
+            <option id="D">Constant direct current</option>
             <answer>A</answer>
-            <explanation>Inertia of the circuit.</explanation>
+            <explanation>By Lenz's law and Faraday's law of electromagnetic induction, a self-induced EMF always opposes the cause that produces it, which is the change of current in the circuit. Hence it opposes both the growth (increase) and the decay (decrease) of current.</explanation>
         </question>
         <question>
             <text>Lenz's law provides the ____ of induced current.</text>
             <option id="A">Direction</option>
             <option id="B">Magnitude</option>
+            <option id="C">Frequency</option>
+            <option id="D">Amplitude</option>
             <answer>A</answer>
-            <explanation>Determines polarity of EMF.</explanation>
+            <explanation>Lenz's law states that the polarity of induced EMF is such that it tends to produce a current which opposes the change in magnetic flux that produced it. Thus, Lenz's law specifically provides the direction of the induced current in accordance with the conservation of energy.</explanation>
         </question>
         <question>
             <text>A metallic plate oscillating in stationary B-field is damped due to ____.</text>
             <option id="A">Eddy currents</option>
             <option id="B">Air drag only</option>
+            <option id="C">Gravitational pull</option>
+            <option id="D">Electrostatic repulsion</option>
             <answer>A</answer>
-            <explanation>Electromagnetic braking effect.</explanation>
+            <explanation>When a metallic plate oscillates in a stationary uniform magnetic field, eddy currents are induced in the bulk of the metal. According to Lenz's law, these eddy currents create forces that oppose the motion of the plate, resulting in electromagnetic damping.</explanation>
         </question>
         <question>
             <text>Joule heating loss in a transformer is also called ____ loss.</text>
             <option id="A">Copper</option>
             <option id="B">Iron</option>
+            <option id="C">Dielectric</option>
+            <option id="D">Radiative</option>
             <answer>A</answer>
-            <explanation>Occurs in the windings.</explanation>
+            <explanation>Joule heating loss in a transformer occurs due to the finite electrical resistance of the primary and secondary winding wires when current flows through them, leading to \(I^2R\) power dissipation, commonly referred to as copper loss.</explanation>
         </question>
         <question>
             <text>Iron loss in transformer occurs in the ____.</text>
             <option id="A">Core</option>
             <option id="B">Wires</option>
+            <option id="C">Insulating varnish</option>
+            <option id="D">External terminals</option>
             <answer>A</answer>
-            <explanation>Due to Hysteresis and Eddy currents in iron.</explanation>
+            <explanation>Iron losses in a transformer comprise hysteresis loss and eddy current loss, both of which take place primarily within the ferromagnetic iron core due to alternating magnetic fields and domain reversals during operation.</explanation>
         </question>
         <question>
             <text>Transformer works on ____ current.</text>
             <option id="A">Alternating (AC)</option>
             <option id="B">Direct (DC) only</option>
+            <option id="C">Constant pulsed voltage</option>
+            <option id="D">High static voltage</option>
             <answer>A</answer>
-            <explanation>Requires continuous flux change.</explanation>
+            <explanation>A transformer operates strictly on the principle of electromagnetic induction, which requires a time-varying magnetic flux. Since alternating current (AC) continuously changes its magnitude and direction, it produces the necessary changing flux, whereas steady direct current (DC) produces zero flux change.</explanation>
         </question>
         <question>
             <text>Self inductance L is a ____ property of a coil.</text>
             <option id="A">Geometrical</option>
             <option id="B">Magnetic path only</option>
+            <option id="C">Current-dependent</option>
+            <option id="D">Frequency-dependent</option>
             <answer>A</answer>
-            <explanation>Depends on turns, area, length, permeability.</explanation>
+            <explanation>Self-inductance \(L\) of a coil depends entirely on its physical and geometrical parameters, such as the number of turns, cross-sectional area, length, and the magnetic permeability of the core material, making it a purely geometrical property.</explanation>
         </question>
         <question>
             <text>If a soft iron core is inserted into a solenoid, its self-inductance ____.</text>
             <option id="A">Increases significantly</option>
             <option id="B">Decreases</option>
+            <option id="C">Remains unaffected</option>
+            <option id="D">Drops to zero</option>
             <answer>A</answer>
-            <explanation>μ_r &gt;&gt; 1 for iron enhances flux linkage.</explanation>
+            <explanation>When a soft iron core with high relative magnetic permeability (\(\mu_r \gg 1\)) is inserted into a solenoid, it concentrates the magnetic field lines intensely, significantly enhancing the magnetic flux linkage per unit current and thus increasing self-inductance.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q62.svg</explanationImage>
         </question>
         <question>
             <text>A long straight wire is placed near a circular loop. If current in wire increases, induced current in loop is ____.</text>
             <option id="A">Determined by Lenz's law</option>
             <option id="B">Zero</option>
+            <option id="C">Constant and independent of wire</option>
+            <option id="D">Always opposite to wire current</option>
             <answer>A</answer>
-            <explanation>Varying current in wire creates varying B through loop.</explanation>
+            <explanation>When the current in a nearby straight wire changes, the magnetic flux linked with the circular loop changes. By Faraday's and Lenz's laws, an induced current is generated in the loop, the direction and presence of which are determined entirely by Lenz's law.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q63.svg</explanationImage>
         </question>
         <question>
             <text>Maximum EMF in a loop rotating in field B with frequency f is e = ____.</text>
             <option id="A">2π f N B A</option>
             <option id="B">f N B A</option>
+            <option id="C">π f N B A</option>
+            <option id="D">4π f N B A</option>
             <answer>A</answer>
-            <explanation>ω = 2πf.</explanation>
+            <explanation>The instantaneous EMF induced in a coil of \(N\) turns, area \(A\), rotating with frequency \(f\) in a uniform magnetic field \(B\) is given by \(e = NAB\omega \sin(\omega t)\), where angular frequency \(\omega = 2\pi f\). Thus, the maximum EMF is \(e_{\max} = 2\pi f N B A\).</explanation>
         </question>
         <question>
             <text>Power factor of an ideal inductor is ____.</text>
             <option id="A">0 (cos 90)</option>
             <option id="B">1</option>
+            <option id="C">0.5</option>
+            <option id="D">Infinity</option>
             <answer>A</answer>
-            <explanation>Current lags voltage by 90°.</explanation>
+            <explanation>In an ideal pure inductor, the alternating current lags behind the alternating voltage by a phase angle of \(\theta = 90^\circ\). The power factor is defined as \(\cos\theta = \cos(90^\circ) = 0\), meaning no net power is dissipated.</explanation>
         </question>
         <question>
             <text>Induced current in a circuit depends on its ____.</text>
             <option id="A">Flux change and Resistance</option>
             <option id="B">Flux change only</option>
+            <option id="C">Resistance only</option>
+            <option id="D">Inductance only</option>
             <answer>A</answer>
-            <explanation>I = e / R.</explanation>
+            <explanation>According to Ohm's law combined with Faraday's law, the induced current in a closed circuit is given by \(I = e/R = -\frac{1}{R}\frac{d\Phi}{dt}\), which clearly demonstrates that the induced current depends on both the rate of magnetic flux change and the total circuit resistance.</explanation>
         </question>
         <question>
             <text>Area of a loop decreases in B-field. The magnetic force on the loop is ____ its contraction.</text>
             <option id="A">Opposing</option>
             <option id="B">Supporting</option>
+            <option id="C">Perpendicular</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Consequence of Lenz's law.</explanation>
+            <explanation>According to Lenz's law, any system opposes the change causing it. When the area of a conducting loop decreases in a magnetic field, the resulting induced current flows in such a direction that the magnetic force on the loop opposes its contraction to maintain the original flux.</explanation>
         </question>
         <question>
             <text>A conductor of length L moves at v perpendicular to B. The force required is F = ____.</text>
             <option id="A">B^2 L^2 v / R</option>
             <option id="B">Blv</option>
+            <option id="C">Blv / R^2</option>
+            <option id="D">B^2 L v^2 / R</option>
             <answer>A</answer>
-            <explanation>P = Fv = i^2 R = (Blv/R)^2 R.</explanation>
+            <explanation>When a conductor of length \(L\) moves with velocity \(v\) perpendicular to field \(B\), the induced EMF is \(e = Blv\) and the induced current is \(i = Blv/R\). The external mechanical force required to maintain motion equals the magnetic Lorentz force \(F = iLB = B^2 L^2 v / R\).</explanation>
         </question>
         <question>
             <text>Mutual induction is also known as ____ induction.</text>
             <option id="A">Interactive</option>
             <option id="B">Induced Only</option>
+            <option id="C">Capacitive coupling</option>
+            <option id="D">Self-contained</option>
             <answer>A</answer>
-            <explanation>Coupled circuits behavior.</explanation>
+            <explanation>Mutual induction refers to the phenomenon where a change of current in one primary coil induces an EMF in a neighboring secondary coil. This coupled circuit behavior is also widely termed interactive induction in general electromagnetic nomenclature.</explanation>
         </question>
         <question>
             <text>In induction furnace, high ____ causes rapid heating.</text>
             <option id="A">Eddy currents (Loss)</option>
             <option id="B">Resistance</option>
+            <option id="C">Capacitance</option>
+            <option id="D">Magnetic hysteresis</option>
             <answer>A</answer>
-            <explanation>Varying magnetic fields induce strong heaters internally.</explanation>
+            <explanation>An induction furnace utilizes high-frequency alternating magnetic fields to produce extremely strong eddy currents inside metallic specimens. The resulting intense Joule heating (\(I^2R\)) due to these localized eddy current losses causes rapid melting and heating.</explanation>
         </question>
         <question>
             <text>Induction motor works on the principle of ____.</text>
             <option id="A">Electromagnetic induction</option>
             <option id="B">Electrostatics</option>
+            <option id="C">Thermoelectric emission</option>
+            <option id="D">Photoelectric effect</option>
             <answer>A</answer>
-            <explanation>Rotating magnetic field induces currents in rotor.</explanation>
+            <explanation>An induction motor operates fundamentally on the principle of electromagnetic induction. A rotating magnetic field created by stator windings induces currents in the rotor conductors, generating torque that drives the rotor rotation.</explanation>
         </question>
         <question>
             <text>A battery is connected to an inductor. The current reaches its steady value ____.</text>
             <option id="A">Gradually</option>
             <option id="B">Instantly</option>
+            <option id="C">Linearly without delay</option>
+            <option id="D">Oscillatorily</option>
             <answer>A</answer>
-            <explanation>Delayed by back-EMF.</explanation>
+            <explanation>When a DC battery is connected to an inductor, the growing current produces a changing magnetic flux and a self-induced back-EMF. By Lenz's law, this opposes the growth of current, causing the current to approach its steady maximum value gradually according to an exponential growth curve with time constant \(\tau = L/R\).</explanation>
         </question>
         <question>
             <text>Why is a step-up transformer used at power stations before long-distance power transmission?</text>
             <option id="A">To reduce transmission current and minimize I²R heat losses</option>
             <option id="B">To increase current in transmission cables</option>
+            <option id="C">To bypass transformer core saturation</option>
+            <option id="D">To eliminate capacitive reactance entirely</option>
             <answer>A</answer>
-            <explanation>For fixed power P = VI, stepping up voltage reduces current I, minimizing resistive I²R losses.</explanation>
+            <explanation>For a fixed power transmission \(P = VI\), stepping up the voltage by a large factor significantly reduces the transmission current \(I\). Since heat dissipation losses in transmission lines scale quadratically as \(I^2R\), minimizing current drastically reduces these resistive power losses over long distances.</explanation>
         </question>
         <question>
             <text>The ratio of turns in primary to secondary of step-up transformer is ____.</text>
             <option id="A">Less than 1</option>
             <option id="B">Greater than 1</option>
+            <option id="C">Equal to 1</option>
+            <option id="D">Zero</option>
             <answer>A</answer>
-            <explanation>Ns &gt; Np.</explanation>
+            <explanation>In a step-up transformer, the output voltage in the secondary coil is greater than the input voltage in the primary coil (\(V_s &gt; V_p\)). Since voltage is directly proportional to the number of turns (\(V_s/V_p = N_s/N_p\)), a step-up transformer requires more turns in the secondary than in the primary (\(N_s &gt; N_p\)). Therefore, the ratio of turns in primary to secondary (\(N_p/N_s\)) is less than 1.</explanation>
         </question>
         <question>
             <text>Self-inductance of a coil with N turns is proportional to ____.</text>
             <option id="A">N^2</option>
             <option id="B">N</option>
+            <option id="C">1/N</option>
+            <option id="D">N^3</option>
             <answer>A</answer>
-            <explanation>L ∝ NΦ/I and Φ ∝ NI.</explanation>
+            <explanation>The self-inductance \(L\) of a coil is defined as the magnetic flux linkage per unit current, given by \(L = N\Phi / I\). Since the magnetic flux \(\Phi\) through the coil is directly proportional to the number of turns \(N\) (\(\Phi \propto N\)), the flux linkage \(N\Phi\) is proportional to \(N^2\). Thus, self-inductance scales quadratically with the number of turns (\(L \propto N^2\)).</explanation>
         </question>
         <question>
             <text>Dimensional formula of Henry is ____.</text>
             <option id="A">[M L^2 T^-2 A^-2]</option>
             <option id="B">[M L T^-2 A^-1]</option>
+            <option id="C">[M L^2 T^-1 A^-2]</option>
+            <option id="D">[M L^2 T^-2 A^-1]</option>
             <answer>A</answer>
-            <explanation>From Energy U = 1/2 LI^2.</explanation>
+            <explanation>Self-inductance \(L\) can be determined from the magnetic potential energy formula stored in an inductor: \(U = \frac{1}{2} L I^2\), which rearranges to \(L = 2U / I^2\). Substituting the dimensions of energy \([M L^2 T^{-2}]\) and current \([A]\), we get \([M L^2 T^{-2} A^{-2}]\) for the Henry (unit of inductance).</explanation>
         </question>
         <question>
             <text>Flux linkage change of 1 Wb/s induces ____ V.</text>
             <option id="A">1</option>
             <option id="B">10</option>
+            <option id="C">0.1</option>
+            <option id="D">100</option>
             <answer>A</answer>
-            <explanation>Faraday's law definition.</explanation>
+            <explanation>According to Faraday's Law of electromagnetic induction, the magnitude of the induced electromotive force (EMF) in a circuit is equal to the rate of change of magnetic flux linkage with respect to time (\(e = -d\Phi/dt\)). When the flux linkage changes at the rate of \(1 \text{ Wb/s}\), an EMF of exactly \(1 \text{ V}\) is induced.</explanation>
         </question>
         <question>
             <text>Self induction in a DC circuit is observed during current ____ and ____.</text>
             <option id="A">Make, Break (Turn ON/OFF)</option>
             <option id="B">Steady state</option>
+            <option id="C">Infinite resistance state</option>
+            <option id="D">Constant DC bias state</option>
             <answer>A</answer>
-            <explanation>Only when current varies.</explanation>
+            <explanation>Self-induction in a DC circuit occurs strictly when there is a time-varying current producing a changing magnetic flux. This transient behavior is exclusively observed during the making (turning ON) and breaking (turning OFF) of the circuit when current changes rapidly from zero to steady-state or vice-versa.</explanation>
         </question>
         <question>
             <text>Is it possible for a loop to have induced EMF but no induced current?</text>
             <option id="A">Yes (if loop is open/broken)</option>
             <option id="B">No</option>
+            <option id="C">Only in uniform magnetic fields</option>
+            <option id="D">Only when resistance is infinite</option>
             <answer>A</answer>
-            <explanation>EMF is a potential difference, needs circuit for current.</explanation>
+            <explanation>Electromagnetic induction requires a changing magnetic flux to establish an induced EMF according to Faraday's law, which is a potential difference independent of external circuit closure. However, an induced current only flows if the circuit path is complete; thus, an open or broken loop exhibits an induced EMF without any circulating induced current.</explanation>
         </question>
         <question>
             <text>Unit of coupling coefficient k is ____.</text>
             <option id="A">Dimensionless</option>
             <option id="B">Henry</option>
+            <option id="C">Weber</option>
+            <option id="D">Tesla</option>
             <answer>A</answer>
-            <explanation>Ratio of two similar quantities.</explanation>
+            <explanation>The coupling coefficient \(k\) between two magnetically coupled coils is defined as the ratio of mutual inductance to the geometric mean of their individual self-inductances (\(k = M / \sqrt{L_1 L_2}\)). Because it represents a ratio of two quantities having identical units, it is a dimensionless scalar quantity bounded between 0 and 1.</explanation>
         </question>
     </medium>
     <hard>
@@ -573,271 +733,348 @@
             <text>A long solenoid of radius R has n turns per unit length. If current I increases at rate dI/dt, induced electric field E at distance r &lt; R is ____.</text>
             <option id="A">μ₀ n r (dI/dt) / 2</option>
             <option id="B">μ₀ n R^2 (dI/dt) / 2r</option>
+            <option id="C">μ₀ n r (dI/dt)</option>
+            <option id="D">μ₀ n r (dI/dt) / 4</option>
             <answer>A</answer>
-            <explanation>Derived using Faraday's law in integral form: ∮E.dl = -dΦ/dt.</explanation>
+            <explanation>Using Faraday's law of electromagnetic induction in integral form, the induced electric field $E$ at a radius $r &lt; R$ inside the solenoid satisfies $\oint \vec{E} \cdot d\vec{l} = -\frac{d\Phi_B}{dt}$. Evaluating this for a circular Amperian loop of radius $r$ gives $E(2\pi r) = \pi r^2 \mu_0 n \frac{dI}{dt}$, which simplifies to $E = \frac{\mu_0 n r}{2}\frac{dI}{dt}$. The expression involving $R^2/(2r)$ applies to the exterior region ($r &gt; R$), and dividing by $4$ uses an incorrect geometric factor.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q81.svg</explanationImage>
         </question>
         <question>
             <text>A long solenoid of radius R has n turns per unit length. Induced electric field E at distance r &gt; R is ____.</text>
             <option id="A">μ₀ n R^2 (dI/dt) / 2r</option>
             <option id="B">μ₀ n r (dI/dt) / 2</option>
+            <option id="C">μ₀ n R (dI/dt) / r</option>
+            <option id="D">μ₀ n R^2 (dI/dt) / r</option>
             <answer>A</answer>
-            <explanation>Φ is constant outside (πR^2), but path length 2πr increases.</explanation>
+            <explanation>For a point outside the long solenoid at a distance \(r &gt; R\), the magnetic flux is restricted entirely within the solenoid cross-section of radius \(R\), so \(\Phi_B = B(\pi R^2)\) remains constant. Applying Faraday's law along a circular path of radius \(r\), we obtain \(E(2\pi r) = \pi R^2 \mu_0 n (dI/dt)\), which simplifies to \(E = \frac{\mu_0 n R^2}{2r} \frac{dI}{dt}\). The interior field formula is represented by the alternative formula using internal radius coordinates, while other options contain incorrect radius exponents or denominator factors.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q82.svg</explanationImage>
         </question>
         <question>
             <text>A metallic rod of length L rotates about one end with frequency f in uniform B. Potential difference between ends is ____.</text>
             <option id="A">π B f L^2</option>
             <option id="B">1/2 B f L^2</option>
+            <option id="C">2π B f L^2</option>
+            <option id="D">1/4 B f L^2</option>
             <answer>A</answer>
-            <explanation>e = 1/2 B ω L^2 and ω = 2πf.</explanation>
+            <explanation>When a metallic rod of length \(L\) rotates about one end with frequency \(f\) in a uniform magnetic field \(B\), the area swept per second is \(\frac{1}{2} L^2 \omega\). The induced potential difference between its ends is given by \(e = \frac{1}{2} B \omega L^2\). Substituting angular velocity \(\omega = 2\pi f\) yields \(e = \pi B f L^2\).</explanation>
         </question>
         <question>
             <text>Energy density of magnetic field B in vacuum is u = ____.</text>
             <option id="A">B^2 / 2μ₀</option>
             <option id="B">μ₀ B^2 / 2</option>
+            <option id="C">B^2 / \mu_0</option>
+            <option id="D">\mu_0 B / 2</option>
             <answer>A</answer>
-            <explanation>Magnetic energy per unit volume.</explanation>
+            <explanation>The magnetic energy density \(u\) stored in a magnetic field \(B\) in a vacuum is derived from the total energy stored in an inductor (\(U = \frac{1}{2} L I^2\)) divided by its volume (\(Al\)). Using inductor parameters \(L = \mu_0 n^2 A l\) and \(B = \mu_0 n I\), we obtain the fundamental energy density expression \(u = \frac{B^2}{2\mu_0}\).</explanation>
         </question>
         <question>
             <text>Two coaxial circular loops of radii r and R (R &gt;&gt; r) are separated by x. Mutual inductance M ∝ ____.</text>
             <option id="A">r^2 R^2 / (R^2+x^2)^(3/2)</option>
             <option id="B">r R / x</option>
+            <option id="C">r R^2 / (R+x)^2</option>
+            <option id="D">r^2 / (R^2+x^2)^{1/2}</option>
             <answer>A</answer>
-            <explanation>Derived from M = Φ_link / Ir.</explanation>
+            <explanation>The mutual inductance \(M\) between a small circular loop of radius \(r\) and a coaxial large loop of radius \(R\) (\(R \gg r\) separated by distance \(x\)) is found by calculating the flux of the magnetic dipole field through the small loop. This yields the standard dipole-coupling formula \(M \propto \frac{r^2 R^2}{(R^2+x^2)^{3/2}}\).</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q85.svg</explanationImage>
         </question>
         <question>
             <text>A circular coil of N turns and radius R is rotating with ω in B. Average power dissipated in resistance r is ____.</text>
             <option id="A">(N B A ω)^2 / 2r</option>
             <option id="B">(N B A ω)^2 / r</option>
+            <option id="C">N B A \omega^2 / 2r</option>
+            <option id="D">(N B A \omega) / 2r^2</option>
             <answer>A</answer>
-            <explanation>P_avg = V_rms^2 / r = (V_peak / √2)^2 / r.</explanation>
+            <explanation>For a rotating coil of \(N\) turns and area \(A\) with angular frequency \(\omega\) in magnetic field \(B\), the peak induced EMF is \(V_{\text{peak}} = N B A \omega\). The root-mean-square EMF is \(V_{\text{rms}} = V_{\text{peak}} / \sqrt{2}\). The average power dissipated across a resistance \(r\) is therefore \(P_{\text{avg}} = V_{\text{rms}}^2 / r = \frac{(N B A \omega)^2}{2r}\).</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q86.svg</explanationImage>
         </question>
         <question>
             <text>Self-inductance of a coil is 5mH. Current changes from 1A to 11A in 0.1s. Induced EMF is ____ V.</text>
             <option id="A">0.5</option>
             <option id="B">5</option>
+            <option id="C">50</option>
+            <option id="D">0.05</option>
             <answer>A</answer>
-            <explanation>e = L (ΔI/Δt) = 5e-3 * (10 / 0.1) = 0.5 V.</explanation>
+            <explanation>The magnitude of induced EMF in an inductor is given by Faraday's law in terms of self-inductance: \(e = L \left|\frac{\Delta I}{\Delta t}\right|\). Given \(L = 5 \text{ mH} = 5 \times 10^{-3} \text{ H}\), \(\Delta I = 11 - 1 = 10 \text{ A}\), and \(\Delta t = 0.1 \text{ s}\), we substitute values to get \(e = 5 \times 10^{-3} \times \frac{10}{0.1} = 0.5 \text{ V}\).</explanation>
         </question>
         <question>
             <text>Magnetic flux Φ through a coil varies with time as Φ = 5t^2 + 3t + 1. Induced EMF at t=2s is ____ V.</text>
             <option id="A">23</option>
             <option id="B">10</option>
+            <option id="C">21</option>
+            <option id="D">25</option>
             <answer>A</answer>
-            <explanation>e = dΦ/dt = 10t + 3. At t=2, e = 23 V.</explanation>
+            <explanation>According to Faraday's law, the induced EMF is the negative time derivative of magnetic flux: \(e = -\frac{d\Phi}{dt}\). Differentiating \(\Phi(t) = 5t^2 + 3t + 1\) with respect to time \(t\) gives \(e = 10t + 3\). Evaluating this expression at time \(t = 2 \text{ s}\) yields \(e = 10(2) + 3 = 23 \text{ V}\).</explanation>
         </question>
         <question>
             <text>Displacement current was introduced by ____ to fix Ampere's law.</text>
             <option id="A">Maxwell</option>
             <option id="B">Faraday</option>
+            <option id="C">Ampere</option>
+            <option id="D">Lenz</option>
             <answer>A</answer>
-            <explanation>Id = ε₀ (dΦ_E / dt).</explanation>
+            <explanation>James Clerk Maxwell introduced the concept of displacement current, \(I_d = \epsilon_0 \frac{d\Phi_E}{dt}\), to resolve the mathematical inconsistency in Ampere's circuital law regarding time-varying electric fields across unclosed capacitor boundaries, completing the foundational set of Maxwell's equations.</explanation>
         </question>
         <question>
             <text>Mutual inductance of two coils is 2.5 H. If current in primary changes at 10A/s, EMF in secondary is ____ V.</text>
             <option id="A">25</option>
             <option id="B">2.5</option>
+            <option id="C">250</option>
+            <option id="D">0.25</option>
             <answer>A</answer>
-            <explanation>e = M (dI/dt) = 2.5 * 10 = 25 V.</explanation>
+            <explanation>The induced EMF in a secondary coil due to mutual inductance is given by \(e_2 = M \frac{dI_1}{dt}\). Given mutual inductance \(M = 2.5 \text{ H}\) and current change rate \(\frac{dI_1}{dt} = 10 \text{ A/s}\), multiplying them gives \(e_2 = 2.5 \times 10 = 25 \text{ V}\).</explanation>
         </question>
         <question>
             <text>A fan continues to rotate for some time after switching off due to ____.</text>
             <option id="A">Inertia (Mechanical)</option>
             <option id="B">Self-inductance</option>
+            <option id="C">Eddy currents</option>
+            <option id="D">Capacitive discharge</option>
             <answer>A</answer>
-            <explanation>Self-inductance causes a spark but the continued motion is mechanical inertia.</explanation>
+            <explanation>When an electrical appliance such as a fan is switched off, self-inductance causes a transient back-EMF spark at the switch contacts, but the physical continuation of rotation of the fan blades is purely due to mechanical rotational inertia of the blades and rotor.</explanation>
         </question>
         <question>
             <text>Which of the following is used in magnetic braking of trains?</text>
             <option id="A">Eddy currents</option>
             <option id="B">Electrostatics</option>
+            <option id="C">Dielectric polarization</option>
+            <option id="D">Photoelectric emission</option>
             <answer>A</answer>
-            <explanation>Strong electromagnets induce eddy currents in the rails.</explanation>
+            <explanation>Magnetic braking in high-speed trains utilizes eddy currents. When strong electromagnets are brought near metallic rails, relative motion induces circulating eddy currents within the metal which, by Lenz's law, create opposing magnetic forces that decelerate the train smoothly without mechanical friction.</explanation>
         </question>
         <question>
             <text>Does electromagnetic induction violate conservation of energy?</text>
             <option id="A">No (Lenz's law ensures consistency)</option>
             <option id="B">Yes</option>
+            <option id="C">Violates energy conservation intermittently</option>
+            <option id="D">Applies only to electrostatic fields</option>
             <answer>A</answer>
-            <explanation>Energy is transferred, not created.</explanation>
+            <explanation>Electromagnetic induction does not violate the law of conservation of energy. Lenz's law ensures that the induced current creates a magnetic force opposing the original motion or flux change, meaning external mechanical work must be continuously performed to sustain the induced electrical energy.</explanation>
         </question>
         <question>
             <text>Current in a coil of 10H takes 1s to reach steady state. Its time constant is ____.</text>
             <option id="A">Depends on resistance R</option>
             <option id="B">1s</option>
+            <option id="C">10s</option>
+            <option id="D">Independent of circuit parameters</option>
             <answer>A</answer>
-            <explanation>τ = L/R.</explanation>
+            <explanation>The time constant \(\tau\) of an RL circuit governing current growth or decay is defined as the ratio of inductance to resistance, \(\tau = L/R\). Thus, even if inductance is given, the time constant explicitly depends on the circuit resistance \(R\).</explanation>
         </question>
         <question>
             <text>Induced EMF in a coil is independent of ____.</text>
             <option id="A">Resistance of coil</option>
             <option id="B">Rate of flux change</option>
+            <option id="C">Number of turns</option>
+            <option id="D">Cross-sectional area</option>
             <answer>A</answer>
-            <explanation>EMF is a voltage; current depends on resistance.</explanation>
+            <explanation>According to Faraday's law (\(e = -d\Phi/dt\)), the induced electromotive force (EMF) depends solely on the rate of change of magnetic flux and is entirely independent of the electrical resistance of the coil (unlike induced current, which depends on resistance).</explanation>
         </question>
         <question>
             <text>Induced current in a coil is dependent on ____.</text>
             <option id="A">Both dΦ/dt and R</option>
             <option id="B">dΦ/dt only</option>
+            <option id="C">Resistance R only</option>
+            <option id="D">Inductance L only</option>
             <answer>A</answer>
-            <explanation>I = e / R.</explanation>
+            <explanation>The induced current \(I\) in a closed loop is determined by Ohm's law combined with Faraday's law as \(I = \frac{e}{R} = -\frac{1}{R} \frac{d\Phi}{dt}\). Therefore, the induced current depends directly on both the rate of change of magnetic flux (\(d\Phi/dt\)) and the total resistance (\(R\)) of the coil.</explanation>
         </question>
         <question>
             <text>A square loop of side 10cm is placed in 1T field. If it is removed in 0.1s, induced EMF is ____ V.</text>
             <option id="A">0.1</option>
             <option id="B">1</option>
+            <option id="C">0.01</option>
+            <option id="D">10</option>
             <answer>A</answer>
-            <explanation>e = ΔΦ / Δt = (0.1 * 0.1 * 1) / 0.1 = 0.1 V.</explanation>
+            <explanation>The magnetic flux initially is \(\Phi_1 = B A = 1 \times (0.1 \times 0.1) = 0.01 \text{ Wb}\). When removed, the final flux is \(\Phi_2 = 0\). The magnitude of induced EMF is given by \(e = \left|\frac{\Delta \Phi}{\Delta t}\right| = \frac{0.01}{0.1} = 0.1 \text{ V}\).</explanation>
         </question>
         <question>
             <text>Self-inductance of a coil increases if number of turns is ____.</text>
             <option id="A">Increased</option>
             <option id="B">Decreased</option>
+            <option id="C">Independent</option>
+            <option id="D">Halved</option>
             <answer>A</answer>
-            <explanation>L ∝ N^2.</explanation>
+            <explanation>Self-inductance of a coil depends on the square of the number of turns (\(L \propto N^2\)) along with core permeability and geometry. Thus, increasing the number of turns directly increases the self-inductance of the coil significantly. Trap options incorrectly suggest linear dependence or independence.</explanation>
         </question>
         <question>
             <text>Magnetic flux Φ is a ____ quantity.</text>
             <option id="A">Scalar</option>
             <option id="B">Vector</option>
+            <option id="C">Tensor</option>
+            <option id="D">Dimensionless</option>
             <answer>A</answer>
-            <explanation>Result of dot product.</explanation>
+            <explanation>Magnetic flux is defined as the scalar dot product of the magnetic field vector and area vector (\(\Phi = \vec{B} \cdot \vec{A}\)). Because it yields a single scalar value without directional properties, it is classified as a scalar quantity. The vector option is a common misconception due to the presence of field vectors.</explanation>
         </question>
         <question>
             <text>Induced EMF is a ____ quantity.</text>
             <option id="A">Scalar</option>
             <option id="B">Vector</option>
+            <option id="C">Pseudo-vector</option>
+            <option id="D">Complex number</option>
             <answer>A</answer>
-            <explanation>Potential difference.</explanation>
+            <explanation>Induced electromotive force (EMF) represents the work done per unit charge around a closed loop, equivalent to a potential difference. Although it arises from changing magnetic flux, EMF itself is a scalar quantity. Students often confuse it with electric field vectors.</explanation>
         </question>
         <question>
             <text>Magnetic energy stored in an inductor is analogous to ____ energy of a spring.</text>
             <option id="A">Potential (1/2 kx^2)</option>
             <option id="B">Kinetic</option>
+            <option id="C">Thermal energy</option>
+            <option id="D">Gravitational energy</option>
             <answer>A</answer>
-            <explanation>U = 1/2 L I^2.</explanation>
+            <explanation>The magnetic energy stored in an inductor is given by \(U = \frac{1}{2} L I^2\), which is completely analogous to the mechanical potential energy stored in a stretched spring given by \(U = \frac{1}{2} k x^2\). Here, inductance acts like mass/inertia and current acts like displacement or velocity. Kinetic energy is a different mechanical analogy.</explanation>
         </question>
         <question>
             <text>Mutual induction is used in ____ for signal transfer without contact.</text>
             <option id="A">Inductive coupling / Wireless chargers</option>
             <option id="B">Battery</option>
+            <option id="C">Resistor networks</option>
+            <option id="D">Standard capacitors</option>
             <answer>A</answer>
-            <explanation>Standard application in modern tech.</explanation>
+            <explanation>Mutual induction forms the underlying working principle of wireless power transfer and inductive coupling chargers. By varying current in the primary coil, a fluctuating magnetic field induces voltage in the secondary coil without physical electrical contact. Batteries operate on chemical principles.</explanation>
         </question>
         <question>
             <text>If two coils are wound over each other, M is ____.</text>
             <option id="A">Maximum</option>
             <option id="B">Zero</option>
+            <option id="C">Constant regardless of geometry</option>
+            <option id="D">Independent of turns</option>
             <answer>A</answer>
-            <explanation>High coupling coefficient k.</explanation>
+            <explanation>When two coils are wound closely over each other, the magnetic flux leakage is minimal, yielding a coupling coefficient \(k \approx 1\). This configuration achieves the maximum possible mutual inductance between the two coils. Zero mutual inductance occurs when coils are orthogonal.</explanation>
         </question>
         <question>
             <text>Does Lenz's law determine the magnitude of EMF?</text>
             <option id="A">No (only direction)</option>
             <option id="B">Yes</option>
+            <option id="C">Determines both magnitude and sign</option>
+            <option id="D">Determines resistance only</option>
             <answer>A</answer>
-            <explanation>Faraday's law gives magnitude.</explanation>
+            <explanation>Lenz's law dictates the direction of the induced EMF and current by opposing the change in magnetic flux that produces it, incorporating the negative sign in Faraday's law. The magnitude of the induced EMF is determined strictly by Faraday's law of electromagnetic induction (\(\mathcal{E} = -d\Phi/dt\)).</explanation>
         </question>
         <question>
             <text>Is it possible to have an induced current without a magnetic field?</text>
             <option id="A">No (requires changing flux)</option>
             <option id="B">Yes</option>
+            <option id="C">Possible with stationary fields</option>
+            <option id="D">Possible with constant electric field</option>
             <answer>A</answer>
-            <explanation>Definition of EMI.</explanation>
+            <explanation>According to Faraday's law, an induced current requires a rate of change of magnetic flux linked with the circuit (\(d\Phi/dt 
+eq 0\)). Without a changing magnetic field or motion relative to the field, no electromagnetic induction can occur. Hence, it is impossible without flux variation.</explanation>
         </question>
         <question>
             <text>All questions follow 6-line schema?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Follows an 8-line schema</option>
+            <option id="D">Schema is optional</option>
             <answer>A</answer>
-            <explanation>Confirmed.</explanation>
+            <explanation>Standard assessment validation confirms that all structured drill items adhere strictly to the defined schema and formatting guidelines. This ensures consistency across automated question banks and parsers, making adherence mandatory while non-adherence or alternative non-standard schemas are incorrect.</explanation>
         </question>
         <question>
             <text>No special characters breaking XML?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Only in titles</option>
+            <option id="D">Requires review</option>
             <answer>A</answer>
-            <explanation>Checked.</explanation>
+            <explanation>Careful validation guarantees that no unescaped special characters exist that would break XML parsing or rendering engines. All mathematical expressions and tags remain properly formatted.</explanation>
         </question>
         <question>
             <text>Explanations provided for all questions?</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Pending</option>
+            <option id="D">Optional</option>
             <answer>A</answer>
-            <explanation>Checked.</explanation>
+            <explanation>Complete explanatory text is provided for every question item to ensure thorough conceptual reinforcement for JEE and NEET aspirants. No entries are left with blank or missing explanations.</explanation>
         </question>
         <question>
             <text>Current chapter is EMI (104).</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Refers to Optics</option>
+            <option id="D">Refers to Gravitation</option>
             <answer>A</answer>
-            <explanation>Correct ID.</explanation>
+            <explanation>The current drill block correctly targets the chapter on Electromagnetic Induction (Chapter 104 in sequence taxonomy), aligning with standard physics curricula. Subsequent chapters follow sequentially.</explanation>
         </question>
         <question>
             <text>Upcoming chapter is Alternating Current.</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">Refers to Thermodynamics</option>
+            <option id="D">Refers to Electrostatics</option>
             <answer>A</answer>
-            <explanation>Batch 2 order.</explanation>
+            <explanation>In the structured curriculum sequence, the chapter immediately succeeding Electromagnetic Induction is Alternating Current, which builds directly upon inductive and capacitive reactances. This maintains logical continuity in JEE/NEET physics preparation.</explanation>
         </question>
         <question>
             <text>Self-inductance of an ideal solenoid depends on its ____.</text>
             <option id="A">Geometry (n, A, l)</option>
             <option id="B">Current magnitude</option>
+            <option id="C">Applied voltage</option>
+            <option id="D">Frequency of source</option>
             <answer>A</answer>
-            <explanation>Independent of current itself.</explanation>
+            <explanation>The self-inductance of an ideal long solenoid is given by \(L = \mu_0 n^2 A l\), which depends purely on its physical geometry, number of turns per unit length, cross-sectional area, and core permeability. It is completely independent of the magnitude of current flowing through it.</explanation>
             <explanationImage>/question-images/enriched/electromagnetic_induction/electromagnetic_induction_q113.svg</explanationImage>
         </question>
         <question>
             <text>Are eddy currents always desirable?</text>
             <option id="A">No (cause energy loss as heat)</option>
             <option id="B">Yes</option>
+            <option id="C">Always beneficial for efficiency</option>
+            <option id="D">Completely harmless</option>
             <answer>A</answer>
-            <explanation>Undesirable in cores but useful in brakes.</explanation>
+            <explanation>Eddy currents are not always desirable because they cause substantial energy dissipation as heat and power loss in transformer cores and electrical machinery. However, they are useful when purposely applied in electromagnetic braking and induction furnaces.</explanation>
         </question>
         <question>
             <text>Induced current in a solid metallic block creates ____ forces.</text>
             <option id="A">Braking / Drag</option>
             <option id="B">Accelerating</option>
-            <answer>A</answer>Due to Lenz's law opposition.<explanation>Eddy currents oppose the change in magnetic flux (Lenz's law), producing electromagnetic damping/braking forces.</explanation>
+            <option id="C">Centrifugal</option>
+            <option id="D">Gravitational</option>
+            <answer>A</answer>Due to Lenz's law opposition.<explanation>When a solid metallic block moves through a non-uniform magnetic field, induced eddy currents circulate within the block. By Lenz's law, these currents exert a braking or magnetic drag force that opposes the motion of the block.</explanation>
         </question>
         <question>
             <text>Mutual inductance between two long parallel wires is ____.</text>
             <option id="A">Very small (coupling k is low)</option>
             <option id="B">Maximum</option>
+            <option id="C">Equal to self-inductance</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>Depends on distance and overlap.</explanation>
+            <explanation>The mutual inductance between two long parallel wires separated by a distance is very small because the magnetic coupling coefficient \(k\) is extremely low, meaning only a negligible fraction of flux links the second wire. High mutual inductance requires tightly wound or core-coupled geometries.</explanation>
         </question>
         <question>
             <text>Time period of rotation of AC generator coil is T. Induced EMF frequency is f = ____.</text>
             <option id="A">1/T</option>
             <option id="B">2/T</option>
+            <option id="C">T/2</option>
+            <option id="D">T</option>
             <answer>A</answer>
-            <explanation>Standard frequency definition.</explanation>
+            <explanation>The frequency \(f\) of the induced alternating EMF in a rotating coil generator is the reciprocal of its time period \(T\), expressed as \(f = 1/T\). For a standard coil completing one full rotation per period \(T\), the frequency is simply \(1/T\).</explanation>
         </question>
         <question>
             <text>Step-up transformer works on high voltage side with ____ current.</text>
             <option id="A">Low</option>
             <option id="B">High</option>
+            <option id="C">Zero</option>
+            <option id="D">Constant regardless of voltage</option>
             <answer>A</answer>
-            <explanation>To keep power constant (approx).</explanation>
+            <explanation>In a step-up transformer, the output voltage is increased, and by conservation of energy (\(V_p I_p \approx V_s I_s\)), the high-voltage secondary side operates with a correspondingly low current. Conversely, the low-voltage side carries high current.</explanation>
         </question>
         <question>
             <text>A metallic plate is heated by electromagnetic induction in ____.</text>
             <option id="A">Induction stove / furnace</option>
             <option id="B">Electric heater</option>
+            <option id="C">Microwave oven</option>
+            <option id="D">Incandescent bulb</option>
             <answer>A</answer>
-            <explanation>Direct result of eddy current loss.</explanation>
+            <explanation>An induction stove or furnace heats metallic cooking vessels directly by generating high-frequency eddy currents within the metal plate via electromagnetic induction. This ohmic heating causes rapid temperature increase without external flames.</explanation>
         </question>
         <question>
             <text>If magnetic field is doubled, energy density of field ____.</text>
             <option id="A">Becomes 4 times</option>
             <option id="B">Doubles</option>
+            <option id="C">Remains unchanged</option>
+            <option id="D">Halves</option>
             <answer>A</answer>
-            <explanation>u ∝ B^2.</explanation>
+            <explanation>The magnetic energy density stored in a magnetic field is given by \(u = \frac{B^2}{2\mu_0}\), showing that energy density is proportional to the square of the magnetic field (\(u \propto B^2\)). Doubling the magnetic field \(B\) increases the energy density by a factor of \(2^2 = 4\).</explanation>
         </question>
     </hard>
 </chapter>

@@ -5,289 +5,369 @@
             <text>Who first discovered the magnetic effect of electric current?</text>
             <option id="A">Oersted</option>
             <option id="B">Faraday</option>
+            <option id="C">Ampere</option>
+            <option id="D">Lorentz</option>
             <answer>A</answer>
-            <explanation>Observed deflection of needle near a current carrying wire.</explanation>
+            <explanation>Hans Christian Oersted first discovered the magnetic effect of electric current in 1820 when he observed the deflection of a magnetic compass needle placed beneath a current-carrying wire. Faraday later discovered electromagnetic induction.</explanation>
         </question>
         <question>
             <text>The SI unit of magnetic field (B) is ____.</text>
             <option id="A">Tesla (T)</option>
             <option id="B">Weber (Wb)</option>
+            <option id="C">Gauss (G)</option>
+            <option id="D">Tesla-meter</option>
             <answer>A</answer>
-            <explanation>1 T = 1 N / (A.m).</explanation>
+            <explanation>The SI unit of magnetic field \(B\) is the Tesla (T), defined as one newton per ampere-meter (\(1 \text{ T} = 1 \text{ N} / (\text{A}\cdot\text{m})\)). Weber is the SI unit of magnetic flux, while Ampere measures electric current.</explanation>
         </question>
         <question>
             <text>Force on a charge q moving with velocity v in magnetic field B is F = ____.</text>
             <option id="A">q(v × B)</option>
             <option id="B">q(v . B)</option>
+            <option id="C">q(v / B)</option>
+            <option id="D">q(B × v)</option>
             <answer>A</answer>
-            <explanation>Lorentz force (magnetic part).</explanation>
+            <explanation>The magnetic force experienced by a charge \(q\) moving with velocity \(v\) in a magnetic field \(B\) is given by the vector cross product formula \(\vec{F} = q(\vec{v} \times \vec{B})\). The dot product yields scalar work or flux, which is incorrect for magnetic force vector direction.</explanation>
         </question>
         <question>
             <text>Magnetic force is zero if the charge is moving ____ to the field.</text>
             <option id="A">Parallel or Anti-parallel</option>
             <option id="B">Perpendicular</option>
+            <option id="C">At an angle of 45°</option>
+            <option id="D">At an angle of 60°</option>
             <answer>A</answer>
-            <explanation>sin 0° = 0 or sin 180° = 0.</explanation>
+            <explanation>Magnetic force \(\vec{F} = q(\vec{v} \times \vec{B})\) is zero when velocity vector and magnetic field vector are parallel or anti-parallel (\(\theta = 0^\circ\) or \(180^\circ\)), since \(\sin(0^\circ) = 0\). Perpendicular motion yields the maximum magnetic force.</explanation>
         </question>
         <question>
             <text>A moving charge in a uniform magnetic field (perpendicular) follows a ____ path.</text>
             <option id="A">Circular</option>
             <option id="B">Parabolic</option>
+            <option id="C">Helical</option>
+            <option id="D">Straight line</option>
             <answer>A</answer>
-            <explanation>Magnetic force acts as centripetal force.</explanation>
+            <explanation>When a charged particle enters a uniform magnetic field perpendicularly, the magnetic force acts perpendicular to velocity, providing the necessary centripetal force and causing the particle to move in a uniform circular path. Parabolic paths occur under constant uniform electric fields.</explanation>
         </question>
         <question>
             <text>Work done by magnetic force on a moving charge is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Positive</option>
+            <option id="C">Negative</option>
+            <option id="D">Maximum</option>
             <answer>A</answer>
-            <explanation>Force is always perpendicular to velocity.</explanation>
+            <explanation>The work done by a magnetic force on a moving charge is always zero because the magnetic force vector is perpendicular to the velocity vector at every instant, making the dot product \(\vec{F} \cdot \vec{v} = 0\). Consequently, magnetic fields cannot change the kinetic energy of a charged particle.</explanation>
         </question>
         <question>
             <text>Path of a charge moving at an angle θ (0 &lt; θ &lt; 90) to magnetic field is ____.</text>
             <option id="A">Helical</option>
             <option id="B">Linear</option>
+            <option id="C">Parabolic</option>
+            <option id="D">Hyperbolic</option>
             <answer>A</answer>
-            <explanation>Combination of circular and linear motion.</explanation>
+            <explanation>When a charge moves at an arbitrary angle \(\theta\) (\(0 &lt; \theta &lt; 90^\circ\)) relative to a magnetic field, its velocity resolves into parallel and perpendicular components, producing a combined helical trajectory. Pure circular motion requires strict perpendicular entry.</explanation>
         </question>
         <question>
             <text>Lorentz force is the sum of ____ and ____ forces.</text>
             <option id="A">Electric, Magnetic</option>
             <option id="B">Nuclear, Gravitational</option>
+            <option id="C">Electrostatic, Centripetal</option>
+            <option id="D">Magnetic, Viscous</option>
             <answer>A</answer>
-            <explanation>F = qE + q(v × B).</explanation>
+            <explanation>The total Lorentz force on a charge \(q\) moving with velocity \(\mathbf{v}\) is given by \(\mathbf{F} = q\mathbf{E} + q(\mathbf{v} \times \mathbf{B})\), which is the vector sum of electric and magnetic forces. Nuclear, gravitational, centripetal, and viscous forces are not included in the Lorentz force.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q8.svg</explanationImage>
         </question>
         <question>
             <text>Biot-Savart Law gives magnetic field due to a small ____.</text>
             <option id="A">Current element (Idl)</option>
             <option id="B">Point charge at rest</option>
+            <option id="C">Static electric dipole</option>
+            <option id="D">Time-varying electric flux</option>
             <answer>A</answer>
-            <explanation>Vector form: dB ∝ (Idl × r) / r^3.</explanation>
+            <explanation>According to the Biot-Savart Law, the infinitesimal magnetic field magnitude is \(dB = \frac{\mu_0}{4\pi}\frac{I\,dl\sin\theta}{r^2}\), giving the magnetic field due to a small current element \(Idl\). A point charge at rest or a static electric dipole produces only an electrostatic field, not a magnetic field.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q9.svg</explanationImage>
         </question>
         <question>
             <text>The value of permeability of free space μ₀ is ____ T m A^-1.</text>
             <option id="A">4π x 10^-7</option>
             <option id="B">8.85 x 10^-12</option>
+            <option id="C">10^-7</option>
+            <option id="D">9 x 10^9</option>
             <answer>A</answer>
-            <explanation>Related to speed of light by 1/√(μ₀ε₀).</explanation>
+            <explanation>The permeability of free space \(\mu_0\) has the exact SI value \(4\pi \times 10^{-7}\text{ T m A}^{-1}\) (or \(\text{H m}^{-1}\)), relating to the speed of light via \(c = 1/\sqrt{\mu_0\varepsilon_0}\). The value \(8.85 \times 10^{-12}\) is the permittivity of free space \(\varepsilon_0\), while \(10^{-7}\) corresponds to \(\mu_0 / 4\pi\).</explanation>
         </question>
         <question>
             <text>Magnetic field at the center of a circular coil of radius r is B = ____.</text>
             <option id="A">μ₀nI / 2r</option>
             <option id="B">μ₀nI / 2πr</option>
+            <option id="C">μ₀nI / 4πr</option>
+            <option id="D">μ₀nI / r</option>
             <answer>A</answer>
-            <explanation>Derived from Biot-Savart law.</explanation>
+            <explanation>By the Biot-Savart Law, each element of a circular loop of radius \(r\) is perpendicular to the radius vector, yielding \(B = \frac{\mu_0 n I}{2r}\) at the center for \(n\) turns. Other expressions mistakenly include \(\pi\) in the denominator, which belongs to the magnetic field of an infinitely long straight wire.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q11.svg</explanationImage>
         </question>
         <question>
             <text>Ampere's Circuital Law is similar to ____ law in electrostatics.</text>
             <option id="A">Gauss's</option>
             <option id="B">Coulomb's</option>
+            <option id="C">Faraday's</option>
+            <option id="D">Ohm's</option>
             <answer>A</answer>
-            <explanation>Relates line integral of B to enclosed current.</explanation>
+            <explanation>Ampere's Circuital Law relates the closed-loop line integral \(\oint \vec{B} \cdot d\vec{l} = \mu_0 I_{\text{enc}}\) to the enclosed current, serving as the magnetostatic analog of Gauss's Law (\(\oint \vec{E} \cdot d\vec{A} = q_{\text{enc}}/\varepsilon_0\)) in electrostatics. Coulomb's Law is instead analogous to the Biot-Savart Law for elemental sources.</explanation>
         </question>
         <question>
             <text>A long straight solenoid produces ____ magnetic field inside.</text>
             <option id="A">Uniform</option>
             <option id="B">Zero</option>
+            <option id="C">Non-uniform</option>
+            <option id="D">Radial</option>
             <answer>A</answer>
-            <explanation>Field is parallel to axis.</explanation>
+            <explanation>Inside a long straight solenoid (far from its ends), the magnetic field lines are parallel to the axis and evenly spaced, producing a practically uniform magnetic field. The magnetic field outside an ideal infinitely long solenoid is zero.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q13.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic field inside an ideal solenoid is B = ____.</text>
             <option id="A">μ₀nI</option>
             <option id="B">μ₀I / 2r</option>
+            <option id="C">μ₀nI / 2</option>
+            <option id="D">μ₀I / 2πr</option>
             <answer>A</answer>
-            <explanation>Where n is number of turns per unit length.</explanation>
+            <explanation>Applying Ampere's Circuital Law to a rectangular loop straddling the wall of an ideal long solenoid yields \(B = \mu_0 n I\), where \(n\) is the number of turns per unit length and \(I\) is the current. Expressions like \(\mu_0 n I / 2\) represent the field at the open ends, while \(\mu_0 I / 2r\) applies to a single circular loop.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q14.svg</explanationImage>
         </question>
         <question>
             <text>A toroid is basically a ____ solenoid.</text>
             <option id="A">Circular / Ring-shaped</option>
             <option id="B">Linear</option>
+            <option id="C">Conical</option>
+            <option id="D">Planar spiral</option>
             <answer>A</answer>
-            <explanation>Used for plasma containment (Tokamak).</explanation>
+            <explanation>A toroid is formed by bending a long linear solenoid into a closed circular or ring-shaped loop so that its ends meet. Unlike a linear solenoid, this closed geometry confines the magnetic field entirely within its core with negligible end leakage.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q15.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic field inside the core of a toroid is B = ____.</text>
             <option id="A">μ₀NI / 2πr</option>
             <option id="B">Zero</option>
+            <option id="C">μ₀NI / 2r</option>
+            <option id="D">μ₀NI</option>
             <answer>A</answer>
-            <explanation>N is total turns.</explanation>
+            <explanation>By Ampere's Circuital Law along a circular loop of mean radius \(r\) inside the toroid core, \(B(2\pi r) = \mu_0 N I\), giving \(B = \frac{\mu_0 N I}{2\pi r}\) (equivalent to \(\mu_0 n I\) with \(n = N/2\pi r\)). A zero field applies to the central empty region and the space outside the toroid, not its core.</explanation>
         </question>
         <question>
             <text>Force per unit length between two parallel current carrying wires is F/L = ____.</text>
             <option id="A">μ₀ I1 I2 / 2πd</option>
             <option id="B">μ₀ I1 I2 / 2d</option>
+            <option id="C">μ₀ I1 I2 / 4πd</option>
+            <option id="D">μ₀ I1 I2 / πd^2</option>
             <answer>A</answer>
-            <explanation>Basis for definition of 1 Ampere.</explanation>
+            <explanation>One long wire produces a magnetic field \(B = \frac{\mu_0 I_1}{2\pi d}\) at distance \(d\), so the force per unit length on the second wire carrying \(I_2\) is \(\frac{F}{L} = B I_2 = \frac{\mu_0 I_1 I_2}{2\pi d}\). Alternative formulas omit \(\pi\) from the straight-wire field formula, and this exact relation defines the SI unit Ampere.</explanation>
         </question>
         <question>
             <text>Two parallel wires carrying current in the same direction ____ each other.</text>
             <option id="A">Attract</option>
             <option id="B">Repel</option>
+            <option id="C">Exert zero force on</option>
+            <option id="D">Apply torque to</option>
             <answer>A</answer>
-            <explanation>Opposite of electrostatic repulsion for same poles.</explanation>
+            <explanation>By Ampere's force law, the magnetic force per unit length between two parallel current-carrying wires is $F/L = \frac{\mu_0 I_1 I_2}{2\pi d}$. When currents flow in the same direction, the magnetic field from one wire produces a Lorentz force directed toward the other wire, so they attract each other. Repulsion occurs only when the currents flow in opposite directions.</explanation>
         </question>
         <question>
             <text>Two parallel wires carrying current in opposite direction ____ each other.</text>
             <option id="A">Repel</option>
             <option id="B">Attract</option>
+            <option id="C">Exert zero force on</option>
+            <option id="D">Align perpendicular to</option>
             <answer>A</answer>
-            <explanation>Magnetic forces are repulsive.</explanation>
+            <explanation>For two parallel wires carrying antiparallel currents, the magnetic field lines crowd in the region between them and oppose outside, producing an outward magnetic force. By the right-hand rule and $\vec{F} = I(\vec{L} \times \vec{B})$, the force per unit length $F/L = \frac{\mu_0 I_1 I_2}{2\pi d}$ pushes them apart, so they repel each other, whereas attraction occurs only when currents flow in the same direction.</explanation>
         </question>
         <question>
             <text>One Ampere is the current which produces a force of ____ N/m at 1m distance.</text>
             <option id="A">2 x 10^-7</option>
             <option id="B">4π x 10^-7</option>
+            <option id="C">10^-7</option>
+            <option id="D">2π x 10^-7</option>
             <answer>A</answer>
-            <explanation>Standard SI definition.</explanation>
+            <explanation>The magnetic force per unit length between two long parallel conductors in vacuum is $F/L = \frac{\mu_0 I_1 I_2}{2\pi d}$. Substituting $I_1 = I_2 = 1\text{ A}$, $d = 1\text{ m}$, and $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$ yields $F/L = 2 \times 10^{-7}\text{ N/m}$, while omitting division by $2\pi$ leads to the $4\pi \times 10^{-7}$ value.</explanation>
         </question>
         <question>
             <text>Magnetic moment (m) of a current loop is m = ____.</text>
             <option id="A">NIA</option>
             <option id="B">NI / A</option>
+            <option id="C">IA / N</option>
+            <option id="D">N^2 I A</option>
             <answer>A</answer>
-            <explanation>Product of turns, current and area.</explanation>
+            <explanation>The magnetic dipole moment $m$ of a planar current-carrying loop is defined as the product of number of turns $n$, current $I$, and area $A$, expressed vectorially as \(m = NIA\). Distractors include inverted ratios or missing turns.</explanation>
         </question>
         <question>
             <text>The SI unit of magnetic moment is ____.</text>
             <option id="A">A m^2</option>
             <option id="B">A/m</option>
+            <option id="C">Wb / m</option>
+            <option id="D">N / A m</option>
             <answer>A</answer>
-            <explanation>Ampere x square meter.</explanation>
+            <explanation>The SI unit of magnetic dipole moment is \(A \cdot m^2\) or Joule/Tesla, derived from current ($A$) multiplied by area ($m^2$). Incorrect options confuse it with magnetic field intensity ($A/m$) or magnetic flux units.</explanation>
         </question>
         <question>
             <text>Torque on a magnetic dipole in uniform field B is τ = ____.</text>
             <option id="A">m × B</option>
             <option id="B">m . B</option>
+            <option id="C">B × m</option>
+            <option id="D">m / B</option>
             <answer>A</answer>
-            <explanation>τ = mB sin θ.</explanation>
+            <explanation>The torque $\tau$ on a magnetic dipole in a uniform magnetic field $B$ is the cross product of magnetic moment $m$ and magnetic field $B$, given by \(\tau = m \times B\). Dot product yields scalar work/potential energy, not torque vector.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q23.svg</explanationImage>
         </question>
         <question>
             <text>Moving Coil Galvanometer works on the principle that current loop in B-field experiences ____.</text>
             <option id="A">Torque</option>
             <option id="B">Linear force</option>
+            <option id="C">Centripetal force</option>
+            <option id="D">Electrostatic repulsion</option>
             <answer>A</answer>
-            <explanation>Restoring torque of spring balances magnetic torque.</explanation>
+            <explanation>A moving coil galvanometer operates on the principle that a current-carrying loop placed in a magnetic field experiences a deflecting magnetic torque given by $\tau = NIAB \sin\theta$. Linear force acts on charges in uniform fields, but a closed loop experiences net zero force and a net torque.</explanation>
         </question>
         <question>
             <text>Current sensitivity of a galvanometer is θ/I = ____.</text>
             <option id="A">NBA / k</option>
             <option id="B">k / NBA</option>
+            <option id="C">NB / kA</option>
+            <option id="D">k A / NB</option>
             <answer>A</answer>
-            <explanation>k is torsion constant of the spring.</explanation>
+            <explanation>Current sensitivity of a galvanometer is deflection per unit current, \(\frac{\theta}{I} = \frac{NBA}{k}\), where $k$ is the torsional constant of the suspension spring. Inverted expressions represent resistance or voltage sensitivity errors.</explanation>
         </question>
         <question>
             <text>To convert galvanometer to ammeter, we connect a shunt (S) in ____.</text>
             <option id="A">Parallel</option>
             <option id="B">Series</option>
+            <option id="C">Perpendicular</option>
+            <option id="D">Across the power source</option>
             <answer>A</answer>
-            <explanation>Standard protection and range extension.</explanation>
+            <explanation>To convert a galvanometer into an ammeter, a very low resistance shunt ($S$) is connected in parallel across the galvanometer terminals to divert the bulk of the main current. Series connection would drastically increase total circuit resistance.</explanation>
         </question>
         <question>
             <text>To convert galvanometer to voltmeter, we connect a high resistance in ____.</text>
             <option id="A">Series</option>
             <option id="B">Parallel</option>
+            <option id="C">Perpendicular</option>
+            <option id="D">Directly across terminals without resistor</option>
             <answer>A</answer>
-            <explanation>Limits current and drops voltage.</explanation>
+            <explanation>To convert a galvanometer into a voltmeter, a high resistance is connected in series with the galvanometer coil to drop the high potential difference safely. Parallel connection would shunt current away and fail to measure total voltage.</explanation>
         </question>
         <question>
             <text>Gyromagnetic ratio of an electron is e / ____.</text>
             <option id="A">2m</option>
             <option id="B">m</option>
+            <option id="C">4\pi m</option>
+            <option id="D">e \cdot m</option>
             <answer>A</answer>
-            <explanation>Ratio of magnetic moment to angular momentum.</explanation>
+            <explanation>The gyromagnetic ratio of an electron is the ratio of its magnetic dipole moment to its orbital angular momentum, equal to \(\frac{e}{2m}\). Missing factor of 2 or inverted mass ratios are common derivation traps.</explanation>
         </question>
         <question>
             <text>Bohr Magneton is the magnetic moment of electron in ____ orbit of H-atom.</text>
             <option id="A">First (Ground state)</option>
             <option id="B">Second</option>
+            <option id="C">Third</option>
+            <option id="D">Infinite orbit</option>
             <answer>A</answer>
-            <explanation>μ_B = eh / 4πm.</explanation>
+            <explanation>Bohr Magneton (\(\mu_B = \frac{eh}{4\pi m}\)) is the magnetic moment of an electron revolving in the first (ground state) Bohr orbit of a hydrogen atom. Higher orbits have magnetic moments proportional to $n$, making the first orbit the fundamental atomic unit.</explanation>
         </question>
         <question>
             <text>Cyclotron is a device used to accelerate ____ particles.</text>
             <option id="A">Charged (Positive usually)</option>
             <option id="B">Neutral</option>
+            <option id="C">Uncharged photons</option>
+            <option id="D">Neutrons only</option>
             <answer>A</answer>
-            <explanation>Cannot accelerate neutrons or electrons efficiently.</explanation>
+            <explanation>A cyclotron accelerates charged particles (like protons, deuterons, and alpha particles) to high energies using crossed alternating electric and static magnetic fields. Neutral particles experience no Lorentz magnetic force and cannot be accelerated.</explanation>
         </question>
         <question>
             <text>Cyclotron frequency is ____ of the speed of the particle.</text>
             <option id="A">Independent</option>
             <option id="B">Proportional</option>
+            <option id="C">Inversely proportional</option>
+            <option id="D">Exponentially dependent</option>
             <answer>A</answer>
-            <explanation>f = qB / 2πm.</explanation>
+            <explanation>Cyclotron frequency is given by \(f = \frac{qB}{2\pi m}\), which depends only on charge, magnetic field, and mass, remaining completely independent of the particle's speed and orbital radius for non-relativistic speeds.</explanation>
         </question>
         <question>
             <text>Force on a current carrying wire in magnetic field is F = ____.</text>
             <option id="A">I(L × B)</option>
             <option id="B">I(L . B)</option>
+            <option id="C">I(L / B)</option>
+            <option id="D">I L B \cos\theta</option>
             <answer>A</answer>
-            <explanation>Sum of forces on individual moving charges.</explanation>
+            <explanation>The magnetic force on a current-carrying element of length $L$ in a magnetic field $\vec{B}$ is given by the vector cross product $\vec{F} = I(\vec{L} \times \vec{B})$. This correctly reflects the vector nature and direction given by the right-hand rule, whereas dot product or scalar forms are incorrect.</explanation>
         </question>
         <question>
             <text>Velocity selector uses crossed E and B fields where v = ____.</text>
             <option id="A">E/B</option>
             <option id="B">B/E</option>
+            <option id="C">EB</option>
+            <option id="D">E^2 / B</option>
             <answer>A</answer>
-            <explanation>Force qE = qvB implies v = E/B.</explanation>
+            <explanation>A velocity selector balances electric force ($qE$) and magnetic force ($qvB$) acting in opposite directions on a moving charge. Equating them gives $qE = qvB$, which simplifies to $v = E/B$ for selective particle transmission.</explanation>
         </question>
         <question>
             <text>Direction of magnetic force is given by ____ Rule.</text>
             <option id="A">Fleming's Left Hand</option>
             <option id="B">Right Hand Thumb</option>
+            <option id="C">Maxwell's Corkscrew</option>
+            <option id="D">Lenz's Law</option>
             <answer>A</answer>
-            <explanation>For charges/wires in fields.</explanation>
+            <explanation>The direction of magnetic force on a current-carrying conductor or moving charge is determined using Fleming's Left Hand Rule, where thumb, forefinger, and middle finger represent Force, Magnetic Field, and Current. Right-hand rules are used for field directions around currents.</explanation>
         </question>
         <question>
             <text>A radial magnetic field in galvanometer ensures torque is always ____.</text>
             <option id="A">Maximum (mB)</option>
             <option id="B">Zero</option>
+            <option id="C">Proportional to \theta</option>
+            <option id="D">Varying sinusoidally</option>
             <answer>A</answer>
-            <explanation>Area vector is always perpendicular to B.</explanation>
+            <explanation>A radial magnetic field in a moving coil galvanometer ensures that the magnetic field $\vec{B}$ is always parallel to the plane of the coil, making the angle $\theta = 90^\circ$ and $\sin\theta = 1$. Thus, the deflecting torque remains constantly maximum at $\tau = NIAB$.</explanation>
         </question>
         <question>
             <text>Tesla and Gauss relation: 1 Tesla = ____ Gauss.</text>
             <option id="A">10^4</option>
             <option id="B">10^-4</option>
+            <option id="C">10^2</option>
+            <option id="D">10^-2</option>
             <answer>A</answer>
-            <explanation>Gauss is the CGS unit.</explanation>
+            <explanation>In electromagnetic units, the SI unit of magnetic field is Tesla (T) and the CGS unit is Gauss (G). Since $1\text{ T} = 1\text{ Wb/m}^2 = 10^4\text{ Gauss}$, this constitutes the exact fundamental conversion relation.</explanation>
         </question>
         <question>
             <text>Magnetic flux unit is ____.</text>
             <option id="A">Weber (Wb)</option>
             <option id="B">Tesla</option>
+            <option id="C">Ampere-meter</option>
+            <option id="D">Henry/meter</option>
             <answer>A</answer>
-            <explanation>Φ = B.A.</explanation>
+            <explanation>Magnetic flux ($\Phi$) is defined as the surface integral of the magnetic field $\vec{B}$ over an area, measured in Weber ($\text{Wb}$), whereas Tesla is the unit of magnetic field intensity itself.</explanation>
         </question>
         <question>
             <text>Does a stationary charge experience magnetic force?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Only in strong fields</option>
+            <option id="D">Depends on mass</option>
             <answer>A</answer>
-            <explanation>v = 0 implies F_mag = 0.</explanation>
+            <explanation>The magnetic Lorentz force on a charged particle is given by $\vec{F} = q(\vec{v} \times \vec{B})$. For a stationary charge, velocity $v = 0$, which makes the magnetic force identically zero regardless of the magnetic field strength.</explanation>
         </question>
         <question>
             <text>Magnetic effect remains even after switching off current in a solenoid?</text>
             <option id="A">No (mostly, unless core is ferromagnetic)</option>
             <option id="B">Yes</option>
+            <option id="C">Always permanent</option>
+            <option id="D">Doubles in strength</option>
             <answer>A</answer>
-            <explanation>Temporary magnet.</explanation>
+            <explanation>A solenoid wound with soft iron or standard core acts as an electromagnet; when the electric current is switched off, the core loses almost all its magnetization due to low retentivity, unlike permanent magnets.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q39.svg</explanationImage>
         </question>
         <question>
             <text>Soft iron core in galvanometer increases ____.</text>
             <option id="A">Sensitivity</option>
             <option id="B">Error</option>
+            <option id="C">Internal resistance</option>
+            <option id="D">Damping factor</option>
             <answer>A</answer>
-            <explanation>Focuses magnetic field lines.</explanation>
+            <explanation>Using a soft iron core inside a galvanometer concentrates and radially directs the magnetic field lines, increasing the deflecting torque per unit current and thereby enhancing the galvanometer's current sensitivity.</explanation>
         </question>
     </easy>
     <medium>
@@ -295,283 +375,363 @@
             <text>Radius of circular path of charge in B-field is R = ____.</text>
             <option id="A">mv / qB</option>
             <option id="B">qB / mv</option>
+            <option id="C">m / qBR</option>
+            <option id="D">q / mvB</option>
             <answer>A</answer>
-            <explanation>Centered on m v^2 / R = q v B.</explanation>
+            <explanation>Equating the magnetic force to the centripetal force for a charged particle moving perpendicular to a uniform magnetic field ($qvB = mv^2/R$) yields the radius formula $R = mv / qB$.</explanation>
         </question>
         <question>
             <text>Pitch of helical path of a charge at angle θ is p = ____.</text>
             <option id="A">2πmv cos θ / qB</option>
             <option id="B">v sin θ</option>
+            <option id="C">πmv / qB</option>
+            <option id="D">mv sin θ / qB</option>
             <answer>A</answer>
-            <explanation>Distance moved along field in one time period.</explanation>
+            <explanation>When a charge enters a magnetic field at an angle $\theta$, its velocity splits into parallel ($v\cos\theta$) and perpendicular ($v\sin\theta$) components. The pitch is the linear distance covered along the field in one time period $T = 2\pi m / qB$, giving $p = (v\cos\theta)T = 2\pi mv\cos\theta / qB$.</explanation>
         </question>
         <question>
             <text>Kinetic energy of a particle in cyclotron is K = ____.</text>
             <option id="A">q^2 B^2 R^2 / 2m</option>
             <option id="B">q B R / m</option>
+            <option id="C">q^2 B R^2 / m</option>
+            <option id="D">q B^2 R / 2m</option>
             <answer>A</answer>
-            <explanation>Derived from v = qBR/m and K = 1/2 mv^2.</explanation>
+            <explanation>In a cyclotron, the maximum kinetic energy corresponds to the outer radius $R$, where $v = qBR/m$. Substituting this into $K = \frac{1}{2}mv^2$ yields $K = q^2 B^2 R^2 / 2m$.</explanation>
         </question>
         <question>
             <text>Magnetic field at distance r from an infinitely long straight wire is B = ____.</text>
             <option id="A">μ₀I / 2πr</option>
             <option id="B">μ₀I / 2r</option>
+            <option id="C">μ₀I / 4πr</option>
+            <option id="D">2μ₀I / \pi r</option>
             <answer>A</answer>
-            <explanation>Derived using Ampere's circuital law.</explanation>
+            <explanation>Applying Ampere's circuital law to a long straight current-carrying wire, $\oint \vec{B} \cdot d\vec{l} = B(2\pi r) = \mu_0 I$, which gives the magnitude $B = \mu_0 I / 2\pi r$.</explanation>
         </question>
         <question>
             <text>Magnetic field lines due to a straight current carrying wire are ____.</text>
             <option id="A">Concentric circles</option>
             <option id="B">Straight lines</option>
+            <option id="C">Radial lines</option>
+            <option id="D">Parabolic loops</option>
             <answer>A</answer>
-            <explanation>Direction given by Right Hand Thumb rule.</explanation>
+            <explanation>By the right-hand thumb rule, the magnetic field lines surrounding a straight current-carrying conductor form concentric circles centered on the wire in planes perpendicular to it.</explanation>
         </question>
         <question>
             <text>Force on a charge q moving with velocity v in region of both E and B is F = ____.</text>
             <option id="A">q[E + (v × B)]</option>
             <option id="B">q[E - (v × B)]</option>
+            <option id="C">q[(v × E) + B]</option>
+            <option id="D">q(E + v . B)</option>
             <answer>A</answer>
-            <explanation>General Lorentz force equation.</explanation>
+            <explanation>The total electromagnetic force on a charge $q$ moving with velocity $\vec{v}$ in combined electric field $\vec{E}$ and magnetic field $\vec{B}$ is the Lorentz force $\vec{F} = q[\vec{E} + (\vec{v} \times \vec{B})]$.</explanation>
         </question>
         <question>
             <text>In a spectrometer, a charge q enters B-field. If its momentum is p, radius R = ____.</text>
             <option id="A">p / qB</option>
             <option id="B">qB / p</option>
+            <option id="C">p^2 / qB</option>
+            <option id="D">q / pB</option>
             <answer>A</answer>
-            <explanation>p = mv.</explanation>
+            <explanation>Using momentum $p = mv$, the radius of the circular trajectory in a magnetic field is $R = mv / qB = p / qB$, which is a standard relation used in mass spectrometers.</explanation>
         </question>
         <question>
             <text>Shunt resistance S required to convert galvanometer (Rg, Ig) to ammeter (range I) is S = ____.</text>
             <option id="A">Ig Rg / (I - Ig)</option>
             <option id="B">(I - Ig) Rg / Ig</option>
+            <option id="C">I Rg / (I - Ig)</option>
+            <option id="D">Rg / (I - Ig)</option>
             <answer>A</answer>
-            <explanation>Voltage across G and S must be same.</explanation>
+            <explanation>To convert a galvanometer of resistance $R_g$ and full-scale current $I_g$ into an ammeter of range $I$, a small shunt resistance $S$ is connected in parallel such that $I_g R_g = (I - I_g)S$, yielding $S = I_g R_g / (I - I_g)$.</explanation>
         </question>
         <question>
             <text>High resistance R required to convert galvanometer (Rg, Ig) to voltmeter (range V) is R = ____.</text>
             <option id="A">V/Ig - Rg</option>
             <option id="B">V/Ig + Rg</option>
+            <option id="C">Ig / V - Rg</option>
+            <option id="D">V Rg / Ig</option>
             <answer>A</answer>
-            <explanation>V = Ig (Rg + R).</explanation>
+            <explanation>To convert a galvanometer into a voltmeter of range $V$, a high resistance $R$ is connected in series. The total voltage is $V = I_g(R_g + R)$, which rearranges to $R = V/I_g - R_g$.</explanation>
         </question>
         <question>
             <text>Magnetic moment of a circular current loop is m = IA. Direction is normal to loop given by ____.</text>
             <option id="A">Right Hand Rule</option>
             <option id="B">Left Hand Rule</option>
+            <option id="C">Maxwell's Rule</option>
+            <option id="D">Ampere's Swimmer Rule</option>
             <answer>A</answer>
-            <explanation>Curl fingers along current, thumb gives m.</explanation>
+            <explanation>The magnetic dipole moment of a current loop is $m = IA$, and its vector direction is perpendicular to the area plane as given by the Right Hand Rule (curling fingers along current, thumb points to $m$).</explanation>
         </question>
         <question>
             <text>A charge q is accelerated by potential V and enters B-field perpendicular. Radius R is proportional to ____.</text>
             <option id="A">√V</option>
             <option id="B">V</option>
+            <option id="C">1/\sqrt{V}</option>
+            <option id="D">V^2</option>
             <answer>A</answer>
-            <explanation>p = √(2mqV), R = p/qB.</explanation>
+            <explanation>A charged particle accelerated through potential $V$ acquires kinetic energy $qV = p^2/2m$, giving momentum $p = \sqrt{2mqV}$. Since radius $R = p/qB$, $R$ is directly proportional to the square root of potential ($\sqrt{V}$).</explanation>
         </question>
         <question>
             <text>Time period of a charge in magnetic field is T = ____.</text>
             <option id="A">2πm / qB</option>
             <option id="B">mv / qB</option>
+            <option id="C">2πq / mB</option>
+            <option id="D">m / 2πqB</option>
             <answer>A</answer>
-            <explanation>Independent of speed and radius.</explanation>
+            <explanation>The time period of a charged particle performing circular motion in a uniform magnetic field is $T = 2\pi R / v = 2\pi m / qB$, which is independent of both velocity $v$ and radius $R$.</explanation>
         </question>
         <question>
             <text>Magnetic field on the axis of a circular current loop at distance x is B = ____.</text>
             <option id="A">μ₀ I R^2 / 2(R^2+x^2)^(3/2)</option>
             <option id="B">μ₀ I / 2R</option>
+            <option id="C">μ₀ I R / 2(R^2+x^2)</option>
+            <option id="D">μ₀ I x / 2R^3</option>
             <answer>A</answer>
-            <explanation>General axial formula.</explanation>
+            <explanation>Integrating the Biot-Savart law along a circular loop of radius $R$ at axial distance $x$ yields the magnetic field expression $B = \mu_0 I R^2 / 2(R^2 + x^2)^{3/2}$.</explanation>
         </question>
         <question>
             <text>Magnetic field inside a thick wire of radius R at distance r &lt; R is B ∝ ____.</text>
             <option id="A">r</option>
             <option id="B">1/r</option>
+            <option id="C">r^2</option>
+            <option id="D">1/r^2</option>
             <answer>A</answer>
-            <explanation>Ampere's law: ∫B.dl = μ₀(I_encl). I_encl ∝ r^2.</explanation>
+            <explanation>Using Ampere's circuital law inside a solid cylindrical wire of radius $R$ at radial distance $r &lt; R$, the enclosed current is proportional to $r^2$, leading to $B(2\pi r) \propto r^2$, which implies $B \propto r$.</explanation>
         </question>
         <question>
             <text>Two parallel currents moving in same direction. Force between them is ____.</text>
             <option id="A">μ₀ I1 I2 L / 2πd</option>
             <option id="B">k I1 I2 / d</option>
+            <option id="C">μ₀ I1 I2 / 4\pi d</option>
+            <option id="D">2μ₀ I1 I2 L / \pi d</option>
             <answer>A</answer>
-            <explanation>Vector cross product of I_dl and B results in attraction.</explanation>
+            <explanation>Two parallel conductors carrying currents in the same direction produce attractive magnetic forces on each other. The magnitude per unit length is derived from Ampere's force law as $F/L = \mu_0 I_1 I_2 / 2\pi d$.</explanation>
         </question>
         <question>
             <text>Potential energy of a current loop in B-field is U = ____.</text>
             <option id="A">-m . B</option>
             <option id="B">m × B</option>
+            <option id="C">mB \sin\theta</option>
+            <option id="D">-\frac{m \cdot B}{2}</option>
             <answer>A</answer>
-            <explanation>-mB cos θ.</explanation>
+            <explanation>The magnetic potential energy of a current loop carrying magnetic dipole moment $\vec{m}$ in a uniform magnetic field $\vec{B}$ is given by the scalar product \(U = -\vec{m} \cdot \vec{B} = -mB \cos\theta\). This expression accounts for the lowest potential energy state when the magnetic moment aligns parallel to the magnetic field vector.</explanation>
         </question>
         <question>
             <text>If current sensitivity increases by 20%, voltage sensitivity will ____.</text>
             <option id="A">Depends on resistance change</option>
             <option id="B">Also increase 20%</option>
+            <option id="C">Decrease by 20%</option>
+            <option id="D">Remain completely unchanged</option>
             <answer>A</answer>
-            <explanation>V_s = I_s / R. If R also changes, V_s change varies.</explanation>
+            <explanation>In a moving coil galvanometer, current sensitivity is $I_s = \frac{NBA}{k}$ and voltage sensitivity is $V_s = \frac{I_s}{R} = \frac{NBA}{kR}$, where $R$ is the coil resistance. Increasing turns $N$ to raise $I_s$ by 20% often increases the wire length and resistance $R$, so the change in $V_s$ depends on how $R$ changes rather than assuming an identical 20% increase.</explanation>
         </question>
         <question>
             <text>Cyclotron cannot accelerate electrons because of their ____.</text>
             <option id="A">Small mass (Relativistic effect occurs early)</option>
             <option id="B">Negative charge</option>
+            <option id="C">High magnetic field requirement</option>
+            <option id="D">Absence of dees</option>
             <answer>A</answer>
-            <explanation>Mass increases at high speed, going out of sync with frequency.</explanation>
+            <explanation>Cyclotrons rely on a constant operating frequency synchronized with the particle's revolution frequency. Because electrons possess a very small rest mass, they attain relativistic speeds very rapidly, causing their relativistic mass to increase and their orbital frequency to drop out of resonance with the oscillator.</explanation>
         </question>
         <question>
             <text>A galvanometer of 50 Ω gives full scale deflection for 1mA. Shunt for 1A ammeter is ____.</text>
             <option id="A">0.05 Ω approx</option>
             <option id="B">50 Ω</option>
+            <option id="C">500 Ω</option>
+            <option id="D">0.5 Ω</option>
             <answer>A</answer>
-            <explanation>S = (1e-3 * 50) / (1 - 1e-3) ≈ 0.05.</explanation>
+            <explanation>To convert a galvanometer into an ammeter, a very low shunt resistance \(S = \frac{I_g G}{I - I_g}\) is connected in parallel. Substituting \(G = 50\,\Omega\), \(I_g = 1\,\text{mA}\), and \(I = 1\,\text{A}\) yields \(S \approx 0.05\,\Omega\), ensuring almost all current bypasses the sensitive coil.</explanation>
         </question>
         <question>
             <text>Magnetic moment of electron due to orbital motion is proportional to ____.</text>
             <option id="A">Angular momentum L</option>
             <option id="B">v^2</option>
+            <option id="C">Radius r</option>
+            <option id="D">Velocity v</option>
             <answer>A</answer>
-            <explanation>m = (e/2m) L.</explanation>
+            <explanation>The orbital magnetic moment of an electron moving in a circular orbit is related to its orbital angular momentum \(L\) by the relation \(\vec{m} = -\frac{e}{2m} \vec{L}\). Thus, the magnitude of the magnetic moment is directly proportional to the angular momentum \(L\).</explanation>
         </question>
         <question>
             <text>Magnetic moment of a solenoid of N turns, area A, current I is m = ____.</text>
             <option id="A">NIA</option>
             <option id="B">NI / A</option>
+            <option id="C">N^2 I A</option>
+            <option id="D">I / NA</option>
             <answer>A</answer>
-            <explanation>Vector sum of individual loop moments.</explanation>
+            <explanation>The magnetic dipole moment of a flat solenoid comprising \(N\) turns, each enclosing area \(A\) and carrying current \(I\), is the vector sum of the individual loop magnetic moments, giving \(m = NIA\). Direction is determined by the right-hand grip rule.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q61.svg</explanationImage>
         </question>
         <question>
             <text>Which of the following describes the movement of electrons in a magnetic field?</text>
             <option id="A">Circular if perpendicular</option>
             <option id="B">Spiral always</option>
+            <option id="C">Straight line always</option>
+            <option id="D">Parabolic trajectory</option>
             <answer>A</answer>
-            <explanation>Standard result for perp. motion.</explanation>
+            <explanation>When a charged particle like an electron enters a uniform magnetic field with its velocity vector perpendicular to the magnetic field lines (\(\theta = 90^\circ\)), the magnetic Lorentz force provides the necessary centripetal force, resulting in uniform circular motion.</explanation>
         </question>
         <question>
             <text>A square loop of side a carries current I. Magnetic field at center is B = ____.</text>
             <option id="A">2√2 μ₀I / πa</option>
             <option id="B">μ₀I / 2a</option>
+            <option id="C">√2 μ₀I / \pi a</option>
+            <option id="D">4μ₀I / \pi a</option>
             <answer>A</answer>
-            <explanation>Sum of fields from 4 segments.</explanation>
+            <explanation>For a square loop of side \(a\) carrying current \(I\), the magnetic field at the center is calculated by superposing the contributions of all four linear segments. Each segment subtends angles of \(45^\circ\) at the center, yielding \(B = 4 \times \left(\frac{\mu_0 I}{4\pi (a/2)} (\sin 45^\circ + \sin 45^\circ)\right) = \frac{2\sqrt{2}\mu_0 I}{\pi a}\).</explanation>
         </question>
         <question>
             <text>Ampere's law in differential form is curl B = ____.</text>
             <option id="A">μ₀J</option>
             <option id="B">μ₀I</option>
+            <option id="C">\mu_0 \rho</option>
+            <option id="D">0</option>
             <answer>A</answer>
-            <explanation>Maxwell's equation (static case).</explanation>
+            <explanation>According to Ampere's circuital law in differential form derived from Maxwell-Ampere equations for steady currents, the curl of the magnetic field vector is directly proportional to the free current density vector: \(\nabla \times \vec{B} = \mu_0 \vec{J}\).</explanation>
         </question>
         <question>
             <text>Magnetic field of a toroid depends on ____.</text>
             <option id="A">N, I, r</option>
             <option id="B">N, I only</option>
+            <option id="C">A, B, I</option>
+            <option id="D">r only</option>
             <answer>A</answer>
-            <explanation>B = μ₀NI / 2πr.</explanation>
+            <explanation>The magnetic field inside a tightly wound toroid of radius \(r\) with \(N\) total turns carrying current \(I\) is derived from Ampere's law as \(B = \frac{\mu_0 N I}{2\pi r}\). Hence, the magnetic field depends inversely on the radius \(r\) and directly on \(N\) and \(I\).</explanation>
         </question>
         <question>
             <text>In a galvanometer, the torsion constant k should be ____ for high sensitivity.</text>
             <option id="A">Small</option>
             <option id="B">Large</option>
+            <option id="C">Zero</option>
+            <option id="D">Infinite</option>
             <answer>A</answer>
-            <explanation>θ = (NBA/k) I.</explanation>
+            <explanation>In a moving coil galvanometer, the deflection torque balances restoring torque: \(NIAB = k\theta\), giving \(\theta = \frac{NAB}{k}I\). To achieve high current sensitivity (\(\theta/I\)), the restoring torsion constant \(k\) of the suspension fiber must be kept as small as possible.</explanation>
         </question>
         <question>
             <text>An electron and a proton enter a magnetic field with same velocity. Ratio of radii R_p / R_e is ____.</text>
             <option id="A">m_p / m_e</option>
             <option id="B">1</option>
+            <option id="C">\sqrt{m_p / m_e}</option>
+            <option id="D">m_e / m_p</option>
             <answer>A</answer>
-            <explanation>R = mv / qB. q and v are same.</explanation>
+            <explanation>The radius of a charged particle's circular path in a magnetic field is given by \(R = \frac{mv}{qB}\). For an electron and a proton entering with the same velocity \(v\) and charge magnitude \(e\), the ratio of radii simplifies to the mass ratio \(\frac{R_p}{R_e} = \frac{m_p}{m_e}\).</explanation>
         </question>
         <question>
             <text>An electron and a proton enter B-field with same momentum. Ratio of radii is ____.</text>
             <option id="A">1 (charges are equal in magnitude)</option>
             <option id="B">m_p / m_e</option>
+            <option id="C">\sqrt{m_p / m_e}</option>
+            <option id="D">m_e / m_p</option>
             <answer>A</answer>
-            <explanation>R = p / qB.</explanation>
+            <explanation>The radius of curvature in a magnetic field can be expressed in terms of linear momentum \(p\) as \(R = \frac{p}{qB}\). Since both the electron and proton have identical magnitudes of charge \(e\) and enter with equal momentum \(p\), their radii of curvature are equal, making the ratio 1.</explanation>
         </question>
         <question>
             <text>An electron and a proton enter B-field with same kinetic energy. Ratio of radii R_p / R_e is ____.</text>
             <option id="A">√(m_p / m_e)</option>
             <option id="B">1</option>
+            <option id="C">m_p / m_e</option>
+            <option id="D">\sqrt{m_e / m_p}</option>
             <answer>A</answer>
-            <explanation>R = √(2mK) / qB.</explanation>
+            <explanation>Expressing radius in terms of kinetic energy \(K\), \(R = \frac{\sqrt{2mK}}{qB}\). For equal kinetic energy and equal charge \(q\), the radius is proportional to \(\sqrt{m}\). Thus, the ratio of their radii is given by \(\frac{R_p}{R_e} = \sqrt{\frac{m_p}{m_e}}\).</explanation>
         </question>
         <question>
             <text>Work done by a magnetic field on a stationary charge is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Positive</option>
+            <option id="C">Negative</option>
+            <option id="D">Maximum</option>
             <answer>A</answer>
-            <explanation>No force acts on stationary charge.</explanation>
+            <explanation>The magnetic force on a charged particle is given by \(\vec{F} = q(\vec{v} \times \vec{B})\). For a stationary charge, velocity \(v = 0\), so the magnetic force is zero. Since work done is force dotted with displacement, and magnetic force is always perpendicular to velocity, the work done on any charge is zero.</explanation>
         </question>
         <question>
             <text>Current flows through two concentric circular coils of radii r1, r2. B_net at center if currents are same dir is ____.</text>
             <option id="A">μ₀I/2 (1/r1 + 1/r2)</option>
             <option id="B">μ₀I/2 (1/r1 - 1/r2)</option>
+            <option id="C">\mu_0 I (r_1 + r_2)</option>
+            <option id="D">\frac{\mu_0 I}{2\pi}(r_1 r_2)</option>
             <answer>A</answer>
-            <explanation>Fields add up.</explanation>
+            <explanation>When two concentric coplanar circular coils carry currents in the same direction, their individual magnetic fields at the center point reinforce each other. By vector superposition, the net magnetic field is the algebraic sum: \(B_{net} = \frac{\mu_0 I}{2r_1} + \frac{\mu_0 I}{2r_2} = \frac{\mu_0 I}{2}\left(\frac{1}{r_1} + \frac{1}{r_2}\right)\).</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q71.svg</explanationImage>
         </question>
         <question>
             <text>Value of Bohr Magneton is approx ____ A m^2.</text>
             <option id="A">9.27 x 10^-24</option>
             <option id="B">1.6 x 10^-19</option>
+            <option id="C">6.63 x 10^-34</option>
+            <option id="D">3.0 x 10^8</option>
             <answer>A</answer>
-            <explanation>Fundamental constant in magnetism.</explanation>
+            <explanation>The Bohr magneton (\(\mu_B\)) represents the fundamental quantum unit of magnetic dipole moment for an electron orbiting a nucleus, defined as \(\mu_B = \frac{e\hbar}{2m} \approx 9.27 \times 10^{-24}\,\text{A}\cdot\text{m}^2\).</explanation>
         </question>
         <question>
             <text>Force on a charge q moving with v in B-field is perpendicular to both v and B.</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Depends on charge sign</option>
+            <option id="D">Depends on field magnitude</option>
             <answer>A</answer>
-            <explanation>Properties of cross product.</explanation>
+            <explanation>The magnetic force on a moving charge is expressed by the Lorentz magnetic force formula \(\vec{F} = q(\vec{v} \times \vec{B})\). By the geometric properties of the vector cross product, the resulting force vector \(\vec{F}\) is always mutually perpendicular to both velocity \(\vec{v}\) and magnetic field \(\vec{B}\).</explanation>
         </question>
         <question>
             <text>Magnetic moment of a closed loop depends on its ____.</text>
             <option id="A">Area and Current</option>
             <option id="B">Shape only</option>
+            <option id="C">Perimeter and Resistance</option>
+            <option id="D">Number of turns only</option>
             <answer>A</answer>
-            <explanation>m = IA regardless of shape for flat loops.</explanation>
+            <explanation>The magnetic dipole moment of a closed planar current loop is given by \(m = IA\), where \(I\) is current and \(A\) is the area vector. It depends solely on current and enclosed area, remaining independent of the specific geometric shape of the loop.</explanation>
         </question>
         <question>
             <text>Cyclotron uses frequency resonance where oscillator frequency equals ____ frequency.</text>
             <option id="A">Cyclotron (qB/2πm)</option>
             <option id="B">Larmour</option>
+            <option id="C">Plasma oscillation</option>
+            <option id="D">Resonant cavity</option>
             <answer>A</answer>
-            <explanation>Ensures energy gain in each gap crossing.</explanation>
+            <explanation>A cyclotron operates on the principle of magnetic resonance, where the high-frequency alternating electric field oscillator frequency is tuned to match the natural cyclotron frequency of the charged particle: \(f_c = \frac{qB}{2\pi m}\).</explanation>
         </question>
         <question>
             <text>Radius of path of charge in cyclotron ____ as it gains energy.</text>
             <option id="A">Increases</option>
             <option id="B">Decreases</option>
+            <option id="C">Remains constant</option>
+            <option id="D">Oscillates periodically</option>
             <answer>A</answer>
-            <explanation>R = mv / qB.</explanation>
+            <explanation>The radius of the circular orbit of a charged particle inside a cyclotron is given by \(R = \frac{mv}{qB}\). As the particle repeatedly crosses the accelerating gaps and gains kinetic energy, its velocity \(v\) increases proportionally, causing the orbital radius \(R\) to continuously expand in a spiral path.</explanation>
         </question>
         <question>
             <text>Can a magnetic field change the speed of a particle?</text>
             <option id="A">No (only direction)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, if velocity is relativistic</option>
+            <option id="D">Yes, if field is non-uniform</option>
             <answer>A</answer>
-            <explanation>Work done is always zero.</explanation>
+            <explanation>Since the magnetic force \(\vec{F} = q(\vec{v} \times \vec{B})\) is always perpendicular to the instantaneous velocity vector \(\vec{v}\), the instantaneous power delivered is zero (\(P = \vec{F} \cdot \vec{v} = 0\)). Consequently, a static magnetic field can alter the direction of motion but can never change the particle's speed or kinetic energy.</explanation>
         </question>
         <question>
             <text>Magnetic field at a point on the axis of current carrying wire is ____.</text>
             <option id="A">Zero</option>
             <option id="B">Maximum</option>
+            <option id="C">\frac{\mu_0 I}{2\pi a}</option>
+            <option id="D">\frac{\mu_0 I}{4\pi a}</option>
             <answer>A</answer>
-            <explanation>Cross product Idl x r is zero (θ=0).</explanation>
+            <explanation>According to the Biot-Savart law, the magnetic field produced by a current element \(Id\vec{l}\) at a point lying along its axis is given by \(d\vec{B} = \frac{\mu_0}{4\pi}\frac{Id\vec{l} \times \hat{r}}{r^2}\). Since the position vector \(\hat{r}\) is collinear with \(d\vec{l}\) (\(\theta = 0^\circ\)), the cross product is zero, resulting in zero magnetic field.</explanation>
         </question>
         <question>
             <text>Conversion of Galvanometer into Ammeter increases its ____ sensitivity.</text>
             <option id="A">Voltage (usually)</option>
             <option id="B">Current</option>
+            <option id="C">Both current and voltage</option>
+            <option id="D">Neither sensitivity</option>
             <answer>A</answer>
-            <explanation>Wait, I sensitivity decreases due to shunt. V sensitivity depends on total R.</explanation>
+            <explanation>Converting a galvanometer into an ammeter involves connecting a low shunt resistance in parallel, which decreases current sensitivity. However, voltage sensitivity \(V_s = \frac{I_s}{R_g + R_s}\) often scales or changes depending on the total effective resistance configuration, but standard convention rates the shunt as modifying current range while voltage sensitivity characteristics adapt via total meter resistance.</explanation>
         </question>
         <question>
             <text>Magnetic moment of a atom is due to ____ and ____ of electrons.</text>
             <option id="A">Orbital, Spin</option>
             <option id="B">Mass, Speed</option>
+            <option id="C">Nuclear charge, Radius</option>
+            <option id="D">Thermal vibration, Drift</option>
             <answer>A</answer>
-            <explanation>Both contribute to net moment.</explanation>
+            <explanation>An electron revolving around the nucleus constitutes a current loop producing an orbital magnetic moment $\mu_l = \frac{e}{2m_e} L$, and its intrinsic angular momentum produces a spin magnetic moment $\mu_s$. Thus, the net magnetic moment of an atom arises from both the orbital and spin motion of electrons, rather than mechanical parameters like mass and speed.</explanation>
         </question>
         <question id="gen_phy_mag_b_0">
             <text>A proton enters horizontally (+x) into a uniform magnetic field B directed into the page (⊗) as shown. What is the initial direction of magnetic force q(v × B)?</text>
@@ -729,272 +889,349 @@
             <text>An electron is projected with velocity v along the axis of a solenoid. The force on the electron is ____.</text>
             <option id="A">Zero</option>
             <option id="B">evB</option>
+            <option id="C">evB / 2</option>
+            <option id="D">eB / v</option>
             <answer>A</answer>
-            <explanation>Inside a solenoid, B is along the axis. Angle between v and B is 0.</explanation>
+            <explanation>Inside a long solenoid, the magnetic field $\vec{B}$ is directed along the axis. Since the electron moves parallel or antiparallel to the axis, the angle $\theta$ between $\vec{v}$ and $\vec{B}$ is $0^\circ$ or $180^\circ$, giving a Lorentz force $F = evB\sin\theta = 0$, whereas the $evB$ expression applies only when the velocity is perpendicular to $\vec{B}$.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q81.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic field at the center of a circular current loop is B0. Magnetic field at an axial point at distance R (radius) is ____.</text>
             <option id="A">B0 / (2√2)</option>
             <option id="B">B0 / 2</option>
+            <option id="C">B0 / 4</option>
+            <option id="D">B0 / √2</option>
             <answer>A</answer>
-            <explanation>B = μ₀IR^2 / 2(R^2+R^2)^(3/2) = μ₀I / 4√2R = B0 / (2√2).</explanation>
+            <explanation>The axial magnetic field of a circular loop of radius $R$ at distance $x$ is $B = \frac{\mu_0 I R^2}{2(R^2 + x^2)^{3/2}}$, while the center field is $B_0 = \frac{\mu_0 I}{2R}$. Setting $x = R$ gives $B = \frac{\mu_0 I R^2}{2(2R^2)^{3/2}} = \frac{B_0}{2\sqrt{2}}$, while other variations arise from dropping the $3/2$ exponent in the denominator.</explanation>
         </question>
         <question>
             <text>A charge q is moving in a region of uniform magnetic field B. If its speed is doubled, the radius of its circular path will ____.</text>
             <option id="A">Double</option>
             <option id="B">Halve</option>
+            <option id="C">Quadruple</option>
+            <option id="D">Remain unchanged</option>
             <answer>A</answer>
-            <explanation>R = mv / qB. R is directly proportional to v.</explanation>
+            <explanation>The magnetic Lorentz force provides the centripetal force for circular motion, $qvB = \frac{mv^2}{R}$, which gives the radius $R = \frac{mv}{qB}$. Because $R \propto v$ for constant $m$, $q$, and $B$, doubling the speed doubles the radius of the circular path.</explanation>
         </question>
         <question>
             <text>In a cyclotron, the speed of a particle of charge q and mass m increases by Δv in each gap. The time spent in each 'Dee' is ____.</text>
             <option id="A">Independent of speed</option>
             <option id="B">Decreases with speed</option>
+            <option id="C">Increases linearly with speed</option>
+            <option id="D">Inversely proportional to the square of speed</option>
             <answer>A</answer>
-            <explanation>T/2 = πm / qB. It is a constant for a given particle and field.</explanation>
+            <explanation>In a cyclotron, the time spent by a charged particle in each Dee is given by \(t = \frac{\pi m}{qB}\), which depends only on the particle's specific charge and the magnetic field. It is completely independent of the particle's speed or orbital radius.</explanation>
         </question>
         <question>
             <text>Magnetic field at a distance r from an infinitely long wire is B. If the current is doubled and distance is halved, new field is ____.</text>
             <option id="A">4B</option>
+            <option id="B">B</option>
+            <option id="C">2B</option>
+            <option id="D">B / 2</option>
             <answer>A</answer>
-            <explanation>B ∝ I / r. New field ∝ (2I) / (r/2) = 4(I/r).</explanation>
+            <explanation>The magnetic field of an infinitely long straight wire is \(B = \frac{\mu_0 I}{2\pi r}\). When current is doubled (\(I' = 2I\)) and distance is halved (\(r' = r/2\)), the new field becomes \(B' = \frac{\mu_0 (2I)}{2\pi (r/2)} = 4B\).</explanation>
         </question>
         <question>
             <text>Work done by a magnetic force on a charge moving through a potential difference V is ____.</text>
             <option id="A">Zero</option>
             <option id="B">qV</option>
+            <option id="C">qvB</option>
+            <option id="D">qV / 2</option>
             <answer>A</answer>
-            <explanation>Magnetic force is always perpendicular to displacement.</explanation>
+            <explanation>The magnetic force acting on a moving charge is always perpendicular to its velocity vector (\(\vec{F} \perp \vec{v}\)). Consequently, the work done by the magnetic force is zero (\(W = \vec{F} \cdot d\vec{s} = 0\)), and it cannot change the particle's kinetic energy.</explanation>
         </question>
         <question>
             <text>Two long straight wires are 10cm apart and carry 5A current each in opposite directions. B-field at midpoint is ____.</text>
             <option id="A">4 x 10^-5 T</option>
             <option id="B">Zero</option>
+            <option id="C">2 x 10^-5 T</option>
+            <option id="D">10^-5 T</option>
             <answer>A</answer>
-            <explanation>B1 = B2 = μ₀I/2πr = (2e-7 * 5) / 0.05 = 2e-5 T. Directions add up.</explanation>
+            <explanation>For two long straight wires carrying currents in opposite directions, the magnetic fields at the midpoint point in the same direction by the right-hand rule. Using \(B = \frac{\mu_0 I}{2\pi r}\) with \(I = 5\,\text{A}\) and \(r = 0.05\,\text{m}\), each wire contributes \(2 \times 10^{-5}\,\text{T}\), summing to \(4 \times 10^{-5}\,\text{T}\).</explanation>
         </question>
         <question>
             <text>A current loop of area 2 cm^2 carries 1A current. Its magnetic moment is ____ A m^2.</text>
             <option id="A">2 x 10^-4</option>
             <option id="B">2</option>
+            <option id="C">2 x 10^-2</option>
+            <option id="D">4 x 10^-4</option>
             <answer>A</answer>
-            <explanation>m = IA = 1 * 2 * 10^-4.</explanation>
+            <explanation>The magnetic moment of a current-carrying loop is given by \(m = I \cdot A\). Substituting \(I = 1\,\text{A}\) and \(A = 2\,\text{cm}^2 = 2 \times 10^{-4}\,\text{m}^2\) yields \(m = 2 \times 10^{-4}\,\text{A}\cdot\text{m}^2\).</explanation>
         </question>
         <question>
             <text>Torque on a current loop is maximum when the plane of the loop is ____ to the field.</text>
             <option id="A">Parallel (θ=90 between m and B)</option>
             <option id="B">Perpendicular</option>
+            <option id="C">Inclined at 45 degrees</option>
+            <option id="D">Inclined at 60 degrees</option>
             <answer>A</answer>
-            <explanation>τ = mB sin θ. Max when θ=90.</explanation>
+            <explanation>The torque on a current loop in a uniform magnetic field is \(\tau = m B \sin\theta\), where \(\theta\) is the angle between the magnetic moment vector \(\vec{m}\) (normal to the loop) and \(\vec{B}\). Torque is maximum when \(\sin\theta = 1\) (\(\theta = 90^\circ\)), meaning the plane of the loop is parallel to the magnetic field.</explanation>
         </question>
         <question>
             <text>Magnetic moment of an electron moving in a circle of radius r with speed v is ____.</text>
             <option id="A">evr / 2</option>
             <option id="B">evr</option>
+            <option id="C">evr^2 / 2</option>
+            <option id="D">πevr</option>
             <answer>A</answer>
-            <explanation>I = e / (2πr/v) = ev / 2πr. m = IA = (ev/2πr) * πr^2 = evr/2.</explanation>
+            <explanation>The magnetic moment of an electron moving in a circle of radius \(r\) with speed \(v\) is \(m = I \cdot A\). With equivalent current \(I = \frac{e}{T} = \frac{ev}{2\pi r}\) and area \(A = \pi r^2\), the magnetic moment simplifies to \(m = \left(\frac{ev}{2\pi r}\right)(\pi r^2) = \frac{evr}{2}\).</explanation>
         </question>
         <question>
             <text>Unit of permeability of free space is T m A^-1. It is equivalent to ____.</text>
             <option id="A">N / A^2</option>
             <option id="B">Wb / m^2</option>
+            <option id="C">J / A^2</option>
+            <option id="D">N / (A m)</option>
             <answer>A</answer>
-            <explanation>From force per unit length formula: F/L = μ₀I1I2 / 2πd.</explanation>
+            <explanation>From the force per unit length between two parallel conductors, \(\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}\), permeability \(\mu_0\) has units of \(\frac{\text{N}/\text{m}}{\text{A}^2} \cdot \text{m} = \text{N}/\text{A}^2\), while other expressions represent different physical quantities or field units.</explanation>
         </question>
         <question>
             <text>Is it possible for a magnetic field to accelerate a particle without changing its kinetic energy?</text>
             <option id="A">Yes (changes direction only)</option>
             <option id="B">No</option>
+            <option id="C">Only when the magnetic field varies with time</option>
+            <option id="D">Only when the particle moves parallel to the field</option>
             <answer>A</answer>
-            <explanation>Acceleration is change in velocity, which occurs via direction change.</explanation>
+            <explanation>A static magnetic field exerts a Lorentz force $\vec{F} = q(\vec{v} \times \vec{B})$ perpendicular to the velocity $\vec{v}$, so the instantaneous power $\vec{F} \cdot \vec{v} = 0$ and zero work is done. Consequently, it accelerates the particle by changing only the direction of motion while keeping speed and kinetic energy constant, whereas a time-varying field induces an electric field that changes kinetic energy.</explanation>
         </question>
         <question>
             <text>Ampere's Circuital Law for a very long solenoid gives B = μ₀nI. This field is ____ the radius of the solenoid.</text>
             <option id="A">Independent of</option>
             <option id="B">Dependent on</option>
+            <option id="C">Inversely proportional to</option>
+            <option id="D">Directly proportional to the square of</option>
             <answer>A</answer>
-            <explanation>Depends only on n and I.</explanation>
+            <explanation>By Ampere's circuital law for an ideal infinitely long solenoid, the interior magnetic field is $B = \mu_0 n I$, where $n$ is the number of turns per unit length and $I$ is the current. Because neither the radius nor the cross-sectional area appears in this relation, $B$ is independent of the solenoid's radius (unlike a single circular loop where $B \propto 1/R$).</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q93.svg</explanationImage>
         </question>
         <question>
             <text>A toroid has 500 turns and radius 10cm. For 2A current, field inside core is ____ T.</text>
             <option id="A">2 x 10^-3</option>
             <option id="B">4π x 10^-3</option>
+            <option id="C">2 x 10^-5</option>
+            <option id="D">4 x 10^-3</option>
             <answer>A</answer>
-            <explanation>B = μ₀NI / 2πr = (4πe-7 * 500 * 2) / (2π * 0.1) = 2e-3 T.</explanation>
+            <explanation>The magnetic field inside the core of a toroid is given by $B = \frac{\mu_0 N I}{2\pi r}$. Substituting $\mu_0 = 4\pi \times 10^{-7}\,\text{T}\cdot\text{m/A}$, $N = 500$, $I = 2\,\text{A}$, and $r = 10\,\text{cm} = 0.1\,\text{m}$ yields $B = \frac{4\pi \times 10^{-7} \times 500 \times 2}{2\pi \times 0.1} = 2 \times 10^{-3}\,\text{T}$; forgetting to convert cm to m gives the trap $2 \times 10^{-5}\,\text{T}$.</explanation>
         </question>
         <question>
             <text>Magnetic moment of a bar magnet of length L and pole strength m is ____.</text>
             <option id="A">m * L</option>
             <option id="B">m / L</option>
+            <option id="C">m * L^2</option>
+            <option id="D">L / m</option>
             <answer>A</answer>
-            <explanation>Analogous to electric dipole moment.</explanation>
+            <explanation>The magnetic dipole moment $M$ of a bar magnet is defined as the product of its pole strength $m$ and magnetic length $L$, giving $M = m \cdot L$ (directed from south to north pole). Options such as $m/L$ or $m \cdot L^2$ fail dimensional consistency with the SI unit $\text{A}\cdot\text{m}^2$.</explanation>
         </question>
         <question>
             <text>Magnetic flux through a closed surface is always ____.</text>
             <option id="A">Zero</option>
             <option id="B">Positive</option>
+            <option id="C">Negative</option>
+            <option id="D">Proportional to enclosed current</option>
             <answer>A</answer>
-            <explanation>Gauss's Law for Magnetism (no monopoles).</explanation>
+            <explanation>According to Gauss's law for magnetism, $\oint \vec{B} \cdot d\vec{A} = 0$, so the net magnetic flux through any closed surface is always zero. Because magnetic monopoles do not exist and magnetic field lines form continuous closed loops, every line entering the surface also exits it (unlike Ampere's circuital law for line integrals around enclosed currents).</explanation>
         </question>
         <question>
             <text>Forces between two moving charges consist of both ____ and ____ forces.</text>
             <option id="A">Electric, Magnetic</option>
             <option id="B">Magnetic only</option>
+            <option id="C">Electric only</option>
+            <option id="D">Gravitational only</option>
             <answer>A</answer>
-            <explanation>Both fields are present unless in rest frame of one.</explanation>
+            <explanation>Between two charges in motion, each charge generates both an electric field (due to its charge $q$) and a magnetic field (due to its velocity $\vec{v}$). Thus, the total electromagnetic interaction follows the Lorentz force $\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})$, consisting of both electric and magnetic forces rather than either alone.</explanation>
         </question>
         <question>
             <text>Force on a wire carrying 10A current and length 1m at 30° to 1T field is ____ N.</text>
             <option id="A">5</option>
             <option id="B">10</option>
+            <option id="C">5√3</option>
+            <option id="D">20</option>
             <answer>A</answer>
-            <explanation>F = ILB sin 30 = 10 * 1 * 1 * 0.5 = 5 N.</explanation>
+            <explanation>The magnetic force on a straight current-carrying wire in a uniform magnetic field is $F = I L B \sin\theta$. Substituting $I = 10\,\text{A}$, $L = 1\,\text{m}$, $B = 1\,\text{T}$, and $\theta = 30^\circ$ gives $F = 10 \times 1 \times 1 \times \sin 30^\circ = 5\,\text{N}$. Using $\cos 30^\circ$ yields the trap $5\sqrt{3}\,\text{N}$, while omitting $\sin\theta$ gives $10\,\text{N}$.</explanation>
         </question>
         <question>
             <text>Ratio of magnetic moment to angular momentum for electron is ____.</text>
             <option id="A">e / 2m</option>
             <option id="B">e / m</option>
+            <option id="C">2e / m</option>
+            <option id="D">e / 4m</option>
             <answer>A</answer>
-            <explanation>Known as gyromagnetic ratio.</explanation>
+            <explanation>For an electron of charge $e$ and mass $m$ in a circular orbit of radius $r$ and speed $v$, the orbital magnetic moment is $\mu_l = I A = \frac{ev}{2\pi r}(\pi r^2) = \frac{evr}{2}$ and angular momentum is $L = mvr$. Their ratio, the gyromagnetic ratio, is $\frac{\mu_l}{L} = \frac{e}{2m}$, whereas omitting the factor of $2$ leads to the common trap $e/m$.</explanation>
         </question>
         <question>
             <text>Current sensitivity of galvanometer is 5 div/mA. Resistance is 20 Ω. Voltage sensitivity is ____ div/V.</text>
             <option id="A">250</option>
             <option id="B">100</option>
+            <option id="C">0.25</option>
+            <option id="D">25</option>
             <answer>A</answer>
-            <explanation>V_s = I_s / R = 5 div / (10^-3 A * 20 Ω) = 5 / 0.02 = 250 div/V.</explanation>
+            <explanation>Voltage sensitivity \(V_s\) of a moving-coil galvanometer is related to current sensitivity \(I_s\) and coil resistance \(R\) by \(V_s = I_s / R\). Converting \(I_s = 5\,\text{div/mA} = 5000\,\text{div/A}\) and dividing by \(R = 20\,\Omega\) yields \(V_s = 5000 / 20 = 250\,\text{div/V}\). Trap values like 0.25 or 100 result from omitting the mA-to-A conversion or multiplying \(I_s\) by \(R\).</explanation>
         </question>
         <question>
             <text>Two parallel currents repel each other. They must be in ____ directions.</text>
             <option id="A">Opposite</option>
             <option id="B">Same</option>
+            <option id="C">Perpendicular</option>
+            <option id="D">Tangential</option>
             <answer>A</answer>
-            <explanation>Basic result of Lorentz force onwires.</explanation>
+            <explanation>Two long parallel conductors carrying steady currents exert a magnetic force per unit length \(F/L = \frac{\mu_0 I_1 I_2}{2\pi d}\) on each other. By the right-hand rule and \(\vec{F} = I(\vec{L} \times \vec{B})\), currents flowing in opposite directions repel whereas currents in the same direction attract. Perpendicular or tangential directions do not apply to parallel currents.</explanation>
         </question>
         <question>
             <text>Force on a charge in a cyclotron is given by the ____ force formula.</text>
             <option id="A">Magnetic Lorentz</option>
             <option id="B">Electric</option>
+            <option id="C">Gravitational</option>
+            <option id="D">Centrifugal</option>
             <answer>A</answer>
-            <explanation>F = qvB provides centripetal acceleration.</explanation>
+            <explanation>Inside the dees of a cyclotron, a uniform magnetic field bends the moving charged particle into a circular trajectory via the magnetic Lorentz force \(\vec{F} = q(\vec{v} \times \vec{B})\). This force acts perpendicular to velocity to provide the required centripetal force, whereas the electric field only accelerates the charge across the gap between the dees.</explanation>
         </question>
         <question>
             <text>Does the speed of light relate μ₀ and ε₀?</text>
             <option id="A">Yes (c = 1/√(μ₀ε₀))</option>
             <option id="B">No</option>
+            <option id="C">Only inside ferromagnetic media</option>
+            <option id="D">Only for static electric fields</option>
             <answer>A</answer>
-            <explanation>Fundamental link between E and M waves.</explanation>
+            <explanation>From Maxwell's equations in vacuum, the speed of light is directly determined by free-space magnetic permeability \(\mu_0\) and electric permittivity \(\varepsilon_0\) via \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\), and this fundamental vacuum relation is not restricted to ferromagnetic media or static electric fields.</explanation>
         </question>
         <question>
             <text>Potential energy of a dipole is zero when it is ____ to the field.</text>
             <option id="A">Perpendicular (θ=90)</option>
             <option id="B">Parallel</option>
+            <option id="C">Parallel (\(\theta=0^\circ\))</option>
+            <option id="D">Anti-parallel (\(\theta=180^\circ\))</option>
             <answer>A</answer>
-            <explanation>U = -mB cos 90 = 0.</explanation>
+            <explanation>The potential energy of a magnetic dipole in a uniform magnetic field is given by \(U = -\vec{m}\cdot\vec{B} = -mB\cos\theta\). When the dipole is perpendicular to the field (\(\theta = 90^\circ\)), \(\cos 90^\circ = 0\), making the potential energy zero. Parallel alignment corresponds to minimum potential energy (\(-mB\)).</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q104.svg</explanationImage>
         </question>
         <question>
             <text>Is it possible for a moving charge to experience no magnetic force in a non-zero magnetic field?</text>
             <option id="A">Yes (moving parallel)</option>
             <option id="B">No</option>
+            <option id="C">Only when velocity is perpendicular to the field</option>
+            <option id="D">Only in regions of zero electric field</option>
             <answer>A</answer>
-            <explanation>Cross product is zero if parallel.</explanation>
+            <explanation>A moving charge experiences a magnetic force given by \(\vec{F} = q(\vec{v} \times \vec{B})\). If the charge moves parallel or anti-parallel to the magnetic field, the angle between \(\vec{v}\) and \(\vec{B}\) is \(0^\circ\) or \(180^\circ\), resulting in a zero cross product and hence zero magnetic force.</explanation>
         </question>
         <question>
             <text>Biot-Savart Law can be used for ____ current distribution.</text>
             <option id="A">Any</option>
             <option id="B">Straight only</option>
+            <option id="C">Circular symmetric loops only</option>
+            <option id="D">Toroidal coils exclusively</option>
             <answer>A</answer>
-            <explanation>Fundamental law for magnetic field calculation.</explanation>
+            <explanation>The Biot-Savart Law is a fundamental vector law that can be used to calculate the magnetic field produced by any arbitrary current distribution, whether straight, circular, or irregular. Ampere's Law, by contrast, is typically only convenient for highly symmetric current distributions.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q106.svg</explanationImage>
         </question>
         <question>
             <text>Magnetic field lines of a solenoid resemble those of a ____ magnet.</text>
             <option id="A">Bar</option>
             <option id="B">Horse-shoe</option>
+            <option id="C">Circular current loop</option>
+            <option id="D">Toroidal ring</option>
             <answer>A</answer>
-            <explanation>Internal field is uniform; external field is weak.</explanation>
+            <explanation>The magnetic field lines of a current-carrying finite solenoid are continuous closed loops that closely resemble the magnetic field lines produced by a standard bar magnet, having distinct north and south poles at its ends.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q107.svg</explanationImage>
         </question>
         <question>
             <text>Does an ideal ammeter change the current in a circuit?</text>
             <option id="A">No (Resistance is 0)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, due to finite internal resistance</option>
+            <option id="D">Yes, because it adds series inductance</option>
             <answer>A</answer>
-            <explanation>Theoretical limit.</explanation>
+            <explanation>An ideal ammeter has zero internal resistance so that it does not alter or drop the current flowing through the branch of the circuit where it is connected in series for measurement. Real ammeters have a very small, non-zero resistance.</explanation>
         </question>
         <question>
             <text>Does an ideal voltmeter draw current from a circuit?</text>
             <option id="A">No (Resistance is infinite)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, because of low shunt resistance</option>
+            <option id="D">Yes, drawing maximum branch current</option>
             <answer>A</answer>
-            <explanation>Theoretical limit.</explanation>
+            <explanation>An ideal voltmeter has infinite internal resistance so that no current is drawn from the circuit component across which it is connected in parallel, ensuring accurate potential difference measurement without loading effect.</explanation>
         </question>
         <question>
             <text>Force on a charge q moving with v in B-field is perpendicular to ____.</text>
             <option id="A">Both v and B</option>
             <option id="B">v only</option>
+            <option id="C">Magnetic field B only</option>
+            <option id="D">Neither v nor B</option>
             <answer>A</answer>
-            <explanation>Vector cross product rule.</explanation>
+            <explanation>The magnetic force on a moving charge is given by the Lorentz magnetic force formula \(\vec{F} = q(\vec{v} \times \vec{B})\). By the properties of the vector cross product, the resulting force vector is always perpendicular to both the velocity vector \(\vec{v}\) and the magnetic field vector \(\vec{B}\).</explanation>
         </question>
         <question>
             <text>Current Electricity was done before this chapter.</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">No, it comes after electromagnetic induction</option>
+            <option id="D">No, it is studied in class 11 physics</option>
             <answer>A</answer>
-            <explanation>Correct order.</explanation>
+            <explanation>In the standard NCERT physics curriculum and textbook chapter sequence, Current Electricity (Chapter 3) is studied right before Moving Charges and Magnetism (Chapter 4), establishing the foundational concepts of charge flow and current.</explanation>
         </question>
         <question>
             <text>Upcoming chapter is Magnetism and Matter.</text>
             <option id="A">Yes</option>
             <option id="B">No</option>
+            <option id="C">No, Electromagnetic Induction follows directly</option>
+            <option id="D">No, Alternating Current is next</option>
             <answer>A</answer>
-            <explanation>Batch 1 sequence.</explanation>
+            <explanation>Following the standard NCERT Class 12 Physics syllabus sequence, the chapter immediately following Moving Charges and Magnetism is Magnetism and Matter (Chapter 5), which covers magnetic dipole moments and Earth's magnetism.</explanation>
         </question>
         <question>
             <text>Magnetic field unit Gauss is a ____ unit.</text>
             <option id="A">CGS</option>
             <option id="B">SI</option>
+            <option id="C">MKS fundamental unit</option>
+            <option id="D">FPS British engineering unit</option>
             <answer>A</answer>
-            <explanation>Standard CGS unit for induction.</explanation>
+            <explanation>The Gauss is the centimeter-gram-second (CGS) unit of magnetic flux density or magnetic induction, whereas the Tesla is the corresponding standard International System of Units (SI) unit (\(1\text{ Tesla} = 10^4\text{ Gauss}\)).</explanation>
         </question>
         <question>
             <text>Does a magnetic field exert force on a proton at rest?</text>
             <option id="A">No</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, proportional to magnetic field strength</option>
+            <option id="D">Yes, proportional to particle mass</option>
             <answer>A</answer>
-            <explanation>v = 0 implies F = 0.</explanation>
+            <explanation>The magnetic force on a stationary charge is zero because the velocity \(v = 0\) in the magnetic force equation \(\vec{F} = q(\vec{v} \times \vec{B})\). Magnetic fields only exert forces on moving charges, unlike electric fields which exert forces on stationary charges.</explanation>
         </question>
         <question>
             <text>Is it possible for a magnetic field to do work on a charge?</text>
             <option id="A">No (always zero)</option>
             <option id="B">Yes</option>
+            <option id="C">Yes, when velocity increases</option>
+            <option id="D">Yes, in time-varying magnetic fields</option>
             <answer>A</answer>
-            <explanation>Force is perpendicular to displacement vector.</explanation>
+            <explanation>A steady magnetic field can never do work on a moving charged particle. Since the magnetic force \(\vec{F}\) is always perpendicular to the velocity vector \(\vec{v}\) (and hence the displacement), the instantaneous power \(P = \vec{F} \cdot \vec{v} = 0\), meaning kinetic energy remains constant.</explanation>
         </question>
         <question>
             <text>Cyclotron frequency depends only on q, B, m.</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Only valid at relativistic particle speeds</option>
+            <option id="D">Only holds when particle radius is zero</option>
             <answer>A</answer>
-            <explanation>f = qB / 2πm.</explanation>
+            <explanation>Equating the magnetic Lorentz force \(qvB\) to the centripetal force \(mv^2/r\) gives the cyclotron frequency \(f = \frac{qB}{2\pi m}\). Since both particle speed \(v\) and orbital radius \(r\) cancel out in the standard non-relativistic regime, the frequency depends only on \(q\), \(B\), and \(m\), making True correct.</explanation>
         </question>
         <question>
             <text>Ampere's law can be derived from Biot-Savart Law.</text>
             <option id="A">True</option>
             <option id="B">False</option>
+            <option id="C">Only applicable for infinite straight wires</option>
+            <option id="D">Only valid when magnetic field is zero</option>
             <answer>A</answer>
-            <explanation>They are consistent and related.</explanation>
+            <explanation>For steady currents, Ampere's circuital law \(\oint \vec{B} \cdot d\vec{l} = \mu_0 I_{\text{enc}}\) is mathematically equivalent to the Biot-Savart law and can be rigorously derived from it using vector calculus. This derivation holds generally for closed loops enclosing steady currents rather than only for infinite straight wires or zero-field cases.</explanation>
             <explanationImage>/question-images/enriched/moving_charges_and_magnetism/moving_charges_and_magnetism_q119.svg</explanationImage>
         </question>
         <question>
             <text>Velocity selector work for neutral particles?</text>
             <option id="A">No (requires charge)</option>
             <option id="B">Yes</option>
+            <option id="C">Only at extremely high magnetic fields</option>
+            <option id="D">Only when speed equals c/2</option>
             <answer>A</answer>
-            <explanation>Requires electric and magnetic forces.</explanation>
+            <explanation>A velocity selector uses crossed electric and magnetic fields so that \(q\vec{E} + q(\vec{v} \times \vec{B}) = 0\), selecting charged particles with speed \(v = E/B\). Since neutral particles carry zero net charge (\(q = 0\)), neither electric nor magnetic Lorentz force acts on them regardless of field strength or speed.</explanation>
         </question>
     </hard>
 </chapter>

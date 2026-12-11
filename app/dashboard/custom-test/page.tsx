@@ -77,7 +77,7 @@ export default function CustomExamBuilder() {
 
   return (
     <DashboardShell>
-       <div className="max-w-5xl mx-auto py-8">
+       <div className="max-w-5xl mx-auto px-4 pt-2 pb-6 md:px-8 md:py-8">
 
           {/* Validation Error */}
           {validationError && (
@@ -141,7 +141,7 @@ export default function CustomExamBuilder() {
                       {(!userData?.targetExam || userData.targetExam === "Both" || userData.targetExam === "JEE") && (
                         <button 
                           onClick={() => { setTargetExam("JEE"); setSelectedSubjects(["Physics"]); setSelectedChapters(new Set()); }}
-                          className={`flex-1 py-2.5 rounded-xl text-[14px] font-bold transition-all ${targetExam === "JEE" ? 'bg-indigo-600 text-white shadow-md' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}
+                          className={`flex-1 min-h-[44px] py-2.5 rounded-xl text-[14px] font-bold transition-all ${targetExam === "JEE" ? 'bg-indigo-600 text-white shadow-md' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}
                         >
                           JEE Main
                         </button>
@@ -149,7 +149,7 @@ export default function CustomExamBuilder() {
                       {(!userData?.targetExam || userData.targetExam === "Both" || userData.targetExam === "NEET") && (
                         <button 
                           onClick={() => { setTargetExam("NEET"); setSelectedSubjects(["Physics"]); setSelectedChapters(new Set()); }}
-                          className={`flex-1 py-2.5 rounded-xl text-[14px] font-bold transition-all ${targetExam === "NEET" ? 'bg-indigo-600 text-white shadow-md' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}
+                          className={`flex-1 min-h-[44px] py-2.5 rounded-xl text-[14px] font-bold transition-all ${targetExam === "NEET" ? 'bg-indigo-600 text-white shadow-md' : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}`}
                         >
                           NEET (UG)
                         </button>
@@ -181,13 +181,16 @@ export default function CustomExamBuilder() {
                 {/* Length Configuration */}
                 <div className="bg-white rounded-[20px] p-6 shadow-sm border border-slate-200">
                    <h3 className="font-bold text-slate-900 mb-4 flex items-center gap-2">
-                     <SlidersHorizontal className="w-4 h-4 text-orange-500" /> Question Count
+                     <SlidersHorizontal className="w-4 h-4 text-orange-500" />
+                     <label htmlFor="custom-test-qcount">Question Count</label>
                    </h3>
                    <div className="mb-6 flex justify-between items-end">
                       <span className="text-[32px] font-display font-bold text-slate-900 leading-none">{questionCount}</span>
                       <span className="text-[13px] font-bold text-slate-400 uppercase tracking-widest">Questions</span>
                    </div>
                    <input 
+                     id="custom-test-qcount"
+                     aria-label="Number of questions"
                      type="range" 
                      min="10" max={maxQuestions} step="5" 
                      value={questionCount} 
@@ -210,7 +213,7 @@ export default function CustomExamBuilder() {
                    </h3>
                    <button 
                      onClick={() => setSelectedChapters(new Set(eligibleChapters.map(c => c.file)))}
-                     className="text-[12px] font-bold text-indigo-600 hover:text-indigo-700"
+                     className="min-h-[44px] inline-flex items-center px-2 text-[12px] font-bold text-indigo-600 hover:text-indigo-700"
                    >
                      Select All
                    </button>
@@ -247,7 +250,7 @@ export default function CustomExamBuilder() {
                                         }
                                         setSelectedChapters(newSelected);
                                      }}
-                                     className={`text-[11px] font-bold px-3 py-1.5 rounded-full transition-colors ${allSelected ? 'bg-slate-100 text-slate-500 hover:bg-slate-200' : 'bg-indigo-50 text-indigo-600 hover:bg-indigo-100'}`}
+                                     className={`min-h-[44px] text-[11px] font-bold px-3 py-1.5 rounded-full transition-colors ${allSelected ? 'bg-slate-100 text-slate-500 hover:bg-slate-200' : 'bg-indigo-50 text-indigo-600 hover:bg-indigo-100'}`}
                                   >
                                      {allSelected ? "Deselect Section" : "Select All"}
                                   </button>
@@ -267,7 +270,7 @@ export default function CustomExamBuilder() {
                                          </div>
                                          <div className="min-w-0">
                                            <div className={`text-[13px] font-bold leading-snug mb-1 truncate whitespace-normal line-clamp-2 ${isSelected ? 'text-indigo-900' : 'text-slate-700'}`}>{ch.name}</div>
-                                           <div className="text-[10px] uppercase font-bold tracking-widest text-slate-400">Class {ch.class}</div>
+                                           <div className="text-[11px] uppercase font-bold tracking-widest text-slate-400">Class {ch.class}</div>
                                          </div>
                                        </div>
                                      );

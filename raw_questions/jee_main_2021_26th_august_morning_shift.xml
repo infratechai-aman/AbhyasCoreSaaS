@@ -140,7 +140,7 @@ R_(eq) = 2 cm</explanation>
             <option id="C">NOR</option>
             <option id="D">NAND</option>
             <answer>C</answer>
-            <explanation>Correct Option: C.</explanation>
+            <explanation>The two input NAND gates each have their inputs tied together and therefore function as NOT gates, producing intermediate outputs \(X = \overline{A}\) and \(Y = \overline{B}\). These signals enter a two-input AND gate, giving the final output \(Z = X \cdot Y = \overline{A} \cdot \overline{B}\). By De Morgan's theorem, \(\overline{A} \cdot \overline{B} = \overline{A + B}\), so the circuit carries out the NOR logic operation.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q38_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q10_e">
@@ -232,7 +232,7 @@ Statement I: Frenkel defects are vacancy as well as interstitial defects.
 This statement is true. A Frenkel defect, also known as a dislocation defect, occurs in a crystalline solid when an atom or ion leaves its normal site and moves to an interstitial site, creating a vacancy defect at its original position and an interstitial defect at the new position. However, it's crucial to note that the vacancy and interstitial are created by the same atom or ion moving from one site to another within the crystal. So, the Frenkel defect involves both a vacancy and an interstitial defect, but they are correlated because they involve the displacement of the same atom or ion.
 Statement II: Frenkel defect leads to color in ionic solids due to presence of F-centres.
 This statement is false. The color in ionic solids is usually caused by F-centers (color centers), which are defects formed when an anion vacancy is occupied by one or more electrons. These electrons can absorb visible light, giving the crystal a characteristic color. However, the Frenkel defect, involving an atom or ion moving from its lattice site to an interstitial site, does not directly lead to the creation of F-centers. Instead, the coloration associated with F-centers is most commonly linked with Schottky defects (which involve paired vacancies of cations and anions but do not include displaced atoms to interstitial sites) or directly with anion vacancies that are not necessarily related to Frenkel defects.
-Conclusion: Given the explanations above, the correct answer is Option C : Statement I is true but Statement II is false.</explanation>
+Conclusion: Given the explanations above, Statement I is true but Statement II is false.</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q16_e">
             <subject>Chemistry</subject>
@@ -269,8 +269,7 @@ Out of the two intermediates formed in two paths, the path B intermediate is mor
             <option id="C" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q67_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q67_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>Bromination is highly selective, reactivity order –
-3° &gt;&gt; 2° &gt; 1</explanation>
+            <explanation>Free radical bromination of isobutane (\(2\)-methylpropane) in the presence of light is extremely selective for tertiary (\(3^\circ\)) hydrogens due to the high stability of \(3^\circ\) free radicals. Thus, bromine replaces the \(3^\circ\) hydrogen to form \(2\)-bromo-\(2\)-methylpropane as the major product.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q67_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q19_e">
@@ -533,10 +532,7 @@ k_f = 40 J</explanation>
             <option id="C">400 μF</option>
             <option id="D">40 μF</option>
             <answer>A</answer>
-            <explanation>From maximum average power
-X_L = X_C
-250π = 1/(2π (50)C)
-⇒ C = 4 × 10^(-6)</explanation>
+            <explanation>For a series LCR circuit to maximize average power (resonance condition), the inductive reactance must equal the capacitive reactance (\(X_L = X_C\)). Given \(X_L = 250\pi\,\Omega\) and \(f = 50\text{ Hz}\), \(X_C = \frac{1}{2\pi f C} \Rightarrow C = \frac{1}{2\pi (50)(250\pi)} = 4 \times 10^{-6}\text{ F} = 4\,\mu\text{F}\).</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q4_m">
             <subject>Physics</subject>
@@ -547,10 +543,7 @@ Cₘ(t) = 10(1 + 0.2 cos 12560t) sin(111 × 10⁴t) volts. The modulating freque
             <option id="C">4</option>
             <option id="D">1</option>
             <answer>A</answer>
-            <explanation>Official Answer: 2
-Wₘ = 12560 = 2πfₘ
-fₘ = 12560/2π
-= 2000 Hz</explanation>
+            <explanation>An amplitude modulated wave is given in the standard form \(C(t) = Ac(1 + m \cos \omega_m t)\sin \omega_c t\). Comparing with the given expression, the angular modulating frequency is \(\omega_m = 12560\text{ rad/s}\). The modulating frequency is \(f_m = \frac{\omega_m}{2\pi} = \frac{12560}{2 \times 3.1416} = 2000\text{ Hz} = 2\text{ kHz}\).</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q5_m">
             <subject>Physics</subject>
@@ -659,7 +652,7 @@ h = 50 m</explanation>
             <option id="C" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q70_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q70_opt4.png">Figure (4)</option>
             <answer>B</answer>
-            <explanation>Correct Option: B.</explanation>
+            <explanation>When phenol is treated with excess bromine in aqueous medium (\(\text{H}_2\text{O}\)), partial ionisation to the strongly activating phenoxide ion drives rapid electrophilic substitution at all ortho and para positions, yielding 2,4,6-tribromophenol as product A. In a non-polar solvent such as \(\text{CS}_2\) at low temperature (\(&lt; 5^\circ\text{C}\)), ionisation is suppressed so only monobromination takes place, and lower steric hindrance at the para position favours 4-bromophenol as the major product B. Therefore, A is 2,4,6-tribromophenol and B is 4-bromophenol.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q70_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q12_m">
@@ -697,8 +690,7 @@ F₂ &gt; Cl₂ &gt; Br₂ &gt; I₂</explanation>
             <option id="C">CaO, Ca(HCO₃)₂</option>
             <option id="D">CaO, CaCO₃</option>
             <answer>B</answer>
-            <explanation>Ca(OH)₂ + CO₂ → CaCO₃ ↓ + H₂O
-CaCO₃ ↓ + CO₂ + H₂O → Ca(HCO₃)₂</explanation>
+            <explanation>When excess carbon dioxide is passed through slaked lime \(Ca(OH)_2\), calcium carbonate is initially precipitated (\(Ca(OH)_2 + CO_2 \rightarrow CaCO_3\downarrow + H_2O\)). Passing excess \(CO_2\) converts insoluble calcium carbonate into soluble calcium hydrogen carbonate (\(CaCO_3 + CO_2 + H_2O \rightarrow Ca(HCO_3)_2\)).</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q15_m">
             <subject>Chemistry</subject>
@@ -729,7 +721,7 @@ The magnitude of lattice enthalpy of KCl in kJ mol^(-1) is 718 (Nearest integer)
             <option id="C" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q75_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q75_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Correct Option: A.</explanation>
+            <explanation>Acetophenone possesses a methyl ketone group (\(-\text{COCH}_3\)) and therefore undergoes the haloform (bromoform) reaction upon treatment with \(\text{Br}_2\) and \(\text{KOH}\). In basic medium, exhaustive \(\alpha\)-bromination of the methyl group forms the tribromomethyl ketone intermediate (\(\text{C}_6\text{H}_5\text{COCBr}_3\)), which undergoes nucleophilic acyl cleavage by \(\text{OH}^-\). Subsequent proton transfer in the presence of \(\text{KOH}\) gives potassium benzoate (\(\text{C}_6\text{H}_5\text{COOK}\)) and bromoform (\(\text{CHBr}_3\)) as products A and B.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q75_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q17_m">
@@ -740,7 +732,7 @@ The magnitude of lattice enthalpy of KCl in kJ mol^(-1) is 718 (Nearest integer)
             <option id="C">Br₂/AlBr₃, HNO₃/H₂SO₄, NaCN, H₃O⁺</option>
             <option id="D">HNO₃/H₂SO₄, Br₂/AlBr₃, Mg/ether, CO₂, H₃O⁺</option>
             <answer>D</answer>
-            <explanation>Correct Option: D.</explanation>
+            <explanation>To prepare \(3\)-nitrobenzoic acid from benzene, bromination/nitration sequence must account for directing groups. Starting with nitration (\(HNO_3/H_2SO_4\)), bromination (\(Br_2/AlBr_3\)), followed by Grignard formation (\(Mg/ether\)), carbonation (\(CO_2\)), and acid hydrolysis (\(H_3O^+\)) ensures the correct sequence.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q76_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q18_m">
@@ -905,7 +897,7 @@ Next, the solution notes that n(A ∩ B) cannot be greater than the smaller of n
 n(A ∩ B) ≤ 89%
 Combining these two inequalities gives :
 87% ≤ n(A ∩ B) ≤ 89%
-Hence, the proportion of patients suffering from both ailments must be a value between 87% and 89% inclusive. So, the set of values {79,81,83,85} which are all less than 87% are values that n(A ∩ B) cannot belong to. Therefore, option C is the correct answer.</explanation>
+Hence, the proportion of patients suffering from both ailments must be a value between 87% and 89% inclusive. So, the set of values {79,81,83,85} which are all less than 87% are values that n(A ∩ B) cannot belong to. Therefore, the set {79, 81, 83, 85} is the correct answer.</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q28_m">
             <subject>Mathematics</subject>
@@ -1099,10 +1091,7 @@ dm/dt = (60 kg /s)</explanation>
             <option id="C">0.125</option>
             <option id="D">0.2</option>
             <answer>D</answer>
-            <explanation>U = 1/2Li² = 64 ⇒ L = 2
-i²R = 640
-R = 640/((8)²) = 10
-τ = L/R = 1/5 = 0.2</explanation>
+            <explanation>The magnetic energy stored is \(U = \frac{1}{2}Li^2 = 64\text{ J}\) with \(i = 8\text{ A}\), giving \(L = \frac{2 \times 64}{64} = 2\text{ H}\). The power dissipation is \(i^2 R = 640\text{ W}\), so \(R = \frac{640}{64} = 10\,\Omega\). The time constant is \(\tau = \frac{L}{R} = \frac{2}{10} = 0.2\text{ s}\).</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q10_h">
             <subject>Physics</subject>
@@ -1154,7 +1143,7 @@ So, K_b = ([NH₄^ + ][HO^ - ])/([NH₃])
             <option id="C" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q82_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_26th_august_morning_shift/q82_opt4.png">Figure (4)</option>
             <answer>C</answer>
-            <explanation>Correct Option: C.</explanation>
+            <explanation>Thionyl chloride (\(\text{SOCl}_2\)) reacts with methanol (\(\text{CH}_3\text{OH}\)) to generate anhydrous \(\text{HCl}\) in situ and convert the carboxylic acid group of tryptophan into its methyl ester (\(-\text{CO}_2\text{CH}_3\)). The \(\text{HCl}\) produced protonates the basic aliphatic \(\alpha\)-amino group (\(-\text{NH}_2\)) to form the ammonium chloride salt (\(-\text{NH}_2\cdot\text{HCl}\)). In contrast, the indole ring nitrogen is non-basic because its lone pair is delocalised into the aromatic \(\pi\)-system and remains unprotonated, giving the methyl ester monohydrochloride salt at the aliphatic amine.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q82_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q14_h">
@@ -1204,7 +1193,7 @@ Sublimation enthalpy, Ionisation enthalpy and hydration enthalpy affect the redu
             <option id="C">Melamine</option>
             <option id="D">Nylon 6, 6</option>
             <answer>A</answer>
-            <explanation>Novolac + formaldehyde → Bakelite</explanation>
+            <explanation>Novolac is a linear polymer of phenol and formaldehyde. When Novolac is heated further with additional formaldehyde, cross-linking occurs through methylene bridges between phenol rings, yielding the thermosetting polymer Bakelite.</explanation>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q17_h">
             <subject>Chemistry</subject>
@@ -1254,8 +1243,7 @@ T-shaped molecule means 3 sigma bond and 2 lone pairs of electron on central ato
             <option id="C">6</option>
             <option id="D">3</option>
             <answer>A</answer>
-            <explanation>Official Answer: 4
-Total negative charge produced = 4.</explanation>
+            <explanation>In the tetrapeptide Gly-Glu-Asp-Tyr at pH \(12.5\) (which is highly basic): the N-terminal amino group is neutral (\(-NH_2\)), the C-terminal carboxyl group is ionized (\(-\text{COO}^-\)), side chain of Glutamic acid (\(-\text{COO}^-\)) is ionized, side chain of Aspartic acid (\(-\text{COO}^-\)) is ionized, and the phenolic group of Tyrosine (\(-\text{O}^-\)) is also ionized. Total negative charges = C-term (\(1\)) + Glu side chain (\(1\)) + Asp side chain (\(1\)) + Tyr phenolic group (\(1\)) = \(4\).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_26th_august_morning_shift/q89_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_26th_august_morning_shift_q21_h">

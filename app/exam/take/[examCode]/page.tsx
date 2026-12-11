@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, useRef, useMemo } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { useRouter, useParams } from "next/navigation";
 import Image from "next/image";
 import { QuestionDiagram } from "@/components/ui/question-diagram";
@@ -314,7 +314,7 @@ export default function ExamTakePage() {
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_50%_-10%,rgba(124,58,237,0.35),transparent)] pointer-events-none" />
                 <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: "url('/noise.svg')", backgroundRepeat: "repeat" }} />
                 <div className="relative z-10">
-                  <p className="text-[10px] font-bold text-white/30 uppercase tracking-[0.25em] mb-3">{session.examTitle}</p>
+                  <p className="text-[11px] font-bold text-white/30 uppercase tracking-[0.25em] mb-3">{session.examTitle}</p>
                   <div className="anim-scale">
                     <span className="text-[64px] font-extrabold text-white leading-none" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                       {result.score}
@@ -331,7 +331,7 @@ export default function ExamTakePage() {
                     ].map((stat, i) => (
                       <div key={i} className="text-center">
                         <div className={`text-[26px] font-extrabold ${stat.color} leading-none`} style={{ fontFamily: "'Space Grotesk', sans-serif" }}>{stat.value}</div>
-                        <div className="text-[9px] font-bold uppercase tracking-[0.16em] text-white/25 mt-1.5">{stat.label}</div>
+                        <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/25 mt-1.5">{stat.label}</div>
                       </div>
                     ))}
                   </div>
@@ -354,7 +354,7 @@ export default function ExamTakePage() {
                             {gq.isCorrect ? "✓" : gq.userAnswer ? "✗" : "—"}
                           </span>
                           <div className="flex-1 min-w-0">
-                            <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-slate-400 mb-1">Question {i + 1}</p>
+                            <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400 mb-1">Question {i + 1}</p>
                             <p className="text-[13px] font-medium text-slate-900 leading-relaxed mb-2">
                               {q?.text || (q?.image ? "Refer to the diagram" : `Q${i + 1}`)}
                             </p>
@@ -453,8 +453,9 @@ export default function ExamTakePage() {
   const isTimeCritical = timeLeft < 60;
   const totalDuration = session?.duration ? session.duration * 60 : 3600;
 
-  // Group questions by subject for sidebar display
-  const subjectGroups = useMemo(() => {
+  // Group questions by subject for sidebar display. Plain computation (cheap): a hook here would run
+  // after the early returns above and break the rules of hooks.
+  const subjectGroups = (() => {
     const groups: { subject: string; questions: { q: Question; index: number }[] }[] = [];
     const subjectMap = new Map<string, { q: Question; index: number }[]>();
     
@@ -472,7 +473,7 @@ export default function ExamTakePage() {
       groups.push({ subject: sub, questions: subjectMap.get(sub)! });
     }
     return groups;
-  }, [questions]);
+  })();
 
   const hasMultipleSubjects = subjectGroups.length > 1;
   // Timer ring: shows remaining time (ring shrinks as time passes)
@@ -510,14 +511,15 @@ export default function ExamTakePage() {
       <div className="glass-strong shadow-[0_2px_16px_rgba(0,0,0,0.05)] sticky top-0 z-50 flex-shrink-0">
         <div className="h-[56px] flex items-center justify-between px-4 md:px-6">
           <div className="flex items-center gap-3">
-            <Image src="/logo.png" alt="AbhyasCore" width={140} height={88} className="h-9 w-auto object-contain" />
+            <Image src="/logo.png" alt="AbhyasCore" width={140} height={88} style={{ width: "auto" }} className="h-9 w-auto object-contain" />
             <span className="w-px h-4 bg-slate-300/50 hidden sm:block" />
-            <span className="text-[13px] font-bold text-slate-700 hidden sm:block truncate max-w-[200px]">{session.examTitle}</span>
+            <h1 className="text-[13px] font-bold text-slate-700 hidden sm:block truncate max-w-[200px]">{session.examTitle}</h1>
+            <h1 className="sr-only sm:hidden">{session.examTitle}</h1>
           </div>
           <div className="flex items-center gap-3">
             {/* Student Info */}
             <div className="hidden sm:flex items-center gap-2 glass rounded-full px-3 py-1.5">
-              <div className="w-6 h-6 rounded-full bg-gradient-to-br from-indigo-500 to-violet-500 flex items-center justify-center text-white text-[10px] font-bold">
+              <div className="w-6 h-6 rounded-full bg-gradient-to-br from-indigo-500 to-violet-500 flex items-center justify-center text-white text-[11px] font-bold">
                 {session.studentName?.charAt(0)?.toUpperCase() || "S"}
               </div>
               <span className="text-[12px] font-semibold text-slate-700">
@@ -525,14 +527,15 @@ export default function ExamTakePage() {
               </span>
             </div>
             {/* Mobile sidebar toggle */}
-            <button onClick={() => setShowSidebar(!showSidebar)} className="lg:hidden w-9 h-9 rounded-xl glass flex items-center justify-center text-slate-500">
+            <button type="button" aria-label="Toggle question sidebar" onClick={() => setShowSidebar(!showSidebar)} className="lg:hidden w-11 h-11 rounded-xl glass flex items-center justify-center text-slate-500">
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
               </svg>
             </button>
             <button
+              type="button"
               onClick={() => setShowConfirm(true)}
-              className="px-4 py-2 rounded-xl bg-gradient-to-r from-red-500 to-rose-600 text-white text-[12px] font-bold shadow-[0_4px_14px_rgba(239,68,68,0.25)] hover:shadow-[0_6px_20px_rgba(239,68,68,0.35)] hover:-translate-y-px transition-all active:translate-y-0"
+              className="min-h-[44px] md:min-h-0 px-4 py-2 rounded-xl bg-gradient-to-r from-red-500 to-rose-600 text-white text-[12px] font-bold shadow-[0_4px_14px_rgba(239,68,68,0.25)] hover:shadow-[0_6px_20px_rgba(239,68,68,0.35)] hover:-translate-y-px transition-all active:translate-y-0"
             >
               Submit Exam
             </button>
@@ -571,7 +574,7 @@ export default function ExamTakePage() {
               style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
               {formatTimer(timeLeft)}
             </div>
-            <div className="text-[9px] md:text-[10px] font-bold uppercase tracking-[0.12em] text-slate-400 mt-0.5">
+            <div className="text-[11px] md:text-[11px] font-bold uppercase tracking-[0.12em] text-slate-400 mt-0.5">
               <span className="hidden sm:inline">Minutes:Seconds • </span>TIME REMAINING
             </div>
           </div>
@@ -604,8 +607,8 @@ export default function ExamTakePage() {
               return (
                 <div key={item.status} className="flex items-center gap-1.5 glass rounded-lg px-2.5 py-1.5">
                   <span className={`w-2.5 h-2.5 rounded-full ${colors.dot}`} />
-                  <span className="text-[10px] font-bold text-slate-600">{colors.label}</span>
-                  <span className="text-[10px] font-extrabold text-slate-900">{item.count}</span>
+                  <span className="text-[11px] font-bold text-slate-600">{colors.label}</span>
+                  <span className="text-[11px] font-extrabold text-slate-900">{item.count}</span>
                 </div>
               );
             })}
@@ -620,7 +623,7 @@ export default function ExamTakePage() {
           {/* Question Header Tags */}
           <div className="anim-fade-in flex items-center gap-2.5 mb-2">
             {currentQuestion?.difficulty && (
-              <span className={`inline-flex items-center h-7 px-3 rounded-lg text-[10px] font-bold uppercase tracking-wider ${
+              <span className={`inline-flex items-center h-7 px-3 rounded-lg text-[11px] font-bold uppercase tracking-wider ${
                 currentQuestion.difficulty === "easy"   ? "bg-emerald-100/80 text-emerald-700 border border-emerald-200/50" :
                 currentQuestion.difficulty === "hard"   ? "bg-red-100/80 text-red-600 border border-red-200/50" :
                 "bg-amber-100/80 text-amber-700 border border-amber-200/50"
@@ -643,7 +646,7 @@ export default function ExamTakePage() {
           <div className="glass-strong rounded-[18px] md:rounded-[20px] shadow-[0_6px_30px_rgba(0,0,0,0.04)] p-4 md:p-6 mb-3">
             {/* Question Text */}
             <div className="mb-1">
-              <span className="text-[10px] md:text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+              <span className="text-[11px] md:text-[11px] font-bold text-slate-400 uppercase tracking-wider">
                 Question {currentQ + 1}
               </span>
             </div>
@@ -773,7 +776,7 @@ export default function ExamTakePage() {
                 <div className="glass rounded-xl p-1.5 mb-3 flex gap-1">
                   <button
                     onClick={() => setSidebarSubjectFilter(null)}
-                    className={`flex-1 py-1.5 rounded-lg text-[10px] font-bold transition-all ${
+                    className={`flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all ${
                       sidebarSubjectFilter === null ? "bg-slate-900 text-white shadow-sm" : "text-slate-500 hover:text-slate-700"
                     }`}
                   >
@@ -785,7 +788,7 @@ export default function ExamTakePage() {
                       <button
                         key={subject}
                         onClick={() => setSidebarSubjectFilter(sidebarSubjectFilter === subject ? null : subject)}
-                        className={`flex-1 py-1.5 rounded-lg text-[10px] font-bold transition-all ${
+                        className={`flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all ${
                           sidebarSubjectFilter === subject ? "bg-slate-900 text-white shadow-sm" : "text-slate-500 hover:text-slate-700"
                         }`}
                       >
@@ -809,7 +812,7 @@ export default function ExamTakePage() {
                             <span className="text-[13px]">{colors.icon}</span>
                             <span className={`text-[11px] font-bold ${colors.text}`}>{subject}</span>
                           </div>
-                          <span className={`text-[10px] font-bold ${colors.text} opacity-70`}>
+                          <span className={`text-[11px] font-bold ${colors.text} opacity-70`}>
                             {subjectAnswered}/{subjectQs.length}
                           </span>
                         </div>
@@ -824,7 +827,7 @@ export default function ExamTakePage() {
                                 <button
                                   key={q.id}
                                   onClick={() => { navigateQ(i); setShowSidebar(false); }}
-                                  className={`aspect-square rounded-lg flex items-center justify-center text-[10px] font-bold cursor-pointer transition-all duration-150 hover:scale-105 ${statusColors.bg} ${statusColors.text} ${
+                                  className={`aspect-square rounded-lg flex items-center justify-center text-[11px] font-bold cursor-pointer transition-all duration-150 hover:scale-105 ${statusColors.bg} ${statusColors.text} ${
                                     isCurrent ? "ring-[2.5px] ring-indigo-500 ring-offset-[2px] ring-offset-white scale-110 shadow-md" : ""
                                   }`}
                                 >
@@ -930,7 +933,7 @@ export default function ExamTakePage() {
                 <div key={item.label} className="glass rounded-xl p-3 text-center">
                   <div className={`w-2.5 h-2.5 rounded-full ${item.color} mx-auto mb-2`} />
                   <div className="text-[15px] font-extrabold text-slate-900" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>{item.count}</div>
-                  <div className="text-[8px] font-bold uppercase tracking-[0.1em] text-slate-400 mt-0.5">{item.label}</div>
+                  <div className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400 mt-0.5">{item.label}</div>
                 </div>
               ))}
             </div>

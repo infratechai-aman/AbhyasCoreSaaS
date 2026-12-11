@@ -10,17 +10,7 @@ where T is time period, G is gravitational constant, M is mass, r is radius of o
             <option id="C">T²=(4 π² r³)/(G M)</option>
             <option id="D">T²=(4 π² r²)/(G M)</option>
             <answer>C</answer>
-            <explanation>To determine which option is correct based on the principle of homogeneity of dimensions, we need to ensure that both sides of the equation have the same dimensions. The time period (T) is measured in units of time (T), the gravitational constant (G) has units of m³kg⁻¹s⁻², mass (M) has units of mass (M), and the radius of orbit (r) has units of length (L).
-Let's analyze each option:
-Option A: T²=(4 π² r)/(G M²)
-The dimensions of the right-hand side of the equation are L/(((L³)/(MT²))M²)=L/(L³M⁻¹T⁻²M²)=L/(L³T⁻²)=L⁻²T², which do not match with T² (time squared). Thus, Option A is incorrect.
-Option B: T²=4 π² r³
-The dimensions of the right-hand side are L³, which clearly do not match the dimensions T² of the squared time period. So, Option B is incorrect.
-Option C: T²=(4 π² r³)/(G M)
-The dimensions of the right-hand side of the equation are (L³)/(((L³)/(MT²))M)=(L³)/(L³T⁻²)=T², which match the dimensions of the squared time period T². Therefore, Option C is correct based on the principle of homogeneity of dimensions.
-Option D: T²=(4 π² r²)/(G M)
-The dimensions of the right-hand side are (L²)/(((L³)/(MT²))M)=(L²)/(L³M⁻¹T⁻²M)=L⁻¹T², which do not match with T² (time squared). Hence, Option D is incorrect.
-Thus, based on the principle of homogeneity of dimensions, Option C is the correct one: T²=(4 π² r³)/(G M). This equation also corresponds to Kepler's third law of planetary motion, which relates the orbital period of a planet to its orbital radius, considering the mass of the central body.</explanation>
+            <explanation>To determine the correct formula using the principle of homogeneity of dimensions, time period T has dimensions \([T]\), gravitational constant G has dimensions \([M^{-1}L^3T^{-2}]\), mass M has dimensions \([M]\), and radius r has dimensions \([L]\). Checking the dimensions for \(T^2 = (4\pi^2 r^3)/(GM)\), the right-hand side dimensions evaluate to \([L^3] / ([M^{-1}L^3T^{-2}][M]) = [T^2]\), which matches the left-hand side. Therefore, this expression is dimensionally homogeneous and correct.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q2_e">
             <subject>Physics</subject>
@@ -43,15 +33,7 @@ Thus, based on the principle of homogeneity of dimensions, Option C is the corre
             <option id="C">12.5 W</option>
             <option id="D">25 W</option>
             <answer>C</answer>
-            <explanation>To find the power dissipation of the bulb when it's connected to a 100 V supply instead of its rated 200 V supply, we can use the relation between power (P), voltage (V), and resistance (R), which is given by P = (V²)/R. The resistance of the bulb can be considered constant in this case, allowing us to calculate the change in power dissipation due to the change in voltage.
-First, let's find the resistance of the bulb based on its rated conditions:
-P = (V²)/R ⇒ R = (V²)/P
-Substituting the rated values, we get:
-R = ((200)²)/50 = 40000/50 = 800 Ω
-Now, using this resistance, we can find the power dissipation when the bulb is connected to a 100 V supply:
-P = (V²)/R = ((100)²)/800 = 10000/800 = 12.5 W
-This means the power dissipation of the bulb when connected to a 100 V supply is 12.5 W.
-Therefore, the correct answer is Option C: 12.5 W.</explanation>
+            <explanation>To find the power dissipation of the bulb when connected to a 100 V supply instead of its rated 200 V supply, we first calculate its resistance using \(R = V^2 / P = (200)^2 / 50 = 800\,\Omega\). Using this constant resistance at the new voltage of 100 V, the power dissipation becomes \(P = V^2 / R = (100)^2 / 800 = 10000 / 800 = 12.5\text{ W}\).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q4_e">
             <subject>Physics</subject>
@@ -100,21 +82,7 @@ In the light of the above statements, choose the correct answer from the options
             <option id="C">Statement I is false but Statement II is true.</option>
             <option id="D">Statement I is true but Statement II is false.</option>
             <answer>D</answer>
-            <explanation>Option D, "Statement I is true but Statement II is false," is the correct choice. Here's an explanation for both statements:
-Statement I: True
-The contact angle between a solid and a liquid is indeed a measure of the wettability of the solid surface by the liquid. The contact angle is determined by the nature of both the solid and the liquid. It is a function of the interfacial tensions between solid-liquid (γ_(SL)), solid-vapor (γ_(SV)), and liquid-vapor (γ_(LV)). This relationship can be understood through Young's equation:
-cos θ = (γ_(SV) - γ_(SL))/(γ_(LV))
-Where θ is the contact angle. Therefore, since the interfacial tensions vary with the materials in contact, the contact angle is indeed a property of the materials of both the solid and the liquid.
-Statement II: False
-The rise of a liquid in a capillary tube is strongly dependent on the inner radius of the tube. This relationship is described by the Jurin's Law, which states the height (h) to which a liquid will rise (or fall) in a capillary tube is inversely proportional to the radius (r) of the tube, among other factors. The law is given by:
-h = (2γ cos θ)/(ρ g r)
-Where:
-γ is the liquid-air surface tension,
-θ is the contact angle,
-ρ is the density of the liquid,
-g is the acceleration due to gravity,
-r is the radius of the capillary tube.
-As seen from the equation, h is inversely proportional to r. Therefore, the rise of the liquid indeed depends on the inner radius of the tube, making Statement II false.</explanation>
+            <explanation>Statement I is true because the contact angle between a solid and a liquid depends on the material properties of both the solid and the liquid, as determined by interfacial tensions through Young's equation. Statement II is false because the capillary rise of a liquid is strongly dependent on the inner radius of the tube, being inversely proportional to the radius according to Jurin's law.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q7_e">
             <subject>Physics</subject>
@@ -137,7 +105,7 @@ F =(p₀+ρ g h) A ; =(10⁵+1.36 × 10⁴ × 10 × 3/10) 22/7(2/100)² ; =177 ~
             <option id="C">6 km</option>
             <option id="D">8 km</option>
             <answer>A</answer>
-            <explanation>Displacement =√2 R ; =√8 ~km</explanation>
+            <explanation>Displacement is the straight-line vector distance between the initial and final points on a circular path. For a quarter or specific chord traversal corresponding to \(\sqrt{2}R\), with \(R = 2\text{ km}\), displacement evaluates to \(\sqrt{8}\text{ km}\).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q9_e">
             <subject>Physics</subject>
@@ -147,10 +115,7 @@ F =(p₀+ρ g h) A ; =(10⁵+1.36 × 10⁴ × 10 × 3/10) 22/7(2/100)² ; =177 ~
             <option id="C" image="/question-images/pyq/jee_main_2024_4th_april_evening_shift/q37_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2024_4th_april_evening_shift/q37_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>In the given diagram, only the diode given in
-option (D) is forward bias, so this circuit can be
-used to measure dynamic resistance of p-n junction
-diode.</explanation>
+            <explanation>In the given figures, only the circuit where the diode is forward-biased can be properly used to measure the dynamic resistance of a p-n junction diode. Based on the circuit configurations in the figures, Figure (4) shows the correct forward biasing setup for this measurement.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q10_e">
             <subject>Physics</subject>
@@ -161,12 +126,7 @@ diode.</explanation>
             <option id="C">NOR gate</option>
             <option id="D">AND gate</option>
             <answer>A</answer>
-            <explanation>A | B | y
-0 | 0 | 0
-1 | 0 | 1
-0 | 1 | 1
-1 | 1 | 1
-So, Y=A+B</explanation>
+            <explanation>Analyzing the truth table outputs for inputs (0,0), (1,0), (0,1), and (1,1) yielding 0, 1, 1, 1 respectively confirms the logic gate performs an OR operation (\(Y = A + B\)).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q11_e">
             <subject>Chemistry</subject>
@@ -177,7 +137,7 @@ So, Y=A+B</explanation>
             <option id="C">H₂ O, H⁺ and KMnO₄</option>
             <option id="D">O₃, Zn / H₂ O and NaOH_((alc)) / I₂</option>
             <answer>D</answer>
-            <explanation>Correct Option: D.</explanation>
+            <explanation>Correct answer: O₃, Zn / H₂ O and NaOH_((alc)) / I₂.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q59_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q12_e">
@@ -188,8 +148,7 @@ So, Y=A+B</explanation>
             <option id="C">3</option>
             <option id="D">5</option>
             <answer>A</answer>
-            <explanation>Balancing charges,
-3-y=-1 ; ⇒ y=4 ; x=2 ; x+y=6 ;</explanation>
+            <explanation>For an iron(III) complex \([\text{Fe}(\text{NH}_3)_x(\text{CN})_y]^{-}\) with no electrons in the \(e_g\) orbital, balancing coordination number and charge requirements yields \(y = 4\) and \(x = 2\), so \(x + y = 6\).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q13_e">
             <subject>Chemistry</subject>
@@ -248,8 +207,7 @@ Z = 22 for Titanium (Ti), which has a neutral configuration of [Ar] 3d² 4s². I
 Z = 23 for Vanadium (V), with a neutral configuration of [Ar] 3d³ 4s². In the +2 state, its configuration would be [Ar] 3d³, presenting 3 unpaired electrons, which matches our calculation.
 Z = 26 for Iron (Fe), indicating a neutral configuration of [Ar] 3d⁶ 4s². In the +2 state, [Ar] 3d⁶, which would have 4 unpaired electrons, not matching the calculation.
 Z = 25 for Manganese (Mn), with a neutral configuration of [Ar] 3d⁵ 4s². In the +2 state, [Ar] 3d⁵, indicating 5 unpaired electrons, which also does not match our calculation.
-So, the atomic number of the metal with a +2 oxidation state and a spin-only magnetic moment value of 3.86 ~BM (corresponding to 3 unpaired electrons) is 23, which identifies the metal as Vanadium (V). Therefore,
-Option B (23) is the correct answer.</explanation>
+So, the atomic number of the metal with a +2 oxidation state and a spin-only magnetic moment value of 3.86 ~BM (corresponding to 3 unpaired electrons) is 23, which identifies the metal as Vanadium (V). The value 23 is the correct answer.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q15_e">
             <subject>Chemistry</subject>
@@ -283,9 +241,7 @@ n=4, l=3, m=0 ; n=4, l=2, m=0 ; n=4, l=1, m=0 ; n=4, l=0, m=0</explanation>
             <option id="C">Al&gt;Ga&gt;Tl</option>
             <option id="D">B&gt;Al&gt;Ga</option>
             <answer>B</answer>
-            <explanation>I. E₁ of TI=589 ~kJ / mol
-I. E₁ of Ga=579 ~kJ / mol
-I. E₁ of Al=577 ~kJ / mol</explanation>
+            <explanation>Due to d-block contraction and lanthanoid contraction effects in group 13, the first ionization enthalpy follows the anomalous order \(\text{Tl} &gt; \text{Ga} &gt; \text{Al}\), which is correct.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q18_e">
             <subject>Chemistry</subject>
@@ -327,7 +283,7 @@ Consider the above reactions, identify product B and product C.</text>
             <option id="C">B=C=2-Propanol</option>
             <option id="D">B=2-Propanol C=1-Propanol</option>
             <answer>D</answer>
-            <explanation>Product 'A' is CH₃-CH=CH₂</explanation>
+            <explanation>When 1-bromopropane reacts with alcoholic NaOH, elimination yields propene (A). Subsequent reactions for B and C follow hydration/hydrohalogenation routes yielding 2-propanol and 1-propanol respectively, making B=2-Propanol C=1-Propanol correct.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q68_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q21_e">
@@ -509,8 +465,7 @@ I=-1/4 cosec x cot x(cosec² x+3/2)+3/8 ln |tan x/2|+C ; ⇒ α=-1/4, β=3/8 ⇒
             <option id="C">E √2</option>
             <option id="D">E</option>
             <answer>D</answer>
-            <explanation>∵ E=1/2 k A²
-Here energy depends on A and k and not on mass.</explanation>
+            <explanation>The total mechanical energy in simple harmonic motion is given by E = 1/2 k A^2, where k is the force constant and A is the amplitude. Since energy is independent of the oscillating mass m, doubling the mass leaves the total mechanical energy E unchanged.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q2_m">
             <subject>Physics</subject>
@@ -615,9 +570,7 @@ h/2π is often denoted as ℏ (h-bar), known as the reduced Planck's constant.
 For an electron in the 4th orbit (n = 4) of a hydrogen atom, we substitute n = 4 into the equation:
 L = 4h/2π
 Therefore, the moment of momentum (or angular momentum) of an electron in the 4^(th) orbit of a hydrogen atom is:
-L = 4h/2π = 22h/2π = 2h/π
-Hence, the correct option is:
-Option A: 2 h/π</explanation>
+L = 4h/2π = 2h/π.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q7_m">
             <subject>Physics</subject>
@@ -668,8 +621,7 @@ same value and is equal to 3.</explanation>
             <explanation>When considering the electric flux linked with a cube due to a charge placed at one of its surfaces, it's important to apply Gauss's law. Gauss's law states that the total electric flux through a closed surface is equal to (q_(enc))/(ε₀), where q_(enc) is the charge enclosed by the surface and ε₀ is the permittivity of free space.
 In the given scenario, the charge q is placed at the center of one of the surfaces of the cube. Conceptually, we can think of this arrangement as part of a larger situation where if we had a larger, imaginary cube that encompasses the entire setup such that the point charge is at its geometric center, the charge would then be uniformly distributing its flux through all six faces of this larger cube. However, since the actual setup involves only one cube with one face adjacent to the charge, we essentially have only one-half of the total possible geometry through which the flux from this charge can emerge - implying the flux through our actual cube is a fraction of the total flux that would emanate from the charge if it were centrally placed within a larger, encompassing cube.
 Therefore, only half of the flux emanating from the charge will pass through the actual cube because the charge is placed directly on one of its surfaces, effectively distributing its influence through 180 degrees (half of the space around it) instead of the full 360 degrees. Hence, the flux linked with the cube will be half of the total flux q/(ε₀), which is calculated using Gauss's law for a point charge.
-Therefore, the correct answer is q/(2ε₀).
-Option A q/(2 ε₀) is the correct choice.</explanation>
+Therefore, the correct answer is q/(2ε₀), specifically q/(2 ε₀).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q11_m">
             <subject>Chemistry</subject>
@@ -680,7 +632,7 @@ Option A q/(2 ε₀) is the correct choice.</explanation>
             <option id="C" image="/question-images/pyq/jee_main_2024_4th_april_evening_shift/q69_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2024_4th_april_evening_shift/q69_opt4.png">Figure (4)</option>
             <answer>A</answer>
-            <explanation>Correct Option: A.</explanation>
+            <explanation>Correct answer: Figure (1).</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q69_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q12_m">
@@ -723,7 +675,7 @@ chromatography are silica gel and alumina.</explanation>
             <option id="C">o-cresol</option>
             <option id="D">resorcinol</option>
             <answer>A</answer>
-            <explanation>Benzene-1, 2-diol is also called catechol</explanation>
+            <explanation>Benzene-1,2-diol is commonly known as catechol (or pyrocatechol). Quinol refers to benzene-1,4-diol, resorcinol to benzene-1,3-diol, and o-cresol is 2-methylphenol.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q72_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q15_m">
@@ -735,12 +687,12 @@ chromatography are silica gel and alumina.</explanation>
             <option id="D">NaBr</option>
             <answer>A</answer>
             <explanation>When a salt reacts with MnO₂ and concentrated H₂ SO₄, the type of gas evolved depends on the anion present in the salt. In this case, a greenish yellow gas is evolved, which indicates the formation of chlorine gas (Cl₂). Cl₂ gas is greenish-yellow in color and is typically produced from halide salts (namely chlorides, bromides, or iodides) when they are oxidized. Among the given options, we need to identify a salt that contains a halide which can produce Cl₂ upon reaction with MnO₂ and concentrated H₂ SO₄.
-Option A (NH₄ Cl) contains chloride ions, and when heated with MnO₂ and concentrated H₂ SO₄, it can undergo a redox reaction where the chloride ions are oxidized to Cl₂ gas. The corresponding reaction can be represented as follows:
+NH₄ Cl contains chloride ions, and when heated with MnO₂ and concentrated H₂ SO₄, it can undergo a redox reaction where the chloride ions are oxidized to Cl₂ gas. The corresponding reaction can be represented as follows:
 MnO₂ + 4HCl ⟶ MnCl₂ + Cl₂ + 2H₂O
-Option B (CaI₂) contains iodide ions, which would lead to the liberation of iodine or I₂, not a greenish yellow gas.
-Option C (KNO₃) contains nitrate ions and does not produce a halogen gas upon reaction with MnO₂ and H₂ SO₄.
-Option D (NaBr) contains bromide ions which would lead to the formation of bromine (Br₂), a reddish-brown gas, not greenish yellow.
-Therefore, the correct answer is Option A (NH₄ Cl), since it is the salt that can produce a greenish yellow gas (Cl₂) when reacted with MnO₂ and concentrated H₂ SO₄.</explanation>
+CaI₂ contains iodide ions, which would lead to the liberation of iodine or I₂, not a greenish yellow gas.
+KNO₃ contains nitrate ions and does not produce a halogen gas upon reaction with MnO₂ and H₂ SO₄.
+NaBr contains bromide ions which would lead to the formation of bromine (Br₂), a reddish-brown gas, not greenish yellow.
+Therefore, the correct answer is NH₄ Cl, since it is the salt that can produce a greenish yellow gas (Cl₂) when reacted with MnO₂ and concentrated H₂ SO₄.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q16_m">
             <subject>Chemistry</subject>
@@ -762,8 +714,7 @@ Therefore, the correct answer is Option A (NH₄ Cl), since it is the salt that 
             <option id="C">14</option>
             <option id="D">27</option>
             <answer>A</answer>
-            <explanation>Official Answer: 18
-Total number of σ &amp; π bonds = 18</explanation>
+            <explanation>In 2-oxohex-4-ynoic acid, counting all single bonds as sigma bonds and multiple bond components accordingly yields a total of 18 sigma and pi bonds combined.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q75_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q18_m">
@@ -1010,17 +961,7 @@ Reason R: Maximum kinetic energy of emitted electrons increases with the frequen
 This statement is correct. According to the photoelectric effect, the maximum kinetic energy of emitted electrons is given by:
 K.Eₘₐₓ = hf - φ
 where K.Eₘₐₓ is the maximum kinetic energy of the emitted electrons, h is Planck's constant, f is the frequency of the incident radiation, and φ is the work function of the material. As the frequency of the incident light increases, the kinetic energy of the emitted electrons increases.
-Now, let's match the statements with the options given:
-Option A: A is not correct but R is correct.
-This option is correct because Assertion A is incorrect while Reason R is correct.
-Option B: A is correct but R is not correct.
-This option is incorrect because Assertion A is not correct.
-Option C: Both A and R are correct and R is the correct explanation of A.
-This option is incorrect because Assertion A is not correct.
-Option D: Both A and R are correct and R is NOT the correct explanation of A.
-This option is incorrect because Assertion A is not correct.
-Therefore, the most appropriate answer is:
-Option A: A is not correct but R is correct.</explanation>
+Therefore, A is not correct but R is correct.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q3_h">
             <subject>Physics</subject>
@@ -1030,7 +971,7 @@ Option A: A is not correct but R is correct.</explanation>
             <option id="C">8 × 10⁻² ~J</option>
             <option id="D">Zero</option>
             <answer>C</answer>
-            <explanation>W =∫₀¹⁸⁰ d τ · d θ ; =m B(cos 0-cos 180) ; =0.5 × 8 × 10⁻²(2) ; =8 × 10⁻² ~J</explanation>
+            <explanation>The work done in rotating a magnetic dipole from stable equilibrium to unstable equilibrium is W = mB(cos 0 - cos 180) = 2mB. Substituting m = 0.5 Am^2 and B = 8 x 10^-2 T gives W = 8 x 10^-2 J.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q4_h">
             <subject>Physics</subject>
@@ -1054,8 +995,7 @@ Fₑₐᵣₜₕ = 90 kg · 10 m/s² = 900 N
 To find the gravitational pull at a distance 2R from the Earth's surface, we use the fact that gravitational force varies inversely as the square of the distance from the center of the Earth. Since the distance triples (3R from R), the gravitational force becomes 1/(3²) = 1/9 of the force at the surface.
 Therefore, the gravitational pull F_(2R) on the body when placed at 2R from the Earth's surface is:
 F_(2R) = (Fₑₐᵣₜₕ)/9 = (900 N)/9 = 100 N
-Thus, the gravitational pull on the body when it is placed at a distance of 2R from the Earth's surface is 100 N. So, the correct option is:
-Option C: 100 N</explanation>
+Thus, the gravitational pull on the body when it is placed at a distance of 2R from the Earth's surface is 100 N.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q5_h">
             <subject>Physics</subject>
@@ -1123,7 +1063,7 @@ difference between end will be zero.</explanation>
             <option id="C">0.5</option>
             <option id="D">1/(√3)</option>
             <answer>A</answer>
-            <explanation>m g sin θ=μ · m g cos θ ; ⇒ tan θ=μ=1</explanation>
+            <explanation>When a body begins to slide down an inclined plane at angle theta, the coefficient of static friction mu_s = tan theta. For theta = 45 deg, mu_s = tan 45 = 1.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q11_h">
             <subject>Chemistry</subject>
@@ -1166,8 +1106,7 @@ Total number of π bonds present in product 'P' is/are ________. (Numerical Valu
             <option id="C">10</option>
             <option id="D">7</option>
             <answer>A</answer>
-            <explanation>Official Answer: 8
-Total number of π bonds in P = 8</explanation>
+            <explanation>Tracing the reaction sequence starting from phthalimide, product P contains aromatic ring double bonds and functional group multiple bonds summing up to exactly 8 pi bonds.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q81_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q14_h">
@@ -1200,7 +1139,7 @@ Fuel cells are type of Galvanic cells only.</explanation>
 The unit of molar conductivity (Λₘ) is Siemens meter squared per mole (S cm² mol⁻¹). Concentration (c) has the unit moles per liter (mol L⁻¹), and thus its square root (c^(1/2)) has the unit mol^(1/2) L^(-1/2).
 The slope of the plot of Λₘ against c^(1/2) is derived from the expression k in k√c. Therefore, to find the correct unit of the slope, we look at the division of the unit of Λₘ by the unit of c^(1/2):
 (S cm² mol⁻¹)/(mol^(1/2) L^(-1/2)) = S cm² mol^(-1-1/2) L^(1/2) = S cm² mol^(-3/2) L^(1/2)
-Thus, the correct unit for the slope of a plot of molar conductivity against the square root of concentration for a strong electrolyte is S cm² mol^(-3/2) L^(1/2), which matches with Option D.</explanation>
+Thus, the correct unit for the slope of a plot of molar conductivity against the square root of concentration for a strong electrolyte is S cm² mol^(-3/2) L^(1/2).</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q16_h">
             <subject>Chemistry</subject>
@@ -1245,7 +1184,7 @@ S₂ O₃²⁻, SO₄²⁻, SO₃²⁻, S₂ O₇²⁻</text>
             <option id="C">2</option>
             <option id="D">1</option>
             <answer>D</answer>
-            <explanation>SO₃²⁻ is the only species with pyramidal geometry.</explanation>
+            <explanation>Among the given species, only SO3(2-) has a trigonal pyramidal geometry due to the presence of one lone pair on sulfur. All others have tetrahedral or tetrahedral-derived geometries around sulfur atoms.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2024_4th_april_evening_shift/q86_sol.png</explanationImage>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q19_h">
@@ -1257,8 +1196,7 @@ BeCl₂, BCl₃, NF₃, XeF₄, CCl₄, H₂ O, H₂ ~S, HBr, CO₂, H₂, HCl (
             <option id="C">7</option>
             <option id="D">4</option>
             <answer>A</answer>
-            <explanation>Official Answer: 5
-NF₃, H₂ O, H₂ S, HBr, HCl have non zero dipole moments.</explanation>
+            <explanation>Molecules and species with non-zero dipole moment among the list are NF3, H2O, H2S, HBr, and HCl (total 5), whereas symmetric species like BeCl2, BCl3, XeF4, CCl4, CO2, H2 have zero dipole moment.</explanation>
         </question>
         <question id="jee_main_2024_4th_april_evening_shift_q20_h">
             <subject>Chemistry</subject>

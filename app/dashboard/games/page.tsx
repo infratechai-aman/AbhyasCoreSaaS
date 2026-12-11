@@ -210,7 +210,7 @@ function BrainGamesInner() {
 
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-8">
             <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 rounded-full bg-white/10 border border-white/15 text-amber-300 text-[10px] font-bold tracking-widest uppercase mb-3 sm:mb-4">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 rounded-full bg-white/10 border border-white/15 text-amber-300 text-[11px] font-bold tracking-widest uppercase mb-3 sm:mb-4">
                 <Gamepad2 className="w-3.5 h-3.5" /> Study Arcade • {targetExam}
               </div>
               <h1 className="text-[26px] sm:text-4xl md:text-5xl font-display font-bold tracking-tight mb-2 sm:mb-3 leading-[1.12]">
@@ -227,7 +227,7 @@ function BrainGamesInner() {
                 <button
                   type="button"
                   onClick={launchRandomGame}
-                  className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-3 sm:py-3.5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-indigo-500 to-violet-600 hover:opacity-95 active:scale-[0.98] touch-manipulation text-white text-[12px] sm:text-[13px] font-bold shadow-lg shadow-indigo-500/30 transition-all"
+                  className="min-h-[44px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-3 sm:py-3.5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-indigo-500 to-violet-600 hover:opacity-95 active:scale-[0.98] touch-manipulation text-white text-[12px] sm:text-[13px] font-bold shadow-lg shadow-indigo-500/30 transition-all"
                 >
                   <Sparkles className="w-4 h-4 text-amber-300 shrink-0" />
                   <span>Surprise Game</span>
@@ -245,7 +245,7 @@ function BrainGamesInner() {
             {/* Player Arcade Card */}
             <div className="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl sm:rounded-[24px] p-4 sm:p-5 w-full lg:w-[320px] shrink-0 space-y-3 sm:space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-slate-300">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-slate-300">
                   Arcade Rank
                 </span>
                 <span className={`text-[12px] font-bold ${rank.color}`}>{rank.title}</span>
@@ -266,7 +266,7 @@ function BrainGamesInner() {
               </div>
 
               <div>
-                <div className="flex justify-between text-[10px] font-bold text-slate-300 mb-1">
+                <div className="flex justify-between text-[11px] font-bold text-slate-300 mb-1">
                   <span>Next Tier</span>
                   <span>
                     {stats.totalXp} / {rank.nextXp} XP
@@ -331,18 +331,18 @@ function BrainGamesInner() {
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                     </div>
                     <div className="flex flex-col items-end gap-1">
-                      <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">
+                      <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">
                         {game.tag}
                       </span>
                       {best > 0 && (
-                        <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
+                        <span className="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
                           {game.metric}: {best}
                         </span>
                       )}
                     </div>
                   </div>
 
-                  <div className="text-[10px] sm:text-[11px] font-bold text-indigo-600 uppercase tracking-wider mb-1">
+                  <div className="text-[11px] sm:text-[11px] font-bold text-indigo-600 uppercase tracking-wider mb-1">
                     {game.subjectTag}
                   </div>
                   <h2 className="text-[18px] sm:text-[20px] font-display font-bold text-slate-900 mb-1.5 sm:mb-2 group-hover:text-indigo-600 transition-colors">

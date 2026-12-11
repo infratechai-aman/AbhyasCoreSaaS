@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useEffect } from "react";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
+import { InstallAppSettingsCard } from "@/components/pwa/install-app";
 import { 
   Bell, Shield, Moon, ChevronRight, Check, Zap, Target, 
   Crown, Calendar, CreditCard, Clock, AlertTriangle,
@@ -155,6 +156,7 @@ export default function SettingsPage() {
   if (!user || !userData) {
     return (
       <div className="h-screen w-screen flex items-center justify-center bg-[#fafafc]">
+        <h1 className="sr-only">Account Settings</h1>
         <div className="w-10 h-10 border-4 border-indigo-100 border-t-indigo-600 rounded-full animate-spin" />
       </div>
     );
@@ -162,14 +164,14 @@ export default function SettingsPage() {
 
   return (
     <DashboardShell>
-      <div className="flex flex-col h-full bg-[#fafafc] p-4 md:p-8 overflow-x-hidden overflow-y-auto">
+      <div className="flex flex-col h-full bg-[var(--app-bg)] md:bg-[#fafafc] px-4 pt-2 pb-4 md:p-8 overflow-x-hidden overflow-y-auto">
         
         {/* Header */}
-        <div className="mb-8 max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-[10px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
+        <div className="mb-6 md:mb-8 max-w-3xl">
+          <div className="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-[11px] font-bold tracking-[0.2em] uppercase mb-4 shadow-sm">
             <Shield className="w-3.5 h-3.5" /> Account & Preferences
           </div>
-          <h2 className="text-[32px] font-display font-bold text-slate-900 tracking-tight leading-none mb-3">Settings</h2>
+          <h1 className="text-[24px] md:text-[32px] font-display font-bold text-slate-900 tracking-tight leading-tight md:leading-none mb-2 md:mb-3">Settings</h1>
           <p className="text-slate-500 text-[14px]">
             Manage your membership, billing, and preferences.
           </p>
@@ -198,7 +200,7 @@ export default function SettingsPage() {
                     <div className="flex items-center justify-between mb-1">
                       <span className="text-[15px] font-bold text-slate-900">{planName}</span>
                       {isPro && (
-                        <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase tracking-wider border border-emerald-100">Active</span>
+                        <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-bold uppercase tracking-wider border border-emerald-100">Active</span>
                       )}
                     </div>
                     <p className="text-[12px] text-slate-500 leading-relaxed">
@@ -269,7 +271,7 @@ export default function SettingsPage() {
                         </div>
                         <div className="text-right">
                           <span className="text-[18px] font-display font-black text-slate-900">{planPrice}</span>
-                          <div className="text-[10px] text-slate-400 font-medium">/{billingCycle}</div>
+                          <div className="text-[11px] text-slate-400 font-medium">/{billingCycle}</div>
                         </div>
                       </div>
                     )}
@@ -330,7 +332,7 @@ export default function SettingsPage() {
                 <div className="flex-1">
                   <div className="text-[16px] font-bold text-slate-900">{userData?.name || "Aspirant"}</div>
                   <div className="text-[12px] text-slate-500 mb-2">{userData?.email || "No email available"}</div>
-                  <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
+                  <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border ${
                     isPro
                       ? "bg-indigo-50 text-indigo-700 border-indigo-100"
                       : "bg-slate-100 text-slate-600 border-slate-200"
@@ -348,7 +350,7 @@ export default function SettingsPage() {
                   { label: "Academic Profile", value: userData?.academicClass || "Not specified" },
                 ].map((field) => (
                   <div key={field.label} className="flex flex-col gap-1">
-                    <label className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{field.label}</label>
+                    <label className="text-[11px] font-bold uppercase tracking-wider text-slate-400">{field.label}</label>
                     <div className="h-10 px-4 bg-slate-50 border border-slate-200 rounded-xl flex items-center text-[13px] font-medium text-slate-700">
                       {field.value}
                     </div>
@@ -385,7 +387,7 @@ export default function SettingsPage() {
                       {userData?.targetExam === "NEET" ? "Physics, Chemistry, Biology" : "Physics, Chemistry, Mathematics"}
                     </div>
                  </div>
-                 <div className="ml-4 px-3 py-1 bg-slate-200/50 border border-slate-300 text-slate-500 text-[10px] font-bold uppercase tracking-widest rounded-md">
+                 <div className="ml-4 px-3 py-1 bg-slate-200/50 border border-slate-300 text-slate-500 text-[11px] font-bold uppercase tracking-widest rounded-md">
                    Locked
                  </div>
               </div>
@@ -394,10 +396,12 @@ export default function SettingsPage() {
             {/* Daily Goal */}
             <div className="bg-white rounded-[24px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
               <div className="flex items-center justify-between mb-5">
-                <h3 className="text-[15px] font-bold text-slate-900">Daily Practice Goal</h3>
+                <label htmlFor="settings-daily-goal" className="text-[15px] font-bold text-slate-900">Daily Practice Goal</label>
                 <span className="text-[22px] font-display font-bold text-indigo-600">{dailyGoal}Q</span>
               </div>
               <input
+                id="settings-daily-goal"
+                aria-label="Daily Practice Goal in questions"
                 type="range"
                 min={10}
                 max={100}
@@ -406,11 +410,13 @@ export default function SettingsPage() {
                 onChange={(e) => setDailyGoal(Number(e.target.value))}
                 className="w-full accent-indigo-600 h-2 rounded-full"
               />
-              <div className="flex justify-between text-[10px] font-bold text-slate-400 mt-2">
+              <div className="flex justify-between text-[11px] font-bold text-slate-500 mt-2">
                 <span>10 Q / day</span>
                 <span>100 Q / day</span>
               </div>
             </div>
+
+            <InstallAppSettingsCard />
 
             {/* Notifications */}
             <div className="bg-white rounded-[24px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
@@ -427,15 +433,23 @@ export default function SettingsPage() {
                       <div className="text-[11px] text-slate-400 font-medium">{item.desc}</div>
                     </div>
                     <button
+                      type="button"
+                      role="switch"
+                      aria-checked={!!notifications[item.key as keyof typeof notifications]}
+                      aria-label={item.label}
                       onClick={() => setNotifications(prev => ({ ...prev, [item.key]: !prev[item.key as keyof typeof prev] }))}
-                      className={`relative inline-flex w-10 h-5.5 rounded-full transition-colors shrink-0 ${
-                        notifications[item.key as keyof typeof notifications] ? "bg-indigo-600" : "bg-slate-200"
-                      }`}
-                      style={{ height: "22px" }}
+                      className="min-w-[44px] min-h-[44px] inline-flex items-center justify-end shrink-0"
                     >
-                      <span className={`absolute top-0.5 left-0.5 w-4.5 h-4.5 rounded-full bg-white shadow transition-transform ${
-                        notifications[item.key as keyof typeof notifications] ? "translate-x-4.5" : "translate-x-0"
-                      }`} style={{ width: "18px", height: "18px", transform: notifications[item.key as keyof typeof notifications] ? "translateX(18px)" : "translateX(0)" }} />
+                      <span
+                        className={`relative inline-flex w-10 rounded-full transition-colors ${
+                          notifications[item.key as keyof typeof notifications] ? "bg-indigo-600" : "bg-slate-200"
+                        }`}
+                        style={{ height: "22px" }}
+                      >
+                        <span className={`absolute top-0.5 left-0.5 rounded-full bg-white shadow transition-transform ${
+                          notifications[item.key as keyof typeof notifications] ? "translate-x-4.5" : "translate-x-0"
+                        }`} style={{ width: "18px", height: "18px", transform: notifications[item.key as keyof typeof notifications] ? "translateX(18px)" : "translateX(0)" }} />
+                      </span>
                     </button>
                   </div>
                 ))}
@@ -454,7 +468,7 @@ export default function SettingsPage() {
                 </button>
                 <button 
                   onClick={() => setShowDeleteConfirm(true)}
-                  className="w-full py-3 rounded-xl bg-red-600 text-white font-bold text-[13px] hover:bg-red-700 transition-colors flex items-center justify-center gap-2"
+                  className="w-full min-h-[44px] py-3 rounded-xl bg-red-600 text-white font-bold text-[13px] hover:bg-red-700 transition-colors flex items-center justify-center gap-2"
                 >
                   <Trash2 className="w-4 h-4" /> Delete Account Permanently
                 </button>

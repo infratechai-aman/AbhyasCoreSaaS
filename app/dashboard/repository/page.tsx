@@ -97,7 +97,7 @@ export default function RepositoryPage() {
                   <div className="pr-10 md:pr-0">
                     <div className="font-bold text-[15px] md:text-[14px] text-slate-900 mb-1.5 md:mb-1 leading-tight">{exam.chapterName || exam.chapterId || "Mock Test"}</div>
                     <div className="flex items-center gap-2">
-                       <div className="text-[10px] font-bold text-indigo-600 bg-indigo-50 py-0.5 px-2 rounded-md inline-block uppercase tracking-wider">
+                       <div className="text-[11px] font-bold text-indigo-600 bg-indigo-50 py-0.5 px-2 rounded-md inline-block uppercase tracking-wider">
                          {exam.subject || "Full Syllabus"}
                        </div>
                        {/* Date on mobile inline with tag */}
@@ -116,7 +116,7 @@ export default function RepositoryPage() {
                   <div className="flex md:contents items-center gap-8 mt-2 md:mt-0">
                     {/* Score */}
                     <div>
-                      <div className="text-[10px] md:hidden font-bold text-slate-400 uppercase tracking-widest mb-0.5">Score</div>
+                      <div className="text-[11px] md:hidden font-bold text-slate-400 uppercase tracking-widest mb-0.5">Score</div>
                       <div className="text-[16px] font-bold text-slate-900">
                         {score} <span className="text-slate-400 text-sm font-medium">/ {totalScore}</span>
                       </div>
@@ -124,7 +124,7 @@ export default function RepositoryPage() {
 
                     {/* Accuracy */}
                     <div>
-                      <div className="text-[10px] md:hidden font-bold text-slate-400 uppercase tracking-widest mb-0.5">Accuracy</div>
+                      <div className="text-[11px] md:hidden font-bold text-slate-400 uppercase tracking-widest mb-0.5">Accuracy</div>
                       <div className="flex flex-col gap-1">
                         <div className="flex items-center gap-1.5 text-sm font-bold text-emerald-600">
                           <Target className="w-4 h-4 md:w-3.5 md:h-3.5" /> {accuracy}%

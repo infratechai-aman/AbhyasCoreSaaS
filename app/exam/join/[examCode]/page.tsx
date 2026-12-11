@@ -76,7 +76,7 @@ export default function ExamJoinPage() {
   };
 
   return (
-    <div className="min-h-screen flex bg-[#fafafc]" style={{ fontFamily: "'Inter', sans-serif" }}>
+    <div className="min-h-screen w-full overflow-x-hidden flex bg-[#fafafc]" style={{ fontFamily: "'Inter', sans-serif" }}>
       {/* ── CSS Animations ── */}
       <style jsx>{`
         @keyframes fadeInUp {
@@ -120,11 +120,11 @@ export default function ExamJoinPage() {
           {/* Badge */}
           <div className="anim-fade-in inline-flex items-center gap-2 rounded-full border border-[#7c3aed]/40 bg-[#7c3aed]/10 px-4 py-1.5 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#a78bfa] animate-pulse" />
-            <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#c4b5fd]">Institute Exam Portal</span>
+            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#c4b5fd]">Institute Exam Portal</span>
           </div>
 
           {/* Heading */}
-          <h1
+          <div
             className="anim-fade-in text-[clamp(28px,4.5vw,42px)] font-extrabold text-white mb-4 leading-[1.1] tracking-tight"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
@@ -132,7 +132,7 @@ export default function ExamJoinPage() {
             <span className="bg-gradient-to-r from-[#a78bfa] via-[#818cf8] to-[#22d3ee] bg-clip-text text-transparent">
               Exam
             </span>
-          </h1>
+          </div>
 
           <p className="anim-fade-in-d text-sm text-white/50 leading-relaxed mb-8 max-w-[380px]">
             Enter your details and the exam password provided by your teacher.
@@ -156,7 +156,7 @@ export default function ExamJoinPage() {
 
           {/* Checklist */}
           <div className="anim-fade-in-d2 bg-white/[0.04] border border-white/[0.06] rounded-2xl p-5 backdrop-blur-xl">
-            <div className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/30 mb-3">Before you start</div>
+            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/40 mb-3">Before you start</div>
             {[
               { icon: "✏️", text: "Enter your full name exactly as given to your institute" },
               { icon: "🔢", text: "Use the roll number assigned by your coaching" },
@@ -174,7 +174,7 @@ export default function ExamJoinPage() {
       </div>
 
       {/* ═══ RIGHT FORM PANEL ═══ */}
-      <div className="flex-1 flex items-center justify-center px-5 py-10 lg:px-12 relative">
+      <div className="flex-1 flex items-center justify-center px-5 py-10 lg:px-12 relative overflow-hidden">
         {/* Subtle background orbs for light panel */}
         <div className="absolute top-[-10%] right-[-8%] w-[40%] h-[40%] bg-indigo-500/[0.04] rounded-full blur-[100px] pointer-events-none" />
         <div className="absolute bottom-[-10%] left-[-8%] w-[35%] h-[35%] bg-violet-500/[0.04] rounded-full blur-[100px] pointer-events-none" />
@@ -187,6 +187,7 @@ export default function ExamJoinPage() {
               alt="AbhyasCore"
               width={400}
               height={252}
+              style={{ width: "auto" }}
               className="h-[120px] w-auto object-contain"
               priority
             />
@@ -194,12 +195,12 @@ export default function ExamJoinPage() {
 
           {/* Form Card */}
           <div className="bg-white rounded-[28px] border border-slate-200/60 p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
-            <h2
+            <h1
               className="text-[22px] font-extrabold text-slate-900 mb-1 tracking-tight"
               style={{ fontFamily: "'Space Grotesk', sans-serif" }}
             >
               Start Your Exam
-            </h2>
+            </h1>
             <p className="text-[13px] text-slate-400 font-medium mb-6">
               Enter your details to begin the test
             </p>
@@ -216,7 +217,7 @@ export default function ExamJoinPage() {
 
             {/* Full Name */}
             <div className="mb-4">
-              <label className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-400 mb-2 px-1">
+              <label htmlFor="join-student-name" className="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500 mb-2 px-1">
                 Full Name
               </label>
               <div className="relative group">
@@ -226,6 +227,7 @@ export default function ExamJoinPage() {
                   </svg>
                 </div>
                 <input
+                  id="join-student-name"
                   type="text"
                   value={studentName}
                   onChange={(e) => setStudentName(e.target.value)}
@@ -238,7 +240,7 @@ export default function ExamJoinPage() {
 
             {/* Roll Number */}
             <div className="mb-4">
-              <label className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-400 mb-2 px-1">
+              <label htmlFor="join-roll-no" className="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500 mb-2 px-1">
                 Roll Number
               </label>
               <div className="relative group">
@@ -248,6 +250,7 @@ export default function ExamJoinPage() {
                   </svg>
                 </div>
                 <input
+                  id="join-roll-no"
                   type="text"
                   value={rollNo}
                   onChange={(e) => setRollNo(e.target.value)}
@@ -259,7 +262,7 @@ export default function ExamJoinPage() {
 
             {/* Password */}
             <div className="mb-6">
-              <label className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-400 mb-2 px-1">
+              <label htmlFor="join-password" className="block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500 mb-2 px-1">
                 Exam Password
               </label>
               <div className="relative group">
@@ -269,6 +272,7 @@ export default function ExamJoinPage() {
                   </svg>
                 </div>
                 <input
+                  id="join-password"
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
@@ -318,10 +322,10 @@ export default function ExamJoinPage() {
               </div>
               <div>
                 <div className="text-[12px] font-bold text-slate-900">Exam Code: <span className="text-indigo-600">{examCode.toUpperCase()}</span></div>
-                <div className="text-[10px] text-slate-400">Powered by AbhyasCore</div>
+                <div className="text-[11px] text-slate-500">Powered by AbhyasCore</div>
               </div>
             </div>
-            <div className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400 mb-2.5">Before you start</div>
+            <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500 mb-2.5">Before you start</div>
             {[
               "Enter your full name exactly as given",
               "Use the roll number from your coaching",

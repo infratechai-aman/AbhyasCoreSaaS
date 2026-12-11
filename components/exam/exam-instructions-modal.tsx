@@ -38,7 +38,7 @@ export function ExamInstructionsModal({
   sections = [],
 }: ExamInstructionsModalProps) {
   const [activeStep, setActiveStep] = useState<number>(1);
-  const [acknowledged, setAcknowledged] = useState(true);
+  const [acknowledged, setAcknowledged] = useState(false);
 
   if (!isOpen) return null;
 
@@ -68,9 +68,9 @@ export function ExamInstructionsModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="exam-instructions-heading"
-      className="fixed inset-0 z-[90] bg-slate-950/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+      className="fixed inset-0 z-[90] bg-slate-950/65 sm:backdrop-blur-sm flex items-end sm:items-center justify-center sm:p-6 overflow-y-auto"
     >
-      <div className="w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-slate-200/80 overflow-hidden flex flex-col max-h-[92vh]">
+      <div className="w-full max-w-4xl bg-white rounded-t-[28px] sm:rounded-2xl shadow-2xl border border-slate-200/80 overflow-hidden flex flex-col max-h-[94dvh] sm:max-h-[92vh] animate-sheet-up sm:animate-rise-in pb-[env(safe-area-inset-bottom,0px)] sm:pb-0">
         {/* Top Royal Blue Header */}
         <div className="bg-gradient-to-r from-[#0d245d] via-[#13388f] to-[#1a47b8] px-5 sm:px-7 py-4 sm:py-5 text-white flex items-start justify-between gap-4 shrink-0">
           <div className="flex items-start gap-3.5 min-w-0">
@@ -85,7 +85,7 @@ export function ExamInstructionsModal({
                 >
                   Instructions
                 </h2>
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/15 border border-white/20 text-blue-100 truncate max-w-[260px]">
+                <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/15 border border-white/20 text-blue-100 truncate max-w-[260px]">
                   {examTitle}
                 </span>
               </div>
@@ -100,7 +100,7 @@ export function ExamInstructionsModal({
               type="button"
               onClick={onCancel}
               aria-label="Close instructions and return"
-              className="p-1.5 rounded-lg text-blue-100 hover:text-white hover:bg-white/15 transition-colors shrink-0"
+              className="min-w-[44px] min-h-[44px] p-2 rounded-lg flex items-center justify-center text-blue-100 hover:text-white hover:bg-white/15 transition-colors shrink-0"
             >
               <X className="w-5 h-5" />
             </button>
@@ -340,7 +340,7 @@ export function ExamInstructionsModal({
                     <button
                       type="button"
                       onClick={() => setActiveStep((s) => Math.max(1, s - 1))}
-                      className="px-4 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-[13px] font-semibold transition-colors"
+                      className="min-h-[44px] px-4 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-[13px] font-semibold transition-colors"
                     >
                       Previous
                     </button>
@@ -349,18 +349,22 @@ export function ExamInstructionsModal({
                     <button
                       type="button"
                       onClick={() => setActiveStep((s) => Math.min(STEPS.length, s + 1))}
-                      className="px-4 py-2 rounded-xl border border-blue-200 bg-blue-50/60 text-blue-700 hover:bg-blue-100 text-[13px] font-semibold transition-colors"
+                      className="min-h-[44px] px-4 py-2 rounded-xl border border-blue-200 bg-blue-50/60 text-blue-700 hover:bg-blue-100 text-[13px] font-semibold transition-colors"
                     >
                       Next Section
                     </button>
                   )}
                 </div>
 
+                {!acknowledged && (
+                  <span className="w-full text-[12px] text-slate-500 sm:w-auto sm:ml-auto">
+                    Tick the declaration in the last section to begin.
+                  </span>
+                )}
                 <button
                   type="button"
-                  disabled={!acknowledged}
-                  onClick={onStart}
-                  className="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white text-[14px] font-bold shadow-lg shadow-blue-600/25 flex items-center gap-2 transition-all ml-auto"
+                  onClick={() => (acknowledged ? onStart() : setActiveStep(STEPS.length))}
+                  className={`${acknowledged ? "" : "opacity-60"} min-h-[44px] px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-[14px] font-bold shadow-lg shadow-blue-600/25 flex items-center gap-2 transition-all ml-auto`}
                 >
                   <span>Start Exam</span>
                   <ArrowRight className="w-4 h-4" />
