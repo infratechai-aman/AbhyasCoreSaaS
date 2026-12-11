@@ -1,5 +1,7 @@
 "use client";
 
+import { FormulaText, stripLatexForSearch } from "@/components/ui/formula-text";
+
 import { useState, useCallback, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
@@ -94,7 +96,7 @@ export default function FlashcardDrivePage() {
     return baseDeckCards.filter((c) => {
       if (selectedTopic !== "ALL" && c.topic !== selectedTopic) return false;
       if (q) {
-        const hay = `${c.front} ${c.back} ${c.topic} ${c.subject}`.toLowerCase();
+        const hay = `${stripLatexForSearch(c.front)} ${stripLatexForSearch(c.back)} ${c.topic} ${c.subject}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -392,8 +394,8 @@ export default function FlashcardDrivePage() {
                           <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-violet-50 text-violet-700 border border-violet-200/70">
                             {c.subject} • {c.topic}
                           </span>
-                          <h3 className="text-[16px] font-bold text-slate-900 mt-2">
-                            {c.front}
+                          <h3 className="text-[16px] font-sans font-bold tracking-normal text-slate-900 mt-2">
+                            <FormulaText text={c.front} />
                           </h3>
                         </div>
                         <button
@@ -414,7 +416,7 @@ export default function FlashcardDrivePage() {
                           hideAnswersInDirectory ? "blur-sm hover:blur-none select-none cursor-pointer" : ""
                         }`}
                       >
-                        {c.back}
+                        <FormulaText text={c.back} />
                       </div>
                     </div>
                   );
@@ -545,8 +547,8 @@ export default function FlashcardDrivePage() {
                     <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-600 mb-3 sm:mb-4 bg-violet-100 px-3 py-1 rounded-full">
                       {card.subject} • {card.topic}
                     </div>
-                    <div className="text-[20px] sm:text-[28px] font-display font-bold text-slate-900 leading-tight mb-4 sm:mb-6">
-                      {card.front}
+                    <div className="text-[20px] sm:text-[28px] font-sans font-bold tracking-normal text-slate-900 leading-tight mb-4 sm:mb-6">
+                      <FormulaText text={card.front} />
                     </div>
                     <div className="flex items-center gap-2 text-[11px] sm:text-[12px] font-bold text-violet-400">
                       <Sparkles className="w-3.5 h-3.5" /> Tap card to reveal formula
@@ -563,7 +565,7 @@ export default function FlashcardDrivePage() {
                       {card.topic} • Formula / Rule
                     </div>
                     <div className="text-[17px] sm:text-[22px] font-sans font-bold text-slate-800 leading-relaxed whitespace-pre-wrap max-w-lg">
-                      {card.back}
+                      <FormulaText text={card.back} />
                     </div>
                   </div>
                 </div>

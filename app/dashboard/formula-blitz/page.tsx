@@ -1,5 +1,7 @@
 "use client";
 
+import { FormulaText } from "@/components/ui/formula-text";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
@@ -554,12 +556,12 @@ export default function FormulaBlitzPage() {
                   {currentQ.promptLabel}
                 </div>
                 {currentQ.direction === "concept-to-formula" ? (
-                  <h2 className="text-[20px] sm:text-[28px] font-display font-bold text-slate-900 leading-snug">
-                    {currentQ.prompt}
+                  <h2 className="text-[20px] sm:text-[26px] font-sans font-bold tracking-normal text-slate-900 leading-snug">
+                    <FormulaText text={currentQ.prompt} />
                   </h2>
                 ) : (
                   <div className="text-[16px] sm:text-[22px] font-sans font-bold text-slate-900 bg-slate-50 border border-slate-200 rounded-xl sm:rounded-2xl p-4 sm:p-5 whitespace-pre-wrap leading-relaxed">
-                    {currentQ.prompt}
+                    <FormulaText text={currentQ.prompt} />
                   </div>
                 )}
               </div>
@@ -592,7 +594,7 @@ export default function FormulaBlitzPage() {
                         {idx + 1}
                       </span>
                       <span className="font-sans text-[14px] sm:text-[15px] font-semibold leading-snug whitespace-pre-wrap flex-1">
-                        {opt.text}
+                        <FormulaText text={opt.text} />
                       </span>
                     </button>
                   );
@@ -700,12 +702,14 @@ export default function FormulaBlitzPage() {
                           <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-600">
                             {item.question.topicBadge}
                           </span>
-                          <div className="text-[15px] font-bold text-slate-900">
-                            {item.question.card.front}
+                          <div className="text-[15px] font-sans font-bold text-slate-900">
+                            <FormulaText text={item.question.card.front} />
                           </div>
                           <div className="text-[13px] font-sans font-semibold text-emerald-700 mt-1 flex items-center gap-1.5">
                             <CheckCircle2 className="w-4 h-4 shrink-0" />
-                            <span className="whitespace-pre-wrap">{item.question.card.back}</span>
+                            <span className="whitespace-pre-wrap">
+                              <FormulaText text={item.question.card.back} />
+                            </span>
                           </div>
                         </div>
                         <button

@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { FormulaText } from "@/components/ui/formula-text";
 import { authenticatedFetch } from "@/lib/api";
 import type { SurvivalQuestionPayload } from "@/app/api/games/survival/route";
 import { recordArcadeScore, type ArcadeStats } from "@/lib/games-data";
@@ -265,17 +266,19 @@ export function RankerSurvivalGame({
               <div className="text-[11px] font-bold uppercase tracking-wider text-rose-700">
                 Correct Answer &amp; Solution
               </div>
-              <div className="text-[13px] sm:text-[14px] font-bold text-slate-900 whitespace-pre-line">{currentQ.text}</div>
+              <div className="text-[13px] sm:text-[14px] font-bold text-slate-900 whitespace-pre-line">
+                <FormulaText text={currentQ.text} />
+              </div>
               <div className="text-[13px] sm:text-[14px] font-bold text-emerald-700 flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 shrink-0" />
                 <span>
                   Option {currentQ.correctOptionId}:{" "}
-                  {currentQ.options.find((o) => o.id === currentQ.correctOptionId)?.text}
+                  <FormulaText text={currentQ.options.find((o) => o.id === currentQ.correctOptionId)?.text} />
                 </span>
               </div>
               {currentQ.explanation && (
                 <div className="text-[12px] sm:text-[13px] text-slate-700 whitespace-pre-line bg-white p-3.5 rounded-xl border border-rose-100">
-                  {currentQ.explanation}
+                  <FormulaText text={currentQ.explanation} />
                 </div>
               )}
             </div>
@@ -404,7 +407,7 @@ export function RankerSurvivalGame({
 
             <div className="space-y-3">
               <p className="text-[15px] sm:text-[18px] font-semibold text-slate-900 leading-relaxed whitespace-pre-line">
-                {currentQ.text}
+                <FormulaText text={currentQ.text} />
               </p>
               {currentQ.image && (
                 <img
@@ -443,7 +446,7 @@ export function RankerSurvivalGame({
                       {opt.id}
                     </span>
                     <div className="flex-1 text-[13px] sm:text-[14px] font-semibold">
-                      {opt.text}
+                      <FormulaText text={opt.text} />
                       {opt.image && (
                         <img src={opt.image} alt="" className="mt-2 max-h-20 rounded bg-white p-1" />
                       )}

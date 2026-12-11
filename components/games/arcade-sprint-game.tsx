@@ -1,5 +1,7 @@
 "use client";
 
+import { FormulaText } from "@/components/ui/formula-text";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   FACT_TRAP_BANK,
@@ -431,9 +433,15 @@ export function ArcadeSprintGame({
             </h3>
             {misses.map((m, i) => (
               <div key={i} className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
-                <div className="text-[14px] font-bold text-slate-900">{m.prompt}</div>
-                <div className="text-[13px] font-bold text-emerald-700">Answer: {m.correctAnswer}</div>
-                <div className="text-[12px] text-slate-600">{m.reason}</div>
+                <div className="text-[14px] font-sans font-bold text-slate-900">
+                  <FormulaText text={m.prompt} />
+                </div>
+                <div className="text-[13px] font-sans font-bold text-emerald-700">
+                  Answer: <FormulaText text={m.correctAnswer} />
+                </div>
+                <div className="text-[12px] font-sans text-slate-600">
+                  <FormulaText text={m.reason} />
+                </div>
               </div>
             ))}
           </div>
@@ -522,8 +530,8 @@ export function ArcadeSprintGame({
           </div>
 
           <div className="py-2 sm:py-4 text-center">
-            <p className="text-[17px] sm:text-[23px] font-display font-bold text-slate-900 leading-snug max-w-2xl mx-auto">
-              &ldquo;{currentFact.statement}&rdquo;
+            <p className="text-[17px] sm:text-[22px] font-sans font-bold tracking-normal text-slate-900 leading-snug max-w-2xl mx-auto">
+              &ldquo;<FormulaText text={currentFact.statement} />&rdquo;
             </p>
           </div>
 
@@ -540,7 +548,9 @@ export function ArcadeSprintGame({
               ) : (
                 <XCircle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
               )}
-              <span>{feedback.message}</span>
+              <span>
+                <FormulaText text={feedback.message} />
+              </span>
             </div>
           ) : (
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
@@ -572,8 +582,8 @@ export function ArcadeSprintGame({
             <span className="hidden md:inline text-[11px] font-semibold text-slate-400">Press 1–4</span>
           </div>
 
-          <h3 className="text-[17px] sm:text-[22px] font-display font-bold text-slate-900 leading-snug">
-            {currentMcq.prompt}
+          <h3 className="text-[17px] sm:text-[21px] font-sans font-bold tracking-normal text-slate-900 leading-snug">
+            <FormulaText text={currentMcq.prompt} />
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
@@ -603,7 +613,9 @@ export function ArcadeSprintGame({
                   <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[11px] sm:text-[12px] font-bold text-slate-600 shrink-0 mt-0.5">
                     {idx + 1}
                   </span>
-                  <span className="font-sans text-[13px] sm:text-[14px] font-semibold leading-snug">{opt}</span>
+                  <span className="font-sans text-[13px] sm:text-[14px] font-semibold leading-snug">
+                    <FormulaText text={opt} />
+                  </span>
                 </button>
               );
             })}
@@ -617,7 +629,7 @@ export function ArcadeSprintGame({
                   : "bg-amber-50 text-amber-900 border border-amber-200"
               }`}
             >
-              {feedback.message}
+              <FormulaText text={feedback.message} />
             </div>
           )}
         </div>
