@@ -49,6 +49,7 @@ export const metadata: Metadata = generateSeoMetadata({
 });
 
 import Analytics from "@/components/seo/Analytics";
+import { PwaRegister } from "@/components/pwa/install-app";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const jsonLd = {
@@ -74,7 +75,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content="AbhyasCore" />
-        <link rel="apple-touch-icon" href="/favicon_white.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
       </head>
       <body>
         {/* ACCESSIBILITY: Skip-to-content link for keyboard navigation */}
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
         </AuthProvider>
         <Analytics />
+        <PwaRegister />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

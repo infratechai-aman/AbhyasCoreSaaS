@@ -29,6 +29,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { OnboardingModal } from "@/components/layout/onboarding-modal";
+import { InstallAppBanner } from "@/components/pwa/install-app";
 import { usePremium } from "@/lib/hooks/usePremium";
 
 const pageTitles: Record<string, string> = {
@@ -219,6 +220,7 @@ export function DashboardShell({
   return (
     <div className="min-h-[100dvh] bg-[var(--app-bg)] text-slate-800 font-sans md:flex md:h-screen md:overflow-hidden md:bg-[#fafafc]">
       <OnboardingModal />
+      <InstallAppBanner />
 
       {/* ───────────── Sidebar · desktop ───────────── */}
       <aside className="hidden md:flex w-[260px] bg-[#1e1e2f] shrink-0 flex-col h-screen text-slate-300">

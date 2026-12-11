@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useEffect } from "react";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
+import { InstallAppSettingsCard } from "@/components/pwa/install-app";
 import { 
   Bell, Shield, Moon, ChevronRight, Check, Zap, Target, 
   Crown, Calendar, CreditCard, Clock, AlertTriangle,
@@ -414,6 +415,8 @@ export default function SettingsPage() {
                 <span>100 Q / day</span>
               </div>
             </div>
+
+            <InstallAppSettingsCard />
 
             {/* Notifications */}
             <div className="bg-white rounded-[24px] border border-slate-200/60 p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)]">

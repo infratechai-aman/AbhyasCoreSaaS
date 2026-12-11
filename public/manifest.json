@@ -2,7 +2,7 @@
   "name": "AbhyasCore - AI Mock Tests",
   "short_name": "AbhyasCore",
   "description": "India's most premium AI-powered mock test platform for JEE and NEET aspirants.",
-  "start_url": "/dashboard",
+  "start_url": "/dashboard?source=pwa",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
@@ -10,14 +10,48 @@
   "theme_color": "#fafafc",
   "icons": [
     {
-      "src": "/favicon_white.png",
+      "src": "/icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/favicon_white.png",
+      "src": "/icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/dashboard",
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Tests",
+      "url": "/dashboard/tests",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "url": "/dashboard/performance",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
