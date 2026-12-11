@@ -21,7 +21,8 @@ import {
   Archive,
   Lock,
   Menu,
-  X
+  X,
+  Gamepad2
 } from "lucide-react";
 import { OnboardingModal } from "@/components/layout/onboarding-modal";
 import { usePremium } from "@/lib/hooks/usePremium";
@@ -29,6 +30,9 @@ import { usePremium } from "@/lib/hooks/usePremium";
 const pageTitles: Record<string, string> = {
   "/dashboard": "Dashboard Overview",
   "/dashboard/practice": "Practice Hub",
+  "/dashboard/games": "Brain Games Arcade",
+  "/dashboard/formula-blitz": "Formula Blitz Arena",
+  "/dashboard/flashcard-drive": "Flashcard Formula Drive",
   "/dashboard/tests": "Test Library",
   "/dashboard/leaderboard": "Leaderboard",
   "/dashboard/performance": "Performance Analytics",
@@ -40,6 +44,7 @@ const pageTitles: Record<string, string> = {
 const navItems = [
   { name: 'Overview', href: '/dashboard', icon: LayoutDashboard, proOnly: false },
   { name: 'Market Practice', href: '/dashboard/practice', icon: Sparkles, proOnly: true },
+  { name: 'Brain Games', href: '/dashboard/games', icon: Gamepad2, proOnly: false },
   { name: 'Test Library', href: '/dashboard/tests', icon: Database, proOnly: false },
   { name: 'Performance', href: '/dashboard/performance', icon: Trophy, proOnly: false },
   { name: 'Leaderboard', href: '/dashboard/leaderboard', icon: Target, proOnly: false },
@@ -116,6 +121,7 @@ export function DashboardShell({
 
         <nav className="flex-1 px-4 py-6 space-y-1 overflow-y-auto">
           <style>{`nav::-webkit-scrollbar { display: none; }`}</style>
+        {/* Main Sidebar Links */}
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = isActive(item.href);
@@ -132,6 +138,11 @@ export function DashboardShell({
               >
                 <Icon className={`h-4 w-4 ${active ? "text-indigo-400" : "text-slate-500"}`} />
                 <span className="flex-1">{item.name}</span>
+                {item.href === '/dashboard/games' && (
+                  <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300 border border-amber-400/30">
+                    6
+                  </span>
+                )}
                 {isLocked && (
                   <Lock className="h-3 w-3 text-slate-600" />
                 )}
@@ -224,6 +235,7 @@ export function DashboardShell({
           
           let shortName = item.name;
           if (item.name === "Market Practice") shortName = "Practice";
+          if (item.name === "Brain Games") shortName = "Games";
           if (item.name === "Test Library") shortName = "Tests";
           if (item.name === "Performance") shortName = "Stats";
           

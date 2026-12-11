@@ -15,6 +15,7 @@ import {
   saveStarredFlashcards,
   type FormulaQuizQuestion,
 } from "@/lib/flashcard-utils";
+import { recordArcadeScore } from "@/lib/games-data";
 import { shuffleArray } from "@/lib/exam-utils";
 import {
   Gamepad2,
@@ -126,6 +127,8 @@ export default function FormulaBlitzPage() {
         const updated = saveBlitzHighScore(trackKey, finalScore);
         setBestScore(updated);
       }
+      const earnedXp = Math.max(10, Math.round(finalScore / 2));
+      recordArcadeScore("formula-blitz", finalScore, earnedXp);
       setPhase("SUMMARY");
     },
     [startedAt, trackKey]
@@ -307,13 +310,21 @@ export default function FormulaBlitzPage() {
             </div>
           </div>
 
-          <Link
-            href="/dashboard/flashcard-drive"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[13px] font-bold text-slate-700 hover:border-indigo-300 hover:text-indigo-600 transition-colors self-start sm:self-auto"
-          >
-            <Zap className="w-4 h-4 text-violet-600" />
-            Study Flashcards
-          </Link>
+          <div className="flex items-center gap-2 self-start sm:self-auto">
+            <Link
+              href="/dashboard/games"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-900 text-white text-[12px] font-bold hover:bg-slate-800 transition-colors"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Arcade Hub
+            </Link>
+            <Link
+              href="/dashboard/flashcard-drive"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-[13px] font-bold text-slate-700 hover:border-indigo-300 hover:text-indigo-600 transition-colors"
+            >
+              <Zap className="w-4 h-4 text-violet-600" />
+              Study Flashcards
+            </Link>
+          </div>
         </div>
 
         {phase === "SETUP" && (
