@@ -1067,8 +1067,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Vector Algebra",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 20,
-    "jee": 20,
+    "total": 30,
+    "jee": 30,
     "neet": 0,
     "figs": 0
   },
