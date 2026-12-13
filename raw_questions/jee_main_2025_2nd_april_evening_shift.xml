@@ -525,7 +525,7 @@ m² + n² = 17</explanation>
             <option id="C">P=0, Q=0</option>
             <option id="D">P=1, Q=1</option>
             <answer>C</answer>
-            <explanation>Correct answer: P=0, Q=0.</explanation>
+            <explanation>Evaluating the logic gates step by step from the given inputs \((1, 1)\), the upper-left NAND gate outputs \(\overline{1 \cdot 1} = 0\). In the lower branch, the two NOT gates invert both \(1\) inputs to \(0\), so the lower-left OR gate outputs \(0 + 0 = 0\). The upper-right AND gate receives \(0\) from the NAND gate and \(0\) from the OR gate, giving \(P = 0 \cdot 0 = 0\). Meanwhile, the third NOT gate inverts the NAND output \(0\) to \(1\), so the lower-right NOR gate receives \((1, 0)\) and outputs \(Q = \overline{1 + 0} = 0\), making \(P = 0, Q = 0\) the correct values.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2025_2nd_april_evening_shift/q33_sol.png</explanationImage>
         </question>
         <question id="jee_main_2025_2nd_april_evening_shift_q2_m">
