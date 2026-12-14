@@ -199,7 +199,7 @@ export function NoteBlockView({ block, figNo, accent = "yellow" }: { block: Note
           <div
             role="img"
             aria-label={block.alt}
-            className="notes-svg mx-auto max-w-[520px] [&>svg]:w-full [&>svg]:h-auto"
+            className="notes-svg -mx-2 sm:mx-auto max-w-[520px] [&>svg]:w-full [&>svg]:h-auto"
             // trusted content from data/notes, checked by scripts/notes/check-notes.js
             dangerouslySetInnerHTML={{ __html: block.svg }}
           />
@@ -354,7 +354,7 @@ export function NoteBlockView({ block, figNo, accent = "yellow" }: { block: Note
   }
 }
 
-/** Image with code-drawn labels; while the picture is not made yet it shows a placeholder, not a broken image. */
+/** Image with numbered markers drawn by code and the names listed below it (readable on any phone); while the picture is not made yet it shows a placeholder, not a broken image. */
 function LabelledImage({ block }: { block: Extract<NoteBlock, { type: "image" }> }) {
   const [missing, setMissing] = useState(false);
   const img = useRef<HTMLImageElement>(null);
@@ -371,19 +371,27 @@ function LabelledImage({ block }: { block: Extract<NoteBlock, { type: "image" }>
       </div>
     );
   return (
-          <div className="relative mx-auto max-w-[560px]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img ref={img} src={block.src} alt={block.alt} className="w-full h-auto rounded-xl" loading="lazy" onError={() => setMissing(true)} />
-            {block.labels && (
-              <svg className="absolute inset-0 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
-                {block.labels.map((l, i) => (
-                  <text key={i} x={l.x} y={l.y} textAnchor={l.anchor ?? "middle"} fontSize={3.8} fontWeight={700} fill="#0f172a"
-                    stroke="#fff" strokeWidth={0.9} paintOrder="stroke" style={{ fontFamily: "var(--font-hand), cursive" }}>
-                    {l.text}
-                  </text>
-                ))}
-              </svg>
-            )}
-          </div>
+    <div className="mx-auto max-w-[560px]">
+      <div className="relative">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img ref={img} src={block.src} alt={block.alt} className="w-full h-auto rounded-xl" loading="lazy" onError={() => setMissing(true)} />
+        {block.labels?.map((l, i) => (
+          <span key={i} aria-hidden style={{ left: `${l.x}%`, top: `${l.y}%` }}
+            className="absolute flex h-4 w-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-indigo-300 bg-white/90 text-[10px] font-semibold leading-none text-indigo-700 md:h-[22px] md:w-[22px] md:text-[12px]">
+            {i + 1}
+          </span>
+        ))}
+      </div>
+      {block.labels && (
+        <ol className="mt-3 grid grid-cols-1 gap-x-4 gap-y-1.5 min-[420px]:grid-cols-2">
+          {block.labels.map((l, i) => (
+            <li key={i} className="flex min-w-0 items-start gap-2 text-[13.5px] leading-snug text-slate-700">
+              <span className="mt-px flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-indigo-200 bg-indigo-50 text-[10.5px] font-semibold leading-none text-indigo-700">{i + 1}</span>
+              <span className="min-w-0">{l.text}</span>
+            </li>
+          ))}
+        </ol>
+      )}
+    </div>
   );
 }

@@ -36,6 +36,6 @@ PART 2: FIX THEM in `<fileId>.json` (and images.json).
 - Fix every issue. For missing content, add it in the right section in the same style (own words, never copied from any publisher; correct markup; worked example where numbers are involved), and add matching formulaSheet entries, flashcards or pyqTopics when useful.
 - Keep everything else unchanged. Do not shorten or rewrite parts that had no issue.
 - Format rules: valid JSON; every LaTeX backslash written twice; only standard KaTeX maths (no \ce); `$`, `**`, `==`, `__` paired within each string; inline maths short (longer equations in $$…$$); tables at most 4 columns; svg: one complete <svg> with viewBox only, ids unique in the chapter (prefixed with the section id), font-size ≥ 14, empty elements self-closed, nothing overlapping or outside the viewBox. New illustrations: an `image` block with src "/notes/<fileId>/<name>.webp" plus an entry in images.json (prompt must say no text in the image).
-- Re-read the whole file once more at the end and make sure it is valid JSON.
+- Do not read the whole file again at the end: a script checks the format after you.
 
-Finally write `fixes.md`: one line per issue: `[fixed]` or `[not changed: reason]`. Write fixes.md last, only when everything is done.
+Finally write `fixes.md`: one short line per issue, in the order of review.json: `[fixed] <where>` or `[not changed: reason] <where>`. Write fixes.md last, only when everything is done.
