@@ -163,7 +163,7 @@ export default function TestsPage() {
                         { level: 8, name: "Elite Mock VIII",      difficulty: "Advanced", desc: "Paragraph-based and matching questions modeled after the hardest national patterns.", glow: "bg-violet-500", badge: "text-violet-700 bg-violet-100" },
                         { level: 9, name: "Apex Simulation IX",   difficulty: "Extreme",  desc: "Top 1% difficulty. Designed to simulate the hardest possible exam paper.", glow: "bg-rose-500", badge: "text-rose-700 bg-rose-100" },
                         { level: 10, name: "Apex Simulation X",   difficulty: "Extreme",  desc: "The ultimate stress test. If you conquer this, you conquer the exam.", glow: "bg-rose-500", badge: "text-rose-700 bg-rose-100" },
-                        { level: 11, name: "PYQs Universe",       difficulty: "100+ PYQs • Multi-Mode", desc: "Unlimited 100+ PYQ marathons, Mock × PYQ fusion & all-shift archives (2010–2025).", glow: "bg-amber-500", badge: "text-amber-800 bg-amber-100", isUniverse: true },
+                        { level: 11, name: "PYQs Universe",       difficulty: "100+ PYQs • Multi-Mode", desc: "Unlimited 100+ PYQ marathons, Mock × PYQ fusion & all-shift archives (2010–2026).", glow: "bg-amber-500", badge: "text-amber-800 bg-amber-100", isUniverse: true },
                       ].map((mock) => {
                         const isUniverse = Boolean((mock as any).isUniverse);
                         const isLocked = !isUniverse && mock.level > totalMaxTierPassed + 1;
@@ -423,7 +423,7 @@ export default function TestsPage() {
               >
                 <div>
                   <div className="text-[11px] font-bold text-indigo-700 uppercase tracking-wider mb-0.5">
-                    Mode 1 • 100 Real PYQs (2010–2025)
+                    Mode 1 • 100 Real PYQs (2010–2026)
                   </div>
                   <div className="text-[15px] font-bold text-slate-900">100-PYQ Mega Marathon</div>
                   <div className="text-[12px] text-slate-500">
@@ -457,11 +457,11 @@ export default function TestsPage() {
               >
                 <div>
                   <div className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider mb-0.5">
-                    Mode 3 • 100 Qs (Latest NTA Shifts 2022–2025)
+                    Mode 3 • 100 Qs (Latest NTA Shifts 2022–2026)
                   </div>
                   <div className="text-[15px] font-bold text-slate-900">Recent Years NTA Shift Surge</div>
                   <div className="text-[12px] text-slate-500">
-                    Focus purely on latest 2022–2025 exam trends, diagrams, and numericals.
+                    Focus purely on latest 2022–2026 exam trends, diagrams, and numericals.
                   </div>
                 </div>
                 <ChevronRight className="w-5 h-5 text-emerald-600 shrink-0 group-hover:translate-x-0.5 transition-transform" />
@@ -473,7 +473,7 @@ export default function TestsPage() {
                 href="/dashboard/pyq-archive"
                 className="inline-flex items-center gap-1.5 font-bold text-slate-600 hover:text-indigo-600"
               >
-                <History className="w-3.5 h-3.5" /> Browse All 187 Shift Papers
+                <History className="w-3.5 h-3.5" /> Browse All 196 Shift Papers
               </Link>
               <Link
                 href="/dashboard/pyq-archive?mode=chapters"

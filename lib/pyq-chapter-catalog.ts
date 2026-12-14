@@ -27,58 +27,58 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Units and Measurements",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 184,
-    "jee": 149,
+    "total": 200,
+    "jee": 165,
     "neet": 35,
-    "figs": 3
+    "figs": 4
   },
   {
     "fileId": "kinematics",
     "name": "Kinematics",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 359,
-    "jee": 278,
+    "total": 370,
+    "jee": 289,
     "neet": 81,
-    "figs": 63
+    "figs": 64
   },
   {
     "fileId": "laws_of_motion",
     "name": "Laws of Motion",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 260,
-    "jee": 210,
+    "total": 268,
+    "jee": 218,
     "neet": 50,
-    "figs": 90
+    "figs": 93
   },
   {
     "fileId": "work_energy_power",
     "name": "Work, Energy and Power",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 381,
-    "jee": 302,
+    "total": 388,
+    "jee": 309,
     "neet": 79,
-    "figs": 58
+    "figs": 59
   },
   {
     "fileId": "system_of_particles",
     "name": "System of Particles and Rotational Motion",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 280,
-    "jee": 221,
+    "total": 291,
+    "jee": 232,
     "neet": 59,
-    "figs": 89
+    "figs": 93
   },
   {
     "fileId": "gravitation",
     "name": "Gravitation",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 152,
-    "jee": 113,
+    "total": 157,
+    "jee": 118,
     "neet": 39,
     "figs": 11
   },
@@ -87,18 +87,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Mechanical Properties of Solids",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 120,
-    "jee": 107,
+    "total": 131,
+    "jee": 118,
     "neet": 13,
-    "figs": 14
+    "figs": 16
   },
   {
     "fileId": "mechanical_properties_of_fluids",
     "name": "Mechanical Properties of Fluids",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 181,
-    "jee": 151,
+    "total": 191,
+    "jee": 161,
     "neet": 30,
     "figs": 16
   },
@@ -107,8 +107,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Thermal Properties of Matter",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 139,
-    "jee": 105,
+    "total": 142,
+    "jee": 108,
     "neet": 34,
     "figs": 16
   },
@@ -117,8 +117,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Thermodynamics",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 130,
-    "jee": 101,
+    "total": 137,
+    "jee": 108,
     "neet": 29,
     "figs": 45
   },
@@ -127,8 +127,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Kinetic Theory",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 219,
-    "jee": 185,
+    "total": 224,
+    "jee": 190,
     "neet": 34,
     "figs": 15
   },
@@ -137,18 +137,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Oscillations",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 284,
-    "jee": 243,
+    "total": 291,
+    "jee": 250,
     "neet": 41,
-    "figs": 38
+    "figs": 39
   },
   {
     "fileId": "waves",
     "name": "Waves",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 183,
-    "jee": 144,
+    "total": 185,
+    "jee": 146,
     "neet": 39,
     "figs": 12
   },
@@ -157,8 +157,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Some Basic Concepts of Chemistry",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 590,
-    "jee": 505,
+    "total": 599,
+    "jee": 514,
     "neet": 85,
     "figs": 43
   },
@@ -167,18 +167,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Structure of Atom",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 214,
-    "jee": 166,
+    "total": 226,
+    "jee": 178,
     "neet": 48,
-    "figs": 7
+    "figs": 8
   },
   {
     "fileId": "classification_of_elements",
     "name": "Classification of Elements and Periodicity in Properties",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 190,
-    "jee": 154,
+    "total": 199,
+    "jee": 163,
     "neet": 36,
     "figs": 5
   },
@@ -187,10 +187,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Chemical Bonding and Molecular Structure",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 321,
-    "jee": 239,
+    "total": 332,
+    "jee": 250,
     "neet": 82,
-    "figs": 28
+    "figs": 29
   },
   {
     "fileId": "states_of_matter",
@@ -207,18 +207,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Thermodynamics",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 177,
-    "jee": 144,
+    "total": 188,
+    "jee": 155,
     "neet": 33,
-    "figs": 12
+    "figs": 14
   },
   {
     "fileId": "equilibrium",
     "name": "Equilibrium",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 283,
-    "jee": 216,
+    "total": 299,
+    "jee": 232,
     "neet": 67,
     "figs": 53
   },
@@ -227,8 +227,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Redox Reactions",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 330,
-    "jee": 260,
+    "total": 333,
+    "jee": 263,
     "neet": 70,
     "figs": 45
   },
@@ -257,8 +257,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "The p-Block Elements (Class 11)",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 76,
-    "jee": 60,
+    "total": 79,
+    "jee": 63,
     "neet": 16,
     "figs": 2
   },
@@ -267,20 +267,20 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Organic Chemistry - Some Basic Principles and Techniques",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 328,
-    "jee": 262,
+    "total": 350,
+    "jee": 284,
     "neet": 66,
-    "figs": 114
+    "figs": 121
   },
   {
     "fileId": "hydrocarbons",
     "name": "Hydrocarbons",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 178,
-    "jee": 135,
+    "total": 190,
+    "jee": 147,
     "neet": 43,
-    "figs": 64
+    "figs": 68
   },
   {
     "fileId": "environmental_chemistry",
@@ -307,8 +307,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Relations and Functions",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 151,
-    "jee": 151,
+    "total": 154,
+    "jee": 154,
     "neet": 0,
     "figs": 1
   },
@@ -317,8 +317,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Trigonometric Functions",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 262,
-    "jee": 262,
+    "total": 270,
+    "jee": 270,
     "neet": 0,
     "figs": 0
   },
@@ -337,8 +337,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Complex Numbers and Quadratic Equations",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 176,
-    "jee": 176,
+    "total": 195,
+    "jee": 195,
     "neet": 0,
     "figs": 0
   },
@@ -357,8 +357,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Permutations and Combinations",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 171,
-    "jee": 171,
+    "total": 181,
+    "jee": 181,
     "neet": 0,
     "figs": 4
   },
@@ -367,8 +367,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Binomial Theorem",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 172,
-    "jee": 172,
+    "total": 180,
+    "jee": 180,
     "neet": 0,
     "figs": 0
   },
@@ -377,8 +377,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Sequences and Series",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 298,
-    "jee": 298,
+    "total": 313,
+    "jee": 313,
     "neet": 0,
     "figs": 1
   },
@@ -387,8 +387,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Straight Lines",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 228,
-    "jee": 228,
+    "total": 235,
+    "jee": 235,
     "neet": 0,
     "figs": 1
   },
@@ -397,8 +397,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Conic Sections",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 433,
-    "jee": 433,
+    "total": 459,
+    "jee": 459,
     "neet": 0,
     "figs": 0
   },
@@ -417,8 +417,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Limits and Derivatives",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 235,
-    "jee": 235,
+    "total": 240,
+    "jee": 240,
     "neet": 0,
     "figs": 1
   },
@@ -437,18 +437,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Statistics",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 153,
-    "jee": 153,
+    "total": 162,
+    "jee": 162,
     "neet": 0,
-    "figs": 0
+    "figs": 1
   },
   {
     "fileId": "probability",
     "name": "Probability",
     "subject": "Mathematics",
     "cls": "Class11",
-    "total": 97,
-    "jee": 97,
+    "total": 99,
+    "jee": 99,
     "neet": 0,
     "figs": 0
   },
@@ -677,78 +677,78 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Electric Charges and Fields",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 241,
-    "jee": 194,
+    "total": 246,
+    "jee": 199,
     "neet": 47,
-    "figs": 74
+    "figs": 75
   },
   {
     "fileId": "electrostatic_potential_and_capacitance",
     "name": "Electrostatic Potential and Capacitance",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 254,
-    "jee": 210,
+    "total": 266,
+    "jee": 222,
     "neet": 44,
-    "figs": 93
+    "figs": 97
   },
   {
     "fileId": "current_electricity",
     "name": "Current Electricity",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 385,
-    "jee": 308,
+    "total": 393,
+    "jee": 316,
     "neet": 77,
-    "figs": 156
+    "figs": 160
   },
   {
     "fileId": "moving_charges_and_magnetism",
     "name": "Moving Charges and Magnetism",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 214,
-    "jee": 167,
+    "total": 226,
+    "jee": 179,
     "neet": 47,
-    "figs": 50
+    "figs": 51
   },
   {
     "fileId": "magnetism_and_matter",
     "name": "Magnetism and Matter",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 91,
-    "jee": 66,
+    "total": 93,
+    "jee": 68,
     "neet": 25,
-    "figs": 14
+    "figs": 15
   },
   {
     "fileId": "electromagnetic_induction",
     "name": "Electromagnetic Induction",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 134,
-    "jee": 109,
+    "total": 142,
+    "jee": 117,
     "neet": 25,
-    "figs": 33
+    "figs": 35
   },
   {
     "fileId": "alternating_current",
     "name": "Alternating Current",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 175,
-    "jee": 133,
+    "total": 179,
+    "jee": 137,
     "neet": 42,
-    "figs": 48
+    "figs": 49
   },
   {
     "fileId": "electromagnetic_waves",
     "name": "Electromagnetic Waves",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 159,
-    "jee": 137,
+    "total": 167,
+    "jee": 145,
     "neet": 22,
     "figs": 2
   },
@@ -757,18 +757,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Ray Optics and Optical Instruments",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 289,
-    "jee": 223,
+    "total": 302,
+    "jee": 236,
     "neet": 66,
-    "figs": 61
+    "figs": 65
   },
   {
     "fileId": "wave_optics",
     "name": "Wave Optics",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 155,
-    "jee": 119,
+    "total": 166,
+    "jee": 130,
     "neet": 36,
     "figs": 14
   },
@@ -777,18 +777,18 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Dual Nature of Radiation and Matter",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 227,
-    "jee": 165,
+    "total": 235,
+    "jee": 173,
     "neet": 62,
-    "figs": 12
+    "figs": 13
   },
   {
     "fileId": "atoms",
     "name": "Atoms",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 136,
-    "jee": 103,
+    "total": 141,
+    "jee": 108,
     "neet": 33,
     "figs": 3
   },
@@ -797,8 +797,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Nuclei",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 149,
-    "jee": 117,
+    "total": 155,
+    "jee": 123,
     "neet": 32,
     "figs": 2
   },
@@ -807,10 +807,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Semiconductor Electronics",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 354,
-    "jee": 258,
+    "total": 365,
+    "jee": 269,
     "neet": 96,
-    "figs": 169
+    "figs": 177
   },
   {
     "fileId": "the_solid_state",
@@ -827,30 +827,30 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Solutions",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 103,
-    "jee": 79,
+    "total": 113,
+    "jee": 89,
     "neet": 24,
-    "figs": 4
+    "figs": 7
   },
   {
     "fileId": "electrochemistry",
     "name": "Electrochemistry",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 159,
-    "jee": 119,
+    "total": 165,
+    "jee": 125,
     "neet": 40,
-    "figs": 8
+    "figs": 9
   },
   {
     "fileId": "chemical_kinetics",
     "name": "Chemical Kinetics",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 344,
-    "jee": 269,
+    "total": 356,
+    "jee": 281,
     "neet": 75,
-    "figs": 104
+    "figs": 109
   },
   {
     "fileId": "surface_chemistry",
@@ -877,8 +877,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "The p-Block Elements (Class 12)",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 118,
-    "jee": 92,
+    "total": 123,
+    "jee": 97,
     "neet": 26,
     "figs": 14
   },
@@ -887,8 +887,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "The d- and f-Block Elements",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 118,
-    "jee": 91,
+    "total": 132,
+    "jee": 105,
     "neet": 27,
     "figs": 4
   },
@@ -897,60 +897,60 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Coordination Compounds",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 195,
-    "jee": 148,
+    "total": 210,
+    "jee": 163,
     "neet": 47,
-    "figs": 5
+    "figs": 6
   },
   {
     "fileId": "haloalkanes_and_haloarenes",
     "name": "Haloalkanes and Haloarenes",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 265,
-    "jee": 223,
+    "total": 270,
+    "jee": 228,
     "neet": 42,
-    "figs": 208
+    "figs": 209
   },
   {
     "fileId": "alcohols_phenols_and_ethers",
     "name": "Alcohols, Phenols and Ethers",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 140,
-    "jee": 99,
+    "total": 146,
+    "jee": 105,
     "neet": 41,
-    "figs": 24
+    "figs": 27
   },
   {
     "fileId": "aldehydes_ketones_and_carboxylic_acids",
     "name": "Aldehydes, Ketones and Carboxylic Acids",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 191,
-    "jee": 152,
+    "total": 201,
+    "jee": 162,
     "neet": 39,
-    "figs": 75
+    "figs": 82
   },
   {
     "fileId": "amines",
     "name": "Amines",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 121,
-    "jee": 93,
+    "total": 134,
+    "jee": 106,
     "neet": 28,
-    "figs": 26
+    "figs": 36
   },
   {
     "fileId": "biomolecules_chemistry",
     "name": "Biomolecules (Chemistry)",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 153,
-    "jee": 120,
+    "total": 165,
+    "jee": 132,
     "neet": 33,
-    "figs": 7
+    "figs": 12
   },
   {
     "fileId": "polymers",
@@ -977,8 +977,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Relations and Functions",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 103,
-    "jee": 103,
+    "total": 112,
+    "jee": 112,
     "neet": 0,
     "figs": 0
   },
@@ -987,8 +987,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Inverse Trigonometric Functions",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 100,
-    "jee": 100,
+    "total": 105,
+    "jee": 105,
     "neet": 0,
     "figs": 2
   },
@@ -997,8 +997,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Matrices",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 156,
-    "jee": 156,
+    "total": 162,
+    "jee": 162,
     "neet": 0,
     "figs": 0
   },
@@ -1007,8 +1007,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Determinants",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 136,
-    "jee": 136,
+    "total": 147,
+    "jee": 147,
     "neet": 0,
     "figs": 0
   },
@@ -1017,8 +1017,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Continuity and Differentiability",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 92,
-    "jee": 92,
+    "total": 99,
+    "jee": 99,
     "neet": 0,
     "figs": 0
   },
@@ -1027,8 +1027,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Application of Derivatives",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 121,
-    "jee": 121,
+    "total": 126,
+    "jee": 126,
     "neet": 0,
     "figs": 0
   },
@@ -1037,8 +1037,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Integrals",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 237,
-    "jee": 237,
+    "total": 253,
+    "jee": 253,
     "neet": 0,
     "figs": 0
   },
@@ -1047,8 +1047,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Application of Integrals",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 163,
-    "jee": 163,
+    "total": 171,
+    "jee": 171,
     "neet": 0,
     "figs": 2
   },
@@ -1057,8 +1057,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Differential Equations",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 251,
-    "jee": 251,
+    "total": 260,
+    "jee": 260,
     "neet": 0,
     "figs": 0
   },
@@ -1067,8 +1067,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Vector Algebra",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 30,
-    "jee": 30,
+    "total": 40,
+    "jee": 40,
     "neet": 0,
     "figs": 0
   },
@@ -1077,8 +1077,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Three Dimensional Geometry",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 249,
-    "jee": 249,
+    "total": 266,
+    "jee": 266,
     "neet": 0,
     "figs": 0
   },
@@ -1097,8 +1097,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Probability",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 59,
-    "jee": 59,
+    "total": 66,
+    "jee": 66,
     "neet": 0,
     "figs": 0
   },

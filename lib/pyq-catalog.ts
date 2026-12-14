@@ -283,6 +283,96 @@ export const PYQ_CATALOG: PyqPaperMeta[] = [
     "isPrimary": false
   },
   {
+    "id": "jee_main_2026",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "8th April Evening Shift • 73 Real Qs",
+    "count": 73,
+    "diagrams": 8,
+    "isPrimary": true
+  },
+  {
+    "id": "jee_main_2026_2nd_april_evening_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "2nd April Evening Shift • 72 Real Qs",
+    "count": 72,
+    "diagrams": 11,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_2nd_april_morning_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "2nd April Morning Shift • 74 Real Qs",
+    "count": 74,
+    "diagrams": 7,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_4th_april_evening_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "4th April Evening Shift • 74 Real Qs",
+    "count": 74,
+    "diagrams": 13,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_4th_april_morning_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "4th April Morning Shift • 70 Real Qs",
+    "count": 70,
+    "diagrams": 11,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_5th_april_evening_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "5th April Evening Shift • 75 Real Qs",
+    "count": 75,
+    "diagrams": 8,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_5th_april_morning_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "5th April Morning Shift • 70 Real Qs",
+    "count": 70,
+    "diagrams": 12,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_6th_april_evening_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "6th April Evening Shift • 74 Real Qs",
+    "count": 74,
+    "diagrams": 10,
+    "isPrimary": false
+  },
+  {
+    "id": "jee_main_2026_6th_april_morning_shift",
+    "exam": "JEE",
+    "year": 2026,
+    "title": "JEE Main 2026",
+    "subtitle": "6th April Morning Shift • 72 Real Qs",
+    "count": 72,
+    "diagrams": 12,
+    "isPrimary": false
+  },
+  {
     "id": "jee_main_2025",
     "exam": "JEE",
     "year": 2025,

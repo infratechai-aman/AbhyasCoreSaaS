@@ -201,7 +201,7 @@ function PyqArchiveInner() {
           </div>
         </div>
 
-        {/* Mode Toggle: Official Full Papers vs Chapter-Wise PYQs (2010-2025) */}
+        {/* Mode Toggle: Official Full Papers vs Chapter-Wise PYQs (2010-2026) */}
         <div className="flex flex-wrap items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl p-2">
           <div className="inline-flex flex-wrap gap-1.5">
             <button
@@ -233,7 +233,7 @@ function PyqArchiveInner() {
                 }`}
             >
               <BookOpen className="w-4 h-4" />
-              Chapter-Wise PYQs (2010–2025) • {totalExamChapters}
+              Chapter-Wise PYQs (2010–2026) • {totalExamChapters}
             </button>
           </div>
           <span className="text-[11px] font-semibold text-slate-500 px-3">
@@ -382,7 +382,7 @@ function PyqArchiveInner() {
                           {ch.name}
                         </h3>
                         <p className="text-[12px] text-slate-500 mb-4">
-                          {selectedExam} PYQs from 2010–2025
+                          {selectedExam} PYQs from 2010–2026
                           {ch.figs > 0 ? ` • ${ch.figs} clean diagrams` : ""}
                         </p>
                       </div>
