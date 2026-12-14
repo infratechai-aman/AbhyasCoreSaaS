@@ -480,6 +480,16 @@ is :</text>
             <explanation>∫ (2x³ - 1)/(x⁴ + x)dx = ∫ (2x - x^(- 2))/(x² + x^(- 1))dx = ln (x² + x^(- 1) ) + c
 ⇒ ln (x³ + 1) - ln x + c</explanation>
         </question>
+        <question id="jee_main_2019_12th_april_morning_slot_q31_e">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = 3\hat{i} + 2\hat{j} + 2\hat{k}\) and \(\vec{b} = \hat{i} + 2\hat{j} - 2\hat{k}\) be two vectors. If a vector perpendicular to both the vectors \(\vec{a} + \vec{b}\) and \(\vec{a} - \vec{b}\) has the magnitude \(12\) then one such vector is :</text>
+            <option id="A">\(4(2\hat{i} - 2\hat{j} - \hat{k})\)</option>
+            <option id="B">\(4(-2\hat{i} - 2\hat{j} + \hat{k})\)</option>
+            <option id="C">\(4(2\hat{i} + 2\hat{j} + \hat{k})\)</option>
+            <option id="D">\(4(2\hat{i} + 2\hat{j} - \hat{k})\)</option>
+            <answer>A</answer>
+            <explanation>A vector perpendicular to both \(\vec{a} + \vec{b}\) and \(\vec{a} - \vec{b}\) is parallel to \((\vec{a} + \vec{b}) \times (\vec{a} - \vec{b}) = -2(\vec{a} \times \vec{b})\), and hence parallel to \(\vec{a} \times \vec{b}\). Computing the cross product gives \(\vec{a} \times \vec{b} = (2(-2) - 2(2))\hat{i} - (3(-2) - 2(1))\hat{j} + (3(2) - 2(1))\hat{k} = -8\hat{i} + 8\hat{j} + 4\hat{k} = -4(2\hat{i} - 2\hat{j} - \hat{k})\). The magnitude of \(\vec{n} = 2\hat{i} - 2\hat{j} - \hat{k}\) is \(\sqrt{2^2 + (-2)^2 + (-1)^2} = \sqrt{9} = 3\). Scaling to magnitude \(12\) yields \(\pm \frac{12}{3}\vec{n} = \pm 4(2\hat{i} - 2\hat{j} - \hat{k})\). Therefore one such vector is \(4(2\hat{i} - 2\hat{j} - \hat{k})\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2019_12th_april_morning_slot_q1_m">
@@ -926,6 +936,16 @@ mathop lim _(n → ∞) ( α/(1 - α) + β/(1 - β) ) = (α (1 - β ) + β (1 - 
             <explanation>sin ^(- 1)12/13 - sin ^(- 1)3/5 = sin ^(- 1)( 12/13.4/5.3/5.5/13 )
 ⇒ sin ^(- 1)33/65 = π/2 - cos ^(- 1)33/65
 ⇒ π/2 - sin ^(- 1)56/65</explanation>
+        </question>
+        <question id="jee_main_2019_12th_april_morning_slot_q32_m">
+            <subject>Mathematics</subject>
+            <text>If the volume of parallelopiped formed by the vectors \(\hat{i} + \lambda\hat{j} + \hat{k}\), \(\hat{j} + \lambda\hat{k}\) and \(\lambda\hat{i} + \hat{k}\) is minimum, then \(\lambda\) is equal to :</text>
+            <option id="A">\(-\frac{1}{\sqrt{3}}\)</option>
+            <option id="B">\(\sqrt{3}\)</option>
+            <option id="C">\(-\sqrt{3}\)</option>
+            <option id="D">\(\frac{1}{\sqrt{3}}\)</option>
+            <answer>D</answer>
+            <explanation>The volume of the parallelopiped is \(V(\lambda) = |f(\lambda)|\), where \(f(\lambda) = \begin{vmatrix} 1 &amp; \lambda &amp; 1 \\ 0 &amp; 1 &amp; \lambda \\ \lambda &amp; 0 &amp; 1 \end{vmatrix}\). Expanding along the first row gives \(f(\lambda) = 1(1) - \lambda(-\lambda^2) + 1(-\lambda) = \lambda^3 - \lambda + 1\). Setting the derivative to zero gives \(f'(\lambda) = 3\lambda^2 - 1 = 0\), so \(\lambda = \pm \frac{1}{\sqrt{3}}\). Since \(f''(\lambda) = 6\lambda\), at \(\lambda = \frac{1}{\sqrt{3}}\) we have \(f''(\lambda) &gt; 0\) and \(f\left(\frac{1}{\sqrt{3}}\right) = 1 - \frac{2}{3\sqrt{3}} &gt; 0\), giving a local minimum of \(V(\lambda)\). (The degenerate global minimum \(V = 0\), where the vectors become coplanar, occurs at a negative root near \(-1.325\) and is not listed; among the given values, \(\lambda = \frac{1}{\sqrt{3}}\) gives the smallest volume.) Hence \(\lambda = \frac{1}{\sqrt{3}}\).</explanation>
         </question>
     </medium>
     <hard>

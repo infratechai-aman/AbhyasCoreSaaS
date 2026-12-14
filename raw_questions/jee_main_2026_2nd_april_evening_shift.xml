@@ -1,0 +1,850 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chapter id="jee_main_2026_2nd_april_evening_shift" name="JEE Main 2026 (Online) 2nd April Evening Shift" realPyq="true">
+    <easy>
+        <question id="jee_main_2026_2nd_april_evening_shift_q1_e">
+            <subject>Mathematics</subject>
+            <text>Let \(\alpha, \beta\) be the roots of the equation \(x^2 - 3x + r = 0\), and \(\frac{\alpha}{2}, 2\beta\) be the roots of the equation \(x^2 + 3x + r = 0\). If the roots of the equation \(x^2 + 6x = m\) are \(2\alpha + \beta + 2r\) and \(\alpha - 2\beta - \frac{r}{2}\), then \(m\) is equal to :</text>
+            <option id="A">\(-135\)</option>
+            <option id="B">\(-567\)</option>
+            <option id="C">\(135\)</option>
+            <option id="D">\(567\)</option>
+            <answer>D</answer>
+            <explanation>By Vieta's formulas for \(x^2 - 3x + r = 0\), we have \(\alpha + \beta = 3\) and \(\alpha\beta = r\). From \(x^2 + 3x + r = 0\), the sum of roots gives \(\frac{\alpha}{2} + 2\beta = -3\). Substituting \(\alpha = 3 - \beta\) into \(\frac{\alpha}{2} + 2\beta = -3\) gives \(3 + 3\beta = -6\), so \(\beta = -3\), \(\alpha = 6\), and \(r = \alpha\beta = -18\). The roots of \(x^2 + 6x - m = 0\) are therefore \(2(6) + (-3) + 2(-18) = -27\) and \(6 - 2(-3) - \frac{-18}{2} = 21\). Taking the product of these roots gives \(-m = (-27)(21) = -567\), so \(m = 567\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q2_e">
+            <subject>Mathematics</subject>
+            <text>If the system of equations \(x + 5y + 6z = 4,\) \(2x + 3y + 4z = 7,\) \(x + 6y + az = b\) has infinitely many solutions, then the point \((a, b)\) lies on the line</text>
+            <option id="A">\(y - x = 3\)</option>
+            <option id="B">\(x - y = 3\)</option>
+            <option id="C">\(x + y = 11\)</option>
+            <option id="D">\(x + y = 12\)</option>
+            <answer>B</answer>
+            <explanation>For a system of three linear equations to have infinitely many solutions, the determinant of coefficients \(\Delta = 0\) and \(\Delta_1 = \Delta_2 = \Delta_3 = 0\). Expanding \(\Delta = \begin{vmatrix} 1 &amp; 5 &amp; 6 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 6 &amp; a \end{vmatrix} = 1(3a - 24) - 5(2a - 4) + 6(12 - 3) = -7a + 50 = 0\) yields \(a = \frac{50}{7}\). Expanding \(\Delta_3 = \begin{vmatrix} 1 &amp; 5 &amp; 4 \\ 2 &amp; 3 &amp; 7 \\ 1 &amp; 6 &amp; b \end{vmatrix} = 1(3b - 42) - 5(2b - 7) + 4(12 - 3) = -7b + 29 = 0\) yields \(b = \frac{29}{7}\). Since the third equation is then \(\frac{9}{7}\) times the first minus \(\frac{1}{7}\) times the second, the system indeed has infinitely many solutions. For \((a, b) = \left(\frac{50}{7}, \frac{29}{7}\right)\), we have \(a - b = \frac{21}{7} = 3\), so it lies on \(x - y = 3\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q3_e">
+            <subject>Mathematics</subject>
+            <text>Let \(a_1, a_2, a_3, \dots\) be an A.P. and \(g_1 = a_1, g_2, g_3, \dots\) be an increasing G.P. If \(a_1 = a_2 + g_2 = 1\) and \(a_3 + g_3 = 4\), then \(a_{10} + g_5\) is equal to :</text>
+            <option id="A">\(81\)</option>
+            <option id="B">\(76\)</option>
+            <option id="C">\(62\)</option>
+            <option id="D">\(55\)</option>
+            <answer>D</answer>
+            <explanation>Let the A.P. have common difference \(d\) and the increasing G.P. have common ratio \(r &gt; 1\), with \(g_1 = a_1 = 1\). From \(a_2 + g_2 = 1\), we get \((1 + d) + r = 1\), so \(d = -r\). Substituting \(d = -r\) into \(a_3 + g_3 = 4\) gives \((1 + 2d) + r^2 = 4\), which simplifies to \(r^2 - 2r - 3 = 0\). Thus \((r - 3)(r + 1) = 0\), and since the G.P. is increasing, \(r = 3\) and \(d = -3\). Therefore \(a_{10} + g_5 = (1 + 9(-3)) + 3^4 = -26 + 81 = 55\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q4_e">
+            <subject>Mathematics</subject>
+            <text>The sum \(\frac{1^3}{1} + \frac{1^3 + 2^3}{1 + 3} + \frac{1^3 + 2^3 + 3^3}{1 + 3 + 5} + \cdots\) up to \(8\) terms, is :</text>
+            <option id="A">\(70\)</option>
+            <option id="B">\(71\)</option>
+            <option id="C">\(72\)</option>
+            <option id="D">\(73\)</option>
+            <answer>B</answer>
+            <explanation>The \(k\)-th term of the series is \(T_k = \frac{1^3 + 2^3 + \dots + k^3}{1 + 3 + \dots + (2k - 1)}\). Using the sum of cubes \(\frac{k^2(k + 1)^2}{4}\) and the sum of the first \(k\) odd natural numbers \(k^2\), we obtain \(T_k = \frac{(k + 1)^2}{4}\). Summing the first \(8\) terms gives \(S_8 = \frac{1}{4}\sum_{k=1}^{8}(k + 1)^2 = \frac{1}{4}\left(\sum_{m=1}^{9} m^2 - 1^2\right)\). Since \(\sum_{m=1}^{9} m^2 = \frac{9 \cdot 10 \cdot 19}{6} = 285\), we get \(S_8 = \frac{285 - 1}{4} = \frac{284}{4} = 71\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q5_e">
+            <subject>Mathematics</subject>
+            <text>If for \(3 \le r \le 30\), \(\left({}^{30}C_{30-r}\right) + 3\left({}^{30}C_{31-r}\right) + 3\left({}^{30}C_{32-r}\right) + \left({}^{30}C_{33-r}\right) = {}^{m}C_{r}\), then \(m\) equals :</text>
+            <option id="A">\(31\)</option>
+            <option id="B">\(32\)</option>
+            <option id="C">\(33\)</option>
+            <option id="D">\(34\)</option>
+            <answer>C</answer>
+            <explanation>Let \(a = 30 - r\), so the left-hand side becomes \({}^{30}C_a + 3({}^{30}C_{a+1}) + 3({}^{30}C_{a+2}) + {}^{30}C_{a+3}\). Regrouping as \(({}^{30}C_a + {}^{30}C_{a+1}) + 2({}^{30}C_{a+1} + {}^{30}C_{a+2}) + ({}^{30}C_{a+2} + {}^{30}C_{a+3})\) and applying Pascal's identity \({}^nC_k + {}^nC_{k+1} = {}^{n+1}C_{k+1}\) gives \({}^{31}C_{a+1} + 2({}^{31}C_{a+2}) + {}^{31}C_{a+3}\). Applying Pascal's identity twice more yields \({}^{32}C_{a+2} + {}^{32}C_{a+3} = {}^{33}C_{a+3}\). Substituting \(a = 30 - r\) and using symmetry gives \({}^{33}C_{33-r} = {}^{33}C_r\). Matching with \({}^mC_r\) for \(3 \le r \le 30\) gives \(m = 33\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q6_e">
+            <subject>Mathematics</subject>
+            <text>Let \(p_n\) denote the total number of triangles formed by joining the vertices of an \(n\)-side regular polygon. If \(p_{n+1} - p_n = 66\), then the sum of all distinct prime divisors of \(n\) is :</text>
+            <option id="A">\(7\)</option>
+            <option id="B">\(8\)</option>
+            <option id="C">\(5\)</option>
+            <option id="D">\(6\)</option>
+            <answer>C</answer>
+            <explanation>Since no three vertices of a regular polygon are collinear, the number of triangles is \(p_n = {}^nC_3\). By Pascal's identity, \(p_{n+1} - p_n = {}^{n+1}C_3 - {}^nC_3 = {}^nC_2 = \frac{n(n - 1)}{2}\). Setting \(\frac{n(n - 1)}{2} = 66\) gives \(n(n - 1) = 132 = 12 \times 11\), so \(n = 12\). The prime factorization is \(12 = 2^2 \times 3\), giving distinct prime divisors \(2\) and \(3\). Their sum is \(2 + 3 = 5\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q7_e">
+            <subject>Mathematics</subject>
+            <text>The mean and variance of \(n\) observations are \(8\) and \(16\), respectively. If the sum of the first \((n - 1)\) observations is \(48\) and the sum of squares of the first \((n - 1)\) observations is \(496\), then the value of \(n\) is :</text>
+            <option id="A">\(21\)</option>
+            <option id="B">\(16\)</option>
+            <option id="C">\(13\)</option>
+            <option id="D">\(7\)</option>
+            <answer>D</answer>
+            <explanation>From the mean \(\bar{x} = 8\), the sum of all \(n\) observations is \(8n\), so the \(n\)-th observation is \(x_n = 8n - 48\). Using the variance formula \(\sigma^2 = \frac{1}{n}\sum x_i^2 - \bar{x}^2 = 16\), we get \(\frac{1}{n}\sum x_i^2 = 16 + 64 = 80\), so the total sum of squares is \(80n\). Subtracting the first \(n - 1\) terms gives \(x_n^2 = 80n - 496\), so \((8n - 48)^2 = 80n - 496\). Dividing by \(16\) yields \(4(n - 6)^2 = 5n - 31\), which simplifies to \(4n^2 - 53n + 175 = (4n - 25)(n - 7) = 0\). Since \(n\) must be an integer, \(n = 7\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q8_e">
+            <subject>Mathematics</subject>
+            <text>Let the vectors \(\vec{a} = -\hat{i} + \hat{j} + 3\hat{k}\) and \(\vec{b} = \hat{i} + 3\hat{j} + \hat{k}\). For some \(\lambda, \mu \in \mathbb{R}\), let \(\vec{c} = \lambda\vec{a} + \mu\vec{b}\). If \(\vec{c} \cdot \left(3\hat{i} - 6\hat{j} + 2\hat{k}\right) = 10\) and \(\vec{c} \cdot \left(\hat{i} + \hat{j} + \hat{k}\right) = -2\), then \(|\vec{c}|^2\) is equal to :</text>
+            <option id="A">\(8\)</option>
+            <option id="B">\(12\)</option>
+            <option id="C">\(14\)</option>
+            <option id="D">\(15\)</option>
+            <answer>B</answer>
+            <explanation>Using \(\vec{c} = \lambda\vec{a} + \mu\vec{b}\), compute the dot products with \(\vec{u} = 3\hat{i} - 6\hat{j} + 2\hat{k}\) and \(\vec{v} = \hat{i} + \hat{j} + \hat{k}\). Since \(\vec{a} \cdot \vec{u} = -3 - 6 + 6 = -3\) and \(\vec{b} \cdot \vec{u} = 3 - 18 + 2 = -13\), the first condition gives \(-3\lambda - 13\mu = 10\). Similarly, \(\vec{a} \cdot \vec{v} = 3\) and \(\vec{b} \cdot \vec{v} = 5\) give \(3\lambda + 5\mu = -2\). Adding the two equations gives \(-8\mu = 8\), so \(\mu = -1\) and \(\lambda = 1\). Hence \(\vec{c} = \vec{a} - \vec{b} = -2\hat{i} - 2\hat{j} + 2\hat{k}\), and \(|\vec{c}|^2 = (-2)^2 + (-2)^2 + 2^2 = 12\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q9_e">
+            <subject>Mathematics</subject>
+            <text>The value of \(\int_{0}^{20\pi} (\sin^4 x + \cos^4 x)\,dx\) is equal to :</text>
+            <option id="A">\(\frac{15\pi}{2}\)</option>
+            <option id="B">\(25\pi\)</option>
+            <option id="C">\(15\pi\)</option>
+            <option id="D">\(\frac{25\pi}{2}\)</option>
+            <answer>C</answer>
+            <explanation>Using trigonometric identities, rewrite the integrand as \(\sin^4 x + \cos^4 x = (\sin^2 x + \cos^2 x)^2 - 2\sin^2 x\cos^2 x = 1 - \frac{1}{2}\sin^2(2x)\). Replacing \(\sin^2(2x)\) with \(\frac{1 - \cos(4x)}{2}\) yields \(\frac{3}{4} + \frac{1}{4}\cos(4x)\). Integrating over \([0, 20\pi]\) gives \(\left[\frac{3}{4}x + \frac{1}{16}\sin(4x)\right]_{0}^{20\pi}\). Evaluating at the endpoints gives \(\frac{3}{4}(20\pi) + 0 = 15\pi\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q10_e">
+            <subject>Mathematics</subject>
+            <text>Let \(f(x)\) be a polynomial of degree \(5\), and have extrema at \(x = 1\) and \(x = -1\). If \(\lim_{x \to 0} \left(\frac{f(x)}{x^3}\right) = -5\), then \(f(2) - f(-2)\) is equal to :</text>
+            <option id="A">\(0\)</option>
+            <option id="B">\(50\)</option>
+            <option id="C">\(92\)</option>
+            <option id="D">\(112\)</option>
+            <answer>D</answer>
+            <explanation>Because \(f(x)\) is a degree \(5\) polynomial satisfying \(\lim_{x \to 0} \frac{f(x)}{x^3} = -5\), its terms up to \(x^2\) vanish and the coefficient of \(x^3\) is \(-5\), so \(f(x) = ax^5 + bx^4 - 5x^3\). Differentiating gives \(f'(x) = 5ax^4 + 4bx^3 - 15x^2\). Since \(f(x)\) has extrema at \(x = 1\) and \(x = -1\), we have \(f'(1) = 5a + 4b - 15 = 0\) and \(f'(-1) = 5a - 4b - 15 = 0\). Solving these two equations gives \(b = 0\) and \(a = 3\), so \(f(x) = 3x^5 - 5x^3\). Thus \(f(2) = 3(32) - 5(8) = 56\) and \(f(-2) = -56\), giving \(f(2) - f(-2) = 56 - (-56) = 112\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q11_e">
+            <subject>Mathematics</subject>
+            <text>Let \(f(x) = \int \left(\frac{16x + 24}{x^2 + 2x - 15}\right) dx\). If \(f(4) = 14\log_e(3)\) and \(f(7) = \log_e(2^\alpha \cdot 3^\beta)\), \(\alpha, \beta \in \mathbb{N}\), then \(\alpha + \beta\) is equal to :</text>
+            <option id="A">\(31\)</option>
+            <option id="B">\(37\)</option>
+            <option id="C">\(39\)</option>
+            <option id="D">\(41\)</option>
+            <answer>C</answer>
+            <explanation>Factoring the denominator as \((x - 3)(x + 5)\) and decomposing into partial fractions gives \(\frac{16x + 24}{(x - 3)(x + 5)} = \frac{9}{x - 3} + \frac{7}{x + 5}\). Integrating on \((3, \infty)\) gives \(f(x) = 9\log_e(x - 3) + 7\log_e(x + 5) + C\). Evaluating at \(x = 4\) yields \(f(4) = 9\log_e(1) + 7\log_e(9) + C = 14\log_e(3) + C\), which matches \(14\log_e(3)\) for \(C = 0\). Then \(f(7) = 9\log_e(4) + 7\log_e(12) = 18\log_e(2) + 7(2\log_e(2) + \log_e(3)) = \log_e(2^{32} \cdot 3^7)\). Comparing powers gives \(\alpha = 32\) and \(\beta = 7\), so \(\alpha + \beta = 39\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q12_e">
+            <subject>Mathematics</subject>
+            <text>Let \(x = x(y)\) be the solution of the differential equation \(2y^2 \frac{dx}{dy} - 2xy + x^2 = 0\), \(y &gt; 1\), \(x(e) = e\). Then \(x(e^2)\) is equal to :</text>
+            <option id="A">\(\frac{3}{2}e^2\)</option>
+            <option id="B">\(\frac{2}{3}e^2\)</option>
+            <option id="C">\(e^2\)</option>
+            <option id="D">\(2e^2\)</option>
+            <answer>B</answer>
+            <explanation>This differential equation is homogeneous, so substitute \(x = vy\) with \(\frac{dx}{dy} = v + y\frac{dv}{dy}\). Substituting into the equation gives \(2y^2\left(v + y\frac{dv}{dy}\right) - 2vy^2 + v^2y^2 = 0\), which simplifies after dividing by \(y^2\) to \(2y\frac{dv}{dy} + v^2 = 0\). Separating variables and integrating \(-\frac{2}{v^2}\,dv = \frac{1}{y}\,dy\) yields \(\frac{2}{v} = \log_e y + C\), or \(\frac{2y}{x} = \log_e y + C\). Applying the initial condition \(x(e) = e\) gives \(2 = 1 + C\), so \(C = 1\) and \(x(y) = \frac{2y}{1 + \log_e y}\). Evaluating at \(y = e^2\) yields \(x(e^2) = \frac{2e^2}{1 + 2} = \frac{2}{3}e^2\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q13_e">
+            <subject>Physics</subject>
+            <text>Dimensions of universal gravitational constant (\(G\)) in terms of Planck's constant (\(h\)), distance (\(L\)), mass (\(M\)) and time (\(T\)) are ________.</text>
+            <option id="A">\([hTLM^{-2}]\)</option>
+            <option id="B">\([hT^{-1}LM^{-2}]\)</option>
+            <option id="C">\([hTL^{2}M^{-2}]\)</option>
+            <option id="D">\([h^{-1}T^{-1}LM^{-2}]\)</option>
+            <answer>B</answer>
+            <explanation>Use dimensional analysis to express the universal gravitational constant \(G\) in terms of \(h, L, M,\) and \(T\). From Newton's law of gravitation \(F = \frac{Gm_1 m_2}{r^2}\), the dimensions of \(G\) are \([M^{-1}L^3T^{-2}]\). From Planck's relation \(E = h
+u\), the dimensions of Planck's constant are \([h] = \frac{[ML^2T^{-2}]}{[T^{-1}]} = [ML^2T^{-1}]\). Checking the dimensions of \([hT^{-1}LM^{-2}]\) gives \([ML^2T^{-1}][T^{-1}][L][M^{-2}] = [M^{-1}L^3T^{-2}]\), which matches \([G]\). Therefore, the correct dimensional representation is \([hT^{-1}LM^{-2}]\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q14_e">
+            <subject>Physics</subject>
+            <text>A \(0.5\text{ kg}\) mass is in contact against the inner wall of a cylindrical drum of radius \(4\text{ m}\) rotating about its vertical axis. The minimum rotational speed of the drum to enable the mass to remain stuck to the wall (without falling) is \(5\text{ rad/s}\). The coefficient of friction between the drum's inner wall surface and mass is ________. (Take \(g = 10\text{ m/s}^2\))</text>
+            <option id="A">\(0.1\)</option>
+            <option id="B">\(0.5\)</option>
+            <option id="C">\(0.7\)</option>
+            <option id="D">\(0.3\)</option>
+            <answer>A</answer>
+            <explanation>For the mass to stay stuck against the rotating cylindrical wall without slipping down, the upward limiting static friction balances its weight, so \(mg = \mu N\). Here, the normal force \(N\) provides the required centripetal force, giving \(N = m\omega^2 r\). Equating the two gives \(mg = \mu m\omega^2 r\), or \(\mu = \frac{g}{\omega^2 r}\). Substituting \(g = 10\text{ m/s}^2\), \(\omega = 5\text{ rad/s}\), and \(r = 4\text{ m}\) yields \(\mu = \frac{10}{5^2 \times 4} = \frac{10}{100} = 0.1\). Thus, the coefficient of friction is \(0.1\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q15_e">
+            <subject>Physics</subject>
+            <text>Two blocks of masses \(2\text{ kg}\) and \(1\text{ kg}\) respectively, are tied to the ends of a string which passes over a light frictionless pulley as shown in the figure below. The masses are held at rest at the same horizontal level and then released. The distance traversed by the centre of mass in \(2\text{ s}\) is ________ m. (Take \(g = 10\text{ m/s}^2\))</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q28.png</image>
+            <option id="A">\(3.33\)</option>
+            <option id="B">\(3.12\)</option>
+            <option id="C">\(2.22\)</option>
+            <option id="D">\(1.42\)</option>
+            <answer>C</answer>
+            <explanation>For an Atwood machine with masses \(m_1 = 2\text{ kg}\) and \(m_2 = 1\text{ kg}\), the magnitude of acceleration of each block is \(a = \frac{m_1 - m_2}{m_1 + m_2}g = \frac{2 - 1}{2 + 1} \times 10 = \frac{10}{3}\text{ m/s}^2\). Since \(m_1\) accelerates downward and \(m_2\) accelerates upward with equal magnitude \(a\), the downward acceleration of the centre of mass is \(a_{\text{cm}} = \frac{m_1 a - m_2 a}{m_1 + m_2} = \left(\frac{m_1 - m_2}{m_1 + m_2}\right)^2 g = \frac{10}{9}\text{ m/s}^2\). Starting from rest, the distance traversed by the centre of mass in \(t = 2\text{ s}\) is \(s_{\text{cm}} = \frac{1}{2}a_{\text{cm}}t^2 = \frac{1}{2} \times \frac{10}{9} \times 2^2 = \frac{20}{9}\text{ m}\). Evaluating this gives approximately \(2.22\text{ m}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q16_e">
+            <subject>Physics</subject>
+            <text>If \(X\) and \(Y\) are the inputs, the given circuit works as ________.</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q30.png</image>
+            <option id="A">OR gate</option>
+            <option id="B">AND gate</option>
+            <option id="C">NAND gate</option>
+            <option id="D">NOR gate</option>
+            <answer>D</answer>
+            <explanation>Using Boolean algebra for logic gates, each NAND gate with tied inputs acts as a NOT gate. Thus, the two input gates invert \(X\) and \(Y\) into \(\overline{X}\) and \(\overline{Y}\), respectively. The middle NAND gate then produces \(\overline{\overline{X} \cdot \overline{Y}} = X + Y\) by De Morgan's theorem, representing an OR operation. Finally, the rightmost tied-input NAND gate inverts this signal to give \(\overline{X + Y}\). Therefore, the circuit works as a NOR gate.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q17_e">
+            <subject>Physics</subject>
+            <text>If a body of mass \(1\text{ kg}\) falls on the earth from infinity, it attains velocity (\(v\)) and kinetic energy (\(k\)) on reaching the surface of earth. The values of \(v\) and \(k\) respectively are ________. (Take radius of earth to be \(6400\text{ km}\) and \(g = 9.8\text{ m/s}^2\))</text>
+            <option id="A">\(11.2\text{ km/s};\ 6.27 \times 10^7\text{ J}\)</option>
+            <option id="B">\(11.2\text{ km/s};\ 12.54 \times 10^7\text{ J}\)</option>
+            <option id="C">\(8.8\text{ km/s};\ 6.27 \times 10^7\text{ J}\)</option>
+            <option id="D">\(8.8\text{ km/s};\ 12.54 \times 10^7\text{ J}\)</option>
+            <answer>A</answer>
+            <explanation>By conservation of mechanical energy for a body falling from rest at infinity to Earth's surface, the gain in kinetic energy equals the loss in gravitational potential energy, \(\frac{1}{2}mv^2 = \frac{GMm}{R} = mgR\). Thus, the speed attained at the surface equals the escape velocity, \(v = \sqrt{2gR} = \sqrt{2 \times 9.8 \times 6400 \times 10^3} = 11.2 \times 10^3\text{ m/s} = 11.2\text{ km/s}\). For a mass of \(m = 1\text{ kg}\), the kinetic energy is \(k = mgR = 1 \times 9.8 \times 6.4 \times 10^6 \approx 6.27 \times 10^7\text{ J}\). Hence, the velocity and kinetic energy are \(11.2\text{ km/s}\) and \(6.27 \times 10^7\text{ J}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q18_e">
+            <subject>Physics</subject>
+            <text>The surface tension of a soap bubble is \(0.03\text{ N/m}\). The work done in increasing the diameter of bubble from \(2\text{ cm}\) to \(6\text{ cm}\) is \(\alpha\pi \times 10^{-4}\text{ J}\). The value of \(\alpha\) is ________. (Take \(\pi = 3.14\))</text>
+            <option id="A">\(0.86\)</option>
+            <option id="B">\(0.64\)</option>
+            <option id="C">\(1.92\)</option>
+            <option id="D">\(7.68\)</option>
+            <answer>C</answer>
+            <explanation>A soap bubble has two free surfaces, so the work done in expanding it equals the surface tension times twice the increase in surface area: \(W = 2T \cdot 4\pi(r_2^2 - r_1^2) = 8\pi T(r_2^2 - r_1^2)\). The initial and final radii are \(r_1 = 1\text{ cm} = 0.01\text{ m}\) and \(r_2 = 3\text{ cm} = 0.03\text{ m}\). Substituting \(T = 0.03\text{ N/m}\) gives \(W = 8\pi \times 0.03 \times (0.03^2 - 0.01^2) = 0.24\pi \times 8 \times 10^{-4} = 1.92\pi \times 10^{-4}\text{ J}\). Comparing this with \(\alpha\pi \times 10^{-4}\text{ J}\) gives \(\alpha = 1.92\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q19_e">
+            <subject>Physics</subject>
+            <text>If an air bubble of diameter \(2\text{ mm}\) rises steadily through a liquid of density \(2000\text{ kg/m}^3\) at a rate of \(0.5\text{ cm/s}\), then the coefficient of viscosity of liquid is ________ Poise. (Take \(g = 10\text{ m/s}^2\))</text>
+            <option id="A">\(0.88\)</option>
+            <option id="B">\(8.8\)</option>
+            <option id="C">\(88.8\)</option>
+            <option id="D">\(0.088\)</option>
+            <answer>B</answer>
+            <explanation>When an air bubble of radius \(r = 1\text{ mm} = 0.1\text{ cm}\) rises at steady terminal velocity \(v = 0.5\text{ cm/s}\), the upward buoyant force balances the downward viscous drag (neglecting air weight). By Stokes' law, \(\frac{4}{3}\pi r^3 \rho g = 6\pi \eta r v\), which gives \(\eta = \frac{2r^2\rho g}{9v}\). Converting to CGS units, \(\rho = 2000\text{ kg/m}^3 = 2\text{ g/cm}^3\) and \(g = 10\text{ m/s}^2 = 1000\text{ cm/s}^2\). Substituting these values yields \(\eta = \frac{2 \times (0.1)^2 \times 2 \times 1000}{9 \times 0.5} = \frac{80}{9}\text{ Poise} \approx 8.8\text{ Poise}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q20_e">
+            <subject>Physics</subject>
+            <text>A spherical ball of mass \(2\text{ kg}\) falls from a height of \(10\text{ m}\) and is brought to rest after penetrating \(10\text{ cm}\) into sand. The average force exerted by sand on the ball is ________ N. (Take \(g = 10\text{ m/s}^2\))</text>
+            <option id="A">\(1980\)</option>
+            <option id="B">\(2020\)</option>
+            <option id="C">\(2000\)</option>
+            <option id="D">\(1000\)</option>
+            <answer>B</answer>
+            <explanation>Apply the work-energy theorem from the initial release height \(h = 10\text{ m}\) to the point where the ball comes to rest after penetrating \(s = 0.1\text{ m}\) into the sand. Since the initial and final kinetic energies are zero, the positive work done by gravity over the total vertical fall \(h + s\) equals the negative work done by the average upward force \(F\) of the sand over distance \(s\): \(mg(h + s) - Fs = 0\). Substituting \(m = 2\text{ kg}\), \(g = 10\text{ m/s}^2\), \(h = 10\text{ m}\), and \(s = 0.1\text{ m}\) gives \(F = \frac{2 \times 10 \times (10 + 0.1)}{0.1} = 2020\text{ N}\). Therefore, the average force exerted by the sand is \(2020\text{ N}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q21_e">
+            <subject>Physics</subject>
+            <text>An electromagnetic wave travels in free space along the \(x\)-direction. At a particular point in space and time, \(\vec{B} = 2 \times 10^{-7}\,\hat{j}\text{ T}\) is associated with this wave. The value of corresponding electric field \(\vec{E}\) at this point is ________ \(\text{V/m}\).</text>
+            <option id="A">\(60\,\hat{k}\)</option>
+            <option id="B">\(-60\,\hat{k}\)</option>
+            <option id="C">\(30\,\hat{k}\)</option>
+            <option id="D">\(-600\,\hat{k}\)</option>
+            <answer>B</answer>
+            <explanation>In free space, the magnitudes of the electric and magnetic fields in an electromagnetic wave satisfy \(E = cB\). Given \(B = 2 \times 10^{-7}\text{ T}\) and \(c = 3 \times 10^8\text{ m/s}\), the magnitude of the electric field is \(E = 3 \times 10^8 \times 2 \times 10^{-7} = 60\text{ V/m}\). The direction of propagation is given by \(\vec{E} \times \vec{B}\), which is along \(+\hat{i}\). Since \(\vec{B}\) is along \(+\hat{j}\) and \((-\hat{k}) \times \hat{j} = +\hat{i}\), the electric field must point along \(-\hat{k}\). Hence, \(\vec{E} = -60\,\hat{k}\text{ V/m}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q22_e">
+            <subject>Physics</subject>
+            <text>Two resistors of \(200\ \Omega\) and \(400\ \Omega\) are connected in series with a battery of \(100\text{ V}\). A bulb rated at \(200\text{ V}\), \(100\text{ W}\) is connected across the \(400\ \Omega\) resistance. The potential drop across the bulb is ________ V.</text>
+            <option id="A">\(25\)</option>
+            <option id="B">\(50\)</option>
+            <option id="C">\(66.6\)</option>
+            <option id="D">\(100\)</option>
+            <answer>B</answer>
+            <explanation>The resistance of the bulb from its rated voltage and power is \(R_b = \frac{V^2}{P} = \frac{200^2}{100} = 400\ \Omega\). When connected across the \(400\ \Omega\) resistor, the parallel combination has an equivalent resistance of \(R_p = \frac{400 \times 400}{400 + 400} = 200\ \Omega\). This \(200\ \Omega\) parallel pair is in series with the remaining \(200\ \Omega\) resistor across the \(100\text{ V}\) battery. By voltage division between two equal \(200\ \Omega\) resistances, the potential drop across the bulb is \(\frac{100}{2} = 50\text{ V}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q23_e">
+            <subject>Physics</subject>
+            <text>Two point charges \(8\ \mu\text{C}\) and \(-2\ \mu\text{C}\) are located at \(x = 2\text{ cm}\) and \(x = 4\text{ cm}\), respectively on the \(x\)-axis. The ratio of electric flux due to these charges through two spheres of radii \(3\text{ cm}\) and \(5\text{ cm}\) with their centers at the origin is ________.</text>
+            <option id="A">\(4:1\)</option>
+            <option id="B">\(3:4\)</option>
+            <option id="C">\(4:3\)</option>
+            <option id="D">\(4:5\)</option>
+            <answer>C</answer>
+            <explanation>By Gauss's law, the electric flux through a closed surface is \(\Phi = \frac{q_{\text{enc}}}{\varepsilon_0}\), where \(q_{\text{enc}}\) is the net charge enclosed. The sphere of radius \(3\text{ cm}\) centered at the origin encloses only the \(8\ \mu\text{C}\) charge at \(x = 2\text{ cm}\), since the \(-2\ \mu\text{C}\) charge at \(x = 4\text{ cm}\) lies outside it, so \(q_{\text{enc},1} = 8\ \mu\text{C}\). The sphere of radius \(5\text{ cm}\) encloses both charges, giving \(q_{\text{enc},2} = 8\ \mu\text{C} - 2\ \mu\text{C} = 6\ \mu\text{C}\). Therefore, the ratio of the electric fluxes is \(\frac{\Phi_1}{\Phi_2} = \frac{8}{6} = 4:3\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q24_e">
+            <subject>Physics</subject>
+            <text>A circular current loop of radius \(R\) is placed inside square loop of side length \(L\) (\(L \gg R\)) such that they are co-planar and their centers coincide. The permeability of free space is \(\mu_0\). The mutual inductance between circular loop and square loop is ________.</text>
+            <option id="A">\(2\sqrt{2}\frac{\mu_0 L^2}{R}\)</option>
+            <option id="B">\(\sqrt{2}\frac{\mu_0 L^2}{R}\)</option>
+            <option id="C">\(\sqrt{2}\frac{\mu_0 R^2}{L}\)</option>
+            <option id="D">\(2\sqrt{2}\frac{\mu_0 R^2}{L}\)</option>
+            <answer>D</answer>
+            <explanation>Pass a current \(I\) through the outer square loop of side \(L\). Each of its four straight sides lies at perpendicular distance \(\frac{L}{2}\) from the center and subtends \(45^\circ\) on either side, producing a total magnetic field at the center of \(B = 4 \times \frac{\mu_0 I}{4\pi(L/2)}(\sin 45^\circ + \sin 45^\circ) = \frac{2\sqrt{2}\mu_0 I}{\pi L}\). Since \(L \gg R\), this field is nearly uniform over the area \(\pi R^2\) of the concentric co-planar circular loop. The magnetic flux through the circular loop is \(\Phi = B(\pi R^2) = 2\sqrt{2}\frac{\mu_0 R^2}{L}I\), yielding a mutual inductance \(M = \frac{\Phi}{I} = 2\sqrt{2}\frac{\mu_0 R^2}{L}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q25_e">
+            <subject>Physics</subject>
+            <text>The equation of motion of a particle is given by \(x = a\sin(50t + \pi/3)\text{ cm}\). The particle will come to rest at time \(t_1\) and it will have zero acceleration at time \(t_2\). The \(t_1\) and \(t_2\) respectively are ________.</text>
+            <option id="A">\(\frac{\pi}{300}\text{ s},\ \frac{\pi}{75}\text{ s}\)</option>
+            <option id="B">\(\frac{\pi}{75}\text{ s},\ \frac{\pi}{300}\text{ s}\)</option>
+            <option id="C">\(\frac{\pi}{300}\text{ s},\ \frac{\pi}{25}\text{ s}\)</option>
+            <option id="D">\(\frac{\pi}{50}\text{ s},\ \frac{\pi}{100}\text{ s}\)</option>
+            <answer>A</answer>
+            <explanation>For simple harmonic motion \(x = a\sin(50t + \pi/3)\), the velocity is \(v = \frac{dx}{dt} = 50a\cos(50t + \pi/3)\) and the acceleration is \(a_p = \frac{dv}{dt} = -2500a\sin(50t + \pi/3)\). The particle first comes to rest (\(v = 0\)) when \(50t_1 + \frac{\pi}{3} = \frac{\pi}{2}\), giving \(50t_1 = \frac{\pi}{6}\) and \(t_1 = \frac{\pi}{300}\text{ s}\). It first has zero acceleration (\(a_p = 0\)) when \(50t_2 + \frac{\pi}{3} = \pi\), giving \(50t_2 = \frac{2\pi}{3}\) and \(t_2 = \frac{\pi}{75}\text{ s}\). Thus, \(t_1 = \frac{\pi}{300}\text{ s}\) and \(t_2 = \frac{\pi}{75}\text{ s}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q26_e">
+            <subject>Physics</subject>
+            <text>In a Young's double slit experiment, the intensity at some point on the screen is found to be \(\frac{3}{4}\) times of the maximum of the interference pattern. The path difference between the interfering waves at this point is \(\frac{\lambda}{x}\) where \(\lambda\) is wavelength of the incident light. The value of \(x\) is ________. (Numerical Value Type)</text>
+            <option id="A">6</option>
+            <option id="B">7</option>
+            <option id="C">8</option>
+            <option id="D">5</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 6
+In Young's double slit experiment, the interference intensity is \(I = I_{\max}\cos^2\left(\frac{\phi}{2}\right)\), where \(\phi\) is the phase difference. Setting \(\frac{I}{I_{\max}} = \frac{3}{4}\) gives \(\cos\left(\frac{\phi}{2}\right) = \frac{\sqrt{3}}{2}\), so the smallest phase difference is \(\frac{\phi}{2} = \frac{\pi}{6}\), or \(\phi = \frac{\pi}{3}\). Using \(\Delta x = \frac{\lambda}{2\pi}\phi\), the path difference is \(\Delta x = \frac{\lambda}{2\pi} \times \frac{\pi}{3} = \frac{\lambda}{6}\). Comparing this with \(\frac{\lambda}{x}\) gives \(x = 6\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q27_e">
+            <subject>Physics</subject>
+            <text>Using Bohr's model, calculate the ratio of the magnetic fields generated due to the motion of the electrons in the \(2^{\text{nd}}\) and \(4^{\text{th}}\) orbits of hydrogen atom ________. (Numerical Value Type)</text>
+            <option id="A">32</option>
+            <option id="B">38</option>
+            <option id="C">24</option>
+            <option id="D">48</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 32
+In Bohr's model of the hydrogen atom, the orbital radius varies as \(r_n \propto n^2\) and the orbital speed varies as \(v_n \propto \frac{1}{n}\). Consequently, the time period \(T_n = \frac{2\pi r_n}{v_n} \propto n^3\), so the equivalent current \(I_n = \frac{e}{T_n} \propto \frac{1}{n^3}\). The magnetic field at the nucleus due to this circular current is \(B_n = \frac{\mu_0 I_n}{2r_n} \propto \frac{n^{-3}}{n^2} = n^{-5}\). Therefore, the ratio of magnetic fields in the \(2^{\text{nd}}\) and \(4^{\text{th}}\) orbits is \(\frac{B_2}{B_4} = \left(\frac{4}{2}\right)^5 = 2^5 = 32\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q28_e">
+            <subject>Physics</subject>
+            <text>\(5\) moles of unknown gas is heated at constant volume from \(10^\circ\text{C}\) to \(20^\circ\text{C}\). The molar specific heat of this gas at constant pressure \(c_p = 8\text{ cal/mol.}^\circ\text{C}\) and \(R = 8.36\text{ J/mol.}^\circ\text{C}\). The change in the internal energy of the gas is ________ calorie. (Numerical Value Type)</text>
+            <option id="A">300</option>
+            <option id="B">360</option>
+            <option id="C">225</option>
+            <option id="D">450</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 300
+Convert the gas constant to calories using \(1\text{ cal} = 4.18\text{ J}\): \(R = \frac{8.36}{4.18} = 2\text{ cal/mol.}^\circ\text{C}\). By Mayer's relation, the molar specific heat at constant volume is \(c_v = c_p - R = 8 - 2 = 6\text{ cal/mol.}^\circ\text{C}\). For \(n = 5\) moles heated through \(\Delta T = 20 - 10 = 10^\circ\text{C}\), the change in internal energy is \(\Delta U = n c_v \Delta T = 5 \times 6 \times 10 = 300\text{ calorie}\). Hence, the change in internal energy is \(300\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q29_e">
+            <subject>Physics</subject>
+            <text>If sunlight is focused on a paper using convex lens, it starts burning the paper in shortest time when the lens is kept at \(30\text{ cm}\) above the paper. If the radius of curvature of the lens is \(60\text{ cm}\) then the refractive index of the lens material is \(\frac{\alpha}{10}\). The value of \(\alpha\) is ________. (Numerical Value Type)</text>
+            <option id="A">20</option>
+            <option id="B">24</option>
+            <option id="C">15</option>
+            <option id="D">30</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 20
+Parallel rays of sunlight focus at the focal plane of the convex lens, so the focal length is \(f = 30\text{ cm}\). For a symmetric equiconvex lens with radius of curvature \(60\text{ cm}\), we take \(R_1 = +60\text{ cm}\) and \(R_2 = -60\text{ cm}\). Applying the lens maker's formula \(\frac{1}{f} = (n - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\) gives \(\frac{1}{30} = (n - 1)\left(\frac{1}{60} + \frac{1}{60}\right) = \frac{n - 1}{30}\), which yields \(n = 2\). Setting \(\frac{\alpha}{10} = 2\) gives \(\alpha = 20\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q30_e">
+            <subject>Chemistry</subject>
+            <text>The ratio of mass percentage (w/w) of \(\mathrm{C} : \mathrm{H}\) in a hydrocarbon is \(12 : 1\). It has two carbon atoms. The weight (in g) of \(\mathrm{CO_2(g)}\) formed when 3.38 g of this hydrocarbon is completely burnt in oxygen is : (Given : Molar mass in \(\mathrm{g\ mol^{-1}}\) \(\mathrm{C} : 12\), \(\mathrm{H} : 1\), , \(\mathrm{O} : 16\))</text>
+            <option id="A">5.68</option>
+            <option id="B">11.44</option>
+            <option id="C">22.74</option>
+            <option id="D">17.05</option>
+            <answer>B</answer>
+            <explanation>From the stoichiometry and empirical formula concept, the mole ratio of carbon to hydrogen is \(\frac{12}{12} : \frac{1}{1} = 1 : 1\), giving the empirical formula \(\mathrm{CH}\). Since the hydrocarbon has two carbon atoms, its molecular formula is \(\mathrm{C_2H_2}\) with molar mass \(2(12) + 2(1) = 26\text{ g mol}^{-1}\). Moles of \(\mathrm{C_2H_2}\) burnt \(= \frac{3.38}{26} = 0.13\text{ mol}\). Each mole of \(\mathrm{C_2H_2}\) yields 2 moles of \(\mathrm{CO_2}\) upon complete combustion, so moles of \(\mathrm{CO_2}\) formed \(= 2 \times 0.13 = 0.26\text{ mol}\). With molar mass of \(\mathrm{CO_2} = 44\text{ g mol}^{-1}\), the mass of \(\mathrm{CO_2}\) formed is \(0.26 \times 44 = 11.44\text{ g}\). Thus, the correct answer is 11.44.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q31_e">
+            <subject>Chemistry</subject>
+            <text>The first and second ionization constants of a weak dibasic acid \(\mathrm{H_2A}\) are \(8.1 \times 10^{-8}\) and \(1.0 \times 10^{-13}\) respectively. 0.1 mol of \(\mathrm{H_2A}\) was dissolved in 1L of 0.1 M HCl solution. The concentration of \(\mathrm{HA^-}\) in the resultant solution is :</text>
+            <option id="A">0.1 M</option>
+            <option id="B">\(9.53 \times 10^{-6}\) M</option>
+            <option id="C">\(8.1 \times 10^{-8}\) M</option>
+            <option id="D">\(1.0 \times 10^{-13}\) M</option>
+            <answer>C</answer>
+            <explanation>By the common ion effect in ionic equilibrium, the strong acid HCl provides \([\mathrm{H^+}] \approx 0.1\text{ M}\), suppressing the ionization of the weak acid \(\mathrm{H_2A}\). Since \(0.1\text{ mol}\) of \(\mathrm{H_2A}\) is dissolved in 1 L and \(K_{a1} \ll 0.1\), we take \([\mathrm{H_2A}] \approx 0.1\text{ M}\). Using the first ionization constant expression, \(K_{a1} = \frac{[\mathrm{H^+}][\mathrm{HA^-}]}{[\mathrm{H_2A}]}\). Substituting the values gives \(8.1 \times 10^{-8} = \frac{0.1 \times [\mathrm{HA^-}]}{0.1}\), and since \(K_{a2} \ll K_{a1}\), further dissociation of \(\mathrm{HA^-}\) is negligible. Therefore, \([\mathrm{HA^-}] = 8.1 \times 10^{-8}\text{ M}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q32_e">
+            <subject>Chemistry</subject>
+            <text>\(\mathrm{SF_4}\) is isostructural with :
+A. \(\mathrm{BrF}_4^\ominus\)
+B. \(\mathrm{CH_4}\)
+C. \(\mathrm{IF}_4^\oplus\)
+D. \(\mathrm{XeF_4}\)
+E. \(\mathrm{XeO_2F_2}\)
+Choose the correct answer from the options given below :</text>
+            <option id="A">C Only</option>
+            <option id="B">C and E Only</option>
+            <option id="C">A and D Only</option>
+            <option id="D">B and E Only</option>
+            <answer>B</answer>
+            <explanation>According to VSEPR theory, \(\mathrm{SF_4}\) has 4 bond pairs and 1 lone pair on sulfur (steric number 5, \(sp^3d\) hybridization), resulting in a see-saw shape. Both \(\mathrm{IF}_4^\oplus\) (central I has 6 valence electrons: 4 bond pairs, 1 lone pair) and \(\mathrm{XeO_2F_2}\) (central Xe has 8 valence electrons: 4 \(\sigma\)-bond pairs and 1 lone pair) also have steric number 5 with 1 lone pair and adopt a see-saw geometry. In contrast, \(\mathrm{BrF}_4^\ominus\) and \(\mathrm{XeF_4}\) have 4 bond pairs and 2 lone pairs (square planar), while \(\mathrm{CH_4}\) has 4 bond pairs and 0 lone pairs (tetrahedral). Hence, \(\mathrm{SF_4}\) is isostructural with C and E Only.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q33_e">
+            <subject>Chemistry</subject>
+            <text>Gas 'A' undergoes change from state 'X' to state 'Y'. In this process, the heat absorbed and work done by the gas is 10 J and 18 J respectively. Now gas is brought back to state 'X' by another process during which 6 J of heat is evolved. In the reverse process of 'Y' to 'X',</text>
+            <option id="A">18 J of the work is done by the gas 'A'.</option>
+            <option id="B">2 J of the work is done by the gas 'A'.</option>
+            <option id="C">12 J of the work is done on the gas 'A' by the surrounding.</option>
+            <option id="D">14 J of the work is done on the gas 'A' by the surrounding.</option>
+            <answer>D</answer>
+            <explanation>Using the First Law of Thermodynamics with IUPAC convention (\(\Delta U = q + w\), where \(w\) is work done on the gas), for the process X to Y we have \(q_{X \to Y} = +10\text{ J}\) and \(w_{X \to Y} = -18\text{ J}\). Thus, \(\Delta U_{X \to Y} = 10 - 18 = -8\text{ J}\). Because internal energy \(U\) is a state function, for the reverse process Y to X, \(\Delta U_{Y \to X} = -\Delta U_{X \to Y} = +8\text{ J}\). Given that 6 J of heat is evolved (\(q_{Y \to X} = -6\text{ J}\)), we obtain \(+8 = -6 + w_{Y \to X}\), so \(w_{Y \to X} = +14\text{ J}\). The positive sign indicates that 14 J of the work is done on the gas 'A' by the surrounding.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q34_e">
+            <subject>Chemistry</subject>
+            <text>Solution A is prepared by dissolving 1 g of a protein (molar mass \(= 50000\text{ g mol}^{-1}\)) in 0.5 L of water at 300 K. Its osmotic pressure is \(x\) bar. Solution B is made by dissolving 2 g of same protein in 1 L of water at 300 K. Osmotic pressure of solution B is \(y\) bar. Entire solution of A is mixed with entire solution of B at same temperature. The osmotic pressure of resultant solution is \(z\) bar. \(x\), \(y\) and \(z\) respectively are :
+(\(\mathrm{R} = 0.083\text{ L bar mol}^{-1}\text{ K}^{-1}\))</text>
+            <option id="A">\(9.96 \times 10^{-4}; 9.96 \times 10^{-4}; 9.96 \times 10^{-4}\)</option>
+            <option id="B">\(9.96 \times 10^{-4}; 9.96 \times 10^{-4}; 19.92 \times 10^{-4}\)</option>
+            <option id="C">\(4.98 \times 10^{-4}; 4.98 \times 10^{-4}; 9.96 \times 10^{-4}\)</option>
+            <option id="D">\(4.98 \times 10^{-4}; 4.98 \times 10^{-4}; 4.98 \times 10^{-4}\)</option>
+            <answer>A</answer>
+            <explanation>Osmotic pressure is given by \(\pi = CRT = \frac{w}{M \cdot V}RT\). For solution A, \(C_A = \frac{1}{50000 \times 0.5} = 4 \times 10^{-5}\text{ mol L}^{-1}\), so \(x = 4 \times 10^{-5} \times 0.083 \times 300 = 9.96 \times 10^{-4}\text{ bar}\). For solution B, \(C_B = \frac{2}{50000 \times 1} = 4 \times 10^{-5}\text{ mol L}^{-1}\), which equals \(C_A\), so \(y = 9.96 \times 10^{-4}\text{ bar}\). Upon mixing A and B, total solute mass is 3 g in total volume 1.5 L, giving \(C_{\text{mix}} = \frac{3}{50000 \times 1.5} = 4 \times 10^{-5}\text{ mol L}^{-1}\) and \(z = 9.96 \times 10^{-4}\text{ bar}\). Therefore, \(x\), \(y\), and \(z\) are \(9.96 \times 10^{-4}; 9.96 \times 10^{-4}; 9.96 \times 10^{-4}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q35_e">
+            <subject>Chemistry</subject>
+            <text>At \(25^\circ\mathrm{C}\), 20.0 mL of 0.2 M weak monoprotic acid HX is titrated against 0.2 M NaOH. The pH of the solution (a) at the start of the titration (when NaOH has not been added) and (b) when 10 mL of NaOH is added respectively, are :
+Given : \(K_a = 5 \times 10^{-4}\)
+\(\mathrm{pK_a} = 3.3\)
+\(\alpha \ll 1\)
+(a) (b)</text>
+            <option id="A">0.7  2.0</option>
+            <option id="B">2.0  3.3</option>
+            <option id="C">1.1  2.2</option>
+            <option id="D">3.0  2.2</option>
+            <answer>B</answer>
+            <explanation>At the start of the titration (a), since \(\alpha \ll 1\) for the weak monoprotic acid HX, \([\mathrm{H^+}] = \sqrt{K_a C} = \sqrt{5 \times 10^{-4} \times 0.2} = \sqrt{10^{-4}} = 10^{-2}\text{ M}\), giving \(\mathrm{pH} = -\log(10^{-2}) = 2.0\). When 10 mL of 0.2 M NaOH (2.0 mmol) is added to 20.0 mL of 0.2 M HX (4.0 mmol), half the acid is neutralized, leaving 2.0 mmol of HX and forming 2.0 mmol of \(\mathrm{X^-}\). By the Henderson-Hasselbalch equation for this acidic buffer, \(\mathrm{pH} = \mathrm{pK_a} + \log\frac{[\mathrm{X^-}]}{[\mathrm{HX}]} = 3.3 + \log(1) = 3.3\). Thus, the pH values are 2.0 and 3.3 respectively.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q36_e">
+            <subject>Chemistry</subject>
+            <text>Consider the reaction \(\mathrm{aX \rightarrow bY}\), for which the rate constant at \(30^\circ\mathrm{C}\) is \(1 \times 10^{-3}\text{ mol}^{-1}\text{ L s}^{-1}\). Which of the following statements are true ?
+A. When concentration of 'X' is increased to four times, the rate of reaction becomes 16 times.
+B. The reaction is a second order reaction.
+C. The half-life period is independent of the concentration of X.
+D. Decomposition of \(\mathrm{N_2O_5}\) is an example of the above reaction.
+E. [Graph of \(\ln\frac{[\mathrm{R_o}]}{[\mathrm{R}]}\) vs time, linear plot passing through origin] is valid for the above reaction.
+Choose the correct answer from the options given below :</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q57.png</image>
+            <option id="A">A and B Only</option>
+            <option id="B">A, B and C Only</option>
+            <option id="C">A, B, D and E Only</option>
+            <option id="D">C and D Only</option>
+            <answer>A</answer>
+            <explanation>For an \(n\)-th order reaction, the unit of rate constant is \(\mathrm{mol^{1-n}\ L^{n-1}\ s^{-1}}\); matching \(\mathrm{mol^{-1}\ L\ s^{-1}}\) gives \(1 - n = -1\), so \(n = 2\) (a second-order reaction, making B true). Because \(\text{Rate} = k[\mathrm{X}]^2\), increasing \([\mathrm{X}]\) fourfold increases the rate by \(4^2 = 16\) times, making A true. For a second-order reaction, \(t_{1/2} = \frac{1}{k[\mathrm{X}]_0}\) depends on initial concentration (so C is false), decomposition of \(\mathrm{N_2O_5}\) is first-order (so D is false), and the linear plot of \(\ln\frac{[\mathrm{R_o}]}{[\mathrm{R}]}\) vs time holds for first-order kinetics rather than second-order (so E is false). Therefore, A and B Only are true.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q37_e">
+            <subject>Chemistry</subject>
+            <text>The correct set that contains all kinds (basic, acidic, amphoteric and neutral) of oxides is :</text>
+            <option id="A">\(\mathrm{Na_2O}\), \(\mathrm{K_2O}\), \(\mathrm{Al_2O_3}\) and \(\mathrm{As_2O_3}\)</option>
+            <option id="B">\(\mathrm{Al_2O_3}\), \(\mathrm{As_2O_3}\), \(\mathrm{CO}\) and \(\mathrm{NO}\)</option>
+            <option id="C">\(\mathrm{K_2O}\), \(\mathrm{Cl_2O_7}\), \(\mathrm{As_2O_3}\) and \(\mathrm{NO}\)</option>
+            <option id="D">\(\mathrm{Na_2O}\), \(\mathrm{N_2O}\), \(\mathrm{Al_2O_3}\) and \(\mathrm{CO}\)</option>
+            <answer>C</answer>
+            <explanation>Oxides are classified by acid-base character as basic (alkali metal oxides like \(\mathrm{Na_2O}\) and \(\mathrm{K_2O}\)), acidic (high-oxidation-state non-metal oxides like \(\mathrm{Cl_2O_7}\)), amphoteric (such as \(\mathrm{Al_2O_3}\) and \(\mathrm{As_2O_3}\)), and neutral (such as \(\mathrm{CO}\), \(\mathrm{NO}\), and \(\mathrm{N_2O}\)). Checking the sets, \(\mathrm{Na_2O}, \mathrm{K_2O}, \mathrm{Al_2O_3}\) and \(\mathrm{As_2O_3}\) lacks acidic and neutral oxides, \(\mathrm{Al_2O_3}, \mathrm{As_2O_3}, \mathrm{CO}\) and \(\mathrm{NO}\) lacks basic and acidic oxides, and \(\mathrm{Na_2O}, \mathrm{N_2O}, \mathrm{Al_2O_3}\) and \(\mathrm{CO}\) lacks an acidic oxide. Only the set \(\mathrm{K_2O}\) (basic), \(\mathrm{Cl_2O_7}\) (acidic), \(\mathrm{As_2O_3}\) (amphoteric), and \(\mathrm{NO}\) (neutral) contains all four types.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q38_e">
+            <subject>Chemistry</subject>
+            <text>Complete combustion of X g of an organic compound gave 0.25 g of \(\mathrm{CO_2}\) and 0.12 g of \(\mathrm{H_2O}\). If the % of carbon is 25% and of hydrogen is 4.89%, then \(\mathrm{X} =\) ______ \(\times 10^{-3}\) g. (Nearest integer)
+(Molar mass of C, H and O are 12, 1 and 16 \(\mathrm{g\ mol^{-1}}\) respectively.)</text>
+            <option id="A">273</option>
+            <option id="B">27</option>
+            <option id="C">2730</option>
+            <option id="D">227</option>
+            <answer>A</answer>
+            <explanation>Using Liebig's combustion method for elemental estimation, the mass of carbon in 0.25 g of \(\mathrm{CO_2}\) is \(m_{\mathrm{C}} = \frac{12}{44} \times 0.25 = \frac{3}{44}\text{ g}\). Since the percentage of carbon in \(\mathrm{X}\text{ g}\) of the compound is 25%, we have \(\frac{m_{\mathrm{C}}}{\mathrm{X}} \times 100 = 25\), so \(\mathrm{X} = \frac{100}{25} \times \frac{3}{44} = \frac{3}{11}\text{ g} \approx 0.2727\text{ g}\). Checking with hydrogen, \(m_{\mathrm{H}} = \frac{2}{18} \times 0.12 = \frac{0.04}{3}\text{ g}\), giving \(\%\text{ H} = \frac{0.04/3}{3/11} \times 100 = 4.89\%\), which confirms consistency. Expressing \(\mathrm{X}\) in units of \(10^{-3}\text{ g}\) yields \(272.7 \times 10^{-3}\text{ g}\), so the nearest integer is 273.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q39_e">
+            <subject>Chemistry</subject>
+            <text>Given below are two statements :
+Statement I : In [structure: \(\mathrm{O_2N}-(p\text{-}\mathrm{C_6H_4})-\overset{\oplus}{\mathrm{C}}\mathrm{H}-(p\text{-}\mathrm{C_6H_4})-\mathrm{OCH_3}\)], the carbocation is stabilised by \(+\mathrm{R}\) effect of \(-\mathrm{OCH_3}\) group.
+Statement II : In [structure: \(\mathrm{O_2N}-(p\text{-}\mathrm{C_6H_4})-\overset{\ominus}{\mathrm{C}}\mathrm{H}-(p\text{-}\mathrm{C_6H_4})-\mathrm{OCH_3}\)], the carbanion is stabilised by \(-\mathrm{R}\) effect of \(-\mathrm{NO_2}\) group.
+In the light of the above statements, choose the correct answer from the options given below :</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q63.png</image>
+            <option id="A">Both Statement I and Statement II are true</option>
+            <option id="B">Both Statement I and Statement II are false</option>
+            <option id="C">Statement I is true but Statement II is false</option>
+            <option id="D">Statement I is false but Statement II is true</option>
+            <answer>A</answer>
+            <explanation>In Statement I, the \(-\mathrm{OCH_3}\) group at the para position relative to the benzylic carbocation donates an oxygen lone pair through the conjugated \(\pi\)-system (\(+\mathrm{R}\) effect), dispersing the positive charge and stabilizing the carbocation, so Statement I is true. In Statement II, the \(-\mathrm{NO_2}\) group at the para position relative to the benzylic carbanion withdraws electron density through conjugation onto its electronegative oxygen atoms (\(-\mathrm{R}\) effect), delocalizing the negative charge and stabilizing the carbanion, so Statement II is also true. Hence, Both Statement I and Statement II are true.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q40_e">
+            <subject>Chemistry</subject>
+            <text>The compound (X) on
+(i) on heating in the presence of anhydrous \(\mathrm{AlCl_3}\) and HCl gas gives 2,4-dimethyl pentane
+(ii) aromatization gives toulene and
+(iii) cyclisation gives methyl cyclohexane
+The correct name of compound (X) is :</text>
+            <option id="A">Hept-2-ene</option>
+            <option id="B">Hept-1,3,5-triene</option>
+            <option id="C">Heptane</option>
+            <option id="D">Hept-2,4,6-triene</option>
+            <answer>C</answer>
+            <explanation>Straight-chain alkanes (\(\mathrm{C_nH_{2n+2}}\)) undergo isomerization to branched alkanes upon heating with anhydrous \(\mathrm{AlCl_3}\) and HCl gas, so forming 2,4-dimethylpentane (\(\mathrm{C_7H_{16}}\)) identifies (X) as the seven-carbon alkane heptane. Furthermore, catalytic aromatization of heptane yields toluene (\(\mathrm{C_7H_8} + 4\mathrm{H_2}\)), and cyclisation yields methylcyclohexane (\(\mathrm{C_7H_{14}} + \mathrm{H_2}\)). Unsaturated heptenes or heptatrienes do not undergo simple alkane isomerization to 2,4-dimethylpentane. Thus, compound (X) is Heptane.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q41_e">
+            <subject>Chemistry</subject>
+            <text>Correct statements regarding alkyl halides (\(\mathrm{R-X}\)) among the following are :
+A. Alcohol being less polar solvent as compared to water, alcoholic KOH favours elimination reaction with \(\mathrm{R-X}\).
+B. Order of reactivity towards \(\mathrm{S_N^1}\) mechanism is \(\mathrm{C_6H_5-CH_2-Cl} &gt; \mathrm{C_6H_5-CHCl-C_6H_5}\).
+C. Non substituted aryl halides exhibit properties similar to alkyl halides.
+D. Vinyl chloride is an example of haloalkene and allyl chloride is an example of haloalkyne.
+E. \(\mathrm{R-Cl}\) can be prepared by reacting \(\mathrm{R-OH}\) with \(\mathrm{SOCl_2}\) but \(\mathrm{Ar-Cl}\) cannot be prepared by reacting \(\mathrm{Ar-OH}\) with \(\mathrm{SOCl_2}\).
+Choose the correct answer from the options given below :</text>
+            <option id="A">A, B and C Only</option>
+            <option id="B">B and D Only</option>
+            <option id="C">A and E Only</option>
+            <option id="D">D and E Only</option>
+            <answer>C</answer>
+            <explanation>Alcoholic KOH generates strongly basic alkoxide ions in a less polar medium and favours elimination over substitution (statement A is true). For \(\mathrm{S_N^1}\) reactivity, the diphenylmethyl carbocation from \(\mathrm{C_6H_5-CHCl-C_6H_5}\) is resonance-stabilized by two phenyl rings and is more stable than the benzyl carbocation from \(\mathrm{C_6H_5-CH_2-Cl}\) (B is false). Unsubstituted aryl halides are far less reactive toward nucleophilic substitution than alkyl halides due to partial double-bond character of the \(\mathrm{C-X}\) bond (C is false), and allyl chloride (\(\mathrm{CH_2=CH-CH_2Cl}\)) contains a double bond rather than a triple bond, so it is not a haloalkyne (D is false). Finally, \(\mathrm{R-OH}\) reacts with \(\mathrm{SOCl_2}\) to give \(\mathrm{R-Cl}\), whereas phenols (\(\mathrm{Ar-OH}\)) resist \(\mathrm{C-O}\) cleavage due to resonance (E is true), so A and E Only are correct.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q42_e">
+            <subject>Chemistry</subject>
+            <text>Identify the correct pair having amino acid (A) and the hormone (B) that is iodinated derivative of the amino acid (A).
+(T and Y represent one letter code for amino acids)
+Amino acid (A)  Hormone (B)</text>
+            <option id="A">T  Insulin</option>
+            <option id="B">T  Thyroxine</option>
+            <option id="C">Y  Thyroxine</option>
+            <option id="D">Y  Insulin</option>
+            <answer>C</answer>
+            <explanation>Thyroxine, a thyroid hormone, is chemically an iodinated derivative of the amino acid tyrosine, whereas insulin is a polypeptide hormone. In standard one-letter amino acid notation, T denotes threonine while Y denotes tyrosine. Therefore, the correct pair is amino acid Y and hormone Thyroxine, giving Y  Thyroxine.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q43_e">
+            <subject>Chemistry</subject>
+            <text>Among \(\mathrm{Fe^{2+}}\), \(\mathrm{Fe^{3+}}\), \(\mathrm{Cr^{2+}}\) and \(\mathrm{Zn^{2+}}\), the ion that shows positive borax bead test and with highest ionisation enthalpy is :</text>
+            <option id="A">\(\mathrm{Fe^{2+}}\)</option>
+            <option id="B">\(\mathrm{Zn^{2+}}\)</option>
+            <option id="C">\(\mathrm{Cr^{2+}}\)</option>
+            <option id="D">\(\mathrm{Fe^{3+}}\)</option>
+            <answer>D</answer>
+            <explanation>In the borax bead test, coloured metaborate beads are formed by transition-metal ions possessing partially filled \(d\)-orbitals, so \(\mathrm{Zn^{2+}}\) (\(3d^{10}\)) gives a colourless bead while \(\mathrm{Fe^{2+}}\), \(\mathrm{Fe^{3+}}\), and \(\mathrm{Cr^{2+}}\) give positive coloured tests. Comparing ionization enthalpies of the ions themselves (energy to remove one more electron), \(\mathrm{Fe^{3+}} \to \mathrm{Fe^{4+}} + \mathrm{e^-}\) corresponds to the fourth ionization enthalpy of Fe from a high \(+3\) charge and stable half-filled \(3d^5\) configuration. This is substantially higher than the third ionization enthalpies corresponding to \(\mathrm{Fe^{2+}}\) (\(3d^6\)) and \(\mathrm{Cr^{2+}}\) (\(3d^4\)). Therefore, the required ion is \(\mathrm{Fe^{3+}}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q44_e">
+            <subject>Chemistry</subject>
+            <text>The surface of sodium metal is irradiated with radiation of wavelength \(x\) nm. The kinetic energy of ejected electrons is \(2.8 \times 10^{-20}\) J. The work function of sodium is 2.3 eV. The value of \(x\) is ______ \(\times 10^2\) nm. (Nearest integer)
+(Given : \(h = 6.6 \times 10^{-34}\) J s ; \(1\text{ eV} = 1.6 \times 10^{-19}\) J; \(c = 3.0 \times 10^8\text{ m s}^{-1}\)) (Numerical Value Type)</text>
+            <option id="A">5</option>
+            <option id="B">6</option>
+            <option id="C">7</option>
+            <option id="D">4</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 5
+By Einstein's photoelectric equation, the incident photon energy equals the work function plus maximum kinetic energy: \(E = \phi_0 + \mathrm{KE}\). Converting the work function to joules gives \(\phi_0 = 2.3 \times 1.6 \times 10^{-19} = 3.68 \times 10^{-19}\text{ J}\). Adding the kinetic energy gives \(E = 3.68 \times 10^{-19} + 0.28 \times 10^{-19} = 3.96 \times 10^{-19}\text{ J}\). Using \(\lambda = \frac{hc}{E}\), we get \(\lambda = \frac{6.6 \times 10^{-34} \times 3.0 \times 10^8}{3.96 \times 10^{-19}} = 5.0 \times 10^{-7}\text{ m} = 500\text{ nm} = 5 \times 10^2\text{ nm}\). Matching the printed form ______ \(\times 10^2\text{ nm}\), the value is 5.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q45_e">
+            <subject>Chemistry</subject>
+            <text>Consider the following gas phase reaction being carried out in a closed vessel at \(25^\circ\mathrm{C}\).
+\(\mathrm{2A(g) \longrightarrow 4B(g) + C(g)}\)
+time (min) | total pressure of the system (mm Hg)
+30 | 300
+\(\infty\) | 600
+The pressure of \(\mathrm{C(g)}\) at 30 minutes time interval would be ______ mm Hg. (nearest integer) (Numerical Value Type)</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q72.png</image>
+            <option id="A">20</option>
+            <option id="B">24</option>
+            <option id="C">15</option>
+            <option id="D">30</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 20
+From the reaction stoichiometry \(\mathrm{2A(g) \longrightarrow 4B(g) + C(g)}\), 2 moles of A produce 5 moles of gaseous products upon completion. If the initial pressure of A is \(P_0\), the final total pressure at \(t = \infty\) is \(P_\infty = \frac{5}{2}P_0 = 600\text{ mm Hg}\), which gives \(P_0 = 240\text{ mm Hg}\). At \(t = 30\text{ min}\), let the partial pressure of C formed be \(p\); then \(P_{\mathrm{A}} = P_0 - 2p\) and \(P_{\mathrm{B}} = 4p\). The total pressure at 30 min is \(P_{\text{total}} = (P_0 - 2p) + 4p + p = P_0 + 3p = 300\text{ mm Hg}\). Substituting \(P_0 = 240\text{ mm Hg}\) gives \(3p = 60\), so the pressure of \(\mathrm{C(g)}\) is 20 mm Hg.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q46_e">
+            <subject>Chemistry</subject>
+            <text>Number of paramagnetic ions among the following d- and f-block metal ions is ______.
+\(\mathrm{Mn^{2+}, Cu^{2+}, Zn^{2+}, Yb^{2+}, Sc^{3+}, La^{3+}, Gd^{3+}, Lu^{3+}, Ti^{4+}, Ce^{4+}}\)
+(Atomic number of \(\mathrm{Mn} = 25\), \(\mathrm{Cu} = 29\), \(\mathrm{Zn} = 30\), \(\mathrm{Yb} = 70\), \(\mathrm{Sc} = 21\), \(\mathrm{La} = 57\), \(\mathrm{Gd} = 64\), \(\mathrm{Lu} = 71\), \(\mathrm{Ti} = 22\), \(\mathrm{Ce} = 58\)) (Numerical Value Type)</text>
+            <option id="A">3</option>
+            <option id="B">4</option>
+            <option id="C">5</option>
+            <option id="D">2</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 3
+A metal ion is paramagnetic if it contains one or more unpaired electrons. Checking the valence configurations: \(\mathrm{Mn^{2+}}\) (\(3d^5\), 5 unpaired), \(\mathrm{Cu^{2+}}\) (\(3d^9\), 1 unpaired), and \(\mathrm{Gd^{3+}}\) (\(4f^7\), 7 unpaired) have unpaired electrons and are paramagnetic. In contrast, \(\mathrm{Zn^{2+}}\) (\(3d^{10}\)), \(\mathrm{Yb^{2+}}\) (\(4f^{14}\)), \(\mathrm{Sc^{3+}}\) (\(3d^0\)), \(\mathrm{La^{3+}}\) (\(4f^0\)), \(\mathrm{Lu^{3+}}\) (\(4f^{14}\)), \(\mathrm{Ti^{4+}}\) (\(3d^0\)), and \(\mathrm{Ce^{4+}}\) (\(4f^0\)) have completely empty or filled subshells and are diamagnetic. Therefore, the number of paramagnetic ions is 3.</explanation>
+        </question>
+    </easy>
+    <medium>
+        <question id="jee_main_2026_2nd_april_evening_shift_q1_m">
+            <subject>Mathematics</subject>
+            <text>Let the circles \(C_1 : |z| = r\) and \(C_2 : |z - 3 - 4i| = 5\), \(z \in \mathbb{C}\), be such that \(C_2\) lies within \(C_1\). If \(z_1\) moves on \(C_1\), \(z_2\) moves on \(C_2\) and \(\min|z_1 - z_2| = 2\), then \(\max|z_1 - z_2|\) is equal to :</text>
+            <option id="A">\(12\)</option>
+            <option id="B">\(17\)</option>
+            <option id="C">\(22\)</option>
+            <option id="D">\(24\)</option>
+            <answer>C</answer>
+            <explanation>Circle \(C_1\) has centre \(O_1(0, 0)\) and radius \(r\), while \(C_2\) has centre \(O_2(3, 4)\) and radius \(5\). The distance between their centres is \(d = |3 + 4i| = \sqrt{3^2 + 4^2} = 5\). Because \(C_2\) lies inside \(C_1\), the minimum distance between a point on \(C_1\) and a point on \(C_2\) is \(r - (d + 5) = r - 10\). Setting \(r - 10 = 2\) gives \(r = 12\). By the triangle inequality, the maximum distance between \(z_1\) and \(z_2\) is \(\max|z_1 - z_2| = r + d + 5 = 12 + 5 + 5 = 22\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q2_m">
+            <subject>Mathematics</subject>
+            <text>A man throws a fair coin repeatedly. He gets \(10\) points for each head he throws and \(5\) points for each tail he throws. If the probability that he gets exactly \(30\) points is \(\frac{m}{n}\), \(\gcd(m, n) = 1\), then \(m + n\) is equal to :</text>
+            <option id="A">\(53\)</option>
+            <option id="B">\(55\)</option>
+            <option id="C">\(107\)</option>
+            <option id="D">\(105\)</option>
+            <answer>C</answer>
+            <explanation>Let \(P(k)\) be the probability of reaching a cumulative score of exactly \(k\) points, with \(P(0) = 1\) and \(P(k) = 0\) for \(k &lt; 0\). Conditioning on the first throw, which yields \(5\) points (tail) or \(10\) points (head) with probability \(\frac{1}{2}\) each, gives the recurrence \(P(k) = \frac{1}{2}P(k - 5) + \frac{1}{2}P(k - 10)\). Computing successively gives \(P(5) = \frac{1}{2}\), \(P(10) = \frac{3}{4}\), \(P(15) = \frac{5}{8}\), \(P(20) = \frac{11}{16}\), \(P(25) = \frac{21}{32}\), and \(P(30) = \frac{1}{2}\left(\frac{21}{32} + \frac{11}{16}\right) = \frac{43}{64}\). Since \(\gcd(43, 64) = 1\), we have \(m = 43\) and \(n = 64\). Thus \(m + n = 43 + 64 = 107\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q3_m">
+            <subject>Mathematics</subject>
+            <text>Let a circle pass through the origin and its centre be the point of intersection of two mutually perpendicular lines \(x + (k - 1)y + 3 = 0\) and \(2x + k^2y - 4 = 0\). If the line \(x - y + 2 = 0\) intersects the circle at the points \(A\) and \(B\), then \((AB)^2\) is equal to :</text>
+            <option id="A">\(10\)</option>
+            <option id="B">\(27\)</option>
+            <option id="C">\(18\)</option>
+            <option id="D">\(34\)</option>
+            <answer>C</answer>
+            <explanation>Since the two lines are perpendicular, the sum of products of their coefficients is zero: \(1(2) + (k - 1)k^2 = k^3 - k^2 + 2 = 0\). Factoring gives \((k + 1)(k^2 - 2k + 2) = 0\), and since \(k^2 - 2k + 2 &gt; 0\) for all real \(k\), we obtain \(k = -1\). Solving the resulting lines \(x - 2y + 3 = 0\) and \(2x + y - 4 = 0\) gives the centre \(C(1, 2)\). As the circle passes through the origin, \(R^2 = 1^2 + 2^2 = 5\), and the distance from \(C(1, 2)\) to \(x - y + 2 = 0\) is \(d = \frac{|1 - 2 + 2|}{\sqrt{2}} = \frac{1}{\sqrt{2}}\). Therefore, the chord length squared is \((AB)^2 = 4(R^2 - d^2) = 4\left(5 - \frac{1}{2}\right) = 18\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q4_m">
+            <subject>Mathematics</subject>
+            <text>Let \(O\) be the origin, and \(P\) and \(Q\) be two points on the rectangular hyperbola \(xy = 12\) such that the mid point of the line segment \(PQ\) is \(\left(\frac{1}{2}, -\frac{1}{2}\right)\). Then the area of the triangle \(OPQ\) equals :</text>
+            <option id="A">\(\frac{3}{2}\)</option>
+            <option id="B">\(\frac{5}{2}\)</option>
+            <option id="C">\(\frac{7}{2}\)</option>
+            <option id="D">\(\frac{9}{2}\)</option>
+            <answer>C</answer>
+            <explanation>Let \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) lie on \(xy = 12\) with midpoint \(\left(\frac{1}{2}, -\frac{1}{2}\right)\), so \(x_1 + x_2 = 1\) and \(y_1 + y_2 = -1\). Substituting \(y_i = \frac{12}{x_i}\) gives \(\frac{12(x_1 + x_2)}{x_1 x_2} = -1\), which yields \(x_1 x_2 = -12\). Hence \(x_1\) and \(x_2\) are roots of \(t^2 - t - 12 = 0\), giving points \((4, 3)\) and \((-3, -4)\). Using the determinant formula for the area of triangle \(OPQ\) with \(O(0, 0)\), we get \(\frac{1}{2}|4(-4) - (-3)(3)| = \frac{1}{2}|-16 + 9| = \frac{7}{2}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q5_m">
+            <subject>Mathematics</subject>
+            <text>Let the parabola \(y = x^2 + px + q\) passing through the point \((1, -1)\) be such that the distance between its vertex and the \(x\)-axis is minimum. Then the value of \(p^2 + q^2\) is :</text>
+            <option id="A">\(2\)</option>
+            <option id="B">\(4\)</option>
+            <option id="C">\(5\)</option>
+            <option id="D">\(8\)</option>
+            <answer>B</answer>
+            <explanation>Because the parabola passes through \((1, -1)\), we have \(-1 = 1 + p + q\), which gives \(q = -p - 2\). Completing the square gives \(y = \left(x + \frac{p}{2}\right)^2 + q - \frac{p^2}{4}\), so the vertex has \(y\)-coordinate \(q - \frac{p^2}{4}\). Substituting \(q = -p - 2\) gives \(y_{\text{vertex}} = -p - 2 - \frac{p^2}{4} = -\frac{(p + 2)^2}{4} - 1 \le -1 &lt; 0\). Thus the distance from the vertex to the \(x\)-axis is \(\frac{(p + 2)^2}{4} + 1\), which is minimized when \(p = -2\) and \(q = 0\). Hence \(p^2 + q^2 = (-2)^2 + 0^2 = 4\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q6_m">
+            <subject>Mathematics</subject>
+            <text>Let \(P = \{\theta \in [0, 4\pi] : \tan^2\theta
+e 1\}\) and \(S = \{a \in \mathbb{Z} : 2(\cos^8\theta - \sin^8\theta)\sec 2\theta = a^2, \theta \in P\}\). Then \(n(S)\) is :</text>
+            <option id="A">\(0\)</option>
+            <option id="B">\(1\)</option>
+            <option id="C">\(2\)</option>
+            <option id="D">\(3\)</option>
+            <answer>A</answer>
+            <explanation>Factoring the difference of eighth powers gives \(\cos^8\theta - \sin^8\theta = (\cos^2\theta - \sin^2\theta)(\cos^2\theta + \sin^2\theta)(\cos^4\theta + \sin^4\theta) = \cos 2\theta \left(1 - \frac{1}{2}\sin^2 2\theta\right)\). For \(\theta \in P\), the condition \(\tan^2\theta
+e 1\) implies \(\cos 2\theta
+e 0\), so \(2(\cos^8\theta - \sin^8\theta)\sec 2\theta = 2 - \sin^2 2\theta\). Because \(\cos 2\theta
+e 0\) also implies \(\sin^2 2\theta
+e 1\), we have \(0 \le \sin^2 2\theta &lt; 1\), and therefore \(1 &lt; 2 - \sin^2 2\theta \le 2\). For any integer \(a\), \(a^2 \in \{0, 1, 4, 9, \dots\}\), which contains no values in \((1, 2]\). Thus \(S\) is empty, so \(n(S) = 0\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q7_m">
+            <subject>Mathematics</subject>
+            <text>Let the point \(A\) be the foot of perpendicular drawn from the point \(P(a, b, 0)\) on the line \(\frac{x - 1}{2} = \frac{y - 2}{1} = \frac{z - \alpha}{3}\). If the midpoint of the line segment \(PA\) is \(\left(0, \frac{3}{4}, \frac{-1}{4}\right)\), then the value of \(a^2 + b^2 + \alpha^2\) is equal to :</text>
+            <option id="A">\(1\)</option>
+            <option id="B">\(2\)</option>
+            <option id="C">\(6\)</option>
+            <option id="D">\(9\)</option>
+            <answer>A</answer>
+            <explanation>Represent the foot of the perpendicular as \(A(2t + 1, t + 2, 3t + \alpha)\) for a real parameter \(t\). From the midpoint \(\left(0, \frac{3}{4}, -\frac{1}{4}\right)\) of \(PA\) with \(P(a, b, 0)\), we get \(a = -(2t + 1)\), \(b = \frac{3}{2} - (t + 2) = -t - \frac{1}{2}\), and \(3t + \alpha = -\frac{1}{2}\). Thus \(\overrightarrow{PA} = \left(4t + 2, 2t + \frac{5}{2}, -\frac{1}{2}\right)\), which is orthogonal to the line's direction vector \((2, 1, 3)\). Setting \(\overrightarrow{PA} \cdot (2, 1, 3) = 2(4t + 2) + \left(2t + \frac{5}{2}\right) - \frac{3}{2} = 0\) yields \(10t + 5 = 0\), so \(t = -\frac{1}{2}\). This gives \(a = 0\), \(b = 0\), and \(\alpha = 1\), so \(a^2 + b^2 + \alpha^2 = 0^2 + 0^2 + 1^2 = 1\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q8_m">
+            <subject>Mathematics</subject>
+            <text>Two adjacent sides of a parallelogram \(PQRS\) are given by \(\overrightarrow{PQ} = \hat{j} + \hat{k}\) and \(\overrightarrow{PS} = \hat{i} - \hat{j}\). If the side \(PS\) is rotated about the point \(P\) by an acute angle \(\alpha\) in the plane of the parallelogram so that it becomes perpendicular to the side \(PQ\), then \(\sin^2\left(\frac{5\alpha}{2}\right) - \sin^2\left(\frac{\alpha}{2}\right)\) is equal to :</text>
+            <option id="A">\(\frac{1}{2}\)</option>
+            <option id="B">\(\frac{\sqrt{3}}{2}\)</option>
+            <option id="C">\(\frac{\sqrt{3}}{4}\)</option>
+            <option id="D">\(\frac{2\sqrt{3}}{5}\)</option>
+            <answer>B</answer>
+            <explanation>Let \(\theta\) be the angle between \(\overrightarrow{PQ} = \hat{j} + \hat{k}\) and \(\overrightarrow{PS} = \hat{i} - \hat{j}\). Using the dot product, \(\cos\theta = \frac{0(1) + 1(-1) + 1(0)}{\sqrt{2} \cdot \sqrt{2}} = -\frac{1}{2}\), so \(\theta = 120^\circ\). Rotating \(PS\) about \(P\) in the plane by an acute angle \(\alpha\) to make it perpendicular to \(PQ\) decreases this angle from \(120^\circ\) to \(90^\circ\), giving \(\alpha = 30^\circ = \frac{\pi}{6}\). Applying the trigonometric identity \(\sin^2 A - \sin^2 B = \sin(A + B)\sin(A - B)\) gives \(\sin^2\left(\frac{5\alpha}{2}\right) - \sin^2\left(\frac{\alpha}{2}\right) = \sin(3\alpha)\sin(2\alpha)\). For \(\alpha = \frac{\pi}{6}\), this equals \(\sin\left(\frac{\pi}{2}\right)\sin\left(\frac{\pi}{3}\right) = 1 \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{2}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q9_m">
+            <subject>Mathematics</subject>
+            <text>Let \(A = \{2, 3, 4, 5, 6\}\). Let \(R\) be a relation on the set \(A \times A\) given by \((x, y)R(z, w)\) if and only if \(x\) divides \(z\) and \(y \le w\). Then the number of elements in \(R\) is _________. (Numerical Value Type)</text>
+            <option id="A">120</option>
+            <option id="B">144</option>
+            <option id="C">90</option>
+            <option id="D">180</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 120
+An ordered pair \(((x, y), (z, w))\) belongs to \(R\) if and only if \(x \mid z\) and \(y \le w\) for \(x, y, z, w \in A = \{2, 3, 4, 5, 6\}\). Because the conditions on \((x, z)\) and \((y, w)\) are independent, \(n(R)\) is the product of the counts of valid pairs \((x, z)\) and \((y, w)\). For \(x \mid z\) in \(A\), \(x = 2\) has \(3\) multiples (\(2, 4, 6\)), \(x = 3\) has \(2\) (\(3, 6\)), and \(x = 4, 5, 6\) have \(1\) each, totaling \(3 + 2 + 1 + 1 + 1 = 8\) pairs. For \(y \le w\) in \(A\), the choices for \(w\) when \(y = 2, 3, 4, 5, 6\) are \(5, 4, 3, 2, 1\) respectively, totaling \(5 + 4 + 3 + 2 + 1 = 15\) pairs. Multiplying gives \(n(R) = 8 \times 15 = 120\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q10_m">
+            <subject>Mathematics</subject>
+            <text>Consider the matrices \(A = \begin{bmatrix} 2 &amp; -2 \\ 4 &amp; -2 \end{bmatrix}\) and \(B = \begin{bmatrix} 3 &amp; 9 \\ 1 &amp; 3 \end{bmatrix}\). If matrices \(P\) and \(Q\) are such that \(PA = B\) and \(AQ = B\), then the absolute value of the sum of the diagonal elements of \(2(P + Q)\) is _________. (Numerical Value Type)</text>
+            <option id="A">34</option>
+            <option id="B">40</option>
+            <option id="C">26</option>
+            <option id="D">51</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 34
+First find \(\det(A) = 2(-2) - (-2)(4) = 4
+e 0\), so \(A\) is invertible with \(A^{-1} = \frac{1}{4}\begin{bmatrix} -2 &amp; 2 \\ -4 &amp; 2 \end{bmatrix} = \frac{1}{2}\begin{bmatrix} -1 &amp; 1 \\ -2 &amp; 1 \end{bmatrix}\). From \(PA = B\) and \(AQ = B\), we have \(P = BA^{-1}\) and \(Q = A^{-1}B\). Using the cyclic property of trace, \(\operatorname{tr}(P) = \operatorname{tr}(BA^{-1}) = \operatorname{tr}(A^{-1}B) = \operatorname{tr}(Q)\), so \(\operatorname{tr}(2(P + Q)) = 4\operatorname{tr}(A^{-1}B)\). Computing \(4A^{-1}B = \begin{bmatrix} -2 &amp; 2 \\ -4 &amp; 2 \end{bmatrix}\begin{bmatrix} 3 &amp; 9 \\ 1 &amp; 3 \end{bmatrix} = \begin{bmatrix} -4 &amp; -12 \\ -10 &amp; -30 \end{bmatrix}\) gives trace \(-4 - 30 = -34\). Taking the absolute value yields \(|-34| = 34\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q11_m">
+            <subject>Mathematics</subject>
+            <text>Let \(A\) be the point \((3, 0)\) and circles with variable diameter \(AB\) touch the circle \(x^2 + y^2 = 36\) internally. Let the curve \(C\) be the locus of the point \(B\). If the eccentricity of \(C\) is \(e\), then \(72e^2\) is equal to _________. (Numerical Value Type)</text>
+            <option id="A">18</option>
+            <option id="B">21</option>
+            <option id="C">14</option>
+            <option id="D">27</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 18
+Let \(B = (h, k)\), so the circle on diameter \(AB\) has centre \(M\left(\frac{h + 3}{2}, \frac{k}{2}\right)\) and radius \(r_1 = \frac{1}{2}\sqrt{(h - 3)^2 + k^2}\). The circle \(x^2 + y^2 = 36\) has centre \(O(0, 0)\) and radius \(R = 6\). For internal tangency, the distance between centres is \(OM = R - r_1\), so \(OM + r_1 = 6\), which after multiplying by \(2\) gives \(\sqrt{(h + 3)^2 + k^2} + \sqrt{(h - 3)^2 + k^2} = 12\). This locus is an ellipse with foci \((-3, 0)\) and \((3, 0)\), semi-major axis \(a = 6\), and focal parameter \(c = 3\). Hence \(e = \frac{c}{a} = \frac{3}{6} = \frac{1}{2}\), giving \(72e^2 = 72 \times \frac{1}{4} = 18\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q12_m">
+            <subject>Mathematics</subject>
+            <text>If the area of the region bounded by \(16x^2 - 9y^2 = 144\) and \(8x - 3y = 24\) is \(A\), then \(3\left(A + 6\log_e(3)\right)\) is equal to _________. (Numerical Value Type)</text>
+            <option id="A">24</option>
+            <option id="B">28</option>
+            <option id="C">18</option>
+            <option id="D">36</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 24
+Substituting \(3y = 8x - 24\) into \(16x^2 - 9y^2 = 144\) gives \(16x^2 - (8x - 24)^2 = 144\), which simplifies to \(x^2 - 8x + 15 = 0\) with roots \(x = 3\) and \(x = 5\). On \([3, 5]\), the upper branch of the hyperbola \(y = \frac{4}{3}\sqrt{x^2 - 9}\) lies above the line \(y = \frac{8}{3}x - 8\), so \(A = \int_3^5 \left(\frac{4}{3}\sqrt{x^2 - 9} - \left(\frac{8}{3}x - 8\right)\right)dx\). Using \(\int \sqrt{x^2 - 9}\,dx = \frac{x}{2}\sqrt{x^2 - 9} - \frac{9}{2}\log_e\left|x + \sqrt{x^2 - 9}\right|\), the hyperbola integral gives \(\frac{4}{3}\left(10 - \frac{9}{2}\log_e(3)\right) = \frac{40}{3} - 6\log_e(3)\). Subtracting the triangular area under the line, \(\frac{1}{2}(5 - 3)\left(\frac{16}{3}\right) = \frac{16}{3}\), gives \(A = 8 - 6\log_e(3)\). Therefore \(3(A + 6\log_e(3)) = 3(8) = 24\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q13_m">
+            <subject>Mathematics</subject>
+            <text>The number of points in the interval \([2, 4]\), at which the function \(f(x) = \left[x^2 - x - \frac{1}{2}\right]\), where \([\cdot]\) denotes the greatest integer function, is discontinuous, is _________. (Numerical Value Type)</text>
+            <option id="A">10</option>
+            <option id="B">12</option>
+            <option id="C">8</option>
+            <option id="D">15</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 10
+Let \(g(x) = x^2 - x - \frac{1}{2}\); since \(g'(x) = 2x - 1 &gt; 0\) on \([2, 4]\), \(g\) is continuous and strictly increasing on \([2, 4]\). Evaluating at the endpoints gives \(g(2) = 4 - 2 - \frac{1}{2} = 1.5\) and \(g(4) = 16 - 4 - \frac{1}{2} = 11.5\). Because neither \(1.5\) nor \(11.5\) is an integer, \(f(x) = [g(x)]\) is continuous at \(x = 2\) and \(x = 4\). Inside \((2, 4)\), \([g(x)]\) is discontinuous precisely where \(g(x)\) takes an integer value. The integers strictly between \(1.5\) and \(11.5\) are \(2, 3, \dots, 11\), giving \(11 - 2 + 1 = 10\) points of discontinuity.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q14_m">
+            <subject>Physics</subject>
+            <text>A particle having charge \(10^{-9}\text{ C}\) moving in \(x\)-\(y\) plane in fields of \(0.4\,\hat{j}\text{ N/C}\) and \(4 \times 10^{-3}\,\hat{k}\text{ T}\) experiences a force of \((4\hat{i} + 2\hat{j}) \times 10^{-10}\text{ N}\). The velocity of the particle at that instant is ________ \(\text{m/s}\).</text>
+            <option id="A">\(50\hat{i} + 100\hat{j}\)</option>
+            <option id="B">\(100\hat{i} + 50\hat{j}\)</option>
+            <option id="C">\(-50\hat{i} + 100\hat{j}\)</option>
+            <option id="D">\(50\hat{i} - 100\hat{j}\)</option>
+            <answer>A</answer>
+            <explanation>The Lorentz force on a charge \(q\) moving with velocity \(\vec{v} = v_x\hat{i} + v_y\hat{j}\) in the \(x\)-\(y\) plane is \(\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\). From the units, the electric field is \(\vec{E} = 0.4\hat{j}\text{ N/C}\) and the magnetic field is \(\vec{B} = 4 \times 10^{-3}\hat{k}\text{ T}\). Computing the magnetic term gives \(\vec{v} \times \vec{B} = (v_x\hat{i} + v_y\hat{j}) \times 4 \times 10^{-3}\hat{k} = 4 \times 10^{-3}v_y\hat{i} - 4 \times 10^{-3}v_x\hat{j}\). Dividing the given force by \(q = 10^{-9}\text{ C}\) gives \(\frac{\vec{F}}{q} = 0.4\hat{i} + 0.2\hat{j} = 4 \times 10^{-3}v_y\hat{i} + (0.4 - 4 \times 10^{-3}v_x)\hat{j}\). Equating the \(\hat{i}\) and \(\hat{j}\) components yields \(v_y = \frac{0.4}{4 \times 10^{-3}} = 100\text{ m/s}\) and \(v_x = \frac{0.4 - 0.2}{4 \times 10^{-3}} = 50\text{ m/s}\). Therefore, the velocity is \(50\hat{i} + 100\hat{j}\text{ m/s}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q15_m">
+            <subject>Physics</subject>
+            <text>In a screw gauge the zero of main scale reference line coincides with the fifth division of the circular scale when two studs are in contact. There are \(100\) divisions in circular scale and pitch of screw gauge is \(0.1\text{ mm}\). When diameter of a sphere is measured, the reading of main scale is \(5\text{ mm}\) and \(50^{\text{th}}\) division of circular scale coincides with the reference line of main scale. The diameter of sphere is ________ mm.</text>
+            <option id="A">\(5.045\)</option>
+            <option id="B">\(5.055\)</option>
+            <option id="C">\(5.450\)</option>
+            <option id="D">\(5.550\)</option>
+            <answer>A</answer>
+            <explanation>The least count of the screw gauge is \(\text{LC} = \frac{\text{pitch}}{\text{number of circular divisions}} = \frac{0.1\text{ mm}}{100} = 0.001\text{ mm}\). When the studs are in contact, the fifth circular scale division coincides with the main scale reference line, indicating a positive zero error of \(+5 \times 0.001 = +0.005\text{ mm}\). For the sphere, the observed reading is \(\text{MSR} + (\text{CSR} \times \text{LC}) = 5\text{ mm} + 50 \times 0.001\text{ mm} = 5.050\text{ mm}\). Subtracting the positive zero error gives the true diameter \(5.050\text{ mm} - 0.005\text{ mm} = 5.045\text{ mm}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q16_m">
+            <subject>Physics</subject>
+            <text>A mixture of carbon dioxide and oxygen has volume \(8310\text{ cm}^3\), temperature \(300\text{ K}\), pressure \(100\text{ kPa}\) and mass \(13.2\text{ g}\). The number of moles of carbon dioxide and oxygen gases in the mixture respectively are ________. (Assume both carbon dioxide and oxygen gases behave like ideal gases) [\(R = 8.31\text{ J/mol.K}\)]</text>
+            <option id="A">\(0.15\) and \(0.18\)</option>
+            <option id="B">\(0.25\) and \(0.08\)</option>
+            <option id="C">\(0.21\) and \(0.12\)</option>
+            <option id="D">\(0.13\) and \(0.20\)</option>
+            <answer>C</answer>
+            <explanation>From the ideal gas law \(PV = nRT\), the total number of moles in the mixture is \(n = \frac{100 \times 10^3 \times 8310 \times 10^{-6}}{8.31 \times 300} = \frac{831}{8.31 \times 300} = \frac{1}{3}\text{ mol}\). Let \(n_1\) and \(n_2\) be the moles of \(\text{CO}_2\) (molar mass \(44\text{ g/mol}\)) and \(\text{O}_2\) (molar mass \(32\text{ g/mol}\)), so \(n_1 + n_2 = \frac{1}{3}\) and \(44n_1 + 32n_2 = 13.2\). Substituting \(n_2 = \frac{1}{3} - n_1\) gives \(44n_1 + 32\left(\frac{1}{3} - n_1\right) = 13.2\), so \(12n_1 = 13.2 - \frac{32}{3} = \frac{7.6}{3}\). Solving this yields \(n_1 = \frac{19}{90} \approx 0.21\text{ mol}\) and \(n_2 = \frac{1}{3} - \frac{19}{90} = \frac{11}{90} \approx 0.12\text{ mol}\). Thus, the numbers of moles are \(0.21\) and \(0.12\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q17_m">
+            <subject>Physics</subject>
+            <text>Two metal plates (\(A, B\)) are kept horizontally with separation of \(\left(\frac{12}{\pi}\right)\text{ cm}\), with plate A on the top. An atomizer jet sprays oil (density \(1.5\text{ g/cm}^3\)) droplets of radius \(1\text{ mm}\) horizontally. All oil droplets carry a charge \(5\text{ nC}\). The potentials \(V_A\) and \(V_B\) are required on plates A and B respectively in order to ensure the droplets do not descend. The values of \(V_A\) and \(V_B\) are ________. (Neglect the air resistance to the droplets and take \(g = 10\text{ m/s}^2\))</text>
+            <option id="A">\(100\text{ V}\) and \(580\text{ V}\)</option>
+            <option id="B">\(580\text{ V}\) and \(100\text{ V}\)</option>
+            <option id="C">\(60\text{ V}\) and \(400\text{ V}\)</option>
+            <option id="D">\(0\text{ V}\) and \(-200\text{ V}\)</option>
+            <answer>A</answer>
+            <explanation>For an oil droplet of radius \(r = 10^{-3}\text{ m}\) and density \(\rho = 1500\text{ kg/m}^3\), its weight is \(mg = \rho \left(\frac{4}{3}\pi r^3\right)g = 1500 \times \frac{4}{3}\pi (10^{-3})^3 \times 10 = 2\pi \times 10^{-5}\text{ N}\). To prevent the positively charged droplet (\(q = 5 \times 10^{-9}\text{ C}\)) from descending, the upward electric force must balance its weight, requiring an upward electric field \(E = \frac{mg}{q} = \frac{2\pi \times 10^{-5}}{5 \times 10^{-9}} = 4000\pi\text{ V/m}\). Since the electric field points from the lower plate B toward the upper plate A, plate B must be at a higher potential than plate A. With plate separation \(d = \frac{12}{\pi} \times 10^{-2}\text{ m}\), the required potential difference is \(V_B - V_A = Ed = 4000\pi \times \frac{12}{\pi} \times 10^{-2} = 480\text{ V}\). Among the given choices, only \(V_A = 100\text{ V}\) and \(V_B = 580\text{ V}\) satisfy \(V_B - V_A = 480\text{ V}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q18_m">
+            <subject>Physics</subject>
+            <text>The figure given below shows an \(LCR\) series circuit with two switches \(\text{S}_1\) and \(\text{S}_2\). When switch \(\text{S}_1\) is closed keeping \(\text{S}_2\) open, the phase difference (\(\phi\)) between the current and source voltage is \(30^\circ\) and phase difference is \(60^\circ\) when \(\text{S}_2\) is closed keeping \(\text{S}_1\) open. The value of \((3L_1 - L_2)\) is ________ H.</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q42.png</image>
+            <option id="A">\(\frac{9}{2}\)</option>
+            <option id="B">\(\frac{2}{9}\)</option>
+            <option id="C">\(\frac{1}{3}\)</option>
+            <option id="D">\(3\)</option>
+            <answer>B</answer>
+            <explanation>From the diagram, the source angular frequency is \(\omega = 300\text{ rad/s}\) and \(C = 100\ \mu\text{F} = 10^{-4}\text{ F}\), so the capacitive reactance is \(X_C = \frac{1}{\omega C} = \frac{1}{300 \times 10^{-4}} = \frac{100}{3}\ \Omega\). Closing \(\text{S}_1\) with \(\text{S}_2\) open shorts \(L_2\) to leave an \(L_1CR\) series circuit with \(\phi_1 = 30^\circ\), while closing \(\text{S}_2\) with \(\text{S}_1\) open shorts \(L_1\) to leave an \(L_2CR\) series circuit with \(\phi_2 = 60^\circ\). Using \(\tan\phi = \frac{X_L - X_C}{R}\) and assuming the same reactive character in both configurations (e.g., inductive with \(X_L &gt; X_C\)), taking the ratio gives \(\frac{\tan 60^\circ}{\tan 30^\circ} = \frac{X_{L_2} - X_C}{X_{L_1} - X_C} = 3\). Rearranging gives \(3X_{L_1} - X_{L_2} = 2X_C\), so \(3L_1 - L_2 = \frac{2X_C}{\omega} = \frac{200/3}{300} = \frac{2}{9}\text{ H}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q19_m">
+            <subject>Physics</subject>
+            <text>The binding energy per nucleon of \(^{209}_{83}\text{Bi}\) is ________ MeV. [Take \(m\left(^{209}_{83}\text{Bi}\right) = 208.980388\text{ u}\), \(m_p = 1.007825\text{ u}\), \(m_n = 1.008665\text{ u}\), \(1\text{ u} = 931\text{ MeV/c}^2\)]</text>
+            <option id="A">\(7.48\)</option>
+            <option id="B">\(7.84\)</option>
+            <option id="C">\(8.79\)</option>
+            <option id="D">\(6.94\)</option>
+            <answer>B</answer>
+            <explanation>The \(^{209}_{83}\text{Bi}\) nucleus contains \(Z = 83\) protons and \(N = 209 - 83 = 126\) neutrons. The total mass of the separated nucleons is \(83(1.007825\text{ u}) + 126(1.008665\text{ u}) = 83.649475\text{ u} + 127.091790\text{ u} = 210.741265\text{ u}\). Subtracting the nuclear mass gives the mass defect \(\Delta m = 210.741265 - 208.980388 = 1.760877\text{ u}\). Multiplying by \(931\text{ MeV/u}\) gives a total binding energy of \(1.760877 \times 931 = 1639.376\text{ MeV}\). Dividing by the mass number \(A = 209\) gives the binding energy per nucleon as \(\frac{1639.376}{209} \approx 7.84\text{ MeV}\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q20_m">
+            <subject>Physics</subject>
+            <text>Moment of inertia about an axis \(AB\) for a rod of mass \(40\text{ kg}\) and length \(3\text{ m}\) is same as that of a solid sphere of mass of \(10\text{ kg}\) and radius \(R\) about an axis parallel to \(AB\) axis with separation of \(3\text{ m}\) as shown in figure below. The value of \(R\) is given as \(\sqrt{\frac{\alpha}{2}}\). The value of \(\alpha\) is ________. (Numerical Value Type)</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q50.png</image>
+            <option id="A">60</option>
+            <option id="B">72</option>
+            <option id="C">45</option>
+            <option id="D">90</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 60
+From the diagram, the rod of mass \(M = 40\text{ kg}\) and length \(L = 3\text{ m}\) rotates about axis \(AB\) passing through one end perpendicular to its length, so its moment of inertia is \(I_{\text{rod}} = \frac{1}{3}ML^2 = \frac{1}{3} \times 40 \times 3^2 = 120\text{ kg}\cdot\text{m}^2\). The solid sphere of mass \(m = 10\text{ kg}\) and radius \(R\) rotates about the dashed axis through its center parallel to \(AB\), giving \(I_{\text{sphere}} = \frac{2}{5}mR^2 = \frac{2}{5} \times 10 \times R^2 = 4R^2\). Equating the two moments of inertia yields \(4R^2 = 120\), so \(R^2 = 30 = \frac{60}{2}\) and \(R = \sqrt{\frac{60}{2}}\). Comparing with \(\sqrt{\frac{\alpha}{2}}\) gives \(\alpha = 60\).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q21_m">
+            <subject>Chemistry</subject>
+            <text>Given below are two statements :
+Statement I : The second ionization enthalpy of B, Al and Ga is in the order of \(\mathrm{B} &gt; \mathrm{Al} &gt; \mathrm{Ga}\).
+Statement II : The correct order in terms of first ionization enthalpy is \(\mathrm{Si} &lt; \mathrm{Ge} &lt; \mathrm{Pb} &lt; \mathrm{Sn}\).
+In the light of the above statements, choose the correct answer from the options given below :</text>
+            <option id="A">Both Statement I and Statement II are true</option>
+            <option id="B">Both Statement I and Statement II are false</option>
+            <option id="C">Statement I is true but Statement II is false</option>
+            <option id="D">Statement I is false but Statement II is true</option>
+            <answer>B</answer>
+            <explanation>For Group 13 elements, poor shielding by the completely filled \(3d^{10}\) subshell in \(\mathrm{Ga^+}\) increases effective nuclear charge, making the second ionization enthalpy of Ga greater than that of Al; hence the correct order is \(\mathrm{B} &gt; \mathrm{Ga} &gt; \mathrm{Al}\) and Statement I is false. For Group 14 elements, first ionization enthalpy decreases from Si to Sn, but increases slightly from Sn to Pb due to poor shielding by \(4f^{14}\) electrons (lanthanoid contraction). Therefore, the correct order is \(\mathrm{Sn} &lt; \mathrm{Pb} &lt; \mathrm{Ge} &lt; \mathrm{Si}\), making Statement II false as well. Thus, Both Statement I and Statement II are false.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q22_m">
+            <subject>Chemistry</subject>
+            <text>Given below are two statements :
+Statement I : Among Zn, Mn, Sc and Cu, the energy required to remove the third valence electron is highest for Zn and lowest for Sc.
+Statement II : The correct order of the following complexes in terms of CFSE is \(\mathrm{[Co(H_2O)_6]^{2+} &lt; [Co(H_2O)_6]^{3+} &lt; [Co(en)_3]^{3+}}\).
+In the light of the above statements, choose the correct answer from the options given below :</text>
+            <option id="A">Both Statement I and Statement II are true</option>
+            <option id="B">Both Statement I and Statement II are false</option>
+            <option id="C">Statement I is true but Statement II is false</option>
+            <option id="D">Statement I is false but Statement II is true</option>
+            <answer>A</answer>
+            <explanation>Removing the third valence electron corresponds to \(\mathrm{M^{2+} \to M^{3+} + e^-}\) (\(\Delta_i H_3\)): \(\mathrm{Sc^{2+}}\) (\([\mathrm{Ar}]3d^1\)) loses its single \(d\)-electron to attain the stable noble-gas configuration \([\mathrm{Ar}]\), giving Sc the lowest \(\Delta_i H_3\), whereas \(\mathrm{Zn^{2+}}\) has a stable completely filled \([\mathrm{Ar}]3d^{10}\) configuration and the highest nuclear charge, giving Zn the highest \(\Delta_i H_3\); thus Statement I is true. For octahedral cobalt complexes, \(\mathrm{[Co(H_2O)_6]^{2+}}\) (\(d^7\) high-spin, \(t_{2g}^5 e_g^2\), \(\mathrm{CFSE} = 0.8\Delta_{o1}\)) has smaller CFSE than \(\mathrm{[Co(H_2O)_6]^{3+}}\) (\(d^6\) low-spin, \(t_{2g}^6 e_g^0\), larger \(\Delta_{o2}\) due to higher \(+3\) charge), and \(\mathrm{en}\) is a stronger field ligand than \(\mathrm{H_2O}\), making CFSE of \(\mathrm{[Co(en)_3]^{3+}}\) highest; thus Statement II is also true. Therefore, Both Statement I and Statement II are true.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q23_m">
+            <subject>Chemistry</subject>
+            <text>Which of the following complexes will show coordination isomerism ?
+A. \(\mathrm{[Ag(NH_3)_2][Ag(CN)_2]}\)
+B. \(\mathrm{[Co(NH_3)_6][Cr(CN)_6]}\)
+C. \(\mathrm{[Co(NH_3)_6][Co(CN)_6]}\)
+D. \(\mathrm{[Fe(NH_3)_6][Co(CN)_6]}\)
+E. \(\mathrm{[Co(NH_3)_6][Fe(CN)_6]}\)
+Choose the correct answer from the options given below :</text>
+            <option id="A">B, C and D Only</option>
+            <option id="B">B, D and E Only</option>
+            <option id="C">A, C and D Only</option>
+            <option id="D">C, D and E Only</option>
+            <answer>B</answer>
+            <explanation>Coordination isomerism occurs in compounds containing both cationic and anionic complex entities due to the interchange of ligands between the two coordination spheres. In \(\mathrm{[Co(NH_3)_6][Cr(CN)_6]}\) (B), \(\mathrm{[Fe(NH_3)_6][Co(CN)_6]}\) (D), and \(\mathrm{[Co(NH_3)_6][Fe(CN)_6]}\) (E), the two complex ions contain different central metal ions, so interchanging \(\mathrm{NH_3}\) and \(\mathrm{CN^-}\) ligands produces distinct coordination isomers. In contrast, \(\mathrm{[Ag(NH_3)_2][Ag(CN)_2]}\) (A) and \(\mathrm{[Co(NH_3)_6][Co(CN)_6]}\) (C) contain the same metal ion in both the cationic and anionic spheres, so complete ligand exchange leaves the formula unchanged. Here the standard NCERT definition of coordination isomerism is used, which requires interchange of ligands between cationic and anionic entities of different metal ions. Therefore, the correct answer is B, D and E Only.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q24_m">
+            <subject>Chemistry</subject>
+            <text>An organic compound "x" where molar ratio of C, O and H are equal, on treatment with 50% KOH under reflux followed by acidification produced "y". The most likely structure of "y" is :
+[Molar mass of 'x' is \(58\text{ g mol}^{-1}\)]</text>
+            <option id="A" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q66_opt1.png">See figure</option>
+            <option id="B" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q66_opt2.png">See figure</option>
+            <option id="C" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q66_opt3.png">See figure</option>
+            <option id="D" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q66_opt4.png">See figure</option>
+            <answer>C</answer>
+            <explanation>Because C, H, and O are present in a \(1 : 1 : 1\) molar ratio, the empirical formula of "x" is \(\mathrm{CHO}\) (empirical mass \(= 12 + 1 + 16 = 29\text{ g mol}^{-1}\)). Given the molar mass of "x" is \(58\text{ g mol}^{-1}\), the molecular formula is \(\mathrm{C_2H_2O_2}\), which corresponds to glyoxal (\(\mathrm{OHC-CHO}\)). On refluxing with 50% KOH, glyoxal undergoes an intramolecular Cannizzaro reaction in which one \(-\mathrm{CHO}\) group is oxidized to \(-\mathrm{COO^-}\) and the other is reduced to \(-\mathrm{CH_2OH}\). Subsequent acidification yields glycolic acid, matching Structure: glycolic acid (\(\mathrm{O=C(OH)-CH_2-OH}\)).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q25_m">
+            <subject>Chemistry</subject>
+            <text>A molecule (X) with following structure under mild acidic condition is hydrolysed to produce (Y) and (Z). Identify the correct statements about (Y) and (Z).
+[Structure: (X) \(\mathrm{CH_3-CH=CH-O-C(CH_3)=CH_2}\)]
+A. Both (Y) and (Z) have same molar mass.
+B. (Y) and (Z) can be distinguished from each other by \(\mathrm{NaHCO_3}\).
+C. (Y) and (Z) react with HCN with same rates.
+D. (Y) and (Z) undergo addition reaction with 2,4-DNP.
+Choose the correct answer from the options given below :</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q67.png</image>
+            <option id="A">A, B and C Only</option>
+            <option id="B">B and C Only</option>
+            <option id="C">C and D Only</option>
+            <option id="D">A and D Only</option>
+            <answer>D</answer>
+            <explanation>Molecule (X) is a bis-enol ether whose mild acidic hydrolysis cleaves both enol ether linkages to yield propanal (\(\mathrm{CH_3CH_2CHO}\)) and propanone (\(\mathrm{CH_3COCH_3}\)) via enol-to-carbonyl tautomerism. Both products share the molecular formula \(\mathrm{C_3H_6O}\) and hence the same molar mass of \(58\text{ g mol}^{-1}\) (statement A is true). Neither an aldehyde nor a ketone reacts with \(\mathrm{NaHCO_3}\) (B is false), and propanal reacts faster with HCN than propanone due to lesser steric hindrance and higher carbonyl electrophilicity (C is false). Both aldehydes and ketones undergo nucleophilic addition-elimination with 2,4-DNP (D is true), making A and D Only correct.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q26_m">
+            <subject>Chemistry</subject>
+            <text>Identify compounds A and E in the following reaction sequence.
+[Reaction scheme: 1-ethyl-4-nitrobenzene \(\xrightarrow{\mathrm{Br_2}/\mathrm{AlBr_3}}\) A \(\xrightarrow{\mathrm{Sn}/\mathrm{HCl}}\) B \(\xrightarrow{\mathrm{NaNO_2}/\mathrm{HCl},\ 273\text{--}278\text{ K}}\) C \(\xrightarrow{\mathrm{C_2H_5OH}}\) D \(\xrightarrow{\text{(i) }\mathrm{KMnO_4}/\mathrm{KOH},\ \text{(ii) }\mathrm{H_3O^+}}\) E]</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q68.png</image>
+            <option id="A" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q68_opt1.png">See figure</option>
+            <option id="B" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q68_opt2.png">See figure</option>
+            <option id="C" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q68_opt3.png">See figure</option>
+            <option id="D" image="/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q68_opt4.png">See figure</option>
+            <answer>B</answer>
+            <explanation>In 1-ethyl-4-nitrobenzene, the ortho/para-directing \(-\mathrm{C_2H_5}\) group and the meta-directing \(-\mathrm{NO_2}\) group reinforce substitution ortho to ethyl (meta to nitro), so electrophilic bromination with \(\mathrm{Br_2}/\mathrm{AlBr_3}\) gives A = 2-bromo-1-ethyl-4-nitrobenzene. Reduction with \(\mathrm{Sn}/\mathrm{HCl}\) converts \(-\mathrm{NO_2}\) to \(-\mathrm{NH_2}\) (B), and diazotization with \(\mathrm{NaNO_2}/\mathrm{HCl}\) at 273-278 K forms the diazonium salt (C). Heating C with \(\mathrm{C_2H_5OH}\) reduces the diazonium group to \(-\mathrm{H}\) to yield 1-bromo-2-ethylbenzene (D). Finally, vigorous oxidation with alkaline \(\mathrm{KMnO_4}\) followed by acidification oxidizes the ethyl side chain to \(-\mathrm{COOH}\), giving E = 2-bromobenzoic acid. Thus, Structure: A = 2-bromo-1-ethyl-4-nitrobenzene, E = 2-bromobenzoic acid is correct.</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q27_m">
+            <subject>Chemistry</subject>
+            <text>Consider the following two half-cell reactions along with the standard reduction potential given :
+\(\mathrm{CO_2 + 6H^+ + 6e^- \longrightarrow CH_3OH + H_2O} \qquad E^\circ_{\mathrm{red}} = 0.02\text{ V}\)
+\(\frac{1}{2}\mathrm{O_2 + 2H^+ + 2e^- \longrightarrow H_2O} \qquad E^\circ_{\mathrm{red}} = 1.23\text{ V}\)
+A fuel cell was set up using the above two reactions such that the cell operates under the standard condition of 1 bar pressure and 298 K temperature. The fuel cell works with 80% efficiency. If the work derived from the cell using 1 mol of \(\mathrm{CH_3OH}\) is used to compress an ideal gas isothermally against a constant pressure of 1 kPa, then the change in the volume of the gas,
+\(\Delta V =\) ______ \(\mathrm{m^3}\). (nearest integer)
+Given : \(F = 96500\text{ C mol}^{-1}\) (Numerical Value Type)</text>
+            <option id="A">560</option>
+            <option id="B">672</option>
+            <option id="C">420</option>
+            <option id="D">840</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 560
+Since the oxygen half-cell has the higher standard reduction potential (\(1.23\text{ V}\)), it acts as the cathode while \(\mathrm{CH_3OH}\) is oxidized at the anode, giving \(E^\circ_{\mathrm{cell}} = 1.23 - 0.02 = 1.21\text{ V}\). Oxidizing \(1\text{ mol}\) of \(\mathrm{CH_3OH}\) involves \(n = 6\) electrons, so the maximum electrical work is \(W_{\max} = nFE^\circ_{\mathrm{cell}} = 6 \times 96500 \times 1.21 = 700590\text{ J}\). At \(80\%\) efficiency, the useful work derived from the cell is \(W = 0.80 \times 700590 = 560472\text{ J}\). Compressing the ideal gas against a constant external pressure \(P_{\mathrm{ext}} = 1\text{ kPa} = 1000\text{ Pa}\) satisfies \(|W| = P_{\mathrm{ext}}|\Delta V|\), giving \(|\Delta V| = \frac{560472}{1000} = 560.472\text{ m}^3\). Rounding to the nearest integer yields \(560\); here the magnitude of the volume change is asked (strictly, compression gives \(\Delta V = -560\text{ m}^3\)).</explanation>
+        </question>
+        <question id="jee_main_2026_2nd_april_evening_shift_q28_m">
+            <subject>Chemistry</subject>
+            <text>Consider the following reactions sequence
+[Reaction scheme: 4-nitrotoluene \(\xrightarrow{\text{(i) Sn/HCl; }\mathrm{OH}^-,\ \text{(ii) }(\mathrm{CH_3CO})_2\mathrm{O},\ \text{(iii) }\mathrm{Br_2/AlBr_3},\ \text{(iv) }\mathrm{H_3O^+}}\) Major Product (P)]
+When the product (P) is subjected to Carius analysis using \(\mathrm{AgNO_3}\), 1.0 g of the product (P) will produce ______ g of the precipitate of \(\mathrm{AgBr}\). (Nearest Integer)
+(Given : molar mass in \(\mathrm{g\ mol^{-1}}\) \(\mathrm{C} : 12\), \(\mathrm{H} : 1\), \(\mathrm{O} : 16\), \(\mathrm{N} : 14\), \(\mathrm{Br} : 80\), \(\mathrm{Ag} : 108\)) (Numerical Value Type)</text>
+            <image>/question-images/pyq/jee_main_2026_2nd_april_evening_shift/q75.png</image>
+            <option id="A">1</option>
+            <option id="B">2</option>
+            <option id="C">3</option>
+            <option id="D">0</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 1
+In the reaction sequence, 4-nitrotoluene is reduced by \(\mathrm{Sn/HCl}\) and neutralized to 4-methylaniline, protected by acetylation with \(\mathrm{(CH_3CO)_2O}\) to 4-methylacetanilide, monobrominated ortho to the strongly activating \(-\mathrm{NHCOCH_3}\) group with \(\mathrm{Br_2/AlBr_3}\), and hydrolysed with \(\mathrm{H_3O^+}\) to give 2-bromo-4-methylaniline as the major product (P). Its molecular formula is \(\mathrm{C_7H_8BrN}\), giving a molar mass of \(7(12) + 8(1) + 80 + 14 = 186\text{ g mol}^{-1}\). In Carius estimation, each mole of (P) gives 1 mole of \(\mathrm{AgBr}\) (molar mass \(108 + 80 = 188\text{ g mol}^{-1}\)). Thus, 1.0 g of (P) produces \(\frac{1.0}{186} \times 188 \approx 1.01\text{ g}\) of \(\mathrm{AgBr}\), so the nearest integer is 1.</explanation>
+        </question>
+    </medium>
+    <hard>
+    </hard>
+</chapter>

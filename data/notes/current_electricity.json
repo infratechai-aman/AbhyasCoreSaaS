@@ -1,0 +1,1330 @@
+{
+ "chapterId": "current_electricity",
+ "name": "Current Electricity",
+ "subject": "Physics",
+ "cls": "Class12",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Physics Class 12, Part I, Chapter 3",
+ "intro": "The chapter where charges start moving. You learn what sets the size of a current, why wires heat up, and how to solve **any** DC circuit with two rules. It is one of the most-asked Physics chapters in both JEE and NEET.",
+ "readMinutes": 28,
+ "sections": [
+  {
+   "id": "current",
+   "title": "Electric current",
+   "summary": "What current is, its unit, and why it is a scalar.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Charges in motion make an **electric current**. Pick any cross-section of a conductor: if a net charge $\\Delta q$ crosses it in a time $\\Delta t$, the current is the ==rate at which charge flows== through that section."
+    },
+    {
+     "type": "formula",
+     "label": "Electric current",
+     "tex": "I=\\lim_{\\Delta t\\to 0}\\frac{\\Delta q}{\\Delta t}=\\frac{dq}{dt}",
+     "where": [
+      {
+       "symbol": "I",
+       "meaning": "current",
+       "unit": "ampere (A)"
+      },
+      {
+       "symbol": "q",
+       "meaning": "charge",
+       "unit": "coulomb (C)"
+      },
+      {
+       "symbol": "t",
+       "meaning": "time",
+       "unit": "s"
+      }
+     ],
+     "note": "For a steady current, simply $I = q/t$. $1\\ \\text{A} = 1\\ \\text{C s}^{-1}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Current has a direction, but it is a **scalar**. At a junction, currents ==add algebraically== (entering positive, leaving negative); they do not follow vector addition. The __conventional direction__ is the way positive charge would move, which is opposite to the motion of electrons."
+    },
+    {
+     "type": "panels",
+     "items": [
+      {
+       "title": "Metals",
+       "points": [
+        "Carriers: **free electrons**",
+        "Copper and aluminium wires"
+       ],
+       "icon": "cable"
+      },
+      {
+       "title": "Electrolytes",
+       "points": [
+        "Carriers: **positive and negative ions**",
+        "Salt solutions, cell electrolytes"
+       ],
+       "icon": "droplet"
+      },
+      {
+       "title": "Semiconductors",
+       "points": [
+        "Carriers: **electrons and holes**",
+        "Silicon, germanium"
+       ],
+       "icon": "atom"
+      }
+     ],
+     "title": "Who carries the charge?"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If the current changes with time, the charge that flows between $t_1$ and $t_2$ is $q=\\int_{t_1}^{t_2} I\\,dt$, the ==area under the $I$–$t$ graph==. A favourite JEE setup: $I$ given as a straight-line or exponential function of $t$."
+    }
+   ]
+  },
+  {
+   "id": "ohm",
+   "title": "Ohm's law, resistance and resistivity",
+   "summary": "V = IR, how resistance depends on shape, and current density.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Ohm's law",
+     "text": "For a metallic conductor kept at a ==constant temperature== (and other physical conditions unchanged), the current through it is proportional to the potential difference across it."
+    },
+    {
+     "type": "formula",
+     "label": "Ohm's law",
+     "tex": "V = IR",
+     "where": [
+      {
+       "symbol": "V",
+       "meaning": "potential difference",
+       "unit": "volt (V)"
+      },
+      {
+       "symbol": "R",
+       "meaning": "resistance",
+       "unit": "ohm ($\\Omega$)"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Resistance of a wire",
+     "tex": "R=\\rho\\,\\frac{l}{A}",
+     "where": [
+      {
+       "symbol": "\\rho",
+       "meaning": "resistivity of the material",
+       "unit": "$\\Omega\\,\\text{m}$"
+      },
+      {
+       "symbol": "l",
+       "meaning": "length",
+       "unit": "m"
+      },
+      {
+       "symbol": "A",
+       "meaning": "area of cross-section",
+       "unit": "$\\text{m}^2$"
+      }
+     ],
+     "note": "For a uniform wire. $R$ depends on the **size and shape** as well as the material; $\\rho$ depends only on the **material and temperature**."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Resistance $R$",
+      "points": [
+       "Property of a particular object",
+       "Changes if you cut or stretch the wire (bending alone does not change it)",
+       "Unit: $\\Omega$"
+      ]
+     },
+     "right": {
+      "title": "Resistivity $\\rho$",
+      "points": [
+       "Property of the material",
+       "Same for a thick or thin wire of the same metal",
+       "Unit: $\\Omega\\,\\text{m}$"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Current density and Ohm's law (vector form)",
+     "tex": "\\begin{gathered}j=\\frac{I}{A} \\\\[4pt] \\vec{j}=\\sigma\\vec{E} \\\\[4pt] \\sigma=\\frac{1}{\\rho}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "j",
+       "meaning": "current density",
+       "unit": "$\\text{A m}^{-2}$"
+      },
+      {
+       "symbol": "E",
+       "meaning": "electric field",
+       "unit": "$\\text{V m}^{-1}$"
+      },
+      {
+       "symbol": "\\sigma",
+       "meaning": "conductivity",
+       "unit": "$\\text{S m}^{-1}$ or $(\\Omega\\,\\text{m})^{-1}$"
+      }
+     ],
+     "note": "$\\vec{E}=\\rho\\,\\vec{j}$ is the same law written at a point inside the conductor."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Stretching a wire** uniformly: the volume $Al$ stays the same, so $A\\propto 1/l$ and $R\\propto l^2$. Stretch to $n$ times the length and the resistance becomes ==$n^2$ times==. For a round wire, in terms of radius, $R\\propto 1/r^4$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Cutting or stretching a wire changes $R$, **not** $\\rho$. Resistivity changes only with the material or the temperature."
+    },
+    {
+     "type": "example",
+     "question": "A wire of resistance $8\\ \\Omega$ is stretched to twice its length. It is then cut into 4 equal parts, and the parts are joined in parallel. Find the final resistance.",
+     "steps": [
+      "Stretching to $2l$: $R' = 2^2\\times 8 = 32\\ \\Omega$.",
+      "Each of the 4 equal parts: $32/4 = 8\\ \\Omega$.",
+      "4 equal resistors in parallel: $8/4 = 2\\ \\Omega$."
+     ],
+     "answer": "$R_{\\text{final}} = 2\\ \\Omega$"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Colour",
+      "Digit",
+      "Colour",
+      "Digit"
+     ],
+     "rows": [
+      [
+       "Black",
+       "0",
+       "Green",
+       "5"
+      ],
+      [
+       "Brown",
+       "1",
+       "Blue",
+       "6"
+      ],
+      [
+       "Red",
+       "2",
+       "Violet",
+       "7"
+      ],
+      [
+       "Orange",
+       "3",
+       "Grey",
+       "8"
+      ],
+      [
+       "Yellow",
+       "4",
+       "White",
+       "9"
+      ]
+     ],
+     "caption": "4-band carbon resistor colour code. Bands 1 and 2 are digits; band 3 is the multiplier 10^(digit) (gold = 10^-1, silver = 10^-2); band 4 is tolerance: gold ±5%, silver ±10%, none ±20%."
+    },
+    {
+     "type": "mnemonic",
+     "title": "resistor colour code (0 to 9)",
+     "key": "B B ROY Goes By Van, Gets Wet",
+     "expansion": "**B**lack 0 · **B**rown 1 · **R**ed 2 · **O**range 3 · **Y**ellow 4 · **G**reen 5 · **B**lue 6 · **V**iolet 7 · **G**rey 8 · **W**hite 9",
+     "color": "pink"
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The colour code is not in the rationalised NCERT text, but it appears in older JEE PYQs. Check your exam's current syllabus before spending time on it."
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "title": "Drift of electrons",
+   "summary": "Why a tiny drift speed still gives a current, and where resistivity comes from.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Free electrons in a metal move randomly at high thermal speeds, colliding with the fixed ions. With no field, their ==average velocity is zero==, so there is no net current."
+    },
+    {
+     "type": "text",
+     "text": "Switch on an electric field $\\vec{E}$. Between collisions, each electron is accelerated by $\\vec{a}=-e\\vec{E}/m$. Averaged over many electrons, this gives a small, steady **drift velocity** opposite to $\\vec{E}$."
+    },
+    {
+     "type": "diagram",
+     "id": "drift",
+     "caption": "An electron's random path. Collisions keep resetting it, but on average it drifts opposite to $\\vec{E}$; the conventional current $I$ is along $\\vec{E}$."
+    },
+    {
+     "type": "formula",
+     "label": "Drift velocity",
+     "tex": "\\vec{v}_d=-\\frac{e\\vec{E}}{m}\\,\\tau",
+     "where": [
+      {
+       "symbol": "\\tau",
+       "meaning": "relaxation time: average time between collisions",
+       "unit": "s"
+      },
+      {
+       "symbol": "m",
+       "meaning": "mass of electron",
+       "unit": "kg"
+      },
+      {
+       "symbol": "e",
+       "meaning": "magnitude of electron charge, $1.6\\times10^{-19}$",
+       "unit": "C"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Current from drift",
+     "tex": "I = n\\,e\\,A\\,v_d",
+     "where": [
+      {
+       "symbol": "n",
+       "meaning": "number of free electrons per unit volume",
+       "unit": "$\\text{m}^{-3}$"
+      },
+      {
+       "symbol": "A",
+       "meaning": "area of cross-section",
+       "unit": "$\\text{m}^2$"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Mobility",
+     "tex": "\\mu=\\frac{|v_d|}{E}=\\frac{e\\tau}{m}",
+     "where": [
+      {
+       "symbol": "\\mu",
+       "meaning": "mobility",
+       "unit": "$\\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Resistivity in terms of microscopic quantities",
+     "tex": "\\begin{gathered}\\rho=\\frac{m}{n e^{2}\\tau} \\\\[4pt] \\sigma=\\frac{n e^{2}\\tau}{m}\\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Drift speeds are ==tiny== (of the order of $10^{-4}\\ \\text{m s}^{-1}$). A bulb still glows the moment you switch on, because the **electric field** is set up through the whole circuit almost at the speed of light, so electrons everywhere start drifting at once."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "In a wire of one material with varying thickness, the steady current $I$ is the same at every section, so $v_d\\propto 1/A$. The thinner part has a larger $v_d$, a larger current density and a larger field."
+    },
+    {
+     "type": "example",
+     "question": "A copper wire of cross-section $2.0\\ \\text{mm}^2$ carries $2.0\\ \\text{A}$. Take $n = 8.5\\times10^{28}\\ \\text{m}^{-3}$. Find the drift speed.",
+     "steps": [
+      "$A = 2.0\\times10^{-6}\\ \\text{m}^2$.",
+      "$v_d=\\dfrac{I}{neA}$, so $$v_d=\\frac{2.0}{(8.5\\times10^{28})(1.6\\times10^{-19})(2.0\\times10^{-6})}$$",
+      "$=\\dfrac{2.0}{2.72\\times10^{4}}\\approx 7.4\\times10^{-5}\\ \\text{m s}^{-1}$"
+     ],
+     "answer": "$v_d\\approx 7.4\\times10^{-5}\\ \\text{m s}^{-1}$, less than a tenth of a millimetre per second."
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Where Ohm's law fails",
+   "summary": "Non-ohmic devices and what their V–I graphs look like.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ohm's law is ==not a fundamental law of nature==. It works well for metals at constant temperature, but many devices break it in one or more of three ways:"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "$V$ stops being proportional to $I$ (the graph is not a straight line through the origin).",
+      "The relation depends on the **sign** of $V$: reverse the voltage and the current is very different (a diode).",
+      "The relation is **not unique**: the same current can occur at more than one voltage (for example, GaAs)."
+     ]
+    },
+    {
+     "type": "diagram",
+     "id": "vi-graphs",
+     "caption": "A metal wire at constant temperature gives a straight line through the origin; a diode does not."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A filament bulb's $V$–$I$ graph bends because its **temperature rises** with current, so its resistance rises. At any one fixed temperature the filament metal is ohmic; the graph bends because the ==temperature keeps changing==, so the constant-temperature condition fails."
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "title": "Resistivity and temperature",
+   "summary": "Metals, alloys and semiconductors respond differently to heat.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Temperature dependence",
+     "tex": "\\rho_T=\\rho_0\\left[1+\\alpha\\,(T-T_0)\\right]",
+     "where": [
+      {
+       "symbol": "\\alpha",
+       "meaning": "temperature coefficient of resistivity",
+       "unit": "$\\text{K}^{-1}$ or ${}^\\circ\\text{C}^{-1}$"
+      },
+      {
+       "symbol": "\\rho_0",
+       "meaning": "resistivity at reference temperature $T_0$",
+       "unit": "$\\Omega\\,\\text{m}$"
+      }
+     ],
+     "note": "Valid over a limited range of temperature. For a wire, $R$ follows the same form: $R_T=R_0[1+\\alpha(T-T_0)]$."
+    },
+    {
+     "type": "diagram",
+     "id": "rho-t",
+     "caption": "A metal's resistivity rises with $T$; a semiconductor's falls."
+    },
+    {
+     "type": "panels",
+     "items": [
+      {
+       "title": "Metals (Cu, Al)",
+       "points": [
+        "$\\alpha$ **positive**",
+        "Resistivity **rises** when heated"
+       ],
+       "icon": "cable"
+      },
+      {
+       "title": "Manganin, constantan",
+       "points": [
+        "$\\alpha$ **very small**",
+        "Resistivity almost constant",
+        "Used for **standard resistors**"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Nichrome",
+       "points": [
+        "$\\alpha$ small, positive",
+        "**High** resistivity",
+        "Used in **heating elements**"
+       ],
+       "icon": "thermometer"
+      },
+      {
+       "title": "Semiconductors (Si, Ge)",
+       "points": [
+        "$\\alpha$ **negative**",
+        "Resistivity **falls** quickly when heated"
+       ],
+       "icon": "atom"
+      }
+     ],
+     "title": "Heat it up: what happens?"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Why opposite behaviour? In a **metal**, $n$ hardly changes but collisions become more frequent, so $\\tau$ falls and $\\rho=m/(ne^2\\tau)$ rises. In a **semiconductor**, heating frees many more carriers: ==$n$ rises sharply== and wins, so $\\rho$ falls."
+    },
+    {
+     "type": "example",
+     "question": "A copper coil has a resistance of $4.0\\ \\Omega$ at $20^\\circ\\text{C}$. Taking $\\alpha = 4.0\\times10^{-3}\\ {}^\\circ\\text{C}^{-1}$ (about $20^\\circ\\text{C}$), find its resistance at $70^\\circ\\text{C}$.",
+     "steps": [
+      "$R_T = R_0[1+\\alpha(T-T_0)] = 4.0\\,[1 + 4.0\\times10^{-3}\\times 50]$",
+      "$= 4.0\\times 1.20$"
+     ],
+     "answer": "$R = 4.8\\ \\Omega$"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "If $\\alpha$ is defined with respect to $0^\\circ\\text{C}$, so that $R_t=R_0(1+\\alpha t)$, then $\\dfrac{R_1}{R_2}=\\dfrac{1+\\alpha t_1}{1+\\alpha t_2}$, with $t$ in ${}^\\circ\\text{C}$. Saves a step in two-temperature questions."
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electrical energy and power",
+   "summary": "Heat in resistors, bulb ratings and why power lines use high voltage.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Power dissipated",
+     "tex": "P = VI = I^{2}R=\\frac{V^{2}}{R}",
+     "where": [
+      {
+       "symbol": "P",
+       "meaning": "power",
+       "unit": "watt (W)"
+      }
+     ],
+     "note": "$P=VI$ holds for any device; $I^2R$ and $V^2/R$ only for a resistor."
+    },
+    {
+     "type": "formula",
+     "label": "Energy",
+     "tex": "\\begin{gathered}W = P\\,t \\\\[4pt] 1\\ \\text{kWh}=3.6\\times10^{6}\\ \\text{J}\\end{gathered}",
+     "note": "For constant power."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Bulbs** with the **same rated voltage** (resistance taken as constant): find each one's resistance, $R=V_{\\text{rated}}^{2}/P_{\\text{rated}}$. In **series** (same $I$), $P\\propto R$: the ==lower-wattage bulb glows brighter==. In **parallel** (same $V$), $P\\propto 1/R$: the higher-wattage bulb glows brighter."
+    },
+    {
+     "type": "panels",
+     "items": [
+      {
+       "title": "Series: same current",
+       "points": [
+        "$P = I^2R$, so $P\\propto R$",
+        "**Lower-wattage** bulb glows brighter"
+       ],
+       "icon": "bulb"
+      },
+      {
+       "title": "Parallel: same voltage",
+       "points": [
+        "$P = V^2/R$, so $P\\propto 1/R$",
+        "**Higher-wattage** bulb glows brighter"
+       ],
+       "icon": "plug"
+      }
+     ],
+     "title": "Which bulb glows brighter?"
+    },
+    {
+     "type": "text",
+     "text": "**Power transmission.** To deliver power $P$ at voltage $V$ through cables of resistance $R_c$, the current is $I=P/V$, so the loss in the cables is"
+    },
+    {
+     "type": "formula",
+     "label": "Loss in transmission lines",
+     "tex": "P_c=I^{2}R_c=\\frac{P^{2}R_c}{V^{2}}",
+     "note": "Loss $\\propto 1/V^{2}$. That is why power is sent at very high voltage and stepped down near homes."
+    },
+    {
+     "type": "example",
+     "question": "A bulb is rated $100\\ \\text{W},\\ 220\\ \\text{V}$. What power does it use on a $110\\ \\text{V}$ supply? (Take its resistance as constant.)",
+     "steps": [
+      "$R = \\dfrac{220^2}{100} = 484\\ \\Omega$.",
+      "$P' = \\dfrac{110^2}{484} = \\dfrac{12100}{484} = 25\\ \\text{W}$."
+     ],
+     "answer": "$25\\ \\text{W}$: half the voltage gives a quarter of the power."
+    }
+   ]
+  },
+  {
+   "id": "cell",
+   "title": "EMF, terminal voltage and internal resistance",
+   "summary": "Why a cell's voltage drops when it supplies current.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "EMF ($\\varepsilon$)",
+     "text": "The potential difference between the terminals of a cell when ==no current is drawn== from it (open circuit). Despite the name, emf is not a force; it is energy supplied per unit charge."
+    },
+    {
+     "type": "definition",
+     "term": "Internal resistance ($r$)",
+     "text": "The resistance the current meets **inside** the cell, through its electrolyte and electrodes."
+    },
+    {
+     "type": "diagram",
+     "id": "cell-circuit",
+     "caption": "A real cell is an ideal emf $\\varepsilon$ in series with its internal resistance $r$."
+    },
+    {
+     "type": "formula",
+     "label": "Current in the circuit",
+     "tex": "I=\\frac{\\varepsilon}{R+r}"
+    },
+    {
+     "type": "formula",
+     "label": "Terminal voltage",
+     "tex": "\\begin{gathered}V=\\varepsilon-Ir\\ \\ (\\text{discharging}) \\\\[4pt] V=\\varepsilon+Ir\\ \\ (\\text{charging})\\end{gathered}"
+    },
+    {
+     "type": "diagram",
+     "id": "v-vs-i",
+     "caption": "Terminal voltage falls linearly with current. Intercepts: $\\varepsilon$ (open circuit) and $\\varepsilon/r$ (short circuit)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Terminal voltage is **less** than the emf while the cell supplies current, **equal** to it when $I=0$, and **more** than the emf while the cell is being charged."
+    },
+    {
+     "type": "formula",
+     "label": "Internal resistance from a measurement",
+     "tex": "r=R\\left(\\frac{\\varepsilon}{V}-1\\right)",
+     "note": "Measure $V$ across a known external $R$, and $\\varepsilon$ on open circuit."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "Power delivered to the external resistor is $P=\\dfrac{\\varepsilon^{2}R}{(R+r)^{2}}$. For a given cell, it is ==maximum when $R=r$==, and then $P_{\\max}=\\dfrac{\\varepsilon^{2}}{4r}$ (efficiency is only 50% at that point).",
+     "title": "Exam trick · maximum power"
+    },
+    {
+     "type": "example",
+     "question": "A cell of emf $12\\ \\text{V}$ and internal resistance $0.5\\ \\Omega$ is connected to a $5.5\\ \\Omega$ resistor. Find the current, the terminal voltage and the power in each resistance.",
+     "steps": [
+      "$I=\\dfrac{12}{5.5+0.5}=2\\ \\text{A}$",
+      "$V=\\varepsilon-Ir=12-2(0.5)=11\\ \\text{V}$",
+      "In $R$: $I^2R=4\\times5.5=22\\ \\text{W}$. Inside the cell: $I^2r=4\\times0.5=2\\ \\text{W}$. Total $24\\ \\text{W}=\\varepsilon I$ ✓"
+     ],
+     "answer": "$I = 2\\ \\text{A}$, $V = 11\\ \\text{V}$, $22\\ \\text{W}$ in $R$ and $2\\ \\text{W}$ wasted in the cell."
+    }
+   ]
+  },
+  {
+   "id": "combination",
+   "title": "Resistors in series and parallel",
+   "summary": "Equivalent resistance and how voltage and current divide.",
+   "blocks": [
+    {
+     "type": "diagram",
+     "id": "series-parallel",
+     "caption": "Series: one path, same current. Parallel: the same two end points, same voltage."
+    },
+    {
+     "type": "formula",
+     "label": "Series",
+     "tex": "R_{\\text{eq}} = R_1+R_2+R_3+\\cdots"
+    },
+    {
+     "type": "formula",
+     "label": "Parallel",
+     "tex": "\\frac{1}{R_{\\text{eq}}}=\\frac{1}{R_1}+\\frac{1}{R_2}+\\frac{1}{R_3}+\\cdots"
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Series",
+      "points": [
+       "Same **current** through each",
+       "Voltage divides **in proportion to** $R$",
+       "$R_{\\text{eq}}$ is more than the largest resistor"
+      ]
+     },
+     "right": {
+      "title": "Parallel",
+      "points": [
+       "Same **voltage** across each",
+       "Current divides **inversely** with $R$",
+       "$R_{\\text{eq}}$ is less than the smallest resistor"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Current divider (two branches)",
+     "tex": "\\begin{gathered}I_1=I\\,\\frac{R_2}{R_1+R_2} \\\\[4pt] I_2=I\\,\\frac{R_1}{R_1+R_2}\\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "Two in parallel: ==product over sum==, $\\dfrac{R_1R_2}{R_1+R_2}$. $n$ identical resistors: $nR$ in series, $R/n$ in parallel, so the series value is $n^2$ times the parallel value."
+    },
+    {
+     "type": "example",
+     "question": "$2\\ \\Omega$, $3\\ \\Omega$ and $6\\ \\Omega$ are in parallel, and this group is in series with $4\\ \\Omega$. Find the equivalent resistance.",
+     "steps": [
+      "$\\dfrac{1}{R_p}=\\dfrac12+\\dfrac13+\\dfrac16=1$, so $R_p=1\\ \\Omega$.",
+      "$R_{\\text{eq}}=1+4$"
+     ],
+     "answer": "$R_{\\text{eq}}=5\\ \\Omega$"
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "Cells in series and parallel",
+   "summary": "Equivalent emf and internal resistance of cell groups.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Cells in series (aiding)",
+     "tex": "\\begin{gathered}\\varepsilon_{\\text{eq}}=\\varepsilon_1+\\varepsilon_2 \\\\[4pt] r_{\\text{eq}}=r_1+r_2\\end{gathered}",
+     "note": "If one cell is connected the other way round, $\\varepsilon_{\\text{eq}}=|\\varepsilon_1-\\varepsilon_2|$ (in the direction of the stronger cell), but the internal resistances still add."
+    },
+    {
+     "type": "formula",
+     "label": "Cells in parallel (like terminals together)",
+     "tex": "\\begin{gathered}\\varepsilon_{\\text{eq}}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2} \\\\[4pt] r_{\\text{eq}}=\\frac{r_1r_2}{r_1+r_2}\\end{gathered}"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Grouping",
+      "Current through external $R$"
+     ],
+     "rows": [
+      [
+       "$n$ identical cells in series",
+       "$I=\\dfrac{n\\varepsilon}{R+nr}$"
+      ],
+      [
+       "$m$ identical cells in parallel",
+       "$I=\\dfrac{\\varepsilon}{R+r/m}$"
+      ],
+      [
+       "$m$ rows, each of $n$ cells in series",
+       "$I=\\dfrac{n\\varepsilon}{R+nr/m}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "Identical cells in parallel keep the emf at $\\varepsilon$; only the internal resistance falls to $r/m$. Series wins when $R\\gg r$, parallel wins when $R\\ll r$. With a **fixed total number of cells** $N=mn$, the current is ==maximum when the grouping makes $nr/m = R$==."
+    }
+   ]
+  },
+  {
+   "id": "kirchhoff",
+   "title": "Kirchhoff's rules",
+   "summary": "Two rules that solve any DC circuit, with a sign convention that never fails.",
+   "blocks": [
+    {
+     "type": "diagram",
+     "id": "kirchhoff",
+     "caption": "Left: currents at a junction. Right: going round a closed loop."
+    },
+    {
+     "type": "definition",
+     "term": "Junction rule",
+     "text": "At any junction, the total current **entering** equals the total current **leaving**. It follows from ==conservation of charge==."
+    },
+    {
+     "type": "definition",
+     "term": "Loop rule",
+     "text": "Around any closed loop, the algebraic sum of the changes in potential is zero. It follows from ==conservation of energy==."
+    },
+    {
+     "type": "mnemonic",
+     "title": "which rule conserves what",
+     "key": "J-C, L-E",
+     "expansion": "**J**unction rule ↔ **C**harge is conserved · **L**oop rule ↔ **E**nergy is conserved",
+     "color": "mint"
+    },
+    {
+     "type": "table",
+     "head": [
+      "When you cross…",
+      "Change in potential"
+     ],
+     "rows": [
+      [
+       "a resistor in the direction of the current",
+       "$-IR$"
+      ],
+      [
+       "a resistor against the current",
+       "$+IR$"
+      ],
+      [
+       "a cell from $-$ to $+$",
+       "$+\\varepsilon$"
+      ],
+      [
+       "a cell from $+$ to $-$",
+       "$-\\varepsilon$"
+      ]
+     ],
+     "caption": "Sign convention for the loop rule"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Mark a current in every branch, in any direction you like.",
+      "Use the junction rule to keep the unknowns few.",
+      "Write the loop rule for enough independent loops.",
+      "Solve. A **negative** answer only means the real current flows the other way."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Node potential method:** set one junction at $0\\ \\text{V}$, call another $V$, and write that the currents leaving it add to zero. One equation often replaces two loop equations.",
+     "title": "Exam trick · potentials"
+    },
+    {
+     "type": "example",
+     "question": "Two ideal cells, $6\\ \\text{V}$ in series with $2\\ \\Omega$ and $4\\ \\text{V}$ in series with $2\\ \\Omega$, are connected in parallel between the same two points $X$ and $Y$ (positive terminals towards $X$). A $4\\ \\Omega$ resistor is also connected between $X$ and $Y$. Find the current in the $4\\ \\Omega$ resistor.",
+     "steps": [
+      "Take $V_Y=0$ and $V_X=V$. Sum of currents leaving $X$ is zero:",
+      "$\\dfrac{V-6}{2}+\\dfrac{V-4}{2}+\\dfrac{V}{4}=0 \\;\\Rightarrow\\; 2V-12+2V-8+V=0 \\;\\Rightarrow\\; V=4\\ \\text{V}$",
+      "Current in $4\\ \\Omega$: $\\dfrac{4}{4}=1\\ \\text{A}$. The $6\\ \\text{V}$ branch supplies $1\\ \\text{A}$; the $4\\ \\text{V}$ branch carries no current."
+     ],
+     "answer": "$1\\ \\text{A}$ through the $4\\ \\Omega$ resistor, from $X$ to $Y$."
+    }
+   ]
+  },
+  {
+   "id": "wheatstone",
+   "title": "Wheatstone bridge",
+   "summary": "The balance condition and how it simplifies networks.",
+   "blocks": [
+    {
+     "type": "diagram",
+     "id": "wheatstone",
+     "caption": "Four resistors form the bridge; the galvanometer joins $B$ and $D$."
+    },
+    {
+     "type": "formula",
+     "label": "Balance condition",
+     "tex": "\\frac{P}{Q}=\\frac{R}{S}",
+     "note": "At balance $I_g=0$, so $B$ and $D$ are at the same potential."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "In a **balanced** bridge, the arm between $B$ and $D$ carries no current, so you can ==remove it== (or replace it by any resistor) without changing anything. Spot $P/Q=R/S$ in a network and it collapses to series–parallel."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "Swapping the cell and the galvanometer does not disturb the balance. The bridge is most sensitive when all four resistances are of similar size."
+    }
+   ]
+  },
+  {
+   "id": "metre-bridge",
+   "title": "Metre bridge",
+   "summary": "The practical Wheatstone bridge with a one-metre wire.",
+   "blocks": [
+    {
+     "type": "diagram",
+     "id": "metre-bridge",
+     "caption": "Balance point $J$ divides the 1 m wire into $l$ and $100-l$ (in cm)."
+    },
+    {
+     "type": "text",
+     "text": "A uniform wire 1 m long forms two arms of a Wheatstone bridge. Since its resistance is proportional to length, the ratio of the two wire arms is just $l:(100-l)$."
+    },
+    {
+     "type": "formula",
+     "label": "Balance in a metre bridge",
+     "tex": "\\begin{gathered}\\frac{R}{S}=\\frac{l}{100-l} \\\\[4pt] \\Rightarrow\\; S=R\\,\\frac{100-l}{l}\\end{gathered}",
+     "note": "$l$ is measured in cm from end $A$, the side of $R$."
+    },
+    {
+     "type": "example",
+     "question": "With $2\\ \\Omega$ in the left gap, a metre bridge balances at $40\\ \\text{cm}$. Find the resistance in the right gap.",
+     "steps": [
+      "$S=R\\,\\dfrac{100-l}{l}=2\\times\\dfrac{60}{40}$"
+     ],
+     "answer": "$S=3\\ \\Omega$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The copper strips and joints add small **end resistances**. To reduce their effect, take the reading again with $R$ and $S$ interchanged and use the mean; a balance point near the middle of the wire gives the best accuracy."
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The rationalised NCERT text trims some experiment-based topics, including the metre bridge, but it appears in older PYQs and in practical skills. Check your exam's current syllabus before skipping it."
+    }
+   ]
+  },
+  {
+   "id": "potentiometer",
+   "title": "Potentiometer",
+   "summary": "Measuring emf without drawing current: older syllabus, still in many PYQs.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A long uniform wire carries a steady current from a driver cell, so the potential drop along it is ==proportional to length==: $V=kl$, where $k$ is the **potential gradient** (V m$^{-1}$). A cell connected through a galvanometer to a sliding jockey shows no deflection at the point where the wire's potential drop equals the cell's emf. A balance point exists only if the **positive terminals** of both cells go to the same end of the wire, and the total drop across the wire is **more than** $\\varepsilon$."
+    },
+    {
+     "type": "formula",
+     "label": "Principle",
+     "tex": "\\varepsilon = k\\,l",
+     "where": [
+      {
+       "symbol": "k",
+       "meaning": "potential gradient along the wire",
+       "unit": "$\\text{V m}^{-1}$"
+      },
+      {
+       "symbol": "l",
+       "meaning": "balancing length",
+       "unit": "m"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Comparing two emfs",
+     "tex": "\\frac{\\varepsilon_1}{\\varepsilon_2}=\\frac{l_1}{l_2}",
+     "note": "Same driver current, so the same $k$, for both readings."
+    },
+    {
+     "type": "formula",
+     "label": "Internal resistance of a cell",
+     "tex": "r=R\\left(\\frac{l_1}{l_2}-1\\right)",
+     "note": "$l_1$: balancing length with the cell on open circuit; $l_2$: with resistance $R$ connected across the cell."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "At balance, **no current** is drawn from the cell being tested, so the potentiometer measures its true emf. A **real** voltmeter always draws some current, so it reads the terminal voltage, not the emf."
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The potentiometer is not in the rationalised NCERT text, but **33 questions** in our PYQ bank ask it, most from older JEE papers. Read it once if your syllabus still includes it."
+    }
+   ]
+  },
+  {
+   "id": "meters",
+   "title": "Ammeters, voltmeters and galvanometers in circuits",
+   "summary": "Where each meter goes, what an ideal meter is, and converting a galvanometer.",
+   "blocks": [
+    {
+     "type": "compare",
+     "left": {
+      "title": "Ammeter",
+      "points": [
+       "Connected in **series**",
+       "Ideal: **zero** resistance",
+       "Real: a galvanometer with a small **shunt** in parallel"
+      ]
+     },
+     "right": {
+      "title": "Voltmeter",
+      "points": [
+       "Connected in **parallel**",
+       "Ideal: **infinite** resistance",
+       "Real: a galvanometer with a large resistance in **series**"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Galvanometer to ammeter (range $0$ to $I$)",
+     "tex": "S=\\frac{I_g\\,G}{I-I_g}",
+     "where": [
+      {
+       "symbol": "G",
+       "meaning": "resistance of the galvanometer",
+       "unit": "$\\Omega$"
+      },
+      {
+       "symbol": "I_g",
+       "meaning": "current for full-scale deflection",
+       "unit": "A"
+      },
+      {
+       "symbol": "S",
+       "meaning": "shunt resistance (in parallel)",
+       "unit": "$\\Omega$"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Galvanometer to voltmeter (range $0$ to $V$)",
+     "tex": "R=\\frac{V}{I_g}-G",
+     "where": [
+      {
+       "symbol": "R",
+       "meaning": "resistance added in series",
+       "unit": "$\\Omega$"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A **real** voltmeter draws some current, so connecting it across a resistor in a circuit with other resistance (or a cell's internal resistance) lowers the reading: the voltmeter's resistance $R_V$ comes in parallel with that resistor. Treat the voltmeter as a resistor $R_V$ and solve the circuit normally."
+    },
+    {
+     "type": "example",
+     "question": "A galvanometer of resistance $100\\ \\Omega$ gives full-scale deflection at $1\\ \\text{mA}$. What must be added to make (a) an ammeter of range $1\\ \\text{A}$, (b) a voltmeter of range $10\\ \\text{V}$?",
+     "steps": [
+      "(a) $S=\\dfrac{I_gG}{I-I_g}=\\dfrac{(10^{-3})(100)}{1-10^{-3}}=\\dfrac{0.1}{0.999}\\approx 0.1\\ \\Omega$, in parallel.",
+      "(b) $R=\\dfrac{V}{I_g}-G=\\dfrac{10}{10^{-3}}-100=9900\\ \\Omega$, in series."
+     ],
+     "answer": "(a) about $0.1\\ \\Omega$ shunt in parallel; (b) $9900\\ \\Omega$ in series."
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Converting a galvanometer is taught in NCERT's **Moving Charges and Magnetism** chapter, but in the PYQ bank it is often asked together with circuits, so it is kept here as well."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "current",
+   "label": "Electric current",
+   "tex": "I=\\frac{dq}{dt}",
+   "note": "Charge from $t_1$ to $t_2$: $q=\\int_{t_1}^{t_2} I\\,dt$"
+  },
+  {
+   "section": "ohm",
+   "label": "Ohm's law",
+   "tex": "V=IR"
+  },
+  {
+   "section": "ohm",
+   "label": "Resistance of a wire",
+   "tex": "R=\\rho\\frac{l}{A}",
+   "note": "Stretched $n$ times: $R\\to n^2R$"
+  },
+  {
+   "section": "ohm",
+   "label": "Current density",
+   "tex": "j=\\frac{I}{A}=\\sigma E",
+   "note": "$\\sigma=1/\\rho$"
+  },
+  {
+   "section": "drift",
+   "label": "Drift velocity",
+   "tex": "v_d=\\frac{eE\\tau}{m}",
+   "note": "Magnitude; electrons drift opposite to $\\vec{E}$"
+  },
+  {
+   "section": "drift",
+   "label": "Current and drift",
+   "tex": "I=neAv_d"
+  },
+  {
+   "section": "drift",
+   "label": "Mobility",
+   "tex": "\\mu=\\frac{v_d}{E}=\\frac{e\\tau}{m}"
+  },
+  {
+   "section": "drift",
+   "label": "Resistivity (microscopic)",
+   "tex": "\\rho=\\frac{m}{ne^2\\tau}"
+  },
+  {
+   "section": "temperature",
+   "label": "Temperature dependence",
+   "tex": "R_T=R_0[1+\\alpha(T-T_0)]",
+   "note": "$\\alpha>0$ metals, $\\alpha<0$ semiconductors"
+  },
+  {
+   "section": "power",
+   "label": "Power",
+   "tex": "P=VI=I^2R=\\frac{V^2}{R}",
+   "note": "$I^2R$, $V^2/R$ for resistors only. Bulb: $R=V_{\\text{rated}}^2/P_{\\text{rated}}$"
+  },
+  {
+   "section": "power",
+   "label": "Transmission loss",
+   "tex": "P_c=\\frac{P^2R_c}{V^2}"
+  },
+  {
+   "section": "cell",
+   "label": "Circuit with a real cell",
+   "tex": "I=\\frac{\\varepsilon}{R+r}"
+  },
+  {
+   "section": "cell",
+   "label": "Terminal voltage",
+   "tex": "V=\\varepsilon-Ir",
+   "note": "Charging: $V=\\varepsilon+Ir$"
+  },
+  {
+   "section": "cell",
+   "label": "Maximum power transfer",
+   "tex": "P_{\\max}=\\frac{\\varepsilon^2}{4r}\\ \\ (R=r)",
+   "note": "Varying $R$ for a given cell"
+  },
+  {
+   "section": "combination",
+   "label": "Series resistors",
+   "tex": "R_{\\text{eq}}=\\textstyle\\sum R_i"
+  },
+  {
+   "section": "combination",
+   "label": "Parallel resistors",
+   "tex": "\\frac{1}{R_{\\text{eq}}}=\\textstyle\\sum\\frac{1}{R_i}",
+   "note": "Two: $\\dfrac{R_1R_2}{R_1+R_2}$"
+  },
+  {
+   "section": "cells",
+   "label": "Cells in parallel (like terminals together)",
+   "tex": "\\varepsilon_{\\text{eq}}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}",
+   "note": "$r_{\\text{eq}}=\\dfrac{r_1r_2}{r_1+r_2}$"
+  },
+  {
+   "section": "cells",
+   "label": "Mixed grouping",
+   "tex": "I=\\frac{n\\varepsilon}{R+nr/m}",
+   "note": "Fixed total $N=mn$: maximum when $nr/m=R$"
+  },
+  {
+   "section": "wheatstone",
+   "label": "Wheatstone bridge balance",
+   "tex": "\\frac{P}{Q}=\\frac{R}{S}"
+  },
+  {
+   "section": "metre-bridge",
+   "label": "Metre bridge",
+   "tex": "S=R\\,\\frac{100-l}{l}",
+   "note": "$R$ in the left gap; $l$ in **cm** from the $R$ end; end resistances neglected"
+  },
+  {
+   "section": "potentiometer",
+   "label": "Potentiometer: compare emfs",
+   "tex": "\\frac{\\varepsilon_1}{\\varepsilon_2}=\\frac{l_1}{l_2}",
+   "note": "Same potential gradient $k$ for both"
+  },
+  {
+   "section": "potentiometer",
+   "label": "Potentiometer: internal resistance",
+   "tex": "r=R\\left(\\frac{l_1}{l_2}-1\\right)",
+   "note": "$l_1$: cell on open circuit; $l_2$: with $R$ across the cell"
+  },
+  {
+   "section": "meters",
+   "label": "Galvanometer to ammeter",
+   "tex": "S=\\frac{I_gG}{I-I_g}",
+   "note": "Shunt in parallel"
+  },
+  {
+   "section": "meters",
+   "label": "Galvanometer to voltmeter",
+   "tex": "R=\\frac{V}{I_g}-G",
+   "note": "Resistance in series"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Is electric current a scalar or a vector?",
+   "back": "A **scalar**. It has a direction, but currents at a junction add algebraically, not as vectors."
+  },
+  {
+   "front": "What does the area under an $I$–$t$ graph give?",
+   "back": "The **charge** that has flowed: $q=\\int I\\,dt$."
+  },
+  {
+   "front": "A wire is stretched to 3 times its length. Its resistance becomes?",
+   "back": "**9 times**. $R\\propto l^2$ when the volume is fixed."
+  },
+  {
+   "front": "Does resistivity change if a wire is cut in half?",
+   "back": "**No.** $\\rho$ depends only on material and temperature. ($R$ halves if the wire is cut across its length.)"
+  },
+  {
+   "front": "Write $I$ in terms of drift velocity.",
+   "back": "$I=neAv_d$"
+  },
+  {
+   "front": "Why does a bulb glow instantly though $v_d\\sim10^{-4}\\ \\text{m/s}$?",
+   "back": "The **electric field** spreads through the circuit almost at the speed of light, so electrons everywhere start drifting together."
+  },
+  {
+   "front": "Unit of mobility?",
+   "back": "$\\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$"
+  },
+  {
+   "front": "Resistivity of a semiconductor when heated?",
+   "back": "It **falls**: carrier density $n$ rises sharply."
+  },
+  {
+   "front": "Why are manganin and constantan used for standard resistors?",
+   "back": "Their resistivity hardly changes with temperature (very small $\\alpha$)."
+  },
+  {
+   "front": "25 W and 100 W bulbs (same rated voltage) in series. Which glows brighter?",
+   "back": "The **25 W** bulb: higher $R$, and in series $P=I^2R$."
+  },
+  {
+   "front": "Terminal voltage of a cell while it is being charged?",
+   "back": "$V=\\varepsilon+Ir$, **more** than the emf."
+  },
+  {
+   "front": "Condition for maximum power to the external resistor?",
+   "back": "$R=r$. Then $P_{\\max}=\\varepsilon^2/4r$."
+  },
+  {
+   "front": "Kirchhoff's junction rule follows from…?",
+   "back": "**Conservation of charge.** (The loop rule: conservation of energy.)"
+  },
+  {
+   "front": "How is an ammeter connected, and what is its ideal resistance?",
+   "back": "In **series**; ideal resistance **zero**. (Voltmeter: in parallel, infinite.)"
+  },
+  {
+   "front": "Balance condition of a Wheatstone bridge?",
+   "back": "$P/Q=R/S$, and the galvanometer current is zero."
+  },
+  {
+   "front": "Metre bridge balances at $l$ cm. Unknown $S$ in the right gap?",
+   "back": "$S=R\\,\\dfrac{100-l}{l}$, with $R$ in the left gap and $l$ in cm measured from the $R$ end."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Drift velocity, mobility, relaxation time",
+   "section": "drift",
+   "match": [
+    "drift",
+    "mobility",
+    "relaxation time",
+    "free electron"
+   ]
+  },
+  {
+   "label": "Resistance, resistivity, stretching",
+   "section": "ohm",
+   "match": [
+    "resistivity",
+    "stretched",
+    "recast",
+    "conductivity",
+    "cross[- ]section",
+    "\\bdiameter\\b",
+    "wires? of length"
+   ]
+  },
+  {
+   "label": "Colour code",
+   "section": "ohm",
+   "match": [
+    "colou?r code",
+    "carbon resistor",
+    "colou?r band"
+   ]
+  },
+  {
+   "label": "Temperature and resistance",
+   "section": "temperature",
+   "match": [
+    "temperature coefficient",
+    "resistance.{0,40}°\\s*C",
+    "°\\s*C.{0,40}resistance"
+   ]
+  },
+  {
+   "label": "Power, energy, bulbs and heaters",
+   "section": "power",
+   "match": [
+    "\\bbulbs?\\b",
+    "\\blamps?\\b",
+    "heater",
+    "\\bwatt",
+    "\\bkWh\\b",
+    "\\bpowers?\\b",
+    "\\bheat",
+    "energy dissipated"
+   ]
+  },
+  {
+   "label": "EMF and internal resistance",
+   "section": "cell",
+   "match": [
+    "internal resistance",
+    "\\bemf\\b",
+    "e\\.m\\.f",
+    "terminal (voltage|potential)"
+   ]
+  },
+  {
+   "label": "Grouping of cells",
+   "section": "cells",
+   "match": [
+    "identical cells",
+    "cells (are )?(connected )?in (series|parallel)",
+    "\\brows\\b"
+   ]
+  },
+  {
+   "label": "Equivalent resistance",
+   "section": "combination",
+   "match": [
+    "equivalent resistance",
+    "effective resistance",
+    "resistance between"
+   ]
+  },
+  {
+   "label": "Kirchhoff's rules and circuit problems",
+   "section": "kirchhoff",
+   "match": [
+    "kirchhoff",
+    "\\bnetwork\\b",
+    "\\bloop\\b",
+    "\\bjunction\\b",
+    "circuit shown",
+    "(given|following|shown) (circuit|figure)",
+    "current (in|through|drawn|flowing)",
+    "voltage (across|drop)",
+    "potential difference between"
+   ]
+  },
+  {
+   "label": "Ammeters, voltmeters, galvanometers",
+   "section": "meters",
+   "match": [
+    "ammeter",
+    "voltmeter",
+    "galvanometer"
+   ]
+  },
+  {
+   "label": "Wheatstone bridge",
+   "section": "wheatstone",
+   "match": [
+    "wheatstone",
+    "balanced bridge"
+   ]
+  },
+  {
+   "label": "Metre bridge",
+   "section": "metre-bridge",
+   "match": [
+    "met(re|er) bridge"
+   ]
+  },
+  {
+   "label": "Potentiometer",
+   "section": "potentiometer",
+   "match": [
+    "potentiometer"
+   ]
+  }
+ ],
+ "review": {
+  "checkedBy": "Independent AI review (Antigravity), corrections applied by hand",
+  "date": "2026-12-14",
+  "corrections": 38
+ }
+}

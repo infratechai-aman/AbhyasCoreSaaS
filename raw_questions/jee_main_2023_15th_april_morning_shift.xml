@@ -583,6 +583,16 @@ Now, let's check the conditions :
 r₁ + r₂ = 5/2 + 5 = 15/2
 Since d = 15/2 = r₁ + r₂, the circles touch each other externally, and there are 3 common tangents.</explanation>
         </question>
+        <question id="jee_main_2023_15th_april_morning_shift_q32_e">
+            <subject>Mathematics</subject>
+            <text>Let \(ABCD\) be a quadrilateral. If \(E\) and \(F\) are the mid points of the diagonals \(AC\) and \(BD\) respectively and \((\overrightarrow{AB} - \overrightarrow{BC}) + (\overrightarrow{AD} - \overrightarrow{DC}) = k\overrightarrow{FE}\), then \(k\) is equal to :</text>
+            <option id="A">-2</option>
+            <option id="B">4</option>
+            <option id="C">-4</option>
+            <option id="D">2</option>
+            <answer>C</answer>
+            <explanation>Let the position vectors of \(A, B, C, D\) be \(\vec{a}, \vec{b}, \vec{c}, \vec{d}\). Since \(E\) and \(F\) are the midpoints of \(AC\) and \(BD\), their position vectors are \(\vec{e} = \frac{\vec{a} + \vec{c}}{2}\) and \(\vec{f} = \frac{\vec{b} + \vec{d}}{2}\), so \(\overrightarrow{FE} = \vec{e} - \vec{f} = \frac{\vec{a} + \vec{c} - \vec{b} - \vec{d}}{2}\). Rewriting the left-hand side in terms of position vectors gives \([(\vec{b} - \vec{a}) - (\vec{c} - \vec{b})] + [(\vec{d} - \vec{a}) - (\vec{c} - \vec{d})] = 2\vec{b} + 2\vec{d} - 2\vec{a} - 2\vec{c}\). Factoring gives \(-2(\vec{a} + \vec{c} - \vec{b} - \vec{d}) = -4\overrightarrow{FE}\). Comparing with \(k\overrightarrow{FE}\) yields \(k = -4\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_15th_april_morning_shift_q1_m">
@@ -1147,6 +1157,16 @@ is equal to ______________. (Numerical Value Type)</text>
             <answer>A</answer>
             <explanation>Official Answer: 5
 x= y=z=k( let ) ; ; ∴ k(sin A+sin B+sin C)=18 ; ; ⇒ k(4 cos A/2 · cos B/2 · cos C/2)=18 ; ; k(sin 2 A+sin 2 B+sin 2 C)=9 ; ; ⇒ k(4 sin A · sin B · sin C)=9 ... (ii) ; ; (ii) /(i) ; ; 8 sin A/2 · sin B/2 · sin C/2=9/18 ; ; ⇒ 80 sin A/2 · sin B/2 · sin C/2=5</explanation>
+        </question>
+        <question id="jee_main_2023_15th_april_morning_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>Let \(S\) be the set of all \((\lambda, \mu)\) for which the vectors \(\lambda\hat{i} - \hat{j} + \hat{k}, \hat{i} + 2\hat{j} + \mu\hat{k}\) and \(3\hat{i} - 4\hat{j} + 5\hat{k}\), where \(\lambda - \mu = 5\), are coplanar, then \(\sum_{(\lambda,\mu)\in S} 80(\lambda^2 + \mu^2)\) is equal to :</text>
+            <option id="A">2370</option>
+            <option id="B">2130</option>
+            <option id="C">2210</option>
+            <option id="D">2290</option>
+            <answer>D</answer>
+            <explanation>For coplanarity, the determinant \(\begin{vmatrix} \lambda &amp; -1 &amp; 1 \\ 1 &amp; 2 &amp; \mu \\ 3 &amp; -4 &amp; 5 \end{vmatrix} = 0\). Expanding along the first row gives \(\lambda(10 + 4\mu) + (5 - 3\mu) + (-4 - 6) = 0\), or \(4\lambda\mu + 10\lambda - 3\mu - 5 = 0\). Substituting \(\lambda = \mu + 5\) yields \(4\mu(\mu + 5) + 10(\mu + 5) - 3\mu - 5 = 0\), which simplifies to \(4\mu^2 + 27\mu + 45 = (4\mu + 15)(\mu + 3) = 0\). Thus \(\mu = -3\) gives \((\lambda, \mu) = (2, -3)\), and \(\mu = -\frac{15}{4}\) gives \((\lambda, \mu) = \left(\frac{5}{4}, -\frac{15}{4}\right)\). Evaluating the sum gives \(80\left(4 + 9 + \frac{25}{16} + \frac{225}{16}\right) = 80\left(13 + \frac{125}{8}\right) = 1040 + 1250 = 2290\).</explanation>
         </question>
     </medium>
     <hard>

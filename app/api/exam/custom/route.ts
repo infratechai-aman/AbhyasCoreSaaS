@@ -247,7 +247,7 @@ function loadPyqUniverseQuestions(
 
   const modeTitle =
     mode === "recent"
-      ? `PYQs Universe • ${targetExam} Recent Surge (2022–2025)`
+      ? `PYQs Universe • ${targetExam} Recent Surge (2022–2026)`
       : mode === "hybrid"
       ? `PYQs Universe • ${targetExam} PYQ × Mock Fusion`
       : `PYQs Universe • ${targetExam} ${deduped.length}-PYQ Mega Marathon`;
@@ -388,7 +388,7 @@ export async function GET(request: Request) {
             userId: authResult.uid,
             finalQuestionsArray: pyqResult.questions,
             resolvedChapterId: `pyq_ch_${pyqResult.meta.fileId}`,
-            resolvedChapterName: `${pyqResult.meta.name} • PYQs (2010–2025)`,
+            resolvedChapterName: `${pyqResult.meta.name} • PYQs (2010–2026)`,
             resolvedSubject: pyqResult.meta.subject,
             isPyqPaper: true,
             recommendedDurationSeconds:

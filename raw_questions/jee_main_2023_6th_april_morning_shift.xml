@@ -509,6 +509,16 @@ and tan 15^°=(A C)/(P C) ; ; ⇒ 2-√3=(A C)/(10 √3) (∵ P C=B Q) ; ; ⇒ A
 ∴ T₃= ¹⁰ C₂(⁴√(2))⁸(1/(⁴√(3)))²=45(2)^(8/4) 1/(3^(1 / 2))
 =45(4) × (√3)/3=60 √3</explanation>
         </question>
+        <question id="jee_main_2023_6th_april_morning_shift_q32_e">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = 2\hat{i} + 3\hat{j} + 4\hat{k}, \vec{b} = \hat{i} - 2\hat{j} - 2\hat{k}\) and \(\vec{c} = -\hat{i} + 4\hat{j} + 3\hat{k}\). If \(\vec{d}\) is a vector perpendicular to both \(\vec{b}\) and \(\vec{c}\), and \(\vec{a} \cdot \vec{d} = 18\), then \(|\vec{a} \times \vec{d}|^2\) is equal to :</text>
+            <option id="A">\(680\)</option>
+            <option id="B">\(720\)</option>
+            <option id="C">\(760\)</option>
+            <option id="D">\(640\)</option>
+            <answer>B</answer>
+            <explanation>Since \(\vec{d}\) is perpendicular to both \(\vec{b}\) and \(\vec{c}\), write \(\vec{d} = \lambda(\vec{b} \times \vec{c})\). Computing the cross product gives \(\vec{b} \times \vec{c} = (-6 + 8)\hat{i} - (3 - 2)\hat{j} + (4 - 2)\hat{k} = 2\hat{i} - \hat{j} + 2\hat{k}\). Using \(\vec{a} \cdot \vec{d} = 18\), we get \(\lambda(4 - 3 + 8) = 18\), so \(9\lambda = 18\) and \(\lambda = 2\). Thus \(\vec{d} = 4\hat{i} - 2\hat{j} + 4\hat{k}\), with \(|\vec{d}|^2 = 16 + 4 + 16 = 36\), while \(|\vec{a}|^2 = 4 + 9 + 16 = 29\). By Lagrange's identity, \(|\vec{a} \times \vec{d}|^2 = |\vec{a}|^2|\vec{d}|^2 - (\vec{a} \cdot \vec{d})^2 = 29 \times 36 - 18^2 = 1044 - 324 = 720\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_6th_april_morning_shift_q1_m">
@@ -1068,6 +1078,16 @@ For each integer value of 13sin(x) between 0 and 13, we'll have a corresponding 
 Thus, the total number of integer values of 13sin(x) between 0 and 13 is 13. Excluding the maximum value, we have 12 integer values, each giving rise to two values of x. Including the maximum value, which gives one value of x, we have :
 12 × 2 + 1 = 25
 Thus, f(x) is not differentiable at 25 points in the interval (0, π).</explanation>
+        </question>
+        <question id="jee_main_2023_6th_april_morning_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>Let the position vectors of the points \(A, B, C\) and \(D\) be \(5\hat{i} + 5\hat{j} + 2\lambda\hat{k}, \hat{i} + 2\hat{j} + 3\hat{k}, -2\hat{i} + \lambda\hat{j} + 4\hat{k}\) and \(-\hat{i} + 5\hat{j} + 6\hat{k}\). Let the set \(S = \{\lambda \in \mathbb{R} : \text{the points } A, B, C \text{ and } D \text{ are coplanar}\}\). Then \(\sum_{\lambda \in S} (\lambda + 2)^2\) is equal to :</text>
+            <option id="A">\(\frac{37}{2}\)</option>
+            <option id="B">\(25\)</option>
+            <option id="C">\(13\)</option>
+            <option id="D">\(41\)</option>
+            <answer>D</answer>
+            <explanation>Forming three vectors from \(B\), we get \(\overrightarrow{BA} = 4\hat{i} + 3\hat{j} + (2\lambda - 3)\hat{k}\), \(\overrightarrow{BC} = -3\hat{i} + (\lambda - 2)\hat{j} + \hat{k}\), and \(\overrightarrow{BD} = -2\hat{i} + 3\hat{j} + 3\hat{k}\). Coplanarity requires \(\begin{vmatrix} 4 &amp; 3 &amp; 2\lambda - 3 \\ -3 &amp; \lambda - 2 &amp; 1 \\ -2 &amp; 3 &amp; 3 \end{vmatrix} = 0\). Expanding along the first row gives \(4(3\lambda - 9) - 3(-7) + (2\lambda - 3)(2\lambda - 13) = 0\). Simplifying gives \(4\lambda^2 - 20\lambda + 24 = 0\), or \(\lambda^2 - 5\lambda + 6 = 0\). Thus \((\lambda - 2)(\lambda - 3) = 0\), so \(S = \{2, 3\}\). Therefore, \(\sum_{\lambda \in S} (\lambda + 2)^2 = (2 + 2)^2 + (3 + 2)^2 = 16 + 25 = 41\).</explanation>
         </question>
     </medium>
     <hard>

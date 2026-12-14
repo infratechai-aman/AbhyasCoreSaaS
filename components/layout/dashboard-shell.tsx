@@ -27,6 +27,7 @@ import {
   Crown,
   Home,
   type LucideIcon,
+  NotebookPen,
 } from "lucide-react";
 import { OnboardingModal } from "@/components/layout/onboarding-modal";
 import { InstallAppBanner } from "@/components/pwa/install-app";
@@ -73,6 +74,7 @@ const navItems: NavItem[] = [
   { name: "Market Practice", href: "/dashboard/practice", icon: Sparkles, proOnly: true },
   { name: "Brain Games", href: "/dashboard/games", icon: Gamepad2 },
   { name: "Test Library", href: "/dashboard/tests", icon: Database },
+  { name: "Notes", href: "/dashboard/notes", icon: NotebookPen },
   { name: "Performance", href: "/dashboard/performance", icon: Trophy },
   { name: "Leaderboard", href: "/dashboard/leaderboard", icon: Target },
   { name: "Repository", href: "/dashboard/repository", icon: Archive, proOnly: true },
@@ -115,6 +117,7 @@ const moreGroups: { label: string; items: (NavItem & { hint: string; tint: strin
   {
     label: "Learn",
     items: [
+      { name: "Notes", href: "/dashboard/notes", icon: NotebookPen, hint: "Chapter notes, formulas, flashcards", tint: "bg-violet-50 text-violet-600" },
       { name: "AI Tutor", href: "/dashboard/ai-tutor", icon: BrainCircuit, hint: "Ask any doubt, step by step", tint: "bg-indigo-50 text-indigo-600" },
       { name: "Performance", href: "/dashboard/performance", icon: Trophy, hint: "Scores, accuracy and trends", tint: "bg-emerald-50 text-emerald-600" },
       { name: "Leaderboard", href: "/dashboard/leaderboard", icon: Target, hint: "Where you stand", tint: "bg-amber-50 text-amber-600" },

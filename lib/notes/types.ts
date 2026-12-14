@@ -1,0 +1,151 @@
+/**
+ * Chapter notes format.
+ *
+ * One JSON file per chapter in `data/notes/<chapterId>.json`, registered in
+ * `lib/notes/registry.ts`. `chapterId` is the same id the PYQ bank uses
+ * (`lib/pyq-chapter-catalog.ts` → fileId), so notes, PYQs and drills line up.
+ *
+ * Inline markup, allowed in every text field:
+ *   **bold**   ==highlight==   __underline__   $inline math$   $$display math$$
+ * Math is KaTeX. Markup is not parsed inside math.
+ *
+ * The PYQ numbers on the page are not written by hand: they come from
+ * `data/notes/<chapterId>.pyq.json`, built by `scripts/build_notes_pyq_stats.py`
+ * from the real question bank, using the keywords in `pyqTopics`.
+ */
+
+export type CalloutKind =
+  | "important" // must-know point
+  | "mistake" // common mistake students make
+  | "trick" // shortcut / exam trick
+  | "remember" // memory aid
+  | "syllabus" // syllabus / NCERT scope note
+  | "pyq"; // how this is asked in exams
+
+/** Marker colours used for headings, mnemonics and panels. */
+export type MarkerColor = "pink" | "mint" | "yellow" | "sky" | "lilac" | "peach";
+
+/** Small icons for panels when there is no illustration yet. */
+export type PanelIcon =
+  | "zap" | "battery" | "bulb" | "thermometer" | "cable" | "atom" | "gauge" | "plug"
+  | "flask" | "leaf" | "sun" | "droplet" | "magnet" | "calculator" | "eye" | "heart";
+
+export type NoteBlock =
+  | { type: "text"; text: string }
+  | { type: "definition"; term: string; text: string }
+  | {
+      type: "formula";
+      label: string;
+      tex: string; // display math, without $$
+      where?: { symbol: string; meaning: string; unit?: string }[];
+      note?: string;
+    }
+  | { type: "callout"; kind: CalloutKind; title?: string; text: string }
+  | { type: "list"; ordered?: boolean; items: string[] }
+  | { type: "table"; caption?: string; head: string[]; rows: string[][] }
+  | {
+      type: "diagram";
+      id: string; // key in components/notes/diagrams.tsx (code-drawn SVG)
+      caption: string;
+    }
+  | {
+      type: "image";
+      src: string; // under /public/notes/<chapterId>/, generated image WITHOUT text
+      alt: string;
+      caption: string;
+      /** Labels drawn by code on top of the image. x, y in % of the image box. */
+      labels?: { x: number; y: number; text: string; anchor?: "start" | "middle" | "end" }[];
+    }
+  | {
+      type: "example";
+      title?: string;
+      question: string;
+      steps: string[];
+      answer: string;
+    }
+  | {
+      /**
+       * A figure drawn in code: one complete <svg> element as a string (see docs/notes-workflow.md,
+       * "Drawing svg figures"). Used for physics, chemistry and maths figures.
+       */
+      type: "svg";
+      svg: string;
+      caption: string;
+      alt: string; // what the figure shows, for screen readers
+    }
+  | {
+      /** Memory trick: a short key word and what each letter stands for. */
+      type: "mnemonic";
+      title: string; // what is being remembered
+      key: string; // the mnemonic itself, e.g. "B B ROY of Great Britain"
+      expansion: string; // what it stands for
+      color?: MarkerColor;
+    }
+  | {
+      /** Numbered infographic panels (2–6). An illustration per panel if available. */
+      type: "panels";
+      title?: string;
+      items: { title: string; points: string[]; image?: string; icon?: PanelIcon; color?: MarkerColor }[];
+    }
+  | { type: "compare"; left: { title: string; points: string[] }; right: { title: string; points: string[] } };
+
+export interface NoteSection {
+  id: string; // url-safe, unique in the chapter
+  title: string;
+  /** One-line summary shown in the table of contents. */
+  summary: string;
+  /** Marker colour behind the title; cycles through the palette if omitted. */
+  color?: MarkerColor;
+  /** Optional illustration at the top of the section (Google Flow, no text in image). */
+  cover?: { src: string; alt: string };
+  blocks: NoteBlock[];
+}
+
+export interface FormulaSheetItem {
+  label: string;
+  tex: string;
+  note?: string;
+  section: string; // NoteSection.id it belongs to
+}
+
+export interface Flashcard {
+  front: string;
+  back: string;
+}
+
+export interface PyqTopic {
+  label: string;
+  section: string; // NoteSection.id
+  /** Case-insensitive regexes matched against PYQ question text. */
+  match: string[];
+}
+
+export interface ChapterNotes {
+  chapterId: string;
+  name: string;
+  subject: "Physics" | "Chemistry" | "Mathematics" | "Biology";
+  cls: "Class11" | "Class12";
+  exams: ("JEE" | "NEET")[];
+  /** Where the facts were checked. */
+  source: string;
+  /** Short intro: why the chapter matters, what it builds on. */
+  intro: string;
+  /** Minutes to read, rough. */
+  readMinutes: number;
+  sections: NoteSection[];
+  formulaSheet: FormulaSheetItem[];
+  flashcards: Flashcard[];
+  pyqTopics: PyqTopic[];
+  /** Checked by an independent review pass, with what it changed. */
+  review?: { checkedBy: string; date: string; corrections: number };
+}
+
+/** Generated by scripts/build_notes_pyq_stats.py. */
+export interface ChapterPyqStats {
+  chapterId: string;
+  total: number;
+  jee: number;
+  neet: number;
+  byYear: { year: number; jee: number; neet: number }[];
+  topics: { label: string; section: string; count: number }[];
+}

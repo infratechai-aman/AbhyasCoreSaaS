@@ -1,0 +1,2077 @@
+{
+ "chapterId": "surface_chemistry",
+ "name": "Surface Chemistry",
+ "subject": "Chemistry",
+ "cls": "Class12",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Chemistry Class 12, Part I, Chapter 5 (pre-2023 rationalisation); NCERT Chemistry Class 11, Part II, Unit 8 (Chromatography)",
+ "intro": "Surface Chemistry studies the boundary where two phases meet—why gases stick to solids, why catalysts speed up industrial reactions, and why colloids behave differently from true solutions. Although the standalone chapter was removed in the 2023 NCERT rationalisation, its concepts drive **140+ PYQs** in our bank, including active JEE/NEET topics like chromatography and practical colloid preparation.",
+ "readMinutes": 42,
+ "sections": [
+  {
+   "id": "adsorption-basics",
+   "title": "Adsorption, absorption and surface thermodynamics",
+   "summary": "Why molecules accumulate at an interface, how adsorption differs from absorption, and why ΔH and ΔS are both negative.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The standalone **Surface Chemistry** unit was removed from the 2023 rationalised NCERT Class 12 textbook and trimmed from the rationalised 2024+ NEET/JEE Main theory list. However, **adsorption chromatography**, **practical sol preparation**, and **autocatalysis** remain actively tested, and older JEE/NEET papers test the entire chapter heavily."
+    },
+    {
+     "type": "definition",
+     "term": "Interface",
+     "text": "The boundary separating two bulk phases, written with a hyphen or slash (such as solid–gas or solid/liquid). Gases mix completely in all proportions, so there is ==no interface between two gases==."
+    },
+    {
+     "type": "definition",
+     "term": "Adsorption",
+     "text": "The ==accumulation of molecular species at the surface== rather than in the bulk of a solid or liquid. The substance concentrating at the surface is the **adsorbate**, and the material providing the surface is the **adsorbent**."
+    },
+    {
+     "type": "text",
+     "text": "Removing an adsorbed substance from a surface is called **desorption** (done by heating or lowering pressure). When both adsorption and bulk absorption happen together, the process is called **sorption**—for example, dyeing cotton fibres or taking up $\\text{H}_2$ in $\\text{Pd}$. Adsorption of gases specifically onto metal surfaces is often termed **occlusion**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"adsorption-basics-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker><marker id=\"adsorption-basics-bal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker></defs><text x=\"87\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Adsorption</text><rect x=\"37\" y=\"68\" width=\"100\" height=\"95\" fill=\"#64748b\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"52\" cy=\"61\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"72\" cy=\"61\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"92\" cy=\"61\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"112\" cy=\"61\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"128\" cy=\"61\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"30\" cy=\"88\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"30\" cy=\"115\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"30\" cy=\"142\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"144\" cy=\"88\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"144\" cy=\"115\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"144\" cy=\"142\" r=\"4\" fill=\"#4f46e5\" /><text x=\"87\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Surface only</text><text x=\"87\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Bulk stays empty</text><text x=\"250\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Absorption</text><rect x=\"200\" y=\"68\" width=\"100\" height=\"95\" fill=\"#64748b\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"220\" cy=\"88\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"250\" cy=\"88\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"280\" cy=\"88\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"220\" cy=\"115\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"250\" cy=\"115\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"280\" cy=\"115\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"220\" cy=\"142\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"250\" cy=\"142\" r=\"4\" fill=\"#0284c7\" /><circle cx=\"280\" cy=\"142\" r=\"4\" fill=\"#0284c7\" /><text x=\"250\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Uniform in bulk</text><text x=\"250\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Bulk phenomenon</text><text x=\"412\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Residual forces</text><line x1=\"355\" y1=\"76\" x2=\"470\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"412\" cy=\"76\" r=\"5\" fill=\"#db2777\" /><line x1=\"412\" y1=\"76\" x2=\"382\" y2=\"76\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-arr)\" /><line x1=\"412\" y1=\"76\" x2=\"442\" y2=\"76\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-arr)\" /><line x1=\"412\" y1=\"76\" x2=\"412\" y2=\"106\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-arr)\" /><circle cx=\"412\" cy=\"148\" r=\"5\" fill=\"#059669\" /><line x1=\"412\" y1=\"148\" x2=\"412\" y2=\"124\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-bal)\" /><line x1=\"412\" y1=\"148\" x2=\"412\" y2=\"172\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-bal)\" /><line x1=\"412\" y1=\"148\" x2=\"388\" y2=\"148\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-bal)\" /><line x1=\"412\" y1=\"148\" x2=\"436\" y2=\"148\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#adsorption-basics-bal)\" /><text x=\"412\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Net inward pull</text><text x=\"412\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Bulk balanced</text></svg>",
+     "caption": "Adsorption concentrates molecules at the interface because surface particles experience unbalanced inward forces.",
+     "alt": "Three panels comparing surface adsorption, uniform bulk absorption, and unbalanced inward forces on a surface molecule versus balanced forces in the bulk."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Adsorption",
+      "points": [
+       "**Surface phenomenon**; high concentration at interface",
+       "Fast initially, slows down and reaches equilibrium",
+       "Water vapour on **silica gel**",
+       "$\\text{NH}_3$ gas on **charcoal**; ink colour on chalk surface"
+      ]
+     },
+     "right": {
+      "title": "Absorption",
+      "points": [
+       "**Bulk phenomenon**; uniform distribution throughout",
+       "Proceeds at a steady uniform rate throughout",
+       "Water vapour by **anhydrous $\\text{CaCl}_2$**",
+       "$\\text{NH}_3$ gas in **water**; water soaking inside a chalk stick"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "NCERT's favourite trap: **silica gel adsorbs** moisture (used inside instrument boxes to prevent corrosion), whereas **anhydrous $\\text{CaCl}_2$ absorbs** moisture to form a bulk hydrate. Dipping white chalk in blue ink adsorbs dye on the outer surface while water is absorbed deep into the core."
+    },
+    {
+     "type": "text",
+     "text": "**Mechanism and thermodynamics.** Inside the bulk of a solid or liquid, forces on a particle cancel in every direction. At the surface, particles have ==unbalanced residual attractive forces== pulling them inward. When adsorbate molecules bind to the surface, these residual forces decrease and **surface energy decreases**, releasing heat."
+    },
+    {
+     "type": "formula",
+     "label": "Thermodynamics of spontaneous adsorption",
+     "tex": "\\begin{gathered}\\Delta H < 0, \\quad \\Delta S < 0 \\\\[4pt] \\Delta G = \\Delta H - T\\Delta S < 0 \\\\[4pt] \\Longrightarrow |\\Delta H| > |T\\Delta S|\\end{gathered}",
+     "note": "Adsorption is exothermic ($\\Delta H < 0$) and the freedom of adsorbate decreases ($\\Delta S < 0$). Because $\\Delta S$ is negative, $-T\\Delta S$ is positive; adsorption can be spontaneous only when $\\Delta H$ is sufficiently negative."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "As adsorption proceeds, residual surface forces **decrease** (they do not increase), so **$\\Delta H$ becomes less and less negative**. When $\\Delta H$ becomes equal to $T\\Delta S$, $\\Delta G = 0$ and ==adsorption equilibrium== is reached."
+    }
+   ]
+  },
+  {
+   "id": "physisorption-chemisorption",
+   "title": "Physisorption, chemisorption and factors affecting adsorption",
+   "summary": "Van der Waals vs chemical bonding at surfaces, activation barriers, and why easily liquefiable gases adsorb most.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Depending on the force holding the adsorbate on the solid surface, adsorption is of two kinds: **physisorption** (physical adsorption, held by weak **van der Waals forces**) and **chemisorption** (chemical adsorption, held by **covalent or ionic chemical bonds**)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"physisorption-chemisorption-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"64\" y1=\"250\" x2=\"64\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#physisorption-chemisorption-arr)\" /><line x1=\"64\" y1=\"150\" x2=\"455\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"52\" y=\"34\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">PE</text><text x=\"52\" y=\"155\" text-anchor=\"end\" font-size=\"14\" fill=\"#64748b\">0</text><text x=\"448\" y=\"138\" text-anchor=\"end\" font-size=\"14\" fill=\"#64748b\">Distance r →</text><path d=\"M 224 62 Q 232 94 242 114\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"4,3\" /><path d=\"M 242 114 C 260 150 285 178 315 178 C 350 178 390 152 450 150\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 122 48 C 128 175 138 226 155 226 C 182 226 212 126 242 114 C 268 103 330 88 450 86\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"242\" cy=\"114\" r=\"3.5\" fill=\"#0f172a\" /><line x1=\"155\" y1=\"226\" x2=\"82\" y2=\"226\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><line x1=\"88\" y1=\"150\" x2=\"88\" y2=\"224\" stroke=\"#db2777\" stroke-width=\"1.5\" marker-end=\"url(#physisorption-chemisorption-arr)\" /><text x=\"96\" y=\"194\" font-size=\"14\" fill=\"#db2777\">ΔHc</text><line x1=\"242\" y1=\"114\" x2=\"282\" y2=\"114\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><line x1=\"276\" y1=\"150\" x2=\"276\" y2=\"116\" stroke=\"#db2777\" stroke-width=\"1.5\" marker-end=\"url(#physisorption-chemisorption-arr)\" /><text x=\"284\" y=\"136\" font-size=\"14\" fill=\"#db2777\">Ea</text><line x1=\"315\" y1=\"178\" x2=\"424\" y2=\"178\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><line x1=\"418\" y1=\"150\" x2=\"418\" y2=\"176\" stroke=\"#0284c7\" stroke-width=\"1.5\" marker-end=\"url(#physisorption-chemisorption-arr)\" /><text x=\"426\" y=\"170\" font-size=\"14\" fill=\"#0284c7\">ΔHp</text><text x=\"315\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Physisorption</text><text x=\"155\" y=\"254\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Chemisorption</text></svg>",
+     "caption": "Potential energy profiles (Lennard-Jones model): physisorption dips into a shallow well (−ΔHp) with no barrier; crossing onto the deep chemisorption well (−ΔHc) requires activation energy Ea at the crossover.",
+     "alt": "Potential energy versus distance Lennard-Jones graph showing a shallow physisorption well with no activation barrier intersecting a deep chemisorption curve at activation barrier Ea."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "Physisorption",
+      "Chemisorption"
+     ],
+     "rows": [
+      [
+       "Force involved",
+       "Weak van der Waals forces",
+       "Strong chemical bonds (covalent / ionic)"
+      ],
+      [
+       "Specificity",
+       "Not specific (any gas adsorbs)",
+       "Highly specific (requires chemical affinity)"
+      ],
+      [
+       "Reversibility",
+       "Reversible ($P$ up or $T$ down)",
+       "Usually irreversible"
+      ],
+      [
+       "Layer thickness",
+       "Multimolecular layers at high $P$",
+       "Unimolecular layer (monolayer only)"
+      ],
+      [
+       "Enthalpy magnitude ($|\\Delta H_{\\text{ads}}|$)",
+       "Low: $20\\text{–}40\\ \\text{kJ mol}^{-1}$",
+       "High: $80\\text{–}240\\ \\text{kJ mol}^{-1}$"
+      ],
+      [
+       "Activation energy",
+       "No appreciable $E_a$ needed",
+       "Often high $E_a$ needed"
+      ],
+      [
+       "Temperature effect",
+       "Decreases steadily as $T$ rises",
+       "Rises with $T$ first, then falls"
+      ],
+      [
+       "Dependence on gas",
+       "Depends on $T_c$ (liquefiability)",
+       "Depends on ability to react with surface"
+      ]
+     ],
+     "caption": "Side-by-side comparison of physisorption and chemisorption (NCERT Class 12; both are exothermic with ΔH < 0)"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Temperature crossover:** Because chemisorption needs activation energy ($E_a$), it is sometimes called *activated adsorption*. Heating can convert physisorption into chemisorption: $\\text{H}_2$ is physisorbed as intact molecules on $\\text{Ni}$ at low $T$, then ==chemisorbed as $\\text{H}$ atoms== at higher $T$."
+    },
+    {
+     "type": "panels",
+     "title": "Four factors controlling gas adsorption on a solid",
+     "items": [
+      {
+       "title": "Surface area",
+       "points": [
+        "Extent increases with **specific surface area**",
+        "Finely divided metals, activated charcoal and silica gel adsorb strongly"
+       ],
+       "icon": "atom"
+      },
+      {
+       "title": "Nature of gas",
+       "points": [
+        "==Higher critical temperature $T_c$== means stronger van der Waals attraction",
+        "Easily liquefiable gases adsorb much more"
+       ],
+       "icon": "flask"
+      },
+      {
+       "title": "Pressure",
+       "points": [
+        "Increases with pressure at constant $T$",
+        "Approaches saturation plateau at very high $P$"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Temperature",
+       "points": [
+        "Physisorption is exothermic: raising $T$ **lowers** extent",
+        "Chemisorption rises to a peak before falling"
+       ],
+       "icon": "thermometer"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Gas",
+      "$T_c$ (K)",
+      "Vol. adsorbed (mL/g charcoal)"
+     ],
+     "rows": [
+      [
+       "$\\text{SO}_2$",
+       "$430$",
+       "$380$"
+      ],
+      [
+       "$\\text{NH}_3$",
+       "$406$",
+       "$181$"
+      ],
+      [
+       "$\\text{CO}_2$",
+       "$304$",
+       "$48$"
+      ],
+      [
+       "$\\text{CH}_4$",
+       "$190$",
+       "$16.2$"
+      ],
+      [
+       "$\\text{CO}$",
+       "$133$",
+       "$9.3$"
+      ],
+      [
+       "$\\text{N}_2$",
+       "$126$",
+       "$8.0$"
+      ],
+      [
+       "$\\text{H}_2$",
+       "$33$",
+       "$4.5$"
+      ]
+     ],
+     "caption": "Higher critical temperature Tc gives stronger physisorption on 1 g activated charcoal at 15 °C (also compare Cl₂ at Tc = 417 K > H₂S at Tc = 373 K)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "When gases such as $\\text{O}_2$, $\\text{CO}$ and $\\text{H}_2$ are placed in a closed vessel containing charcoal, adsorption reduces the number of free gas molecules, so **total pressure decreases smoothly with time** to an equilibrium value. Between gases at fixed temperature, rank extent of physisorption strictly in order of $T_c$: $$\\text{O}_2\\ (154\\ \\text{K}) > \\text{N}_2\\ (126\\ \\text{K}) > \\text{H}_2\\ (33\\ \\text{K}) > \\text{He}\\ (5.3\\ \\text{K})$$"
+    }
+   ]
+  },
+  {
+   "id": "isotherms-freundlich",
+   "title": "Adsorption curves and the Freundlich isotherm",
+   "summary": "Isotherms, isobars, isosteres, and using the Freundlich equation and its log-log plot.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The extent of adsorption is written as $x/m$, where $x$ is the mass (or volume measured at fixed $T, P$, e.g., STP, or moles) of gas adsorbed and $m$ is the mass of the adsorbent. Keeping one variable fixed gives three standard adsorption curves:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Adsorption isotherm:** $x/m = f(p)$ at constant temperature $T$.",
+      "**Adsorption isobar:** $x/m = f(T)$ at constant pressure $p$.",
+      "**Adsorption isostere:** $p = f(T)$ at constant extent of adsorption $x/m$."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Relations such as $x/m = p \\times T$ are invalid: adsorption cannot be simultaneously proportional to both $p$ and $T$ (raising $T$ lowers physisorption!)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 265\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"isotherms-freundlich-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><text x=\"136\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Adsorption isotherms</text><line x1=\"52\" y1=\"205\" x2=\"52\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-arr)\" /><line x1=\"52\" y1=\"205\" x2=\"230\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-arr)\" /><text x=\"38\" y=\"46\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">x/m</text><text x=\"232\" y=\"224\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">p</text><path d=\"M 52 205 Q 85 75 218 58\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 52 205 Q 92 108 218 92\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 52 205 Q 102 142 218 130\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"224\" y=\"63\" font-size=\"14\" fill=\"#4f46e5\">T₁</text><text x=\"224\" y=\"97\" font-size=\"14\" fill=\"#0284c7\">T₂</text><text x=\"224\" y=\"135\" font-size=\"14\" fill=\"#059669\">T₃</text><text x=\"140\" y=\"246\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">T₁ &lt; T₂ &lt; T₃</text><text x=\"392\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Adsorption isobars</text><line x1=\"310\" y1=\"205\" x2=\"310\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-arr)\" /><line x1=\"310\" y1=\"205\" x2=\"482\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-arr)\" /><text x=\"298\" y=\"46\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">x/m</text><text x=\"482\" y=\"224\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">T</text><path d=\"M 318 60 Q 370 140 472 178\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 318 185 Q 354 62 388 62 Q 425 62 472 145\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"392\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Chemisorption</text><text x=\"395\" y=\"246\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Blue: Physisorption</text></svg>",
+     "caption": "Left: physisorption decreases as T rises, so the highest curve corresponds to the lowest temperature T₁. Right: physisorption isobar falls steadily while chemisorption peaks first.",
+     "alt": "Two side-by-side graphs: Freundlich isotherms at T1 less than T2 less than T3, and physisorption versus chemisorption isobars."
+    },
+    {
+     "type": "definition",
+     "term": "Freundlich adsorption isotherm (1909)",
+     "text": "An empirical relation linking the quantity of gas adsorbed per unit mass of solid adsorbent to equilibrium pressure $p$ at a fixed temperature:"
+    },
+    {
+     "type": "formula",
+     "label": "Freundlich adsorption isotherm",
+     "tex": "\\begin{gathered}\\frac{x}{m} = k\\,p^{1/n} \\\\[4pt] \\log_{10}\\left(\\frac{x}{m}\\right) = \\log_{10} k + \\frac{1}{n}\\log_{10} p\\end{gathered}",
+     "where": [
+      {
+       "symbol": "x",
+       "meaning": "mass (or volume) of gas adsorbed",
+       "unit": "g (or mL)"
+      },
+      {
+       "symbol": "m",
+       "meaning": "mass of solid adsorbent",
+       "unit": "g"
+      },
+      {
+       "symbol": "k, n",
+       "meaning": "constants depending on adsorbent, gas and $T$"
+      }
+     ],
+     "note": "Here $n > 1$ ($0 < 1/n < 1$). Plotting $\\log(x/m)$ on the y-axis vs $\\log p$ on the x-axis gives a straight line with **slope $= 1/n$** and **y-intercept $= \\log k$**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"isotherms-freundlich-log-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><text x=\"140\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Pressure regimes</text><line x1=\"52\" y1=\"198\" x2=\"52\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-log-arr)\" /><line x1=\"52\" y1=\"198\" x2=\"230\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-log-arr)\" /><text x=\"40\" y=\"48\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">x/m</text><text x=\"232\" y=\"216\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">p</text><line x1=\"92\" y1=\"48\" x2=\"92\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"166\" y1=\"48\" x2=\"166\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 52 198 L 92 128 Q 125 84 166 76 L 222 76\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"70\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">∝ p¹</text><text x=\"129\" y=\"114\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">p^(1/n)</text><text x=\"194\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">∝ p⁰</text><text x=\"166\" y=\"216\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">ps</text><text x=\"140\" y=\"242\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">0 &lt; 1/n &lt; 1 (moderate p)</text><text x=\"394\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Log–log linear plot</text><line x1=\"308\" y1=\"198\" x2=\"308\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-log-arr)\" /><line x1=\"308\" y1=\"198\" x2=\"480\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#isotherms-freundlich-log-arr)\" /><text x=\"298\" y=\"48\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">log(x/m)</text><text x=\"468\" y=\"216\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">log p</text><line x1=\"308\" y1=\"152\" x2=\"468\" y2=\"72\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"308\" cy=\"152\" r=\"4\" fill=\"#4f46e5\" /><text x=\"298\" y=\"157\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">log k</text><polyline points=\"368,122 428,122 428,92\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><text x=\"408\" y=\"146\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Slope = 1/n</text></svg>",
+     "caption": "Left: three pressure regions of the Freundlich isotherm (∝ p¹, ∝ p^(1/n), and saturation ∝ p⁰ above ps). Right: straight line of log(x/m) vs log p with slope 1/n and y-intercept log k.",
+     "alt": "Left: Freundlich curve divided into low-pressure linear, moderate-pressure curved, and high-pressure flat saturation regions. Right: straight line of log(x/m) versus log p with intercept log k and slope 1/n."
+    },
+    {
+     "type": "panels",
+     "title": "Three pressure regimes of the Freundlich curve",
+     "items": [
+      {
+       "title": "Low pressure",
+       "points": [
+        "$x/m \\propto p^{1}$ ($1/n = 1$)",
+        "Straight-line rise through origin"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Moderate pressure",
+       "points": [
+        "$x/m \\propto p^{1/n}$ ($0 < 1/n < 1$)",
+        "Probable NCERT range: $0.1\\text{–}0.5$"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "High pressure ($p \\ge p_s$)",
+       "points": [
+        "$x/m \\propto p^{0}$ ($1/n = 0$)",
+        "Independent of pressure (saturation)"
+       ],
+       "icon": "atom"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Temperature ordering on isotherms:** At any fixed pressure $p$, physisorption is greatest at the lowest temperature. Therefore, ==the topmost isotherm always belongs to the lowest temperature== ($T_1 < T_2 < T_3$ if $T_1$ is on top). Freundlich's equation is purely empirical: with a fixed $n$, $x/m = k\\,p^{1/n}$ would keep rising without bound as $p \\to \\infty$, so it **fails at very high pressures** (where real adsorption levels off into a $p^0$ saturation plateau)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "When two pressure–adsorption pairs are given at the same temperature, eliminate $k$ directly using the ratio $$\\frac{(x/m)_2}{(x/m)_1} = \\left(\\frac{p_2}{p_1}\\right)^{1/n}$$ In log–log graph questions, note that physically $0 \\le 1/n \\le 1$, though some JEE problems give slope $= 2$ or $3$ purely as a straight-line reading exercise: always read **slope directly as $1/n$** and **$k = 10^{\\text{intercept}}$**. Also note: plotting $x/m$ vs $p^{1/n}$ gives a straight line through the origin with slope $k$, and $\\ln(x/m)$ vs $\\ln p$ is likewise linear with slope $1/n$."
+    },
+    {
+     "type": "example",
+     "title": "Log–log plot calculation",
+     "question": "For adsorption of a gas on charcoal at $298\\ \\text{K}$, the plot of $\\log_{10}(x/m)$ ($x$ in mg, $m$ in g) vs $\\log_{10}(p/\\text{bar})$ is linear with slope $0.5$ and y-intercept $0.6021$. Find $x/m$ at $p = 4\\ \\text{bar}$. (Given $\\log_{10} 4 = 0.6021$.)",
+     "steps": [
+      "From $$\\log_{10}\\left(\\frac{x}{m}\\right) = \\log_{10} k + \\frac{1}{n}\\log_{10} p$$ we read $\\frac{1}{n} = 0.5$ and $\\log_{10} k = 0.6021 \\implies k = 4$.",
+      "Substitute $p = 4\\ \\text{bar}$ into $x/m = k\\,p^{1/n}$:",
+      "$$\\frac{x}{m} = 4 \\times (4)^{0.5} = 4 \\times 2 = 8\\ \\text{mg g}^{-1}$$"
+     ],
+     "answer": "$x/m = 8\\ \\text{mg g}^{-1}$"
+    },
+    {
+     "type": "example",
+     "title": "Two-point Freundlich ratio",
+     "question": "A gas obeys the Freundlich isotherm on $1\\ \\text{g}$ of silica gel at $273\\ \\text{K}$. It adsorbs $12.0\\ \\text{mL}$ at $100\\ \\text{mmHg}$ and $18.0\\ \\text{mL}$ at $200\\ \\text{mmHg}$. Calculate $1/n$ and the volume adsorbed at $400\\ \\text{mmHg}$.",
+     "steps": [
+      "Using the ratio form: $$\\frac{18.0}{12.0} = \\left(\\frac{200}{100}\\right)^{1/n} \\implies 1.5 = 2^{1/n}$$",
+      "Take $\\log_{10}$: $\\dfrac{1}{n} = \\dfrac{\\log_{10} 1.5}{\\log_{10} 2} = \\dfrac{0.1761}{0.3010} \\approx 0.585$.",
+      "Going from $200$ to $400\\ \\text{mmHg}$ doubles the pressure again, multiplying adsorbed volume by $2^{1/n} = 1.5$: $$V = 18.0 \\times 1.5 = 27.0\\ \\text{mL}$$"
+     ],
+     "answer": "$1/n \\approx 0.585$, and volume adsorbed at $400\\ \\text{mmHg}$ is $27.0\\ \\text{mL}$."
+    },
+    {
+     "type": "example",
+     "title": "Finding n from pressure scaling",
+     "question": "When the pressure of a gas over charcoal is tripled, the mass adsorbed per gram of charcoal becomes $9$ times its initial value. Determine $n$ in the Freundlich relation $x/m = kp^{1/n}$.",
+     "steps": [
+      "Write the ratio for tripling pressure ($p_2 = 3p_1$):",
+      "$$9 = \\left(\\frac{3p_1}{p_1}\\right)^{1/n} = 3^{1/n}$$",
+      "Since $9 = 3^2$, we have $\\dfrac{1}{n} = 2 \\implies n = 0.5$."
+     ],
+     "answer": "$n = 0.5$"
+    }
+   ]
+  },
+  {
+   "id": "langmuir-solution-monolayer",
+   "title": "Langmuir isotherm, adsorption from solution and monolayers",
+   "summary": "Kinetic derivation of Langmuir's monolayer isotherm, solution-phase adsorption, fatty acid film thickness and industrial uses.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Langmuir adsorption isotherm (1916)** gives a theoretical equation for chemisorption or monolayer physisorption based on four assumptions: (1) the solid surface has a fixed number of identical, uniform binding sites; (2) each site holds at most one molecule (**monolayer**); (3) adsorbed molecules do not interact laterally; and (4) dynamic equilibrium holds between adsorption and desorption."
+    },
+    {
+     "type": "text",
+     "text": "Let $\\theta$ be the fraction of surface sites occupied at pressure $p$, leaving fraction $(1-\\theta)$ vacant. The rate of adsorption is $R_a = k_a p (1-\\theta)$ and the rate of desorption is $R_d = k_d\\theta$. At equilibrium, $k_a p(1-\\theta) = k_d\\theta$. Defining $b = k_a/k_d$ gives $\\theta = \\dfrac{bp}{1+bp}$, and since $x/m \\propto \\theta$:"
+    },
+    {
+     "type": "formula",
+     "label": "Langmuir adsorption isotherm",
+     "tex": "\\begin{gathered}\\frac{x}{m} = \\frac{a\\,p}{1 + b\\,p} \\\\[4pt] \\frac{p}{x/m} = \\frac{1}{a} + \\frac{b}{a}\\,p\\end{gathered}",
+     "where": [
+      {
+       "symbol": "a, b",
+       "meaning": "constants at fixed $T$; $b = k_a/k_d$ and saturation $x/m = a/b$"
+      }
+     ],
+     "note": "At very low pressure ($bp \\ll 1$), $x/m \\approx ap \\propto p^1$. At high pressure ($bp \\gg 1$), $x/m \\approx a/b$ (monolayer saturation, $\\propto p^0$). Alternatively, $\\dfrac{1}{x/m} = \\dfrac{b}{a} + \\dfrac{1}{a\\,p}$ gives slope $1/a$ and intercept $b/a$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"langmuir-solution-monolayer-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><text x=\"136\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Langmuir isotherm</text><line x1=\"54\" y1=\"195\" x2=\"54\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#langmuir-solution-monolayer-arr)\" /><line x1=\"54\" y1=\"195\" x2=\"228\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#langmuir-solution-monolayer-arr)\" /><text x=\"42\" y=\"48\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">x/m</text><text x=\"228\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">p</text><line x1=\"54\" y1=\"70\" x2=\"225\" y2=\"70\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"142\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Saturation (a/b)</text><polyline points=\"54,195 74,148 94,127 124,110 164,99 219,91\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"92\" y=\"174\" font-size=\"14\" fill=\"#4f46e5\">∝ p</text><text x=\"176\" y=\"120\" font-size=\"14\" fill=\"#4f46e5\">∝ p⁰</text><text x=\"385\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Linear plot</text><line x1=\"300\" y1=\"195\" x2=\"300\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#langmuir-solution-monolayer-arr)\" /><line x1=\"300\" y1=\"195\" x2=\"472\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#langmuir-solution-monolayer-arr)\" /><text x=\"292\" y=\"48\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">p/(x/m)</text><text x=\"472\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">p</text><line x1=\"300\" y1=\"155\" x2=\"462\" y2=\"68\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"300\" cy=\"155\" r=\"4\" fill=\"#db2777\" /><text x=\"290\" y=\"160\" text-anchor=\"end\" font-size=\"14\" fill=\"#db2777\">1/a</text><text x=\"398\" y=\"144\" font-size=\"14\" fill=\"#4f46e5\">Slope = b/a</text></svg>",
+     "caption": "Langmuir isotherm smoothly saturates to monolayer capacity a/b; plotting p/(x/m) vs p yields a straight line with intercept 1/a and slope b/a.",
+     "alt": "Left: Langmuir hyperbolic saturation curve of x/m versus p approaching a/b. Right: linearised plot of p/(x/m) versus p."
+    },
+    {
+     "type": "text",
+     "text": "**Adsorption from solution phase.** Solids also adsorb solutes from solution (e.g., acetic acid or litmus dye shaken with charcoal; $\\text{Mg(OH)}_2$ precipitate turns blue by adsorbing magneson reagent). Extent increases with surface area and solute concentration, depends on the nature of adsorbent and adsorbate, decreases with rising temperature, and obeys the solution Freundlich equation ==with equilibrium concentration $C$ replacing pressure $p$==:"
+    },
+    {
+     "type": "formula",
+     "label": "Freundlich equation for solutions",
+     "tex": "\\frac{x}{m} = k\\,C^{1/n}",
+     "note": "In numerical problems, find moles adsorbed as $(C_{\\text{initial}} - C_{\\text{final}}) \\times V_{\\text{solution}}$, convert to mass $x$, and divide by adsorbent mass $m$."
+    },
+    {
+     "type": "example",
+     "title": "Adsorption from solution",
+     "question": "$200\\ \\text{mL}$ of $0.40\\ \\text{M}$ acetic acid (molar mass $60\\ \\text{g mol}^{-1}$) is shaken with $1.5\\ \\text{g}$ of wood charcoal. After adsorption, the solution concentration becomes $0.25\\ \\text{M}$. Calculate the mass of acetic acid adsorbed per gram of charcoal.",
+     "steps": [
+      "Moles of acetic acid adsorbed $= (0.40 - 0.25)\\ \\text{mol L}^{-1} \\times 0.200\\ \\text{L} = 0.030\\ \\text{mol}$.",
+      "Mass adsorbed $x = 0.030 \\times 60 = 1.80\\ \\text{g}$.",
+      "Mass adsorbed per gram of charcoal: $$\\frac{x}{m} = \\frac{1.80}{1.5} = 1.20\\ \\text{g g}^{-1}$$"
+     ],
+     "answer": "$1.20\\ \\text{g}$ of acetic acid per gram of charcoal."
+    },
+    {
+     "type": "text",
+     "text": "**Unimolecular films (monolayers) on water.** When a long-chain fatty acid (such as stearic acid) dissolved in a volatile solvent like hexane is dropped onto water, the solvent evaporates and leaves a **one-molecule-thick monolayer** covering surface area $A$. Equating the fatty acid volume $V = m_{\\text{acid}}/\\rho$ to $A \\times h$ gives the monolayer thickness:"
+    },
+    {
+     "type": "formula",
+     "label": "Monolayer film thickness",
+     "tex": "h = \\frac{V}{A} = \\frac{m_{\\text{acid}}}{\\rho\\,A}",
+     "note": "Watch units carefully: if $\\rho$ is in $\\text{g cm}^{-3}$ and $A$ in $\\text{cm}^2$, $h$ comes out in $\\text{cm}$ ($1\\ \\text{cm} = 10^{-2}\\ \\text{m}$)."
+    },
+    {
+     "type": "example",
+     "title": "Thickness of a fatty acid monolayer",
+     "question": "$0.54\\ \\text{g}$ of a fatty acid (density $0.90\\ \\text{g cm}^{-3}$) is dissolved in $100\\ \\text{cm}^3$ of hexane. $10\\ \\text{mL}$ of this solution is added to water in a circular watch glass of radius $10\\ \\text{cm}$ ($\\pi = 3$), forming a monolayer after hexane evaporates. Find the height of the monolayer in metres.",
+     "steps": [
+      "Mass of fatty acid in $10\\ \\text{mL}$ solution $= 0.54 \\times \\dfrac{10}{100} = 0.054\\ \\text{g}$.",
+      "Volume of fatty acid $V = \\dfrac{0.054\\ \\text{g}}{0.90\\ \\text{g cm}^{-3}} = 0.060\\ \\text{cm}^3$.",
+      "Area of watch glass $A = \\pi r^2 = 3 \\times (10\\ \\text{cm})^2 = 300\\ \\text{cm}^2$.",
+      "Monolayer height: $$h = \\frac{0.060}{300} = 2.0\\times 10^{-4}\\ \\text{cm} = 2.0\\times 10^{-6}\\ \\text{m}$$"
+     ],
+     "answer": "$2.0\\times 10^{-6}\\ \\text{m}$"
+    },
+    {
+     "type": "text",
+     "text": "**Ten key applications of adsorption (NCERT):**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Production of high vacuum:** Charcoal cools and adsorbs remaining gas traces after a vacuum pump finishes.",
+      "**Gas masks:** Activated charcoal selectively adsorbs toxic gases (e.g., $\\text{Cl}_2$, phosgene) in mines and labs.",
+      "**Control of humidity:** **Silica gel** and **alumina gel** adsorb moisture from air.",
+      "**Decolourisation of solutions:** Animal charcoal removes coloured impurities from raw cane sugar solutions.",
+      "**Heterogeneous catalysis:** Gaseous reactants adsorb onto solid catalysts (Fe in Haber, Ni in oil hydrogenation).",
+      "**Separation of inert gases (Dewar's method):** Coconut charcoal adsorbs $\\text{Ar}, \\text{Kr}, \\text{Xe}$ to different extents at different low temperatures.",
+      "**Curing diseases:** Several drugs kill bacteria by adsorbing onto their surface.",
+      "**Froth floatation process:** Low-grade sulphide ores adsorb pine oil while silica gangue is wetted by water.",
+      "**Adsorption indicators:** Dyes like **eosin** and **fluorescein** adsorb onto silver halide precipitates at the titration endpoint, changing colour.",
+      "**Chromatographic analysis:** Differential adsorption separates complex mixtures (covered next)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chromatography",
+   "title": "Chromatography: adsorption and partition",
+   "summary": "Column, thin layer (TLC) and paper chromatography—how polarity, adsorbents and Rf values work.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Chromatography is an application of differential adsorption (NCERT Surface Chemistry) and remains a ==high-weightage current JEE/NEET topic== under Organic Purification and Practical Chemistry."
+    },
+    {
+     "type": "text",
+     "text": "First introduced by M. Tswett (1906) to separate plant pigments, **chromatography** separates components of a mixture by distributing them between two phases: a **stationary phase** (fixed solid or supported liquid) and a **mobile phase** (liquid or gas moving over it). Depending on the principle, it splits into **adsorption chromatography** and **partition chromatography**."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Adsorption chromatography",
+      "points": [
+       "Principle: **differential adsorption** on a solid surface",
+       "Stationary phase: finely divided solid adsorbent (**silica gel** $\\text{SiO}_2$ or **alumina** $\\text{Al}_2\\text{O}_3$)",
+       "Examples: **Column chromatography** (packed over a cotton or glass-wool plug), **Thin Layer Chromatography (TLC)** (~$0.2\\ \\text{mm}$ adsorbent layer on a glass plate / chromaplate)"
+      ]
+     },
+     "right": {
+      "title": "Partition chromatography",
+      "points": [
+       "Principle: **continuous differential partitioning** between two liquids (or liquid and gas)",
+       "Stationary phase: ==thin film of liquid== on an inert solid support (NOT a solid adsorbent)",
+       "Example: **Paper chromatography** (stationary phase is **water trapped in paper pores**, not cellulose)"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 270\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"115\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">TLC plate</text><rect x=\"55\" y=\"38\" width=\"115\" height=\"192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"55\" y1=\"60\" x2=\"170\" y2=\"60\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"178\" y=\"65\" font-size=\"14\" fill=\"#0284c7\">Solvent front</text><line x1=\"55\" y1=\"204\" x2=\"170\" y2=\"204\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"178\" y=\"209\" font-size=\"14\" fill=\"#64748b\">Baseline</text><circle cx=\"112\" cy=\"96\" r=\"8\" fill=\"#059669\" fill-opacity=\"0.35\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"178\" y=\"101\" font-size=\"14\" fill=\"#059669\">A (high Rf)</text><circle cx=\"112\" cy=\"160\" r=\"8\" fill=\"#db2777\" fill-opacity=\"0.35\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"178\" y=\"165\" font-size=\"14\" fill=\"#db2777\">B (low Rf)</text><text x=\"112\" y=\"252\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Silica gel plate</text><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Column</text><rect x=\"315\" y=\"42\" width=\"50\" height=\"158\" fill=\"#64748b\" fill-opacity=\"0.10\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><polyline points=\"315,200 333,222 333,240\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><polyline points=\"365,200 347,222 347,240\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"317\" y=\"72\" width=\"46\" height=\"18\" fill=\"#db2777\" fill-opacity=\"0.35\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"374\" y=\"86\" font-size=\"14\" fill=\"#db2777\">B (polar)</text><rect x=\"317\" y=\"152\" width=\"46\" height=\"18\" fill=\"#059669\" fill-opacity=\"0.35\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"374\" y=\"166\" font-size=\"14\" fill=\"#059669\">A elutes 1st</text></svg>",
+     "caption": "On polar silica gel or alumina, non-polar A adsorbs weakly, travels higher on TLC (high Rf) and elutes first from a column; polar B adsorbs strongly (low Rf).",
+     "alt": "Left: TLC plate showing spot A near solvent front and spot B near baseline. Right: column chromatography showing band B held near the top and band A eluting at the bottom."
+    },
+    {
+     "type": "formula",
+     "label": "Retardation factor (Rf)",
+     "tex": "R_f = \\frac{\\begin{gathered}\\text{Distance moved} \\\\ \\text{by substance} \\\\ \\text{from baseline}\\end{gathered}}{\\begin{gathered}\\text{Distance moved} \\\\ \\text{by solvent front} \\\\ \\text{from baseline}\\end{gathered}}",
+     "note": "$R_f$ is **dimensionless** (no cm or m units), lies in **$0 \\le R_f \\le 1$**, and changes with mobile-phase solvent, adsorbent and method."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "**Baseline trap (JEE Main 2024):** Always measure distances **from the baseline** where the spot was applied, NOT from the bottom edge of the TLC plate or paper. If a diagram gives spot heights $h_1, h_2$ from the bottom edge and the baseline sits at height $h_0$, subtract $h_0$ first: $R_f(\\text{B})/R_f(\\text{A}) = (h_2 - h_0)/(h_1 - h_0)$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Polarity and elution rule (polar stationary phase like silica gel / alumina):** ==Higher $R_f$ means weaker adsorption==, lower polarity, higher solubility in a non-polar mobile phase, and **earlier elution** in column chromatography. Separation does **not** depend on the physical state of the pure solid/liquid sample."
+    },
+    {
+     "type": "text",
+     "text": "**Spotting colourless compounds on a TLC plate.** Spots are visualised by: (1) placing the developed plate under **UV light** (for fluorescent compounds); (2) keeping the plate in a closed jar with **solid iodine ($\\text{I}_2$)** crystals (organic spots adsorb $\\text{I}_2$ and turn brown); or (3) **spraying a suitable reagent** (such as ninhydrin for amino acids). Visualisation agents are ==never added to the mobile phase==."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Aluminium reacts with $\\text{NaOH}$ to give soluble $\\text{Na}[\\text{Al(OH)}_4]$ and gelatinous $\\text{Al(OH)}_3$ on neutralisation; strong heating yields **$\\text{Al}_2\\text{O}_3$**, a classic column/TLC adsorbent. Also remember: in **paper chromatography**, the stationary phase is **water held in paper pores**, not the paper sheet itself!"
+    },
+    {
+     "type": "example",
+     "title": "TLC Rf and column elution order",
+     "question": "On a silica-gel TLC plate, the solvent front moves $8.0\\ \\text{cm}$ from the baseline. Component $P$ moves $2.4\\ \\text{cm}$ and component $Q$ moves $6.0\\ \\text{cm}$. Find $R_f(P)$, $R_f(Q)$, the ratio $R_f(Q)/R_f(P)$, and state which elutes first in a silica-gel column.",
+     "steps": [
+      "$R_f(P) = \\dfrac{2.4}{8.0} = 0.30$ and $R_f(Q) = \\dfrac{6.0}{8.0} = 0.75$.",
+      "Ratio: $\\dfrac{R_f(Q)}{R_f(P)} = \\dfrac{0.75}{0.30} = 2.5$.",
+      "Since $Q$ has the higher $R_f$, it is adsorbed more weakly on polar silica gel and **elutes first**."
+     ],
+     "answer": "$R_f(P) = 0.30$, $R_f(Q) = 0.75$, ratio $= 2.5$, and $Q$ elutes first."
+    }
+   ]
+  },
+  {
+   "id": "catalysis-types",
+   "title": "Catalysis: homogeneous, heterogeneous and autocatalysis",
+   "summary": "How catalysts lower Ea without altering equilibrium, promoters vs poisons, homogeneous vs heterogeneous reactions and autocatalysis.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Catalyst (Berzelius, 1835)",
+     "text": "A substance that alters the rate of a chemical reaction while remaining **chemically and quantitatively unchanged** at the end of the reaction. A **positive catalyst** speeds up the reaction by lowering activation energy $E_a$; a **negative catalyst (inhibitor)** slows it down."
+    },
+    {
+     "type": "text",
+     "text": "**Promoters** enhance a catalyst's activity (e.g., $\\text{Mo}$ or $\\text{K}_2\\text{O}/\\text{Al}_2\\text{O}_3$ promotes $\\text{Fe}$ in Haber's process). **Catalytic poisons** destroy activity by blocking active sites (e.g., $\\text{As}_2\\text{O}_3$ poisons $\\text{Pt}$ in Contact process; **Lindlar's catalyst** is $\\text{Pd}/\\text{BaSO}_4$ or **partially deactivated palladised charcoal** ($\\text{Pd}/\\text{C}$) poisoned by quinoline or sulphur to stop alkyne reduction at a *cis*-alkene)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 265\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"catalysis-types-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"55\" y1=\"225\" x2=\"55\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#catalysis-types-arr)\" /><line x1=\"55\" y1=\"225\" x2=\"455\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#catalysis-types-arr)\" /><text x=\"44\" y=\"34\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">PE</text><text x=\"255\" y=\"250\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reaction coordinate</text><line x1=\"70\" y1=\"150\" x2=\"130\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"100\" y=\"138\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reactants</text><line x1=\"345\" y1=\"192\" x2=\"415\" y2=\"192\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"380\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Products</text><line x1=\"130\" y1=\"150\" x2=\"428\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"415\" y1=\"192\" x2=\"428\" y2=\"192\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><path d=\"M 130 150 C 175 150 195 52 240 52 C 285 52 305 192 345 192\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 130 150 C 175 150 195 104 240 104 C 285 104 305 192 345 192\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"6,4\" /><line x1=\"232\" y1=\"150\" x2=\"232\" y2=\"53\" stroke=\"#db2777\" stroke-width=\"1.5\" marker-end=\"url(#catalysis-types-arr)\" /><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Uncatalysed</text><text x=\"224\" y=\"84\" text-anchor=\"end\" font-size=\"14\" fill=\"#db2777\">Ea</text><line x1=\"248\" y1=\"150\" x2=\"248\" y2=\"105\" stroke=\"#059669\" stroke-width=\"1.5\" marker-end=\"url(#catalysis-types-arr)\" /><text x=\"256\" y=\"136\" font-size=\"14\" fill=\"#059669\">Ea'</text><line x1=\"422\" y1=\"150\" x2=\"422\" y2=\"190\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#catalysis-types-arr)\" /><text x=\"432\" y=\"176\" font-size=\"14\" fill=\"#4f46e5\">ΔH</text></svg>",
+     "caption": "A positive catalyst lowers both forward and reverse activation energies equally without changing ΔH, ΔG or the equilibrium composition.",
+     "alt": "Reaction energy profile showing uncatalysed peak Ea in pink and lower catalysed dashed peak Ea' in green, with identical reactant and product energies and unchanged ΔH."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "A catalyst **cannot** alter $\\Delta H$, $\\Delta G$, $\\Delta S$, the equilibrium constant $K$, or the equilibrium yield (e.g. $\\text{SO}_3$ yield in $2\\text{SO}_2 + \\text{O}_2 \\rightleftharpoons 2\\text{SO}_3$); it only lets the system reach equilibrium faster. Nor can a catalyst start a thermodynamically non-spontaneous reaction ($\\Delta G > 0$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Homogeneous catalysis",
+      "points": [
+       "Reactants and catalyst are in the **same phase**",
+       "Lead chamber: $2\\text{SO}_2 + \\text{O}_2 \\xrightarrow{\\text{NO(g)}} 2\\text{SO}_3$",
+       "Ozone breakdown: $\\text{O}_3(\\text{g})$ with $\\text{NO(g)}$",
+       "Cane sugar / ester hydrolysis by $\\text{H}^+(\\text{aq})$",
+       "**Wilkinson's catalyst**: $[(\\text{Ph}_3\\text{P})_3\\text{RhCl}]$"
+      ]
+     },
+     "right": {
+      "title": "Heterogeneous catalysis",
+      "points": [
+       "Reactants and catalyst are in **different phases**",
+       "Contact process: $\\text{SO}_2 + \\text{O}_2 \\xrightarrow{\\text{V}_2\\text{O}_5\\text{(s)}}$",
+       "Haber process: $\\text{N}_2 + 3\\text{H}_2 \\xrightarrow{\\text{Fe(s)}} 2\\text{NH}_3$",
+       "Ostwald process: $\\text{NH}_3 + \\text{O}_2 \\xrightarrow{\\text{Pt–Rh(s)}}$",
+       "Vegetable oil hydrogenation ($\\text{Ni}$); **Ziegler–Natta** ($\\text{TiCl}_4 + \\text{Et}_3\\text{Al}$)"
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "term": "Autocatalysis",
+     "text": "When ==one of the products formed in the reaction itself acts as a catalyst==, the rate starts slow and then accelerates sharply once enough product accumulates."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Practical titration trap (JEE Main 2025):** In **oxalic acid vs $\\text{KMnO}_4$** (in dil. $\\text{H}_2\\text{SO}_4$), the mixture is heated to **$60^\\circ\\text{C}$** initially to form $\\text{Mn}^{2+}$ ($\\text{MnSO}_4$), which then acts as an **autocatalyst** to speed up the reaction. In **Ferrous Ammonium Sulphate (FAS, Mohr's salt) vs $\\text{KMnO}_4$**, **no heating** is done because $\\text{Fe}^{2+}$ reacts instantly in cold and heating would oxidise $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$ by atmospheric $\\text{O}_2$."
+    },
+    {
+     "type": "text",
+     "text": "**Other standard catalysts to recognise in JEE/NEET:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Water-gas shift reaction:** oxidises $\\text{CO}$ to $\\text{CO}_2$ over $\\text{FeCrO}_4$ at $673\\ \\text{K}$: $$\\text{CO(g)} + \\text{H}_2\\text{O(g)} \\xrightarrow{\\text{FeCrO}_4,\\ 673\\ \\text{K}} \\text{CO}_2\\text{(g)} + \\text{H}_2\\text{(g)}$$",
+      "**Hydrogen + halogens:** $\\text{H}_2$ combines explosively with $\\text{F}_2$, smoothly in light with $\\text{Cl}_2$, on heating with $\\text{Br}_2$, and ==requires a catalyst ($\\text{Pt}$) with $\\text{I}_2$==.",
+      "**Negative catalysis:** Glycerol or acetanilide retards $\\text{H}_2\\text{O}_2$ decomposition; $\\text{CHCl}_3$ oxidation to phosgene is suppressed by adding 1% ethanol."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heterogeneous-theory-zeolites",
+   "title": "Adsorption theory, activity, selectivity and zeolites",
+   "summary": "The 5-step mechanism on solid surfaces, why Group 7–9 metals peak in hydrogenation, CO + H2 selectivity and ZSM-5.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Modern **adsorption theory of heterogeneous catalysis** combines the older adsorption theory and the intermediate compound formation theory. Catalysis happens at **active centres**—surface atoms at edges, cracks and peaks with free residual valencies."
+    },
+    {
+     "type": "text",
+     "text": "**Five steps of heterogeneous catalysis (in exact NCERT order):**"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Diffusion of reactants** to the surface of the catalyst.",
+      "**Adsorption** of reactant molecules onto the catalyst surface (forming loose chemical bonds).",
+      "**Occurrence of chemical reaction** on the surface through formation of an **activated intermediate**.",
+      "**Desorption** of product molecules from the surface, regenerating active sites for fresh reactants.",
+      "**Diffusion of reaction products** away from the catalyst surface."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"heterogeneous-theory-zeolites-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><text x=\"65\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">1. Adsorb</text><rect x=\"15\" y=\"135\" width=\"100\" height=\"32\" fill=\"#64748b\" fill-opacity=\"0.18\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"48\" cy=\"72\" r=\"9\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"82\" cy=\"72\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.25\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"48\" y=\"77\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">A</text><text x=\"82\" y=\"77\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">B</text><line x1=\"48\" y1=\"86\" x2=\"48\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#heterogeneous-theory-zeolites-arr)\" /><line x1=\"82\" y1=\"86\" x2=\"82\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#heterogeneous-theory-zeolites-arr)\" /><text x=\"65\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Reactants bind</text><text x=\"188\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">2. Intermediate</text><rect x=\"138\" y=\"135\" width=\"100\" height=\"32\" fill=\"#64748b\" fill-opacity=\"0.18\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"170\" cy=\"126\" r=\"9\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"206\" cy=\"126\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.25\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"170\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">A</text><text x=\"206\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">B</text><line x1=\"179\" y1=\"126\" x2=\"197\" y2=\"126\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"3,2\" /><text x=\"188\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Surface bond</text><text x=\"312\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">3. Product</text><rect x=\"262\" y=\"135\" width=\"100\" height=\"32\" fill=\"#64748b\" fill-opacity=\"0.18\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"300\" cy=\"122\" r=\"9\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"322\" cy=\"122\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.25\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"300\" y=\"127\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">A</text><text x=\"322\" y=\"127\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">B</text><text x=\"312\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">A–B formed</text><text x=\"435\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">4. Desorb</text><rect x=\"385\" y=\"135\" width=\"100\" height=\"32\" fill=\"#64748b\" fill-opacity=\"0.18\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"424\" cy=\"68\" r=\"9\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"446\" cy=\"68\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.25\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"424\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">A</text><text x=\"446\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">B</text><line x1=\"435\" y1=\"126\" x2=\"435\" y2=\"86\" stroke=\"#059669\" stroke-width=\"1.5\" marker-end=\"url(#heterogeneous-theory-zeolites-arr)\" /><text x=\"435\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Sites freed</text></svg>",
+     "caption": "Modern adsorption theory: reactants diffuse and adsorb, react via a surface intermediate, and product A–B desorbs leaving the catalyst unchanged.",
+     "alt": "Four sequential panels illustrating adsorption of reactants A and B onto active catalyst sites, intermediate surface complex formation, product A-B formation, and desorption freeing the sites."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The **reactants** diffuse to the solid catalyst surface—the solid catalyst does **not** diffuse over the reactants! Because step 4 regenerates active sites for reuse, a small mass of catalyst suffices to transform huge quantities of reactants; this theory also naturally explains **promoters** (create more active sites) and **poisons** (preferentially block active sites)."
+    },
+    {
+     "type": "text",
+     "text": "**Activity of solid catalysts.** Activity depends on the strength of **chemisorption**. Reactants must bind strongly enough to become activated, yet **not so strongly** that they become immobilised and block other reactant molecules. For **hydrogenation reactions**, catalytic activity increases from ==Group 5 to Group 11 metals, peaking at Group 7–9 elements==."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Classic JEE Assertion–Reason trap: hydrogenation activity peaks at Group 7–9 **NOT** because reactants are most strongly adsorbed there! Group 5–6 metals bind reactants *too* strongly (blocking desorption); Group 7–9 elements have **moderate, optimal** adsorption strength."
+    },
+    {
+     "type": "text",
+     "text": "**Selectivity of catalysts.** The ability of a catalyst to steer identical reactants towards a **particular product**. The classic NCERT triad starting from $\\text{CO}(\\text{g}) + \\text{H}_2(\\text{g})$:"
+    },
+    {
+     "type": "formula",
+     "label": "Selectivity of solid catalysts with CO + H2",
+     "tex": "\\begin{gathered}\\text{CO}(\\text{g}) + 3\\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Ni}} \\text{CH}_4(\\text{g}) + \\text{H}_2\\text{O}(\\text{g}) \\\\[6pt] \\text{CO}(\\text{g}) + 2\\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Cu}/\\text{ZnO}-\\text{Cr}_2\\text{O}_3} \\text{CH}_3\\text{OH}(\\text{g}) \\\\[6pt] \\text{CO}(\\text{g}) + \\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Cu}} \\text{HCHO}(\\text{g})\\end{gathered}"
+    },
+    {
+     "type": "definition",
+     "term": "Shape-selective catalysis (zeolites)",
+     "text": "Catalytic reactions governed by the ==pore structure of the catalyst and the size of reactant and product molecules==. **Zeolites** are honeycomb-like microporous **aluminosilicates** with a 3D $\\text{Al}-\\text{O}-\\text{Si}$ network (pore size **$260\\text{–}740\\ \\text{pm}$**), heated in vacuum before use to drive off water of hydration."
+    },
+    {
+     "type": "text",
+     "text": "The most famous industrial zeolite catalyst is **ZSM-5** (*Zeolite Sieve of Molecular Porosity 5*), used in the petrochemical industry to convert **alcohols directly into gasoline (petrol)** by dehydrating them into a mixture of hydrocarbons."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Process",
+      "Equation",
+      "Catalyst & conditions"
+     ],
+     "rows": [
+      [
+       "Haber's process",
+       "$\\text{N}_2 + 3\\text{H}_2 \\rightarrow 2\\text{NH}_3$",
+       "Finely divided **Fe**; promoter **Mo** (or $\\text{Fe}_x\\text{O}_y + \\text{K}_2\\text{O} + \\text{Al}_2\\text{O}_3$); $723\\text{–}773\\ \\text{K}$, $200\\ \\text{bar}$"
+      ],
+      [
+       "Ostwald's process",
+       "$4\\text{NH}_3 + 5\\text{O}_2 \\rightarrow 4\\text{NO} + 6\\text{H}_2\\text{O}$",
+       "**Pt–Rh** gauze ($500\\ \\text{K}$, $9\\ \\text{bar}$ — p-Block) or **platinised asbestos** ($573\\ \\text{K}$ — Ch 5 Table 5.3)"
+      ],
+      [
+       "Contact process",
+       "$2\\text{SO}_2 + \\text{O}_2 \\rightarrow 2\\text{SO}_3$",
+       "**$\\text{V}_2\\text{O}_5$** (or platinised asbestos); $673\\text{–}723\\ \\text{K}$"
+      ],
+      [
+       "Oil hydrogenation",
+       "Vegetable oil $+ \\text{H}_2 \\rightarrow$ ghee",
+       "Finely divided **Ni**; $473\\ \\text{K}$"
+      ]
+     ],
+     "caption": "Must-memorise industrial catalytic processes (NCERT Table 5.3 + oil hydrogenation from Section 5.2.1)"
+    }
+   ]
+  },
+  {
+   "id": "enzyme-catalysis",
+   "title": "Enzyme catalysis and biochemical catalysts",
+   "summary": "Globular protein catalysts, NCERT's eight named enzymatic reactions, optimal T and pH, coenzymes and lock-and-key mechanism.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Enzymes",
+     "text": "Complex nitrogenous organic compounds (**globular proteins** of high molecular mass) produced by living plants and animals that catalyse biochemical reactions in colloidal aqueous media."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Enzyme",
+      "Source",
+      "Reaction catalysed"
+     ],
+     "rows": [
+      [
+       "**Invertase**",
+       "Yeast",
+       "Sucrose $\\rightarrow$ Glucose $+$ Fructose"
+      ],
+      [
+       "**Zymase**",
+       "Yeast",
+       "Glucose $\\rightarrow$ $2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$"
+      ],
+      [
+       "**Diastase**",
+       "Malt",
+       "Starch $\\rightarrow$ Maltose"
+      ],
+      [
+       "**Maltase**",
+       "Yeast",
+       "Maltose $\\rightarrow$ $2\\,\\text{Glucose}$"
+      ],
+      [
+       "**Urease**",
+       "Soyabean",
+       "Urea $+ \\text{H}_2\\text{O} \\rightarrow 2\\,\\text{NH}_3 + \\text{CO}_2$"
+      ],
+      [
+       "**Pepsin**",
+       "Stomach",
+       "Proteins $\\rightarrow$ Peptides (acidic medium)"
+      ],
+      [
+       "**Trypsin**",
+       "Intestine",
+       "Proteins $\\rightarrow$ Amino acids (alkaline)"
+      ],
+      [
+       "**Lactobacilli** (bacterial enzymes)",
+       "Bacteria",
+       "Milk $\\rightarrow$ Curd"
+      ]
+     ],
+     "caption": "All NCERT enzyme-catalysed reactions to memorise"
+    },
+    {
+     "type": "mnemonic",
+     "title": "yeast fermentation pathway",
+     "key": "Si-G-Z-E (Sweet Invertase, Glucose Zymase Ethanol)",
+     "expansion": "**S**ucrose + **I**nvertase $\\rightarrow$ **G**lucose $\\rightarrow$ (**Z**ymase) $\\rightarrow$ **E**thanol $+\\ \\text{CO}_2$; **D**iastase breaks starch to **M**altose, **M**altase breaks maltose to **G**lucose.",
+     "color": "yellow"
+    },
+    {
+     "type": "panels",
+     "title": "Key characteristics of enzyme catalysis",
+     "items": [
+      {
+       "title": "Extreme efficiency",
+       "points": [
+        "One molecule transforms up to **$10^6$** substrate molecules per minute",
+        "Drastically lowers $E_a$ (e.g., sucrose hydrolysis: acid-catalysed $\\sim 107 \\rightarrow$ invertase $\\sim 36\\ \\text{kJ mol}^{-1}$)"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "Strict specificity",
+       "points": [
+        "One enzyme acts on one substrate/reaction",
+        "Urease hydrolyses urea, **not** methylurea"
+       ],
+       "icon": "atom"
+      },
+      {
+       "title": "Optimum temperature",
+       "points": [
+        "Maximum rate at **$298\\text{–}310\\ \\text{K}$** (human body **$310\\ \\text{K}$** / $37^\\circ\\text{C}$)",
+        "Activity falls and enzyme denatures above $\\sim 320\\ \\text{K}$"
+       ],
+       "icon": "thermometer"
+      },
+      {
+       "title": "Optimum pH & cofactors",
+       "points": [
+        "Most enzymes peak at **pH $5\\text{–}7$** (pepsin at $\\text{pH} \\approx 2$)",
+        "**Coenzymes** (vitamins) & metal ions ($\\text{Na}^+, \\text{Mn}^{2+}, \\text{Co}^{2+}, \\text{Cu}^{2+}$) activate enzymes"
+       ],
+       "icon": "flask"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Mechanism (Lock-and-Key).** Enzymes have surface cavities lined with active groups ($-\\text{NH}_2$, $-\\text{COOH}$, $-\\text{SH}$, $-\\text{OH}$). Only a substrate of complementary shape fits into the cavity like a key into a lock, forming an activated complex ($ES$) that decomposes into product and releases the enzyme:"
+    },
+    {
+     "type": "formula",
+     "label": "Enzyme catalysis mechanism",
+     "tex": "\\text{E} + \\text{S} \\rightleftharpoons [\\text{ES}]^{\\ddagger} \\longrightarrow \\text{E} + \\text{P}",
+     "note": "Inhibitors or poisons bind to the same active functional groups and reduce or destroy catalytic activity."
+    }
+   ]
+  },
+  {
+   "id": "colloids-classification",
+   "title": "The colloidal state and classification of colloids",
+   "summary": "Particle size 1–1000 nm, crystalloid vs colloid, and the 8 physical-state dispersion classes including NCERT's solid sol trap.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Thomas Graham (1861) divided solutes into **crystalloids** (diffuse rapidly through parchment membranes, e.g., sugar, $\\text{NaCl}$) and **colloids** (from Greek *kolla* = glue, diffuse slowly, e.g., starch, gelatin). We now know ==colloid is not a substance, it is a state of matter== determined by particle size: $\\text{NaCl}$ behaves as a crystalloid in water but a colloid in benzene; soap acts as a crystalloid in alcohol and a colloid in water."
+    },
+    {
+     "type": "definition",
+     "term": "Colloidal system",
+     "text": "A heterogeneous two-phase mixture containing a **dispersed phase** (particles of diameter **$1\\text{–}1000\\ \\text{nm}$**, i.e., $10^{-9}\\text{–}10^{-6}\\ \\text{m}$ or $10\\text{–}10^4\\ \\text{Å}$) distributed in a continuous **dispersion medium**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"52\" width=\"135\" height=\"42\" fill=\"#059669\" fill-opacity=\"0.15\" stroke=\"#059669\" stroke-width=\"2\" /><rect x=\"165\" y=\"52\" width=\"150\" height=\"42\" fill=\"#4f46e5\" fill-opacity=\"0.15\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"315\" y=\"52\" width=\"135\" height=\"42\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"97\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#059669\">True solution</text><text x=\"97\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">&lt; 1 nm</text><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#4f46e5\">Colloid</text><text x=\"240\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">1–1000 nm</text><text x=\"382\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#d97706\">Suspension</text><text x=\"382\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">&gt; 1000 nm</text><text x=\"97\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Passes filter</text><text x=\"97\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Passes membrane</text><text x=\"97\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Homogeneous</text><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Passes filter</text><text x=\"240\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Stops at membrane</text><text x=\"240\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Shows Tyndall</text><text x=\"382\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Stops at filter</text><text x=\"382\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">Settles fast</text><text x=\"382\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Visible to eye</text></svg>",
+     "caption": "Size range and filtration behaviour: colloids pass through ordinary filter paper but are retained by parchment or animal membranes.",
+     "alt": "Scale showing True solution below 1 nm, Colloid 1 to 1000 nm, and Suspension above 1000 nm, along with filter paper and membrane permeability."
+    },
+    {
+     "type": "text",
+     "text": "Subdividing a $1\\ \\text{cm}$ cube ($6\\ \\text{cm}^2$ area) into colloidal cubes of edge $10^{-7}\\ \\text{m}$ swells total surface area to $60\\ \\text{m}^2$—this huge area explains the reactivity and adsorptive power of colloids. Colloids are named after their dispersion medium: **hydrosol/aquasol** (water), **alcosol** (alcohol), **benzosol** (benzene), and **aerosol** (air/gas)."
+    },
+    {
+     "type": "text",
+     "text": "Because two gases always form a homogeneous mixture, there are **only 8 physical-state colloidal combinations** (never gas-in-gas)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Dispersed phase",
+      "Dispersion medium",
+      "Type of colloid",
+      "NCERT examples"
+     ],
+     "rows": [
+      [
+       "Solid",
+       "Solid",
+       "**Solid sol**",
+       "Coloured glasses, **gem stones**"
+      ],
+      [
+       "Solid",
+       "Liquid",
+       "**Sol**",
+       "**Paints**, **cell fluids**, gold sol"
+      ],
+      [
+       "Solid",
+       "Gas",
+       "**Aerosol**",
+       "**Smoke**, **dust**"
+      ],
+      [
+       "Liquid",
+       "Solid",
+       "**Gel**",
+       "**Cheese**, **butter**, **jellies**"
+      ],
+      [
+       "Liquid",
+       "Liquid",
+       "**Emulsion**",
+       "**Milk**, **hair cream**, cod liver oil"
+      ],
+      [
+       "Liquid",
+       "Gas",
+       "**Aerosol**",
+       "**Fog**, **mist**, **cloud**, **insecticide sprays**"
+      ],
+      [
+       "Gas",
+       "Solid",
+       "**Solid sol**",
+       "**Pumice stone**, **foam rubber**"
+      ],
+      [
+       "Gas",
+       "Liquid",
+       "**Foam**",
+       "**Froth**, **whipped cream**, **soap lather**"
+      ]
+     ],
+     "caption": "All eight colloidal dispersion types and exact NCERT examples (Table 5.4)"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Watch two classic exam traps from this table: (1) **Pumice stone** and **foam rubber** (gas in solid) are called **solid sol** in NCERT (not solid foam—tested directly in NEET 2023 and JEE 2021!). (2) Contrast **smoke** (solid in gas) and **fog/cloud** (liquid in gas) with true solutions like **alloys** (solid in solid) and **amalgams** (liquid Hg in solid metal)."
+    },
+    {
+     "type": "example",
+     "title": "Counting colloids by dispersion medium",
+     "question": "How many of the following colloids have a **liquid** as the dispersion medium: gemstones, smoke, cheese, paints, milk, fog, froth, butter, whipped cream?",
+     "steps": [
+      "Identify (dispersed phase in dispersion medium) for each:",
+      "Gemstones (solid in solid), smoke (solid in gas), cheese (liquid in solid), **paints** (solid in **liquid**), **milk** (liquid in **liquid**), fog (liquid in gas), **froth** (gas in **liquid**), butter (liquid in solid), **whipped cream** (gas in **liquid**).",
+      "Count the systems with liquid dispersion medium: paints, milk, froth, whipped cream."
+     ],
+     "answer": "$4$ colloidal systems have liquid as the dispersion medium."
+    }
+   ]
+  },
+  {
+   "id": "lyophilic-lyophobic-micelles",
+   "title": "Lyophilic, lyophobic and associated colloids (micelles)",
+   "summary": "Solvation stability of lyophilic sols, egg-albumin prep, macromolecular vs multimolecular colloids, CMC, reverse micelles and cleansing action.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Based on attraction between the dispersed phase and dispersion medium, sols are classed as **lyophilic** (solvent-loving) or **lyophobic** (solvent-hating)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Lyophilic sols",
+      "points": [
+       "Examples: **starch**, **gum**, **gelatin**, **egg albumin**, rubber",
+       "Formed directly by mixing/warming; **reversible**",
+       "==Very stable due to extensive solvation==; need no trace electrolyte",
+       "Viscosity **much higher** than medium; surface tension lower",
+       "Coagulated only by large electrolyte + dehydrating solvent; weak Tyndall"
+      ]
+     },
+     "right": {
+      "title": "Lyophobic sols",
+      "points": [
+       "Examples: **Au, Ag**, **$\\text{Fe(OH)}_3$**, **$\\text{As}_2\\text{S}_3$**, **$\\text{CdS}$**",
+       "Need special chemical/dispersion methods; **irreversible**",
+       "Unstable; require trace electrolyte for charge stability",
+       "Viscosity and surface tension **nearly equal** to medium",
+       "Easily coagulated by tiny electrolyte, heating or shaking; **strong Tyndall**"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two frequent PYQ traps on lyophilic sols: (1) Their **viscosity is much greater than water**, NOT of the same order as water. (2) To prepare an **egg-albumin lyophilic sol**, break the egg carefully, transfer ONLY the **transparent egg white** (never boil it and never use the yellow yolk!) into **$5\\%$ (w/v) aqueous $\\text{NaCl}$** saline solution and stir well."
+    },
+    {
+     "type": "panels",
+     "title": "Classification by particle type",
+     "items": [
+      {
+       "title": "Multimolecular",
+       "points": [
+        "Thousands of small atoms/molecules ($< 1\\ \\text{nm}$) held by **van der Waals forces**",
+        "Examples: **gold sol**, **sulphur ($\\text{S}_8$) sol** (usually lyophobic)"
+       ],
+       "icon": "atom"
+      },
+      {
+       "title": "Macromolecular",
+       "points": [
+        "Single giant molecules already in $1\\text{–}1000\\ \\text{nm}$ range",
+        "Natural: **starch**, cellulose, proteins, enzymes; Synthetic: polythene, nylon (mostly lyophilic)"
+       ],
+       "icon": "cable"
+      },
+      {
+       "title": "Associated (micelles)",
+       "points": [
+        "Act as normal strong electrolytes at low concentration",
+        "Aggregate above **CMC** and **Kraft temperature ($T_k$)** to form **micelles**"
+       ],
+       "icon": "droplet"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Kraft temperature (Tk) and CMC",
+     "text": "Micelles form only above a minimum temperature called the **Kraft temperature ($T_k$)** and above a minimum concentration called the **Critical Micelle Concentration (CMC)**. For common soaps, $\\text{CMC} \\approx 10^{-4}\\text{–}10^{-3}\\ \\text{mol L}^{-1}$. Below the CMC, soap stays unassociated and ==cannot clean greasy clothes==."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"lyophilic-lyophobic-micelles-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><text x=\"86\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Normal micelle</text><line x1=\"86\" y1=\"112\" x2=\"86\" y2=\"72\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"86\" cy=\"66\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"86\" y2=\"152\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"86\" cy=\"158\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"46\" y2=\"112\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"40\" cy=\"112\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"126\" y2=\"112\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"132\" cy=\"112\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"58\" y2=\"84\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"53\" cy=\"79\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"114\" y2=\"84\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"119\" cy=\"79\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"58\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"53\" cy=\"145\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"86\" y1=\"112\" x2=\"114\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"119\" cy=\"145\" r=\"6\" fill=\"#4f46e5\" /><text x=\"86\" y=\"196\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">In water (polar)</text><text x=\"86\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Heads out, tails in</text><text x=\"246\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Reverse micelle</text><circle cx=\"246\" cy=\"112\" r=\"10\" fill=\"#0284c7\" fill-opacity=\"0.25\" /><circle cx=\"246\" cy=\"90\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"246\" y1=\"85\" x2=\"246\" y2=\"58\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"246\" cy=\"134\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"246\" y1=\"139\" x2=\"246\" y2=\"166\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"224\" cy=\"112\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"219\" y1=\"112\" x2=\"192\" y2=\"112\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"268\" cy=\"112\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"273\" y1=\"112\" x2=\"300\" y2=\"112\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"96\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"227\" y1=\"93\" x2=\"208\" y2=\"74\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"262\" cy=\"96\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"265\" y1=\"93\" x2=\"284\" y2=\"74\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"128\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"227\" y1=\"131\" x2=\"208\" y2=\"150\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"262\" cy=\"128\" r=\"5\" fill=\"#4f46e5\" /><line x1=\"265\" y1=\"131\" x2=\"284\" y2=\"150\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"246\" y=\"196\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">In toluene (non-polar)</text><text x=\"246\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Heads in, tails out</text><text x=\"418\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Break at CMC</text><line x1=\"352\" y1=\"180\" x2=\"352\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#lyophilic-lyophobic-micelles-arr)\" /><line x1=\"352\" y1=\"180\" x2=\"486\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#lyophilic-lyophobic-micelles-arr)\" /><line x1=\"414\" y1=\"48\" x2=\"414\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><polyline points=\"356,56 414,72 478,128\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><polyline points=\"356,110 414,164 478,164\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"446\" y=\"82\" font-size=\"14\" fill=\"#db2777\">Λm</text><text x=\"372\" y=\"152\" font-size=\"14\" fill=\"#059669\">γ</text><text x=\"414\" y=\"200\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">CMC</text><text x=\"475\" y=\"200\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">c</text></svg>",
+     "caption": "Normal micelles in water orient ionic heads outward; reverse micelles in non-polar solvents turn ionic heads inward. Molar conductivity Λm and surface tension γ show sharp kinks at CMC.",
+     "alt": "Three panels showing normal micelle in water, reverse micelle in toluene, and a graph of molar conductivity and surface tension breaking sharply at the CMC."
+    },
+    {
+     "type": "text",
+     "text": "**Soap micelles and cleansing action.** Sodium stearate ($\\text{C}_{17}\\text{H}_{35}\\text{COO}^-\\text{Na}^+$) has a hydrophobic hydrocarbon tail ($\\text{C}_{17}\\text{H}_{35}-$) and a hydrophilic polar head ($-\\text{COO}^-$). In water, ~100 ions cluster with tails inside and $-\\text{COO}^-$ heads outside. On oily clothes, the tails dissolve into the grease droplet while the negative heads stick out into water, pulling the droplet off as a stabilised emulsion that washes away."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Thermodynamics of micellisation (JEE PYQ):** Unlike adsorption ($\\Delta H_{\\text{ads}} < 0,\\ \\Delta S_{\\text{ads}} < 0$), micelle formation in water at ambient temperature is ==endothermic ($\\Delta H_{\\text{mic}} > 0$)==! It is spontaneous ($\\Delta G_{\\text{mic}} < 0$) because structuring of water around free hydrophobic tails breaks up, causing a large positive entropy change ($\\Delta S_{\\text{mic}} > 0$)."
+    }
+   ]
+  },
+  {
+   "id": "preparation-purification",
+   "title": "Preparation and purification of colloidal solutions",
+   "summary": "Chemical synthesis, Bredig's arc dispersion, peptization mechanism, and dialysis, electrodialysis and ultrafiltration.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Method",
+      "Reaction",
+      "Sol obtained"
+     ],
+     "rows": [
+      [
+       "Double decomposition",
+       "$\\text{As}_2\\text{O}_3 + 3\\text{H}_2\\text{S} \\rightarrow \\text{As}_2\\text{S}_3 + 3\\text{H}_2\\text{O}$",
+       "Yellow $\\text{As}_2\\text{S}_3$ sol"
+      ],
+      [
+       "Oxidation",
+       "$\\text{SO}_2 + 2\\text{H}_2\\text{S} \\rightarrow 3\\text{S} + 2\\text{H}_2\\text{O}$",
+       "Sulphur sol"
+      ],
+      [
+       "Reduction",
+       "$2\\text{AuCl}_3 + 3\\text{HCHO} + 3\\text{H}_2\\text{O}$ $\\rightarrow$ $2\\text{Au} + 3\\text{HCOOH} + 6\\text{HCl}$",
+       "Red/purple Au sol"
+      ],
+      [
+       "Hydrolysis",
+       "$\\text{FeCl}_3 + 3\\text{H}_2\\text{O}$ $\\xrightarrow{\\text{boil}}$ $\\text{Fe(OH)}_3 + 3\\text{HCl}$ (similarly $\\text{AlCl}_3 \\xrightarrow{\\text{boil}} \\text{Al(OH)}_3$ sol)",
+       "Brick-red $\\text{Fe(OH)}_3$ / white $\\text{Al(OH)}_3$ sol"
+      ]
+     ],
+     "caption": "Four chemical preparation routes for lyophobic sols (NCERT)"
+    },
+    {
+     "type": "text",
+     "text": "**Bredig's Arc Method (electrical disintegration).** Used to prepare metal sols ($\\text{Au}$, $\\text{Ag}$, $\\text{Pt}$). An electric arc is struck between two rods of the metal immersed in ice-cooled water containing a trace of $\\text{KOH}$ stabiliser. The intense heat vaporises the metal, which immediately condenses into colloidal-size particles—combining **dispersion and condensation**."
+    },
+    {
+     "type": "definition",
+     "term": "Peptization",
+     "text": "The process of converting a ==freshly prepared precipitate into a colloidal sol== by shaking it with the dispersion medium in the presence of a small amount of a suitable electrolyte called the **peptizing agent**."
+    },
+    {
+     "type": "text",
+     "text": "During peptization, the precipitate preferentially adsorbs one type of ion (usually a common ion) from the electrolyte, acquires a net positive or negative charge, and breaks apart by electrostatic repulsion into colloidal particles. Examples: fresh $\\text{Fe(OH)}_3$ ppt $+\\ \\text{FeCl}_3$ $\\rightarrow$ positive $[\\text{Fe(OH)}_3]\\text{Fe}^{3+}$ sol; $\\text{AgCl}$ ppt $+\\ \\text{AgNO}_3$ $\\rightarrow$ $[\\text{AgCl}]\\text{Ag}^+$ sol; $\\text{CdS}$ ppt $+\\ \\text{H}_2\\text{S}$ $\\rightarrow$ $[\\text{CdS}]\\text{S}^{2-}$ sol."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 264\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"preparation-purification-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><text x=\"125\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Bredig's arc method</text><rect x=\"45\" y=\"75\" width=\"160\" height=\"125\" fill=\"#0284c7\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"72\" y=\"92\" width=\"106\" height=\"92\" fill=\"#ffffff\" fill-opacity=\"0.6\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"56\" x2=\"119\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"3\" /><line x1=\"160\" y1=\"56\" x2=\"131\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"3\" /><polyline points=\"119,140 125,134 126,144 131,140\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"125\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">Metal electrodes</text><text x=\"125\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Arc</text><text x=\"125\" y=\"220\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Water + trace KOH (inner)</text><text x=\"125\" y=\"242\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Ice bath (outer cooling)</text><text x=\"370\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Electrodialysis</text><rect x=\"285\" y=\"75\" width=\"170\" height=\"125\" fill=\"#0284c7\" fill-opacity=\"0.08\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"304\" y1=\"86\" x2=\"304\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"3\" /><line x1=\"436\" y1=\"86\" x2=\"436\" y2=\"175\" stroke=\"#0284c7\" stroke-width=\"3\" /><path d=\"M 345 84 L 345 158 Q 370 182 395 158 L 395 84 Z\" fill=\"#4f46e5\" fill-opacity=\"0.12\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"343\" y1=\"128\" x2=\"314\" y2=\"128\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#preparation-purification-arr)\" /><line x1=\"397\" y1=\"128\" x2=\"426\" y2=\"128\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#preparation-purification-arr)\" /><text x=\"304\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Anode (+)</text><text x=\"436\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Cathode (−)</text><text x=\"370\" y=\"133\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Sol</text><text x=\"370\" y=\"222\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Parchment bag in water</text></svg>",
+     "caption": "Left: Bredig's arc vaporises metal electrodes in ice-cooled water. Right: electrodialysis speeds up removal of ionic impurities through a parchment bag.",
+     "alt": "Left: Bredig's arc setup with two metal electrodes sparking in a water beaker cooled by an ice bath. Right: electrodialysis tank with parchment bag between anode and cathode."
+    },
+    {
+     "type": "panels",
+     "title": "Three ways to purify colloidal solutions",
+     "items": [
+      {
+       "title": "Dialysis",
+       "points": [
+        "Dissolved true-solution ions/molecules diffuse out through **parchment paper**, **cellophane** or **animal membrane**",
+        "Colloidal particles stay inside (used in artificial kidney machines)"
+       ],
+       "icon": "droplet"
+      },
+      {
+       "title": "Electrodialysis",
+       "points": [
+        "Applying an **electric field** speeds up dialysis",
+        "Removes **ionic** impurities only (no effect on non-electrolytes like sugar or urea)"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "Ultrafiltration",
+       "points": [
+        "Ordinary filter paper soaked in **collodion** ($4\\%$ nitrocellulose in alcohol–ether), hardened with **formaldehyde**",
+        "Under pressure, solvent & electrolytes pass; colloid stays on filter"
+       ],
+       "icon": "flask"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Dialysis (colloid purification)",
+      "points": [
+       "Membrane (parchment / cellophane) lets **solvent AND dissolved small ions/molecules** pass",
+       "Retains only large **colloidal particles** ($1\\text{–}1000\\ \\text{nm}$)",
+       "Driven by concentration diffusion (or electric field in electrodialysis)"
+      ]
+     },
+     "right": {
+      "title": "Osmosis & Reverse Osmosis (Solutions)",
+      "points": [
+       "Semipermeable membrane (cellophane / parchment) lets ==only solvent molecules== pass",
+       "**Osmosis:** solvent flows towards the more concentrated solution",
+       "**Reverse osmosis:** applying pressure $p_1 > \\pi$ on the concentrated chamber ($c_1 > c_2$) forces solvent back towards the dilute/pure side"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "optical-kinetic-properties",
+   "title": "Colligative, optical and kinetic properties of colloids",
+   "summary": "Why colloids have tiny ΔTf and Π, the two conditions for the Tyndall effect, gold sol colours and Brownian motion.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Colligative properties ($\\Delta p,\\ \\Delta T_b,\\ \\Delta T_f,\\ \\Pi$).** Because each colloidal particle is a large aggregate of many molecules, the ==number of colloidal particles per litre is much smaller== than in a true solution of the **same mass concentration** ($\\text{g L}^{-1}$). Consequently, all four colligative properties of a colloid are **of a much smaller order** than those of a true solution."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch the sign of $\\Delta T_f$: because $\\Delta T_f$ is **smaller** for a colloid, the **freezing point** of a colloidal solution is **higher** (closer to $0^\\circ\\text{C}$) than a true solution of the same mass concentration—not lower! Meanwhile, **osmotic pressure ($\\Pi$)** is lower, though still large enough to measure molar masses of macromolecules."
+    },
+    {
+     "type": "definition",
+     "term": "Tyndall effect",
+     "text": "Scattering of a converging beam of light by colloidal particles in all directions, making the beam path visible as a bright **Tyndall cone** when viewed at **right angles** to the light path (observed by Faraday; studied by Tyndall; used in Zsigmondy's 1903 **ultramicroscope**)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"98\" width=\"50\" height=\"44\" fill=\"#d97706\" fill-opacity=\"0.2\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"45\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">Light</text><ellipse cx=\"100\" cy=\"120\" rx=\"8\" ry=\"38\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><rect x=\"140\" y=\"76\" width=\"100\" height=\"92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"280\" y=\"76\" width=\"120\" height=\"92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"106\" x2=\"100\" y2=\"88\" stroke=\"#d97706\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"134\" x2=\"100\" y2=\"152\" stroke=\"#d97706\" stroke-width=\"1.5\" /><line x1=\"100\" y1=\"88\" x2=\"280\" y2=\"112\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"100\" y1=\"152\" x2=\"280\" y2=\"128\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><polygon points=\"280,112 340,120 400,112 400,128 340,120 280,128\" fill=\"#4f46e5\" fill-opacity=\"0.22\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><circle cx=\"316\" cy=\"120\" r=\"2.5\" fill=\"#4f46e5\" /><circle cx=\"340\" cy=\"120\" r=\"3\" fill=\"#4f46e5\" /><circle cx=\"364\" cy=\"118\" r=\"2.5\" fill=\"#4f46e5\" /><circle cx=\"376\" cy=\"123\" r=\"2.5\" fill=\"#4f46e5\" /><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Viewed at 90°</text><ellipse cx=\"340\" cy=\"50\" rx=\"16\" ry=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"340\" cy=\"50\" r=\"3.5\" fill=\"#4f46e5\" /><text x=\"190\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">True solution</text><text x=\"190\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">No scattering</text><text x=\"340\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Colloidal sol</text><text x=\"340\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Tyndall cone</text></svg>",
+     "caption": "Tyndall effect: true solutions (urea, NaCl, glucose) remain dark, whereas colloidal sols (such as starch or lyophobic sols) scatter light into a bright cone viewed at 90°.",
+     "alt": "Light beam passing through a lens into a true solution with no scattering, then into a colloidal sol showing a bright Tyndall cone viewed from above at 90 degrees."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Two essential conditions for the Tyndall effect (repeated JEE/NEET PYQ):** (1) The **diameter** of the dispersed particles is ==not much smaller than the wavelength== of the light used; and (2) the **refractive indices** of the dispersed phase and dispersion medium **differ greatly in magnitude**. Consequently, **lyophobic sols** show a strong Tyndall effect while lyophilic sols show a weak one. Note also: Tyndall effect is **independent of particle charge**."
+    },
+    {
+     "type": "text",
+     "text": "**Colour of colloidal solutions.** Depends on the **wavelength of light scattered** by the dispersed particles (which grows with particle size) and on **how the observer views the light**:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Gold sol:** Finest particles appear **red**; as particle size increases, the sol turns **purple**, then **blue**, and finally **golden**.",
+      "**Milk–water mixture:** Appears **blue** when viewed by reflected/scattered light, and **red** when viewed by transmitted light.",
+      "The ultramicroscope only detects points of scattered light; it **cannot** reveal the true size or shape of colloidal particles."
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Brownian movement (Robert Brown, 1827)",
+     "text": "The continuous, rapid zig-zag motion of colloidal particles in a liquid dispersion medium caused by ==unbalanced bombardment of the colloidal particles by solvent molecules==."
+    },
+    {
+     "type": "text",
+     "text": "Brownian movement is **independent of the nature** of the colloid, becomes **faster for smaller particles** and **lower viscosity** of the medium, and **independent of charge**. Crucially, it opposes gravity so particles do not settle—meaning Brownian movement **stabilises** (not destabilises!) colloidal sols."
+    }
+   ]
+  },
+  {
+   "id": "electrical-properties",
+   "title": "Charge on colloids, zeta potential and electrokinetics",
+   "summary": "Positive vs negative sols, preferential adsorption of common ions, Helmholtz double layer, zeta potential, electrophoresis and electro-osmosis.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Every particle in a given lyophobic sol carries an **equal and similar electric charge** (either all positive or all negative). Mutual electrostatic repulsion keeps particles apart and provides ==primary kinetic stability==. Charge arises by electron capture during electrodispersion, dissociation of surface groups (e.g., $-\\text{COO}^-$), or most importantly, **preferential adsorption of common ions** from solution."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Positively charged sols",
+      "Negatively charged sols"
+     ],
+     "rows": [
+      [
+       "Hydrated metallic oxides: $\\text{Al}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$, $\\text{CrO}_3\\cdot x\\text{H}_2\\text{O}$ (NCERT text; chemically $\\text{Cr}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$), $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$ (from $\\text{FeCl}_3$ + excess **hot water**)",
+       "Metals: **Cu, Ag, Au** sols"
+      ],
+      [
+       "Basic dyes: **Methylene blue** sol",
+       "Metallic sulphides: **$\\text{As}_2\\text{S}_3$**, **$\\text{Sb}_2\\text{S}_3$**, **$\\text{CdS}$** sols"
+      ],
+      [
+       "**Haemoglobin** (blood protein)",
+       "Acid dyes: **Eosin**, **Congo red** sols"
+      ],
+      [
+       "Oxides: **$\\text{TiO}_2$** sol",
+       "**Starch**, **gum**, **gelatin**, **clay**, **charcoal**; **whole blood**; **rubber latex**; $\\text{FeCl}_3$ + **excess $\\text{NaOH}$**"
+      ]
+     ],
+     "caption": "Positive and negative sols (NCERT Table 5.5 plus key exam-tested sols)"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Four high-frequency charge traps: (1) **Haemoglobin** sol is **positive**, whereas **whole blood** is **negative** (hence $\\text{Fe}^{3+}$ clots blood). (2) Natural **rubber latex** is **negatively** charged (not positive). (3) $\\text{FeCl}_3$ in **excess hot water** gives positive $[\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}]/\\text{Fe}^{3+}$, whereas $\\text{FeCl}_3$ added to **excess $\\text{NaOH}$** gives negative $[\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}]/\\text{OH}^-$. (4) Acidic $\\text{FeCl}_3$ with excess $\\text{K}_4[\\text{Fe(CN)}_6]$ gives **Prussian blue** colloidal $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$."
+    },
+    {
+     "type": "mnemonic",
+     "title": "positively charged sols (NCERT)",
+     "key": "Oxides Meet Heavy Titanium",
+     "expansion": "**Oxides** (hydrated $\\text{Al}_2\\text{O}_3$, $\\text{CrO}_3$/$\\text{Cr}_2\\text{O}_3$, $\\text{Fe}_2\\text{O}_3$ in hot water) · **M**ethylene blue · **H**aemoglobin · **Ti**$\\text{O}_2$",
+     "color": "pink"
+    },
+    {
+     "type": "example",
+     "title": "Preferential adsorption of common ions",
+     "question": "Predict the charge on the colloidal sol obtained when: (a) $40\\ \\text{mL}$ of $0.5\\ \\text{M}\\ \\text{AgNO}_3$ is added to $60\\ \\text{mL}$ of $0.5\\ \\text{M}\\ \\text{KI}$; (b) $60\\ \\text{mL}$ of $0.5\\ \\text{M}\\ \\text{AgNO}_3$ is added to $40\\ \\text{mL}$ of $0.5\\ \\text{M}\\ \\text{KI}$; (c) $\\text{FeCl}_3$ is added to boiling water; (d) $\\text{FeCl}_3$ is added to **excess** $\\text{NaOH}$ solution.",
+     "steps": [
+      "(a) Millimoles $\\text{Ag}^+ = 20$, $\\text{I}^- = 30$. $\\text{I}^-$ is in moderate excess and adsorbs preferentially on $\\text{AgI}$: $[\\text{AgI}]\\text{I}^-$ (**negative**).",
+      "(b) Millimoles $\\text{Ag}^+ = 30$, $\\text{I}^- = 20$. $\\text{Ag}^+$ is in excess: $[\\text{AgI}]\\text{Ag}^+$ (**positive**).",
+      "(c) $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$ adsorbs $\\text{Fe}^{3+}$ from unhydrolysed $\\text{FeCl}_3$: **positive**.",
+      "(d) $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$ adsorbs excess $\\text{OH}^-$ ions: **negative**."
+     ],
+     "answer": "(a) Negative, (b) Positive, (c) Positive, (d) Negative. (Caution: avoid huge excess of electrolyte in (a)/(b) or the high ionic strength will coagulate the sol!)"
+    },
+    {
+     "type": "definition",
+     "term": "Helmholtz electrical double layer & zeta potential",
+     "text": "The tightly adsorbed common-ion layer on the colloidal surface forms the **fixed layer**, which attracts counter-ions from solution into a mobile **diffused layer**. The ==potential difference between the fixed layer and the diffused layer of opposite charges== is the **electrokinetic potential** or **zeta potential ($\\zeta$)**."
+    },
+    {
+     "type": "text",
+     "text": "Measuring **zeta potential** tells us the **stability of a colloidal dispersion** (larger $|\\zeta|$ means stronger repulsion and higher stability; adding electrolyte collapses the double layer so $\\zeta \\rightarrow 0$ and coagulation occurs)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 260\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"130\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Electrical double layer</text><rect x=\"28\" y=\"68\" width=\"44\" height=\"145\" fill=\"#64748b\" fill-opacity=\"0.16\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"50\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Sol</text><text x=\"92\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Fixed</text><text x=\"164\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">Diffused</text><circle cx=\"92\" cy=\"82\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"92\" y=\"87\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><circle cx=\"92\" cy=\"112\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"92\" y=\"117\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><circle cx=\"92\" cy=\"142\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"92\" y=\"147\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><circle cx=\"92\" cy=\"172\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"92\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><circle cx=\"92\" cy=\"202\" r=\"9\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"92\" y=\"207\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><circle cx=\"138\" cy=\"90\" r=\"9\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"138\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><circle cx=\"144\" cy=\"142\" r=\"9\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"144\" y=\"147\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><circle cx=\"136\" cy=\"192\" r=\"9\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"136\" y=\"197\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><circle cx=\"182\" cy=\"115\" r=\"9\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"182\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><circle cx=\"188\" cy=\"168\" r=\"9\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"188\" y=\"173\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><text x=\"130\" y=\"238\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Zeta potential = ζ</text><text x=\"375\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Electrophoresis</text><path d=\"M 305 76 L 305 186 Q 305 212 332 212 L 418 212 Q 445 212 445 186 L 445 76\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 338 76 L 338 176 Q 338 184 348 184 L 402 184 Q 412 184 412 176 L 412 76\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"321\" y1=\"56\" x2=\"321\" y2=\"104\" stroke=\"#db2777\" stroke-width=\"3\" /><line x1=\"428\" y1=\"56\" x2=\"428\" y2=\"104\" stroke=\"#0284c7\" stroke-width=\"3\" /><text x=\"321\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">+</text><text x=\"428\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">−</text><circle cx=\"316\" cy=\"125\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"328\" cy=\"138\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"318\" cy=\"155\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"327\" cy=\"172\" r=\"4\" fill=\"#4f46e5\" /><text x=\"375\" y=\"238\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">−ve sol gathers at anode</text></svg>",
+     "caption": "Left: Helmholtz double layer showing the fixed inner layer and diffuse outer layer whose potential difference is ζ. Right: negative sol migrating towards the positive anode in electrophoresis.",
+     "alt": "Left: electrical double layer with positive fixed layer on a colloidal wall and negative diffused counter-ions. Right: electrophoresis U-tube showing negative sol particles accumulating near the positive electrode."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Electrophoresis",
+      "points": [
+       "**Colloidal particles** move towards the oppositely charged electrode under an electric field",
+       "Proves charge on particles and identifies its sign",
+       "On touching the electrode, particles discharge and **coagulate**"
+      ]
+     },
+     "right": {
+      "title": "Electro-osmosis",
+      "points": [
+       "Colloidal particles are prevented from moving (held by a semipermeable membrane)",
+       "The **dispersion medium** moves in the opposite direction under the electric field",
+       "Both electrophoresis and electro-osmosis **depend on sol charge**"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "coagulation-protection",
+   "title": "Coagulation, Hardy-Schulze rule and gold number",
+   "summary": "Methods of precipitating sols, Hardy-Schulze valency law and traps, coagulation value calculations and protective gold numbers.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The settling of colloidal particles by neutralising their surface charge is called **coagulation** or **precipitation** (reversible low-salt settling is sometimes called *flocculation*). A lyophobic sol can be coagulated in **five** ways:"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**By electrophoresis:** Particles migrate to the oppositely charged electrode, lose charge and precipitate.",
+      "**By mixing two oppositely charged sols:** Mixing roughly equal proportions (e.g., positive $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$ and negative $\\text{As}_2\\text{S}_3$) neutralises both and causes **mutual coagulation** (it never stabilises them!).",
+      "**By boiling:** Increased collisions disturb the adsorbed layer, stripping surface charge.",
+      "**By persistent dialysis:** Removing even the trace stabilising electrolyte destabilises and coagulates the sol.",
+      "**By adding an electrolyte:** Excess counter-ions neutralise the sol charge so van der Waals attraction pulls particles together."
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Hardy–Schulze rule",
+     "text": "The ion carrying a **charge opposite** to the colloidal particles causes coagulation (the *flocculating ion*). ==Greater the valence of the flocculating ion added, greater is its power to cause precipitation.=="
+    },
+    {
+     "type": "formula",
+     "label": "Hardy–Schulze power orders",
+     "tex": "\\begin{gathered}\\text{Negative sol} \\\\ \\text{(e.g. As}_2\\text{S}_3,\\ \\text{CdS):} \\\\[2pt] \\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+ \\\\[6pt] \\text{Positive sol} \\\\ \\text{(e.g. Fe(OH)}_3\\text{):} \\\\[2pt] [\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} \\\\ > \\text{SO}_4^{2-} > \\text{Cl}^-\\end{gathered}",
+     "note": "Coagulating power depends on **both sign and magnitude** of the ion's charge (not size alone, and not the charge of the spectator ion!)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**The $\\text{AlCl}_3$ counter-ion trap (JEE Main 2020):** For coagulating a **positive** $\\text{Fe(OH)}_3$ sol, $\\text{AlCl}_3$ supplies the anion **$\\text{Cl}^-$** (valency $1$)—NOT $\\text{Al}^{3+}$! Under the Hardy–Schulze valency rule, $\\text{AlCl}_3$, $\\text{KBr}$ ($\\text{Br}^-$) and $\\text{KNO}_3$ ($\\text{NO}_3^-$) share the same $-1$ counter-ion valency and are ranked equal in flocculation value ($\\text{K}_3[\\text{Fe(CN)}_6] < \\text{K}_2\\text{CrO}_4 < \\text{KBr} = \\text{KNO}_3 = \\text{AlCl}_3$), while higher-charge anions are far stronger."
+    },
+    {
+     "type": "definition",
+     "term": "Coagulation (flocculation) value",
+     "text": "The minimum concentration of an electrolyte in ==millimoles per litre ($\\text{mmol L}^{-1}$)== required to cause precipitation of a sol in **two hours**."
+    },
+    {
+     "type": "formula",
+     "label": "Coagulation value and power",
+     "tex": "\\begin{gathered}\\text{Coagulation value} \\\\[2pt] = \\frac{\\begin{gathered}\\text{millimoles of} \\\\ \\text{electrolyte}\\end{gathered}}{\\begin{gathered}\\text{volume of sol} \\\\ \\text{in litres}\\end{gathered}} \\\\[8pt] \\text{Coagulating power} \\\\[2pt] \\propto \\frac{1}{\\text{Coagulation value}}\\end{gathered}",
+     "note": "A **smaller** coagulation value means the electrolyte is required in smaller concentration, so its **coagulating power is higher**."
+    },
+    {
+     "type": "example",
+     "title": "Calculating coagulation value",
+     "question": "Adding $15\\ \\text{mL}$ of $0.80\\ \\text{M}\\ \\text{KCl}$ is the minimum required to coagulate $300\\ \\text{mL}$ of a gold sol in $2\\ \\text{h}$. Find the coagulation value of $\\text{KCl}$.",
+     "steps": [
+      "Millimoles of $\\text{KCl}$ added $= V(\\text{mL}) \\times M = 15 \\times 0.80 = 12\\ \\text{mmol}$.",
+      "Volume of sol $= 300\\ \\text{mL} = 0.300\\ \\text{L}$ (standard exam convention uses sol volume when added volume is small).",
+      "$$\\text{Coagulation value} = \\frac{12\\ \\text{mmol}}{0.300\\ \\text{L}} = 40\\ \\text{mmol L}^{-1}$$"
+     ],
+     "answer": "$40\\ \\text{mmol L}^{-1}$"
+    },
+    {
+     "type": "example",
+     "title": "Coagulating power ratio & counter-ion check",
+     "question": "Coagulating values of $\\text{AlCl}_3$ and $\\text{NaCl}$ for a negative $\\text{Sb}_2\\text{S}_3$ sol are $0.08$ and $48.0\\ \\text{mmol L}^{-1}$. (a) How many times greater is the coagulating power of $\\text{AlCl}_3$? (b) Which of $\\text{K}_3[\\text{Fe(CN)}_6]$, $\\text{K}_2\\text{SO}_4$ and $\\text{AlCl}_3$ coagulates a positive $\\text{Fe(OH)}_3$ sol fastest?",
+     "steps": [
+      "(a) Power is inversely proportional to coagulation value: $$\\frac{\\text{Power}(\\text{AlCl}_3)}{\\text{Power}(\\text{NaCl})} = \\frac{48.0}{0.08} = 600$$",
+      "(b) Positive $\\text{Fe(OH)}_3$ sol needs an **anion**. Comparing anion valencies: $[\\text{Fe(CN)}_6]^{3-}$ ($-3$) $>$ $\\text{SO}_4^{2-}$ ($-2$) $>$ $\\text{Cl}^-$ ($-1$ from $\\text{AlCl}_3$)."
+     ],
+     "answer": "(a) $600$ times; (b) $\\text{K}_3[\\text{Fe(CN)}_6]$."
+    },
+    {
+     "type": "text",
+     "text": "**Coagulating lyophilic sols & Protection of colloids.** Because lyophilic sols are stabilised by both **charge** and **solvation**, coagulating them needs two steps: an electrolyte **plus** a dehydrating solvent (such as alcohol or acetone). Conversely, adding a small amount of a lyophilic sol to a lyophobic sol forms a **protective film** of lyophilic particles around the lyophobic particles, shielding them from electrolytes."
+    },
+    {
+     "type": "definition",
+     "term": "Gold number (Zsigmondy, 1901)",
+     "text": "The minimum mass in **milligrams** of a dry protective (lyophilic) colloid which, when added to **$10\\ \\text{mL}$ of a standard red gold sol**, just prevents its coagulation (colour change from red to blue) on adding **$1\\ \\text{mL}$ of $10\\%$ (w/v) $\\text{NaCl}$** solution."
+    },
+    {
+     "type": "formula",
+     "label": "Protective power and Gold number",
+     "tex": "\\begin{gathered}\\text{Protective power} \\\\[2pt] \\propto \\frac{1}{\\text{Gold number}} \\\\[8pt] \\text{Gold number} \\\\[2pt] = \\frac{\\begin{gathered}\\text{mass of protective} \\\\ \\text{colloid (mg)} \\times 10\\end{gathered}}{V_{\\text{gold sol}}\\ (\\text{mL})}\\end{gathered}",
+     "note": "==Smaller the gold number, greater is the protecting power.== (The scaling formula applies when $10\\%$ $\\text{NaCl}$ scales proportionally, $1\\ \\text{mL}$ per $10\\ \\text{mL}$ gold sol.) Gelatin ($0.005\\text{–}0.01$) is one of the best protective colloids; starch ($15\\text{–}25$) is weak."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Protective colloid",
+      "Gold number (mg)",
+      "Protective power"
+     ],
+     "rows": [
+      [
+       "**Gelatin**",
+       "$0.005\\text{–}0.01$",
+       "Highest"
+      ],
+      [
+       "Haemoglobin",
+       "$0.03\\text{–}0.07$",
+       "Very high"
+      ],
+      [
+       "Egg albumin",
+       "$0.1\\text{–}0.2$",
+       "High"
+      ],
+      [
+       "Gum arabic",
+       "$0.15\\text{–}0.25$",
+       "Moderate"
+      ],
+      [
+       "Sodium oleate",
+       "$0.4\\text{–}1.0$",
+       "Moderate–low"
+      ],
+      [
+       "Dextrin",
+       "$6\\text{–}15$",
+       "Low"
+      ],
+      [
+       "**Potato starch**",
+       "$15\\text{–}25$",
+       "Lowest"
+      ]
+     ],
+     "caption": "Standard Gold Numbers (smaller value = stronger protection)"
+    },
+    {
+     "type": "example",
+     "title": "Calculating Gold Number",
+     "question": "Coagulation of $50\\ \\text{mL}$ of a standard gold sol by $5\\ \\text{mL}$ of $10\\%$ $\\text{NaCl}$ solution is just prevented by adding $1.0\\ \\text{mg}$ of gum arabic. Find the gold number of gum arabic.",
+     "steps": [
+      "Gold number is defined per $10\\ \\text{mL}$ of standard gold sol (with $1\\ \\text{mL}$ of $10\\%$ $\\text{NaCl}$).",
+      "Scale down by $5$: $$\\text{Gold number} = \\frac{1.0\\ \\text{mg} \\times 10}{50\\ \\text{mL}} = 0.20$$"
+     ],
+     "answer": "$0.20$"
+    }
+   ]
+  },
+  {
+   "id": "emulsions",
+   "title": "Emulsions and demulsification",
+   "summary": "Oil-in-water vs water-in-oil emulsions, emulsifying agents, Bancroft's rule, identification tests and demulsification.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Emulsion",
+     "text": "A ==liquid–liquid colloidal system== in which droplets of one liquid are dispersed in another immiscible liquid. Without a third stabilising component, simple emulsions are unstable and separate into two layers on standing."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Oil-in-Water (O/W)",
+      "points": [
+       "**Water** is the dispersion medium",
+       "Examples: **milk** (liquid fat in water), **vanishing cream**",
+       "Emulsifiers: **proteins, gums, natural and synthetic soaps**",
+       "Dilutes freely with water; **high electrical conductivity**; water-soluble dye colours background"
+      ]
+     },
+     "right": {
+      "title": "Water-in-Oil (W/O)",
+      "points": [
+       "**Oil** is the dispersion medium",
+       "Examples: **butter**, **cream / cold cream**, **cod liver oil**",
+       "Emulsifiers: **heavy-metal salts of fatty acids**, long-chain alcohols, lampblack",
+       "Dilutes freely with oil; **low conductivity**; oil-soluble dye colours background"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "To stabilise an emulsion (**emulsification**), an **emulsifying agent (emulsifier)** is added. It forms an interfacial protective film around the dispersed droplets, lowering interfacial tension. According to **Bancroft's rule**, ==the phase in which the emulsifier is more soluble becomes the continuous dispersion medium==."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Adding **excess electrolyte** does **not** stabilise an emulsion—just like sols, excess electrolyte destabilises it! An emulsion is stabilised only by an **emulsifying agent**."
+    },
+    {
+     "type": "text",
+     "text": "**Demulsification.** Breaking an emulsion back into its constituent immiscible liquids can be achieved by **heating**, **freezing**, **centrifuging** (used to separate cream from milk), or adding chemicals that destroy the emulsifying film."
+    }
+   ]
+  },
+  {
+   "id": "applications-colloids",
+   "title": "Colloids around us and industrial applications",
+   "summary": "Blue sky, delta formation, blood clotting, Cottrell precipitator, alum water purification, colloidal medicines, tanning, rubber and inks.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "panels",
+     "title": "Colloids in nature and everyday life",
+     "items": [
+      {
+       "title": "Blue sky, fog & rain",
+       "points": [
+        "Suspended dust and water droplets scatter shorter blue wavelengths",
+        "**Fog & mist** form when moisture condenses on dust particles; **artificial rain** sprays **electrified sand** or $\\text{AgI}$ of opposite charge"
+       ],
+       "icon": "sun"
+      },
+      {
+       "title": "Delta formation",
+       "points": [
+        "River water is a colloid of **negatively charged clay**",
+        "Sea-water electrolytes ($\\text{Na}^+, \\text{Mg}^{2+}, \\text{Ca}^{2+}$) coagulate clay where river meets sea"
+       ],
+       "icon": "droplet"
+      },
+      {
+       "title": "Blood clotting",
+       "points": [
+        "Blood is a **negatively charged** albuminoid sol",
+        "**$\\text{FeCl}_3$** or **alum** supplies $\\text{Fe}^{3+}$ / $\\text{Al}^{3+}$ to coagulate blood and stop bleeding"
+       ],
+       "icon": "heart"
+      },
+      {
+       "title": "Fertile soil",
+       "points": [
+        "Humus acts as a **protective colloid** in soils",
+        "Colloidal soils adsorb moisture and mineral nutrients"
+       ],
+       "icon": "leaf"
+      },
+      {
+       "title": "Food articles",
+       "points": [
+        "Milk, butter, halwa, ice creams and fruit juices are colloidal systems"
+       ],
+       "icon": "flask"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"applications-colloids-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"applications-colloids-in\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker></defs><polyline points=\"200,22 200,45 140,45 140,135 45,135\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><polyline points=\"260,22 260,45 320,45 320,192 258,232 202,232 140,192 140,170 45,170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"230\" y1=\"45\" x2=\"230\" y2=\"165\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"165\" r=\"8\" fill=\"#db2777\" fill-opacity=\"0.25\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"216\" y=\"102\" text-anchor=\"end\" font-size=\"14\" fill=\"#db2777\">+</text><text x=\"244\" y=\"102\" font-size=\"14\" fill=\"#db2777\">+</text><text x=\"216\" y=\"138\" text-anchor=\"end\" font-size=\"14\" fill=\"#db2777\">+</text><text x=\"244\" y=\"138\" font-size=\"14\" fill=\"#db2777\">+</text><line x1=\"55\" y1=\"152\" x2=\"120\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#applications-colloids-in)\" /><text x=\"84\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Smoke (−)</text><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"16\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#applications-colloids-arr)\" /><text x=\"336\" y=\"34\" font-size=\"14\" fill=\"#059669\">Clean gas out</text><line x1=\"230\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><text x=\"336\" y=\"81\" font-size=\"14\" fill=\"#db2777\">HV (&gt; 30 kV)</text><circle cx=\"206\" cy=\"216\" r=\"4\" fill=\"#64748b\" /><circle cx=\"222\" cy=\"220\" r=\"4\" fill=\"#64748b\" /><circle cx=\"238\" cy=\"218\" r=\"4\" fill=\"#64748b\" /><circle cx=\"252\" cy=\"215\" r=\"4\" fill=\"#64748b\" /><line x1=\"268\" y1=\"218\" x2=\"330\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><text x=\"336\" y=\"223\" font-size=\"14\" fill=\"#0f172a\">Precipitated ash</text></svg>",
+     "caption": "Cottrell smoke precipitator: high-voltage plates discharge colloidal carbon particles so soot precipitates into the hopper while clean gas escapes.",
+     "alt": "Diagram of a Cottrell smoke precipitator showing negatively charged smoke entering from the left, a high-voltage positive central electrode discharging the particles into bottom ash, and clean gas exiting at the top."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Application",
+      "Mechanism / composition"
+     ],
+     "rows": [
+      [
+       "**Cottrell smoke precipitator**",
+       "High-voltage ($> 30\\ \\text{kV}$) plates discharge and precipitate negatively charged carbon/arsenic smoke particles"
+      ],
+      [
+       "**Drinking water purification**",
+       "**Alum** supplies $\\text{Al}^{3+}$ ions to coagulate negatively charged suspended impurities"
+      ],
+      [
+       "**Colloidal medicines**",
+       "High surface area makes them easily assimilated: **Argyrol** (Ag sol, eye lotion), **colloidal antimony** (kala-azar), **colloidal gold** (intramuscular), **milk of magnesia** (antacid emulsion)"
+      ],
+      [
+       "**Leather tanning**",
+       "Positively charged animal hides mutually coagulate with negatively charged **tannin** sol, hardening leather"
+      ],
+      [
+       "**Photographic films**",
+       "Light-sensitive **$\\text{AgBr}$** dispersed in **gelatin** (protective colloid) coated over glass/celluloid"
+      ],
+      [
+       "**Rubber, inks & industry**",
+       "**Latex** is a negatively charged rubber colloid; **red ink** uses eosin dye + **egg white** (stabiliser) + $\\text{HCHO}$ + water; paints, synthetic plastics, graphite lubricants and cement are also industrial colloids"
+      ]
+     ],
+     "caption": "Major industrial and medical applications of colloids (NCERT)"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Quick factual checks from PYQs: **colloidal medicines** are more effective because of their ==large surface area== (not small!); **egg white** ensures colloidal stability of **red ink**; and **alum** makes muddy water fit for drinking by coagulating negative clay impurities."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "adsorption-basics",
+   "label": "Adsorption thermodynamics",
+   "tex": "\\begin{gathered}\\Delta H < 0, \\quad \\Delta S < 0 \\\\[4pt] \\Delta G = \\Delta H - T\\Delta S < 0\\end{gathered}",
+   "note": "As adsorption proceeds, residual surface forces fall and $\\Delta H$ becomes less negative until $\\Delta G = 0$."
+  },
+  {
+   "section": "physisorption-chemisorption",
+   "label": "Enthalpy of adsorption",
+   "tex": "\\begin{gathered}|\\Delta H_{\\text{phys}}| \\approx 20\\text{–}40\\ \\text{kJ mol}^{-1} \\\\[4pt] |\\Delta H_{\\text{chem}}| \\approx 80\\text{–}240\\ \\text{kJ mol}^{-1}\\end{gathered}",
+   "note": "Both processes are exothermic ($\\Delta H_{\\text{ads}} < 0$)."
+  },
+  {
+   "section": "physisorption-chemisorption",
+   "label": "Gas adsorption vs critical temperature",
+   "tex": "\\text{Higher } T_c \\implies \\text{greater physisorption (fixed } T, p\\text{)}",
+   "note": "$\\text{SO}_2$ ($430\\text{ K}$) $>$ $\\text{Cl}_2$ ($417\\text{ K}$) $>$ $\\text{NH}_3$ ($406\\text{ K}$) $>$ $\\text{H}_2\\text{S}$ ($373\\text{ K}$) $>$ $\\text{CO}_2$ ($304\\text{ K}$) $>$ $\\text{CH}_4$ ($190\\text{ K}$) $>$ $\\text{CO}$ ($133\\text{ K}$) $>$ $\\text{N}_2$ ($126\\text{ K}$) $>$ $\\text{H}_2$ ($33\\text{ K}$)"
+  },
+  {
+   "section": "isotherms-freundlich",
+   "label": "Freundlich adsorption isotherm",
+   "tex": "\\frac{x}{m} = k\\,p^{1/n}",
+   "note": "$0 \\le 1/n \\le 1$. Low $p$: $\\propto p^1$; moderate $p$: $\\propto p^{1/n}$; high $p$: $\\propto p^0$."
+  },
+  {
+   "section": "isotherms-freundlich",
+   "label": "Freundlich logarithmic form",
+   "tex": "\\log_{10}\\left(\\frac{x}{m}\\right) = \\log_{10} k + \\frac{1}{n}\\log_{10} p",
+   "note": "Slope $= 1/n$; y-intercept $= \\log_{10} k$."
+  },
+  {
+   "section": "isotherms-freundlich",
+   "label": "Freundlich two-point ratio",
+   "tex": "\\frac{(x/m)_2}{(x/m)_1} = \\left(\\frac{p_2}{p_1}\\right)^{1/n}",
+   "note": "At constant $T$."
+  },
+  {
+   "section": "langmuir-solution-monolayer",
+   "label": "Langmuir adsorption isotherm",
+   "tex": "\\frac{x}{m} = \\frac{a\\,p}{1 + b\\,p}",
+   "note": "Linear plot: $\\dfrac{p}{x/m} = \\dfrac{1}{a} + \\dfrac{b}{a}p$."
+  },
+  {
+   "section": "langmuir-solution-monolayer",
+   "label": "Adsorption from solution",
+   "tex": "\\frac{x}{m} = k\\,C^{1/n}",
+   "note": "$x = (C_i - C_f)\\,V_{\\text{sol}}\\times M_{\\text{solute}}$"
+  },
+  {
+   "section": "langmuir-solution-monolayer",
+   "label": "Monolayer thickness",
+   "tex": "h = \\frac{m_{\\text{acid}}}{\\rho\\,A}"
+  },
+  {
+   "section": "chromatography",
+   "label": "Retardation factor (TLC / Paper)",
+   "tex": "R_f = \\frac{d_{\\text{substance}}}{d_{\\text{solvent front}}}",
+   "note": "Measured **from the baseline** (subtract any baseline offset from the bottom edge). Dimensionless; $0 \\le R_f \\le 1$. On silica gel: higher $R_f$ = less polar = weaker adsorption."
+  },
+  {
+   "section": "catalysis-types",
+   "label": "Haber's process (heterogeneous)",
+   "tex": "\\text{N}_2(\\text{g}) + 3\\text{H}_2(\\text{g}) \\xrightarrow{\\text{Fe(s)},\\ \\text{Mo}} 2\\text{NH}_3(\\text{g})",
+   "note": "Or $\\text{Fe}_x\\text{O}_y + \\text{K}_2\\text{O} + \\text{Al}_2\\text{O}_3$."
+  },
+  {
+   "section": "catalysis-types",
+   "label": "Ostwald & Contact processes",
+   "tex": "\\begin{gathered}4\\text{NH}_3(\\text{g}) + 5\\text{O}_2(\\text{g}) \\xrightarrow{\\text{Pt–Rh}} 4\\text{NO}(\\text{g}) + 6\\text{H}_2\\text{O}(\\text{g}) \\\\[4pt] 2\\text{SO}_2(\\text{g}) + \\text{O}_2(\\text{g}) \\xrightarrow{\\text{V}_2\\text{O}_5\\text{(s)}} 2\\text{SO}_3(\\text{g})\\end{gathered}",
+   "note": "Ostwald uses Pt–Rh gauze ($500\\ \\text{K}$, $9\\ \\text{bar}$, p-Block) or platinised asbestos ($573\\ \\text{K}$, Ch 5 Table 5.3)."
+  },
+  {
+   "section": "catalysis-types",
+   "label": "Named catalysts",
+   "tex": "\\begin{gathered}\\text{Wilkinson: } [(\\text{Ph}_3\\text{P})_3\\text{RhCl}] \\\\[4pt] \\text{Lindlar: } \\text{Pd}/\\text{BaSO}_4\\text{ or deactivated Pd/C + quinoline/S} \\\\[4pt] \\text{Ziegler–Natta: } \\text{TiCl}_4 + (\\text{C}_2\\text{H}_5)_3\\text{Al}\\end{gathered}"
+  },
+  {
+   "section": "heterogeneous-theory-zeolites",
+   "label": "Catalytic selectivity (CO + H2)",
+   "tex": "\\begin{gathered}\\text{CO} + 3\\text{H}_2 \\xrightarrow{\\text{Ni}} \\text{CH}_4 + \\text{H}_2\\text{O} \\\\[4pt] \\text{CO} + 2\\text{H}_2 \\xrightarrow{\\text{Cu}/\\text{ZnO}-\\text{Cr}_2\\text{O}_3} \\text{CH}_3\\text{OH} \\\\[4pt] \\text{CO} + \\text{H}_2 \\xrightarrow{\\text{Cu}} \\text{HCHO}\\end{gathered}"
+  },
+  {
+   "section": "heterogeneous-theory-zeolites",
+   "label": "ZSM-5 zeolite catalysis",
+   "tex": "\\text{Alcohols} \\xrightarrow{\\text{ZSM-5}} \\text{Hydrocarbons (gasoline)} + \\text{H}_2\\text{O}",
+   "note": "Zeolite pores: $260\\text{–}740\\ \\text{pm}$."
+  },
+  {
+   "section": "enzyme-catalysis",
+   "label": "Yeast & urease enzyme reactions",
+   "tex": "\\begin{gathered}\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\xrightarrow{\\text{Invertase}} \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{ (Glu)} + \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{ (Fru)} \\\\[4pt] \\text{C}_6\\text{H}_{12}\\text{O}_6 \\xrightarrow{\\text{Zymase}} 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2 \\\\[4pt] \\text{NH}_2\\text{CONH}_2 + \\text{H}_2\\text{O} \\xrightarrow{\\text{Urease}} 2\\text{NH}_3 + \\text{CO}_2\\end{gathered}",
+   "note": "Optimum $T = 298\\text{–}310\\ \\text{K}$, optimum $\\text{pH} = 5\\text{–}7$."
+  },
+  {
+   "section": "colloids-classification",
+   "label": "Colloidal particle diameter",
+   "tex": "1\\ \\text{nm} \\le d \\le 1000\\ \\text{nm} \\quad (10^{-9}\\text{–}10^{-6}\\ \\text{m})"
+  },
+  {
+   "section": "lyophilic-lyophobic-micelles",
+   "label": "Thermodynamics of micellisation",
+   "tex": "\\begin{gathered}\\Delta H_{\\text{mic}} > 0, \\quad \\Delta S_{\\text{mic}} > 0 \\\\[4pt] \\Delta G_{\\text{mic}} < 0\\end{gathered}",
+   "note": "Typical soap $\\text{CMC} \\approx 10^{-4}\\text{–}10^{-3}\\ \\text{mol L}^{-1}$ (above $T_k$)."
+  },
+  {
+   "section": "preparation-purification",
+   "label": "Chemical sol preparations",
+   "tex": "\\begin{gathered}\\text{As}_2\\text{O}_3 + 3\\text{H}_2\\text{S} \\rightarrow \\text{As}_2\\text{S}_3\\text{(sol)} + 3\\text{H}_2\\text{O} \\\\[4pt] \\text{FeCl}_3 + 3\\text{H}_2\\text{O} \\xrightarrow{\\text{boiling}} \\text{Fe(OH)}_3\\text{(sol)} + 3\\text{HCl}\\end{gathered}"
+  },
+  {
+   "section": "electrical-properties",
+   "label": "AgI preferential ion sols",
+   "tex": "\\begin{gathered}\\text{AgNO}_3 + \\text{excess KI} \\rightarrow [\\text{AgI}]\\text{I}^-\\text{ (negative)} \\\\[4pt] \\text{KI} + \\text{excess AgNO}_3 \\rightarrow [\\text{AgI}]\\text{Ag}^+\\text{ (positive)}\\end{gathered}"
+  },
+  {
+   "section": "electrical-properties",
+   "label": "Fe(OH)3 sol charge reversal",
+   "tex": "\\begin{gathered}\\text{FeCl}_3 + \\text{excess hot H}_2\\text{O} \\rightarrow \\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}/\\text{Fe}^{3+}\\text{ (+ve)} \\\\[4pt] \\text{FeCl}_3 + \\text{excess NaOH} \\rightarrow \\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}/\\text{OH}^-\\text{ (-ve)}\\end{gathered}"
+  },
+  {
+   "section": "coagulation-protection",
+   "label": "Hardy–Schulze coagulating power",
+   "tex": "\\begin{gathered}\\text{Negative sol: } \\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+ \\\\[4pt] \\text{Positive sol: } [\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} > \\text{SO}_4^{2-} > \\text{Cl}^-\\end{gathered}"
+  },
+  {
+   "section": "coagulation-protection",
+   "label": "Coagulation value & power",
+   "tex": "\\text{Coagulating power} \\propto \\frac{1}{\\text{Coagulation value (mmol L}^{-1}\\text{ in 2 h)}}"
+  },
+  {
+   "section": "coagulation-protection",
+   "label": "Gold number & protecting power",
+   "tex": "\\text{Protective power} \\propto \\frac{1}{\\text{Gold number}}",
+   "note": "Protective power: Gelatin ($0.005\\text{–}0.01$) $>$ Haemoglobin ($0.03\\text{–}0.07$) $>$ Egg albumin ($0.1\\text{–}0.2$) $>$ Gum arabic ($0.15\\text{–}0.25$) $>$ Starch ($15\\text{–}25$)."
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Does silica gel adsorb or absorb water vapour? What about anhydrous $\\text{CaCl}_2$?",
+   "back": "Silica gel **adsorbs** water vapour; anhydrous $\\text{CaCl}_2$ **absorbs** it."
+  },
+  {
+   "front": "What happens to $\\Delta H$ as adsorption progresses?",
+   "back": "Residual surface forces fall, so $\\Delta H$ becomes **less and less negative** until equilibrium ($\\Delta G = 0$)."
+  },
+  {
+   "front": "What are the signs of $\\Delta H$, $\\Delta S$ and $\\Delta G$ for spontaneous adsorption?",
+   "back": "**All three are negative** ($\\Delta H < 0,\\ \\Delta S < 0,\\ \\Delta G < 0$), with $|\\Delta H| > |T\\Delta S|$."
+  },
+  {
+   "front": "Which type of adsorption forms a monolayer and needs activation energy?",
+   "back": "**Chemisorption** (chemical adsorption; $\\Delta H = 80\\text{–}240\\ \\text{kJ mol}^{-1}$)."
+  },
+  {
+   "front": "Between $\\text{SO}_2, \\text{NH}_3, \\text{CO}_2, \\text{H}_2$, which adsorbs most on charcoal and why?",
+   "back": "**$\\text{SO}_2$**—it has the highest critical temperature ($T_c = 430\\ \\text{K}$) and is most easily liquefied."
+  },
+  {
+   "front": "Define an adsorption isotherm, isobar and isostere.",
+   "back": "Isotherm: $x/m$ vs $p$ at const $T$; Isobar: $x/m$ vs $T$ at const $p$; Isostere: $p$ vs $T$ at const $x/m$."
+  },
+  {
+   "front": "In a $\\log(x/m)$ vs $\\log p$ Freundlich plot, what are the slope and y-intercept?",
+   "back": "Slope $= \\mathbf{1/n}$ (between $0$ and $1$); y-intercept $= \\mathbf{\\log_{10} k}$."
+  },
+  {
+   "front": "On an $x/m$ vs $p$ isotherm graph at $T_1, T_2, T_3$ (for physisorption), which curve is at the lowest temperature?",
+   "back": "The **topmost curve** (lowest $T$ gives maximum physisorption)."
+  },
+  {
+   "front": "State the Langmuir adsorption isotherm and its high-pressure limit.",
+   "back": "$x/m = \\dfrac{ap}{1+bp}$; at high pressure ($bp \\gg 1$), $x/m \\rightarrow a/b$ (monolayer saturation)."
+  },
+  {
+   "front": "On a silica-gel TLC plate, which compound has a higher $R_f$: polar or non-polar?",
+   "back": "**Non-polar** (weaker adsorption on polar silica gel, so it travels faster and elutes first)."
+  },
+  {
+   "front": "What acts as the stationary phase in paper chromatography?",
+   "back": "**Water trapped in the pores of the paper** (partition chromatography, not the cellulose paper itself)."
+  },
+  {
+   "front": "Why is oxalic acid + $\\text{KMnO}_4$ heated to $60^\\circ\\text{C}$, whereas FAS + $\\text{KMnO}_4$ is not?",
+   "back": "Heating generates $\\text{Mn}^{2+}$ **autocatalyst** in oxalic acid titration; heating FAS oxidises $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$ by air."
+  },
+  {
+   "front": "Which d-block groups show maximum catalytic activity for hydrogenation?",
+   "back": "**Group 7–9 elements** (optimal chemisorption strength—neither too weak nor too strong)."
+  },
+  {
+   "front": "Products of $\\text{CO} + \\text{H}_2$ over: (a) $\\text{Ni}$, (b) $\\text{Cu}/\\text{ZnO}-\\text{Cr}_2\\text{O}_3$, (c) $\\text{Cu}$?",
+   "back": "(a) **$\\text{CH}_4 + \\text{H}_2\\text{O}$**; (b) **$\\text{CH}_3\\text{OH}$**; (c) **$\\text{HCHO}$**."
+  },
+  {
+   "front": "What does the zeolite ZSM-5 convert alcohols into?",
+   "back": "**Gasoline (petrol)** via shape-selective dehydration into hydrocarbons."
+  },
+  {
+   "front": "What are the optimum temperature and pH for most enzymes?",
+   "back": "**$298\\text{–}310\\ \\text{K}$** ($37^\\circ\\text{C}$ in humans) and **$\\text{pH}\\ 5\\text{–}7$**."
+  },
+  {
+   "front": "What is the particle diameter range of a colloidal solution?",
+   "back": "**$1\\text{–}1000\\ \\text{nm}$** ($10^{-9}\\text{–}10^{-6}\\ \\text{m}$)."
+  },
+  {
+   "front": "According to NCERT Table 5.4, what type of colloid is pumice stone? Cheese? Fog?",
+   "back": "Pumice stone: **solid sol** (gas in solid); Cheese: **gel** (liquid in solid); Fog: **aerosol** (liquid in gas)."
+  },
+  {
+   "front": "Why are lyophilic sols much more stable than lyophobic sols?",
+   "back": "Their particles are **extensively solvated** (surrounded by a protective solvent sheath)."
+  },
+  {
+   "front": "How do $\\Delta H_{\\text{mic}}$ and $\\Delta S_{\\text{mic}}$ behave during micelle formation in water?",
+   "back": "Both are **positive** ($\\Delta H_{\\text{mic}} > 0,\\ \\Delta S_{\\text{mic}} > 0$); entropy gain drives $\\Delta G_{\\text{mic}} < 0$."
+  },
+  {
+   "front": "How are surfactants oriented in a reverse micelle inside a non-polar solvent like toluene?",
+   "back": "**Polar heads point inward** and **hydrophobic tails point outward** into the non-polar solvent."
+  },
+  {
+   "front": "Define peptization.",
+   "back": "Converting a **freshly prepared precipitate** into a colloidal sol by shaking with dispersion medium and a small electrolyte."
+  },
+  {
+   "front": "How do freezing point and osmotic pressure of a colloid compare with a true solution of equal mass concentration?",
+   "back": "**Osmotic pressure is much lower** and **freezing point is higher** (smaller $\\Delta T_f$ because particle count is tiny)."
+  },
+  {
+   "front": "State the two conditions required for the Tyndall effect.",
+   "back": "(1) Particle diameter is **not much smaller than light wavelength**; (2) refractive indices of DP and DM **differ greatly**."
+  },
+  {
+   "front": "Is the Tyndall effect dependent on the charge of colloidal particles?",
+   "back": "**No.** Tyndall effect and Brownian movement are independent of particle charge."
+  },
+  {
+   "front": "How does the colour of a gold sol change as particle size increases?",
+   "back": "**Red $\\rightarrow$ purple $\\rightarrow$ blue $\\rightarrow$ golden** (depends on wavelength of scattered light)."
+  },
+  {
+   "front": "Give the charges on: haemoglobin, whole blood, rubber latex, $\\text{CdS}$, $\\text{TiO}_2$, methylene blue, starch.",
+   "back": "**Positive:** haemoglobin, $\\text{TiO}_2$, methylene blue. **Negative:** whole blood, rubber latex, $\\text{CdS}$, starch."
+  },
+  {
+   "front": "Charge on hydrated ferric oxide sol from: (a) $\\text{FeCl}_3$ + hot water, (b) $\\text{FeCl}_3$ + **excess** $\\text{NaOH}$?",
+   "back": "(a) **Positive** (adsorbs $\\text{Fe}^{3+}$); (b) **Negative** (adsorbs $\\text{OH}^-$)."
+  },
+  {
+   "front": "What property of a colloid is determined by measuring zeta potential?",
+   "back": "**Stability** (and surface charge) of the colloidal dispersion."
+  },
+  {
+   "front": "Distinguish electrophoresis from electro-osmosis.",
+   "back": "Electrophoresis: **colloidal particles** move; Electro-osmosis: **dispersion medium** moves when particles are held back."
+  },
+  {
+   "front": "Why do $\\text{AlCl}_3$, $\\text{KBr}$ and $\\text{KNO}_3$ have nearly equal flocculation values for positive $\\text{Fe(OH)}_3$ sol?",
+   "back": "Because the coagulating ion is the **anion** ($\\text{Cl}^-$, $\\text{Br}^-$, $\\text{NO}_3^-$), all having valency **$-1$**."
+  },
+  {
+   "front": "How are coagulation value and gold number related to their respective powers?",
+   "back": "Both are **inversely proportional**: smaller coagulation value = higher coagulating power; smaller gold number = better protection."
+  },
+  {
+   "front": "Why does $\\text{FeCl}_3$ or alum stop bleeding and clarify muddy water?",
+   "back": "$\\text{Fe}^{3+}$ / $\\text{Al}^{3+}$ ions **coagulate negatively charged** blood or clay colloidal particles."
+  },
+  {
+   "front": "What stabilises red ink and photographic films?",
+   "back": "**Egg white** stabilises red ink (with eosin + $\\text{HCHO}$); **gelatin** protects $\\text{AgBr}$ in photographic films."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Adsorption, absorption & thermodynamics (ΔH, ΔS, ΔG)",
+   "section": "adsorption-basics",
+   "match": [
+    "silica gel",
+    "surface energy.*adsorption",
+    "spontaneous adsorption",
+    "adsorption.*Δ\\s*[GHS]",
+    "Δ\\s*[GHS].*adsorption",
+    "anhydrous calcium chloride",
+    "adsorption of .* on lead"
+   ]
+  },
+  {
+   "label": "Physisorption, chemisorption & gas Tc factors",
+   "section": "physisorption-chemisorption",
+   "match": [
+    "physisorption",
+    "chemisorption",
+    "physical adsorption",
+    "chemical adsorption",
+    "critical temperature.*adsorption",
+    "van der waals.*adsorption",
+    "chlorine more than hydrogen sulphide",
+    "closed vessel containing charcoal"
+   ]
+  },
+  {
+   "label": "Freundlich isotherm, isobars & isosteres",
+   "section": "isotherms-freundlich",
+   "match": [
+    "freund[lr]ich",
+    "adsorption isotherm",
+    "p = f\\(T\\) at constant",
+    "x/m"
+   ]
+  },
+  {
+   "label": "Solution adsorption & fatty-acid monolayers",
+   "section": "langmuir-solution-monolayer",
+   "match": [
+    "langmuir",
+    "monolayer",
+    "acetic acid.*charcoal",
+    "fatty acid.*watch glass"
+   ]
+  },
+  {
+   "label": "Chromatography (Column, TLC, Paper, Rf)",
+   "section": "chromatography",
+   "match": [
+    "chromatograph",
+    "\\bTLC\\b",
+    "thin layer",
+    "retardation factor",
+    "\\bR_f\\b",
+    "eluted",
+    "adsorbent.*alumina",
+    "stationary phase.*pores"
+   ]
+  },
+  {
+   "label": "Catalysis types, profile diagrams & autocatalysis",
+   "section": "catalysis-types",
+   "match": [
+    "homogeneous catalysis",
+    "heterogen[eo]*us catalysis",
+    "positive catalyst",
+    "wilkinson catalyst",
+    "lindlar catalyst",
+    "partially deactivated palladised",
+    "ziegler[- ]natta",
+    "oxalic acid.*KMnO",
+    "requires a catalyst"
+   ]
+  },
+  {
+   "label": "Heterogeneous catalysis theory, activity & selectivity",
+   "section": "heterogeneous-theory-zeolites",
+   "match": [
+    "adsorption theory of heterogeneous",
+    "catalytic activity",
+    "group 7[-–]9",
+    "Cu/ZnO",
+    "zeolite",
+    "ZSM[- ]5",
+    "Pt\\(s\\) - Rh\\(s\\)"
+   ]
+  },
+  {
+   "label": "Enzyme catalysis",
+   "section": "enzyme-catalysis",
+   "match": [
+    "enzyme",
+    "invertase",
+    "zymase",
+    "urease",
+    "diastase",
+    "maltase"
+   ]
+  },
+  {
+   "label": "Classification of colloids (solid sol, aerosol, gel, foam)",
+   "section": "colloids-classification",
+   "match": [
+    "pumice stone",
+    "solid sol",
+    "dispersion medium",
+    "dispersed phase",
+    "\\baerosol\\b",
+    "gem stones",
+    "cheese.*milk.*smoke",
+    "hair cream"
+   ]
+  },
+  {
+   "label": "Lyophilic vs lyophobic sols & micelles (CMC)",
+   "section": "lyophilic-lyophobic-micelles",
+   "match": [
+    "lyophilic",
+    "lyophobic",
+    "hydrophilic sol",
+    "micell",
+    "\\bCMC\\b",
+    "surfactant",
+    "egg[- ]?albumin",
+    "kraft temperature"
+   ]
+  },
+  {
+   "label": "Peptization, dialysis & membrane purification",
+   "section": "preparation-purification",
+   "match": [
+    "pepti[sz]ation",
+    "bredig",
+    "dialysis",
+    "parchment paper",
+    "ultrafiltration"
+   ]
+  },
+  {
+   "label": "Tyndall effect, gold sol colour, Brownian & colligative properties",
+   "section": "optical-kinetic-properties",
+   "match": [
+    "tyndall",
+    "brownian",
+    "finest gold",
+    "wavelength of light scattered",
+    "osmotic pressure of a colloidal",
+    "freezing point of colloidal",
+    "ordinary filter paper"
+   ]
+  },
+  {
+   "label": "Charge on sols, zeta potential, electrophoresis & electro-osmosis",
+   "section": "electrical-properties",
+   "match": [
+    "zeta potential",
+    "electrophoresis",
+    "electro[- ]?osmosis",
+    "positively charged sol",
+    "negatively charged sol",
+    "negatively charged colloidal",
+    "AgNO₃ added to KI",
+    "prussian blue.*colloid",
+    "AgI.*I",
+    "FeCl₃.*hot water",
+    "FeCl₃.*NaOH",
+    "CdS sol",
+    "haemoglobin.*gold",
+    "\\blatex\\b"
+   ]
+  },
+  {
+   "label": "Coagulation, Hardy–Schulze rule & gold number",
+   "section": "coagulation-protection",
+   "match": [
+    "coagulat(ing|ion)",
+    "flocculat(ing|ion)",
+    "hardy[- ]schulze",
+    "gold number",
+    "protective colloid",
+    "protecting power",
+    "arsenious sul"
+   ]
+  },
+  {
+   "label": "Emulsions & emulsifiers",
+   "section": "emulsions",
+   "match": [
+    "emulsion",
+    "emulsif"
+   ]
+  },
+  {
+   "label": "Applications of colloids (blood, water, red ink, artificial rain)",
+   "section": "applications-colloids",
+   "match": [
+    "stop bleeding",
+    "clotting of blood",
+    "artificial rain",
+    "alum.*water",
+    "red ink",
+    "cottrell",
+    "tanning",
+    "delta"
+   ]
+  }
+ ]
+}

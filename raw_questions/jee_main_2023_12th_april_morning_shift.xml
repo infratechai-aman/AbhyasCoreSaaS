@@ -704,6 +704,16 @@ Finally, to find α⁴:
 ⇒ α⁴ = 64
 Hence, α⁴ is equal to 64.</explanation>
         </question>
+        <question id="jee_main_2023_12th_april_morning_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>Let \(a, b, c\) be three distinct real numbers, none equal to one. If the vectors \(a\hat{i} + \hat{j} + \hat{k}, \hat{i} + b\hat{j} + \hat{k}\) and \(\hat{i} + \hat{j} + c\hat{k}\) are coplanar, then \(\frac{1}{1-a} + \frac{1}{1-b} + \frac{1}{1-c}\) is equal to :</text>
+            <option id="A">\(-2\)</option>
+            <option id="B">\(1\)</option>
+            <option id="C">\(-1\)</option>
+            <option id="D">\(2\)</option>
+            <answer>B</answer>
+            <explanation>Since the three vectors are coplanar, the determinant of their components is zero: \(\begin{vmatrix} a &amp; 1 &amp; 1 \\ 1 &amp; b &amp; 1 \\ 1 &amp; 1 &amp; c \end{vmatrix} = 0\). Applying \(R_2 \to R_2 - R_1\) and \(R_3 \to R_3 - R_1\) yields \(\begin{vmatrix} a &amp; 1 &amp; 1 \\ 1-a &amp; b-1 &amp; 0 \\ 1-a &amp; 0 &amp; c-1 \end{vmatrix} = 0\). Expanding along the first row gives \(a(b-1)(c-1) - (1-a)(c-1) - (1-a)(b-1) = 0\), or equivalently \(a(1-b)(1-c) + (1-a)(1-c) + (1-a)(1-b) = 0\). Dividing by \((1-a)(1-b)(1-c) \ne 0\) gives \(\frac{a}{1-a} + \frac{1}{1-b} + \frac{1}{1-c} = 0\). Writing \(\frac{a}{1-a} = \frac{1}{1-a} - 1\), we obtain \(\frac{1}{1-a} + \frac{1}{1-b} + \frac{1}{1-c} = 1\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_12th_april_morning_shift_q1_m">
@@ -1012,7 +1022,7 @@ So, rounded to the nearest integer,
             <option id="C" image="/question-images/pyq/jee_main_2023_12th_april_morning_shift/q75_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2023_12th_april_morning_shift/q75_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>Correct answer: Figure (4).</explanation>
+            <explanation>Treatment of 4-bromopentan-2-one with Mg inserts magnesium into the C-Br bond to form the Grignard reagent 4-(bromomagnesio)pentan-2-one, placing nucleophilic character at C4. Intramolecular attack of C4 onto the C2 carbonyl of the same molecule would close a highly strained three-membered cyclopropanol ring (1,2-dimethylcyclopropan-1-ol), which suffers from severe angle strain (~27 kcal/mol) and poor geometric alignment for nucleophilic attack at the Burgi-Dunitz trajectory. Instead, in the intended JEE-setter pathway, the nucleophilic C4 center adds intermolecularly to the carbonyl carbon of a second molecule of 4-bromopentan-2-one via an unstrained transition state, leaving the remaining ketone and C-Br groups intact in the monoaddition step. Subsequent quenching with H2O protonates the -OMgBr alkoxide to -OH, ruling out intermediates that still retain an intact MgBr group after aqueous workup. The resulting acyclic hydroxy-ketone dimer is 7-bromo-5-hydroxy-4,5-dimethyloctan-2-one.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_12th_april_morning_shift/q75_sol.png</explanationImage>
         </question>
         <question id="jee_main_2023_12th_april_morning_shift_q18_m">
@@ -1239,6 +1249,16 @@ Therefore, the number of ways to select 3 consecutive places out of the 9 places
 However, we also have to account for the fact that our sequence can be in one of two orders (a, b, c or c, b, a). So, we multiply the number of starting points by 2 to get ⁷C₁ × 2 = 14 ways to arrange the sequence within our nine-digit number.
 The remaining 6 digits (two 'a', two 'b', two 'c") can be arranged in (6!)/(2!2!2!) ways.
 Therefore, the total number of such nine-digit numbers is ⁷C₁ × 2 × (6!)/(2!2!2!) = 1260.</explanation>
+        </question>
+        <question id="jee_main_2023_12th_april_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\lambda \in \mathbb{Z}, \vec{a} = \lambda\hat{i} + \hat{j} - \hat{k}\) and \(\vec{b} = 3\hat{i} - \hat{j} + 2\hat{k}\). Let \(\vec{c}\) be a vector such that \((\vec{a} + \vec{b} + \vec{c}) \times \vec{c} = \vec{0}, \vec{a} \cdot \vec{c} = -17\) and \(\vec{b} \cdot \vec{c} = -20\). Then \(|\vec{c} \times (\lambda\hat{i} + \hat{j} + \hat{k})|^2\) is equal to :</text>
+            <option id="A">53</option>
+            <option id="B">62</option>
+            <option id="C">49</option>
+            <option id="D">46</option>
+            <answer>D</answer>
+            <explanation>From \((\vec{a} + \vec{b} + \vec{c}) \times \vec{c} = \vec{0}\), we get \((\vec{a} + \vec{b}) \times \vec{c} = \vec{0}\). Since \(\vec{a} + \vec{b} = (\lambda + 3)\hat{i} + \hat{k} \ne \vec{0}\) and \(\vec{c} \ne \vec{0}\), write \(\vec{c} = \mu((\lambda + 3)\hat{i} + \hat{k})\). Using \(\vec{a} \cdot \vec{c} = -17\) and \(\vec{b} \cdot \vec{c} = -20\) gives \(\mu(\lambda^2 + 3\lambda - 1) = -17\) and \(\mu(3\lambda + 11) = -20\). Dividing yields \(20(\lambda^2 + 3\lambda - 1) = 17(3\lambda + 11)\), which simplifies to \(20\lambda^2 + 9\lambda - 207 = 0\) with roots \(\lambda = 3\) and \(\lambda = -\frac{69}{20}\). Since \(\lambda \in \mathbb{Z}\), we take \(\lambda = 3\), giving \(\mu = -1\) and \(\vec{c} = -6\hat{i} - \hat{k}\). Then \(\vec{c} \times (3\hat{i} + \hat{j} + \hat{k}) = \hat{i} + 3\hat{j} - 6\hat{k}\), whose squared magnitude is \(1^2 + 3^2 + (-6)^2 = 46\).</explanation>
         </question>
     </medium>
     <hard>

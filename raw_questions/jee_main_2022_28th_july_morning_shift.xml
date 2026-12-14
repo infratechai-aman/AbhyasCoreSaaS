@@ -451,6 +451,16 @@ Slope of RQ = - 1 &amp; Slope of PQ = 1
 Therefore ∠ PQR = 90^° ⇒ Orthocentre is at Q:(2, - 1)</explanation>
             <explanationImage>/question-images/pyq/jee_main_2022_28th_july_morning_shift/q10_sol.png</explanationImage>
         </question>
+        <question id="jee_main_2022_28th_july_morning_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>Let the vectors \(\vec{a} = (1 + t)\hat{i} + (1 - t)\hat{j} + \hat{k}\), \(\vec{b} = (1 - t)\hat{i} + (1 + t)\hat{j} + 2\hat{k}\) and \(\vec{c} = t\hat{i} - t\hat{j} + \hat{k}\), \(t \in \mathbb{R}\) be such that for \(\alpha, \beta, \gamma \in \mathbb{R}\), \(\alpha\vec{a} + \beta\vec{b} + \gamma\vec{c} = \vec{0} \Rightarrow \alpha = \beta = \gamma = 0\). Then, the set of all values of \(t\) is :</text>
+            <option id="A">a non-empty finite set</option>
+            <option id="B">equal to \(\mathbb{N}\)</option>
+            <option id="C">equal to \(\mathbb{R} - \{0\}\)</option>
+            <option id="D">equal to \(\mathbb{R}\)</option>
+            <answer>C</answer>
+            <explanation>The given condition states that \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent (non-coplanar), which holds if and only if \([\vec{a}, \vec{b}, \vec{c}] \neq 0\). Form the determinant \(\begin{vmatrix} 1+t &amp; 1-t &amp; 1 \\ 1-t &amp; 1+t &amp; 2 \\ t &amp; -t &amp; 1 \end{vmatrix}\). Applying \(C_1 \to C_1 + C_2\) transforms it into \(\begin{vmatrix} 2 &amp; 1-t &amp; 1 \\ 2 &amp; 1+t &amp; 2 \\ 0 &amp; -t &amp; 1 \end{vmatrix}\). Then applying \(R_2 \to R_2 - R_1\) gives \(\begin{vmatrix} 2 &amp; 1-t &amp; 1 \\ 0 &amp; 2t &amp; 1 \\ 0 &amp; -t &amp; 1 \end{vmatrix} = 2(2t + t) = 6t\). Thus \(6t \neq 0\) if and only if \(t \neq 0\). Therefore, the set of all values of \(t\) is equal to \(\mathbb{R} - \{0\}\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2022_28th_july_morning_shift_q1_m">
@@ -910,6 +920,16 @@ mathop lim _(x → 0) ( (a³ + 2a² + 3sin a)/(b³ + 2b² + 3sin b) )^(100/x)
 ⇒ 2x² - 4x + 5 ≥ 0 &amp; - 4x ≤ 1
 x ∈ R &amp; x ≥ - 1/4
 So domain is [ - 1/4,∞ )</explanation>
+        </question>
+        <question id="jee_main_2022_28th_july_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let a vector \(\vec{a}\) has magnitude \(9\). Let a vector \(\vec{b}\) be such that for every \((x, y) \in \mathbb{R} \times \mathbb{R} - \{(0, 0)\}\), the vector \((x\vec{a} + y\vec{b})\) is perpendicular to the vector \((6y\vec{a} - 18x\vec{b})\). Then the value of \(|\vec{a} \times \vec{b}|\) is equal to :</text>
+            <option id="A">\(9\sqrt{3}\)</option>
+            <option id="B">\(27\sqrt{3}\)</option>
+            <option id="C">\(9\)</option>
+            <option id="D">\(81\)</option>
+            <answer>B</answer>
+            <explanation>Since the two vectors are perpendicular, \((x\vec{a} + y\vec{b}) \cdot (6y\vec{a} - 18x\vec{b}) = 0\) for all \((x, y) \neq (0, 0)\). Expanding gives \(6xy(|\vec{a}|^2 - 3|\vec{b}|^2) + (6y^2 - 18x^2)(\vec{a} \cdot \vec{b}) = 0\). Setting \((x, y) = (1, 0)\) yields \(-18(\vec{a} \cdot \vec{b}) = 0\), so \(\vec{a} \cdot \vec{b} = 0\) (meaning \(\vec{a} \perp \vec{b}\)). Substituting \(\vec{a} \cdot \vec{b} = 0\) and setting \((x, y) = (1, 1)\) gives \(|\vec{a}|^2 = 3|\vec{b}|^2\). With \(|\vec{a}| = 9\), we obtain \(|\vec{b}|^2 = \frac{81}{3} = 27\), so \(|\vec{b}| = 3\sqrt{3}\). Because \(\vec{a} \perp \vec{b}\), \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}| = 9 \times 3\sqrt{3} = 27\sqrt{3}\).</explanation>
         </question>
     </medium>
     <hard>

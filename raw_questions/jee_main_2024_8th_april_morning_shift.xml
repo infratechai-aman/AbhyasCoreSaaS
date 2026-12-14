@@ -1120,6 +1120,27 @@ To find the 3-digit numbers not divisible by 3, we subtract the number of those 
 60 - 24 = 36
 Therefore, the number of 3-digit numbers that can be formed using the digits 2, 3, 4, 5, and 7 without repetition, and which are not divisible by 3, is equal to 36.</explanation>
         </question>
+        <question id="jee_main_2024_8th_april_morning_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>The set of all \(\alpha\), for which the vectors \(\vec{a} = \alpha t\hat{i} + 6\hat{j} - 3\hat{k}\) and \(\vec{b} = t\hat{i} - 2\hat{j} - 2\alpha t\hat{k}\) are inclined at an obtuse angle for all \(t \in \mathbb{R}\), is</text>
+            <option id="A">\([0, 1)\)</option>
+            <option id="B">\(\left(-\frac{4}{3}, 0\right]\)</option>
+            <option id="C">\((-2, 0]\)</option>
+            <option id="D">\(\left(-\frac{4}{3}, 1\right)\)</option>
+            <answer>B</answer>
+            <explanation>Neither vector can be zero for any \(t \in \mathbb{R}\) since their \(\hat{j}\)-components are \(6\) and \(-2\). For the angle between them to be obtuse for all \(t \in \mathbb{R}\), we require \(\vec{a} \cdot \vec{b} &lt; 0\) for all \(t \in \mathbb{R}\), giving \(\alpha t^2 + 6\alpha t - 12 &lt; 0\) (and they must not be anti-parallel). When \(\alpha = 0\), this becomes \(-12 &lt; 0\) and the vectors \(6\hat{j} - 3\hat{k}\) and \(t\hat{i} - 2\hat{j}\) are never parallel, so \(\alpha = 0\) is included. For \(\alpha \neq 0\), the quadratic stays strictly negative for all real \(t\) iff \(\alpha &lt; 0\) and the discriminant \((6\alpha)^2 - 4(\alpha)(-12) = 12\alpha(3\alpha + 4) &lt; 0\). Since \(\alpha &lt; 0\), this gives \(3\alpha + 4 &gt; 0\), i.e. \(-\frac{4}{3} &lt; \alpha &lt; 0\) (for which matching the \(\hat{j}\)-components gives ratio \(-3\), requiring \((\alpha + 3)t = 0\) and \(6\alpha t = -3\), which is impossible). Combining both cases gives \(\alpha \in \left(-\frac{4}{3}, 0\right]\).</explanation>
+        </question>
+        <question id="jee_main_2024_8th_april_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = 9\hat{i} - 13\hat{j} + 25\hat{k}\), \(\vec{b} = 3\hat{i} + 7\hat{j} - 13\hat{k}\) and \(\vec{c} = 17\hat{i} - 2\hat{j} + \hat{k}\) be three given vectors. If \(\vec{r}\) is a vector such that \(\vec{r} \times \vec{a} = (\vec{b} + \vec{c}) \times \vec{a}\) and \(\vec{r} \cdot (\vec{b} - \vec{c}) = 0\), then \(\frac{|593\vec{r} + 67\vec{a}|^2}{(593)^2}\) is equal to _________. (Numerical Value Type)</text>
+            <option id="A">569</option>
+            <option id="B">682</option>
+            <option id="C">427</option>
+            <option id="D">853</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 569
+From \(\vec{r} \times \vec{a} = (\vec{b} + \vec{c}) \times \vec{a}\), we get \((\vec{r} - (\vec{b} + \vec{c})) \times \vec{a} = \vec{0}\), so \(\vec{r} = \vec{b} + \vec{c} + \lambda\vec{a}\) for some scalar \(\lambda\). Computing the sum and difference gives \(\vec{b} + \vec{c} = 20\hat{i} + 5\hat{j} - 12\hat{k}\) and \(\vec{b} - \vec{c} = -14\hat{i} + 9\hat{j} - 14\hat{k}\). Using \(\vec{r} \cdot (\vec{b} - \vec{c}) = 0\), we obtain \((\vec{b} + \vec{c}) \cdot (\vec{b} - \vec{c}) + \lambda\,\vec{a} \cdot (\vec{b} - \vec{c}) = 0\). Here \((\vec{b} + \vec{c}) \cdot (\vec{b} - \vec{c}) = |\vec{b}|^2 - |\vec{c}|^2 = (9 + 49 + 169) - (289 + 4 + 1) = 227 - 294 = -67\), and \(\vec{a} \cdot (\vec{b} - \vec{c}) = 9(-14) + (-13)(9) + 25(-14) = -593\). Thus \(-67 - 593\lambda = 0\), which gives \(\lambda = -\frac{67}{593}\) and hence \(593\vec{r} + 67\vec{a} = 593(\vec{b} + \vec{c})\). Therefore, \(\frac{|593\vec{r} + 67\vec{a}|^2}{(593)^2} = |\vec{b} + \vec{c}|^2 = 20^2 + 5^2 + (-12)^2 = 400 + 25 + 144 = 569\).</explanation>
+        </question>
     </medium>
     <hard>
         <question id="jee_main_2024_8th_april_morning_shift_q1_h">

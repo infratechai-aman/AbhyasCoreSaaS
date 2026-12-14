@@ -34,8 +34,8 @@ export default function MockTestsPage() {
   const vaultPapers = useMemo(() => {
     const preferredIds =
       targetExam === "NEET"
-        ? ["neet_2025", "neet_2024", "neet_2024_re_exam", "neet_2023", "jee_main_2025", "jee_main_2024"]
-        : ["jee_main_2025", "jee_main_2024", "jee_main_2023", "neet_2025", "neet_2024", "neet_2024_re_exam"];
+        ? ["neet_2025", "neet_2024", "neet_2024_re_exam", "neet_2023", "jee_main_2026", "jee_main_2025"]
+        : ["jee_main_2026", "jee_main_2025", "jee_main_2024", "neet_2025", "neet_2024", "neet_2024_re_exam"];
     return preferredIds
       .map((id) => PYQ_CATALOG.find((p) => p.id === id))
       .filter((p): p is (typeof PYQ_CATALOG)[number] => Boolean(p));
@@ -208,7 +208,7 @@ export default function MockTestsPage() {
                        <Trophy className="w-3.5 h-3.5" /> Official PYQ Coverage
                     </div>
                     <div className="text-[32px] font-display font-bold leading-none mb-1">{PYQ_CATALOG.length} Papers</div>
-                    <div className="text-[13px] text-slate-400 mb-6">2010–2025 official shifts with clean diagrams and solutions.</div>
+                    <div className="text-[13px] text-slate-400 mb-6">2010–2026 official shifts with clean diagrams and solutions.</div>
                     
                     <div className="space-y-4">
                        <div>
@@ -241,7 +241,7 @@ export default function MockTestsPage() {
                  <h3 className="text-[14px] font-bold text-slate-900 mb-4">Quick Practice Modes</h3>
                  <div className="space-y-3">
                     {[
-                      { t: "Browse all 187 Official PYQ Shifts (2010–2025)", href: "/dashboard/pyq-archive", icon: Clock },
+                      { t: "Browse all 196 Official PYQ Shifts (2010–2026)", href: "/dashboard/pyq-archive", icon: Clock },
                       { t: "Chapter-wise Practice & Concept Drills", href: "/dashboard/tests", icon: Star },
                       { t: "Create a Custom Multi-Chapter Test", href: "/dashboard/custom-test", icon: BarChart2 }
                     ].map((item, i) => {

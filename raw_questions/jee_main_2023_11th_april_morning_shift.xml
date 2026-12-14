@@ -608,6 +608,18 @@ Using integration by part for expression t¹⁰(1+3 t)⁶
 .⇒ 11[(1+3 t)⁶ × (t¹¹)/11]₀²-∫₀² 6(1+3 t)⁵ × 3 × (t¹¹)/11 d t] ; ; +18 ∫₀² t¹¹(1+3 t)⁵ d t=P(14)⁶
 ⇒ 7⁶ × 2¹¹-18 ∫₀² t¹¹(1+3 t)⁵ d t+18 ∫₀² t¹¹(1+3 t)⁵ d t=P(14)⁶ ; ; ⇒ 7⁶ × 2¹¹=P(14)⁶ ⇒(7 × 2)⁶ × 2⁵=P(14)⁶ ; ; ⇒ P=2⁵=32</explanation>
         </question>
+        <question id="jee_main_2023_11th_april_morning_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>For any vector \(\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}\), with \(10|a_i| &lt; 1, i = 1, 2, 3\), consider the following statements :
+(A): \(\max\{|a_1|, |a_2|, |a_3|\} \le |\vec{a}|\)
+(B) : \(|\vec{a}| \le 3\max\{|a_1|, |a_2|, |a_3|\}\)</text>
+            <option id="A">Only (B) is true</option>
+            <option id="B">Only (A) is true</option>
+            <option id="C">Neither (A) nor (B) is true</option>
+            <option id="D">Both (A) and (B) are true</option>
+            <answer>D</answer>
+            <explanation>Let \(M = \max\{|a_1|, |a_2|, |a_3|\} \ge 0\), and note that \(|\vec{a}| = \sqrt{a_1^2 + a_2^2 + a_3^2}\). Since \(M = |a_k|\) for some \(k \in \{1, 2, 3\}\) and squares of real numbers are non-negative, \(M^2 = a_k^2 \le a_1^2 + a_2^2 + a_3^2 = |\vec{a}|^2\), so \(M \le |\vec{a}|\); thus statement (A) is true. Also, \(|a_i| \le M\) for each \(i\) gives \(|\vec{a}|^2 = a_1^2 + a_2^2 + a_3^2 \le 3M^2\), so \(|\vec{a}| \le \sqrt{3}\,M \le 3M\); thus statement (B) is also true. (The bound \(10|a_i| &lt; 1\) does not affect either inequality.) Hence, both (A) and (B) are true.</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_11th_april_morning_shift_q1_m">
@@ -1199,6 +1211,16 @@ or α=2 h and β=2 k
 On substitute values of α and β in Eq. (i), we get
 (2 h)(2 k) =4 ; ; ⇒ h k =1 ; ; ∴ Locus of M is x y =1 , which is a hyperbola.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_11th_april_morning_shift/q18_sol.png</explanationImage>
+        </question>
+        <question id="jee_main_2023_11th_april_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a}\) be a non-zero vector parallel to the line of intersection of the two planes described by \(\hat{i} + \hat{j}, \hat{i} + \hat{k}\) and \(\hat{i} - \hat{j}, \hat{j} - \hat{k}\). If \(\theta\) is the angle between the vector \(\vec{a}\) and the vector \(\vec{b} = 2\hat{i} - 2\hat{j} + \hat{k}\) and \(\vec{a} \cdot \vec{b} = 6\), then the ordered pair \((\theta, |\vec{a} \times \vec{b}|)\) is equal to :</text>
+            <option id="A">\(\left(\frac{\pi}{3}, 3\sqrt{6}\right)\)</option>
+            <option id="B">\(\left(\frac{\pi}{3}, 6\right)\)</option>
+            <option id="C">\(\left(\frac{\pi}{4}, 3\sqrt{6}\right)\)</option>
+            <option id="D">\(\left(\frac{\pi}{4}, 6\right)\)</option>
+            <answer>D</answer>
+            <explanation>The normal vectors of the two planes are \(\vec{n}_1 = (\hat{i} + \hat{j}) \times (\hat{i} + \hat{k}) = \hat{i} - \hat{j} - \hat{k}\) and \(\vec{n}_2 = (\hat{i} - \hat{j}) \times (\hat{j} - \hat{k}) = \hat{i} + \hat{j} + \hat{k}\). Since \(\vec{a}\) is parallel to their line of intersection, it is parallel to \(\vec{n}_1 \times \vec{n}_2 = -2\hat{j} + 2\hat{k}\), so write \(\vec{a} = \lambda(\hat{j} - \hat{k})\). Using \(\vec{a} \cdot \vec{b} = 6\) with \(\vec{b} = 2\hat{i} - 2\hat{j} + \hat{k}\) gives \(\lambda(-2 - 1) = 6\), so \(\lambda = -2\) and \(\vec{a} = -2\hat{j} + 2\hat{k}\). We have \(|\vec{a}| = 2\sqrt{2}\) and \(|\vec{b}| = \sqrt{4 + 4 + 1} = 3\), so \(\cos\theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|} = \frac{6}{6\sqrt{2}} = \frac{1}{\sqrt{2}}\), giving \(\theta = \frac{\pi}{4}\). Finally, \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\frac{\pi}{4} = 6\sqrt{2} \cdot \frac{1}{\sqrt{2}} = 6\), so the ordered pair is \(\left(\frac{\pi}{4}, 6\right)\).</explanation>
         </question>
     </medium>
     <hard>

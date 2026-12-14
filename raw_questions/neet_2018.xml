@@ -2319,10 +2319,10 @@ Again, 1/2mv²₂=5hν₀-hν₀=4hν₀
 the output Y can be written in terms of inputs
 A and B as</text>
             <image>/question-images/pyq/neet_2018/q43.png</image>
-            <option id="A">A.B</option>
-            <option id="B">A.B+A.B</option>
-            <option id="C">A.B+A.B</option>
-            <option id="D">A+B</option>
+            <option id="A">\(\overline{A \cdot B}\)</option>
+            <option id="B">\(A \cdot \overline{B} + \overline{A} \cdot B\)</option>
+            <option id="C">\(\overline{A \cdot B} + A \cdot B\)</option>
+            <option id="D">\(\overline{A + B}\)</option>
             <answer>B</answer>
             <explanation>Analyzing the combinational logic gate circuit stage by stage, the upper branch feeds input \(A\) directly and input \(B\) through a NOT gate (\(\overline{B}\)) into an AND gate, yielding \(A \cdot \overline{B}\). Similarly, the lower branch feeds input \(A\) through a NOT gate (\(\overline{A}\)) and input \(B\) directly into a second AND gate, yielding \(\overline{A} \cdot B\). Combining these two products in the final OR gate gives the exclusive-OR (XOR) Boolean output \(Y = A \cdot \overline{B} + \overline{A} \cdot B\) (corresponding to the sum-of-products XOR expression).</explanation>
             <explanationImage>/question-images/pyq/neet_2018/q43_sol.png</explanationImage>

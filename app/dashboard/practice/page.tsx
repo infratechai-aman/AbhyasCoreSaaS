@@ -34,7 +34,7 @@ const practiceCategories = [
     icon: BookOpen,
     color: "bg-emerald-50 text-emerald-600 border border-emerald-100",
     shadow: "shadow-none",
-    stats: "2010 - 2025",
+    stats: "2010 - 2026",
     tag: "Foundation",
     href: "/test-console/custom?c=thermodynamics,equilibrium,redox_reactions,s_block_elements,p_block_elements,organic_chemistry_some_basic_principles_and_techniques&q=90"
   },
