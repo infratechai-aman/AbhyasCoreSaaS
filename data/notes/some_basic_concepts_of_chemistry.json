@@ -249,7 +249,7 @@
     {
      "type": "formula",
      "label": "Laboratory volume and density relations",
-     "tex": "\\begin{gathered}1\\ \\text{L} = 1000\\ \\text{mL} = 1000\\ \\text{cm}^3 = 1\\ \\text{dm}^3 = 10^{-3}\\ \\text{m}^3 \\\\[4pt] d = \\frac{m}{V} \\\\[4pt] 1\\ \\text{g cm}^{-3} = 1000\\ \\text{kg m}^{-3}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}1\\ \\text{L} &= 1000\\ \\text{mL} \\\\ &= 1000\\ \\text{cm}^3 = 1\\ \\text{dm}^3 \\\\ &= 10^{-3}\\ \\text{m}^3\\end{aligned} \\\\[6pt] d = \\frac{m}{V} \\\\[4pt] 1\\ \\text{g cm}^{-3} = 1000\\ \\text{kg m}^{-3}\\end{gathered}",
      "note": "In laboratories, liquid volumes are measured with a graduated cylinder, burette, pipette or volumetric flask."
     },
     {
@@ -504,7 +504,7 @@
     {
      "type": "formula",
      "label": "Value of 1 unified atomic mass unit",
-     "tex": "\\begin{gathered}1\\ \\text{u} = \\frac{1}{12} \\times \\text{mass of one }^{12}\\text{C atom} = 1.66056 \\times 10^{-24}\\ \\text{g} \\\\[4pt] \\text{Mass of one } ^{12}\\text{C atom} = 1.992648 \\times 10^{-23}\\ \\text{g}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}1\\ \\text{u} &= \\frac{1}{12} \\times \\text{mass of} \\\\ &\\quad \\text{one }^{12}\\text{C atom} \\\\ &= 1.66056 \\times 10^{-24}\\ \\text{g}\\end{aligned} \\\\[6pt] \\text{Mass of one } ^{12}\\text{C atom} \\\\ = 1.992648 \\times 10^{-23}\\ \\text{g}\\end{gathered}",
      "note": "In grams, the mass of one H atom is $1.6736 \\times 10^{-24}\\text{ g}$, giving $1.0080\\text{ u}$."
     },
     {
@@ -515,7 +515,7 @@
     {
      "type": "formula",
      "label": "Average atomic mass",
-     "tex": "\\bar{M} = \\sum_i f_i\\, M_i = \\frac{\\sum_i (\\%\\text{ abundance}_i \\times M_i)}{100}",
+     "tex": "\\begin{aligned}\\bar{M} &= \\sum_i f_i\\, M_i \\\\[4pt] &= \\frac{\\sum_i (\\%\\text{ abundance}_i \\times M_i)}{100}\\end{aligned}",
      "where": [
       {
        "symbol": "f_i",
@@ -549,7 +549,7 @@
     {
      "type": "formula",
      "label": "Vapour density (coaching relation)",
-     "tex": "\\text{VD} = \\frac{\\text{density of gas}}{\\text{density of H}_2\\text{ at same }T, P} = \\frac{M}{2} \\;\\Rightarrow\\; M = 2 \\times \\text{VD}",
+     "tex": "\\begin{gathered}\\begin{aligned}\\text{VD} &= \\frac{\\text{density of gas}}{\\text{density of H}_2} \\\\ &\\quad \\text{(at same }T, P\\text{)} \\\\[4pt] &= \\frac{M}{2}\\end{aligned} \\\\[6pt] \\Rightarrow\\; M = 2 \\times \\text{VD}\\end{gathered}",
      "note": "Relative vapour density of gas A with respect to gas B is $M_A / M_B$."
     },
     {
@@ -668,7 +668,7 @@
     {
      "type": "formula",
      "label": "Minimum molar mass and average molar mass of a mixture",
-     "tex": "\\begin{gathered}M_{\\min} = \\frac{100 \\times M_{\\text{atom/group}}}{\\%\\text{ mass}} \\\\[4pt] M_{\\text{avg}} = \\frac{\\sum n_i M_i}{\\sum n_i} = \\sum x_i M_i = \\frac{\\text{total mass}}{\\text{total moles}}\\end{gathered}",
+     "tex": "\\begin{gathered}M_{\\min} = \\frac{100 \\times M_{\\text{atom/group}}}{\\%\\text{ mass}} \\\\[6pt] \\begin{aligned}M_{\\text{avg}} &= \\frac{\\sum n_i M_i}{\\sum n_i} \\\\[4pt] &= \\sum x_i M_i = \\frac{\\text{total mass}}{\\text{total moles}}\\end{aligned}\\end{gathered}",
      "note": "$M_{\\min}$ assumes at least 1 atom (or group) per molecule of the macromolecule."
     },
     {
@@ -728,7 +728,7 @@
       {
        "symbol": "d",
        "meaning": "density of gas",
-       "unit": "g L$^{-1}$ (with $M$ in g mol$^{-1}$, $R$ in L atm or L bar) or kg m$^{-3}$ (with $P$ in Pa, $R = 8.314$, $M$ in kg mol$^{-1}$)"
+       "unit": "g L$^{-1}$ or kg m$^{-3}$"
       }
      ],
      "note": "Always match $R$ to your pressure–volume units: $R = 0.0821\\text{ L atm K}^{-1}\\text{mol}^{-1}$, $R = 0.08314\\text{ L bar K}^{-1}\\text{mol}^{-1}$, $R = 8.314\\text{ J K}^{-1}\\text{mol}^{-1}$ ($\\text{Pa m}^3$). For gas density $d = PM/(RT)$: using $P$ in atm or bar with $M$ in $\\text{g mol}^{-1}$ gives $d$ in $\\text{g L}^{-1}$; in SI ($P$ in Pa, $R = 8.314$), use $M$ in $\\text{kg mol}^{-1}$ to get $\\text{kg m}^{-3}$ ($M$ in $\\text{g mol}^{-1}$ gives $\\text{g m}^{-3}$)."
@@ -736,7 +736,7 @@
     {
      "type": "formula",
      "label": "Dalton's law of partial pressures (non-reacting gases)",
-     "tex": "\\begin{gathered}P_{\\text{total}} = P_1 + P_2 + \\cdots = (n_1 + n_2 + \\cdots)\\frac{RT}{V} \\\\[4pt] P_i = x_i\\,P_{\\text{total}}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}P_{\\text{total}} &= P_1 + P_2 + \\cdots \\\\[4pt] &= (n_1 + n_2 + \\cdots)\\frac{RT}{V}\\end{aligned} \\\\[6pt] P_i = x_i\\,P_{\\text{total}}\\end{gathered}",
      "note": "Ratio of partial pressures equals mole ratio: $P_1 : P_2 = n_1 : n_2$. At constant $T$ for a fixed mass of gas, $P_1 V_1 = P_2 V_2$ (Boyle's law); in general $\\dfrac{P_1 V_1}{T_1} = \\dfrac{P_2 V_2}{T_2}$."
     },
     {
@@ -765,7 +765,7 @@
     {
      "type": "formula",
      "label": "Mass percentage of an element in a compound",
-     "tex": "\\text{Mass }\\%\\text{ of element} = \\frac{\\text{mass of that element in }1\\text{ mol of compound}}{\\text{molar mass of compound}} \\times 100",
+     "tex": "\\begin{gathered}\\text{Mass }\\%\\text{ of element} \\\\[4pt] = \\frac{\\begin{gathered}\\text{mass of that element} \\\\ \\text{in }1\\text{ mol of compound}\\end{gathered}}{\\begin{gathered}\\text{molar mass} \\\\ \\text{of compound}\\end{gathered}} \\\\[4pt] \\times 100\\end{gathered}",
      "note": "Do not confuse mass% with **mole%**: in $\\text{CH}_4$, carbon is $75\\%$ by mass ($12/16$) but only $20\\%$ by mole ($1\\text{ C atom out of }5\\text{ total atoms}$)."
     },
     {
@@ -875,7 +875,7 @@
     {
      "type": "formula",
      "label": "Elemental mass percentage shortcuts",
-     "tex": "\\begin{gathered}\\%\\text{C} = \\frac{12}{44} \\times \\frac{m_{\\text{CO}_2}}{m_{\\text{sample}}} \\times 100 \\\\[4pt] \\%\\text{H} = \\frac{2}{18} \\times \\frac{m_{\\text{H}_2\\text{O}}}{m_{\\text{sample}}} \\times 100 \\\\[4pt] \\%\\text{X (Carius)} = \\frac{\\text{At. wt. of X}}{M_{\\text{AgX}}} \\times \\frac{m_{\\text{AgX}}}{m_{\\text{sample}}} \\times 100 \\\\[4pt] \\%\\text{S (Carius)} = \\frac{32}{233} \\times \\frac{m_{\\text{BaSO}_4}}{m_{\\text{sample}}} \\times 100 \\\\[4pt] \\%\\text{P (Carius)} = \\frac{31}{1877} \\times \\frac{m_{(\\text{NH}_4)_3\\text{PO}_4\\cdot 12\\text{MoO}_3}}{m_{\\text{sample}}} \\times 100 = \\frac{62}{222} \\times \\frac{m_{\\text{Mg}_2\\text{P}_2\\text{O}_7}}{m_{\\text{sample}}} \\times 100 \\\\[4pt] \\%\\text{O (Aluise)} = \\frac{16}{44} \\times \\frac{m_{\\text{CO}_2}}{m_{\\text{sample}}} \\times 100\\end{gathered}",
+     "tex": "\\begin{gathered}\\%\\text{C} = \\frac{12}{44} \\times \\frac{m_{\\text{CO}_2}}{m_{\\text{sample}}} \\times 100 \\\\[6pt] \\%\\text{H} = \\frac{2}{18} \\times \\frac{m_{\\text{H}_2\\text{O}}}{m_{\\text{sample}}} \\times 100 \\\\[6pt] \\begin{aligned}\\%\\text{X (Carius)} &= \\frac{\\text{At. wt. of X}}{M_{\\text{AgX}}} \\\\ &\\quad \\times \\frac{m_{\\text{AgX}}}{m_{\\text{sample}}} \\times 100\\end{aligned} \\\\[6pt] \\begin{aligned}\\%\\text{S (Carius)} &= \\frac{32}{233} \\times 100 \\\\ &\\quad \\times \\frac{m_{\\text{BaSO}_4}}{m_{\\text{sample}}}\\end{aligned} \\\\[6pt] \\begin{aligned}\\%\\text{P (Carius)} &= \\frac{31}{1877} \\times 100 \\\\ &\\quad \\times \\frac{m_{(\\text{NH}_4)_3\\text{PO}_4\\cdot 12\\text{MoO}_3}}{m_{\\text{sample}}} \\\\[4pt] &= \\frac{62}{222} \\times 100 \\\\ &\\quad \\times \\frac{m_{\\text{Mg}_2\\text{P}_2\\text{O}_7}}{m_{\\text{sample}}}\\end{aligned} \\\\[6pt] \\begin{aligned}\\%\\text{O (Aluise)} &= \\frac{16}{44} \\times 100 \\\\ &\\quad \\times \\frac{m_{\\text{CO}_2}}{m_{\\text{sample}}}\\end{aligned}\\end{gathered}",
      "note": "For Carius halogens: $M_{\\text{AgCl}} = 143.5$, $M_{\\text{AgBr}} = 188$, $M_{\\text{AgI}} = 235\\text{ g mol}^{-1}$ (always use atomic masses specified in the question). For **phosphorus**, oxidising with fuming $\\text{HNO}_3$ precipitates ammonium phosphomolybdate ($M = 1877$) or $\\text{MgNH}_4\\text{PO}_4$, which ignites to $\\text{Mg}_2\\text{P}_2\\text{O}_7$ ($M = 222$). For **oxygen** (Aluise's method), pyrolysis in $\\text{N}_2$ over red-hot coke ($1373\\text{ K}$) converts sample $\\text{O}$ to $\\text{CO}$, which $\\text{I}_2\\text{O}_5$ oxidises to $\\text{CO}_2$ ($1\\text{ mol O} \\equiv 1\\text{ mol CO}_2$, hence $16/44$)."
     },
     {
@@ -887,19 +887,19 @@
        "icon": "flask",
        "points": [
         "Organic compound heated with $\\text{CuO}$ gives $\\text{CO}_2, \\text{H}_2\\text{O}$ and $\\text{N}_2$",
-        "Balanced $\\text{CuO}$ equation: $$\\text{C}_x\\text{H}_y\\text{N}_z + \\left(2x + \\frac{y}{2}\\right)\\text{CuO} \\rightarrow x\\,\\text{CO}_2 + \\frac{y}{2}\\,\\text{H}_2\\text{O} + \\frac{z}{2}\\,\\text{N}_2 + \\left(2x + \\frac{y}{2}\\right)\\text{Cu}$$ (Only $\\text{C}$ and $\\text{H}$ consume $\\text{CuO}$; $\\text{N}$ escapes as $\\text{N}_2$, e.g. $1\\text{ mol C}_7\\text{H}_{17}\\text{N}$ consumes $2(7) + 17/2 = 22.5\\text{ mol CuO}$.)",
+        "Balanced $\\text{CuO}$ equation: $$\\begin{aligned}&\\text{C}_x\\text{H}_y\\text{N}_z + \\left(2x + \\frac{y}{2}\\right)\\text{CuO} \\\\ &\\quad \\rightarrow x\\,\\text{CO}_2 + \\frac{y}{2}\\,\\text{H}_2\\text{O} \\\\ &\\qquad + \\frac{z}{2}\\,\\text{N}_2 + \\left(2x + \\frac{y}{2}\\right)\\text{Cu}\\end{aligned}$$ (Only $\\text{C}$ and $\\text{H}$ consume $\\text{CuO}$; $\\text{N}$ escapes as $\\text{N}_2$, e.g. $1\\text{ mol C}_7\\text{H}_{17}\\text{N}$ consumes $2(7) + 17/2 = 22.5\\text{ mol CuO}$.)",
         "$\\text{N}_2$ collected over aq. $\\text{KOH}$ ($\\text{CO}_2$ absorbed)",
         "==Subtract aqueous tension==: $P_{\\text{dry}} = P_{\\text{total}} - P_{\\text{aq}}$",
-        "Convert to STP volume $V_0$: $$\\%\\text{N} = \\frac{28 \\times V_0(\\text{mL})}{22400 \\times w(\\text{g})} \\times 100$$"
+        "Convert to STP volume $V_0$: $$\\begin{aligned}\\%\\text{N} &= \\frac{28 \\times V_0(\\text{mL})}{22400 \\times w(\\text{g})} \\\\ &\\quad \\times 100\\end{aligned}$$"
        ]
       },
       {
        "title": "Kjeldahl's method",
        "icon": "droplet",
        "points": [
-        "Digested with conc. $\\text{H}_2\\text{SO}_4 \\rightarrow (\\text{NH}_4)_2\\text{SO}_4$, then distilled with excess $\\text{NaOH}$ to release $\\text{NH}_3$",
+        "Digested with conc. $\\text{H}_2\\text{SO}_4$ $\\rightarrow$ $(\\text{NH}_4)_2\\text{SO}_4$, then distilled with excess $\\text{NaOH}$ to release $\\text{NH}_3$",
         "$\\text{NH}_3$ absorbed in known excess standard acid and back-titrated",
-        "$$\\%\\text{N} = \\frac{1.4 \\times (N_{\\text{acid}} V_{\\text{acid, total (mL)}} - N_{\\text{base}} V_{\\text{base (mL)}})}{w(\\text{g})} = \\frac{1.4 \\times N_{\\text{acid}} \\times V_{\\text{acid used (mL)}}}{w(\\text{g})}$$ (Recall $N = M \\times \\text{basicity}$, so for $\\text{H}_2\\text{SO}_4$, $N = 2M$; for $\\text{HCl}$, $N = M$.)",
+        "$$\\begin{aligned}\\%\\text{N} &= \\frac{1.4 \\times N_{\\text{acid}}}{w(\\text{g})} \\\\ &\\quad \\times V_{\\text{acid used (mL)}} \\\\[4pt] &\\text{where } N_{\\text{acid}} V_{\\text{acid used (mL)}} \\\\ &\\quad = N_{\\text{acid}} V_{\\text{acid, total (mL)}} \\\\ &\\qquad - N_{\\text{base}} V_{\\text{base (mL)}}\\end{aligned}$$ (Recall $N = M \\times \\text{basicity}$, so for $\\text{H}_2\\text{SO}_4$, $N = 2M$; for $\\text{HCl}$, $N = M$.)",
         "**Limitation:** fails for nitro, azo and ring nitrogen (e.g. pyridine)"
        ]
       }
@@ -908,7 +908,7 @@
     {
      "type": "formula",
      "label": "Eudiometry (complete combustion of hydrocarbons and oxygenated organics)",
-     "tex": "\\begin{gathered}\\text{C}_x\\text{H}_y(g) + \\left(x + \\frac{y}{4}\\right)\\text{O}_2(g) \\rightarrow x\\,\\text{CO}_2(g) + \\frac{y}{2}\\,\\text{H}_2\\text{O}(l\\text{ or }g) \\\\[4pt] \\text{C}_x\\text{H}_y\\text{O}_z + \\left(x + \\frac{y}{4} - \\frac{z}{2}\\right)\\text{O}_2 \\rightarrow x\\,\\text{CO}_2 + \\frac{y}{2}\\,\\text{H}_2\\text{O}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}&\\text{C}_x\\text{H}_y(g) + \\left(x + \\frac{y}{4}\\right)\\text{O}_2(g) \\\\ &\\quad \\rightarrow x\\,\\text{CO}_2(g) + \\frac{y}{2}\\,\\text{H}_2\\text{O}(l\\text{ or }g)\\end{aligned} \\\\[6pt] \\begin{aligned}&\\text{C}_x\\text{H}_y\\text{O}_z + \\left(x + \\frac{y}{4} - \\frac{z}{2}\\right)\\text{O}_2 \\\\ &\\quad \\rightarrow x\\,\\text{CO}_2 + \\frac{y}{2}\\,\\text{H}_2\\text{O}\\end{aligned}\\end{gathered}",
      "note": "At room temperature, $\\text{H}_2\\text{O}(l)$ has negligible volume, so contraction for $\\text{C}_x\\text{H}_y$ is $1 + y/4$ volumes per volume of hydrocarbon; above $100^\\circ\\text{C}$, $\\text{H}_2\\text{O}(g)$ occupies $y/2$ volumes. **Common eudiometry absorbents:** **aq. KOH/NaOH** absorbs $\\text{CO}_2, \\text{SO}_2, \\text{Cl}_2, \\text{HCl}$; **alkaline pyrogallol** absorbs $\\text{O}_2$ (used *after* $\\text{KOH}$); **turpentine oil** absorbs $\\text{O}_3$; **ammoniacal $\\text{Cu}_2\\text{Cl}_2$** absorbs $\\text{CO}$; **conc. $\\text{H}_2\\text{SO}_4$** absorbs $\\text{H}_2\\text{O}$ vapour and $\\text{NH}_3$."
     },
     {
@@ -1038,7 +1038,7 @@
     {
      "type": "formula",
      "label": "Percentage purity and percentage yield",
-     "tex": "\\begin{gathered}\\%\\text{ purity} = \\frac{\\text{mass of pure reactant}}{\\text{total mass of impure sample}} \\times 100 \\\\[4pt] \\%\\text{ yield} = \\frac{\\text{actual product obtained}}{\\text{theoretical maximum yield}} \\times 100\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}\\%\\text{ purity} &= \\frac{\\begin{gathered}\\text{mass of} \\\\ \\text{pure reactant}\\end{gathered}}{\\begin{gathered}\\text{total mass of} \\\\ \\text{impure sample}\\end{gathered}} \\\\ &\\quad \\times 100\\end{aligned} \\\\[6pt] \\begin{aligned}\\%\\text{ yield} &= \\frac{\\begin{gathered}\\text{actual product} \\\\ \\text{obtained}\\end{gathered}}{\\begin{gathered}\\text{theoretical} \\\\ \\text{maximum yield}\\end{gathered}} \\\\ &\\quad \\times 100\\end{aligned}\\end{gathered}",
      "note": "In **sequential reactions** with step yields $Y_1, Y_2, \\dots$, the ==overall fractional yield is $Y_{\\text{total}} = Y_1 \\times Y_2 \\times \\cdots$==. In **parallel reactions** (e.g. C burning partly to CO and partly to $\\text{CO}_2$), split the reactant moles across both equations separately."
     },
     {
@@ -1182,7 +1182,7 @@
     {
      "type": "formula",
      "label": "Dilution, mixing and strength formulas",
-     "tex": "\\begin{gathered}M_1 V_1 = M_2 V_2 \\\\[4pt] M_{\\text{mix}} = \\frac{M_1 V_1 + M_2 V_2}{V_1 + V_2} \\\\[4pt] N_{\\text{resulting}} = \\frac{|N_a V_a - N_b V_b|}{V_a + V_b} \\\\[4pt] \\text{Strength (g L}^{-1}) = M \\times M_{\\text{solute}} = N \\times E_{\\text{solute}}\\end{gathered}",
+     "tex": "\\begin{gathered}M_1 V_1 = M_2 V_2 \\\\[4pt] M_{\\text{mix}} = \\frac{M_1 V_1 + M_2 V_2}{V_1 + V_2} \\\\[4pt] N_{\\text{resulting}} = \\frac{|N_a V_a - N_b V_b|}{V_a + V_b} \\\\[4pt] \\begin{aligned}&\\text{Strength (g L}^{-1}\\text{)} \\\\ &\\quad = M \\times M_{\\text{solute}} \\\\ &\\quad = N \\times E_{\\text{solute}}\\end{aligned}\\end{gathered}",
      "note": "$M_1 V_1 = M_2 V_2$ holds on dilution (solute moles unchanged); $M_{\\text{mix}}$ holds for mixing non-reacting solutions of the same solute. For **acid–base mixing**, $N_{\\text{resulting}}$ gives the excess normality (acidic if $N_a V_a > N_b V_b$, basic if $N_b V_b > N_a V_a$, neutral if equal). If a solution is **boiled** and both solvent and some solute evaporate (e.g. $\\text{HNO}_3$), subtract the lost solute moles before dividing by the final volume. If a problem states a percentage concentration alongside a solution volume (in mL) without density, treat it as **$\\%\\text{ (w/v)}$** ($\\text{g solute per }100\\text{ mL solution}$). For **$\\%\\text{ (v/v)}$** mixtures with component densities $d_{\\text{solute}}$ and $d_{\\text{solvent}}$, take $100\\text{ mL}$ solution ($V_{\\text{solute}} = x\\text{ mL}$ and $V_{\\text{solvent}} = (100 - x)\\text{ mL}$ assuming additive volumes) and convert component volumes to masses via $m = V \\times d$."
     },
     {
@@ -1333,7 +1333,7 @@
     {
      "type": "formula",
      "label": "Law of Equivalence",
-     "tex": "\\text{Equivalents of A reacted} = \\text{Equivalents of B reacted} \\;\\Rightarrow\\; N_1 V_1 = N_2 V_2",
+     "tex": "\\begin{gathered}\\text{Equivalents of A reacted} \\\\ = \\text{Equivalents of B reacted} \\\\[4pt] \\Rightarrow\\; N_1 V_1 = N_2 V_2\\end{gathered}",
      "note": "In terms of molarity, $n_1 M_1 V_1 = n_2 M_2 V_2$. One equivalent of any reactant always reacts with one equivalent of another, even without balancing the whole equation."
     },
     {
@@ -1380,7 +1380,7 @@
        "icon": "flask",
        "points": [
         "Direct: $n_1 M_1 V_1 = n_2 M_2 V_2$",
-        "Back titration: $$\\text{eq.}_{\\text{analyte}} = \\text{eq.}_{\\text{reagent}} - \\text{eq.}_{\\text{back-titrant}}$$",
+        "Back titration: $$\\begin{aligned}\\text{eq.}_{\\text{analyte}} &= \\text{eq.}_{\\text{reagent}} \\\\ &\\quad - \\text{eq.}_{\\text{back-titrant}}\\end{aligned}$$",
         "Double-indicator titration (with $\\text{HCl}$): **phenolphthalein (HPh)** marks complete neutralisation of $\\text{NaOH}$ and half-neutralisation of $\\text{Na}_2\\text{CO}_3$ ($\\rightarrow \\text{NaHCO}_3$), while **methyl orange (MeOH)** added after HPh titrates the remaining $\\text{NaHCO}_3$ (from $\\text{Na}_2\\text{CO}_3 +$ original $\\text{NaHCO}_3$)."
        ]
       },
@@ -1388,16 +1388,16 @@
        "title": "Permanganate & dichromate",
        "icon": "droplet",
        "points": [
-        "$$\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$$ (self-indicator)",
-        "$$\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + 6e^- \\rightarrow 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$$ (diphenylamine indicator)"
+        "$$\\begin{aligned}&\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\\\ &\\quad \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}\\end{aligned}$$ (self-indicator)",
+        "$$\\begin{aligned}&\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + 6e^- \\\\ &\\quad \\rightarrow 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}\\end{aligned}$$ (diphenylamine indicator)"
        ]
       },
       {
        "title": "Iodometry (hypo titration)",
        "icon": "calculator",
        "points": [
-        "$$2\\text{Cu}^{2+} + 4\\text{I}^- \\rightarrow \\text{Cu}_2\\text{I}_2(s) + \\text{I}_2$$",
-        "$$\\text{I}_2 + 2\\text{S}_2\\text{O}_3^{2-} \\rightarrow 2\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}$$ (starch indicator; $n_{\\text{Cu}^{2+}} = n_{\\text{S}_2\\text{O}_3^{2-}}$)"
+        "$$\\begin{aligned}&2\\text{Cu}^{2+} + 4\\text{I}^- \\\\ &\\quad \\rightarrow \\text{Cu}_2\\text{I}_2(s) + \\text{I}_2\\end{aligned}$$",
+        "$$\\begin{aligned}&\\text{I}_2 + 2\\text{S}_2\\text{O}_3^{2-} \\\\ &\\quad \\rightarrow 2\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}\\end{aligned}$$ (starch indicator; $n_{\\text{Cu}^{2+}} = n_{\\text{S}_2\\text{O}_3^{2-}}$)"
        ]
       }
      ]
@@ -1416,7 +1416,7 @@
     {
      "type": "formula",
      "label": "Hardness of water (in ppm of CaCO₃) and Oleum labelling",
-     "tex": "\\begin{gathered}\\text{Hardness (ppm CaCO}_3\\text{)} = \\frac{\\text{mass of CaCO}_3\\text{ equivalent}}{\\text{mass of water sample}} \\times 10^6 \\\\[4pt] \\%\\text{ free SO}_3\\text{ in }x\\%\\text{ oleum} = \\frac{80}{18}(x - 100)\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Hardness (ppm CaCO}_3\\text{)} \\\\[4pt] = \\frac{\\begin{gathered}\\text{mass of CaCO}_3 \\\\ \\text{equivalent}\\end{gathered}}{\\begin{gathered}\\text{mass of} \\\\ \\text{water sample}\\end{gathered}} \\times 10^6 \\\\[8pt] \\%\\text{ free SO}_3\\text{ in }x\\%\\text{ oleum} \\\\[4pt] = \\frac{80}{18}(x - 100)\\end{gathered}",
      "note": "$1\\text{ mol}$ of $\\text{Ca}^{2+}$ or $\\text{Mg}^{2+}$ salt ($\\text{CaSO}_4, \\text{MgSO}_4, \\text{Ca(HCO}_3)_2$) $\\equiv 1\\text{ mol CaCO}_3$ ($100\\text{ g}$). **Hardness types:** **Temporary** ($\\text{Ca(HCO}_3)_2, \\text{Mg(HCO}_3)_2$, removed by **boiling** or **Clark's method**, where calculated $\\text{Ca(OH)}_2$ precipitates $\\text{CaCO}_3$ and $\\text{Mg(OH)}_2$) vs **Permanent** ($\\text{CaCl}_2, \\text{CaSO}_4, \\text{MgCl}_2, \\text{MgSO}_4$, removed by **washing soda**, **Calgon**, **zeolite** or **synthetic ion-exchange resins**: cation-exchange resins carry acidic **$-\\text{SO}_3\\text{H}$ / $-\\text{COOH}$** groups and anion-exchange resins carry basic **$-\\text{NH}_2$** / $-\\text{N}^+\\text{R}_3\\text{OH}^-$ groups; $2\\text{R-Na} + \\text{Ca}^{2+} \\rightarrow \\text{R}_2\\text{Ca} + 2\\text{Na}^+$). In $x\\%$ oleum, $100\\text{ g}$ oleum absorbs $(x - 100)\\text{ g H}_2\\text{O}$ via $\\text{SO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{SO}_4$ ($80\\text{ g SO}_3$ per $18\\text{ g H}_2\\text{O}$), giving $\\%\\text{ free SO}_3 = \\dfrac{80}{18}(x - 100)$, so **$x$ always lies in $100\\% \\le x \\le 122.5\\%$** ($0\\%$ to $100\\%$ free $\\text{SO}_3$)."
     },
     {
@@ -1457,19 +1457,19 @@
     {
      "type": "formula",
      "label": "High-yield mole bridges across chemistry",
-     "tex": "\\begin{gathered}E_{\\text{1 mol photons}} = N_A\\,h\\nu = \\frac{N_A\\,h\\,c}{\\lambda} \\\\[4pt] q_{\\text{reaction}} = \\frac{n_{\\text{species}}}{\\nu_{\\text{species}}}\\,\\Delta_r H \\\\[4pt] q_{\\text{cal}} = m_{\\text{sol}}\\,c\\,\\Delta T, \\qquad \\Delta H = \\Delta U + \\Delta n_g\\,R\\,T \\\\[4pt] n_{e^-} = \\frac{Q}{F} = \\frac{\\eta\\,I\\,t}{96500}, \\qquad m = \\frac{E\\,\\eta\\,I\\,t}{F} \\\\[4pt] n_{\\text{AgCl}} = (\\text{ionisable Cl}^-) \\times n_{\\text{complex}}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}E_{\\text{1 mol photons}} &= N_A\\,h\\nu \\\\ &= \\frac{N_A\\,h\\,c}{\\lambda}\\end{aligned} \\\\[6pt] q_{\\text{reaction}} = \\frac{n_{\\text{species}}}{\\nu_{\\text{species}}}\\,\\Delta_r H \\\\[6pt] q_{\\text{cal}} = m_{\\text{sol}}\\,c\\,\\Delta T \\\\[4pt] \\Delta H = \\Delta U + \\Delta n_g\\,R\\,T \\\\[6pt] n_{e^-} = \\frac{Q}{F} = \\frac{\\eta\\,I\\,t}{96500} \\\\[4pt] m = \\frac{E\\,\\eta\\,I\\,t}{F} \\\\[6pt] \\begin{aligned}n_{\\text{AgCl}} &= (\\text{ionisable Cl}^-) \\\\ &\\quad \\times n_{\\text{complex}}\\end{aligned}\\end{gathered}",
      "note": "In thermochemistry, divide the moles of a reactant or product by its stoichiometric coefficient $\\nu$ in the written equation (e.g., if $2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}$ has $\\Delta_r H^\\circ = -483.64\\text{ kJ}$, decomposing $1\\text{ mol H}_2\\text{O}$ absorbs $+483.64/2 = +241.82\\text{ kJ}$); for strong acid $+$ strong base neutralisation, $\\Delta H^\\circ_{\\text{neut}} \\approx -57.1\\text{ kJ eq}^{-1}$. For electrolysis, $1\\text{ F} = 1\\text{ mol }e^- \\approx 96500\\text{ C mol}^{-1}$ ($1\\text{ mol H}_2\\text{O} \\rightarrow \\frac{1}{2}\\text{O}_2 + 2\\text{H}^+ + 2e^-$ needs $2\\text{ F}$; $1\\text{ mol MnO}_4^- \\rightarrow \\text{Mn}^{2+}$ needs $5\\text{ F}$); with fractional current efficiency $\\eta$, replace $I$ by $\\eta I$ ($\\eta = 1$ at $100\\%$)."
     },
     {
      "type": "formula",
      "label": "Colligative properties and van't Hoff factor (Solutions bridge)",
-     "tex": "\\begin{gathered}\\frac{P^\\circ - P}{P^\\circ} = \\frac{i\\,n_B}{i\\,n_B + n_A} \\\\[4pt] \\Delta T_b = i\\,K_b\\,m, \\qquad \\Delta T_f = i\\,K_f\\,m, \\qquad \\pi = i\\,C\\,R\\,T \\\\[4pt] i = \\frac{M_{\\text{normal}}}{M_{\\text{observed}}}, \\quad i_{\\text{diss}} = 1 + (n - 1)\\alpha, \\quad i_{\\text{assoc}} = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha\\end{gathered}",
+     "tex": "\\begin{gathered}\\frac{P^\\circ - P}{P^\\circ} = \\frac{i\\,n_B}{i\\,n_B + n_A} \\\\[6pt] \\Delta T_b = i\\,K_b\\,m \\\\[4pt] \\Delta T_f = i\\,K_f\\,m \\\\[4pt] \\pi = i\\,C\\,R\\,T \\\\[6pt] i = \\frac{M_{\\text{normal}}}{M_{\\text{observed}}} \\\\[4pt] i_{\\text{diss}} = 1 + (n - 1)\\alpha \\\\[4pt] i_{\\text{assoc}} = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha\\end{gathered}",
      "note": "Here $n$ is the number of ions/particles formed per formula unit on dissociation (e.g. $n=2$ for $\\text{NaCl}$, $3$ for $\\text{Na}_2\\text{SO}_4$, $5$ for $\\text{K}_4[\\text{Fe(CN)}_6]$) or molecules associating into one aggregate (e.g. $n=2$ for dimerisation of benzoic/acetic acid in benzene). $K_b$ and $K_f$ depend only on the solvent. Equimolal non-electrolyte solutions have equal $\\Delta T_b$ and $\\Delta T_f$ ($w_1/M_1 = w_2/M_2$); for isotonic solutions at the same $T$, $i_1 C_1 = i_2 C_2$."
     },
     {
      "type": "formula",
      "label": "KTG speed ratios and Graham's effusion law",
-     "tex": "\\begin{gathered}v_{\\text{mp}} : v_{\\text{avg}} : v_{\\text{rms}} = \\sqrt{2} : \\sqrt{\\frac{8}{\\pi}} : \\sqrt{3} = 1 : 1.128 : 1.225 \\\\[4pt] \\frac{r_1}{r_2} = \\frac{P_1}{P_2}\\sqrt{\\frac{M_2}{M_1}}\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}&v_{\\text{mp}} : v_{\\text{avg}} : v_{\\text{rms}} \\\\ &\\quad = \\sqrt{2} : \\sqrt{\\frac{8}{\\pi}} : \\sqrt{3} \\\\ &\\quad = 1 : 1.128 : 1.225\\end{aligned} \\\\[6pt] \\frac{r_1}{r_2} = \\frac{P_1}{P_2}\\sqrt{\\frac{M_2}{M_1}}\\end{gathered}",
      "note": "For comparing molecular speeds across gases or temperatures, use $v \\propto \\sqrt{T/M}$. In Graham's law, effusion rate $r = n_{\\text{effused}}/t = V_{\\text{effused}}/t$ at constant $T$."
     },
     {
@@ -1675,7 +1675,7 @@
    "section": "equivalent-concept",
    "label": "Equivalent weight and Normality",
    "tex": "\\begin{gathered}E = \\frac{M}{n\\text{-factor}} \\\\[4pt] N = M \\times n\\text{-factor} \\\\[4pt] N_1 V_1 = N_2 V_2\\end{gathered}",
-   "note": "$n$-factor: $\\text{H}_3\\text{PO}_4 (3)$, $\\text{H}_3\\text{PO}_3 (2)$, $\\text{H}_3\\text{PO}_2 (1)$, $\\text{H}_4\\text{P}_2\\text{O}_7 (4)$, $\\text{FeC}_2\\text{O}_4 (3)$, $\\text{KMnO}_4\\text{ (acid }5\\text{, neutral/faintly alkaline }3\\text{, strongly alkaline }1\\text{)}$"
+   "note": "$n$-factor: $\\text{H}_3\\text{PO}_4$ ($3$), $\\text{H}_3\\text{PO}_3$ ($2$), $\\text{H}_3\\text{PO}_2$ ($1$), $\\text{H}_4\\text{P}_2\\text{O}_7$ ($4$), $\\text{FeC}_2\\text{O}_4$ ($3$), $\\text{KMnO}_4$ (acid $5$, neutral/faintly alkaline $3$, strongly alkaline $1$)"
   },
   {
    "section": "equivalent-concept",

@@ -75,8 +75,8 @@
     {
      "type": "formula",
      "label": "Thermodynamics of spontaneous adsorption",
-     "tex": "\\begin{gathered}\\Delta H < 0 \\quad (\\text{exothermic}) \\\\[4pt] \\Delta S < 0 \\quad (\\text{freedom of adsorbate decreases}) \\\\[4pt] \\Delta G = \\Delta H - T\\Delta S < 0 \\quad \\Longrightarrow \\quad |\\Delta H| > |T\\Delta S|\\end{gathered}",
-     "note": "Because $\\Delta S$ is negative, $-T\\Delta S$ is positive; adsorption can be spontaneous only when $\\Delta H$ is sufficiently negative."
+     "tex": "\\begin{gathered}\\Delta H < 0, \\quad \\Delta S < 0 \\\\[4pt] \\Delta G = \\Delta H - T\\Delta S < 0 \\\\[4pt] \\Longrightarrow |\\Delta H| > |T\\Delta S|\\end{gathered}",
+     "note": "Adsorption is exothermic ($\\Delta H < 0$) and the freedom of adsorbate decreases ($\\Delta S < 0$). Because $\\Delta S$ is negative, $-T\\Delta S$ is positive; adsorption can be spontaneous only when $\\Delta H$ is sufficiently negative."
     },
     {
      "type": "callout",
@@ -524,7 +524,7 @@
     {
      "type": "formula",
      "label": "Retardation factor (Rf)",
-     "tex": "R_f = \\frac{\\text{Distance moved by substance from baseline}}{\\text{Distance moved by solvent front from baseline}}",
+     "tex": "R_f = \\frac{\\begin{gathered}\\text{Distance moved} \\\\ \\text{by substance} \\\\ \\text{from baseline}\\end{gathered}}{\\begin{gathered}\\text{Distance moved} \\\\ \\text{by solvent front} \\\\ \\text{from baseline}\\end{gathered}}",
      "note": "$R_f$ is **dimensionless** (no cm or m units), lies in **$0 \\le R_f \\le 1$**, and changes with mobile-phase solvent, adsorbent and method."
     },
     {
@@ -684,7 +684,7 @@
     {
      "type": "formula",
      "label": "Selectivity of solid catalysts with CO + H2",
-     "tex": "\\begin{gathered}\\text{CO}(\\text{g}) + 3\\text{H}_2(\\text{g}) \\xrightarrow{\\text{Ni}} \\text{CH}_4(\\text{g}) + \\text{H}_2\\text{O}(\\text{g}) \\\\[4pt] \\text{CO}(\\text{g}) + 2\\text{H}_2(\\text{g}) \\xrightarrow{\\text{Cu}/\\text{ZnO}-\\text{Cr}_2\\text{O}_3} \\text{CH}_3\\text{OH}(\\text{g}) \\\\[4pt] \\text{CO}(\\text{g}) + \\text{H}_2(\\text{g}) \\xrightarrow{\\text{Cu}} \\text{HCHO}(\\text{g})\\end{gathered}"
+     "tex": "\\begin{gathered}\\text{CO}(\\text{g}) + 3\\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Ni}} \\text{CH}_4(\\text{g}) + \\text{H}_2\\text{O}(\\text{g}) \\\\[6pt] \\text{CO}(\\text{g}) + 2\\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Cu}/\\text{ZnO}-\\text{Cr}_2\\text{O}_3} \\text{CH}_3\\text{OH}(\\text{g}) \\\\[6pt] \\text{CO}(\\text{g}) + \\text{H}_2(\\text{g}) \\\\[2pt] \\xrightarrow{\\text{Cu}} \\text{HCHO}(\\text{g})\\end{gathered}"
     },
     {
      "type": "definition",
@@ -1330,7 +1330,7 @@
     {
      "type": "formula",
      "label": "Hardy–Schulze power orders",
-     "tex": "\\begin{gathered}\\text{Negative sol (e.g. As}_2\\text{S}_3,\\ \\text{CdS):}\\quad \\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+ \\\\[4pt] \\text{Positive sol (e.g. Fe(OH)}_3\\text{):}\\quad [\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} > \\text{SO}_4^{2-} > \\text{Cl}^-\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Negative sol} \\\\ \\text{(e.g. As}_2\\text{S}_3,\\ \\text{CdS):} \\\\[2pt] \\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+ \\\\[6pt] \\text{Positive sol} \\\\ \\text{(e.g. Fe(OH)}_3\\text{):} \\\\[2pt] [\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} \\\\ > \\text{SO}_4^{2-} > \\text{Cl}^-\\end{gathered}",
      "note": "Coagulating power depends on **both sign and magnitude** of the ion's charge (not size alone, and not the charge of the spectator ion!)."
     },
     {
@@ -1346,7 +1346,7 @@
     {
      "type": "formula",
      "label": "Coagulation value and power",
-     "tex": "\\begin{gathered}\\text{Coagulation value} = \\frac{\\text{millimoles of electrolyte}}{\\text{volume of sol in litres}} \\\\[4pt] \\text{Coagulating power} \\propto \\frac{1}{\\text{Coagulation value}}\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Coagulation value} \\\\[2pt] = \\frac{\\begin{gathered}\\text{millimoles of} \\\\ \\text{electrolyte}\\end{gathered}}{\\begin{gathered}\\text{volume of sol} \\\\ \\text{in litres}\\end{gathered}} \\\\[8pt] \\text{Coagulating power} \\\\[2pt] \\propto \\frac{1}{\\text{Coagulation value}}\\end{gathered}",
      "note": "A **smaller** coagulation value means the electrolyte is required in smaller concentration, so its **coagulating power is higher**."
     },
     {
@@ -1382,7 +1382,7 @@
     {
      "type": "formula",
      "label": "Protective power and Gold number",
-     "tex": "\\begin{gathered}\\text{Protective power} \\propto \\frac{1}{\\text{Gold number}} \\\\[4pt] \\text{Gold number} = \\frac{\\text{mass of protective colloid (mg)} \\times 10}{V_{\\text{gold sol}}\\ (\\text{mL})}\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Protective power} \\\\[2pt] \\propto \\frac{1}{\\text{Gold number}} \\\\[8pt] \\text{Gold number} \\\\[2pt] = \\frac{\\begin{gathered}\\text{mass of protective} \\\\ \\text{colloid (mg)} \\times 10\\end{gathered}}{V_{\\text{gold sol}}\\ (\\text{mL})}\\end{gathered}",
      "note": "==Smaller the gold number, greater is the protecting power.== (The scaling formula applies when $10\\%$ $\\text{NaCl}$ scales proportionally, $1\\ \\text{mL}$ per $10\\ \\text{mL}$ gold sol.) Gelatin ($0.005\\text{–}0.01$) is one of the best protective colloids; starch ($15\\text{–}25$) is weak."
     },
     {

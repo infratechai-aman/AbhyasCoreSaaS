@@ -217,7 +217,7 @@
         {
           "type": "formula",
           "label": "Length of a DNA double helix",
-          "tex": "L = N_{\\text{bp}} \\times 0.34\\text{ nm} = N_{\\text{bp}} \\times 0.34\\times 10^{-9}\\text{ m}",
+          "tex": "\\begin{aligned}L &= N_{\\text{bp}} \\times 0.34\\text{ nm} \\\\[4pt] &= N_{\\text{bp}} \\times 0.34\\times 10^{-9}\\text{ m}\\end{aligned}",
           "where": [
             {
               "symbol": "L",
@@ -328,7 +328,7 @@
         {
           "type": "formula",
           "label": "Nucleosome count in mammalian DNA",
-          "tex": "N_{\\text{nucleosomes}} = \\frac{\\text{Total bp}}{200\\text{ bp/nucleosome}} = \\frac{6.6\\times 10^9}{200} = 3.3\\times 10^7",
+          "tex": "\\begin{aligned}N_{\\text{nucleosomes}} &= \\tfrac{\\text{Total bp}}{200\\text{ bp/nucleosome}} \\\\[6pt] &= \\tfrac{6.6\\times 10^9}{200} = 3.3\\times 10^7\\end{aligned}",
           "note": "Each nucleosome holds $200\\text{ bp}$ (not $400\\text{ bp}$)."
         },
         {
@@ -528,7 +528,7 @@
         {
           "type": "formula",
           "label": "Central Dogma pathway",
-          "tex": "\\text{DNA} \\xrightarrow{\\text{transcription}} \\text{mRNA} \\xrightarrow{\\text{translation}} \\text{Protein}",
+          "tex": "\\begin{aligned}\\text{DNA} &\\xrightarrow{\\text{transcription}} \\text{mRNA} \\\\[4pt] &\\xrightarrow{\\text{translation}} \\text{Protein}\\end{aligned}",
           "note": "DNA also undergoes self-replication; retroviruses reverse the first arrow."
         },
         {
@@ -682,7 +682,7 @@
         {
           "type": "formula",
           "label": "Average polymerisation rate in E. coli",
-          "tex": "v_{\\text{pol}} \\approx \\frac{4.6\\times 10^6\\text{ bp}}{2 \\times (18 \\times 60\\text{ s})} \\approx 2130\\text{ bp s}^{-1} \\approx 2000\\text{ bp s}^{-1}",
+          "tex": "\\begin{aligned}v_{\\text{pol}} &\\approx \\frac{4.6\\times 10^6\\text{ bp}}{2 \\times (18 \\times 60\\text{ s})} \\\\[6pt] &\\approx 2130\\text{ bp s}^{-1} \\approx 2000\\text{ bp s}^{-1}\\end{aligned}",
           "note": "NCERT benchmark: E. coli ($4.6\\times 10^6\\text{ bp}$) completes replication in **$18\\text{ minutes}$** via **two bidirectional forks** (the factor of $2$ in the denominator, each copying half the circular chromosome), giving an average rate of **$\\approx 2000\\text{ bp s}^{-1}$**."
         },
         {
@@ -812,13 +812,13 @@
         {
           "type": "example",
           "title": "Converting DNA strands to mRNA sequence",
-          "question": "A DNA segment has template strand $3'\\text{-TACCGTAGCTAGTTCATT-}5'$. Write (a) the coding strand sequence and (b) the transcribed mRNA sequence with polarities.",
+          "question": "A DNA segment has template strand: $$\\begin{gathered}3'\\text{-TACCGTAGC}\\\\[2pt] \\text{TAGTTCATT-}5'\\end{gathered}$$ Write (a) the coding strand sequence and (b) the transcribed mRNA sequence with polarities.",
           "steps": [
-            "(a) Coding strand is complementary to template ($\\text{T}\\leftrightarrow\\text{A}$, $\\text{C}\\leftrightarrow\\text{G}$) and antiparallel: $5'\\text{-ATGGCATCGATCAAGTAA-}3'$.",
-            "(b) Reading template $3'\\rightarrow 5'$ with $\\text{A}\\rightarrow\\text{U}$ gives mRNA: $5'\\text{-AUGGCAUCGAUCAAGUAA-}3'$.",
+            "(a) Coding strand is complementary to template ($\\text{T}\\leftrightarrow\\text{A}$, $\\text{C}\\leftrightarrow\\text{G}$) and antiparallel: $$\\begin{gathered}5'\\text{-ATGGCATCG}\\\\[2pt] \\text{ATCAAGTAA-}3'\\end{gathered}$$",
+            "(b) Reading template $3'\\rightarrow 5'$ with $\\text{A}\\rightarrow\\text{U}$ gives mRNA: $$\\begin{gathered}5'\\text{-AUGGCAUCG}\\\\[2pt] \\text{AUCAAGUAA-}3'\\end{gathered}$$",
             "Cross-check: replacing $\\text{T}$ with $\\text{U}$ in the $5'\\rightarrow 3'$ coding strand yields the exact same mRNA sequence."
           ],
-          "answer": "Coding strand: $5'\\text{-ATGGCATCGATCAAGTAA-}3'$; mRNA: $5'\\text{-AUGGCAUCGAUCAAGUAA-}3'$."
+          "answer": "Coding strand: $$\\begin{gathered}5'\\text{-ATGGCATCG}\\\\[2pt] \\text{ATCAAGTAA-}3'\\end{gathered}$$ mRNA: $$\\begin{gathered}5'\\text{-AUGGCAUCG}\\\\[2pt] \\text{AUCAAGUAA-}3'\\end{gathered}$$"
         },
         {
           "type": "text",
@@ -1471,7 +1471,7 @@
         {
           "type": "formula",
           "label": "Reaction catalysed by beta-galactosidase",
-          "tex": "\\text{Lactose} + \\text{H}_2\\text{O} \\xrightarrow{\\beta\\text{-galactosidase}} \\text{Galactose} + \\text{Glucose}"
+          "tex": "\\begin{gathered}\\text{Lactose} + \\text{H}_2\\text{O} \\\\[4pt] \\xrightarrow{\\beta\\text{-galactosidase}} \\text{Galactose} + \\text{Glucose}\\end{gathered}"
         },
         {
           "type": "image",

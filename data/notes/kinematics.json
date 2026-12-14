@@ -53,7 +53,7 @@
     {
      "type": "formula",
      "label": "Distance vs displacement inequality & circular chord",
-     "tex": "\\begin{gathered}\\text{Distance} \\ge |\\text{Displacement}| \\\\[4pt] |\\Delta\\vec{r}|_{\\text{circle}} = 2R\\left|\\sin\\frac{\\theta}{2}\\right| = \\sqrt{2R^2(1-\\cos\\theta)}\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Distance} \\ge |\\text{Displacement}| \\\\[4pt] \\begin{aligned}|\\Delta\\vec{r}|_{\\text{circle}} &= 2R\\left|\\sin\\frac{\\theta}{2}\\right| \\\\[4pt] &= \\sqrt{2R^2(1-\\cos\\theta)}\\end{aligned}\\end{gathered}",
      "where": [
       {
        "symbol": "R",
@@ -769,7 +769,7 @@
     {
      "type": "formula",
      "label": "Analytical resultant (Law of Cosines) & subtraction",
-     "tex": "\\begin{gathered}|\\vec{A}+\\vec{B}| = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta} \\\\[4pt] |\\vec{A}-\\vec{B}| = \\sqrt{A^2 + B^2 - 2AB\\cos\\theta} \\\\[4pt] \\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta} \\quad (\\text{for } \\vec{A}+\\vec{B}) \\\\[4pt] \\tan\\alpha' = \\frac{B\\sin\\theta}{A - B\\cos\\theta} \\quad (\\text{angle between } \\vec{A} \\text{ and } \\vec{A}-\\vec{B})\\end{gathered}",
+     "tex": "\\begin{gathered}|\\vec{A}+\\vec{B}| = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta} \\\\[4pt] |\\vec{A}-\\vec{B}| = \\sqrt{A^2 + B^2 - 2AB\\cos\\theta} \\\\[4pt] \\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta} \\\\[2pt] (\\text{for } \\vec{A}+\\vec{B}) \\\\[4pt] \\tan\\alpha' = \\frac{B\\sin\\theta}{A - B\\cos\\theta}\\end{gathered}",
      "where": [
       {
        "symbol": "\\theta",
@@ -778,7 +778,11 @@
       },
       {
        "symbol": "\\alpha",
-       "meaning": "angle made by resultant $\\vec{R}$ with $\\vec{A}$"
+       "meaning": "angle made by resultant $\\vec{R} = \\vec{A}+\\vec{B}$ with $\\vec{A}$"
+      },
+      {
+       "symbol": "\\alpha'",
+       "meaning": "angle between $\\vec{A}$ and $\\vec{A}-\\vec{B}$"
       }
      ],
      "note": "Triangle/parallelogram bounds: $|A - B| \\le |\\vec{A}+\\vec{B}| \\le A + B$. Law of sines for resultant: $\\frac{R}{\\sin\\theta} = \\frac{A}{\\sin\\beta} = \\frac{B}{\\sin\\alpha}$ (where $\\alpha, \\beta$ are the angles of $\\vec{R}$ with $\\vec{A}, \\vec{B}$). For three vectors in equilibrium forming a closed triangle (polygon law), $\\frac{A}{\\sin\\alpha} = \\frac{B}{\\sin\\beta} = \\frac{C}{\\sin\\gamma}$ (**Lami's theorem**, where $\\alpha, \\beta, \\gamma$ are the angles opposite $\\vec{A}, \\vec{B}, \\vec{C}$, i.e. between the other two vectors)."
@@ -846,7 +850,7 @@
     {
      "type": "formula",
      "label": "3D components, magnitude and direction cosines",
-     "tex": "\\begin{gathered}\\vec{A} = A_x\\hat{i} + A_y\\hat{j} + A_z\\hat{k}, \\quad |\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2} \\\\[4pt] \\cos\\alpha = \\frac{A_x}{A}, \\quad \\cos\\beta = \\frac{A_y}{A}, \\quad \\cos\\gamma = \\frac{A_z}{A} \\\\[4pt] \\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1\\end{gathered}",
+     "tex": "\\begin{gathered}\\vec{A} = A_x\\hat{i} + A_y\\hat{j} + A_z\\hat{k} \\\\[4pt] |\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2} \\\\[4pt] \\cos\\alpha = \\frac{A_x}{A}, \\; \\cos\\beta = \\frac{A_y}{A}, \\; \\cos\\gamma = \\frac{A_z}{A} \\\\[4pt] \\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1\\end{gathered}",
      "note": "In 2D, if $\\vec{A}$ makes angle $\\phi$ with the **$y$-axis** (not $x$), then $A_y = A\\cos\\phi$ and $A_x = A\\sin\\phi$ — always check which axis the angle is measured from!"
     },
     {
@@ -904,7 +908,7 @@
     {
      "type": "formula",
      "label": "Cross product determinant & triangle area",
-     "tex": "\\begin{gathered}\\vec{A}\\times\\vec{B} = (A_yB_z - A_zB_y)\\hat{i} - (A_xB_z - A_zB_x)\\hat{j} + (A_xB_y - A_yB_x)\\hat{k} \\\\[4pt] \\text{Area of triangle} = \\frac{1}{2}|\\vec{A}\\times\\vec{B}|\\end{gathered}",
+     "tex": "\\begin{gathered}\\begin{aligned}\\vec{A}\\times\\vec{B} &= (A_yB_z - A_zB_y)\\hat{i} \\\\[2pt] &\\quad - (A_xB_z - A_zB_x)\\hat{j} \\\\[2pt] &\\quad + (A_xB_y - A_yB_x)\\hat{k}\\end{aligned} \\\\[4pt] \\text{Area of triangle} = \\frac{1}{2}|\\vec{A}\\times\\vec{B}|\\end{gathered}",
      "note": "Cyclic unit vectors: $\\hat{i}\\times\\hat{j} = \\hat{k}$, $\\hat{j}\\times\\hat{k} = \\hat{i}$, $\\hat{k}\\times\\hat{i} = \\hat{j}$; reversing order flips the sign; $\\hat{i}\\times\\hat{i} = \\vec{0}$. Parallelogram area $= |\\vec{A}\\times\\vec{B}|$. Any vector **coplanar** with non-parallel $\\vec{A}, \\vec{B}$ can be written as $\\vec{C} = \\lambda\\vec{A} + \\mu\\vec{B}$."
     },
     {
@@ -961,7 +965,7 @@
     {
      "type": "formula",
      "label": "Constant acceleration in 2D/3D & radius of curvature",
-     "tex": "\\begin{gathered}\\vec{v}_{\\text{avg}} = \\frac{\\Delta\\vec{r}}{\\Delta t} = \\frac{\\vec{r}_2 - \\vec{r}_1}{t_2 - t_1}, \\quad \\vec{a}_{\\text{avg}} = \\frac{\\Delta\\vec{v}}{\\Delta t} = \\frac{\\vec{v}_2 - \\vec{v}_1}{t_2 - t_1} \\\\[4pt] \\vec{v} = \\vec{u} + \\vec{a}t, \\quad \\Delta\\vec{r} = \\vec{u}t + \\frac{1}{2}\\vec{a}t^2 \\\\[4pt] a_\\parallel = \\frac{dv}{dt} = \\vec{a}\\cdot\\hat{v}, \\quad a_\\perp = \\frac{v^2}{R_c} \\\\[4pt] R_c = \\frac{v^2}{a_\\perp} = \\frac{(v_x^2 + v_y^2)^{3/2}}{|v_x a_y - v_y a_x|}\\end{gathered}",
+     "tex": "\\begin{gathered}\\vec{v}_{\\text{avg}} = \\frac{\\Delta\\vec{r}}{\\Delta t} = \\frac{\\vec{r}_2 - \\vec{r}_1}{t_2 - t_1} \\\\[4pt] \\vec{a}_{\\text{avg}} = \\frac{\\Delta\\vec{v}}{\\Delta t} = \\frac{\\vec{v}_2 - \\vec{v}_1}{t_2 - t_1} \\\\[4pt] \\vec{v} = \\vec{u} + \\vec{a}t \\\\[4pt] \\Delta\\vec{r} = \\vec{u}t + \\frac{1}{2}\\vec{a}t^2 \\\\[4pt] a_\\parallel = \\frac{dv}{dt} = \\vec{a}\\cdot\\hat{v}, \\quad a_\\perp = \\frac{v^2}{R_c} \\\\[4pt] R_c = \\frac{v^2}{a_\\perp} = \\frac{(v_x^2 + v_y^2)^{3/2}}{|v_x a_y - v_y a_x|}\\end{gathered}",
      "where": [
       {
        "symbol": "R_c",
@@ -1013,7 +1017,7 @@
     {
      "type": "formula",
      "label": "Core projectile formulas & equation of trajectory",
-     "tex": "\\begin{gathered}T = \\frac{2u\\sin\\theta}{g}, \\quad H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{1}{8}gT^2 \\\\[4pt] R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{2u_x u_y}{g}, \\quad R_{\\max} = \\frac{u^2}{g} \\text{ (at } \\theta = 45^\\circ\\text{)} \\\\[4pt] y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta} \\\\[4pt] y = x\\tan\\theta\\left(1 - \\frac{x}{R}\\right)\\end{gathered}",
+     "tex": "\\begin{gathered}T = \\frac{2u\\sin\\theta}{g} \\\\[4pt] H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{1}{8}gT^2 \\\\[4pt] R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{2u_x u_y}{g} \\\\[4pt] R_{\\max} = \\frac{u^2}{g} \\text{ (at } \\theta = 45^\\circ\\text{)} \\\\[4pt] y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta} \\\\[4pt] y = x\\tan\\theta\\left(1 - \\frac{x}{R}\\right)\\end{gathered}",
      "where": [
       {
        "symbol": "T",
@@ -1137,12 +1141,16 @@
     {
      "type": "formula",
      "label": "Horizontal projection from height H & staircase",
-     "tex": "\\begin{gathered}T = \\sqrt{\\frac{2H}{g}}, \\quad R = u\\sqrt{\\frac{2H}{g}} \\\\[4pt] v = \\sqrt{u^2 + (gt)^2}, \\quad \\tan\\beta = \\frac{gt}{u} \\\\[4pt] \\text{Just hit step } n \\text{ (clear } n-1 \\text{ edges): } u_{\\min} = b\\sqrt{\\frac{g(n-1)}{2h}}\\end{gathered}",
+     "tex": "\\begin{gathered}T = \\sqrt{\\frac{2H}{g}}, \\quad R = u\\sqrt{\\frac{2H}{g}} \\\\[4pt] v = \\sqrt{u^2 + (gt)^2}, \\quad \\tan\\beta = \\frac{gt}{u} \\\\[4pt] \\text{Just hit step } n\\text{:} \\\\[2pt] u_{\\min} = b\\sqrt{\\frac{g(n-1)}{2h}}\\end{gathered}",
      "where": [
       {
        "symbol": "b, h",
        "meaning": "width and height of each stair step",
        "unit": "m"
+      },
+      {
+       "symbol": "n",
+       "meaning": "step number hit ($n-1$ edges cleared)"
       }
      ],
      "note": "For oblique launch from tower height $H$ at angle $\\theta$: solve $-H = (u\\sin\\theta)t - \\frac{1}{2}gt^2$ (for upward $\\theta$) or $-H = (-u\\sin\\theta)t - \\frac{1}{2}gt^2$ (for downward $\\theta$)."
@@ -1190,7 +1198,7 @@
     },
     {
      "type": "svg",
-     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"relative-motion-2d-1-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"relative-motion-2d-1-arr-em\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"relative-motion-2d-1-arr-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"25\" y1=\"50\" x2=\"215\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"25\" y1=\"185\" x2=\"215\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"85\" y1=\"185\" x2=\"85\" y2=\"56\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr)\" /><line x1=\"85\" y1=\"50\" x2=\"165\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-em)\" /><line x1=\"85\" y1=\"185\" x2=\"167\" y2=\"55\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-pink)\" /><text x=\"120\" y=\"24\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">Shortest time</text><text x=\"68\" y=\"122\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"end\">vₛ</text><text x=\"126\" y=\"38\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan></text><text x=\"148\" y=\"136\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"start\">v<tspan baseline-shift=\"sub\" font-size=\"12\">net</tspan></text><text x=\"116\" y=\"69\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">Drift x</text><text x=\"120\" y=\"212\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">t<tspan baseline-shift=\"sub\" font-size=\"12\">min</tspan> = d / vₛ</text><line x1=\"255\" y1=\"50\" x2=\"455\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"255\" y1=\"185\" x2=\"455\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"365\" y1=\"185\" x2=\"303\" y2=\"56\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr)\" /><line x1=\"300\" y1=\"50\" x2=\"360\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-em)\" /><line x1=\"365\" y1=\"185\" x2=\"365\" y2=\"56\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-pink)\" /><text x=\"355\" y=\"24\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">Shortest path (vₛ &gt; v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan>)</text><text x=\"316\" y=\"130\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"end\">vₛ</text><text x=\"332\" y=\"38\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan></text><text x=\"382\" y=\"122\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"start\">v<tspan baseline-shift=\"sub\" font-size=\"12\">net</tspan></text><text x=\"353\" y=\"130\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">θ</text><text x=\"355\" y=\"212\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">sinθ = v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan> / vₛ</text></svg>",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"relative-motion-2d-1-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"relative-motion-2d-1-arr-em\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"relative-motion-2d-1-arr-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"25\" y1=\"50\" x2=\"215\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"25\" y1=\"185\" x2=\"215\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"85\" y1=\"185\" x2=\"85\" y2=\"56\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr)\" /><line x1=\"85\" y1=\"50\" x2=\"165\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-em)\" /><line x1=\"85\" y1=\"185\" x2=\"167\" y2=\"55\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-pink)\" /><text x=\"120\" y=\"16\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">Shortest time</text><text x=\"68\" y=\"122\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"end\">vₛ</text><text x=\"126\" y=\"42\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan></text><text x=\"148\" y=\"136\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"start\">v<tspan baseline-shift=\"sub\" font-size=\"12\">net</tspan></text><text x=\"116\" y=\"69\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">Drift x</text><text x=\"120\" y=\"212\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">t<tspan baseline-shift=\"sub\" font-size=\"12\">min</tspan> = d / vₛ</text><line x1=\"255\" y1=\"50\" x2=\"455\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"255\" y1=\"185\" x2=\"455\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"365\" y1=\"185\" x2=\"303\" y2=\"56\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr)\" /><line x1=\"300\" y1=\"50\" x2=\"360\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-em)\" /><line x1=\"365\" y1=\"185\" x2=\"365\" y2=\"56\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#relative-motion-2d-1-arr-pink)\" /><text x=\"355\" y=\"16\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">Shortest path (vₛ &gt; v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan>)</text><text x=\"316\" y=\"130\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"end\">vₛ</text><text x=\"332\" y=\"42\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan></text><text x=\"382\" y=\"122\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"start\">v<tspan baseline-shift=\"sub\" font-size=\"12\">net</tspan></text><text x=\"353\" y=\"130\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">θ</text><text x=\"355\" y=\"212\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">sinθ = v<tspan baseline-shift=\"sub\" font-size=\"12\">r</tspan> / vₛ</text></svg>",
      "caption": "River-swimmer crossing of width d: aiming straight across gives minimum time d/vₛ with downstream drift; aiming upstream at sinθ = v_r/vₛ cancels drift (possible when vₛ > v_r).",
      "alt": "River-swimmer vector triangles comparing shortest crossing time and shortest zero-drift path."
     },
@@ -1233,7 +1241,7 @@
     {
      "type": "formula",
      "label": "Closest approach & relative projectile collision",
-     "tex": "\\begin{gathered}t_{\\min} = -\\frac{\\vec{r}_0\\cdot\\vec{v}_{\\text{rel}}}{|\\vec{v}_{\\text{rel}}|^2} \\\\[4pt] d_{\\min} = \\frac{|\\vec{r}_0\\times\\vec{v}_{\\text{rel}}|}{|\\vec{v}_{\\text{rel}}|} \\\\[4pt] \\text{Collision condition: } \\hat{v}_{AB} = \\hat{r}_{BA} \\text{ (same direction, } \\vec{a}_{AB} = \\vec{0}\\text{)}\\end{gathered}",
+     "tex": "\\begin{gathered}t_{\\min} = -\\frac{\\vec{r}_0\\cdot\\vec{v}_{\\text{rel}}}{|\\vec{v}_{\\text{rel}}|^2} \\\\[4pt] d_{\\min} = \\frac{|\\vec{r}_0\\times\\vec{v}_{\\text{rel}}|}{|\\vec{v}_{\\text{rel}}|} \\\\[4pt] \\text{Collision condition:} \\\\[2pt] \\hat{v}_{AB} = \\hat{r}_{BA} \\\\[2pt] \\text{(same direction, } \\vec{a}_{AB} = \\vec{0}\\text{)}\\end{gathered}",
      "where": [
       {
        "symbol": "\\vec{r}_0",
@@ -1297,7 +1305,7 @@
     {
      "type": "formula",
      "label": "Circular kinematics, acceleration & angular equations",
-     "tex": "\\begin{gathered}v = \\omega r, \\quad \\vec{v} = \\vec{\\omega}\\times\\vec{r}, \\quad \\omega = \\frac{2\\pi N}{60}\\ \\text{rad s}^{-1} \\text{ (from rpm)} \\\\[4pt] a_c = \\frac{v^2}{r} = \\omega^2 r, \\quad \\vec{a}_c = -\\omega^2\\vec{r} \\\\[4pt] a_t = \\frac{dv}{dt} = \\alpha r, \\quad a_{\\text{net}} = \\sqrt{a_c^2 + a_t^2} \\\\[4pt] |\\Delta\\vec{v}|_{\\text{UCM}} = 2v\\left|\\sin\\frac{\\theta}{2}\\right| \\\\[4pt] \\alpha = \\frac{d\\omega}{dt} = \\frac{d^2\\theta}{dt^2} = \\omega\\frac{d\\omega}{d\\theta}, \\quad \\Delta\\theta = \\int \\omega\\,dt, \\quad \\Delta\\omega = \\int \\alpha\\,dt \\\\[4pt] \\omega = \\omega_0 + \\alpha t, \\quad \\omega^2 = \\omega_0^2 + 2\\alpha\\theta, \\quad \\theta = \\omega_0 t + \\frac{1}{2}\\alpha t^2\\end{gathered}",
+     "tex": "\\begin{gathered}v = \\omega r, \\quad \\vec{v} = \\vec{\\omega}\\times\\vec{r} \\\\[4pt] \\omega = \\frac{2\\pi N}{60}\\ \\text{rad s}^{-1} \\text{ (from rpm)} \\\\[4pt] a_c = \\frac{v^2}{r} = \\omega^2 r, \\quad \\vec{a}_c = -\\omega^2\\vec{r} \\\\[4pt] a_t = \\frac{dv}{dt} = \\alpha r \\\\[4pt] a_{\\text{net}} = \\sqrt{a_c^2 + a_t^2} \\\\[4pt] |\\Delta\\vec{v}|_{\\text{UCM}} = 2v\\left|\\sin\\frac{\\theta}{2}\\right| \\\\[4pt] \\alpha = \\frac{d\\omega}{dt} = \\frac{d^2\\theta}{dt^2} = \\omega\\frac{d\\omega}{d\\theta} \\\\[4pt] \\Delta\\theta = \\int \\omega\\,dt, \\quad \\Delta\\omega = \\int \\alpha\\,dt \\\\[4pt] \\omega = \\omega_0 + \\alpha t, \\quad \\omega^2 = \\omega_0^2 + 2\\alpha\\theta \\\\[4pt] \\theta = \\omega_0 t + \\frac{1}{2}\\alpha t^2\\end{gathered}",
      "where": [
       {
        "symbol": "a_c",
@@ -1361,7 +1369,7 @@
     {
      "type": "formula",
      "label": "Conical pendulum, banking & vertical circular loop",
-     "tex": "\\begin{gathered}\\text{Conical pendulum: } v = \\sqrt{rg\\tan\\theta} \\\\[4pt] T_{\\text{period}} = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}} \\\\[4pt] \\text{Ideal banking: } \\tan\\theta = \\frac{v^2}{Rg}, \\quad \\sin\\theta = \\frac{\\Delta h}{b} \\approx \\tan\\theta\\ (\\text{small }\\theta) \\\\[4pt] v_{\\text{bottom, min}} = \\sqrt{5gR}, \\quad h_{\\text{slide}} = \\frac{5}{2}R = \\frac{5}{4}D \\\\[4pt] \\text{Slack }(T=0)\\text{: } v^2 = gR\\sin\\theta, \\quad \\frac{v}{v_0} = \\sqrt{\\frac{\\sin\\theta}{2 + 3\\sin\\theta}}\\end{gathered}",
+     "tex": "\\begin{gathered}\\text{Conical pendulum: } v = \\sqrt{rg\\tan\\theta} \\\\[4pt] T_{\\text{period}} = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}} \\\\[4pt] \\text{Ideal banking: } \\tan\\theta = \\frac{v^2}{Rg} \\\\[4pt] \\sin\\theta = \\frac{\\Delta h}{b} \\approx \\tan\\theta\\ (\\text{small }\\theta) \\\\[4pt] v_{\\text{bottom, min}} = \\sqrt{5gR} \\\\[4pt] h_{\\text{slide}} = \\frac{5}{2}R = \\frac{5}{4}D \\\\[4pt] \\text{Slack }(T=0)\\text{: } v^2 = gR\\sin\\theta \\\\[4pt] \\frac{v}{v_0} = \\sqrt{\\frac{\\sin\\theta}{2 + 3\\sin\\theta}}\\end{gathered}",
      "note": "In a vertical loop (string) with speed $v_0$ at bottom: if $v_0 \\le \\sqrt{2gR}$, the bob oscillates in the lower semicircle; if $\\sqrt{2gR} < v_0 < \\sqrt{5gR}$, the string goes slack in the upper semicircle ($T=0$ gives $v^2 = gR\\sin\\theta$ and energy gives $v^2 = v_0^2 - 2gR(1+\\sin\\theta)$, yielding $v/v_0 = \\sqrt{\\sin\\theta/(2+3\\sin\\theta)}$); if $v_0 \\ge \\sqrt{5gR}$, it completes the loop. For a **massless rigid rod** or **closed smooth tube**, $v_{\\text{top, min}} = 0$ so $v_{\\text{bottom, min}} = \\sqrt{4gR}$."
     },
     {

@@ -103,7 +103,7 @@
     {
      "type": "formula",
      "label": "General second-degree equation and discriminant",
-     "tex": "\\begin{gathered} ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0 \\\\[4pt] \\Delta = abc + 2fgh - af^2 - bg^2 - ch^2 = \\begin{vmatrix} a & h & g \\\\ h & b & f \\\\ g & f & c \\end{vmatrix} \\end{gathered}"
+     "tex": "\\begin{gathered} \\begin{aligned} & ax^2 + 2hxy + by^2 \\\\ &\\quad + 2gx + 2fy + c = 0 \\end{aligned} \\\\[6pt] \\begin{aligned} \\Delta &= abc + 2fgh \\\\ &\\quad - af^2 - bg^2 - ch^2 \\\\ &= \\begin{vmatrix} a & h & g \\\\ h & b & f \\\\ g & f & c \\end{vmatrix} \\end{aligned} \\end{gathered}"
     },
     {
      "type": "table",
@@ -381,7 +381,7 @@
     {
      "type": "formula",
      "label": "Complex-plane circle equations",
-     "tex": "\\begin{gathered} |z - z_0| = r \\quad (\\text{centre } z_0,\\ \\text{radius } r) \\\\[4pt] a\\,z\\bar{z} + \\bar{\\alpha}z + \\alpha\\bar{z} + d = 0 \\quad (a, d \\in \\mathbb{R},\\ a \\ne 0) \\end{gathered}",
+     "tex": "\\begin{gathered} |z - z_0| = r \\\\ (\\text{centre } z_0,\\ \\text{radius } r) \\\\[6pt] a\\,z\\bar{z} + \\bar{\\alpha}z + \\alpha\\bar{z} + d = 0 \\\\ (a, d \\in \\mathbb{R},\\ a \\ne 0) \\end{gathered}",
      "note": "In the Hermitian form, centre $= -\\alpha/a$ and radius $= \\frac{\\sqrt{|\\alpha|^2 - ad}}{|a|}$ (real iff $|\\alpha|^2 - ad > 0$)."
     },
     {
@@ -492,7 +492,7 @@
     {
      "type": "formula",
      "label": "Chord bisected at midpoint (x₁, y₁)",
-     "tex": "\\begin{gathered} T = S_1 \\\\[4pt] xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c \\end{gathered}",
+     "tex": "\\begin{gathered} T = S_1 \\\\[4pt] \\begin{aligned} & xx_1 + yy_1 + g(x + x_1) \\\\ &\\quad + f(y + y_1) + c \\\\ &= x_1^2 + y_1^2 \\\\ &\\quad + 2gx_1 + 2fy_1 + c \\end{aligned} \\end{gathered}",
      "note": "Equivalently, the chord passes through $M(x_1, y_1)$ and is perpendicular to $CM$. It exists as a real chord iff $S_1 < 0$."
     },
     {
@@ -508,7 +508,7 @@
     {
      "type": "formula",
      "label": "Pair of lines from O to circle–line intersection",
-     "tex": "x^2 + y^2 + (2gx + 2fy)(lx + my) + c(lx + my)^2 = 0",
+     "tex": "\\begin{aligned} & x^2 + y^2 \\\\ &\\quad + (2gx + 2fy)(lx + my) \\\\ &\\quad + c(lx + my)^2 = 0 \\end{aligned}",
      "note": "The chord subtends $90^\\circ$ at the origin $\\iff \\text{coeff}(x^2) + \\text{coeff}(y^2) = 0$."
     },
     {
@@ -581,7 +581,7 @@
     {
      "type": "formula",
      "label": "Tangent equations to a circle",
-     "tex": "\\begin{gathered} \\text{Point form } (T = 0):\\; xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = 0 \\\\[4pt] \\text{Slope form } (x^2 + y^2 = r^2):\\; y = mx \\pm r\\sqrt{1 + m^2} \\\\[4pt] \\text{Parametric form:}\\; (x - h)\\cos\\theta + (y - k)\\sin\\theta = r \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Point form } (T = 0): \\\\ \\begin{aligned} & xx_1 + yy_1 + g(x + x_1) \\\\ &\\quad + f(y + y_1) + c = 0 \\end{aligned} \\\\[6pt] \\text{Slope form } (x^2 + y^2 = r^2): \\\\ y = mx \\pm r\\sqrt{1 + m^2} \\\\[6pt] \\text{Parametric form:} \\\\ \\begin{aligned} & (x - h)\\cos\\theta \\\\ &\\quad + (y - k)\\sin\\theta = r \\end{aligned} \\end{gathered}",
      "note": "Shifted slope form: $y - k = m(x - h) \\pm r\\sqrt{1 + m^2}$. Point of contact on $x^2 + y^2 = r^2$ is $\\left(\\mp \\frac{mr}{\\sqrt{1+m^2}},\\ \\pm \\frac{r}{\\sqrt{1+m^2}}\\right)$."
     },
     {
@@ -757,7 +757,7 @@
     {
      "type": "formula",
      "label": "Families of circles",
-     "tex": "\\begin{gathered} S_1 + \\lambda S_2 = 0 \\quad (\\text{through } S_1 \\cap S_2,\\ \\lambda \\ne -1) \\\\[4pt] S + \\lambda L = 0 \\quad (\\text{through } S \\cap L) \\\\[4pt] (x - x_1)^2 + (y - y_1)^2 + \\lambda L = 0 \\quad (\\text{tangent to } L = 0 \\text{ at } (x_1, y_1)) \\end{gathered}"
+     "tex": "\\begin{gathered} S_1 + \\lambda S_2 = 0 \\\\ (\\text{through } S_1 \\cap S_2,\\ \\lambda \\ne -1) \\\\[6pt] S + \\lambda L = 0 \\\\ (\\text{through } S \\cap L) \\\\[6pt] \\begin{aligned} (x - x_1)^2 &+ (y - y_1)^2 \\\\ &+ \\lambda L = 0 \\end{aligned} \\\\ (\\text{tangent to } L = 0 \\\\ \\text{at } (x_1, y_1)) \\end{gathered}"
     },
     {
      "type": "example",
@@ -950,7 +950,7 @@
     {
      "type": "formula",
      "label": "Midpoint chord (T = S₁) and 90° chords",
-     "tex": "\\begin{gathered} \\text{Midpoint } (x_1, y_1):\\; y y_1 - 2a(x + x_1) = y_1^2 - 4a x_1 \\\\[4pt] \\angle POQ = 90^\\circ \\text{ at vertex } O \\iff t_1 t_2 = -4 \\;\\Longrightarrow\\; \\text{chord passes through } (4a, 0) \\\\[4pt] \\angle QPR = 90^\\circ \\text{ at } P(t_0) \\iff (t_0 + t_1)(t_0 + t_2) = -4 \\;\\Longrightarrow\\; QR \\text{ passes through } (x_0 + 4a,\\, -y_0) \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Midpoint } (x_1, y_1): \\\\ \\begin{aligned} y y_1 &- 2a(x + x_1) \\\\ &= y_1^2 - 4a x_1 \\end{aligned} \\\\[6pt] \\angle POQ = 90^\\circ \\text{ at vertex } O \\\\ \\iff t_1 t_2 = -4 \\\\ \\implies \\text{chord passes} \\\\ \\text{through } (4a, 0) \\\\[6pt] \\angle QPR = 90^\\circ \\text{ at } P(t_0) \\\\ \\iff (t_0 + t_1)(t_0 + t_2) = -4 \\\\ \\implies QR \\text{ passes through} \\\\ (x_0 + 4a,\\, -y_0) \\end{gathered}",
      "note": "Here $(x_0 + 4a,\\, -y_0) = \\big(a(t_0^2 + 4),\\, -2at_0\\big)$ is the Frégier point of $P$; setting $t_0 = 0$ gives $(4a, 0)$."
     },
     {
@@ -1034,7 +1034,7 @@
     {
      "type": "formula",
      "label": "Intersection of tangents, chord of contact and director line",
-     "tex": "\\begin{gathered} \\text{Tangents at } t_1, t_2 \\text{ meet at } \\big(a t_1 t_2,\\, a(t_1 + t_2)\\big) \\\\[4pt] \\text{Chord of contact: } T = 0 \\\\[4pt] \\text{Pair of tangents: } SS_1 = T^2 \\\\[4pt] \\text{Director line (} 90^\\circ \\text{ tangents): } x = -a \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Tangents at } t_1, t_2 \\text{ meet at} \\\\ \\big(a t_1 t_2,\\, a(t_1 + t_2)\\big) \\\\[6pt] \\text{Chord of contact: } T = 0 \\\\[4pt] \\text{Pair of tangents: } SS_1 = T^2 \\\\[6pt] \\text{Director line (} 90^\\circ \\text{ tangents):} \\\\ x = -a \\end{gathered}",
      "note": "For $t_1, t_2$, the abscissa of intersection is the GM of $x_1, x_2$ (with sign) and the ordinate is the AM of $y_1, y_2$."
     },
     {
@@ -1111,7 +1111,7 @@
     {
      "type": "formula",
      "label": "Normal re-intersection and co-normal cubic",
-     "tex": "\\begin{gathered} t_2 = -t_1 - \\frac{2}{t_1} \\\\[4pt] \\text{Co-normal cubic from } (h, k):\\; am^3 + (2a - h)m + k = 0 \\end{gathered}",
+     "tex": "\\begin{gathered} t_2 = -t_1 - \\frac{2}{t_1} \\\\[6pt] \\text{Co-normal cubic from } (h, k): \\\\ am^3 + (2a - h)m + k = 0 \\end{gathered}",
      "note": "Three feet of normals from $(h, k)$ satisfy $m_1 + m_2 + m_3 = 0$, so ==$y_1 + y_2 + y_3 = 0$== (their centroid lies on the axis $y = 0$)."
     },
     {
@@ -1285,12 +1285,12 @@
     {
      "type": "formula",
      "label": "Chords of an ellipse",
-     "tex": "\\begin{gathered} \\text{Joining } \\alpha, \\beta:\\; \\frac{x}{a}\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right) + \\frac{y}{b}\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right) = \\cos\\left(\\frac{\\alpha-\\beta}{2}\\right) \\\\[4pt] \\text{Midpoint } (x_1, y_1)\\ (T = S_1):\\; \\frac{xx_1}{a^2} + \\frac{yy_1}{b^2} = \\frac{x_1^2}{a^2} + \\frac{y_1^2}{b^2} \\\\[4pt] \\text{Focal chord through } (ae, 0):\\; \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2} = \\frac{e - 1}{e + 1} \\end{gathered}"
+     "tex": "\\begin{gathered} \\text{Joining } \\alpha, \\beta: \\\\ \\begin{aligned} & \\frac{x}{a}\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right) \\\\ &\\quad + \\frac{y}{b}\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right) \\\\ &= \\cos\\left(\\frac{\\alpha-\\beta}{2}\\right) \\end{aligned} \\\\[6pt] \\text{Midpoint } (x_1, y_1)\\ (T = S_1): \\\\ \\frac{xx_1}{a^2} + \\frac{yy_1}{b^2} = \\frac{x_1^2}{a^2} + \\frac{y_1^2}{b^2} \\\\[6pt] \\text{Focal chord through } (ae, 0): \\\\ \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2} = \\frac{e - 1}{e + 1} \\end{gathered}"
     },
     {
      "type": "formula",
      "label": "Perpendicular chords through centre O and max inscribed triangle",
-     "tex": "\\begin{gathered} OP \\perp OQ \\;\\Longrightarrow\\; \\frac{1}{OP^2} + \\frac{1}{OQ^2} = \\frac{1}{a^2} + \\frac{1}{b^2} \\\\[4pt] \\text{Max inscribed } \\Delta \\text{ area} = \\frac{3\\sqrt{3}}{4}\\,a b \\end{gathered}",
+     "tex": "\\begin{gathered} OP \\perp OQ \\;\\Longrightarrow \\\\ \\frac{1}{OP^2} + \\frac{1}{OQ^2} = \\frac{1}{a^2} + \\frac{1}{b^2} \\\\[6pt] \\text{Max inscribed } \\Delta \\text{ area} \\\\ = \\frac{3\\sqrt{3}}{4}\\,a b \\end{gathered}",
      "note": "By scaling $y \\mapsto \\frac{b}{a}y$ from the auxiliary circle, any inscribed triangle with eccentric angles spaced by $120^\\circ$ attains the maximum area $\\frac{3\\sqrt{3}}{4}ab$."
     },
     {
@@ -1367,7 +1367,7 @@
     {
      "type": "formula",
      "label": "Normal equations to x²/a² + y²/b² = 1",
-     "tex": "\\begin{gathered} \\text{Point form:}\\; \\frac{a^2 x}{x_1} - \\frac{b^2 y}{y_1} = a^2 - b^2 \\\\[4pt] \\text{Parametric form:}\\; ax\\sec\\phi - by\\csc\\phi = a^2 - b^2 \\\\[4pt] \\text{Slope form:}\\; y = mx \\mp \\frac{(a^2 - b^2)m}{\\sqrt{a^2 + b^2 m^2}} \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Point form:} \\\\ \\frac{a^2 x}{x_1} - \\frac{b^2 y}{y_1} = a^2 - b^2 \\\\[6pt] \\text{Parametric form:} \\\\ ax\\sec\\phi - by\\csc\\phi = a^2 - b^2 \\\\[6pt] \\text{Slope form:} \\\\ y = mx \\mp \\frac{(a^2 - b^2)m}{\\sqrt{a^2 + b^2 m^2}} \\end{gathered}",
      "note": "The normal bisects $\\angle SPS'$ internally (**reflection property**: a ray from one focus reflects to the other)."
     },
     {
@@ -1527,7 +1527,7 @@
     {
      "type": "formula",
      "label": "Tangent equations to x²/a² − y²/b² = 1",
-     "tex": "\\begin{gathered} \\text{Point form } (T = 0):\\; \\frac{x x_1}{a^2} - \\frac{y y_1}{b^2} = 1 \\\\[4pt] \\text{Parametric form:}\\; \\frac{x\\sec\\theta}{a} - \\frac{y\\tan\\theta}{b} = 1 \\\\[4pt] \\text{Slope } (|m| > b/a):\\; y = mx \\pm \\sqrt{a^2 m^2 - b^2} \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Point form } (T = 0): \\\\ \\frac{x x_1}{a^2} - \\frac{y y_1}{b^2} = 1 \\\\[6pt] \\text{Parametric form:} \\\\ \\frac{x\\sec\\theta}{a} - \\frac{y\\tan\\theta}{b} = 1 \\\\[6pt] \\text{Slope } (|m| > b/a): \\\\ y = mx \\pm \\sqrt{a^2 m^2 - b^2} \\end{gathered}",
      "note": "Contact point in slope form: $\\left(\\mp\\dfrac{a^2 m}{\\sqrt{a^2 m^2 - b^2}},\\ \\mp\\dfrac{b^2}{\\sqrt{a^2 m^2 - b^2}}\\right)$. From an external point $(x_1, y_1)$, the **chord of contact** is $T = 0$ and the **pair of tangents** is $SS_1 = T^2$. As with an ellipse, the feet of focal perpendiculars $Y, Y'$ onto any tangent lie on the auxiliary circle $x^2 + y^2 = a^2$ with $SY\\cdot S'Y' = b^2$, and the tangent segment between the point of contact and a directrix subtends $90^\\circ$ at the corresponding focus."
     },
     {
@@ -1545,7 +1545,7 @@
     {
      "type": "formula",
      "label": "Normal equations to x²/a² − y²/b² = 1",
-     "tex": "\\begin{gathered} \\text{Point form:}\\; \\frac{a^2 x}{x_1} + \\frac{b^2 y}{y_1} = a^2 + b^2 \\\\[4pt] \\text{Parametric form:}\\; ax\\cos\\theta + by\\cot\\theta = a^2 + b^2 \\\\[4pt] \\text{Slope } (|m| < a/b):\\; y = mx \\mp \\frac{(a^2 + b^2)m}{\\sqrt{a^2 - b^2 m^2}} \\end{gathered}"
+     "tex": "\\begin{gathered} \\text{Point form:} \\\\ \\frac{a^2 x}{x_1} + \\frac{b^2 y}{y_1} = a^2 + b^2 \\\\[6pt] \\text{Parametric form:} \\\\ ax\\cos\\theta + by\\cot\\theta = a^2 + b^2 \\\\[6pt] \\text{Slope } (|m| < a/b): \\\\ y = mx \\mp \\frac{(a^2 + b^2)m}{\\sqrt{a^2 - b^2 m^2}} \\end{gathered}"
     },
     {
      "type": "callout",
@@ -1600,7 +1600,7 @@
     {
      "type": "formula",
      "label": "Asymptote angle and area properties",
-     "tex": "\\begin{gathered} \\theta = 2\\tan^{-1}\\left(\\frac{b}{a}\\right) = 2\\sec^{-1}(e) \\\\[4pt] \\text{Product of } \\perp\\text{s from } P \\in H \\text{ to asymptotes} = \\frac{a^2 b^2}{a^2 + b^2} \\\\[4pt] \\text{Area of } \\Delta \\text{ formed by tangent and asymptotes} = a b \\end{gathered}",
+     "tex": "\\begin{gathered} \\begin{aligned} \\theta &= 2\\tan^{-1}\\left(\\frac{b}{a}\\right) \\\\ &= 2\\sec^{-1}(e) \\end{aligned} \\\\[6pt] \\text{Product of } \\perp\\text{s from } P \\in H \\\\ \\text{to asymptotes} = \\frac{a^2 b^2}{a^2 + b^2} \\\\[6pt] \\text{Area of } \\Delta \\text{ formed by} \\\\ \\text{tangent and asymptotes} = a b \\end{gathered}",
      "note": "The portion of any tangent intercepted between the asymptotes is **bisected at the point of contact**."
     },
     {
@@ -1616,7 +1616,7 @@
     {
      "type": "formula",
      "label": "Rectangular hyperbola xy = c²",
-     "tex": "\\begin{gathered} \\text{Parametric: } \\left(ct,\\, \\frac{c}{t}\\right),\\; e = \\sqrt{2},\\; \\text{LR} = 2\\sqrt{2}\\,c \\\\[4pt] \\text{Vertices: } (\\pm c,\\, \\pm c) \\\\[4pt] \\text{Foci: } (\\pm\\sqrt{2}\\,c,\\, \\pm\\sqrt{2}\\,c) \\\\[4pt] \\text{Chord } (t_1, t_2):\\; x + t_1 t_2 y = c(t_1 + t_2) \\\\[4pt] \\text{Tangent: } x y_1 + x_1 y = 2c^2 \\;\\text{ or }\\; \\frac{x}{t} + t y = 2c \\\\[4pt] \\text{Midpoint chord } (T = S_1):\\; \\frac{x}{x_1} + \\frac{y}{y_1} = 2 \\\\[4pt] \\text{Normal: } t^3 x - t y = c(t^4 - 1) \\\\[4pt] \\text{Normal re-intersection: } t_1^3 t_2 = -1 \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Parametric: } \\left(ct,\\, \\frac{c}{t}\\right) \\\\ e = \\sqrt{2},\\; \\text{LR} = 2\\sqrt{2}\\,c \\\\[6pt] \\text{Vertices: } (\\pm c,\\, \\pm c) \\\\[4pt] \\text{Foci: } (\\pm\\sqrt{2}\\,c,\\, \\pm\\sqrt{2}\\,c) \\\\[6pt] \\text{Chord } (t_1, t_2): \\\\ x + t_1 t_2 y = c(t_1 + t_2) \\\\[6pt] \\text{Tangent: } x y_1 + x_1 y = 2c^2 \\\\ \\text{or } \\frac{x}{t} + t y = 2c \\\\[6pt] \\text{Midpoint chord } (T = S_1): \\\\ \\frac{x}{x_1} + \\frac{y}{y_1} = 2 \\\\[6pt] \\text{Normal:} \\\\ t^3 x - t y = c(t^4 - 1) \\\\[6pt] \\text{Normal re-intersection:} \\\\ t_1^3 t_2 = -1 \\end{gathered}",
      "note": "For $xy = -c^2$ (Quadrants II and IV), take $(ct, -c/t)$ and vertices $(\\pm c, \\mp c)$. The **orthocentre** of any triangle inscribed in $xy = c^2$ with vertices $t_1, t_2, t_3$ also lies on $xy = c^2$, at $\\left(-\\dfrac{c}{t_1 t_2 t_3},\\, -c\\,t_1 t_2 t_3\\right)$."
     },
     {
@@ -1836,7 +1836,7 @@
     {
      "type": "formula",
      "label": "Fast area shortcuts for conics",
-     "tex": "\\begin{gathered} \\text{Parabolic segment (base } b,\\ \\text{height } h):\\; \\text{Area} = \\frac{2}{3} b h \\\\[4pt] y^2 = 4ax \\text{ and } y = mx\\ (m \\ne 0):\\; \\text{Area} = \\frac{8a^2}{3|m|^3} \\\\[4pt] y^2 = 4ax \\text{ and } x^2 = 4by:\\; \\text{Area} = \\frac{16 a b}{3} \\\\[4pt] \\text{Ellipse } \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1:\\; \\text{Area} = \\pi a b \\end{gathered}",
+     "tex": "\\begin{gathered} \\text{Parabolic segment} \\\\ (\\text{base } b,\\ \\text{height } h): \\\\ \\text{Area} = \\frac{2}{3} b h \\\\[6pt] y^2 = 4ax \\text{ and } y = mx \\\\ (m \\ne 0):\\; \\text{Area} = \\frac{8a^2}{3|m|^3} \\\\[6pt] y^2 = 4ax \\text{ and } x^2 = 4by: \\\\ \\text{Area} = \\frac{16 a b}{3} \\\\[6pt] \\text{Ellipse } \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1: \\\\ \\text{Area} = \\pi a b \\end{gathered}",
      "note": "For **$x^2 + y^2 = r^2$ and $y^2 = 4ax$ ($a > 0$)** meeting at $(x_0, \\pm y_0)$ ($y_0 > 0$), split at $x = x_0$: the parabolic piece has area $\\frac{4}{3} x_0 y_0$, and the circular cap has area $r^2\\sin^{-1}(y_0/r) - x_0 y_0$."
     },
     {
