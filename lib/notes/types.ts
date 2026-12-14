@@ -53,8 +53,8 @@ export type NoteBlock =
       src: string; // under /public/notes/<chapterId>/, generated image WITHOUT text
       alt: string;
       caption: string;
-      /** Labels drawn by code on top of the image. x, y in % of the image box. */
-      labels?: { x: number; y: number; text: string; anchor?: "start" | "middle" | "end" }[];
+      /** Parts to name: a numbered marker is drawn by code at x, y (% of the image box), the text is listed below. */
+      labels?: { x: number; y: number; text: string }[];
     }
   | {
       type: "example";

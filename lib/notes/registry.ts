@@ -10,8 +10,12 @@ import n_human_health_and_disease from "@/data/notes/human_health_and_disease.js
 import p_human_health_and_disease from "@/data/notes/human_health_and_disease.pyq.json";
 import n_kinematics from "@/data/notes/kinematics.json";
 import p_kinematics from "@/data/notes/kinematics.pyq.json";
+import n_microbes_in_human_welfare from "@/data/notes/microbes_in_human_welfare.json";
+import p_microbes_in_human_welfare from "@/data/notes/microbes_in_human_welfare.pyq.json";
 import n_molecular_basis_of_inheritance from "@/data/notes/molecular_basis_of_inheritance.json";
 import p_molecular_basis_of_inheritance from "@/data/notes/molecular_basis_of_inheritance.pyq.json";
+import n_principles_of_inheritance from "@/data/notes/principles_of_inheritance.json";
+import p_principles_of_inheritance from "@/data/notes/principles_of_inheritance.pyq.json";
 import n_sequences_and_series from "@/data/notes/sequences_and_series.json";
 import p_sequences_and_series from "@/data/notes/sequences_and_series.pyq.json";
 import n_some_basic_concepts_of_chemistry from "@/data/notes/some_basic_concepts_of_chemistry.json";
@@ -28,7 +32,9 @@ export const NOTES_REGISTRY: Record<string, { notes: ChapterNotes; pyq: ChapterP
   "current_electricity": { notes: n_current_electricity as ChapterNotes, pyq: p_current_electricity as ChapterPyqStats },
   "human_health_and_disease": { notes: n_human_health_and_disease as ChapterNotes, pyq: p_human_health_and_disease as ChapterPyqStats },
   "kinematics": { notes: n_kinematics as ChapterNotes, pyq: p_kinematics as ChapterPyqStats },
+  "microbes_in_human_welfare": { notes: n_microbes_in_human_welfare as ChapterNotes, pyq: p_microbes_in_human_welfare as ChapterPyqStats },
   "molecular_basis_of_inheritance": { notes: n_molecular_basis_of_inheritance as ChapterNotes, pyq: p_molecular_basis_of_inheritance as ChapterPyqStats },
+  "principles_of_inheritance": { notes: n_principles_of_inheritance as ChapterNotes, pyq: p_principles_of_inheritance as ChapterPyqStats },
   "sequences_and_series": { notes: n_sequences_and_series as ChapterNotes, pyq: p_sequences_and_series as ChapterPyqStats },
   "some_basic_concepts_of_chemistry": { notes: n_some_basic_concepts_of_chemistry as ChapterNotes, pyq: p_some_basic_concepts_of_chemistry as ChapterPyqStats },
   "surface_chemistry": { notes: n_surface_chemistry as ChapterNotes, pyq: p_surface_chemistry as ChapterPyqStats },

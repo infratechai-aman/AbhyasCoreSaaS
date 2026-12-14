@@ -11,7 +11,8 @@ chapter, every PYQ of the chapter with answers, chapter metadata).
 
 | Step | Who | Prompt | Output |
 |---|---|---|---|
-| 1. Coverage list + write | Writer agent | `scripts/notes/write-prompt.md` | `outline.md` (every NCERT section, syllabus point, PYQ concept, coaching-level extra, figure), `<id>.json`, `images.json` |
+| 1a. Plan | Outline agent | `scripts/notes/outline-prompt.md` | `outline.md` (every NCERT section, syllabus point, PYQ concept, coaching-level extra, figure) and `plan.json` (sections split into 3–6 parts, what each section must cover, which PYQs it serves, pyqTopics) |
+| 1b. Write, part by part | One small agent per part | `make-parts.py` builds `part-N.md` + `prompt-part-N.md` from `part-prompt.md` + `notes-rules.md` | `part-N.json`, `images-N.json`; `merge-parts.py` joins them into `<id>.json` + `images.json`. Small contexts cut tokens by more than half compared with one writer for the whole chapter (`write-prompt.md` is the old one-agent writer, kept as a fallback) |
 | 2. Format check | Script | `node scripts/notes/check-notes.js <file> --pending-images` | `check.txt`; if not clean, `format-fix-prompt.md` (up to 3 tries) |
 | 3. Review + fix | Independent reviewer agent (a second, fresh agent) | `scripts/notes/review-prompt.md` | `review.json` (correctness of every fact, formula, example, svg + completeness against NCERT, every PYQ, coaching standard), then the fixes applied to `<id>.json`, and `fixes.md` |
 | 4. Separate fixer (fallback only) | Fixer agent | `scripts/notes/fix-prompt.md` | runs only if the reviewer did not write `fixes.md` |
@@ -54,13 +55,32 @@ outlines, reaction schemes. Reuse the primitives in `components/notes/diagrams.t
 (`Resistor`, `Cell`, `Galvo`, `Axes`, `LineArrow`, `Label`).
 
 **Google Flow** for illustrations where a drawing helps more than a schematic
-(biology structures, 3D views, apparatus). Rules:
+(biology structures, 3D views, apparatus).
 
-1. Reference image: the NCERT figure, for *what* must be shown. If another source's
-   figure is used, the result must be a new drawing in our style, not a traced or
-   recoloured copy.
+How the figures of a chapter are made (first used on 73 figures in 4 Biology chapters):
+
+1. `prepare-figures.py` collects every missing picture into `figures-brief.json`.
+2. An Antigravity agent with `diagram-prompt.md` decides `svg` or `flow` for each one, and
+   writes the SVG code or the Flow prompt plus the list of parts to name (`figures.json`).
+   It never generates images itself.
+3. The Flow prompts are run one by one in Google Flow. The tab must stay awake: Chrome slows
+   timers in a background tab and one image then takes minutes instead of 30 seconds.
+4. Look at every picture next to its prompt before using it. Wrong science means a new prompt,
+   not a label that hides it. A saved file can also be an older picture from the library.
+5. Write `positions.json` (number position in % and a short name for each part) and run
+   `apply-figures.py`. It cuts empty margins, moves the numbers with the crop, and turns
+   "NCERT Fig. x:" captions into "(see NCERT Fig. x)", because the drawing is ours.
+6. `check-notes.js` and `check-layout.py`, then look at the figures at 360 px width.
+
+Exact geometry goes to code even when Flow can draw it nicely: its DNA helix had equal grooves.
+
+Rules:
+
+1. No reference image is needed normally; the written description was enough. Never upload
+   a publisher's figure. If a picture fails twice, use a freely licensed reference only.
 2. **No text in the image.** Image models misspell labels and misplace arrows.
-   Labels are added by code on top (`labels` in the `image` block, positions in %).
+   Code draws numbered markers on top (`labels` in the `image` block, positions in %)
+   and lists the names below, so they stay readable on a 320 px phone.
 3. Save as `public/notes/<chapterId>/<name>.webp`, 1600 px wide.
 
 Prompt template for Flow:
@@ -76,7 +96,7 @@ Absolutely no text, letters, numbers, labels or arrows anywhere in the image.
 Composition: subject centred, landscape 16:9, nothing touching the edges.
 ```
 
-Attach the reference figure, then generate 4 and pick the most accurate one, not the
+Generate 1 and retry if it is wrong; for a hard figure generate 4 and pick the most accurate one, not the
 prettiest. Check it against NCERT before use.
 
 ## 5. Look and feel (notebook style)
