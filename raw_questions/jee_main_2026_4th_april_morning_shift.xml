@@ -626,6 +626,16 @@ eq 0\), giving \(f'(x) = 3ax^2 + 2bx + c\) and \(f''(x) = 6ax + 2b\). Equating c
         </question>
         <question id="jee_main_2026_4th_april_morning_shift_q13_m">
             <subject>Mathematics</subject>
+            <text>Let \(y = y(x)\) be the solution of the differential equation \(\frac{dy}{dx} = (1 + x + x^2)(1 - y + y^2)\), \(y(0) = \frac{1}{2}\). Then \((2y(1) - 1)\) is equal to</text>
+            <option id="A">\(\sqrt{3}\tan\left(\frac{11\sqrt{3}}{6}\right)\)</option>
+            <option id="B">\(\frac{\sqrt{3}}{2}\tan\left(\frac{11\sqrt{3}}{12}\right)\)</option>
+            <option id="C">\(\sqrt{3}\tan\left(\frac{11\sqrt{3}}{12}\right)\)</option>
+            <option id="D">\(\frac{\sqrt{3}}{2}\tan\left(\frac{11\sqrt{3}}{6}\right)\)</option>
+            <answer>C</answer>
+            <explanation>Separating variables gives \(\frac{dy}{1 - y + y^2} = (1 + x + x^2)\,dx\). Completing the square in the denominator yields \(1 - y + y^2 = \left(y - \frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2\). Integrating both sides gives \(\frac{2}{\sqrt{3}}\tan^{-1}\left(\frac{2y - 1}{\sqrt{3}}\right) = x + \frac{x^2}{2} + \frac{x^3}{3} + C\). Applying the initial condition \(y(0) = \frac{1}{2}\) yields \(C = 0\), and inverting the tangent gives \(2y(x) - 1 = \sqrt{3}\tan\left[\frac{\sqrt{3}}{2}\left(x + \frac{x^2}{2} + \frac{x^3}{3}\right)\right]\). Substituting \(x = 1\) gives \(x + \frac{x^2}{2} + \frac{x^3}{3} = \frac{11}{6}\), so \(2y(1) - 1 = \sqrt{3}\tan\left(\frac{11\sqrt{3}}{12}\right)\). (This uses formal inversion and evaluation of the solution formula at \(x = 1\), though strictly the continuous branch from \(x = 0\) blows up at \(x \approx 0.9935\) because \(\frac{11\sqrt{3}}{12} &gt; \frac{\pi}{2}\).)</explanation>
+        </question>
+        <question id="jee_main_2026_4th_april_morning_shift_q14_m">
+            <subject>Mathematics</subject>
             <text>A coin is tossed 8 times. If the probability that exactly 4 heads appear in the first six tosses and exactly 3 heads appear in the last five tosses is \(p\), then \(96p\) is equal to ______. (Numerical Value Type)</text>
             <option id="A">9</option>
             <option id="B">10</option>
@@ -635,7 +645,7 @@ eq 0\), giving \(f'(x) = 3ax^2 + 2bx + c\) and \(f''(x) = 6ax + 2b\). Equating c
             <explanation>Official Answer: 9
 Partition the \(8\) tosses into three disjoint groups: the first \(3\) tosses \(A\), the middle \(3\) tosses \(B\) (common to both conditions), and the last \(2\) tosses \(C\). Let \(a, b, c\) be the number of heads in \(A, B, C\); we require \(a + b = 4\) and \(b + c = 3\). Since \(0 \le a \le 3\) and \(0 \le c \le 2\), the valid values of \(b\) are \(1, 2, 3\). Counting favorable outcomes \(\binom{3}{a}\binom{3}{b}\binom{2}{c}\) for \((a, b, c) = (3, 1, 2), (2, 2, 1), (1, 3, 0)\) gives \(1 \cdot 3 \cdot 1 + 3 \cdot 3 \cdot 2 + 3 \cdot 1 \cdot 1 = 3 + 18 + 3 = 24\). Thus \(p = \frac{24}{2^8} = \frac{24}{256} = \frac{3}{32}\), so \(96p = 96 \times \frac{3}{32} = 9\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q14_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q15_m">
             <subject>Mathematics</subject>
             <text>The number of points, at which the function \(f(x) = \max\{6x, 2 + 3x^2\} + |x - 1|\cos\left|x^2 - \frac{1}{4}\right|\), \(x \in (-\pi, \pi)\), is not differentiable, is ______. (Numerical Value Type)</text>
             <option id="A">3</option>
@@ -648,7 +658,7 @@ Since \(\cos\) is an even function, \(\cos\left|x^2 - \frac{1}{4}\right| = \cos\
 eq 0\)), which lies in \((-\pi, \pi)\). For \(\max\{6x, 2 + 3x^2\}\), the curves intersect where \(3x^2 - 6x + 2 = 0\), giving \(x = 1 \pm \frac{1}{\sqrt{3}}\), both in \((-\pi, \pi)\) and distinct from \(1\). Since the difference of their derivatives at \(x = 1 \pm \frac{1}{\sqrt{3}}\) is \(6x - 6 = \pm 2\sqrt{3}
 eq 0\), \(\max\{6x, 2 + 3x^2\}\) is non-differentiable at these two points and smooth at \(x = 1\). Because each point of non-differentiability comes from only one of the two summands, \(f(x)\) is not differentiable at \(3\) points in \((-\pi, \pi)\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q15_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q16_m">
             <subject>Physics</subject>
             <text>A solid sphere of mass \(M\) and radius \(R\) is divided into two unequal parts. The smaller part having mass \(M/8\) is converted into a sphere of radius \(r\) and the larger part is converted into a circular disc of thickness \(t\) and radius \(2R\). If \(I_{1}\) is moment of inertia of a sphere having radius \(r\) about an axis through its centre and \(I_{2}\) is the moment of inertia of a disc about its diameter, the ratio of their moment of inertia \(I_{2}/I_{1} =\) ______.</text>
             <option id="A">35</option>
@@ -658,7 +668,7 @@ eq 0\), \(\max\{6x, 2 + 3x^2\}\) is non-differentiable at these two points and s
             <answer>B</answer>
             <explanation>Since density is uniform, the smaller sphere of mass \(M/8\) has radius \(r\) satisfying \(\left(\frac{r}{R}\right)^{3} = \frac{M/8}{M} = \frac{1}{8}\), so \(r = \frac{R}{2}\). Its moment of inertia about an axis through its centre is \(I_{1} = \frac{2}{5}m_{1}r^{2} = \frac{2}{5}\left(\frac{M}{8}\right)\left(\frac{R}{2}\right)^{2} = \frac{MR^{2}}{80}\). The remaining larger part has mass \(m_{2} = M - \frac{M}{8} = \frac{7M}{8}\) and is shaped into a thin circular disc of radius \(2R\). The moment of inertia of this disc about its diameter is \(I_{2} = \frac{1}{4}m_{2}(2R)^{2} = \frac{1}{4}\left(\frac{7M}{8}\right)(4R^{2}) = \frac{7}{8}MR^{2}\). Taking the ratio gives \(\frac{I_{2}}{I_{1}} = \frac{7MR^{2}/8}{MR^{2}/80} = 70\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q16_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q17_m">
             <subject>Physics</subject>
             <text>An insulated wire is wound so that it forms a flat coil with \(N = 200\) turns. The radius of the innermost turn is \(r_{1} = 3\text{ cm}\), and of the outermost turn \(r_{2} = 6\text{ cm}\). If 20 mA current flows in it then the magnetic moment will be \(\alpha \times 10^{-2}\text{ A.m}^{2}\). The value of \(\alpha\) is ______.</text>
             <option id="A">4.4</option>
@@ -668,7 +678,7 @@ eq 0\), \(\max\{6x, 2 + 3x^2\}\) is non-differentiable at these two points and s
             <answer>B</answer>
             <explanation>A flat coil with \(N = 200\) uniformly wound turns from \(r_{1} = 0.03\text{ m}\) to \(r_{2} = 0.06\text{ m}\) has \(dN = \frac{N}{r_{2} - r_{1}}\,dr\) turns in an elemental ring of radius \(r\) and width \(dr\). The magnetic moment of this element is \(dM = I(\pi r^{2})\,dN = \frac{\pi N I}{r_{2} - r_{1}}r^{2}\,dr\). Integrating from \(r_{1}\) to \(r_{2}\) gives \(M = \frac{\pi N I}{3(r_{2} - r_{1})}(r_{2}^{3} - r_{1}^{3}) = \frac{\pi N I}{3}(r_{2}^{2} + r_{1}r_{2} + r_{1}^{2})\). Substituting \(N = 200\), \(I = 20 \times 10^{-3}\text{ A}\), \(r_{1} = 3 \times 10^{-2}\text{ m}\), and \(r_{2} = 6 \times 10^{-2}\text{ m}\) yields \(M = \frac{\pi \times 4}{3}(36 + 18 + 9) \times 10^{-4} = 84\pi \times 10^{-4}\text{ A.m}^{2}\). Using \(\pi = \frac{22}{7}\) gives \(M = 264 \times 10^{-4} = 2.64 \times 10^{-2}\text{ A.m}^{2}\), so \(\alpha = 2.64\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q17_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q18_m">
             <subject>Physics</subject>
             <text>The voltage and the current between \(A\) and \(B\) points shown in the circuit are ______.</text>
             <image>/question-images/pyq/jee_main_2026_4th_april_morning_shift/q43.png</image>
@@ -679,7 +689,23 @@ eq 0\), \(\max\{6x, 2 + 3x^2\}\) is non-differentiable at these two points and s
             <answer>B</answer>
             <explanation>Between points \(A\) and \(B\), the upper three branches and the bottom branch are in parallel, each having a net emf of \(27\text{ V}\) (with the positive terminal on the side of \(A\); in the third branch, \(14\text{ V} + 13\text{ V} = 27\text{ V}\)) and resistance \(3\ \Omega\). Combining these four identical parallel source branches yields an equivalent emf \(E_{\text{eq}} = 27\text{ V}\) and equivalent internal resistance \(r_{\text{eq}} = \frac{3}{4}\ \Omega\). The diagonal branch directly connecting \(A\) and \(B\) consists of two \(3\ \Omega\) resistors in series, giving a load resistance \(R = 6\ \Omega\). The current through this \(6\ \Omega\) branch is \(I = \frac{E_{\text{eq}}}{r_{\text{eq}} + R} = \frac{27}{\frac{3}{4} + 6} = \frac{27}{27/4} = 4\text{ A}\). The potential difference between \(A\) and \(B\) is then \(V = IR = 4 \times 6 = 24\text{ V}\), giving \(24\text{ V}, 4\text{ A}\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q18_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q19_m">
+            <subject>Chemistry</subject>
+            <text>Given below are two statements:
+
+Statement I: For an ideal gas, heat capacity at constant volume is always greater than the heat capacity at constant pressure.
+
+Statement II: In a constant volume process, no work is produced and all the heat withdrawn goes into the chaotic motion and is reflected by a temperature increase of the ideal gas.
+
+In the light of the above statements, choose the correct answer from the options given below</text>
+            <option id="A">Both Statement I and Statement II are true</option>
+            <option id="B">Both Statement I and Statement II are false</option>
+            <option id="C">Statement I is true but Statement II is false</option>
+            <option id="D">Statement I is false but Statement II is true</option>
+            <answer>D</answer>
+            <explanation>For an ideal gas, Mayer's relation states \(C_P - C_V = nR &gt; 0\), so \(C_P\) is always greater than \(C_V\), making Statement I false. In a constant-volume process, \(\Delta V = 0\), so no pressure-volume work is performed (\(w = 0\)). By the first law of thermodynamics, \(\Delta U = q_V\), meaning all the heat absorbed by an ideal gas increases its internal energy, which depends solely on the kinetic energy of random (chaotic) molecular motion and thus raises the temperature. Here the phrase "heat withdrawn" is read as heat drawn from the surroundings/source and supplied to the gas, matching the stated temperature increase, so Statement II is true. Therefore, Statement I is false but Statement II is true.</explanation>
+        </question>
+        <question id="jee_main_2026_4th_april_morning_shift_q20_m">
             <subject>Chemistry</subject>
             <text>In order to oxidise a mixture of 1 mole each of \(\mathrm{FeC_2O_4}\), \(\mathrm{Fe_2(C_2O_4)_3}\), \(\mathrm{FeSO_4}\) and \(\mathrm{Fe_2(SO_4)_3}\) in acidic medium, the number of moles of \(\mathrm{KMnO_4}\) required is</text>
             <option id="A">3</option>
@@ -689,7 +715,7 @@ eq 0\), \(\max\{6x, 2 + 3x^2\}\) is non-differentiable at these two points and s
             <answer>B</answer>
             <explanation>By the law of equivalence, \(\mathrm{Fe^{2+}}\) oxidises to \(\mathrm{Fe^{3+}}\) (\(1\ e^-\)) and \(\mathrm{C_2O_4^{2-}}\) oxidises to \(2\mathrm{CO_2}\) (\(2\ e^-\)), while \(\mathrm{Fe^{3+}}\) and \(\mathrm{SO_4^{2-}}\) are already in their maximum oxidation states. For 1 mole each: \(\mathrm{FeC_2O_4}\) contributes \(1 + 2 = 3\) equivalents, \(\mathrm{Fe_2(C_2O_4)_3}\) contributes \(3 \times 2 = 6\) equivalents, \(\mathrm{FeSO_4}\) contributes \(1\) equivalent, and \(\mathrm{Fe_2(SO_4)_3}\) contributes \(0\) equivalents. The total reducing equivalents are \(3 + 6 + 1 + 0 = 10\). Since \(\mathrm{MnO_4^-}\) has an \(n\)-factor of \(5\) in acidic medium (\(\mathrm{Mn^{7+} \rightarrow Mn^{2+}}\)), the moles of \(\mathrm{KMnO_4}\) required are \(\frac{10}{5} = 2\).</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q19_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q21_m">
             <subject>Chemistry</subject>
             <text>The correct statements among the following are,
 
@@ -706,7 +732,7 @@ Choose the correct answer from the options given below:</text>
             <answer>C</answer>
             <explanation>In group 6, higher oxidation states become more stable down the group, so \(\mathrm{Mo(VI)}\) and \(\mathrm{W(VI)}\) are more stable than \(\mathrm{Cr(VI)}\) (making statement A false). Because \(+3\) is the most common stable oxidation state for lanthanoids, \(\mathrm{Ce^{4+}}\) and \(\mathrm{Tb^{4+}}\) act as strong oxidants while \(\mathrm{Eu^{2+}}\) and \(\mathrm{Yb^{2+}}\) act as strong reductants (statement B is true). Curium (\(\mathrm{Cm}\), \(Z=96\)) has configuration \([\mathrm{Rn}]5f^7 6d^1 7s^2\) with 8 unpaired electrons, whereas \(\mathrm{Am}\) (\(Z=95\)) has \([\mathrm{Rn}]5f^7 7s^2\) with 7 unpaired electrons (statement C is false). Actinoid contraction is greater from element to element than lanthanoid contraction due to poorer shielding by \(5f\) electrons than \(4f\) electrons (statement D is true). Thus, B and D Only are correct.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q20_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q22_m">
             <subject>Chemistry</subject>
             <text>An alkene (X) on ozonolysis followed by reduction gives following products.
 2 moles \(\mathrm{H-C(=O)-H}\), \(\mathrm{H-C(=O)-C(=O)-C(=O)-H}\), \(\mathrm{CH_3-C(=O)-C(=O)-C(=O)-CH_3}\)
@@ -719,7 +745,7 @@ The alkene (X) is:</text>
             <answer>D</answer>
             <explanation>Reductive ozonolysis cleaves each \(\mathrm{C=C}\) double bond into two \(\mathrm{C=O}\) groups. Obtaining two moles of formaldehyde (\(\mathrm{HCHO}\)) indicates the presence of two exocyclic \(\mathrm{=CH_2}\) groups on the six-membered ring. Additionally, obtaining two three-carbon tricarbonyl fragments—one bearing two \(-\mathrm{H}\) termini (\(\mathrm{O=CH-CO-CH=O}\)) and one bearing two \(-\mathrm{CH_3}\) termini (\(\mathrm{CH_3-CO-CO-CO-CH_3}\))—requires two endocyclic double bonds forming a 1,4-cyclohexadiene core with methyl groups at C1 and C5 and methylidene groups at C3 and C6. Therefore, the alkene (X) is 1,5-dimethyl-3,6-dimethylidenecyclohexa-1,4-diene.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q21_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q23_m">
             <subject>Chemistry</subject>
             <text>Amongst the following, the total number of compounds soluble in aqueous \(\mathrm{NaOH}\) at room temperature is:
 (I) (II) (III) (IV) (V) (VI) (VII) (VIII) (IX)</text>
@@ -731,7 +757,7 @@ The alkene (X) is:</text>
             <answer>A</answer>
             <explanation>Compounds more acidic than water—such as carboxylic acids and phenols—react with aqueous \(\mathrm{NaOH}\) at room temperature to form water-soluble sodium salts. Among the given structures, (II) 1-naphthol, (III) 4-(dimethylamino)phenol, and (IV) 4-methylphenol are phenols, while (V) benzoic acid and (VII) naphthalene-1-carboxylic acid are carboxylic acids, so all five dissolve in aqueous \(\mathrm{NaOH}\). In contrast, (I) benzaldehyde, (VI) \(N,N\)-dimethylcyclohexanamine, (VIII) 1,4-di-tert-butylbenzene, and (IX) naphthalen-1-ylmethanol (an alcohol) are not sufficiently acidic to form soluble salts with aqueous \(\mathrm{NaOH}\) at room temperature. Thus, the total number of soluble compounds is 5.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q22_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q24_m">
             <subject>Chemistry</subject>
             <text>Product C of the following reaction sequence will be
 \(\mathrm{NH_2}\) [Structure] \(\xrightarrow{\mathrm{Br_2/water}}\) A (Major Product) \(\xrightarrow[273 - 278\ \mathrm{K}]{\mathrm{NaNO_2 / HCl}}\) B \(\xrightarrow[\text{(ii) }\mathrm{NaNO_2, Cu, }\Delta]{\text{(i) }\mathrm{HBF_4}}\) C</text>
@@ -743,7 +769,7 @@ The alkene (X) is:</text>
             <answer>B</answer>
             <explanation>Aniline reacts with \(\mathrm{Br_2/water}\) to undergo trisubstitution at the two ortho and one para positions, forming 2,4,6-tribromoaniline as major product A. Diazotisation of A with \(\mathrm{NaNO_2/HCl}\) at \(273 - 278\ \mathrm{K}\) produces 2,4,6-tribromobenzenediazonium chloride (B). Subsequent treatment with \(\mathrm{HBF_4}\) followed by heating with \(\mathrm{NaNO_2}\) and \(\mathrm{Cu}\) replaces the diazonium group with a nitro group, yielding 2,4,6-tribromonitrobenzene (C). Applying the IUPAC lowest-locant rule gives the locant set (1, 2, 3, 5) rather than (1, 2, 4, 6), so compound C is named 1, 3, 5-Tribromo-2-nitrobenzene.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q23_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q25_m">
             <subject>Chemistry</subject>
             <text>Match the LIST-I with LIST-II
 
@@ -767,7 +793,7 @@ Choose the correct answer from the options given below:</text>
             <answer>A</answer>
             <explanation>From the standard classification and one-letter abbreviations of naturally occurring \(\alpha\)-amino acids: Arginine has the one-letter symbol R and is an essential amino acid (A-II). Aspartic acid has the one-letter symbol D and is a non-essential amino acid (B-I). Lysine has the one-letter symbol K and is an essential amino acid (C-IV), while Glutamic acid has the one-letter symbol E and is a non-essential amino acid (D-III). Thus, the correct match is A-II, B-I, C-IV, D-III.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q24_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q26_m">
             <subject>Chemistry</subject>
             <text>Identify the colour of compound 'X' in the sequence of the reaction.
 2 [Structure] + [Structure] \(\xrightarrow{\mathrm{conc.\ H_2SO_4}}\) [Structure] \(\xrightarrow{\mathrm{NaOH}}\) [Structure] (Pink) \(\xrightarrow{\text{Excess }\mathrm{NaOH}}\) X</text>
@@ -779,7 +805,7 @@ Choose the correct answer from the options given below:</text>
             <answer>D</answer>
             <explanation>Condensation of two equivalents of phenol with phthalic anhydride in concentrated \(\mathrm{H_2SO_4}\) yields phenolphthalein (lactone form). In dilute \(\mathrm{NaOH}\), the lactone ring opens to produce the conjugated quinonoid dianion, which exhibits a pink colour. Upon adding excess \(\mathrm{NaOH}\), hydroxide ion attacks the central \(sp^2\) carbon, converting it to a tetrahedral \(sp^3\) carbinol centre (compound X) where all three benzene rings are aromatic and extended conjugation is lost. Because conjugation across the rings is broken, compound X is Colourless.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q25_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q27_m">
             <subject>Chemistry</subject>
             <text>Consider the following sequence of reactions to give the major product (X)
 [Structure] \(\xrightarrow[\substack{\text{(ii) }\mathrm{Cl_2 / FeCl_3} \\ \text{(iii) }\mathrm{K_2Cr_2O_7 / H_2SO_4}}]{\text{(i) }\mathrm{CH_3Cl / anhydrous\ AlCl_3}}\) (X) Major Product
@@ -795,7 +821,7 @@ Choose the correct answer from the options given below:</text>
             <explanation>Official Answer: 78
 Benzene undergoes Friedel–Crafts methylation with \(\mathrm{CH_3Cl/AlCl_3}\) to form toluene, followed by electrophilic chlorination with \(\mathrm{Cl_2/FeCl_3}\) to yield 4-chlorotoluene as the major isomer, which is oxidised by \(\mathrm{K_2Cr_2O_7/H_2SO_4}\) to 4-chlorobenzoic acid (X, \(\mathrm{C_7H_5ClO_2}\)). The molar mass of X is \(7(12) + 5(1) + 35.5 + 2(16) = 156.5\ \mathrm{g\ mol^{-1}}\). Reaction with \(\mathrm{NaHCO_3}\) liberates 1 mole of \(\mathrm{CO_2}\) per mole of X, and \(11.2\ \mathrm{dm^3}\) of \(\mathrm{CO_2}\) at STP corresponds to \(\frac{11.2}{22.4} = 0.5\ \mathrm{mol}\). Thus, \(0.5\ \mathrm{mol}\) of X reacted, giving \(\mathrm{P} = 0.5 \times 156.5 = 78.25\ \mathrm{g}\), which rounds to the nearest integer 78.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q26_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q28_m">
             <subject>Chemistry</subject>
             <text>\(2.0\ \mathrm{g}\) of a bromo hydrocarbon (X) was subjected to Carius analysis, gave \(3.36\ \mathrm{g}\) of \(\mathrm{AgBr}\). The percentage of carbon in the compound (X) is \(26.7\%\). Total number of carbon atoms in the empirical formula for compound (X) is _________.
 (Given molar mass in \(\mathrm{g\ mol^{-1}}\) \(\mathrm{H:1, C:12, Br : 80, Ag : 108}\)) (Numerical Value Type)</text>
@@ -807,7 +833,7 @@ Benzene undergoes Friedel–Crafts methylation with \(\mathrm{CH_3Cl/AlCl_3}\) t
             <explanation>Official Answer: 5
 From Carius analysis, the mass of bromine in \(3.36\ \mathrm{g}\) of \(\mathrm{AgBr}\) (molar mass \(188\ \mathrm{g\ mol^{-1}}\)) is \(\frac{80}{188} \times 3.36 = 1.43\ \mathrm{g}\), so \(\%\mathrm{Br} = \frac{1.43}{2.0} \times 100 = 71.5\%\). Since X is a bromo hydrocarbon, \(\%\mathrm{H} = 100 - 26.7 - 71.5 = 1.8\%\). Dividing each percentage by atomic mass gives the mole ratios \(\mathrm{C}:\mathrm{H}:\mathrm{Br} = \frac{26.7}{12}:\frac{1.8}{1}:\frac{71.5}{80} = 2.225:1.80:0.894 \approx 2.5:2:1\). Multiplying by 2 yields the whole-number ratio \(5:4:2\), giving the empirical formula \(\mathrm{C_5H_4Br_2}\), which has 5 carbon atoms.</explanation>
         </question>
-        <question id="jee_main_2026_4th_april_morning_shift_q27_m">
+        <question id="jee_main_2026_4th_april_morning_shift_q29_m">
             <subject>Chemistry</subject>
             <text>A non-volatile, non-electrolyte solid solute when dissolved in \(40\ \mathrm{g}\) of a solvent, the vapour pressure of the solvent decreased from \(760\ \mathrm{mm\ Hg}\) to \(750\ \mathrm{mm\ Hg}\). If the same solution boils at \(320\ \mathrm{K}\), then the number of moles of the solvent present in the solution is _________. (Nearest integer)
 [Given: boiling point of the pure solvent \(= 319.5\ \mathrm{K}\),

@@ -614,6 +614,16 @@ Now, for coefficient of x⁻⁴
             <explanation>g(x)=√x+1 ; ; fog(x)=x+3-√x ; ; =(√x+1)²-3(√x+1)+5 ; ; =g²(x)-3 g(x)+5 ; ; ⇒ f(x)=x²-3 x+5 ; ; ∴ f(0)=5
 But, if we consider the domain of the composite function f ° g(x) then in that case f(0) will be not defined as g(x) cannot be equal to zero.</explanation>
         </question>
+        <question id="jee_main_2023_13th_april_morning_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = \hat{i} + 4\hat{j} + 2\hat{k}, \vec{b} = 3\hat{i} - 2\hat{j} + 7\hat{k}\) and \(\vec{c} = 2\hat{i} - \hat{j} + 4\hat{k}\). If a vector \(\vec{d}\) satisfies \(\vec{d} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{d} \cdot \vec{a} = 24\), then \(|\vec{d}|^2\) is equal to :</text>
+            <option id="A">313</option>
+            <option id="B">413</option>
+            <option id="C">423</option>
+            <option id="D">323</option>
+            <answer>B</answer>
+            <explanation>Rewriting \(\vec{d} \times \vec{b} = \vec{c} \times \vec{b}\) gives \((\vec{d} - \vec{c}) \times \vec{b} = \vec{0}\), so \(\vec{d} = \vec{c} + \lambda\vec{b}\) for some scalar \(\lambda\). Taking the dot product with \(\vec{a}\) gives \(\vec{c} \cdot \vec{a} + \lambda(\vec{b} \cdot \vec{a}) = 24\). Here \(\vec{c} \cdot \vec{a} = 2 - 4 + 8 = 6\) and \(\vec{b} \cdot \vec{a} = 3 - 8 + 14 = 9\), so \(6 + 9\lambda = 24\) and \(\lambda = 2\). Thus \(\vec{d} = \vec{c} + 2\vec{b} = 8\hat{i} - 5\hat{j} + 18\hat{k}\). Therefore \(|\vec{d}|^2 = 8^2 + (-5)^2 + 18^2 = 64 + 25 + 324 = 413\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_13th_april_morning_shift_q1_m">
@@ -1163,6 +1173,17 @@ Case III: If x ≥ 1 then
 x²-x+x+2+a=0 ; ; a=-(x²+2)
 y=-(x²+2) is decreasing ∀ x ∈[1, ∞)
 ∴ Exactly one real root ∀ x ∈ R</explanation>
+        </question>
+        <question id="jee_main_2023_13th_april_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = 3\hat{i} + \hat{j} - \hat{k}\) and \(\vec{c} = 2\hat{i} - 3\hat{j} + 3\hat{k}\). If \(\vec{b}\) is a vector such that \(\vec{a} = \vec{b} \times \vec{c}\) and \(|\vec{b}|^2 = 50\), then \(|72 - |\vec{b} + \vec{c}|^2|\) is equal to ________. (Numerical Value Type)</text>
+            <option id="A">66</option>
+            <option id="B">79</option>
+            <option id="C">50</option>
+            <option id="D">99</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 66
+We compute \(|\vec{a}|^2 = 9 + 1 + 1 = 11\) and \(|\vec{c}|^2 = 4 + 9 + 9 = 22\), and we are given \(|\vec{b}|^2 = 50\). By Lagrange's identity, \(|\vec{a}|^2 = |\vec{b} \times \vec{c}|^2 = |\vec{b}|^2|\vec{c}|^2 - (\vec{b} \cdot \vec{c})^2\). Substituting gives \(11 = 50(22) - (\vec{b} \cdot \vec{c})^2 = 1100 - (\vec{b} \cdot \vec{c})^2\), so \((\vec{b} \cdot \vec{c})^2 = 1089\) and \(|\vec{b} \cdot \vec{c}| = 33\). Now \(|\vec{b} + \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2\vec{b} \cdot \vec{c} = 72 + 2\vec{b} \cdot \vec{c}\). Hence \(|72 - |\vec{b} + \vec{c}|^2| = |{-2\vec{b} \cdot \vec{c}}| = 2 \times 33 = 66\).</explanation>
         </question>
     </medium>
     <hard>

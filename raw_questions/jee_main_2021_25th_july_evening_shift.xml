@@ -457,6 +457,37 @@ T_(r + 1) will be rational number when r = 0, 3, 6, 9, 12 &amp; r = 0, 4, 8, 12
 T₁ + T₁₃ = 1 × 3³ + 1 × 2⁴ × 1
 = 24 + 16 = 43</explanation>
         </question>
+        <question id="jee_main_2021_25th_july_evening_shift_q30_e">
+            <subject>Mathematics</subject>
+            <text>Let \(a\), \(b\) and \(c\) be distinct positive numbers. If the vectors \(a\hat{i} + a\hat{j} + c\hat{k}\), \(\hat{i} + \hat{k}\) and \(c\hat{i} + c\hat{j} + b\hat{k}\) are co-planar, then \(c\) is equal to :</text>
+            <option id="A">\(\frac{2}{\frac{1}{a} + \frac{1}{b}}\)</option>
+            <option id="B">\(\frac{a+b}{2}\)</option>
+            <option id="C">\(\frac{1}{a} + \frac{1}{b}\)</option>
+            <option id="D">\(\sqrt{ab}\)</option>
+            <answer>D</answer>
+            <explanation>Three vectors are coplanar when their scalar triple product (determinant) equals \(0\). Setting \(\begin{vmatrix} a &amp; a &amp; c \\ 1 &amp; 0 &amp; 1 \\ c &amp; c &amp; b \end{vmatrix} = 0\) and applying the column operation \(C_1 \to C_1 - C_2\) gives \(\begin{vmatrix} 0 &amp; a &amp; c \\ 1 &amp; 0 &amp; 1 \\ 0 &amp; c &amp; b \end{vmatrix} = 0\). Expanding along the first column yields \(-(ab - c^2) = 0\), so \(c^2 = ab\). Since \(a\), \(b\), and \(c\) are positive numbers, taking the positive square root gives \(c = \sqrt{ab}\).</explanation>
+        </question>
+        <question id="jee_main_2021_25th_july_evening_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>If \(|\vec{a}| = 2\), \(|\vec{b}| = 5\) and \(|\vec{a} \times \vec{b}| = 8\), then \(|\vec{a} \cdot \vec{b}|\) is equal to :</text>
+            <option id="A">\(6\)</option>
+            <option id="B">\(4\)</option>
+            <option id="C">\(3\)</option>
+            <option id="D">\(5\)</option>
+            <answer>A</answer>
+            <explanation>By Lagrange's identity, \(|\vec{a} \cdot \vec{b}|^2 + |\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2\). Substituting \(|\vec{a}| = 2\), \(|\vec{b}| = 5\), and \(|\vec{a} \times \vec{b}| = 8\) gives \(|\vec{a} \cdot \vec{b}|^2 + 64 = 4 \cdot 25 = 100\). Therefore \(|\vec{a} \cdot \vec{b}|^2 = 36\). Taking the non-negative square root yields \(|\vec{a} \cdot \vec{b}| = 6\).</explanation>
+        </question>
+        <question id="jee_main_2021_25th_july_evening_shift_q32_e">
+            <subject>Mathematics</subject>
+            <text>If \((\vec{a} + 3\vec{b})\) is perpendicular to \((7\vec{a} - 5\vec{b})\) and \((\vec{a} - 4\vec{b})\) is perpendicular to \((7\vec{a} - 2\vec{b})\), then the angle between \(\vec{a}\) and \(\vec{b}\) (in degrees) is ____________. (Numerical Value Type)</text>
+            <option id="A">60</option>
+            <option id="B">72</option>
+            <option id="C">45</option>
+            <option id="D">90</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 60
+From the first perpendicularity condition, \((\vec{a} + 3\vec{b}) \cdot (7\vec{a} - 5\vec{b}) = 0\), which expands to \(7|\vec{a}|^2 + 16(\vec{a} \cdot \vec{b}) - 15|\vec{b}|^2 = 0\). From the second condition, \((\vec{a} - 4\vec{b}) \cdot (7\vec{a} - 2\vec{b}) = 0\), giving \(7|\vec{a}|^2 - 30(\vec{a} \cdot \vec{b}) + 8|\vec{b}|^2 = 0\). Subtracting the second equation from the first yields \(46(\vec{a} \cdot \vec{b}) - 23|\vec{b}|^2 = 0\), so \(\vec{a} \cdot \vec{b} = \frac{|\vec{b}|^2}{2}\). Substituting this back into the first equation gives \(7|\vec{a}|^2 = 7|\vec{b}|^2\), hence \(|\vec{a}| = |\vec{b}|\). For non-zero vectors, \(\cos\theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|} = \frac{1}{2}\), so the angle between \(\vec{a}\) and \(\vec{b}\) is \(60\) degrees.</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2021_25th_july_evening_shift_q1_m">
@@ -1124,7 +1155,7 @@ r⃗ = [ (8î + 2ĵ)50 ]m
             <option id="C" image="/question-images/pyq/jee_main_2021_25th_july_evening_shift/q80_opt3.png">Figure (3)</option>
             <option id="D" image="/question-images/pyq/jee_main_2021_25th_july_evening_shift/q80_opt4.png">Figure (4)</option>
             <answer>D</answer>
-            <explanation>Correct answer: Figure (4).</explanation>
+            <explanation>Reaction of the primary aliphatic amine (1-methylcycloheptyl)methanamine with NaNO2 and HCl at 278 K generates nitrous acid (HNO2) in situ, converting the -NH2 group into an unstable aliphatic diazonium ion (-CH2-N2+). Unlike aromatic diazonium salts, aliphatic diazonium salts are not resonance-stabilized and decompose readily with evolution of N2 gas. Treatment with H2O in the second step follows the standard NCERT diazotization-hydrolysis pathway (R-NH2 to [R-N2+Cl-] to R-OH + N2 + HCl), forming the alcohol as the major product rather than the minor alkyl chloride side product or an isolated diazonium salt. Although a beta-quaternary neopentyl-like intermediate can undergo 1,2-alkyl shift or ring expansion in practice, no rearranged alcohol (such as 1-ethylcycloheptan-1-ol or 1-methylcyclooctan-1-ol) is given among the choices. With the reduced alkane and the substituted diazonium salt chemically invalid, the intended product is (1-methylcycloheptyl)methanol.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_25th_july_evening_shift/q80_sol.png</explanationImage>
         </question>
         <question id="jee_main_2021_25th_july_evening_shift_q14_h">

@@ -872,6 +872,28 @@ n(2 or 3 not by 7)=600-[64+43-21]
 =514</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_1st_february_morning_shift/q18_sol.png</explanationImage>
         </question>
+        <question id="jee_main_2023_1st_february_morning_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{v} = \alpha\hat{i} + 2\hat{j} - 3\hat{k}, \vec{w} = 2\alpha\hat{i} + \hat{j} - \hat{k}\) and \(\vec{u}\) be a vector such that \(|\vec{u}| = \alpha &gt; 0\). If the minimum value of the scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) is \(-\alpha\sqrt{3401}\), and \(|\vec{u} \cdot \hat{i}|^2 = \frac{m}{n}\) where \(m\) and \(n\) are coprime natural numbers, then \(m + n\) is equal to ________. (Numerical Value Type)</text>
+            <option id="A">3501</option>
+            <option id="B">4201</option>
+            <option id="C">2626</option>
+            <option id="D">5251</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 3501
+First compute \(\vec{v} \times \vec{w} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ \alpha &amp; 2 &amp; -3 \\ 2\alpha &amp; 1 &amp; -1 \end{vmatrix} = \hat{i} - 5\alpha\hat{j} - 3\alpha\hat{k}\), whose magnitude is \(\sqrt{1 + 25\alpha^2 + 9\alpha^2} = \sqrt{1 + 34\alpha^2}\). The scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}] = \vec{u} \cdot (\vec{v} \times \vec{w})\) attains its minimum value \(-|\vec{u}||\vec{v} \times \vec{w}| = -\alpha\sqrt{1 + 34\alpha^2}\) when \(\vec{u}\) is directed opposite to \(\vec{v} \times \vec{w}\). Equating this to \(-\alpha\sqrt{3401}\) with \(\alpha &gt; 0\) gives \(1 + 34\alpha^2 = 3401\), so \(\alpha^2 = 100\) and \(\alpha = 10\). Thus \(\vec{u} = -\frac{10}{\sqrt{3401}}(\hat{i} - 50\hat{j} - 30\hat{k})\), giving \(|\vec{u} \cdot \hat{i}|^2 = \frac{100}{3401}\). Since \(\gcd(100, 3401) = 1\), we have \(m = 100, n = 3401\), and \(m + n = 3501\).</explanation>
+        </question>
+        <question id="jee_main_2023_1st_february_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>\(A(2, 6, 2), B(-4, 0, \lambda), C(2, 3, -1)\) and \(D(4, 5, 0), |\lambda| \le 5\) are the vertices of a quadrilateral \(ABCD\). If its area is 18 square units, then \(5 - 6\lambda\) is equal to ________. (Numerical Value Type)</text>
+            <option id="A">11</option>
+            <option id="B">13</option>
+            <option id="C">9</option>
+            <option id="D">16</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 11
+The diagonals are \(\overrightarrow{AC} = -3\hat{j} - 3\hat{k}\) and \(\overrightarrow{BD} = 8\hat{i} + 5\hat{j} - \lambda\hat{k}\). Their cross product is \(\overrightarrow{AC} \times \overrightarrow{BD} = (3\lambda + 15)\hat{i} - 24\hat{j} + 24\hat{k}\). Using \(\text{Area}(ABCD) = \frac{1}{2}|\overrightarrow{AC} \times \overrightarrow{BD}| = 18\), we get \((3\lambda + 15)^2 + 24^2 + 24^2 = 36^2\), so \((3\lambda + 15)^2 = 1296 - 1152 = 144\). Thus \(3\lambda + 15 = \pm 12\), giving \(\lambda = -1\) or \(\lambda = -9\). Since \(|\lambda| \le 5\), we must have \(\lambda = -1\) (for which \(\overrightarrow{AB} \times \overrightarrow{AC} = 9(\hat{i} - 2\hat{j} + 2\hat{k})\) and \(\overrightarrow{AC} \times \overrightarrow{AD} = 3(\hat{i} - 2\hat{j} + 2\hat{k})\), confirming that \(ABCD\) is a convex planar quadrilateral of area \(18\)). Therefore \(5 - 6\lambda = 5 - 6(-1) = 11\).</explanation>
+        </question>
     </medium>
     <hard>
         <question id="jee_main_2023_1st_february_morning_shift_q1_h">

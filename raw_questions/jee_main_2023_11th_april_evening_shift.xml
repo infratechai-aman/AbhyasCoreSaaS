@@ -552,6 +552,16 @@ Given : ²⁰²² C₁₀₁₀((-5)/(2 x))¹⁰¹²((4 x)/5)¹⁰¹⁰ ; ; =2¹
 For Domain [x]²-3[x]-10&gt;0
 ⇒ ([x]-5)([x]+2)&gt;0 ; ; ⇒ [x] ∈(-∞,-2) ∪(5, ∞) ; ; ∴ x ∈(-∞,-2) ∪[6, ∞)</explanation>
         </question>
+        <question id="jee_main_2023_11th_april_evening_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>If four distinct points with position vectors \(\vec{a}, \vec{b}, \vec{c}\) and \(\vec{d}\) are coplanar, then \([\vec{a}\ \vec{b}\ \vec{c}]\) is equal to :</text>
+            <option id="A">\([\vec{d}\ \vec{b}\ \vec{a}] + [\vec{a}\ \vec{c}\ \vec{d}] + [\vec{d}\ \vec{b}\ \vec{c}]\)</option>
+            <option id="B">\([\vec{b}\ \vec{c}\ \vec{d}] + [\vec{d}\ \vec{a}\ \vec{c}] + [\vec{d}\ \vec{b}\ \vec{a}]\)</option>
+            <option id="C">\([\vec{a}\ \vec{d}\ \vec{b}] + [\vec{d}\ \vec{c}\ \vec{a}] + [\vec{d}\ \vec{b}\ \vec{c}]\)</option>
+            <option id="D">\([\vec{d}\ \vec{c}\ \vec{a}] + [\vec{b}\ \vec{d}\ \vec{a}] + [\vec{c}\ \vec{d}\ \vec{b}]\)</option>
+            <answer>D</answer>
+            <explanation>Four points with position vectors \(\vec{a}, \vec{b}, \vec{c}, \vec{d}\) are coplanar if and only if \(\vec{a}-\vec{d}, \vec{b}-\vec{d}, \vec{c}-\vec{d}\) are coplanar, so \([\vec{a}-\vec{d}\ \vec{b}-\vec{d}\ \vec{c}-\vec{d}] = 0\). Expanding by linearity and dropping every scalar triple product with a repeated vector gives \([\vec{a}\ \vec{b}\ \vec{c}] - [\vec{a}\ \vec{b}\ \vec{d}] - [\vec{a}\ \vec{d}\ \vec{c}] - [\vec{d}\ \vec{b}\ \vec{c}] = 0\). Thus \([\vec{a}\ \vec{b}\ \vec{c}] = [\vec{a}\ \vec{d}\ \vec{c}] + [\vec{a}\ \vec{b}\ \vec{d}] + [\vec{d}\ \vec{b}\ \vec{c}]\). Cyclic permutation preserves the scalar triple product, so \([\vec{a}\ \vec{d}\ \vec{c}] = [\vec{d}\ \vec{c}\ \vec{a}]\), \([\vec{a}\ \vec{b}\ \vec{d}] = [\vec{b}\ \vec{d}\ \vec{a}]\), and \([\vec{d}\ \vec{b}\ \vec{c}] = [\vec{c}\ \vec{d}\ \vec{b}]\). Hence \([\vec{a}\ \vec{b}\ \vec{c}] = [\vec{d}\ \vec{c}\ \vec{a}] + [\vec{b}\ \vec{d}\ \vec{a}] + [\vec{c}\ \vec{d}\ \vec{b}]\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_11th_april_evening_shift_q1_m">
@@ -1076,6 +1086,17 @@ x+2, x&lt;-1 ; 1, x ≥-1
 g(f(x)) is not differentiable at x=-1
 Differentiable everywhere else.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_11th_april_evening_shift/q19_sol.png</explanationImage>
+        </question>
+        <question id="jee_main_2023_11th_april_evening_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = \hat{i} + 2\hat{j} + 3\hat{k}\) and \(\vec{b} = \hat{i} + \hat{j} - \hat{k}\). If \(\vec{c}\) is a vector such that \(\vec{a} \cdot \vec{c} = 11, \vec{b} \cdot (\vec{a} \times \vec{c}) = 27\) and \(\vec{b} \cdot \vec{c} = -\sqrt{3}|\vec{b}|\), then \(|\vec{a} \times \vec{c}|^2\) is equal to ________. (Numerical Value Type)</text>
+            <option id="A">285</option>
+            <option id="B">342</option>
+            <option id="C">214</option>
+            <option id="D">427</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 285
+Let \(\vec{c} = x\hat{i} + y\hat{j} + z\hat{k}\). We have \(|\vec{b}| = \sqrt{1 + 1 + 1} = \sqrt{3}\), so \(\vec{b} \cdot \vec{c} = -3\), giving \(x + y - z = -3\), and \(\vec{a} \cdot \vec{c} = 11\) gives \(x + 2y + 3z = 11\). Also \(\vec{b} \cdot (\vec{a} \times \vec{c}) = (\vec{b} \times \vec{a}) \cdot \vec{c} = 27\), where \(\vec{b} \times \vec{a} = 5\hat{i} - 4\hat{j} + \hat{k}\), so \(5x - 4y + z = 27\). Adding \(x + y - z = -3\) and \(5x - 4y + z = 27\) yields \(2x - y = 8\), while adding \(3(x + y - z) = -9\) to \(x + 2y + 3z = 11\) yields \(4x + 5y = 2\). Solving gives \(x = 3, y = -2\), and hence \(z = 4\), so \(\vec{c} = 3\hat{i} - 2\hat{j} + 4\hat{k}\). Then \(\vec{a} \times \vec{c} = 14\hat{i} + 5\hat{j} - 8\hat{k}\), so \(|\vec{a} \times \vec{c}|^2 = 14^2 + 5^2 + (-8)^2 = 196 + 25 + 64 = 285\).</explanation>
         </question>
     </medium>
     <hard>

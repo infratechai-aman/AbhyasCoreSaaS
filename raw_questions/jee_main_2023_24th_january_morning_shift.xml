@@ -491,6 +491,16 @@ Let I = ∫₀³ |x² - 3x + 2|dx
 ∴ 12I = 12 × 11/6 = 22</explanation>
             <explanationImage>/question-images/pyq/jee_main_2023_24th_january_morning_shift/q10_sol.png</explanationImage>
         </question>
+        <question id="jee_main_2023_24th_january_morning_shift_q31_e">
+            <subject>Mathematics</subject>
+            <text>Let PQR be a triangle. The points A, B and C are on the sides QR, RP and PQ respectively such that \(\frac{QA}{AR} = \frac{RB}{BP} = \frac{PC}{CQ} = \frac{1}{2}\). Then \(\frac{\text{Area}(\triangle PQR)}{\text{Area}(\triangle ABC)}\) is equal to :</text>
+            <option id="A">\(\frac{5}{2}\)</option>
+            <option id="B">4</option>
+            <option id="C">2</option>
+            <option id="D">3</option>
+            <answer>D</answer>
+            <explanation>Take \(P\) as the origin, and let the position vectors of \(Q\) and \(R\) be \(\vec{q}\) and \(\vec{r}\). By the section formula for the ratio \(1 : 2\), the position vectors of \(A, B, C\) are \(\vec{a} = \frac{2\vec{q} + \vec{r}}{3}\), \(\vec{b} = \frac{2\vec{r}}{3}\), and \(\vec{c} = \frac{\vec{q}}{3}\). Thus \(\overrightarrow{AB} = \vec{b} - \vec{a} = \frac{\vec{r} - 2\vec{q}}{3}\) and \(\overrightarrow{AC} = \vec{c} - \vec{a} = \frac{-\vec{q} - \vec{r}}{3}\). Their cross product is \(\overrightarrow{AB} \times \overrightarrow{AC} = \frac{1}{9}(-\vec{r} \times \vec{q} + 2\vec{q} \times \vec{r}) = \frac{1}{3}(\vec{q} \times \vec{r})\). Hence \(\text{Area}(\triangle ABC) = \frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}| = \frac{1}{3}\text{Area}(\triangle PQR)\), so \(\frac{\text{Area}(\triangle PQR)}{\text{Area}(\triangle ABC)} = 3\).</explanation>
+        </question>
     </easy>
     <medium>
         <question id="jee_main_2023_24th_january_morning_shift_q1_m">
@@ -1004,6 +1014,16 @@ Case 3 | 2 | 3 | ⁵C₂ × ⁷C₃
 ∴ Total number of ways
 = ⁵C₀ × ⁷C₅ + ⁵C₁ × ⁷C₄ + ⁵C₂ × ⁷C₃
 = 546</explanation>
+        </question>
+        <question id="jee_main_2023_24th_january_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{u} = \hat{i} - \hat{j} - 2\hat{k}, \vec{v} = 2\hat{i} + \hat{j} - \hat{k}, \vec{v} \cdot \vec{w} = 2\) and \(\vec{v} \times \vec{w} = \vec{u} + \lambda\vec{v}\). Then \(\vec{u} \cdot \vec{w}\) is equal to :</text>
+            <option id="A">\(-\frac{2}{3}\)</option>
+            <option id="B">\(\frac{3}{2}\)</option>
+            <option id="C">2</option>
+            <option id="D">1</option>
+            <answer>D</answer>
+            <explanation>Take the cross product of \(\vec{v} \times \vec{w} = \vec{u} + \lambda\vec{v}\) on the left with \(\vec{v}\) to get \(\vec{v} \times (\vec{v} \times \vec{w}) = \vec{v} \times \vec{u}\). Expanding the left-hand side by the vector triple product formula gives \((\vec{v} \cdot \vec{w})\vec{v} - |\vec{v}|^2\vec{w} = \vec{v} \times \vec{u}\). Since \(\vec{v} \cdot \vec{w} = 2\) and \(|\vec{v}|^2 = 4 + 1 + 1 = 6\), this becomes \(2\vec{v} - 6\vec{w} = \vec{v} \times \vec{u}\). Now take the dot product with \(\vec{u}\): using \(\vec{u} \cdot (\vec{v} \times \vec{u}) = 0\) gives \(2(\vec{u} \cdot \vec{v}) - 6(\vec{u} \cdot \vec{w}) = 0\). Since \(\vec{u} \cdot \vec{v} = 2 - 1 + 2 = 3\), we get \(6 - 6(\vec{u} \cdot \vec{w}) = 0\), so \(\vec{u} \cdot \vec{w} = 1\).</explanation>
         </question>
     </medium>
     <hard>

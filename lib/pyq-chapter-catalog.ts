@@ -117,8 +117,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Thermodynamics",
     "subject": "Physics",
     "cls": "Class11",
-    "total": 137,
-    "jee": 108,
+    "total": 138,
+    "jee": 109,
     "neet": 29,
     "figs": 45
   },
@@ -207,8 +207,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Thermodynamics",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 188,
-    "jee": 155,
+    "total": 189,
+    "jee": 156,
     "neet": 33,
     "figs": 14
   },
@@ -267,10 +267,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Organic Chemistry - Some Basic Principles and Techniques",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 350,
-    "jee": 284,
+    "total": 352,
+    "jee": 286,
     "neet": 66,
-    "figs": 121
+    "figs": 123
   },
   {
     "fileId": "hydrocarbons",
@@ -757,8 +757,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Ray Optics and Optical Instruments",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 302,
-    "jee": 236,
+    "total": 303,
+    "jee": 237,
     "neet": 66,
     "figs": 65
   },
@@ -837,8 +837,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Electrochemistry",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 165,
-    "jee": 125,
+    "total": 166,
+    "jee": 126,
     "neet": 40,
     "figs": 9
   },
@@ -897,8 +897,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Coordination Compounds",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 210,
-    "jee": 163,
+    "total": 211,
+    "jee": 164,
     "neet": 47,
     "figs": 6
   },
@@ -917,10 +917,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Alcohols, Phenols and Ethers",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 146,
-    "jee": 105,
+    "total": 147,
+    "jee": 106,
     "neet": 41,
-    "figs": 27
+    "figs": 28
   },
   {
     "fileId": "aldehydes_ketones_and_carboxylic_acids",
@@ -1047,8 +1047,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Application of Integrals",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 171,
-    "jee": 171,
+    "total": 172,
+    "jee": 172,
     "neet": 0,
     "figs": 2
   },
@@ -1057,8 +1057,8 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Differential Equations",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 260,
-    "jee": 260,
+    "total": 261,
+    "jee": 261,
     "neet": 0,
     "figs": 0
   },
@@ -1067,10 +1067,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Vector Algebra",
     "subject": "Mathematics",
     "cls": "Class12",
-    "total": 40,
-    "jee": 40,
+    "total": 241,
+    "jee": 241,
     "neet": 0,
-    "figs": 0
+    "figs": 1
   },
   {
     "fileId": "three_dimensional_geometry_12",

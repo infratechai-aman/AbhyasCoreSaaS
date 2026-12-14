@@ -682,6 +682,16 @@ For a first-order reaction, the half-life is \(t_{1/2} = \frac{2.303 \log 2}{k}\
         </question>
         <question id="jee_main_2026_5th_april_morning_shift_q3_m">
             <subject>Mathematics</subject>
+            <text>The area of the region \(R = \{(x, y) : xy \le 27, \, 1 \le y \le x^2\}\) is equal to:</text>
+            <option id="A">\(78\log_e 3 - \frac{52}{3}\)</option>
+            <option id="B">\(54\log_e 3 - \frac{52}{3}\)</option>
+            <option id="C">\(54\log_e 3 - \frac{26}{3}\)</option>
+            <option id="D">\(54\log_e 3 + \frac{26}{3}\)</option>
+            <answer>B</answer>
+            <explanation>The condition \(1 \le y \le x^2\) restricts points to \(|x| \ge 1\), splitting \(R\) into a bounded first-quadrant component (\(x \ge 1\)) and an unbounded second-quadrant component (\(x \le -1\), where \(xy &lt; 0 \le 27\) holds everywhere). Here the condition \(x &gt; 0\) is implicitly assumed so that the area of the unique bounded region in the first quadrant is computed. In the first quadrant, \(1 \le y \le x^2\) gives \(x \ge \sqrt{y}\) and \(xy \le 27\) gives \(x \le \frac{27}{y}\). These boundary curves intersect where \(\sqrt{y} = \frac{27}{y}\), so \(y^{3/2} = 27\) and \(y = 9\). Integrating horizontally from \(y = 1\) to \(y = 9\) yields \(\int_1^9 \left(\frac{27}{y} - \sqrt{y}\right) dy = \left[27\log_e y - \frac{2}{3}y^{3/2}\right]_1^9 = 27\log_e 9 - \frac{2}{3}(27 - 1) = 54\log_e 3 - \frac{52}{3}\).</explanation>
+        </question>
+        <question id="jee_main_2026_5th_april_morning_shift_q4_m">
+            <subject>Mathematics</subject>
             <text>The product of all possible values of \(\alpha\), for which \(\lim_{x \to 0} \left(\frac{1 - \cos(\alpha x)\cos((\alpha+1)x)\cos((\alpha+2)x)}{\sin^2((\alpha+1)x)}\right) = 2\), is:</text>
             <option id="A">\(-2\)</option>
             <option id="B">\(1\)</option>
@@ -691,7 +701,7 @@ For a first-order reaction, the half-life is \(t_{1/2} = \frac{2.303 \log 2}{k}\
             <explanation>For the denominator \(\sin^2((\alpha+1)x)\) to be nonzero near \(x = 0\), we need \(\alpha
 eq -1\). Using the small-angle expansion \(\cos(kx) = 1 - \frac{k^2 x^2}{2} + O(x^4)\), the product is \(\cos(\alpha x)\cos((\alpha+1)x)\cos((\alpha+2)x) = 1 - \frac{x^2}{2}\left[\alpha^2 + (\alpha+1)^2 + (\alpha+2)^2\right] + O(x^4)\). Since \(\sin^2((\alpha+1)x) = (\alpha+1)^2 x^2 + O(x^4)\), the limit equals \(\frac{\alpha^2 + (\alpha+1)^2 + (\alpha+2)^2}{2(\alpha+1)^2} = 2\). Expanding gives \(2\alpha^2 + 4\alpha + 4 = 3(\alpha^2 + 2\alpha + 1)\), which simplifies to \(\alpha^2 + 2\alpha - 1 = 0\). Neither root equals \(-1\), and by Vieta's formulas the product of all possible values of \(\alpha\) is \(-1\). Therefore, the answer is \(-1\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q4_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q5_m">
             <subject>Mathematics</subject>
             <text>The value of the integral \(\int_{0}^{\infty} \frac{\log_e(x)}{x^2 + 4}\,dx\) is:</text>
             <option id="A">\(\frac{\pi\log_e(2)}{2}\)</option>
@@ -701,7 +711,7 @@ eq -1\). Using the small-angle expansion \(\cos(kx) = 1 - \frac{k^2 x^2}{2} + O(
             <answer>B</answer>
             <explanation>Let \(I = \int_0^\infty \frac{\log_e(x)}{x^2 + 4}\,dx\) and substitute \(x = \frac{4}{t}\), so \(dx = -\frac{4}{t^2}\,dt\). Then \(I = \int_0^\infty \frac{\log_e(4/t)}{16/t^2 + 4} \cdot \frac{4}{t^2}\,dt = \int_0^\infty \frac{\log_e 4 - \log_e t}{t^2 + 4}\,dt = \int_0^\infty \frac{2\log_e 2}{t^2 + 4}\,dt - I\). Adding \(I\) to both sides yields \(2I = 2\log_e(2)\left[\frac{1}{2}\tan^{-1}\left(\frac{t}{2}\right)\right]_0^\infty = \log_e(2) \cdot \frac{\pi}{2}\). Dividing by 2 gives \(I = \frac{\pi\log_e(2)}{4}\). Therefore, the answer is \(\frac{\pi\log_e(2)}{4}\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q5_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q6_m">
             <subject>Mathematics</subject>
             <text>Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function such that \(f\left(\frac{x+y}{3}\right) = \frac{f(x) + f(y)}{3}\) for all \(x, y \in \mathbb{R}\), and \(f'(0) = 3\). Then the minimum value of the function \(g(x) = 3 + e^x f(x)\), is:</text>
             <option id="A">\(3\left(\frac{e+1}{e}\right)\)</option>
@@ -711,7 +721,7 @@ eq -1\). Using the small-angle expansion \(\cos(kx) = 1 - \frac{k^2 x^2}{2} + O(
             <answer>B</answer>
             <explanation>Setting \(x = y = 0\) in the functional equation gives \(f(0) = \frac{2f(0)}{3}\), so \(f(0) = 0\). Differentiating both sides with respect to \(x\) while holding \(y\) fixed gives \(\frac{1}{3}f'\left(\frac{x+y}{3}\right) = \frac{1}{3}f'(x)\); putting \(x = 0\) yields \(f'\left(\frac{y}{3}\right) = f'(0) = 3\) for all \(y \in \mathbb{R}\). Integrating with \(f(0) = 0\) gives \(f(x) = 3x\), so \(g(x) = 3 + 3xe^x\). Differentiating gives \(g'(x) = 3(x + 1)e^x\), which changes sign from negative to positive at \(x = -1\). Thus, \(g\) attains its global minimum at \(x = -1\), with value \(g(-1) = 3 - 3e^{-1} = 3\left(\frac{e-1}{e}\right)\). Therefore, the answer is \(3\left(\frac{e-1}{e}\right)\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q6_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q7_m">
             <subject>Mathematics</subject>
             <text>The value of the integral \(\int_{\frac{\pi}{6}}^{\frac{\pi}{3}} \left(\frac{4 - \operatorname{cosec}^2 x}{\cos^4 x}\right)dx\) is:</text>
             <option id="A">\(\frac{11}{\sqrt{3}}\)</option>
@@ -721,7 +731,7 @@ eq -1\). Using the small-angle expansion \(\cos(kx) = 1 - \frac{k^2 x^2}{2} + O(
             <answer>C</answer>
             <explanation>Substitute \(t = \tan x\), so \(dt = \sec^2 x\,dx\) and the limits \(x \in [\frac{\pi}{6}, \frac{\pi}{3}]\) become \(t \in [\frac{1}{\sqrt{3}}, \sqrt{3}]\). Writing \(\sec^4 x = (1+t^2)\sec^2 x\) and \(\frac{\operatorname{cosec}^2 x}{\cos^4 x} = \frac{\sec^6 x}{\tan^2 x} = \frac{(1+t^2)^2}{t^2}\sec^2 x\), the integral transforms to \(\int_{1/\sqrt{3}}^{\sqrt{3}} \left(4(1+t^2) - \frac{(1+t^2)^2}{t^2}\right) dt = \int_{1/\sqrt{3}}^{\sqrt{3}} \left(3t^2 + 2 - \frac{1}{t^2}\right) dt\). Evaluating the antiderivative \(\left[t^3 + 2t + \frac{1}{t}\right]_{1/\sqrt{3}}^{\sqrt{3}}\) gives \(\left(3\sqrt{3} + 2\sqrt{3} + \frac{1}{\sqrt{3}}\right) - \left(\frac{1}{3\sqrt{3}} + \frac{2}{\sqrt{3}} + \sqrt{3}\right)\). Simplifying yields \(4\sqrt{3} - \frac{4}{3\sqrt{3}} = \frac{36 - 4}{3\sqrt{3}} = \frac{32}{3\sqrt{3}}\). Therefore, the answer is \(\frac{32}{3\sqrt{3}}\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q7_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q8_m">
             <subject>Mathematics</subject>
             <text>Let \(A = \{1, 2, 3, 4, 5, 6\}\). The number of one-one functions \(f : A \to A\) such that \(f(1) \ge 3\), \(f(3) \le 4\) and \(f(2) + f(3) = 5\), is __________. (Numerical Value Type)</text>
             <option id="A">72</option>
@@ -733,7 +743,7 @@ eq -1\). Using the small-angle expansion \(\cos(kx) = 1 - \frac{k^2 x^2}{2} + O(
 Since \(f\) is one-one, \(f(2)
 eq f(3)\). Together with \(f(3) \le 4\) and \(f(2) + f(3) = 5\), the ordered pair \((f(3), f(2))\) has 4 possible values: \((1, 4)\), \((2, 3)\), \((3, 2)\), or \((4, 1)\). Notice that in every case, the set \(\{f(2), f(3)\}\) is either \(\{1, 4\}\) or \(\{2, 3\}\), which removes exactly one element from the allowed target set \(\{3, 4, 5, 6\}\) for \(f(1)\). Thus, for each of the 4 cases, there are \(3\) choices for \(f(1)\), and the remaining 3 inputs \(4, 5, 6\) can be mapped bijectively to the remaining 3 elements in \(3! = 6\) ways. Multiplying gives \(4 \times 3 \times 6 = 72\). Therefore, the answer is \(72\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q8_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q9_m">
             <subject>Mathematics</subject>
             <text>Two players \(A\) and \(B\) play a series of games of badminton. The player, who wins 5 games first, wins the series. Assuming that no game ends in a draw, the number of ways, in which player \(A\) wins the series is__________. (Numerical Value Type)</text>
             <option id="A">126</option>
@@ -744,7 +754,7 @@ eq f(3)\). Together with \(f(3) \le 4\) and \(f(2) + f(3) = 5\), the ordered pai
             <explanation>Official Answer: 126
 For player \(A\) to win the series, player \(A\) must win the final game, having won 4 of the earlier games while player \(B\) won \(k\) games for some \(k \in \{0, 1, 2, 3, 4\}\). In each case, \(4 + k\) games precede the deciding game, and the number of ways to choose which 4 of those \(4 + k\) games are won by \(A\) is \(\binom{4 + k}{4}\). Summing over all \(k\) from \(0\) to \(4\) gives \(\binom{4}{4} + \binom{5}{4} + \binom{6}{4} + \binom{7}{4} + \binom{8}{4} = 1 + 5 + 15 + 35 + 70 = 126\). Therefore, the answer is \(126\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q9_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q10_m">
             <subject>Mathematics</subject>
             <text>If \(\frac{\pi}{4} + \sum_{p=1}^{11} \tan^{-1}\left(\frac{2^{p-1}}{1 + 2^{2p-1}}\right) = \alpha\), then \(\tan \alpha\) is equal to __________. (Numerical Value Type)</text>
             <option id="A">2048</option>
@@ -755,7 +765,7 @@ For player \(A\) to win the series, player \(A\) must win the final game, having
             <explanation>Official Answer: 2048
 Observe that \(\frac{2^{p-1}}{1 + 2^{2p-1}} = \frac{2^p - 2^{p-1}}{1 + 2^p \cdot 2^{p-1}}\). Since \(2^p \cdot 2^{p-1} &gt; 0\), the inverse tangent identity gives \(\tan^{-1}\left(\frac{2^p - 2^{p-1}}{1 + 2^p \cdot 2^{p-1}}\right) = \tan^{-1}(2^p) - \tan^{-1}(2^{p-1})\). Summing from \(p = 1\) to \(p = 11\) creates a telescoping series whose value is \(\tan^{-1}(2^{11}) - \tan^{-1}(2^0) = \tan^{-1}(2048) - \frac{\pi}{4}\). Adding \(\frac{\pi}{4}\) gives \(\alpha = \tan^{-1}(2048)\), and hence \(\tan \alpha = 2048\). Therefore, the answer is \(2048\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q10_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q11_m">
             <subject>Physics</subject>
             <text>Refer to the figure given below. The values of \(I_{1}\), \(I_{2}\) and \(I_{3}\) are _______.</text>
             <image>/question-images/pyq/jee_main_2026_5th_april_morning_shift/q34.png</image>
@@ -766,7 +776,7 @@ Observe that \(\frac{2^{p-1}}{1 + 2^{2p-1}} = \frac{2^p - 2^{p-1}}{1 + 2^p \cdot
             <answer>A</answer>
             <explanation>Using nodal analysis, take the bottom node as \(V_{B} = 0\text{ V}\), so the top node fixed by the \(5\text{ V}\) cell is \(V_{T} = 5\text{ V}\). Let \(V_{L}\) be the left node potential and \(V_{C}\) be the middle node potential between the two \(2\ \Omega\) resistors; the \(10\text{ V}\) cell has its positive terminal at \(L\), so \(I_{1} = V_{C} - (V_{L} - 10)\). Applying KCL at \(L\) gives \(\frac{V_{L} - 5}{4} + \frac{V_{L}}{4} = I_{1}\), and KCL at \(C\) gives \(\frac{5 - V_{C}}{2} = \frac{V_{C}}{2} + I_{1}\), which simplify to \(1.5V_{L} - V_{C} = 11.25\) and \(2V_{C} - V_{L} = -7.5\). Solving yields \(V_{C} = 0\text{ V}\) and \(V_{L} = 7.5\text{ V}\), so \(I_{1} = 0 - (7.5 - 10) = 2.5\text{ A}\) and \(I_{3} = \frac{7.5}{4} = 1.875\text{ A}\). Finally, KCL at the top node gives \(I_{2} = \frac{5 - 0}{2} - \frac{7.5 - 5}{4} = 2.5 - 0.625 = 1.875\text{ A}\), so \(I_{1} = 2.5\text{ A}\), \(I_{2} = 1.875\text{ A}\), \(I_{3} = 1.875\text{ A}\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q11_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q12_m">
             <subject>Physics</subject>
             <text>An electron of mass \(m\) is moving in an electric field \(\vec{E} = -2E_{\mathrm{o}}\hat{i}\) (\(E_{\mathrm{o}} = \text{constant} &gt; 0\)), with an initial velocity \(\vec{V} = v_{\mathrm{o}}\hat{i}\) (\(v_{\mathrm{o}} = \text{constant} &gt; 0\)). If \(\lambda_{\mathrm{o}} = \frac{h}{4mv_{\mathrm{o}}}\), its de Broglie wavelength at time \(t\) is _______.
 (\(e\) = charge of electron)</text>
@@ -777,7 +787,17 @@ Observe that \(\frac{2^{p-1}}{1 + 2^{2p-1}} = \frac{2^p - 2^{p-1}}{1 + 2^p \cdot
             <answer>C</answer>
             <explanation>This combines kinematics in a uniform electric field with the de Broglie wavelength relation. Since an electron has charge \(-e\), the electric force on it is \(\vec{F} = (-e)(-2E_{\mathrm{o}}\hat{i}) = 2eE_{\mathrm{o}}\hat{i}\), producing a constant acceleration \(\vec{a} = \frac{2E_{\mathrm{o}}e}{m}\hat{i}\). At time \(t\), the speed of the electron is \(v = v_{\mathrm{o}} + \frac{2E_{\mathrm{o}}e}{m}t = v_{\mathrm{o}}\left(1 + \frac{2E_{\mathrm{o}}e}{m}\frac{t}{v_{\mathrm{o}}}\right)\). Substituting into \(\lambda = \frac{h}{mv}\) and using \(\frac{h}{mv_{\mathrm{o}}} = 4\lambda_{\mathrm{o}}\) gives \(\lambda = \frac{4\lambda_{\mathrm{o}}}{\left[1 + \frac{2E_{\mathrm{o}}e}{m}\frac{t}{v_{\mathrm{o}}}\right]}\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q12_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q13_m">
+            <subject>Physics</subject>
+            <text>A compound microscope is designed with two symmetric biconvex lenses. The objective lens is cut vertically, creating two identical plano-convex lenses. One of them is used in place of original objective lens. To retain same magnification keeping the object distance unchanged, the tube length has to be</text>
+            <option id="A">increased two times</option>
+            <option id="B">increased \(\frac{3}{2}\) times</option>
+            <option id="C">decreased two times</option>
+            <option id="D">decreased \(\frac{3}{2}\) times</option>
+            <answer>A</answer>
+            <explanation>By the lens maker's formula, a symmetric biconvex objective lens with radii of curvature \(+R\) and \(-R\) has focal length \(f_o = \frac{R}{2(n - 1)}\). When cut vertically into two identical plano-convex lenses (radii \(R\) and \(\infty\)), each half has focal length \(f_o' = \frac{R}{n - 1} = 2f_o\). Under the standard NCERT approximate formula for the magnifying power of a compound microscope, \(M \approx \frac{L}{f_o}\frac{D}{f_e}\) (or \(\frac{L}{f_o}\left(1 + \frac{D}{f_e}\right)\) for near-point viewing), magnification is proportional to \(\frac{L}{f_o}\). With \(f_e\) and \(D\) unchanged, doubling \(f_o\) requires doubling the tube length \(L\) to maintain the same magnification. (This uses the standard approximate tube-length formula assuming the object sits just outside the objective's focal point rather than enforcing the exact lens equation at fixed \(u_o\).) Therefore, the tube length has to be increased two times.</explanation>
+        </question>
+        <question id="jee_main_2026_5th_april_morning_shift_q14_m">
             <subject>Chemistry</subject>
             <text>"P" is a hydrocarbon of molecular formula:- \(\text{C}_8\text{H}_{14}\). On ozonolysis, "P" forms "Q". "Q" on treatment with alkali under reflux condition produces "R", which on treatment with \(\text{I}_2 / \text{NaOH}\) gives a yellow precipitate. Acidification of the solution gives "S". The structure of "S" is given below:-
 
@@ -790,7 +810,7 @@ The correct structure of "P" is</text>
             <answer>D</answer>
             <explanation>Compound "S" is 2-methylcyclopent-1-ene-1-carboxylic acid, formed after acidification of the iodoform (\(\text{I}_2/\text{NaOH}\)) reaction product of "R" (which gives a yellow \(\text{CHI}_3\) precipitate). Working backward, "R" must be the methyl ketone 1-(2-methylcyclopent-1-en-1-yl)ethan-1-one. Under alkaline reflux, "R" arises via intramolecular aldol condensation of the symmetrical diketone "Q", octane-2,7-dione (\(\text{CH}_3\text{CO}(\text{CH}_2)_4\text{COCH}_3\)), where an internal \(\alpha\)-methylene carbon attacks the other carbonyl carbon to form a five-membered ring followed by dehydration. Reductive ozonolysis of 1,2-dimethylcyclohex-1-ene (\(\text{C}_8\text{H}_{14}\)) cleaves the tetrasubstituted double bond directly to yield octane-2,7-dione. Therefore, "P" has the structure 1,2-dimethylcyclohex-1-ene.</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q13_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q15_m">
             <subject>Chemistry</subject>
             <text>Consider compounds A, B and C with following structural formulae
 A = \(\text{CH}_3 - \text{CH}_2 - \text{CH}_2 - \text{CH}_2 - \text{CH}_2 - \text{OH}\)
@@ -804,7 +824,7 @@ For the conversion of B from A, reagent (D) required is __________ and structura
             <answer>D</answer>
             <explanation>Converting pentan-1-ol (A) into pent-1-ene (B) is an acid-catalyzed dehydration of an alcohol, which requires a strong dehydrating acid such as conc. \(\text{H}_2\text{SO}_4\) or \(\text{H}_3\text{PO}_4\) (whereas PCC oxidizes alcohols to aldehydes/ketones). When butane-1,3-diol (C, \(\text{HO}-\text{CH}_2-\text{CH}_2-\text{CH(OH)}-\text{CH}_3\)) is treated with excess conc. \(\text{H}_2\text{SO}_4\) or \(\text{H}_3\text{PO}_4\), both hydroxyl groups undergo dehydration. Elimination of two water molecules yields the conjugated diene 1,3-butadiene (\(\text{CH}_2 = \text{CH} - \text{CH} = \text{CH}_2\)) as product E. Therefore, the correct answer is D: Conc. \(\text{H}_2\text{SO}_4\) or \(\text{H}_3\text{PO}_4\), E: \(\text{CH}_2 = \text{CH} - \text{CH} = \text{CH}_2\).</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q14_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q16_m">
             <subject>Chemistry</subject>
             <text>Identify the incorrect statements.
 
@@ -822,7 +842,7 @@ Choose the correct answer from the options given below:</text>
             <answer>C</answer>
             <explanation>In statement A, benzylamine is indeed a stronger base than aniline because the lone pair on nitrogen in aniline is delocalized into the benzene ring by resonance, so A is correct. In statement B, 4-methoxyaniline is an arylamine and cannot be prepared by Gabriel phthalimide synthesis since aryl halides do not undergo \(S_N2\) substitution with phthalimide anion, making B incorrect. In statement C, Hofmann bromamide degradation of 2-phenylacetamide produces benzylamine (\(\text{C}_6\text{H}_5\text{CH}_2\text{NH}_2\)), which is an aliphatic/aralkyl amine rather than a primary aromatic amine (where \(-\text{NH}_2\) is attached directly to the ring), making C incorrect. In statement D, diazotization of 4-nitroaniline followed by warming gives 4-nitrophenol, which dissolves in \(\text{NaOH}\) to form its phenoxide salt, so D is correct. Hence, the incorrect statements are B and C Only.</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q15_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q17_m">
             <subject>Chemistry</subject>
             <text>Identify the correct statements.
 
@@ -840,7 +860,7 @@ Choose the correct answer from the options given below:</text>
             <answer>D</answer>
             <explanation>D-Glucose exists in two cyclic hemiacetal anomeric forms, \(\alpha\)-D-glucose and \(\beta\)-D-glucose, differing only in configuration at the anomeric carbon \(\text{C}-1\), so statements A and B are correct. The \(\alpha\)-anomer melts at \(419\text{ K}\) whereas the \(\beta\)-anomer melts at \(423\text{ K}\), making statement C incorrect. The specific rotation is \(+112^\circ\) for the \(\alpha\)-anomer and \(+19^\circ\) for the \(\beta\)-anomer (reversed in statement D), making statement D incorrect. The \(\alpha\)-form is crystallized from concentrated aqueous glucose at \(303\text{ K}\), while the \(\beta\)-form is crystallized from hot saturated aqueous solution at \(371\text{ K}\), making statement E correct. Therefore, the correct answer is A, B and E Only.</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q16_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q18_m">
             <subject>Chemistry</subject>
             <text>One mole of phenol is treated with dilute \(\text{HNO}_3\) at 298 K to give a mixture of products. The mixture is separated by steam distillation. The steam volatile compound (X) is separated. The increase in percentage of oxygen in (X) with respect to phenol is _________\(\times 10^{-1}\%\)
 (Given molar mass in \(\text{g mol}^{-1}\) H:1, C:12, N:14, O:16) (Numerical Value Type)</text>
@@ -852,7 +872,7 @@ Choose the correct answer from the options given below:</text>
             <explanation>Official Answer: 175
 Nitration of phenol with dilute \(\text{HNO}_3\) at \(298\text{ K}\) yields o-nitrophenol and p-nitrophenol, and steam distillation isolates the intramolecularly hydrogen-bonded steam-volatile isomer o-nitrophenol (\(\text{C}_6\text{H}_5\text{NO}_3\)) as compound (X). The molar mass of phenol (\(\text{C}_6\text{H}_6\text{O}\)) is \(6(12) + 6(1) + 16 = 94\text{ g mol}^{-1}\), so its oxygen mass percentage is \(\frac{16}{94} \times 100 = 17.02\%\). The molar mass of o-nitrophenol (\(\text{C}_6\text{H}_5\text{NO}_3\)) is \(6(12) + 5(1) + 14 + 3(16) = 139\text{ g mol}^{-1}\), giving an oxygen percentage of \(\frac{48}{139} \times 100 = 34.53\%\). The increase in percentage of oxygen is \(34.53\% - 17.02\% = 17.51\% = 175.1 \times 10^{-1}\%\). Rounding to the nearest integer gives 175.</explanation>
         </question>
-        <question id="jee_main_2026_5th_april_morning_shift_q17_m">
+        <question id="jee_main_2026_5th_april_morning_shift_q19_m">
             <subject>Chemistry</subject>
             <text>The values of pressure equilibrium constant recorded at different temperatures for the following equilibrium reaction have been given below
 \(\text{A(g)} \rightleftharpoons \text{B(g)} + \text{C(g)}\)

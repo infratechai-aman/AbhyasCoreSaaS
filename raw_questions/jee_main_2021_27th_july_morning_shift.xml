@@ -941,6 +941,27 @@ Distance between two directrix = = 2a/e
 2x - 7y - 7 = 0 or 2x - 7y + 29 = 0</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_27th_july_morning_shift/q19_sol.png</explanationImage>
         </question>
+        <question id="jee_main_2021_27th_july_morning_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = \hat{i} + \hat{j} + 2\hat{k}\) and \(\vec{b} = -\hat{i} + 2\hat{j} + 3\hat{k}\). Then the vector product \((\vec{a} + \vec{b}) \times ((\vec{a} \times ((\vec{a} - \vec{b}) \times \vec{b})) \times \vec{b})\) is equal to :</text>
+            <option id="A">\(5(34\hat{i} - 5\hat{j} + 3\hat{k})\)</option>
+            <option id="B">\(7(34\hat{i} - 5\hat{j} + 3\hat{k})\)</option>
+            <option id="C">\(7(30\hat{i} - 5\hat{j} + 7\hat{k})\)</option>
+            <option id="D">\(5(30\hat{i} - 5\hat{j} + 7\hat{k})\)</option>
+            <answer>B</answer>
+            <explanation>Compute \(|\vec{a}|^2 = 1 + 1 + 4 = 6\), \(|\vec{b}|^2 = 1 + 4 + 9 = 14\), and \(\vec{a} \cdot \vec{b} = -1 + 2 + 6 = 7\). Simplify inside out: \((\vec{a} - \vec{b}) \times \vec{b} = \vec{a} \times \vec{b}\), and then \(\vec{a} \times (\vec{a} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{a} - |\vec{a}|^2 \vec{b} = 7\vec{a} - 6\vec{b}\). Crossing with \(\vec{b}\) on the right gives \((7\vec{a} - 6\vec{b}) \times \vec{b} = 7(\vec{a} \times \vec{b})\). Finally, \((\vec{a} + \vec{b}) \times 7(\vec{a} \times \vec{b}) = 7\big[((\vec{a} + \vec{b}) \cdot \vec{b})\vec{a} - ((\vec{a} + \vec{b}) \cdot \vec{a})\vec{b}\big] = 7(21\vec{a} - 13\vec{b})\). Substituting the components yields \(7\big((21 + 13)\hat{i} + (21 - 26)\hat{j} + (42 - 39)\hat{k}\big) = 7(34\hat{i} - 5\hat{j} + 3\hat{k})\).</explanation>
+        </question>
+        <question id="jee_main_2021_27th_july_morning_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b}\) and \(\vec{c} = \hat{j} - \hat{k}\) be three vectors such that \(\vec{a} \times \vec{b} = \vec{c}\) and \(\vec{a} \cdot \vec{b} = 1\). If the length of projection vector of the vector \(\vec{b}\) on the vector \(\vec{a} \times \vec{c}\) is \(l\), then the value of \(3l^2\) is equal to ____________. (Numerical Value Type)</text>
+            <option id="A">2</option>
+            <option id="B">3</option>
+            <option id="C">4</option>
+            <option id="D">1</option>
+            <answer>A</answer>
+            <explanation>Official Answer: 2
+Take the cross product of \(\vec{a}\) with \(\vec{a} \times \vec{b} = \vec{c}\) to get \((\vec{a} \cdot \vec{b})\vec{a} - |\vec{a}|^2 \vec{b} = \vec{a} \times \vec{c}\). Here \(|\vec{a}|^2 = 3\), \(\vec{a} \cdot \vec{b} = 1\), and \(\vec{a} \times \vec{c} = (\hat{i} + \hat{j} + \hat{k}) \times (\hat{j} - \hat{k}) = -2\hat{i} + \hat{j} + \hat{k}\). Hence \(3\vec{b} = \vec{a} - (\vec{a} \times \vec{c}) = 3\hat{i}\), so \(\vec{b} = \hat{i}\). The length of projection of \(\vec{b}\) on \(\vec{a} \times \vec{c}\) is \(l = \frac{|\vec{b} \cdot (\vec{a} \times \vec{c})|}{|\vec{a} \times \vec{c}|} = \frac{|-2|}{\sqrt{4 + 1 + 1}} = \frac{2}{\sqrt{6}}\). Therefore \(l^2 = \frac{2}{3}\) and \(3l^2 = 2\).</explanation>
+        </question>
     </medium>
     <hard>
         <question id="jee_main_2021_27th_july_morning_shift_q1_h">

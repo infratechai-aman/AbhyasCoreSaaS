@@ -937,6 +937,26 @@ cos x = 0 &amp; sin x = 1
             <explanation>Numbers greater than 10,000 using digits {0, 2, 4, 6, 8} without repetition must be 5-digit numbers not starting with 0. The calculation gives \(4 \times 4 \times 3 \times 2 \times 1 = 96\) possible numbers.</explanation>
             <explanationImage>/question-images/pyq/jee_main_2021_22th_july_evening_shift/q20_sol.png</explanationImage>
         </question>
+        <question id="jee_main_2021_22th_july_evening_shift_q31_m">
+            <subject>Mathematics</subject>
+            <text>Let a vector \(\vec{a}\) be coplanar with vectors \(\vec{b} = 2\hat{i} + \hat{j} + \hat{k}\) and \(\vec{c} = \hat{i} - \hat{j} + \hat{k}\). If \(\vec{a}\) is perpendicular to \(\vec{d} = 3\hat{i} + 2\hat{j} + 6\hat{k}\), and \(|\vec{a}| = \sqrt{10}\). Then a possible value of \([\vec{a}\;\vec{b}\;\vec{c}] + [\vec{a}\;\vec{b}\;\vec{d}] + [\vec{a}\;\vec{c}\;\vec{d}]\) is equal to :</text>
+            <option id="A">\(-42\)</option>
+            <option id="B">\(-40\)</option>
+            <option id="C">\(-29\)</option>
+            <option id="D">\(-38\)</option>
+            <answer>A</answer>
+            <explanation>Since \(\vec{a}\) is coplanar with \(\vec{b}\) and \(\vec{c}\), we have \([\vec{a}\;\vec{b}\;\vec{c}] = 0\) and we can write \(\vec{a} = \lambda\vec{b} + \mu\vec{c}\). Using \(\vec{b} \cdot \vec{d} = 6 + 2 + 6 = 14\) and \(\vec{c} \cdot \vec{d} = 3 - 2 + 6 = 7\), the condition \(\vec{a} \cdot \vec{d} = 0\) gives \(14\lambda + 7\mu = 0\), so \(\mu = -2\lambda\). Thus \(\vec{a} = \lambda(\vec{b} - 2\vec{c}) = \lambda(3\hat{j} - \hat{k})\). Since \(|\vec{a}| = \sqrt{10}\) and \(|3\hat{j} - \hat{k}| = \sqrt{10}\), we get \(\lambda = \pm 1\), so \(\vec{a} = \pm(3\hat{j} - \hat{k})\). Next, \([\vec{a}\;\vec{b}\;\vec{d}] + [\vec{a}\;\vec{c}\;\vec{d}] = [\vec{a}\;(\vec{b} + \vec{c})\;\vec{d}]\) with \(\vec{b} + \vec{c} = 3\hat{i} + 2\hat{k}\). Taking \(\vec{a} = 3\hat{j} - \hat{k}\) gives \(0 - 3(18 - 6) - 1(6 - 0) = -36 - 6 = -42\) (and \(\lambda = -1\) gives \(42\)), so a possible value is \(-42\).</explanation>
+        </question>
+        <question id="jee_main_2021_22th_july_evening_shift_q32_m">
+            <subject>Mathematics</subject>
+            <text>Let three vectors \(\vec{a}\), \(\vec{b}\) and \(\vec{c}\) be such that \(\vec{a} \times \vec{b} = \vec{c}\), \(\vec{b} \times \vec{c} = \vec{a}\) and \(|\vec{a}| = 2\). Then which one of the following is not true?</text>
+            <option id="A">\(\vec{a} \times ((\vec{b} + \vec{c}) \times (\vec{b} - \vec{c})) = \vec{0}\)</option>
+            <option id="B">Projection of \(\vec{a}\) on \((\vec{b} \times \vec{c})\) is \(2\)</option>
+            <option id="C">\([\vec{a}\;\vec{b}\;\vec{c}] + [\vec{c}\;\vec{a}\;\vec{b}] = 8\)</option>
+            <option id="D">\(|3\vec{a} + \vec{b} - 2\vec{c}|^2 = 51\)</option>
+            <answer>D</answer>
+            <explanation>From \(\vec{a} \times \vec{b} = \vec{c}\) and \(\vec{b} \times \vec{c} = \vec{a}\), the three vectors are mutually perpendicular, with \(|\vec{a}||\vec{b}| = |\vec{c}|\) and \(|\vec{b}||\vec{c}| = |\vec{a}|\). Since \(|\vec{a}| = 2 \neq 0\), substituting gives \(|\vec{b}|^2 = 1\), so \(|\vec{b}| = 1\) and \(|\vec{c}| = 2\). First, \((\vec{b} + \vec{c}) \times (\vec{b} - \vec{c}) = -2(\vec{b} \times \vec{c}) = -2\vec{a}\), so \(\vec{a} \times (-2\vec{a}) = \vec{0}\) is true. Second, the projection of \(\vec{a}\) on \(\vec{b} \times \vec{c} = \vec{a}\) is \(|\vec{a}| = 2\), which is true. Third, \([\vec{a}\;\vec{b}\;\vec{c}] = [\vec{c}\;\vec{a}\;\vec{b}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = |\vec{c}|^2 = 4\), so their sum is \(8\), which is true. Fourth, by orthogonality, \(|3\vec{a} + \vec{b} - 2\vec{c}|^2 = 9|\vec{a}|^2 + |\vec{b}|^2 + 4|\vec{c}|^2 = 9(4) + 1 + 4(4) = 53 \neq 51\), so \(|3\vec{a} + \vec{b} - 2\vec{c}|^2 = 51\) is not true.</explanation>
+        </question>
     </medium>
     <hard>
         <question id="jee_main_2021_22th_july_evening_shift_q1_h">
