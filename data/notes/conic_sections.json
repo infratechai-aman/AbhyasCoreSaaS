@@ -1,0 +1,2418 @@
+{
+ "chapterId": "conic_sections",
+ "name": "Conic Sections",
+ "subject": "Mathematics",
+ "cls": "Class11",
+ "exams": [
+  "JEE"
+ ],
+ "source": "NCERT Mathematics Class 11 (Rationalised), Chapter 10",
+ "intro": "A single geometric idea — slicing a double-napped cone with a plane — unites circles, parabolas, ellipses and hyperbolas. Together they make up one of the highest-weightage blocks in **JEE Main and Advanced**, testing equations, tangents, normals, focal chords and combined-curve problems.",
+ "readMinutes": 60,
+ "sections": [
+  {
+   "id": "cone-sections",
+   "title": "Sections of a cone and general conic equation",
+   "summary": "How slicing a cone gives all four conics and degenerate cases, plus the focus–directrix and general second-degree tests.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Fix a vertical line $l$ (the **axis**) and let another line $m$ intersect it at a fixed point $V$ (**vertex**) at a constant acute angle $\\alpha$ (**semi-vertical angle**). Rotating $m$ around $l$ generates a **double-napped right circular hollow cone**; $m$ is a **generator**."
+    },
+    {
+     "type": "text",
+     "text": "When a plane cuts this cone at an angle $\\beta$ with the axis (without passing through $V$), the curve of intersection depends solely on how $\\beta$ compares with $\\alpha$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 280\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"130\" y1=\"16\" x2=\"130\" y2=\"264\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"55\" y1=\"36\" x2=\"205\" y2=\"244\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"205\" y1=\"36\" x2=\"55\" y2=\"244\" stroke=\"#0f172a\" stroke-width=\"2\" /><ellipse cx=\"130\" cy=\"36\" rx=\"75\" ry=\"14\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><ellipse cx=\"130\" cy=\"244\" rx=\"75\" ry=\"14\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 130,182 A 42,42 0 0,0 154.6,174.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"139\" y=\"197\" font-size=\"15\" fill=\"#d97706\">α</text><circle cx=\"130\" cy=\"140\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"118\" y=\"145\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"end\">V</text><ellipse cx=\"130\" cy=\"56\" rx=\"60.6\" ry=\"11.3\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.2\" /><path d=\"M 88.2,82 Q 127,72 161.7,96 Q 122,105 88.2,82 Z\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 146.7,49.7 Q 65.1,203.6 201.7,31.9\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><polyline points=\"63.9,29.4 71.1,52.4 76.9,66.3 83.0,73.9 89.2,72.7 95.0,64.7 102.1,49.0\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><polyline points=\"63.9,237.4 71.1,221.7 76.9,213.7 83.0,212.5 89.2,220.0 95.0,234.0 102.1,257.0\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"250\" y=\"64\" font-size=\"15\" font-weight=\"bold\" fill=\"#0284c7\">Circle: β = 90°</text><text x=\"250\" y=\"84\" font-size=\"14\" fill=\"#64748b\">Plane ⊥ axis (not through V)</text><text x=\"250\" y=\"118\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Ellipse: α &lt; β &lt; 90°</text><text x=\"250\" y=\"138\" font-size=\"14\" fill=\"#64748b\">Cuts one nappe completely</text><text x=\"250\" y=\"172\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Parabola: β = α</text><text x=\"250\" y=\"192\" font-size=\"14\" fill=\"#64748b\">Parallel to a generator</text><text x=\"250\" y=\"226\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">Hyperbola: 0 ≤ β &lt; α</text><text x=\"250\" y=\"246\" font-size=\"14\" fill=\"#64748b\">Cuts both nappes</text></svg>",
+     "caption": "Plane sections of a double-napped cone with semi-vertical angle α and cutting-plane angle β.",
+     "alt": "Double-napped cone with vertex V, semi-vertical angle alpha, and the four conic sections sorted by plane angle beta."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Condition",
+      "Not through V",
+      "Through V (Degenerate)"
+     ],
+     "rows": [
+      [
+       "$\\beta = 90^\\circ$",
+       "**Circle**",
+       "**Point** ($V$)"
+      ],
+      [
+       "$\\alpha < \\beta < 90^\\circ$",
+       "**Ellipse**",
+       "**Point** ($V$)"
+      ],
+      [
+       "$\\beta = \\alpha$",
+       "**Parabola**",
+       "**Single line** (generator)"
+      ],
+      [
+       "$0 \\le \\beta < \\alpha$",
+       "**Hyperbola**",
+       "**Pair of intersecting lines**"
+      ]
+     ],
+     "caption": "NCERT classification of conic sections and degenerated conic sections."
+    },
+    {
+     "type": "mnemonic",
+     "title": "order of conics as plane angle β drops from 90°",
+     "key": "Cut Every Plane Higher",
+     "expansion": "**C**ircle ($\\beta=90^\\circ, e=0$) · **E**llipse ($\\alpha<\\beta<90^\\circ, 0<e<1$) · **P**arabola ($\\beta=\\alpha, e=1$) · **H**yperbola ($0\\le\\beta<\\alpha, e>1$) — eccentricity rises in the exact same order.",
+     "color": "yellow"
+    },
+    {
+     "type": "definition",
+     "term": "Focus–directrix definition and eccentricity",
+     "text": "A conic section is the locus of a point $P$ moving in a plane so that the ratio of its distance from a fixed point $S$ (**focus**) to its perpendicular distance from a fixed straight line $L$ (**directrix**, not passing through $S$) is a non-negative constant $e$ (**eccentricity**)."
+    },
+    {
+     "type": "formula",
+     "label": "Focus–directrix relation",
+     "tex": "\\frac{SP}{PM} = e \\;\\Longrightarrow\\; SP = e\\,PM",
+     "where": [
+      {
+       "symbol": "e = 0",
+       "meaning": "circle (directrix at infinity)"
+      },
+      {
+       "symbol": "0 < e < 1",
+       "meaning": "ellipse"
+      },
+      {
+       "symbol": "e = 1",
+       "meaning": "parabola"
+      },
+      {
+       "symbol": "e > 1",
+       "meaning": "hyperbola ($e=\\sqrt{2}$: rectangular)"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Expanding the focus–directrix condition $SP^2 = e^2 PM^2$, namely $$(x - x_0)^2 + (y - y_0)^2 = e^2 \\frac{(lx + my + n)^2}{l^2 + m^2}$$ always produces a **general second-degree equation** in $x$ and $y$:"
+    },
+    {
+     "type": "formula",
+     "label": "General second-degree equation and discriminant",
+     "tex": "\\begin{gathered} ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0 \\\\[4pt] \\Delta = abc + 2fgh - af^2 - bg^2 - ch^2 = \\begin{vmatrix} a & h & g \\\\ h & b & f \\\\ g & f & c \\end{vmatrix} \\end{gathered}"
+    },
+    {
+     "type": "table",
+     "head": [
+      "$\\Delta$ test",
+      "$h^2 - ab$ / coeffs",
+      "Curve represented"
+     ],
+     "rows": [
+      [
+       "$\\Delta = 0$",
+       "$h^2 > ab$",
+       "Pair of intersecting lines"
+      ],
+      [
+       "$\\Delta = 0$",
+       "$h^2 = ab$",
+       "Parallel or coincident lines (real if $g^2 \\ge ac$ and $f^2 \\ge bc$)"
+      ],
+      [
+       "$\\Delta = 0$",
+       "$h^2 < ab$",
+       "A single point"
+      ],
+      [
+       "$\\Delta \\ne 0$",
+       "$a = b \\ne 0,\\ h = 0$",
+       "**Circle** (real if $g^2+f^2-ac > 0$)"
+      ],
+      [
+       "$\\Delta \\ne 0$",
+       "$h^2 = ab$",
+       "**Parabola**"
+      ],
+      [
+       "$\\Delta \\ne 0$",
+       "$h^2 < ab$",
+       "**Ellipse** (real if $\\Delta/(a+b) < 0$)"
+      ],
+      [
+       "$\\Delta \\ne 0$",
+       "$h^2 > ab$",
+       "**Hyperbola** (rect. if $a+b=0$)"
+      ]
+     ],
+     "caption": "Classification of the general second-degree equation (coaching summary beyond NCERT)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Finding the centre and removing the xy-term",
+     "text": "For a central conic ($h^2 \\ne ab$), solve $\\frac{\\partial S}{\\partial x} = 0$ and $\\frac{\\partial S}{\\partial y} = 0$ simultaneously to get the **centre**. To remove the $xy$-term, rotate the axes by $\\theta$ satisfying $\\tan 2\\theta = \\dfrac{2h}{a - b}$ (so $\\theta = 45^\\circ$ when $a = b$)."
+    },
+    {
+     "type": "example",
+     "title": "Focus–directrix equation",
+     "question": "Find the equation of the conic whose focus is $S(1, 2)$, directrix is $3x + 4y - 1 = 0$, and eccentricity is $\\frac{1}{2}$.",
+     "steps": [
+      "Use $SP^2 = e^2 PM^2$: $$(x - 1)^2 + (y - 2)^2 = \\frac{1}{4}\\cdot\\frac{(3x + 4y - 1)^2}{3^2 + 4^2}$$",
+      "Multiply both sides by $100$: $$100(x^2 - 2x + y^2 - 4y + 5) = 9x^2 + 24xy + 16y^2 - 6x - 8y + 1$$",
+      "Collect terms: $$91x^2 - 24xy + 84y^2 - 194x - 392y + 499 = 0$$",
+      "Check $h^2 - ab = (-12)^2 - 91(84) = -7500 < 0$ (ellipse)."
+     ],
+     "answer": "$91x^2 - 24xy + 84y^2 - 194x - 392y + 499 = 0$ (an ellipse)."
+    },
+    {
+     "type": "example",
+     "title": "Degenerate conic condition",
+     "question": "Find $\\lambda$ if $2x^2 + xy - y^2 + 3x + 6y + \\lambda = 0$ represents a pair of straight lines.",
+     "steps": [
+      "Read coefficients: $a = 2,\\ h = \\frac{1}{2},\\ b = -1,\\ g = \\frac{3}{2},\\ f = 3,\\ c = \\lambda$.",
+      "Set $\\Delta = 0$: $$2(-1)\\lambda + 2(3)\\left(\\frac{3}{2}\\right)\\left(\\frac{1}{2}\\right) - 2(9) - (-1)\\left(\\frac{9}{4}\\right) - \\lambda\\left(\\frac{1}{4}\\right) = 0$$",
+      "$$-2\\lambda + \\frac{9}{2} - 18 + \\frac{9}{4} - \\frac{\\lambda}{4} = 0 \\implies -\\frac{9\\lambda}{4} = \\frac{45}{4} \\implies \\lambda = -5$$",
+      "Factor check: $$(2x - y + 5)(x + y - 1) = 2x^2 + xy - y^2 + 3x + 6y - 5$$"
+     ],
+     "answer": "$\\lambda = -5$"
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "NCERT Class 11 introduces cone sections and degenerated conics geometrically. The algebraic discriminant $\\Delta$ and rotated-axes test are coaching essentials not in NCERT, though differential-equation and locus PYQs use $a = b, h = 0$ directly."
+    }
+   ]
+  },
+  {
+   "id": "circle-equations",
+   "title": "Circle: standard, general and diameter forms",
+   "summary": "Centre–radius, general, diameter and parametric equations, plus 3-point and 4-concyclic-point conditions.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Circle",
+     "text": "A circle is the set of all points in a plane that lie at a fixed positive distance (**radius** $r$) from a fixed point (**centre** $C(h, k)$)."
+    },
+    {
+     "type": "formula",
+     "label": "Standard (central) form",
+     "tex": "(x - h)^2 + (y - k)^2 = r^2",
+     "note": "Centre $(h, k)$, radius $r > 0$. If centred at origin: $x^2 + y^2 = r^2$."
+    },
+    {
+     "type": "formula",
+     "label": "General equation of a circle",
+     "tex": "\\begin{gathered} x^2 + y^2 + 2gx + 2fy + c = 0 \\\\[4pt] \\text{Centre } = (-g,\\, -f) \\\\[4pt] r = \\sqrt{g^2 + f^2 - c} \\end{gathered}",
+     "note": "Always divide by the common coefficient of $x^2$ and $y^2$ before reading $g, f, c$."
+    },
+    {
+     "type": "panels",
+     "title": "Nature of the general circle",
+     "items": [
+      {
+       "title": "Real circle",
+       "points": [
+        "$g^2 + f^2 - c > 0$",
+        "Positive radius $r$"
+       ],
+       "icon": "eye",
+       "color": "mint"
+      },
+      {
+       "title": "Point circle",
+       "points": [
+        "$g^2 + f^2 - c = 0$",
+        "Degenerates to $(-g, -f)$"
+       ],
+       "icon": "atom",
+       "color": "yellow"
+      },
+      {
+       "title": "Imaginary circle",
+       "points": [
+        "$g^2 + f^2 - c < 0$",
+        "No real points on locus"
+       ],
+       "icon": "zap",
+       "color": "pink"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Diameter form",
+     "tex": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+     "note": "Derived from the vector/slope orthogonality $PA \\perp PB$ for endpoints $A(x_1, y_1)$ and $B(x_2, y_2)$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Quadratic roots as diameter endpoints",
+     "text": "If the abscissae $x_1, x_2$ of a diameter solve $x^2 + px + q = 0$ and the ordinates $y_1, y_2$ solve $y^2 + ry + s = 0$, the circle is immediately ==$(x^2 + px + q) + (y^2 + ry + s) = 0$== — no need to find the roots. (If either quadratic has leading coefficient $\\ne 1$, divide it out to make both monic first.)"
+    },
+    {
+     "type": "formula",
+     "label": "Parametric equations of a circle",
+     "tex": "\\begin{gathered} x = h + r\\cos\\theta \\\\[4pt] y = k + r\\sin\\theta \\quad (0 \\le \\theta < 2\\pi) \\end{gathered}"
+    },
+    {
+     "type": "text",
+     "text": "**Three points and four concyclic points:** Three non-collinear points determine a unique circle (centre is the intersection of perpendicular bisectors of two chords, or substitute all three into $x^2+y^2+2gx+2fy+c=0$). Four points $A, B, C, D$ (no three collinear) are **concyclic** if substituting the fourth point satisfies the circle through the first three, or if lines $AB$ and $CD$ meet at $P$ with equal directed products $\\overrightarrow{PA}\\cdot\\overrightarrow{PB} = \\overrightarrow{PC}\\cdot\\overrightarrow{PD}$ (i.e., $PA\\cdot PB = PC\\cdot PD$ with $P$ either inside both segments or outside both)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When given $2x^2+2y^2-11x-14y-22=0$, students often read $2g = -11$ without dividing by $2$. Always ==normalise the coefficients of $x^2$ and $y^2$ to $1$== first!"
+    },
+    {
+     "type": "example",
+     "title": "Circle through two points with centre on a line",
+     "question": "Find the equation of the circle passing through $(4, 2)$ and $(0, 2)$ whose centre lies on $3x + 2y + 2 = 0$.",
+     "steps": [
+      "The chord joining $(4, 2)$ and $(0, 2)$ is horizontal, so its perpendicular bisector is $x = 2$.",
+      "The centre lies on $x = 2$ and $3x + 2y + 2 = 0$: $6 + 2y + 2 = 0 \\implies y = -4$, giving centre $C(2, -4)$.",
+      "$r^2 = (4 - 2)^2 + (2 - (-4))^2 = 4 + 36 = 40$."
+     ],
+     "answer": "$(x - 2)^2 + (y + 4)^2 = 40$"
+    },
+    {
+     "type": "example",
+     "title": "Diameter endpoints from quadratic roots",
+     "question": "The abscissae of endpoints $P, Q$ of a diameter are roots of $x^2 - 4x - 6 = 0$ and their ordinates are roots of $y^2 + 2y - 7 = 0$. If the circle is $x^2 + y^2 + 2ax + 2by + c = 0$, find $a + b - c$.",
+     "steps": [
+      "Since $(x - x_1)(x - x_2) = x^2 - 4x - 6$ and $(y - y_1)(y - y_2) = y^2 + 2y - 7$, add them directly:",
+      "$$(x^2 - 4x - 6) + (y^2 + 2y - 7) = 0 \\implies x^2 + y^2 - 4x + 2y - 13 = 0$$",
+      "Comparing coefficients: $a = -2,\\ b = 1,\\ c = -13$.",
+      "$a + b - c = -2 + 1 - (-13) = 12$."
+     ],
+     "answer": "$a + b - c = 12$"
+    },
+    {
+     "type": "example",
+     "title": "Four concyclic points",
+     "question": "Find $k \\ne 0$ if the four distinct points $(2k, 3k), (1, 0), (0, 1)$ and $(0, 0)$ lie on a circle.",
+     "steps": [
+      "Let the circle through $(0, 0), (1, 0), (0, 1)$ be $x^2 + y^2 + 2gx + 2fy + c = 0$.",
+      "Plugging $(0, 0) \\implies c = 0$; $(1, 0) \\implies 1 + 2g = 0$; $(0, 1) \\implies 1 + 2f = 0$.",
+      "Circle equation: $x^2 + y^2 - x - y = 0$.",
+      "Substitute $(2k, 3k)$: $$4k^2 + 9k^2 - 2k - 3k = 0 \\implies 13k^2 - 5k = 0$$ Since $k \\ne 0$, $k = \\frac{5}{13}$."
+     ],
+     "answer": "$k = \\frac{5}{13}$"
+    }
+   ]
+  },
+  {
+   "id": "circle-axes-loci",
+   "title": "Axes intercepts, touching conditions and complex-plane circles",
+   "summary": "Intercepts on coordinate axes, quadrant constraints, reflection in a line and Argand-plane circle loci.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Setting $y = 0$ in $x^2 + y^2 + 2gx + 2fy + c = 0$ gives $x^2 + 2gx + c = 0$. Its roots $x_1, x_2$ satisfy $|x_1 - x_2| = 2\\sqrt{g^2 - c}$, which is the length of the **$x$-intercept**."
+    },
+    {
+     "type": "formula",
+     "label": "Intercepts on coordinate axes",
+     "tex": "\\begin{gathered} x\\text{-intercept} = 2\\sqrt{g^2 - c} \\\\[4pt] y\\text{-intercept} = 2\\sqrt{f^2 - c} \\end{gathered}",
+     "note": "Circle touches $x$-axis $\\iff g^2 = c$ ($r = |f|$); touches $y$-axis $\\iff f^2 = c$ ($r = |g|$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"circle-axes-loci-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#64748b\" /></marker></defs><line x1=\"65\" y1=\"205\" x2=\"415\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#circle-axes-loci-arrow)\" /><line x1=\"140\" y1=\"262\" x2=\"140\" y2=\"16\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#circle-axes-loci-arrow)\" /><text x=\"424\" y=\"210\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"148\" y=\"23\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"126\" y=\"223\" font-size=\"15\" fill=\"#0f172a\">O</text><circle cx=\"215\" cy=\"120\" r=\"105\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"215\" y1=\"120\" x2=\"215\" y2=\"205\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"4,3\" /><line x1=\"215\" y1=\"120\" x2=\"153.4\" y2=\"205\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"153.4\" y1=\"205\" x2=\"276.6\" y2=\"205\" stroke=\"#db2777\" stroke-width=\"2.5\" /><line x1=\"140\" y1=\"46.5\" x2=\"140\" y2=\"193.5\" stroke=\"#0284c7\" stroke-width=\"2.5\" /><circle cx=\"215\" cy=\"120\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"153.4\" cy=\"205\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"276.6\" cy=\"205\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"140\" cy=\"46.5\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"140\" cy=\"193.5\" r=\"3.5\" fill=\"#0284c7\" /><text x=\"224\" y=\"118\" font-size=\"15\" fill=\"#0f172a\">C(−g, −f)</text><text x=\"222\" y=\"168\" font-size=\"14\" fill=\"#059669\">|f|</text><text x=\"170\" y=\"160\" font-size=\"15\" fill=\"#d97706\">r</text><text x=\"215\" y=\"246\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">2√(g² − c)</text><text x=\"102\" y=\"124\" font-size=\"14\" fill=\"#0284c7\" text-anchor=\"end\">2√(f² − c)</text></svg>",
+     "caption": "Right triangle from centre C to the x-intercept chord gives r² = f² + (g² − c).",
+     "alt": "Circle intersecting both coordinate axes with right triangle showing radius r, perpendicular |f|, and half x-intercept."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Geometric condition",
+      "Centre / radius",
+      "Algebraic form"
+     ],
+     "rows": [
+      [
+       "Touches $x$-axis at $(a, 0)$",
+       "$(a, \\pm r),\\ r = |k|$",
+       "$(x-a)^2 + y^2 \\mp 2ry = 0$"
+      ],
+      [
+       "Touches $y$-axis at $(0, b)$",
+       "$(\\pm r, b),\\ r = |h|$",
+       "$x^2 + (y-b)^2 \\mp 2rx = 0$"
+      ],
+      [
+       "Touches both axes",
+       "$(\\pm r, \\pm r)$",
+       "Signs set by quadrant"
+      ],
+      [
+       "Strictly inside Quadrant",
+       "$|h| > r,\\ |k| > r$",
+       "$g^2 < c,\\ f^2 < c,\\ g^2 + f^2 > c$"
+      ]
+     ],
+     "caption": "Circles touching or avoiding the coordinate axes (for a specific quadrant, match the signs of −g and −f)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Cutting axes at exactly 3 points** means either: (i) the circle touches one axis and cuts the other at two distinct points, or (ii) it passes through the origin ($c = 0$) and cuts both axes at one other non-origin point ($g \\ne 0, f \\ne 0$)."
+    },
+    {
+     "type": "text",
+     "text": "**Reflection in a line:** The mirror image of a circle with centre $(h, k)$ and radius $r$ in the line $ax + by + c = 0$ is a circle of the **same radius** $r$ whose centre $(h', k')$ is the image of $(h, k)$:"
+    },
+    {
+     "type": "formula",
+     "label": "Image of centre in a line",
+     "tex": "\\frac{h' - h}{a} = \\frac{k' - k}{b} = \\frac{-2(ah + bk + c)}{a^2 + b^2}"
+    },
+    {
+     "type": "text",
+     "text": "**Circles in the complex plane ($z = x + iy$):** JEE regularly writes circle conditions using $|z - z_0|$, $\\arg$, or conjugate algebra."
+    },
+    {
+     "type": "formula",
+     "label": "Complex-plane circle equations",
+     "tex": "\\begin{gathered} |z - z_0| = r \\quad (\\text{centre } z_0,\\ \\text{radius } r) \\\\[4pt] a\\,z\\bar{z} + \\bar{\\alpha}z + \\alpha\\bar{z} + d = 0 \\quad (a, d \\in \\mathbb{R},\\ a \\ne 0) \\end{gathered}",
+     "note": "In the Hermitian form, centre $= -\\alpha/a$ and radius $= \\frac{\\sqrt{|\\alpha|^2 - ad}}{|a|}$ (real iff $|\\alpha|^2 - ad > 0$)."
+    },
+    {
+     "type": "panels",
+     "title": "Two classic complex loci",
+     "items": [
+      {
+       "title": "Apollonius circle",
+       "points": [
+        "$\\left|\\dfrac{z - z_1}{z - z_2}\\right| = k \\ne 1$",
+        "Diameter endpoints divide $z_1 z_2$ internally and externally in ratio $k:1$",
+        "If $k = 1$: $\\perp$ bisector of $z_1 z_2$"
+       ],
+       "icon": "calculator",
+       "color": "sky"
+      },
+      {
+       "title": "Circular arc (angle locus)",
+       "points": [
+        "$\\arg\\left(\\dfrac{z - z_1}{z - z_2}\\right) = \\theta$",
+        "Represents one **arc** (minor if $|\\theta| > \\frac{\\pi}{2}$, major if $|\\theta| < \\frac{\\pi}{2}$)",
+        "Radius $R = \\dfrac{|z_1 - z_2|}{2|\\sin\\theta|}$"
+       ],
+       "icon": "eye",
+       "color": "lilac"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The locus $\\arg\\left(\\frac{z - z_1}{z - z_2}\\right) = \\theta$ gives **only one arc** (the other arc gives $\\theta - \\pi$ or $\\theta + \\pi$). Always check the orientation of $z - z_1$ relative to $z - z_2$ to decide which side of the chord $z_1 z_2$ the arc lies on."
+    },
+    {
+     "type": "example",
+     "title": "Equal intercepts and 3-point intersection",
+     "question": "A circle $C$ has centre in the first quadrant, intersects the coordinate axes at exactly three points, and cuts equal intercepts on the axes. If the chord of $C$ on $x + y = 1$ has length $\\sqrt{14}$, find $r^2$.",
+     "steps": [
+      "Since $C$ cuts equal intercepts on both axes in Q1 ($h, k > 0$): $$2\\sqrt{h^2 - c} = 2\\sqrt{k^2 - c} \\implies h = k$$",
+      "For $C$ to meet the axes at **three** points when $h = k$, it cannot touch both axes (that gives 2 points), so it must pass through $(0, 0)$! Thus $c = 0$ and $r^2 = 2h^2$.",
+      "Perpendicular from $(h, h)$ to $x + y - 1 = 0$ is $p = \\frac{|2h - 1|}{\\sqrt{2}}$.",
+      "Using chord length $\\sqrt{14} = 2\\sqrt{r^2 - p^2}$: $$\\frac{14}{4} = 2h^2 - \\frac{(2h - 1)^2}{2} = \\frac{4h - 1}{2}$$",
+      "So $4h - 1 = 7 \\implies h = 2$. Hence $r^2 = 2(2)^2 = 8$."
+     ],
+     "answer": "$r^2 = 8$"
+    },
+    {
+     "type": "example",
+     "title": "Apollonius circle in the complex plane",
+     "question": "Find the centre $(\\alpha, \\beta)$ and radius $\\gamma$ of the circle $\\left|\\dfrac{z - 2}{z - 3}\\right| = 2$.",
+     "steps": [
+      "Square both sides with $z = x + iy$: $$(x - 2)^2 + y^2 = 4\\big((x - 3)^2 + y^2\\big)$$",
+      "Expand and simplify: $$x^2 - 4x + 4 + y^2 = 4x^2 - 24x + 36 + 4y^2 \\implies 3x^2 + 3y^2 - 20x + 32 = 0$$",
+      "Divide by $3$: $$x^2 + y^2 - \\frac{20}{3}x + \\frac{32}{3} = 0$$",
+      "Centre is $(\\frac{10}{3}, 0)$ and radius $$\\gamma = \\sqrt{\\frac{100}{9} - \\frac{32}{3}} = \\sqrt{\\frac{4}{9}} = \\frac{2}{3}$$"
+     ],
+     "answer": "Centre $\\left(\\frac{10}{3}, 0\\right)$, radius $\\frac{2}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Quadrant constraint with interior point",
+     "question": "Find all $k$ for which $4x^2 + 4y^2 - 12x + 8y + k = 0$ lies strictly in the fourth quadrant and $(1, -1/3)$ lies on or inside it.",
+     "steps": [
+      "Divide by $4$: $$x^2 + y^2 - 3x + 2y + \\frac{k}{4} = 0$$ Centre is $(\\frac{3}{2}, -1)$ (in Q4) and $r^2 = \\frac{13 - k}{4}$.",
+      "Strictly inside Q4 means no axis is met: $$r < \\min\\left(\\frac{3}{2}, 1\\right) = 1 \\implies \\frac{13 - k}{4} < 1 \\implies k > 9$$",
+      "Point $(1, -1/3)$ on or inside: $$1 + \\frac{1}{9} - 3 - \\frac{2}{3} + \\frac{k}{4} \\le 0 \\implies \\frac{k}{4} \\le \\frac{23}{9} \\implies k \\le \\frac{92}{9}$$"
+     ],
+     "answer": "$k \\in \\left(9, \\frac{92}{9}\\right]$"
+    }
+   ]
+  },
+  {
+   "id": "circle-line-chords",
+   "title": "Point, line, chords and inscribed polygons",
+   "summary": "Power of a point, min/max distances, chord lengths, T = S₁ midpoint chords, homogenisation and inscribed figures.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Let $S(x, y) = x^2 + y^2 + 2gx + 2fy + c$ and let $S_1 = S(x_1, y_1)$ for a point $P(x_1, y_1)$. The sign of $S_1$ tells you at once where $P$ lies relative to the circle: **inside** if $S_1 < 0$, **on** if $S_1 = 0$, and **outside** if $S_1 > 0$."
+    },
+    {
+     "type": "formula",
+     "label": "Distance bounds and power of a point",
+     "tex": "\\begin{gathered} d_{\\min} = |CP - r| \\\\[4pt] d_{\\max} = CP + r \\\\[4pt] PA \\cdot PB = |S_1| = |CP^2 - r^2| \\end{gathered}",
+     "note": "Both extreme distances lie along the line joining $P$ to the centre $C$. $PA\\cdot PB$ holds for any secant through $P$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"175\" cy=\"125\" r=\"85\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"90\" y1=\"125\" x2=\"380\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"175\" y1=\"125\" x2=\"175\" y2=\"176\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"175\" y1=\"125\" x2=\"107\" y2=\"176\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"107\" y1=\"176\" x2=\"243\" y2=\"176\" stroke=\"#db2777\" stroke-width=\"2.5\" /><polyline points=\"175,166 185,166 185,176\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><circle cx=\"175\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"175\" cy=\"176\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"107\" cy=\"176\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"243\" cy=\"176\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"260\" cy=\"125\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"90\" cy=\"125\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"380\" cy=\"125\" r=\"4\" fill=\"#0f172a\" /><text x=\"167\" y=\"113\" font-size=\"15\" fill=\"#0f172a\">C</text><text x=\"184\" y=\"154\" font-size=\"15\" fill=\"#059669\">p</text><text x=\"134\" y=\"147\" font-size=\"15\" fill=\"#d97706\">r</text><text x=\"92\" y=\"182\" font-size=\"15\" fill=\"#db2777\">A</text><text x=\"251\" y=\"182\" font-size=\"15\" fill=\"#db2777\">B</text><text x=\"175\" y=\"196\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">M(x₁, y₁)</text><text x=\"266\" y=\"113\" font-size=\"14\" fill=\"#0284c7\">N</text><text x=\"72\" y=\"113\" font-size=\"14\" fill=\"#0284c7\">F</text><text x=\"388\" y=\"130\" font-size=\"15\" fill=\"#0f172a\">P</text><text x=\"320\" y=\"113\" font-size=\"14\" fill=\"#0284c7\" text-anchor=\"middle\">d_min = PN</text></svg>",
+     "caption": "Chord AB bisected at M (length 2√(r² − p²)), and nearest/farthest points N, F from P along CP.",
+     "alt": "Circle of centre C and radius r showing perpendicular p to midpoint M of chord AB and extreme points N and F from P."
+    },
+    {
+     "type": "text",
+     "text": "**Line and circle:** For line $ax + by + c = 0$, compute perpendicular distance $p = \\frac{|ah + bk + c|}{\\sqrt{a^2 + b^2}}$ from centre $C(h, k)$:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "$p < r$: line is a secant meeting the circle in two points; **chord length** $= 2\\sqrt{r^2 - p^2}$.",
+      "$p = r$: line is a **tangent**.",
+      "$p > r$: line misses the circle completely.",
+      "A chord subtending angle $\\theta$ at the centre has **length** $2r\\sin(\\theta/2)$ and its midpoint lies at distance $r\\cos(\\theta/2)$ from the centre (tracing a concentric circle of radius $r\\cos(\\theta/2)$).",
+      "Two circles of radii $r_1, r_2$ lie on **opposite sides** of $L(x, y) = 0$ without touching or cutting it iff $L(C_1)\\,L(C_2) < 0$ and $p_1 > r_1,\\ p_2 > r_2$ (use $\\ge$ if tangency is allowed)."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Chord bisected at midpoint (x₁, y₁)",
+     "tex": "\\begin{gathered} T = S_1 \\\\[4pt] xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c \\end{gathered}",
+     "note": "Equivalently, the chord passes through $M(x_1, y_1)$ and is perpendicular to $CM$. It exists as a real chord iff $S_1 < 0$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Chords from P bisected by a given line L",
+     "text": "If chords drawn from a point $P$ on a circle (with centre $C$) are bisected at $M$ on line $L$, then $CM \\perp PM$, so $M$ must lie on the ==circle with $CP$ as diameter==. Two distinct chords exist iff line $L$ intersects this $CP$-diameter circle at two real points other than $P$."
+    },
+    {
+     "type": "text",
+     "text": "**Homogenisation (angle subtended at the origin):** Given circle $x^2 + y^2 + 2gx + 2fy + c = 0$ and line $lx + my = 1$, replace constants using $(lx + my)$ to make every term degree $2$:"
+    },
+    {
+     "type": "formula",
+     "label": "Pair of lines from O to circle–line intersection",
+     "tex": "x^2 + y^2 + (2gx + 2fy)(lx + my) + c(lx + my)^2 = 0",
+     "note": "The chord subtends $90^\\circ$ at the origin $\\iff \\text{coeff}(x^2) + \\text{coeff}(y^2) = 0$."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Inscribed regular polygon",
+      "Side length",
+      "Area / key ratio"
+     ],
+     "rows": [
+      [
+       "Equilateral triangle ($n=3$)",
+       "$\\sqrt{3}\\,R$",
+       "Area $= \\dfrac{3\\sqrt{3}}{4}R^2$ (max $\\Delta$)"
+      ],
+      [
+       "Square ($n=4$)",
+       "$\\sqrt{2}\\,R$",
+       "Area $= 2R^2$, diagonal $= 2R$"
+      ],
+      [
+       "Regular $n$-gon",
+       "$2R\\sin\\left(\\dfrac{\\pi}{n}\\right)$",
+       "Inradius/Circumradius: $\\dfrac{r}{R} = \\cos\\left(\\dfrac{\\pi}{n}\\right)$"
+      ]
+     ],
+     "caption": "Standard results for polygons inscribed in a circle of radius R."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "For any $\\triangle ABC$ with area $\\Delta$ and semi-perimeter $s$: **inradius** $r = \\dfrac{\\Delta}{s}$ and **circumradius** $R = \\dfrac{abc}{4\\Delta} = \\dfrac{a}{2\\sin A}$."
+    },
+    {
+     "type": "example",
+     "title": "Chord subtending 90° at the origin",
+     "question": "A variable chord $AB$ of $x^2 + y^2 - 6x - 8y - 11 = 0$ subtends a right angle at the origin $O$. Find the locus of the foot of the perpendicular $M$ from $O$ onto $AB$.",
+     "steps": [
+      "Let $M(h, k)$. Since $OM \\perp AB$, the equation of $AB$ is $hx + ky = h^2 + k^2$, so $\\frac{hx + ky}{h^2 + k^2} = 1$.",
+      "Homogenise the circle: $$x^2 + y^2 - (6x + 8y)\\left(\\frac{hx + ky}{h^2 + k^2}\\right) - 11\\left(\\frac{hx + ky}{h^2 + k^2}\\right)^2 = 0$$",
+      "Since $\\angle AOB = 90^\\circ$, set $\\text{coeff}(x^2) + \\text{coeff}(y^2) = 0$: $$2 - \\frac{6h + 8k}{h^2 + k^2} - \\frac{11(h^2 + k^2)}{(h^2 + k^2)^2} = 0$$",
+      "Multiply by $h^2 + k^2$: $$2(h^2 + k^2) - 6h - 8k - 11 = 0$$"
+     ],
+     "answer": "$x^2 + y^2 - 3x - 4y - \\frac{11}{2} = 0$"
+    },
+    {
+     "type": "example",
+     "title": "Chords from P bisected by a line",
+     "question": "Find the set of $a^2$ for which $x + y = 0$ bisects two distinct chords drawn from $P\\left(\\frac{1+a}{2}, \\frac{1-a}{2}\\right)$ to $2x^2 + 2y^2 - (1+a)x - (1-a)y = 0$.",
+     "steps": [
+      "Normalise: $$x^2 + y^2 - \\frac{1+a}{2}x - \\frac{1-a}{2}y = 0$$ which has centre $C\\left(\\frac{1+a}{4}, \\frac{1-a}{4}\\right)$.",
+      "Any midpoint $M$ on $x + y = 0$ lies on the circle with $CP$ as diameter: $$\\left(x - \\frac{1+a}{4}\\right)\\left(x - \\frac{1+a}{2}\\right) + \\left(y - \\frac{1-a}{4}\\right)\\left(y - \\frac{1-a}{2}\\right) = 0$$",
+      "Substitute $y = -x$: $$2x^2 - \\frac{3a}{2}x + \\frac{1 + a^2}{4} = 0 \\implies 8x^2 - 6ax + (1 + a^2) = 0$$",
+      "Two distinct chords require discriminant $> 0$: $$36a^2 - 32(1 + a^2) > 0 \\implies 4a^2 > 32 \\implies a^2 > 8$$"
+     ],
+     "answer": "$a^2 \\in (8, \\infty)$"
+    }
+   ]
+  },
+  {
+   "id": "circle-tangents",
+   "title": "Tangents, normals, chord of contact and director circle",
+   "summary": "All tangent/normal forms, pair of tangents, geometry of triangle PAB, director circle and circles touching two lines.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Every tangent to a circle is perpendicular to the radius at the point of contact; hence **every normal passes through the centre**."
+    },
+    {
+     "type": "formula",
+     "label": "Tangent equations to a circle",
+     "tex": "\\begin{gathered} \\text{Point form } (T = 0):\\; xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = 0 \\\\[4pt] \\text{Slope form } (x^2 + y^2 = r^2):\\; y = mx \\pm r\\sqrt{1 + m^2} \\\\[4pt] \\text{Parametric form:}\\; (x - h)\\cos\\theta + (y - k)\\sin\\theta = r \\end{gathered}",
+     "note": "Shifted slope form: $y - k = m(x - h) \\pm r\\sqrt{1 + m^2}$. Point of contact on $x^2 + y^2 = r^2$ is $\\left(\\mp \\frac{mr}{\\sqrt{1+m^2}},\\ \\pm \\frac{r}{\\sqrt{1+m^2}}\\right)$."
+    },
+    {
+     "type": "formula",
+     "label": "Normal at (x₁, y₁)",
+     "tex": "\\frac{y - y_1}{y_1 + f} = \\frac{x - x_1}{x_1 + g}",
+     "note": "For $x^2 + y^2 = r^2$: simply $xy_1 - yx_1 = 0$."
+    },
+    {
+     "type": "text",
+     "text": "From an external point $P(x_1, y_1)$ ($S_1 > 0$), two tangents $PA$ and $PB$ can be drawn to the circle. Their joint equation is $SS_1 = T^2$, and the chord $AB$ (**chord of contact**) is $T = 0$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"140\" cy=\"130\" r=\"70\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"245\" cy=\"130\" r=\"105\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"350\" y1=\"130\" x2=\"163.3\" y2=\"64\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"350\" y1=\"130\" x2=\"163.3\" y2=\"196\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"140\" y1=\"130\" x2=\"163.3\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"140\" y1=\"130\" x2=\"163.3\" y2=\"196\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"140\" y1=\"130\" x2=\"350\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"163.3\" y1=\"64\" x2=\"163.3\" y2=\"196\" stroke=\"#db2777\" stroke-width=\"2.5\" /><circle cx=\"140\" cy=\"130\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"350\" cy=\"130\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"163.3\" cy=\"64\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"163.3\" cy=\"196\" r=\"3.5\" fill=\"#db2777\" /><text x=\"122\" y=\"135\" font-size=\"15\" fill=\"#0f172a\">C</text><text x=\"359\" y=\"135\" font-size=\"15\" fill=\"#0f172a\">P(x₁, y₁)</text><text x=\"156\" y=\"52\" font-size=\"15\" fill=\"#db2777\">A</text><text x=\"156\" y=\"216\" font-size=\"15\" fill=\"#db2777\">B</text><text x=\"260\" y=\"84\" font-size=\"15\" fill=\"#4f46e5\">L = √S₁</text><text x=\"132\" y=\"96\" font-size=\"14\" fill=\"#64748b\">r</text><text x=\"245\" y=\"254\" font-size=\"14\" fill=\"#7c3aed\" text-anchor=\"middle\">Circumcircle on diameter PC</text></svg>",
+     "caption": "External tangents PA, PB of length L = √S₁, chord of contact AB (T = 0), and circumcircle of △PAB on diameter PC.",
+     "alt": "Circle with centre C and external point P showing tangents PA and PB, chord of contact AB, and the circumcircle through P, A, C, B."
+    },
+    {
+     "type": "formula",
+     "label": "Geometry of the tangent pair from P(x₁, y₁)",
+     "tex": "\\begin{gathered} L = PA = PB = \\sqrt{S_1} \\\\[4pt] \\tan\\frac{\\theta}{2} = \\frac{r}{L} \\\\[4pt] AB = \\frac{2Lr}{\\sqrt{L^2 + r^2}} \\\\[4pt] \\text{Area}(\\triangle PAB) = \\frac{rL^3}{L^2 + r^2} \\end{gathered}",
+     "note": "Here $\\theta = \\angle APB$ is the angle between the two tangents. Since $\\angle PAC = \\angle PBC = 90^\\circ$, the **circumcircle of $\\triangle PAB$** is simply the circle with ==$PC$ as diameter== (its centre is the midpoint of $PC$ and its radius is $PC/2$)."
+    },
+    {
+     "type": "definition",
+     "term": "Director circle",
+     "text": "The locus of the point of intersection of two mutually perpendicular tangents to $(x - h)^2 + (y - k)^2 = r^2$ is the concentric circle $(x - h)^2 + (y - k)^2 = 2r^2$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "In a circle touching two **intersecting lines** $L_1 = 0$ and $L_2 = 0$, the centre lies on the **angle bisector** of the region containing the circle. If $L_1$ and $L_2$ are **parallel** ($ax+by+c_1=0, ax+by+c_2=0$), the diameter equals the distance between them and the centre lies on $ax+by+\\frac{c_1+c_2}{2}=0$."
+    },
+    {
+     "type": "example",
+     "title": "Area and circumcircle of △PAB",
+     "question": "Tangents at $A$ and $B$ on $x^2 + y^2 - 2x + y = 5$ meet at $P(9/4, 2)$. Find the area of $\\triangle PAB$ and the circumcentre of $\\triangle PAB$.",
+     "steps": [
+      "Complete squares: $$(x - 1)^2 + \\left(y + \\frac{1}{2}\\right)^2 = \\frac{25}{4}$$ so $C = (1, -1/2)$ and $r = \\frac{5}{2}$.",
+      "Evaluate $S_1$: $$S_1 = \\frac{81}{16} + 4 - \\frac{9}{2} + 2 - 5 = \\frac{25}{16} \\implies L = \\frac{5}{4}$$",
+      "Compute area: $$\\text{Area}(\\triangle PAB) = \\frac{(5/2)(125/64)}{25/16 + 25/4} = \\frac{5}{8}$$",
+      "The circumcircle of $\\triangle PAB$ has $PC$ as diameter, so its centre is the midpoint: $$\\left(\\frac{9/4 + 1}{2},\\, \\frac{2 - 1/2}{2}\\right) = \\left(\\frac{13}{8},\\, \\frac{3}{4}\\right)$$"
+     ],
+     "answer": "Area $= \\frac{5}{8}$; circumcentre $= \\left(\\frac{13}{8}, \\frac{3}{4}\\right)$"
+    },
+    {
+     "type": "example",
+     "title": "Circles touching two perpendicular lines",
+     "question": "Find $|r_1^2 - r_2^2|$ for the two circles passing through $(-9, 4)$ and touching the lines $x + y = 3$ and $x - y = 3$.",
+     "steps": [
+      "The lines meet at $(3, 0)$; their angle bisectors are $x = 3$ and $y = 0$.",
+      "At $(-9, 4)$, $x + y - 3 = -8 < 0$ and $x - y - 3 = -16 < 0$ (same sign), so the centre lies on the bisector where both have the same sign, namely $y = 0$.",
+      "Take centre $(h, 0)$: radius $r = \\frac{|h - 3|}{\\sqrt{2}}$. Using $(-9, 4)$: $$(h + 9)^2 + 16 = \\frac{(h - 3)^2}{2}$$",
+      "Simplify: $$h^2 + 42h + 185 = 0 \\implies (h + 5)(h + 37) = 0$$ giving $h_1 = -5$ and $h_2 = -37$.",
+      "Find radii: $r_1^2 = \\frac{(-8)^2}{2} = 32$ and $r_2^2 = \\frac{(-40)^2}{2} = 800$, so $|r_1^2 - r_2^2| = 768$."
+     ],
+     "answer": "$768$"
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "In the rationalised JEE Main syllabus (2024+), tangents, chord of contact, pair of tangents and director circle are omitted from the explicit printed wording (which lists standard, general and diameter forms plus line–circle intersection at the origin), yet JEE Advanced includes them and JEE Main continues to test tangents, $\\triangle PAB$ area and circumcircle geometry."
+    }
+   ]
+  },
+  {
+   "id": "circle-systems",
+   "title": "Two circles, common tangents, orthogonality and family of circles",
+   "summary": "Relative positions, direct/transverse common tangents, common chord, diameter-as-chord, orthogonal circles and families.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Given two circles with centres $C_1, C_2$, radii $r_1, r_2$, and centre distance $d = C_1C_2$, comparing $d$ with $r_1 + r_2$ and $|r_1 - r_2|$ decides both the number of intersections and the number of common tangents."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Condition on $d$",
+      "Relative position",
+      "Common tangents",
+      "Min distance"
+     ],
+     "rows": [
+      [
+       "$d > r_1 + r_2$",
+       "Disjoint (outside)",
+       "**4** (2 DCT, 2 TCT)",
+       "$d - r_1 - r_2$"
+      ],
+      [
+       "$d = r_1 + r_2$",
+       "Touch externally",
+       "**3** (2 DCT, 1 TCT)",
+       "$0$"
+      ],
+      [
+       "$|r_1 - r_2| < d < r_1 + r_2$",
+       "Intersect at 2 points",
+       "**2** (2 DCT)",
+       "$0$"
+      ],
+      [
+       "$d = |r_1 - r_2|$",
+       "Touch internally",
+       "**1** (1 DCT)",
+       "$0$"
+      ],
+      [
+       "$d < |r_1 - r_2|$",
+       "One inside another",
+       "**0**",
+       "$|r_1 - r_2| - d$"
+      ]
+     ],
+     "caption": "Five relative positions of two distinct circles (if d = 0 and r₁ = r₂, the circles coincide)."
+    },
+    {
+     "type": "mnemonic",
+     "title": "common tangents (4 → 0) as circles move closer",
+     "key": "Do Elephants In India Nap?",
+     "expansion": "**D**isjoint (4) · **E**xternal touch (3) · **I**ntersecting (2) · **I**nternal touch (1) · **N**ested inside (0)",
+     "color": "mint"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 470 250\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"95\" cy=\"130\" r=\"50\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"235\" cy=\"130\" r=\"30\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"25\" y1=\"130\" x2=\"455\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"70\" y1=\"75.9\" x2=\"445\" y2=\"130\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"70\" y1=\"184.1\" x2=\"445\" y2=\"130\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"105\" y1=\"76\" x2=\"238\" y2=\"168.4\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"105\" y1=\"184\" x2=\"238\" y2=\"91.6\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"95\" cy=\"130\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"235\" cy=\"130\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"182.5\" cy=\"130\" r=\"4\" fill=\"#059669\" /><circle cx=\"445\" cy=\"130\" r=\"4\" fill=\"#db2777\" /><text x=\"87\" y=\"147\" font-size=\"15\" fill=\"#0f172a\">C₁</text><text x=\"228\" y=\"147\" font-size=\"15\" fill=\"#0f172a\">C₂</text><text x=\"182\" y=\"114\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">T_int</text><text x=\"435\" y=\"114\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"end\">T_ext</text><text x=\"325\" y=\"96\" font-size=\"14\" fill=\"#db2777\">DCT</text><text x=\"152\" y=\"76\" font-size=\"14\" fill=\"#059669\">TCT</text></svg>",
+     "caption": "Direct common tangents meet at T_ext (external r₁:r₂ division); transverse common tangents meet at T_int (internal r₁:r₂ division).",
+     "alt": "Two disjoint circles C1 and C2 with two direct common tangents meeting at external centre of similitude and two transverse common tangents meeting at internal centre of similitude."
+    },
+    {
+     "type": "formula",
+     "label": "Common tangent lengths and touching points",
+     "tex": "\\begin{gathered} L_{\\text{DCT}} = \\sqrt{d^2 - (r_1 - r_2)^2} \\\\[4pt] L_{\\text{TCT}} = \\sqrt{d^2 - (r_1 + r_2)^2} \\\\[4pt] T_{\\text{ext}} \\text{ divides } C_1 C_2 \\text{ externally in } r_1 : r_2 \\\\[4pt] T_{\\text{int}} \\text{ divides } C_1 C_2 \\text{ internally in } r_1 : r_2 \\end{gathered}",
+     "note": "If two circles touch externally ($d = r_1 + r_2$), the point of contact is $T_{\\text{int}}$; if internally ($d = |r_1 - r_2|$), it is $T_{\\text{ext}}$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Three mutually tangent circles on one line",
+     "text": "If three circles of radii $a < b < c$ touch each other externally and all share a common tangent (such as the $x$-axis), their radii always satisfy ==$\\dfrac{1}{\\sqrt{a}} = \\dfrac{1}{\\sqrt{b}} + \\dfrac{1}{\\sqrt{c}}$== (from summing the three DCT segments: $2\\sqrt{ab} + 2\\sqrt{ac} = 2\\sqrt{bc}$)."
+    },
+    {
+     "type": "text",
+     "text": "**Radical axis and common chord:** For two circles $S_1 = 0$ and $S_2 = 0$ (both with $x^2$ and $y^2$ coefficients equal to $1$), the line $S_1 - S_2 = 0$ is the locus of points having equal powers (and equal tangent lengths) to both circles. It is called the **radical axis**; when the circles intersect, it is the line of the **common chord**. For three circles whose centres are non-collinear, the three pairwise radical axes concur at the **radical centre**; the circle **orthogonal to all three** has centre at the radical centre and radius equal to the tangent length $\\sqrt{S_1}$ from it (when $S_1 > 0$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Orthogonal circles (cut at 90°)",
+      "points": [
+       "$d^2 = r_1^2 + r_2^2$",
+       "$2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$",
+       "Common chord $= \\dfrac{2r_1 r_2}{\\sqrt{r_1^2 + r_2^2}}$"
+      ]
+     },
+     "right": {
+      "title": "Diameter of S₁ is chord of S₂",
+      "points": [
+       "$r_2^2 = r_1^2 + d^2$ (note: $r_2 > r_1$)",
+       "$C_1 C_2$ is $\\perp$ to that diameter of $S_1$",
+       "Notice $r_2^2$ is the hypotenuse, not $d^2$"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Angle of intersection of two circles",
+     "tex": "\\cos\\theta = \\frac{r_1^2 + r_2^2 - d^2}{2 r_1 r_2}",
+     "note": "In general, $\\theta$ is $\\angle C_1 P C_2$ between the radii at an intersection point (take $|\\cos\\theta|$ for the acute angle between the tangents)."
+    },
+    {
+     "type": "formula",
+     "label": "Families of circles",
+     "tex": "\\begin{gathered} S_1 + \\lambda S_2 = 0 \\quad (\\text{through } S_1 \\cap S_2,\\ \\lambda \\ne -1) \\\\[4pt] S + \\lambda L = 0 \\quad (\\text{through } S \\cap L) \\\\[4pt] (x - x_1)^2 + (y - y_1)^2 + \\lambda L = 0 \\quad (\\text{tangent to } L = 0 \\text{ at } (x_1, y_1)) \\end{gathered}"
+    },
+    {
+     "type": "example",
+     "title": "Two circles intersecting at two points",
+     "question": "Find the range of $r > 0$ for which $(x + 1)^2 + (y + 2)^2 = r^2$ and $x^2 + y^2 - 4x - 4y + 4 = 0$ intersect at two distinct points.",
+     "steps": [
+      "Circle 1: $C_1(-1, -2)$, radius $r$. Circle 2: $(x - 2)^2 + (y - 2)^2 = 4$, so $C_2(2, 2)$ and $r_2 = 2$.",
+      "Distance $d = C_1 C_2 = \\sqrt{(2 + 1)^2 + (2 + 2)^2} = \\sqrt{9 + 16} = 5$.",
+      "Two distinct points require $|r - 2| < 5 < r + 2$: $r > 3$ and $-5 < r - 2 < 5 \\implies r < 7$."
+     ],
+     "answer": "$3 < r < 7$"
+    },
+    {
+     "type": "example",
+     "title": "Diameter of one circle as chord of another",
+     "question": "One diameter of $x^2 + y^2 - 10x + 4y + 13 = 0$ is a chord of a circle $C$ with centre $(3, 2)$. Find the radius of $C$.",
+     "steps": [
+      "First circle: $(x - 5)^2 + (y + 2)^2 = 25 + 4 - 13 = 16$, so $C_1(5, -2)$ and $r_1 = 4$.",
+      "Distance between centres: $d = \\sqrt{(5 - 3)^2 + (-2 - 2)^2} = \\sqrt{4 + 16} = \\sqrt{20}$.",
+      "By the diameter-as-chord right triangle, $R^2 = r_1^2 + d^2 = 16 + 20 = 36 \\implies R = 6$."
+     ],
+     "answer": "$R = 6$"
+    },
+    {
+     "type": "example",
+     "title": "Family of circles through intersection of two circles",
+     "question": "Find the circle passing through the intersections of $x^2 + y^2 - 6x = 0$ and $x^2 + y^2 - 4y = 0$, with centre on $2x - 3y + 12 = 0$.",
+     "steps": [
+      "Write $S_1 + \\lambda S_2 = 0$: $(1 + \\lambda)(x^2 + y^2) - 6x - 4\\lambda y = 0$.",
+      "Centre is $\\left(\\frac{3}{1 + \\lambda},\\ \\frac{2\\lambda}{1 + \\lambda}\\right)$. Put into $2x - 3y + 12 = 0$:",
+      "$$\\frac{6}{1 + \\lambda} - \\frac{6\\lambda}{1 + \\lambda} + 12 = 0 \\implies 6 - 6\\lambda + 12 + 12\\lambda = 0 \\implies \\lambda = -3$$",
+      "Substitute $\\lambda = -3$: $$-2(x^2 + y^2) - 6x + 12y = 0 \\implies x^2 + y^2 + 3x - 6y = 0$$"
+     ],
+     "answer": "$x^2 + y^2 + 3x - 6y = 0$"
+    }
+   ]
+  }
+,
+  {
+   "id": "parabola-standard",
+   "title": "Parabola: definition, standard forms and shifted or tilted parabolas",
+   "summary": "Focus–directrix equation, four standard orientations, latus rectum, shifted vertices, tilted axes and mirror images.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Parabola",
+     "text": "A parabola is the locus of a point $P$ equidistant from a fixed point $S$ (**focus**) and a fixed line $L$ (**directrix**, not through $S$): $SP = PM$ ($e = 1$). The **axis** passes through $S$ perpendicular to $L$, and the **vertex** $V$ is the midpoint of the perpendicular from $S$ to $L$."
+    },
+    {
+     "type": "definition",
+     "term": "Latus rectum",
+     "text": "The chord passing through the focus and perpendicular to the axis of the parabola. Its length is always ==$4a$==, where $a = VS$ is the distance between vertex and focus."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Equation ($a > 0$)",
+      "Focus / Directrix",
+      "Axis / Opens",
+      "LR endpoints"
+     ],
+     "rows": [
+      [
+       "$y^2 = 4ax$",
+       "$(a, 0)$, $x = -a$",
+       "$y = 0$, right",
+       "$(a, \\pm 2a)$"
+      ],
+      [
+       "$y^2 = -4ax$",
+       "$(-a, 0)$, $x = a$",
+       "$y = 0$, left",
+       "$(-a, \\pm 2a)$"
+      ],
+      [
+       "$x^2 = 4ay$",
+       "$(0, a)$, $y = -a$",
+       "$x = 0$, up",
+       "$(\\pm 2a, a)$"
+      ],
+      [
+       "$x^2 = -4ay$",
+       "$(0, -a)$, $y = a$",
+       "$x = 0$, down",
+       "$(\\pm 2a, -a)$"
+      ]
+     ],
+     "caption": "Four standard parabolas with vertex at the origin O(0, 0) and latus rectum 4a."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"240\" y1=\"10\" x2=\"240\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4,4\" /><line x1=\"10\" y1=\"130\" x2=\"470\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4,4\" /><line x1=\"85\" y1=\"25\" x2=\"85\" y2=\"105\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 135,25 Q 55,65 135,105\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"95\" cy=\"65\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"105\" cy=\"65\" r=\"3\" fill=\"#db2777\" /><text x=\"162\" y=\"68\" font-size=\"14\" fill=\"#4f46e5\">y² = 4ax</text><text x=\"102\" y=\"54\" font-size=\"14\" fill=\"#db2777\">S</text><line x1=\"395\" y1=\"25\" x2=\"395\" y2=\"105\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 345,25 Q 425,65 345,105\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"385\" cy=\"65\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"375\" cy=\"65\" r=\"3\" fill=\"#db2777\" /><text x=\"255\" y=\"68\" font-size=\"14\" fill=\"#0284c7\">y² = −4ax</text><text x=\"368\" y=\"54\" font-size=\"14\" fill=\"#db2777\">S</text><line x1=\"75\" y1=\"235\" x2=\"155\" y2=\"235\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 75,185 Q 115,265 155,185\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"115\" cy=\"225\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"115\" cy=\"215\" r=\"3\" fill=\"#db2777\" /><text x=\"164\" y=\"196\" font-size=\"14\" fill=\"#059669\">x² = 4ay</text><text x=\"124\" y=\"216\" font-size=\"14\" fill=\"#db2777\">S</text><line x1=\"315\" y1=\"165\" x2=\"395\" y2=\"165\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 315,215 Q 355,135 395,215\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><circle cx=\"355\" cy=\"175\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"355\" cy=\"185\" r=\"3\" fill=\"#db2777\" /><text x=\"246\" y=\"202\" font-size=\"14\" fill=\"#7c3aed\">x² = −4ay</text><text x=\"364\" y=\"190\" font-size=\"14\" fill=\"#db2777\">S</text></svg>",
+     "caption": "The four standard orientations of a parabola with vertex V (dark), focus S (pink), and directrix (amber dashed).",
+     "alt": "Four standard parabola orientations opening right, left, up, and down with vertices, foci, and directrices."
+    },
+    {
+     "type": "formula",
+     "label": "Shifted parabolas with vertex (h, k)",
+     "tex": "\\begin{gathered} (y - k)^2 = \\pm 4a(x - h) \\\\[4pt] (x - h)^2 = \\pm 4a(y - k) \\end{gathered}",
+     "note": "Any quadratic $y = Ax^2 + Bx + C$ ($A \\ne 0$) is a vertical parabola with latus rectum $= 1/|A|$; similarly $x = Ay^2 + By + C$ has horizontal axis and latus rectum $= 1/|A|$."
+    },
+    {
+     "type": "text",
+     "text": "**General (tilted) parabola:** When the focus $S(x_0, y_0)$ and directrix $lx + my + n = 0$ are not parallel to the axes, apply $SP^2 = PM^2$ directly:"
+    },
+    {
+     "type": "formula",
+     "label": "Focus–directrix equation and vertex-to-focus shortcut",
+     "tex": "\\begin{gathered} (x - x_0)^2 + (y - y_0)^2 = \\frac{(lx + my + n)^2}{l^2 + m^2} \\\\[4pt] \\text{LR} = 2\\cdot d(S, L) = 4\\cdot d(V, L) \\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Given vertex V and directrix L",
+     "text": "You do not need to rotate axes! Compute $a = d(V, L)$ so $\\text{LR} = 4a$ at once. Find the foot $Z$ of the perpendicular from $V$ to $L$; since $V$ is the midpoint of $SZ$, the **focus is $S = 2V - Z$**, and then write $SP^2 = PM^2$. To find the **mirror image** of a parabola in a line, reflect its focus and directrix in that line."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "Position of $(x_1, y_1)$ relative to $y^2 = 4ax$: compute $S_1 = y_1^2 - 4ax_1$. It lies **inside** (focus side) if $S_1 < 0$, **on** if $S_1 = 0$, and **outside** if $S_1 > 0$."
+    },
+    {
+     "type": "example",
+     "title": "Equation and latus rectum from vertex and directrix",
+     "question": "Find the latus rectum and focus of the parabola with vertex $V(2, -1)$ and directrix $4x - 3y = 21$.",
+     "steps": [
+      "Distance from $V(2, -1)$ to $4x - 3y - 21 = 0$: $$a = \\frac{|4(2) - 3(-1) - 21|}{\\sqrt{4^2 + (-3)^2}} = \\frac{10}{5} = 2$$",
+      "Length of latus rectum $= 4a = 8$.",
+      "Foot $Z(x_Z, y_Z)$ of perpendicular from $V$ onto $4x - 3y - 21 = 0$: $$\\frac{x_Z - 2}{4} = \\frac{y_Z + 1}{-3} = -\\frac{8 + 3 - 21}{25} = \\frac{2}{5}$$",
+      "Hence $Z = \\left(\\frac{18}{5}, -\\frac{11}{5}\\right)$, and the focus is $$S = 2V - Z = \\left(4 - \\frac{18}{5},\\ -2 + \\frac{11}{5}\\right) = \\left(\\frac{2}{5},\\ \\frac{1}{5}\\right)$$"
+     ],
+     "answer": "Latus rectum $= 8$; focus $= \\left(\\frac{2}{5}, \\frac{1}{5}\\right)$"
+    },
+    {
+     "type": "example",
+     "title": "Shifted parabola and maximum distance to a circle",
+     "question": "Find the maximum distance of a moving point $P$ on $x^2 + y^2 - 6x - 8y + 21 = 0$ from the vertex of $x^2 + 6x + y + 13 = 0$.",
+     "steps": [
+      "Circle: $(x - 3)^2 + (y - 4)^2 = 4$, so centre $C = (3, 4)$ and radius $r = 2$.",
+      "Parabola: $(x + 3)^2 = -(y + 4)$, so vertex $V = (-3, -4)$.",
+      "$CV = \\sqrt{6^2 + 8^2} = 10$.",
+      "Maximum distance from $V$ to $P$ on circle $= CV + r = 10 + 2 = 12$."
+     ],
+     "answer": "$12$"
+    }
+   ]
+  },
+  {
+   "id": "parabola-chords",
+   "title": "Parabola: parametric form, focal chords and inscribed figures",
+   "summary": "Parametric point (at², 2at), focal chord theorems (t₁t₂ = −1, HM, focal circles), T = S₁ chords and 90° vertex chords.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "On $y^2 = 4ax$, every point is given by a single real parameter $t$: $P(at^2, 2at)$. Its **focal distance** is $SP = x_P + a = a(1 + t^2)$."
+    },
+    {
+     "type": "formula",
+     "label": "Chord joining parameters t₁ and t₂",
+     "tex": "\\begin{gathered} (t_1 + t_2)\\,y = 2x + 2a\\,t_1 t_2 \\\\[4pt] \\text{Meets } x\\text{-axis at } (-a\\,t_1 t_2,\\, 0) \\end{gathered}",
+     "note": "For $x^2 = 4ay$, parameterise as $(2at, at^2)$; the chord is $(t_1 + t_2)x = 2y + 2a t_1 t_2$."
+    },
+    {
+     "type": "text",
+     "text": "Setting $(-a t_1 t_2, 0) = (a, 0)$ forces ==$t_1 t_2 = -1$== whenever $PQ$ is a **focal chord**. From this single relation, every JEE focal-chord identity follows."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"110\" y1=\"16\" x2=\"110\" y2=\"254\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\" /><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"254\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"135\" x2=\"254\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 230,31.1 Q 50,135 230,238.9\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"180.4\" cy=\"110\" r=\"70.4\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"188.75\" cy=\"90\" r=\"48.75\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"207.5\" y1=\"45\" x2=\"153.3\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"140\" cy=\"135\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"170\" cy=\"135\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"207.5\" cy=\"45\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"153.3\" cy=\"175\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"110\" cy=\"110\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"140\" cy=\"90\" r=\"3.5\" fill=\"#059669\" /><text x=\"215\" y=\"46\" font-size=\"15\" fill=\"#db2777\">P(t)</text><text x=\"148\" y=\"196\" font-size=\"15\" fill=\"#db2777\" text-anchor=\"end\">Q(−1/t)</text><text x=\"177\" y=\"148\" font-size=\"15\" fill=\"#db2777\">S</text><text x=\"126\" y=\"151\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"102\" y=\"28\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"end\">x = −a</text><text x=\"264\" y=\"72\" font-size=\"14\" fill=\"#0284c7\">Circle on PQ</text><text x=\"264\" y=\"90\" font-size=\"14\" fill=\"#0284c7\">touches x = −a</text><text x=\"264\" y=\"156\" font-size=\"14\" fill=\"#059669\">Circle on PS</text><text x=\"264\" y=\"174\" font-size=\"14\" fill=\"#059669\">touches y-axis</text></svg>",
+     "caption": "Focal chord PQ (t₁t₂ = −1): circle on diameter PQ touches the directrix; circle on diameter PS touches the tangent at vertex.",
+     "alt": "Parabola y^2 = 4ax showing focal chord PQ, circle with diameter PQ touching directrix x=-a, and circle with diameter PS touching the y-axis."
+    },
+    {
+     "type": "formula",
+     "label": "Focal chord identities (y² = 4ax)",
+     "tex": "\\begin{gathered} t_1 t_2 = -1 \\\\[4pt] PQ = a\\left(t + \\frac{1}{t}\\right)^2 = \\frac{4a}{\\sin^2\\alpha} \\\\[4pt] \\frac{1}{SP} + \\frac{1}{SQ} = \\frac{1}{a} \\\\[4pt] SP \\cdot SQ = a \\cdot PQ \\end{gathered}",
+     "note": "$\\alpha$ is the angle the focal chord makes with the axis. Minimum focal chord length $= 4a$ (latus rectum). Notice $2a$ (semi-latus rectum) is the harmonic mean of $SP$ and $SQ$."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Tangents at ends of a focal chord** intersect at **right angles on the directrix** at $\\big(-a,\\ a(t - 1/t)\\big)$.",
+      "The **circle with focal chord $PQ$ as diameter** touches the directrix $x = -a$.",
+      "The **circle with focal radius $PS$ as diameter** touches the tangent at vertex ($y$-axis) at $(0, at)$.",
+      "If $M, N$ are the feet of perpendiculars from $P, Q$ on the directrix, $PM + QN = PQ$ and $\\text{Area}(PQMN) = a^2\\left|t + \\dfrac{1}{t}\\right|^3$."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Midpoint chord (T = S₁) and 90° chords",
+     "tex": "\\begin{gathered} \\text{Midpoint } (x_1, y_1):\\; y y_1 - 2a(x + x_1) = y_1^2 - 4a x_1 \\\\[4pt] \\angle POQ = 90^\\circ \\text{ at vertex } O \\iff t_1 t_2 = -4 \\;\\Longrightarrow\\; \\text{chord passes through } (4a, 0) \\\\[4pt] \\angle QPR = 90^\\circ \\text{ at } P(t_0) \\iff (t_0 + t_1)(t_0 + t_2) = -4 \\;\\Longrightarrow\\; QR \\text{ passes through } (x_0 + 4a,\\, -y_0) \\end{gathered}",
+     "note": "Here $(x_0 + 4a,\\, -y_0) = \\big(a(t_0^2 + 4),\\, -2at_0\\big)$ is the Frégier point of $P$; setting $t_0 = 0$ gives $(4a, 0)$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Standard inscribed triangles and rectangles",
+     "text": "1. **Equilateral triangle** with vertex at $O(0,0)$ in $y^2 = 4ax$: side $= 8a\\sqrt{3}$, area $= 48\\sqrt{3}\\,a^2$.\n2. **Max area of $\\triangle AXB$** on arc $AOB$: tangent at $X$ is parallel to $AB$, i.e. $t_X = \\frac{t_A + t_B}{2}$.\n3. **Max inscribed rectangle** (e.g. under $y = k - x^2$): set $A'(x) = 0$ for $A(x) = 2x(k - x^2)$, giving height $\\frac{2}{3}k$."
+    },
+    {
+     "type": "example",
+     "title": "Focal chord product and diameter circle",
+     "question": "Let $PQ$ be a focal chord of $y^2 = 12x$ such that $SP \\cdot SQ = \\frac{147}{4}$. Find the length $PQ$ and the centre of the circle on $PQ$ as diameter.",
+     "steps": [
+      "Here $4a = 12 \\implies a = 3$. Using $SP \\cdot SQ = a \\cdot PQ$: $PQ = \\frac{147}{12} = \\frac{49}{4}$.",
+      "Also $PQ = 3(t + 1/t)^2 = \\frac{49}{4} \\implies (t + 1/t)^2 = \\frac{49}{12}$.",
+      "Midpoint abscissa: $$x_C = \\frac{a}{2}\\left(t^2 + \\frac{1}{t^2}\\right) = \\frac{3}{2}\\left(\\frac{49}{12} - 2\\right) = \\frac{25}{8}$$",
+      "From $(t - 1/t)^2 = \\frac{49}{12} - 4 = \\frac{1}{12}$: $$y_C = a\\left(t - \\frac{1}{t}\\right) = \\pm\\frac{3}{2\\sqrt{3}} = \\pm\\frac{\\sqrt{3}}{2}$$"
+     ],
+     "answer": "$PQ = \\frac{49}{4}$; centre $= \\left(\\frac{25}{8},\\ \\pm\\frac{\\sqrt{3}}{2}\\right)$"
+    },
+    {
+     "type": "example",
+     "title": "Ratio at focus and trapezium on directrix",
+     "question": "Let $P(4, 4\\sqrt{3})$ lie on $y^2 = 4ax$ and $PQ$ be a focal chord. If $M, N$ are feet of perpendiculars from $P, Q$ on the directrix, find $SP : SQ$ and the area of trapezium $PQMN$.",
+     "steps": [
+      "Plug $(4, 4\\sqrt{3})$ into $y^2 = 4ax$: $48 = 16a \\implies a = 3$.",
+      "$SP = 4 + 3 = 7$. From $\\frac{1}{SP} + \\frac{1}{SQ} = \\frac{1}{3}$: $$\\frac{1}{SQ} = \\frac{1}{3} - \\frac{1}{7} = \\frac{4}{21} \\implies SQ = \\frac{21}{4}$$",
+      "Ratio $SP : SQ = 4 : 3$, and $PQ = 7 + \\frac{21}{4} = \\frac{49}{4}$.",
+      "At $P$, $6t = 4\\sqrt{3} \\implies t = \\frac{2}{\\sqrt{3}}$, so $y_Q = -\\frac{6}{t} = -3\\sqrt{3}$ and $MN = 7\\sqrt{3}$.",
+      "Trapezium area: $$\\text{Area}(PQMN) = \\frac{1}{2}\\cdot\\frac{49}{4}\\cdot 7\\sqrt{3} = \\frac{343\\sqrt{3}}{8}$$"
+     ],
+     "answer": "$SP : SQ = 4 : 3$; area $= \\frac{343\\sqrt{3}}{8}$"
+    },
+    {
+     "type": "example",
+     "title": "Locus of midpoint of 90° vertex chord",
+     "question": "Chords $OP$ and $OQ$ of $y^2 = 4x$ are perpendicular at the vertex $O(0, 0)$. Find the locus of the midpoint $M(h, k)$ of $PQ$.",
+     "steps": [
+      "Here $a = 1$. Since $OP \\perp OQ$, $t_1 t_2 = -4$.",
+      "Midpoint coordinates: $h = \\frac{t_1^2 + t_2^2}{2}$ and $k = t_1 + t_2$.",
+      "$2h = (t_1 + t_2)^2 - 2 t_1 t_2 = k^2 - 2(-4) = k^2 + 8$."
+     ],
+     "answer": "$y^2 = 2(x - 4)$ (parabola of latus rectum $2$)"
+    },
+    {
+     "type": "example",
+     "title": "Right-angled triangle inscribed at a non-vertex point",
+     "question": "Let $\\triangle ABC$ be a variable right-angled triangle inscribed in $y^2 = 16x$ with its right angle at $B(4, 8)$. Find the fixed point through which $AC$ always passes and the latus rectum of the centroid locus of $\\triangle ABC$.",
+     "steps": [
+      "Here $4a = 16 \\implies a = 4$, and $B(4, 8)$ has parameter $t_0 = \\frac{8}{2(4)} = 1$.",
+      "By the $90^\\circ$ chord rule at $P(t_0)$, $AC$ passes through $(x_0 + 4a,\\, -y_0) = (4 + 16,\\, -8) = (20, -8)$.",
+      "Let $A(4t_1^2, 8t_1)$ and $C(4t_2^2, 8t_2)$. From $(1 + t_1)(1 + t_2) = -4$, we get $t_1 t_2 = -5 - s$ where $s = t_1 + t_2$.",
+      "For centroid $G(h, k)$: $3k = 8(1 + s) \\implies 1 + s = \\frac{3k}{8}$, and $$3h = 4\\big(1 + s^2 - 2t_1 t_2\\big) = 4\\big((1 + s)^2 + 10\\big) = \\frac{9k^2}{16} + 40$$",
+      "Rewrite as $y^2 = \\frac{16}{3}\\left(x - \\frac{40}{3}\\right)$, giving latus rectum $= \\frac{16}{3}$."
+     ],
+     "answer": "Fixed point $(20, -8)$; latus rectum $= \\frac{16}{3}$"
+    }
+   ]
+  },
+  {
+   "id": "parabola-tangents",
+   "title": "Tangents to a parabola and geometric properties",
+   "summary": "Point, parametric and slope tangents (for both y²=4ax and x²=4ay), intersection of tangents, directrix and optical properties.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Substituting $y = mx + c$ into $y^2 = 4ax$ gives $m^2 x^2 + 2(mc - 2a)x + c^2 = 0$. Zero discriminant requires $4(mc - 2a)^2 - 4m^2 c^2 = 0$, which collapses cleanly to ==$c = a/m$== ($m \\ne 0$)."
+    },
+    {
+     "type": "formula",
+     "label": "Tangent equations to y² = 4ax",
+     "tex": "\\begin{gathered} \\text{Point form:}\\; y y_1 = 2a(x + x_1) \\\\[4pt] \\text{Parametric form:}\\; ty = x + at^2 \\\\[4pt] \\text{Slope form:}\\; y = mx + \\frac{a}{m} \\\\[4pt] \\text{Contact point:}\\; \\left(\\frac{a}{m^2},\\, \\frac{2a}{m}\\right) \\end{gathered}",
+     "note": "For $x^2 = 4ay$: point form is $x x_1 = 2a(y + y_1)$, parametric at $(2at, at^2)$ is $tx = y + at^2$, and slope form is $y = mx - am^2$ (contact $(2am, am^2)$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never use $c = a/m$ blindly for $x^2 = 4ay$! When $x$ and $y$ swap roles, the slope tangent to $x^2 = 4ay$ is ==$y = mx - am^2$== (or $x = y\\cot\\theta + a\\tan\\theta$)."
+    },
+    {
+     "type": "formula",
+     "label": "Intersection of tangents, chord of contact and director line",
+     "tex": "\\begin{gathered} \\text{Tangents at } t_1, t_2 \\text{ meet at } \\big(a t_1 t_2,\\, a(t_1 + t_2)\\big) \\\\[4pt] \\text{Chord of contact: } T = 0 \\\\[4pt] \\text{Pair of tangents: } SS_1 = T^2 \\\\[4pt] \\text{Director line (} 90^\\circ \\text{ tangents): } x = -a \\end{gathered}",
+     "note": "For $t_1, t_2$, the abscissa of intersection is the GM of $x_1, x_2$ (with sign) and the ordinate is the AM of $y_1, y_2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"parabola-tangents-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#059669\" /></marker></defs><line x1=\"110\" y1=\"16\" x2=\"110\" y2=\"250\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"55\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 230,51.1 Q 50,155 230,258.9\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"75\" y1=\"173.1\" x2=\"260\" y2=\"19\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"183.2\" y1=\"83\" x2=\"258.2\" y2=\"173\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"170\" y1=\"155\" x2=\"183.2\" y2=\"83\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><line x1=\"170\" y1=\"155\" x2=\"140\" y2=\"119\" stroke=\"#7c3aed\" stroke-width=\"1.5\" /><line x1=\"183.2\" y1=\"83\" x2=\"300\" y2=\"83\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#parabola-tangents-arrow)\" /><circle cx=\"140\" cy=\"155\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"170\" cy=\"155\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"183.2\" cy=\"83\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"96.8\" cy=\"155\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"243.2\" cy=\"155\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"140\" cy=\"119\" r=\"3.5\" fill=\"#7c3aed\" /><text x=\"128\" y=\"172\" font-size=\"15\" fill=\"#0f172a\">A</text><text x=\"166\" y=\"172\" font-size=\"15\" fill=\"#db2777\">S</text><text x=\"88\" y=\"172\" font-size=\"15\" fill=\"#db2777\">T</text><text x=\"247\" y=\"147\" font-size=\"15\" fill=\"#0284c7\">G</text><text x=\"127\" y=\"116\" font-size=\"15\" fill=\"#7c3aed\">Y</text><text x=\"180\" y=\"68\" font-size=\"15\" fill=\"#0f172a\">P(t)</text><text x=\"308\" y=\"88\" font-size=\"14\" fill=\"#059669\">Reflected ray</text><text x=\"325\" y=\"190\" font-size=\"14\" fill=\"#0f172a\">ST = SP = SG</text><text x=\"325\" y=\"212\" font-size=\"14\" fill=\"#7c3aed\">SY² = SA · SP</text></svg>",
+     "caption": "Tangent PT, normal PG, focal perpendicular SY on the tangent at vertex x = 0, and equal distances ST = SP = SG.",
+     "alt": "Parabola showing tangent at P meeting x-axis at T and y-axis at Y, normal meeting x-axis at G, focus S, and reflected ray parallel to axis."
+    },
+    {
+     "type": "list",
+     "title": "High-yield geometric properties of parabola tangents",
+     "items": [
+      "**Subtangent** $= 2x_1$ (bisected at vertex $A$); **subnormal** $= 2a$ (constant for all points).",
+      "**Equal focal distances:** $ST = SP = SG = x_1 + a$. Hence the circle passing through $P, T, G$ has **centre at focus $S$** and radius $SP$.",
+      "**Foot of focal perpendicular** $Y$ from $S$ onto any tangent lies on the **tangent at vertex** ($x = 0$), and $SY^2 = SA\\cdot SP$ ($SA = a$).",
+      "**Reflection property:** Tangent (and normal) at $P$ bisect the angles between focal ray $SP$ and a line parallel to the axis.",
+      "**Triangle of three tangents** at $t_1, t_2, t_3$ has area $$\\frac{a^2}{2}|(t_1-t_2)(t_2-t_3)(t_3-t_1)| = \\frac{1}{2}\\text{Area}(\\triangle P_1 P_2 P_3)$$ and its **orthocentre lies on the directrix**."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Intersection of tangents from ordinate ratio",
+     "question": "The ordinates of $P$ and $Q$ on the parabola with focus $(3, 0)$ and directrix $x = -3$ are in the ratio $3 : 1$. If $R(\\alpha, \\beta)$ is the intersection of tangents at $P$ and $Q$, find $\\dfrac{\\beta^2}{\\alpha}$.",
+     "steps": [
+      "Here $a = 3$, parabola $y^2 = 12x$. Let $P$ and $Q$ have parameters $3t$ and $t$ (ordinates $6at$ and $2at$, ratio $3:1$).",
+      "Intersection $R(\\alpha, \\beta) = \\big(a(3t)(t),\\ a(3t + t)\\big) = (9t^2,\\ 12t)$.",
+      "$\\dfrac{\\beta^2}{\\alpha} = \\dfrac{144 t^2}{9 t^2} = 16$."
+     ],
+     "answer": "$16$"
+    },
+    {
+     "type": "example",
+     "title": "Tangent to x² = 4ay at given angle",
+     "question": "Find the equation of the tangent to $x^2 = 8y$ making an angle $\\theta$ with the positive $x$-axis.",
+     "steps": [
+      "Compare with $x^2 = 4ay$: $4a = 8 \\implies a = 2$, and slope $m = \\tan\\theta$.",
+      "Slope tangent to $x^2 = 4ay$ is $y = mx - am^2 = x\\tan\\theta - 2\\tan^2\\theta$.",
+      "Divide by $\\tan\\theta$: $x = y\\cot\\theta + 2\\tan\\theta$."
+     ],
+     "answer": "$x = y\\cot\\theta + 2\\tan\\theta$"
+    },
+    {
+     "type": "example",
+     "title": "Circle through P, A, B on the parabola axis",
+     "question": "Tangent and normal at $P(16, 16)$ on $y^2 = 16x$ meet the $x$-axis at $A$ and $B$. If $C$ is the centre of the circle through $P, A, B$, find $\\tan(\\angle CPB)$.",
+     "steps": [
+      "Here $4a = 16 \\implies a = 4$ and focus $S = (4, 0)$.",
+      "Since $\\angle APB = 90^\\circ$, $AB$ is a diameter of the circle through $P, A, B$, so its centre is $C = S = (4, 0)$ (verify: $A = (-16, 0)$, $B = (16 + 8, 0) = (24, 0)$, midpoint $(4, 0)$).",
+      "Slope of $CP$: $m_1 = \\frac{16}{12} = \\frac{4}{3}$; slope of $PB$: $m_2 = \\frac{-16}{8} = -2$.",
+      "Angle between lines: $$\\tan(\\angle CPB) = \\left|\\frac{4/3 - (-2)}{1 + (4/3)(-2)}\\right| = \\left|\\frac{10/3}{-5/3}\\right| = 2$$"
+     ],
+     "answer": "$2$"
+    }
+   ]
+  },
+  {
+   "id": "parabola-normals",
+   "title": "Normals to a parabola, co-normal points and shortest distance",
+   "summary": "All normal forms, normal re-intersection t₂ = −t₁ − 2/t₁, three co-normal points (h > 2a) and shortest distance along common normal.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Normal equations to y² = 4ax",
+     "tex": "\\begin{gathered} \\text{Point form:}\\; y - y_1 = -\\frac{y_1}{2a}(x - x_1) \\\\[4pt] \\text{Parametric form:}\\; y + tx = 2at + at^3 \\\\[4pt] \\text{Slope form:}\\; y = mx - 2am - am^3 \\\\[4pt] \\text{Foot of normal:}\\; (am^2,\\, -2am) \\end{gathered}",
+     "note": "Notice $m = -t$. For $x^2 = 4ay$, the slope normal is $y = mx + 2a + \\frac{a}{m^2}$ with foot $\\left(-\\frac{2a}{m},\\, \\frac{a}{m^2}\\right)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"135\" x2=\"265\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"75\" y1=\"18\" x2=\"75\" y2=\"245\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 245,37.4 Q -95,135 245,232.6\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"53\" cy=\"71\" r=\"22\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"53\" y1=\"71\" x2=\"201\" y2=\"219\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"53\" cy=\"71\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"68.6\" cy=\"86.6\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"89\" cy=\"107\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"201\" cy=\"219\" r=\"4\" fill=\"#db2777\" /><circle cx=\"75\" cy=\"135\" r=\"3\" fill=\"#0f172a\" /><text x=\"34\" y=\"68\" font-size=\"15\" fill=\"#0284c7\">C</text><text x=\"96\" y=\"100\" font-size=\"15\" fill=\"#0f172a\">P(t₁)</text><text x=\"210\" y=\"222\" font-size=\"15\" fill=\"#db2777\">Q(t₂)</text><text x=\"58\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"270\" y=\"76\" font-size=\"14\" fill=\"#db2777\">Normal chord:</text><text x=\"270\" y=\"96\" font-size=\"14\" fill=\"#db2777\">t₂ = −t₁ − 2/t₁</text><text x=\"270\" y=\"130\" font-size=\"14\" fill=\"#059669\">Shortest distance:</text><text x=\"270\" y=\"150\" font-size=\"14\" fill=\"#059669\">d_min = CP − r</text></svg>",
+     "caption": "Normal at P(t₁) re-meets the parabola at Q(t₂ = −t₁ − 2/t₁); extending it outward through circle centre C gives shortest distance CP − r.",
+     "alt": "Parabola with normal line through external circle centre C, nearest point P(t1), and second intersection Q(t2)."
+    },
+    {
+     "type": "formula",
+     "label": "Normal re-intersection and co-normal cubic",
+     "tex": "\\begin{gathered} t_2 = -t_1 - \\frac{2}{t_1} \\\\[4pt] \\text{Co-normal cubic from } (h, k):\\; am^3 + (2a - h)m + k = 0 \\end{gathered}",
+     "note": "Three feet of normals from $(h, k)$ satisfy $m_1 + m_2 + m_3 = 0$, so ==$y_1 + y_2 + y_3 = 0$== (their centroid lies on the axis $y = 0$)."
+    },
+    {
+     "type": "list",
+     "items": [
+      "From $(h, 0)$ on the axis, $m = 0$ is always one normal; **three distinct real normals** exist iff ==$h > 2a$== (more generally from $(h, k)$, $27ak^2 < 4(h - 2a)^3$).",
+      "A normal chord at $t_1$ subtends $90^\\circ$ at the vertex iff $t_1 t_2 = -4 \\iff t_1^2 = 2$; this also gives the **shortest normal chord**, of length $6\\sqrt{3}\\,a$.",
+      "**Shortest distance** between a point $C$ (or circle centred at $C$) and a parabola is always measured along the **normal passing through $C$**.",
+      "A circle touching a parabola at $P(x_1, y_1)$ shares its tangent $L = 0$ at $P$; write the circle immediately as ==$(x - x_1)^2 + (y - y_1)^2 + \\lambda L = 0$== (its centre also lies on the normal at $P$).",
+      "For a **common normal** (other than the axis $m = 0$) to two parabolas, equate the $y$-intercepts of their slope-form normals and require a positive root $m^2 > 0$."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Normal re-intersection on a shifted vertical parabola",
+     "question": "A parabola has vertex $(1/2, 3/4)$ and directrix $y = 1/2$. It meets $x = -1/2$ at $P$, and the normal at $P$ meets the parabola again at $Q$. Find $(PQ)^2$.",
+     "steps": [
+      "The axis is $x = 1/2$ and vertex is $1/4$ unit above $y = 1/2$, so $a = \\frac{1}{4}$ and $(x - 1/2)^2 = y - 3/4$.",
+      "Put $X = x - \\frac{1}{2},\\ Y = y - \\frac{3}{4}$, giving $X^2 = Y$. At $x = -1/2$, $X_P = -1, Y_P = 1$.",
+      "Using $X = 2at = \\frac{t}{2}$: $t_1 = -2$. Then $t_2 = -t_1 - \\frac{2}{t_1} = 2 + 1 = 3$.",
+      "At $Q$: $X_Q = \\frac{3}{2},\\ Y_Q = \\frac{9}{4}$.",
+      "Compute $(PQ)^2$: $$(PQ)^2 = \\left(\\frac{3}{2} + 1\\right)^2 + \\left(\\frac{9}{4} - 1\\right)^2 = \\frac{25}{4} + \\frac{25}{16} = \\frac{125}{16}$$"
+     ],
+     "answer": "$(PQ)^2 = \\frac{125}{16}$"
+    },
+    {
+     "type": "example",
+     "title": "Three distinct normals from the axis",
+     "question": "If three distinct normals drawn to $y^2 = 2x$ pass through $(h, 0)$ ($h \\ne 0$), find the condition on $h$.",
+     "steps": [
+      "Compare with $y^2 = 4ax$: $4a = 2 \\implies a = \\frac{1}{2}$.",
+      "Normal cubic from $(h, 0)$: $$\\frac{1}{2}m^3 + (1 - h)m = 0 \\implies m\\big(m^2 - 2(h - 1)\\big) = 0$$",
+      "Three distinct real roots require $h - 1 > 0$, i.e. $h > 1$ (matching $h > 2a$)."
+     ],
+     "answer": "$h > 1$"
+    },
+    {
+     "type": "example",
+     "title": "Shortest distance between a circle and a parabola",
+     "question": "Find the shortest distance between $y^2 = 8x$ and $x^2 + y^2 + 12y + 35 = 0$.",
+     "steps": [
+      "Parabola $y^2 = 8x$ has $a = 2$. Circle: $x^2 + (y + 6)^2 = 1$, centre $C(0, -6)$, radius $r = 1$.",
+      "Normal to $y^2 = 8x$ at $(2t^2, 4t)$ is $y + tx = 4t + 2t^3$. Pass it through $C(0, -6)$: $$2t^3 + 4t + 6 = 0 \\implies (t + 1)(t^2 - t + 3) = 0$$",
+      "The only real root is $t = -1$, giving nearest point $P = (2, -4)$.",
+      "$CP = \\sqrt{2^2 + 2^2} = 2\\sqrt{2}$, so shortest distance $= 2\\sqrt{2} - 1$."
+     ],
+     "answer": "$2\\sqrt{2} - 1$"
+    }
+   ]
+  },
+  {
+   "id": "ellipse-standard",
+   "title": "Ellipse: definition, standard equations and focal properties",
+   "summary": "Sum-of-distances definition, horizontal vs vertical forms, focal distances, focal triangle and area formulas.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Ellipse",
+     "text": "An ellipse is the set of all points $P$ in a plane the sum of whose distances from two fixed points $F_1, F_2$ (**foci**) is a constant $2a$ ($2a > F_1 F_2 = 2c$)."
+    },
+    {
+     "type": "text",
+     "text": "Putting the foci at $(\\pm c, 0)$ gives $$\\sqrt{(x+c)^2+y^2} + \\sqrt{(x-c)^2+y^2} = 2a$$ Defining $b > 0$ via ==$b^2 = a^2 - c^2$== yields the standard equation $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, which also satisfies $SP = e\\,PM$ with **eccentricity** $e = \\frac{c}{a} \\in (0, 1)$. In the complex plane, $|z - z_1| + |z - z_2| = 2a$ ($2a > |z_1 - z_2|$) is an ellipse with foci $z_1, z_2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ellipse-standard-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#64748b\" /></marker></defs><line x1=\"40\" y1=\"130\" x2=\"425\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#ellipse-standard-arrow)\" /><line x1=\"230\" y1=\"242\" x2=\"230\" y2=\"18\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#ellipse-standard-arrow)\" /><line x1=\"63.3\" y1=\"32\" x2=\"63.3\" y2=\"228\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"396.7\" y1=\"32\" x2=\"396.7\" y2=\"228\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><ellipse cx=\"230\" cy=\"130\" rx=\"100\" ry=\"80\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"290\" y1=\"66\" x2=\"290\" y2=\"194\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"170\" y1=\"130\" x2=\"180\" y2=\"60.7\" stroke=\"#db2777\" stroke-width=\"1.8\" /><line x1=\"290\" y1=\"130\" x2=\"180\" y2=\"60.7\" stroke=\"#db2777\" stroke-width=\"1.8\" /><circle cx=\"230\" cy=\"130\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"170\" cy=\"130\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"290\" cy=\"130\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"180\" cy=\"60.7\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"330\" cy=\"130\" r=\"3\" fill=\"#4f46e5\" /><circle cx=\"230\" cy=\"50\" r=\"3\" fill=\"#4f46e5\" /><text x=\"432\" y=\"135\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"238\" y=\"25\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"216\" y=\"148\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"170\" y=\"150\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">S′(−c,0)</text><text x=\"284\" y=\"150\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"end\">S(c,0)</text><text x=\"336\" y=\"118\" font-size=\"14\" fill=\"#4f46e5\">A(a,0)</text><text x=\"238\" y=\"43\" font-size=\"14\" fill=\"#4f46e5\">B(0,b)</text><text x=\"174\" y=\"50\" font-size=\"15\" fill=\"#0f172a\">P</text><text x=\"297\" y=\"108\" font-size=\"14\" fill=\"#059669\">LR</text><text x=\"63.3\" y=\"25\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"middle\">x = −a/e</text><text x=\"396.7\" y=\"25\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"middle\">x = a/e</text></svg>",
+     "caption": "Horizontal ellipse (a > b): foci S, S′ at (±ae, 0), directrices x = ±a/e, latus rectum 2b²/a, and SP + S′P = 2a.",
+     "alt": "Standard horizontal ellipse showing major and minor axes, foci S and S prime, directrices, latus rectum, and focal radii from P."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Horizontal (a > b): x²/a² + y²/b² = 1",
+      "points": [
+       "Major axis $2a$ ($x$-axis), minor $2b$ ($y$-axis)",
+       "Eccentricity: $e = \\sqrt{1 - b^2/a^2}$",
+       "Foci: $(\\pm ae,\\, 0)$; directrices: $x = \\pm a/e$",
+       "Latus rectum $= \\dfrac{2b^2}{a} = 2a(1 - e^2)$"
+      ]
+     },
+     "right": {
+      "title": "Vertical (a < b): x²/a² + y²/b² = 1",
+      "points": [
+       "Major axis $2b$ ($y$-axis), minor $2a$ ($x$-axis)",
+       "Eccentricity: $e = \\sqrt{1 - a^2/b^2}$",
+       "Foci: $(0,\\, \\pm be)$; directrices: $y = \\pm b/e$",
+       "Latus rectum $= \\dfrac{2a^2}{b} = 2b(1 - e^2)$"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Always check whether $a > b$ or $a < b$ **first**! In a vertical ellipse ($a < b$), the foci lie on the $y$-axis and the denominators swap roles in every formula. NCERT writes the vertical form as $\\frac{x^2}{b^2}+\\frac{y^2}{a^2}=1$ ($a>b$), while JEE problems frequently keep $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ with $a<b$."
+    },
+    {
+     "type": "text",
+     "text": "**NCERT special cases:** If $c = 0$ ($e = 0$), the foci merge at the centre and $a = b$, giving a **circle**. If $c = a$ ($e = 1$), then $b = 0$ and the ellipse collapses to the **line segment** joining the two foci."
+    },
+    {
+     "type": "formula",
+     "label": "Focal distances, focal triangle and area (a > b)",
+     "tex": "\\begin{gathered} SP = a - ex_1 \\\\[4pt] S'P = a + ex_1 \\\\[4pt] SP \\cdot S'P = a^2 - e^2 x_1^2 \\in [b^2,\\, a^2] \\\\[4pt] \\text{Area}(\\text{ellipse}) = \\pi a b \\\\[4pt] \\text{Area}(\\Delta PSS') = c|y_1| \\end{gathered}",
+     "note": "Perimeter of $\\Delta PSS' = 2a(1 + e)$. At minor-axis end $B(0, b)$, $\\angle S'BS = 90^\\circ \\iff b = c \\iff e = 1/\\sqrt{2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "For a shifted ellipse $\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1$, the centre is $(h, k)$ and the foci shift by $(+h, +k)$, while $2a, 2b, \\text{LR}, e$ and area $\\pi ab$ stay unchanged. **Max inscribed rectangle** (and **vertex rhombus**) both have area $2ab$, and the circle inscribed in the vertex rhombus (touching all four chords $\\pm\\frac{x}{a}\\pm\\frac{y}{b}=1$) has radius $r = \\dfrac{ab}{\\sqrt{a^2+b^2}}$, so $\\dfrac{1}{r^2} = \\dfrac{1}{a^2} + \\dfrac{1}{b^2}$."
+    },
+    {
+     "type": "example",
+     "title": "Vertical ellipse from eccentricity and a point",
+     "question": "An ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a < b$) passes through $(4, 3)$ and has eccentricity $\\frac{\\sqrt{5}}{3}$. Find the length of its latus rectum.",
+     "steps": [
+      "Since $a < b$: $$e^2 = 1 - \\frac{a^2}{b^2} = \\frac{5}{9} \\implies a^2 = \\frac{4}{9}b^2$$",
+      "Substitute $(4, 3)$: $$\\frac{16}{(4/9)b^2} + \\frac{9}{b^2} = 1 \\implies b^2 = 45,\\; a^2 = 20$$",
+      "Latus rectum $= \\dfrac{2a^2}{b} = \\dfrac{40}{3\\sqrt{5}} = \\dfrac{8\\sqrt{5}}{3}$."
+     ],
+     "answer": "$\\frac{8\\sqrt{5}}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Shifted vertical foci",
+     "question": "Find the latus rectum of the ellipse with foci $(2, 5)$ and $(2, -3)$ and eccentricity $\\frac{4}{5}$.",
+     "steps": [
+      "Foci lie on $x = 2$, so the major axis is vertical. Distance between foci $= 2be = 5 - (-3) = 8$.",
+      "Hence $be = 4$; with $e = \\frac{4}{5}$, $b = 5$.",
+      "$a^2 = b^2(1 - e^2) = 25\\left(1 - \\frac{16}{25}\\right) = 9$.",
+      "Latus rectum $= \\dfrac{2a^2}{b} = \\dfrac{18}{5}$."
+     ],
+     "answer": "$\\frac{18}{5}$"
+    },
+    {
+     "type": "example",
+     "title": "Minimum and maximum of SP · S′P",
+     "question": "If $S, S'$ are the foci of $\\frac{x^2}{18} + \\frac{y^2}{9} = 1$ and $P$ is a point on it, find $\\min(SP \\cdot S'P) + \\max(SP \\cdot S'P)$.",
+     "steps": [
+      "Here $a^2 = 18,\\ b^2 = 9$. For $P(x_1, y_1)$ on the ellipse: $$SP \\cdot S'P = (a - ex_1)(a + ex_1) = a^2 - e^2 x_1^2$$",
+      "Since $0 \\le x_1^2 \\le a^2$: minimum $= a^2(1 - e^2) = b^2 = 9$ and maximum $= a^2 = 18$.",
+      "Required sum $= 9 + 18 = 27$."
+     ],
+     "answer": "$27$"
+    }
+   ]
+  },
+  {
+   "id": "ellipse-auxiliary-chords",
+   "title": "Auxiliary circle, eccentric angle and chords of an ellipse",
+   "summary": "Parametric coordinates (a cos φ, b sin φ), eccentric vs polar angle, focal chords, T = S₁ midpoint chords and affine area scaling.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Auxiliary circle and eccentric angle",
+     "text": "The circle described on the major axis as diameter ($x^2 + y^2 = a^2$ for $a > b$) is the **auxiliary circle**. It is also the **circle of minimum area enclosing the ellipse**. If the ordinate $PN$ of a point $P$ on the ellipse is extended to meet this circle at $Q$ on the same side of the major axis, then $\\phi = \\angle AOQ$ is the **eccentric angle** of $P$, giving $P(a\\cos\\phi,\\, b\\sin\\phi)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ellipse-auxiliary-chords-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#64748b\" /></marker></defs><line x1=\"85\" y1=\"140\" x2=\"365\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#ellipse-auxiliary-chords-arrow)\" /><line x1=\"220\" y1=\"256\" x2=\"220\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#ellipse-auxiliary-chords-arrow)\" /><circle cx=\"220\" cy=\"140\" r=\"105\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-dasharray=\"5,4\" /><ellipse cx=\"220\" cy=\"140\" rx=\"105\" ry=\"63\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"287.5\" y1=\"59.6\" x2=\"287.5\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"220\" y1=\"140\" x2=\"287.5\" y2=\"59.6\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><line x1=\"220\" y1=\"140\" x2=\"287.5\" y2=\"91.7\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 250,140 A 30,30 0 0,0 239.3,117\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"220\" cy=\"140\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"287.5\" cy=\"59.6\" r=\"3.5\" fill=\"#0284c7\" /><circle cx=\"287.5\" cy=\"91.7\" r=\"4\" fill=\"#db2777\" /><circle cx=\"287.5\" cy=\"140\" r=\"3\" fill=\"#059669\" /><text x=\"206\" y=\"156\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"296\" y=\"56\" font-size=\"15\" fill=\"#0284c7\">Q(a cos φ, a sin φ)</text><text x=\"297\" y=\"96\" font-size=\"15\" fill=\"#db2777\">P(a cos φ, b sin φ)</text><text x=\"288\" y=\"157\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">N</text><text x=\"255\" y=\"128\" font-size=\"14\" fill=\"#0284c7\">φ</text><text x=\"18\" y=\"44\" font-size=\"14\" fill=\"#059669\">PN / QN = b / a</text><text x=\"18\" y=\"64\" font-size=\"14\" fill=\"#db2777\">tan θ = (b/a) tan φ</text></svg>",
+     "caption": "Auxiliary circle x² + y² = a² and eccentric angle φ of P(a cos φ, b sin φ). Notice φ ≠ polar angle θ.",
+     "alt": "Ellipse inside its auxiliary circle showing point Q on the circle directly above point P on the ellipse, with eccentric angle phi."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The eccentric angle $\\phi$ is **not** the angle $\\theta = \\angle AOP$ that $OP$ makes with the positive $x$-axis. Since $P = (a\\cos\\phi, b\\sin\\phi)$, they are linked by ==$\\tan\\theta = \\frac{b}{a}\\tan\\phi$==."
+    },
+    {
+     "type": "formula",
+     "label": "Chords of an ellipse",
+     "tex": "\\begin{gathered} \\text{Joining } \\alpha, \\beta:\\; \\frac{x}{a}\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right) + \\frac{y}{b}\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right) = \\cos\\left(\\frac{\\alpha-\\beta}{2}\\right) \\\\[4pt] \\text{Midpoint } (x_1, y_1)\\ (T = S_1):\\; \\frac{xx_1}{a^2} + \\frac{yy_1}{b^2} = \\frac{x_1^2}{a^2} + \\frac{y_1^2}{b^2} \\\\[4pt] \\text{Focal chord through } (ae, 0):\\; \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2} = \\frac{e - 1}{e + 1} \\end{gathered}"
+    },
+    {
+     "type": "formula",
+     "label": "Perpendicular chords through centre O and max inscribed triangle",
+     "tex": "\\begin{gathered} OP \\perp OQ \\;\\Longrightarrow\\; \\frac{1}{OP^2} + \\frac{1}{OQ^2} = \\frac{1}{a^2} + \\frac{1}{b^2} \\\\[4pt] \\text{Max inscribed } \\Delta \\text{ area} = \\frac{3\\sqrt{3}}{4}\\,a b \\end{gathered}",
+     "note": "By scaling $y \\mapsto \\frac{b}{a}y$ from the auxiliary circle, any inscribed triangle with eccentric angles spaced by $120^\\circ$ attains the maximum area $\\frac{3\\sqrt{3}}{4}ab$."
+    },
+    {
+     "type": "example",
+     "title": "Length of a chord from its midpoint",
+     "question": "Find the length of the chord of $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ whose midpoint is $\\left(\\sqrt{2},\\ \\frac{4}{3}\\right)$.",
+     "steps": [
+      "Chord via $T = S_1$: $$\\frac{\\sqrt{2}\\,x}{9} + \\frac{(4/3)\\,y}{4} = \\frac{2}{9} + \\frac{16/9}{4} = \\frac{2}{3} \\implies y = 2 - \\frac{\\sqrt{2}}{3}x$$",
+      "Substitute $y$ into $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$: $$\\frac{x^2}{9} + \\frac{1}{4}\\left(4 - \\frac{4\\sqrt{2}}{3}x + \\frac{2}{9}x^2\\right) = 1 \\implies \\frac{x^2}{6} - \\frac{\\sqrt{2}}{3}x = 0$$",
+      "Roots are $x = 0$ and $x = 2\\sqrt{2}$, so $|\\Delta x| = 2\\sqrt{2}$ and slope $m = -\\frac{\\sqrt{2}}{3}$.",
+      "Length: $$L = |\\Delta x|\\sqrt{1 + m^2} = 2\\sqrt{2}\\sqrt{1 + \\frac{2}{9}} = \\frac{2\\sqrt{22}}{3}$$"
+     ],
+     "answer": "$\\frac{2\\sqrt{22}}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Locus of midpoint of a focal chord",
+     "question": "An ellipse centred at the origin has directrix $x = 9$ and eccentricity $\\frac{1}{3}$. Find the locus of the midpoint of any chord passing through its positive focus.",
+     "steps": [
+      "From $\\frac{a}{e} = 9$ and $e = \\frac{1}{3}$: $a = 3,\\ b^2 = 8$, and focus $S = (1, 0)$.",
+      "Chord with midpoint $(h, k)$: $$\\frac{hx}{9} + \\frac{ky}{8} = \\frac{h^2}{9} + \\frac{k^2}{8}$$",
+      "Plug in $(1, 0)$: $$\\frac{h}{9} = \\frac{h^2}{9} + \\frac{k^2}{8} \\implies \\frac{k^2}{8} = \\frac{h(1 - h)}{9}$$"
+     ],
+     "answer": "$9y^2 = 8x(1 - x)$"
+    },
+    {
+     "type": "example",
+     "title": "Mutually perpendicular chords through origin",
+     "question": "If $PQ$ and $RS$ are two mutually perpendicular chords through the origin of $9x^2 + 4y^2 = 36$, find $\\dfrac{1}{PQ^2} + \\dfrac{1}{RS^2}$.",
+     "steps": [
+      "Standard form: $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$, so $a^2 = 4,\\ b^2 = 9$.",
+      "By symmetry about $O$, $PQ = 2\\,OP$ and $RS = 2\\,OR$. Since $OP \\perp OR$: $$\\frac{1}{OP^2} + \\frac{1}{OR^2} = \\frac{1}{4} + \\frac{1}{9} = \\frac{13}{36}$$",
+      "Therefore $\\dfrac{1}{PQ^2} + \\dfrac{1}{RS^2} = \\dfrac{1}{4}\\left(\\dfrac{13}{36}\\right) = \\dfrac{13}{144}$."
+     ],
+     "answer": "$\\frac{13}{144}$"
+    }
+   ]
+  }
+,
+  {
+   "id": "ellipse-tangents-normals",
+   "title": "Tangents, director circle, normals and reflection property of an ellipse",
+   "summary": "All tangent/normal forms, director circle, focal perpendiculars, minimum axis intercept, max normal distance and inscribed circles.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Tangent equations to x²/a² + y²/b² = 1",
+     "tex": "\\begin{gathered} \\text{Point form } (T = 0):\\; \\frac{x x_1}{a^2} + \\frac{y y_1}{b^2} = 1 \\\\[4pt] \\text{Parametric form:}\\; \\frac{x\\cos\\phi}{a} + \\frac{y\\sin\\phi}{b} = 1 \\\\[4pt] \\text{Slope form:}\\; y = mx \\pm \\sqrt{a^2 m^2 + b^2} \\end{gathered}",
+     "note": "Point of contact in slope form is $\\left(\\mp\\dfrac{a^2 m}{\\sqrt{a^2 m^2 + b^2}},\\ \\pm\\dfrac{b^2}{\\sqrt{a^2 m^2 + b^2}}\\right)$. Every formula holds even if $a < b$. Tangents at eccentric angles $\\alpha, \\beta$ meet at $\\left(a\\dfrac{\\cos\\frac{\\alpha+\\beta}{2}}{\\cos\\frac{\\alpha-\\beta}{2}},\\, b\\dfrac{\\sin\\frac{\\alpha+\\beta}{2}}{\\cos\\frac{\\alpha-\\beta}{2}}\\right)$. From an external point $(x_1, y_1)$, the **chord of contact** is $T = 0$ and the **pair of tangents** is $SS_1 = T^2$."
+    },
+    {
+     "type": "definition",
+     "term": "Director circle of an ellipse",
+     "text": "The locus of the point of intersection of two perpendicular tangents to $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is the circle ==$x^2 + y^2 = a^2 + b^2$==."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"90\" y1=\"140\" x2=\"395\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"262\" x2=\"230\" y2=\"16\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"230\" cy=\"140\" r=\"116.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><circle cx=\"230\" cy=\"140\" r=\"100\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\" /><ellipse cx=\"230\" cy=\"140\" rx=\"100\" ry=\"60\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"210\" y1=\"43.1\" x2=\"385\" y2=\"148.1\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"310\" y1=\"140\" x2=\"326.3\" y2=\"112.9\" stroke=\"#059669\" stroke-width=\"1.8\" /><line x1=\"150\" y1=\"140\" x2=\"208.6\" y2=\"42.3\" stroke=\"#059669\" stroke-width=\"1.8\" /><circle cx=\"230\" cy=\"140\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"150\" cy=\"140\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"310\" cy=\"140\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"300.7\" cy=\"97.6\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"326.3\" cy=\"112.9\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"208.6\" cy=\"42.3\" r=\"3.5\" fill=\"#059669\" /><text x=\"144\" y=\"158\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">S′</text><text x=\"310\" y=\"158\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">S</text><text x=\"296\" y=\"85\" font-size=\"15\" fill=\"#0f172a\">P</text><text x=\"336\" y=\"114\" font-size=\"14\" fill=\"#059669\">Y</text><text x=\"196\" y=\"39\" font-size=\"14\" fill=\"#059669\">Y′</text><text x=\"12\" y=\"36\" font-size=\"14\" fill=\"#7c3aed\">Director: x²+y²=a²+b²</text><text x=\"12\" y=\"58\" font-size=\"14\" fill=\"#0284c7\">Auxiliary: x²+y²=a²</text><text x=\"12\" y=\"80\" font-size=\"14\" fill=\"#059669\">SY·S′Y′ = b²</text></svg>",
+     "caption": "Feet Y, Y′ of focal perpendiculars onto any tangent lie on the auxiliary circle, with product SY · S′Y′ = b².",
+     "alt": "Ellipse surrounded by its auxiliary circle and director circle, with a tangent at P and perpendiculars from foci S and S prime meeting it at Y and Y prime."
+    },
+    {
+     "type": "list",
+     "title": "Five high-yield tangent properties of an ellipse",
+     "items": [
+      "The **feet of perpendiculars** $Y, Y'$ from both foci onto any tangent lie on the **auxiliary circle** $x^2 + y^2 = a^2$, and the product of perpendicular lengths is $SY\\cdot S'Y' = b^2$.",
+      "The portion of any tangent cut off between the tangents at the vertices $(\\pm a, 0)$ subtends a **right angle at both foci** (its diameter circle passes through $(\\pm ae, 0)$).",
+      "The portion of any tangent between its point of contact and a directrix subtends $90^\\circ$ at the corresponding focus.",
+      "**Minimum length of tangent intercepted between the coordinate axes** $= a + b$ (attained at $\\tan^2\\phi = b/a$).",
+      "Tangents at the four ends of the **latera recta** form a rhombus of area $= \\dfrac{2a^2}{e}$."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Normal equations to x²/a² + y²/b² = 1",
+     "tex": "\\begin{gathered} \\text{Point form:}\\; \\frac{a^2 x}{x_1} - \\frac{b^2 y}{y_1} = a^2 - b^2 \\\\[4pt] \\text{Parametric form:}\\; ax\\sec\\phi - by\\csc\\phi = a^2 - b^2 \\\\[4pt] \\text{Slope form:}\\; y = mx \\mp \\frac{(a^2 - b^2)m}{\\sqrt{a^2 + b^2 m^2}} \\end{gathered}",
+     "note": "The normal bisects $\\angle SPS'$ internally (**reflection property**: a ray from one focus reflects to the other)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Max normal distance and normal at LR end",
+     "text": "1. For $a > b$, the **maximum distance of any normal from the centre $O$** is ==$a - b$== (at $\\tan^2\\phi = b/a$).\n2. The normal at an endpoint of a latus rectum passes through an end of the minor axis iff $e^4 + e^2 - 1 = 0$ (so $e^2 = \\frac{\\sqrt{5}-1}{2}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Largest inscribed circle centred at (h, 0)",
+     "text": "Do **not** assume the largest circle centred at $(h, 0)$ ($|h|<a$) inscribed in $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a>b$) touches at the vertex $(a, 0)$! Minimising $$r^2(x) = e^2 x^2 - 2hx + h^2 + b^2$$ on $[-a, a]$ gives $x_0 = h/e^2$:\n• If $|h| \\le a e^2$, the circle touches at two symmetric points with ==$r_{\\max}^2 = b^2 - \\dfrac{h^2 b^2}{a^2 - b^2}$==.\n• Only when $|h| > a e^2$ does it touch at the vertex with $r_{\\max} = a - |h|$."
+    },
+    {
+     "type": "example",
+     "title": "Minimum tangent intercept between axes",
+     "question": "A tangent to $9x^2 + 16y^2 = 144$ meets the coordinate axes at $A$ and $B$. Find the minimum length of $AB$.",
+     "steps": [
+      "Standard form: $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$, so $a = 4,\\ b = 3$.",
+      "Using the standard minimum intercept result: $\\min(AB) = a + b = 4 + 3 = 7$.",
+      "Verify via parametric tangent $\\frac{x\\cos\\phi}{4} + \\frac{y\\sin\\phi}{3} = 1$: $$AB^2 = 16\\sec^2\\phi + 9\\csc^2\\phi = 25 + 16\\tan^2\\phi + 9\\cot^2\\phi \\ge 25 + 2\\sqrt{144} = 49$$"
+     ],
+     "answer": "$7$"
+    },
+    {
+     "type": "example",
+     "title": "Maximum distance of a normal from the centre",
+     "question": "If the maximum distance of any normal to $\\frac{x^2}{4} + \\frac{y^2}{b^2} = 1$ ($b < 2$) from the origin is $1$, find the eccentricity.",
+     "steps": [
+      "Here $a = 2 > b$. Maximum distance of a normal from the centre is $a - b = 1$.",
+      "Thus $2 - b = 1 \\implies b = 1$.",
+      "Eccentricity: $$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{1 - \\frac{1}{4}} = \\frac{\\sqrt{3}}{2}$$"
+     ],
+     "answer": "$e = \\frac{\\sqrt{3}}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Largest circle centred at (2, 0) inside an ellipse",
+     "question": "Find the radius $r$ of the largest circle centred at $(2, 0)$ inscribed in $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$.",
+     "steps": [
+      "Here $a = 6,\\ b = 4$, so $a^2 - b^2 = 20$ and $e^2 = \\frac{20}{36} = \\frac{5}{9}$.",
+      "Nearest points occur at $x_0 = h/e^2 = 18/5$ (since $h = 2 \\le a e^2 = 10/3$):",
+      "$$r^2 = b^2 - \\frac{h^2 b^2}{a^2 - b^2} = 16 - \\frac{4 \\times 16}{20} = \\frac{64}{5}$$"
+     ],
+     "answer": "$r = \\frac{8}{\\sqrt{5}}$"
+    }
+   ]
+  },
+  {
+   "id": "hyperbola-standard",
+   "title": "Hyperbola: definition, standard forms and conjugate hyperbola",
+   "summary": "Constant-difference definition, horizontal vs conjugate hyperbola, e⁻² + (e′)⁻² = 1, focal distances and shifted foci.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Hyperbola",
+     "text": "A hyperbola is the set of all points $P$ in a plane the absolute difference of whose distances from two fixed points $F_1, F_2$ (**foci**) is a positive constant $2a$ ($2a < F_1 F_2 = 2c$)."
+    },
+    {
+     "type": "text",
+     "text": "Choosing origin at the midpoint of $F_1 F_2 = 2c$ with foci $(\\pm c, 0)$, squaring $||PF_1| - |PF_2|| = 2a$ twice and setting ==$c^2 - a^2 = b^2 > 0$== yields $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. It satisfies $SP = e\\,PM$ with **eccentricity** $e = \\frac{c}{a} = \\sqrt{1 + \\frac{b^2}{a^2}} > 1$, **transverse axis** $2a$, **conjugate axis** $2b$, and **latus rectum** $\\frac{2b^2}{a}$. In NCERT notation, swapping $x$ and $y$ gives the vertical hyperbola $\\frac{y^2}{a^2} - \\frac{x^2}{b^2} = 1$ (transverse axis $2a$ along the $y$-axis, foci $(0, \\pm ae)$); contrast this with the conjugate hyperbola $H'$ below, where $a$ and $b$ stay fixed. In the complex plane, $||z - z_1| - |z - z_2|| = 2a$ ($0 < 2a < |z_1 - z_2|$) gives a hyperbola with foci $z_1, z_2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"hyperbola-standard-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#64748b\" /></marker></defs><line x1=\"40\" y1=\"135\" x2=\"420\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#hyperbola-standard-arrow)\" /><line x1=\"230\" y1=\"256\" x2=\"230\" y2=\"16\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#hyperbola-standard-arrow)\" /><line x1=\"110\" y1=\"45\" x2=\"350\" y2=\"225\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\" /><line x1=\"110\" y1=\"225\" x2=\"350\" y2=\"45\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\" /><line x1=\"191.6\" y1=\"36\" x2=\"191.6\" y2=\"234\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"268.4\" y1=\"36\" x2=\"268.4\" y2=\"234\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><polyline points=\"338,62.5 316.9,80.7 298.8,98 286.9,112.1 280.2,124 278,135 280.2,146 286.9,157.9 298.8,172 316.9,189.3 338,207.5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><polyline points=\"122,62.5 143.1,80.7 161.2,98 173.1,112.1 179.8,124 182,135 179.8,146 173.1,157.9 161.2,172 143.1,189.3 122,207.5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><polyline points=\"165.9,74.9 187.4,86.9 210.3,96.1 230,99 249.7,96.1 272.6,86.9 294.1,74.9\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\" /><polyline points=\"165.9,195.1 187.4,183.1 210.3,173.9 230,171 249.7,173.9 272.6,183.1 294.1,195.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\" /><circle cx=\"230\" cy=\"135\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"278\" cy=\"135\" r=\"3.5\" fill=\"#4f46e5\" /><circle cx=\"182\" cy=\"135\" r=\"3.5\" fill=\"#4f46e5\" /><circle cx=\"290\" cy=\"135\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"170\" cy=\"135\" r=\"3.5\" fill=\"#db2777\" /><text x=\"428\" y=\"140\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"238\" y=\"24\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"216\" y=\"151\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"162\" y=\"153\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"end\">S′(−ae,0)</text><text x=\"298\" y=\"153\" font-size=\"14\" fill=\"#db2777\">S(ae,0)</text><text x=\"272\" y=\"28\" font-size=\"14\" fill=\"#d97706\">x = a/e</text><text x=\"344\" y=\"66\" font-size=\"14\" fill=\"#4f46e5\">H</text><text x=\"238\" y=\"84\" font-size=\"14\" fill=\"#7c3aed\">H′</text><text x=\"340\" y=\"34\" font-size=\"14\" fill=\"#7c3aed\">H′: conjugate</text></svg>",
+     "caption": "Standard hyperbola H (indigo) with foci (±ae, 0), directrices x = ±a/e, and its conjugate hyperbola H′ (violet dashed).",
+     "alt": "Horizontal hyperbola H with both branches, foci S and S prime, vertices, directrices, asymptotes, and conjugate hyperbola H prime."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Standard H: x²/a² − y²/b² = 1",
+      "points": [
+       "Transverse axis $2a$ ($x$-axis), conjugate $2b$",
+       "Eccentricity: $e = \\sqrt{1 + b^2/a^2}$",
+       "Vertices: $(\\pm a, 0)$; foci: $(\\pm ae, 0)$",
+       "Directrices: $x = \\pm a/e$; LR $= \\dfrac{2b^2}{a}$"
+      ]
+     },
+     "right": {
+      "title": "Conjugate H′: −x²/a² + y²/b² = 1",
+      "points": [
+       "Transverse axis $2b$ ($y$-axis), conjugate $2a$",
+       "Eccentricity: $e' = \\sqrt{1 + a^2/b^2}$",
+       "Vertices: $(0, \\pm b)$; foci: $(0, \\pm be')$",
+       "Directrices: $y = \\pm b/e'$; LR $= \\dfrac{2a^2}{b}$"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Conjugate hyperbola identity and focal distances (H)",
+     "tex": "\\begin{gathered} \\frac{1}{e^2} + \\frac{1}{(e')^2} = 1 \\\\[4pt] ae = be' = \\sqrt{a^2 + b^2} \\\\[4pt] SP = |ex_1 - a| \\\\[4pt] S'P = |ex_1 + a| \\\\[4pt] SP \\cdot S'P = e^2 x_1^2 - a^2 \\end{gathered}",
+     "note": "On the right branch ($x_1 \\ge a$): $SP = ex_1 - a,\\ S'P = ex_1 + a$, so $S'P - SP = 2a$ and ==$SP + S'P = 2e x_1$== (or $2e|x_1|$ on either branch)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When foci lie on a vertical line $x = h$ (such as $(3, 5)$ and $(3, -4)$), the hyperbola is **vertical**: in JEE conjugate notation $\\frac{(y-k)^2}{b^2} - \\frac{(x-h)^2}{a^2} = 1$ its transverse axis has length $2b$ and $2be = \\text{distance between foci}$ (whereas in NCERT notation $\\frac{(y-k)^2}{a^2} - \\frac{(x-h)^2}{b^2} = 1$ they are $2a$ and $2ae$) — always match the semi-transverse axis to the **positive** denominator!"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Angle subtended by the latus rectum",
+     "text": "In $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, the semi-latus rectum is $\\frac{b^2}{a} = a(e^2 - 1)$ at distance $ae$ from the centre $O$ and $2ae$ from the other focus $S'$. Thus it subtends half-angles satisfying $\\tan\\frac{\\alpha}{2} = \\frac{e^2 - 1}{e}$ at $O$ and $\\tan\\frac{\\beta}{2} = \\frac{e^2 - 1}{2e}$ at $S'$ (so $\\beta = 90^\\circ \\implies e = 1 + \\sqrt{2}$)."
+    },
+    {
+     "type": "example",
+     "title": "Focal distances sum and product",
+     "question": "The sum of the focal distances of $P(4, 3)$ on $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ is $8\\sqrt{\\frac{5}{3}}$. Find its latus rectum $l$ and the product of focal distances $m$.",
+     "steps": [
+      "Since $x_1 = 4 > 0$, $P$ is on the right branch: $$SP + S'P = 2e x_1 = 8e = 8\\sqrt{\\frac{5}{3}} \\implies e = \\sqrt{\\frac{5}{3}}$$",
+      "From $e^2 = 1 + \\frac{b^2}{a^2} = \\frac{5}{3}$, we get $b^2 = \\frac{2}{3}a^2$.",
+      "Plug $(4, 3)$ into $H$: $$\\frac{16}{a^2} - \\frac{9}{(2/3)a^2} = 1 \\implies a^2 = \\frac{5}{2},\\quad b^2 = \\frac{5}{3}$$",
+      "Compute $l$ and $m$: $$l = \\frac{2b^2}{a} = \\frac{2\\sqrt{10}}{3}, \\qquad m = e^2 x_1^2 - a^2 = \\frac{5}{3}(16) - \\frac{5}{2} = \\frac{145}{6}$$"
+     ],
+     "answer": "$l = \\frac{2\\sqrt{10}}{3}$, $m = \\frac{145}{6}$"
+    },
+    {
+     "type": "example",
+     "title": "Shifted vertical hyperbola from eccentricity quadratic",
+     "question": "If $e$ of a hyperbola satisfies $6e^2 - 11e + 3 = 0$ and its foci are $(3, 5)$ and $(3, -4)$, find the length of its latus rectum.",
+     "steps": [
+      "Factor $(2e - 3)(3e - 1) = 0$. Since $e > 1$, $e = \\frac{3}{2}$.",
+      "Foci on $x = 3$ give vertical transverse axis $2b$: $2be = 5 - (-4) = 9 \\implies b = \\frac{9}{3} = 3$.",
+      "$a^2 = b^2(e^2 - 1) = 9\\left(\\frac{9}{4} - 1\\right) = \\frac{45}{4}$.",
+      "Latus rectum $= \\dfrac{2a^2}{b} = \\dfrac{45/2}{3} = \\dfrac{15}{2}$."
+     ],
+     "answer": "$\\frac{15}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Using a hyperbola and its conjugate together",
+     "question": "Let $H: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ and its conjugate $H'$ have eccentricities $e, e'$ and latera recta $l, l'$. If $e^2 = \\frac{11}{14}l$ and $(e')^2 = \\frac{11}{8}l'$, find $77a + 44b$.",
+     "steps": [
+      "Read ratios: $$\\frac{e^2}{l} = \\frac{a^2 + b^2}{2ab^2} = \\frac{11}{14}, \\qquad \\frac{(e')^2}{l'} = \\frac{a^2 + b^2}{2a^2 b} = \\frac{11}{8}$$",
+      "Dividing gives $\\frac{a}{b} = \\frac{8}{14} = \\frac{4}{7}$, so set $a = 4k,\\ b = 7k$.",
+      "Substitute into $\\frac{a^2 + b^2}{2ab^2} = \\frac{11}{14}$: $$\\frac{65 k^2}{2(4k)(49 k^2)} = \\frac{11}{14} \\implies k = \\frac{65}{308}$$",
+      "Hence $77a + 44b = (308 + 308)k = 616\\cdot\\frac{65}{308} = 130$."
+     ],
+     "answer": "$130$"
+    }
+   ]
+  },
+  {
+   "id": "hyperbola-tangents-normals",
+   "title": "Hyperbola: parametric form, tangents, normals and director circle",
+   "summary": "Parametric (a sec θ, b tan θ), slope tangent condition |m| > b/a, director circle condition a > b and normal with the plus sign.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The auxiliary circle of $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ is $x^2 + y^2 = a^2$, and the standard parametric coordinates are ==$P(a\\sec\\theta,\\, b\\tan\\theta)$== ($\\theta \\ne \\pm\\frac{\\pi}{2}$). A chord with midpoint $(x_1, y_1)$ still follows $T = S_1$."
+    },
+    {
+     "type": "formula",
+     "label": "Tangent equations to x²/a² − y²/b² = 1",
+     "tex": "\\begin{gathered} \\text{Point form } (T = 0):\\; \\frac{x x_1}{a^2} - \\frac{y y_1}{b^2} = 1 \\\\[4pt] \\text{Parametric form:}\\; \\frac{x\\sec\\theta}{a} - \\frac{y\\tan\\theta}{b} = 1 \\\\[4pt] \\text{Slope } (|m| > b/a):\\; y = mx \\pm \\sqrt{a^2 m^2 - b^2} \\end{gathered}",
+     "note": "Contact point in slope form: $\\left(\\mp\\dfrac{a^2 m}{\\sqrt{a^2 m^2 - b^2}},\\ \\mp\\dfrac{b^2}{\\sqrt{a^2 m^2 - b^2}}\\right)$. From an external point $(x_1, y_1)$, the **chord of contact** is $T = 0$ and the **pair of tangents** is $SS_1 = T^2$. As with an ellipse, the feet of focal perpendiculars $Y, Y'$ onto any tangent lie on the auxiliary circle $x^2 + y^2 = a^2$ with $SY\\cdot S'Y' = b^2$, and the tangent segment between the point of contact and a directrix subtends $90^\\circ$ at the corresponding focus."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"130\" x2=\"425\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"248\" x2=\"230\" y2=\"14\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"105\" y1=\"230\" x2=\"355\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\" /><line x1=\"105\" y1=\"30\" x2=\"355\" y2=\"230\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\" /><circle cx=\"230\" cy=\"130\" r=\"55\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><polyline points=\"325.6,67.4 303.6,90.9 289.5,111.9 285,130 289.5,148.1 303.6,169.1 325.6,192.6\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><polyline points=\"134.4,67.4 156.4,90.9 170.5,111.9 175,130 170.5,148.1 156.4,169.1 134.4,192.6\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><line x1=\"250.4\" y1=\"155\" x2=\"341.7\" y2=\"45\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"275\" y1=\"67.2\" x2=\"350.6\" y2=\"130\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"130\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"303.6\" cy=\"90.9\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"271.1\" cy=\"130\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"350.6\" cy=\"130\" r=\"3.5\" fill=\"#059669\" /><text x=\"216\" y=\"146\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"311\" y=\"96\" font-size=\"15\" fill=\"#0f172a\">P</text><text x=\"267\" y=\"147\" font-size=\"14\" fill=\"#db2777\">T</text><text x=\"357\" y=\"146\" font-size=\"14\" fill=\"#059669\">G</text><text x=\"350\" y=\"46\" font-size=\"14\" fill=\"#db2777\">Tangent</text><text x=\"350\" y=\"64\" font-size=\"14\" fill=\"#db2777\">(|m| &gt; b/a)</text><text x=\"18\" y=\"44\" font-size=\"14\" fill=\"#0284c7\">Auxiliary circle</text><text x=\"18\" y=\"66\" font-size=\"14\" fill=\"#059669\">Normal: + sign</text></svg>",
+     "caption": "Hyperbola tangent (steeper than asymptotes, |m| > b/a) and normal (gentler, |m| < a/b) at P.",
+     "alt": "Hyperbola with auxiliary circle, asymptotes, and tangent and normal at point P meeting the transverse axis at T and G."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Director circle existence and tangent slope bounds",
+     "text": "• **Real slope tangents** $y = mx \\pm \\sqrt{a^2 m^2 - b^2}$ exist only when ==$|m| > \\frac{b}{a}$== ($|m| = \\frac{b}{a}$ are the asymptotes).\n• **Director circle** is $x^2 + y^2 = a^2 - b^2$: real circle if $a > b$ ($e < \\sqrt{2}$), single point $(0,0)$ if $a = b$, and **no real point** if $a < b$ ($e > \\sqrt{2}$)."
+    },
+    {
+     "type": "formula",
+     "label": "Normal equations to x²/a² − y²/b² = 1",
+     "tex": "\\begin{gathered} \\text{Point form:}\\; \\frac{a^2 x}{x_1} + \\frac{b^2 y}{y_1} = a^2 + b^2 \\\\[4pt] \\text{Parametric form:}\\; ax\\cos\\theta + by\\cot\\theta = a^2 + b^2 \\\\[4pt] \\text{Slope } (|m| < a/b):\\; y = mx \\mp \\frac{(a^2 + b^2)m}{\\sqrt{a^2 - b^2 m^2}} \\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch the **sign flip** between ellipse and hyperbola normals! For an ellipse it has **minus** ($\\frac{a^2x}{x_1} - \\frac{b^2y}{y_1} = a^2 - b^2$); for a hyperbola it has **plus** (==$\\frac{a^2x}{x_1} + \\frac{b^2y}{y_1} = a^2 + b^2$==). Also note the reflection property swaps: on a hyperbola, the **tangent** bisects $\\angle SPS'$ internally and the normal externally."
+    },
+    {
+     "type": "example",
+     "title": "Slope tangent to a hyperbola",
+     "question": "A hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ has eccentricity $\\sqrt{\\frac{5}{2}}$ and latus rectum $6\\sqrt{2}$. If $y = 2x + c$ touches it, find $c^2$.",
+     "steps": [
+      "$e^2 = 1 + \\frac{b^2}{a^2} = \\frac{5}{2} \\implies b^2 = \\frac{3}{2}a^2$.",
+      "Latus rectum $\\frac{2b^2}{a} = 3a = 6\\sqrt{2} \\implies a = 2\\sqrt{2}$, so $a^2 = 8$ and $b^2 = 12$.",
+      "Check $|m| = 2 > \\sqrt{12/8} = \\sqrt{3/2}$. Condition of tangency: $c^2 = a^2 m^2 - b^2 = 8(4) - 12 = 20$."
+     ],
+     "answer": "$c^2 = 20$"
+    },
+    {
+     "type": "example",
+     "title": "Normal at a point on a hyperbola",
+     "question": "A hyperbola with vertices $(\\pm 6, 0)$ passes through $P(10, 16)$. Find the equation of the normal at $P$.",
+     "steps": [
+      "Here $a = 6$. Plug $(10, 16)$ into $\\frac{x^2}{36} - \\frac{y^2}{b^2} = 1$: $$\\frac{100}{36} - \\frac{256}{b^2} = 1 \\implies b^2 = 144$$",
+      "Normal at $(10, 16)$: $$\\frac{36x}{10} + \\frac{144y}{16} = 180 \\implies 2x + 5y = 100$$"
+     ],
+     "answer": "$2x + 5y = 100$"
+    },
+    {
+     "type": "example",
+     "title": "Area of chord-of-contact triangle",
+     "question": "Tangents drawn from $T(0, 3)$ to $4x^2 - y^2 = 36$ touch the hyperbola at $P$ and $Q$. Find the area of $\\triangle PTQ$.",
+     "steps": [
+      "Chord of contact $PQ$ ($T = 0$): $4x(0) - y(3) = 36 \\implies y = -12$.",
+      "Intersect $y = -12$ with $4x^2 - y^2 = 36$: $4x^2 = 180 \\implies x = \\pm 3\\sqrt{5}$, so $PQ = 6\\sqrt{5}$.",
+      "Perpendicular height from $T(0, 3)$ to $y = -12$ is $15$. Area $= \\frac{1}{2}(6\\sqrt{5})(15) = 45\\sqrt{5}$."
+     ],
+     "answer": "$45\\sqrt{5}$"
+    }
+   ]
+  },
+  {
+   "id": "hyperbola-asymptotes",
+   "title": "Asymptotes and rectangular hyperbola (xy = c²)",
+   "summary": "Asymptote equations, H + C = 2A, constant tangent triangle area ab, and rotated rectangular hyperbola xy = c².",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Asymptotes of a hyperbola",
+     "text": "The pair of straight lines approached by the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ as $x, y \\to \\infty$: ==$y = \\pm \\dfrac{b}{a}x$== (jointly $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 0$). Notice $H = 0$, asymptotes $A = 0$ and conjugate $C = 0$ differ only by a constant and satisfy $H + C = 2A$."
+    },
+    {
+     "type": "formula",
+     "label": "Asymptote angle and area properties",
+     "tex": "\\begin{gathered} \\theta = 2\\tan^{-1}\\left(\\frac{b}{a}\\right) = 2\\sec^{-1}(e) \\\\[4pt] \\text{Product of } \\perp\\text{s from } P \\in H \\text{ to asymptotes} = \\frac{a^2 b^2}{a^2 + b^2} \\\\[4pt] \\text{Area of } \\Delta \\text{ formed by tangent and asymptotes} = a b \\end{gathered}",
+     "note": "The portion of any tangent intercepted between the asymptotes is **bisected at the point of contact**."
+    },
+    {
+     "type": "text",
+     "text": "**Rectangular (equilateral) hyperbola:** When $a = b$, the asymptotes $y = \\pm x$ are perpendicular and ==$e = \\sqrt{2}$==. Rotating $x^2 - y^2 = a^2$ by $45^\\circ$ aligns the asymptotes with the coordinate axes, yielding $xy = c^2$ (with $c^2 = a^2/2$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"hyperbola-asymptotes-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L7,3 z\" fill=\"#64748b\" /></marker></defs><line x1=\"60\" y1=\"135\" x2=\"405\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#hyperbola-asymptotes-arrow)\" /><line x1=\"230\" y1=\"250\" x2=\"230\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#hyperbola-asymptotes-arrow)\" /><polyline points=\"246,35 254,68.3 270,95 290,108.3 330,119 370,123.6\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><polyline points=\"214,235 206,201.7 190,175 170,161.7 130,151 90,146.4\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><line x1=\"230\" y1=\"81.7\" x2=\"350\" y2=\"135\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"135\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"270\" cy=\"95\" r=\"3.5\" fill=\"#4f46e5\" /><circle cx=\"290\" cy=\"108.3\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"230\" cy=\"81.7\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"350\" cy=\"135\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"286.6\" cy=\"78.4\" r=\"3.5\" fill=\"#059669\" /><text x=\"413\" y=\"140\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"238\" y=\"25\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"216\" y=\"151\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"256\" y=\"116\" font-size=\"14\" fill=\"#4f46e5\">V</text><text x=\"302\" y=\"102\" font-size=\"15\" fill=\"#0f172a\">P(ct, c/t)</text><text x=\"222\" y=\"84\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"end\">B</text><text x=\"350\" y=\"152\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">A</text><text x=\"296\" y=\"66\" font-size=\"14\" fill=\"#059669\">F(√2c, √2c)</text><text x=\"40\" y=\"62\" font-size=\"14\" fill=\"#db2777\">AP = PB</text><text x=\"40\" y=\"84\" font-size=\"14\" fill=\"#db2777\">Area(△OAB) = 2c²</text><text x=\"40\" y=\"106\" font-size=\"14\" fill=\"#4f46e5\">V = (c, c)</text></svg>",
+     "caption": "Rectangular hyperbola xy = c²: coordinate axes are asymptotes, vertex is (c, c), focus is (√2c, √2c), and tangent segment AB is bisected at P.",
+     "alt": "Rectangular hyperbola xy = c squared in quadrants 1 and 3 with axes as asymptotes, vertex (c,c), focus, and tangent AB bisected at P."
+    },
+    {
+     "type": "formula",
+     "label": "Rectangular hyperbola xy = c²",
+     "tex": "\\begin{gathered} \\text{Parametric: } \\left(ct,\\, \\frac{c}{t}\\right),\\; e = \\sqrt{2},\\; \\text{LR} = 2\\sqrt{2}\\,c \\\\[4pt] \\text{Vertices: } (\\pm c,\\, \\pm c) \\\\[4pt] \\text{Foci: } (\\pm\\sqrt{2}\\,c,\\, \\pm\\sqrt{2}\\,c) \\\\[4pt] \\text{Chord } (t_1, t_2):\\; x + t_1 t_2 y = c(t_1 + t_2) \\\\[4pt] \\text{Tangent: } x y_1 + x_1 y = 2c^2 \\;\\text{ or }\\; \\frac{x}{t} + t y = 2c \\\\[4pt] \\text{Midpoint chord } (T = S_1):\\; \\frac{x}{x_1} + \\frac{y}{y_1} = 2 \\\\[4pt] \\text{Normal: } t^3 x - t y = c(t^4 - 1) \\\\[4pt] \\text{Normal re-intersection: } t_1^3 t_2 = -1 \\end{gathered}",
+     "note": "For $xy = -c^2$ (Quadrants II and IV), take $(ct, -c/t)$ and vertices $(\\pm c, \\mp c)$. The **orthocentre** of any triangle inscribed in $xy = c^2$ with vertices $t_1, t_2, t_3$ also lies on $xy = c^2$, at $\\left(-\\dfrac{c}{t_1 t_2 t_3},\\, -c\\,t_1 t_2 t_3\\right)$."
+    },
+    {
+     "type": "example",
+     "title": "Chord with given midpoint on xy = 12",
+     "question": "Let $P, Q$ lie on $xy = 12$ such that the midpoint of $PQ$ is $\\left(\\frac{1}{2},\\ -\\frac{1}{2}\\right)$. Find the area of $\\triangle OPQ$.",
+     "steps": [
+      "Chord with midpoint $(x_1, y_1)$ via $T = S_1$: $$\\frac{x}{1/2} + \\frac{y}{-1/2} = 2 \\implies 2x - 2y = 2 \\implies y = x - 1$$",
+      "Intersect with $xy = 12$: $$x(x - 1) = 12 \\implies x^2 - x - 12 = 0 \\implies x = 4, -3$$",
+      "Hence $P = (4, 3)$ and $Q = (-3, -4)$.",
+      "Area of $\\triangle OPQ$: $$\\frac{1}{2}|4(-4) - (-3)(3)| = \\frac{1}{2}|-7| = \\frac{7}{2}$$"
+     ],
+     "answer": "$\\frac{7}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Locus of midpoint of tangent between axes",
+     "question": "Tangents to $4y^2 = x^2 + 1$ meet the coordinate axes at $A$ and $B$. Find the locus of the midpoint of $AB$.",
+     "steps": [
+      "Rewrite as $\\frac{y^2}{1/4} - \\frac{x^2}{1} = 1$; parametric point is $\\left(\\tan\\theta,\\ \\frac{1}{2}\\sec\\theta\\right)$.",
+      "Tangent: $2y\\sec\\theta - x\\tan\\theta = 1$, cutting the axes at $A(-\\cot\\theta, 0)$ and $B(0, \\frac{1}{2}\\cos\\theta)$.",
+      "Midpoint $(h, k)$ gives $\\tan\\theta = -\\frac{1}{2h}$ and $\\sec\\theta = \\frac{1}{4k}$.",
+      "Use $\\sec^2\\theta - \\tan^2\\theta = 1$: $$\\frac{1}{16k^2} - \\frac{1}{4h^2} = 1 \\implies x^2 - 4y^2 - 16x^2 y^2 = 0$$"
+     ],
+     "answer": "$x^2 - 4y^2 - 16x^2 y^2 = 0$"
+    }
+   ]
+  },
+  {
+   "id": "common-tangents-confocal",
+   "title": "Common tangents, confocal conics and shortest distance between curves",
+   "summary": "Slope-matching and Δ = 0 methods for common tangents, orthogonal confocal conics, e_E · e_H = 1 and minimum distance.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Roughly one in ten JEE Conic Sections PYQs links **two curves together** — either via a common tangent, shared foci, or shortest distance. Almost all of them yield to three clean templates."
+    },
+    {
+     "type": "panels",
+     "title": "Three templates for combined-conic problems",
+     "items": [
+      {
+       "title": "1. Slope-form matching",
+       "points": [
+        "Write $y = mx + c_1(m)$ and $y = mx + c_2(m)$ for both curves",
+        "Equate intercepts $c_1(m) = c_2(m)$ and solve for $m$",
+        "Check vertical tangents $x = k$ separately"
+       ],
+       "icon": "calculator",
+       "color": "sky"
+      },
+      {
+       "title": "2. Tangent + Δ = 0",
+       "points": [
+        "Write tangent of curve 1 ($y = mx + a/m$ or $x/t + ty = 2c$)",
+        "Substitute into curve 2",
+        "Set quadratic discriminant $\\Delta = 0$"
+       ],
+       "icon": "zap",
+       "color": "pink"
+      },
+      {
+       "title": "3. Confocal / Normal",
+       "points": [
+        "Same foci $\\implies a_E e_E = a_H e_H$",
+        "Confocal ellipse and hyperbola meet at **90°**",
+        "Shortest distance between disjoint curves lies along the **common normal**"
+       ],
+       "icon": "eye",
+       "color": "mint"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Standard conic",
+      "Slope tangent $y = mx + c$",
+      "Vertical tangent"
+     ],
+     "rows": [
+      [
+       "Circle $x^2 + y^2 = r^2$",
+       "$c = \\pm r\\sqrt{1 + m^2}$",
+       "$x = \\pm r$"
+      ],
+      [
+       "Parabola $y^2 = 4ax$",
+       "$c = \\dfrac{a}{m}$ ($m \\ne 0$)",
+       "$x = 0$"
+      ],
+      [
+       "Parabola $x^2 = 4ay$",
+       "$c = -a m^2$",
+       "None"
+      ],
+      [
+       "Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$",
+       "$c = \\pm\\sqrt{a^2 m^2 + b^2}$",
+       "$x = \\pm a$"
+      ],
+      [
+       "Hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$",
+       "$c = \\pm\\sqrt{a^2 m^2 - b^2}$ ($|m| > b/a$)",
+       "$x = \\pm a$"
+      ]
+     ],
+     "caption": "Master slope-tangent table for finding common tangents between any two standard conics."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"130\" x2=\"405\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"248\" x2=\"230\" y2=\"14\" stroke=\"#64748b\" stroke-width=\"1.5\" /><ellipse cx=\"230\" cy=\"130\" rx=\"125\" ry=\"100\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"315,33.9 305.1,49.9 290.2,76.7 278.6,105.4 275,130 278.6,154.6 290.2,183.3 305.1,210.1 315,226.1\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.2\" /><polyline points=\"145,33.9 154.9,49.9 169.8,76.7 181.4,105.4 185,130 181.4,154.6 169.8,183.3 154.9,210.1 145,226.1\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.2\" /><line x1=\"265\" y1=\"26\" x2=\"345\" y2=\"74\" stroke=\"#db2777\" stroke-width=\"1.8\" /><line x1=\"287\" y1=\"80\" x2=\"323\" y2=\"20\" stroke=\"#059669\" stroke-width=\"1.8\" /><circle cx=\"230\" cy=\"130\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"155\" cy=\"130\" r=\"3.5\" fill=\"#d97706\" /><circle cx=\"305\" cy=\"130\" r=\"3.5\" fill=\"#d97706\" /><circle cx=\"305\" cy=\"50\" r=\"4\" fill=\"#0f172a\" /><text x=\"152\" y=\"148\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"middle\">S′</text><text x=\"311\" y=\"148\" font-size=\"14\" fill=\"#d97706\">S</text><text x=\"216\" y=\"146\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"296\" y=\"30\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">90°</text><text x=\"12\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\">Confocal E &amp; H</text><text x=\"12\" y=\"56\" font-size=\"14\" fill=\"#059669\">Always cut at 90°</text></svg>",
+     "caption": "Confocal ellipse and hyperbola sharing foci S, S′ (a_E² − b_E² = a_H² + b_H²) always intersect at right angles.",
+     "alt": "Confocal ellipse and hyperbola sharing foci S and S prime with orthogonal tangents at their first-quadrant intersection."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Confocal orthogonality theorem",
+     "text": "If an ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) and a hyperbola $\\frac{x^2}{A^2} - \\frac{y^2}{B^2} = 1$ have the **same foci**, then $a^2 - b^2 = A^2 + B^2$ and they ==always intersect orthogonally ($90^\\circ$)==. Conversely, if two concentric standard conics ($E$ and $H$) cut at $90^\\circ$, they must be confocal."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In common-tangent questions, never drop the vertical tangent! For example, $y^2 = 4ax$ and $(x - r)^2 + y^2 = r^2$ touch at $(0, 0)$ along $x = 0$, which slope-form $y = mx + c$ cannot capture."
+    },
+    {
+     "type": "example",
+     "title": "Common tangent to y² = 4x and xy = 2",
+     "question": "Find the equation of the common tangent to $y^2 = 4x$ and $xy = 2$.",
+     "steps": [
+      "Slope tangent to $y^2 = 4x$ ($a = 1$) is $y = mx + \\frac{1}{m}$ ($m \\ne 0$).",
+      "Substitute into $xy = 2$: $x\\left(mx + \\frac{1}{m}\\right) = 2 \\implies mx^2 + \\frac{1}{m}x - 2 = 0$.",
+      "Set discriminant $\\Delta = 0$: $$\\frac{1}{m^2} + 8m = 0 \\implies 8m^3 = -1 \\implies m = -\\frac{1}{2}$$",
+      "Tangent line: $y = -\\frac{1}{2}x - 2$, i.e. $x + 2y + 4 = 0$."
+     ],
+     "answer": "$x + 2y + 4 = 0$"
+    },
+    {
+     "type": "example",
+     "title": "Orthogonal ellipse and hyperbola with e_E · e_H = 1",
+     "question": "The eccentricity of an ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) is the reciprocal of that of $2x^2 - 2y^2 = 1$, and they intersect orthogonally. Find the square of the latus rectum of the ellipse.",
+     "steps": [
+      "Hyperbola $x^2 - y^2 = \\frac{1}{2}$ is rectangular ($e_H = \\sqrt{2}$), with foci $(\\pm 1, 0)$.",
+      "Thus $e_E = \\frac{1}{\\sqrt{2}}$. Orthogonal intersection implies they are confocal, so $a\\,e_E = 1 \\implies a = \\sqrt{2}$.",
+      "$b^2 = a^2(1 - e_E^2) = 1$.",
+      "Latus rectum $l = \\frac{2b^2}{a} = \\sqrt{2}$, so $l^2 = 2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "type": "example",
+     "title": "Smallest circle touching two symmetric parabolas",
+     "question": "Find the radius of the smallest circle touching $y = x^2 + 2$ and $x = y^2 + 2$.",
+     "steps": [
+      "The two parabolas are mirror images across $y = x$, so the smallest circle between them touches along the common normal perpendicular to $y = x$ (where tangent slope $= 1$).",
+      "On $y = x^2 + 2$: $\\frac{dy}{dx} = 2x = 1 \\implies x = \\frac{1}{2},\\ y = \\frac{9}{4}$, giving $P\\left(\\frac{1}{2}, \\frac{9}{4}\\right)$ and mirror $Q\\left(\\frac{9}{4}, \\frac{1}{2}\\right)$.",
+      "Diameter $PQ$: $$PQ = \\sqrt{\\left(\\frac{9}{4} - \\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2} - \\frac{9}{4}\\right)^2} = \\frac{7\\sqrt{2}}{4}$$ so radius $r = \\frac{7\\sqrt{2}}{8}$."
+     ],
+     "answer": "$\\frac{7\\sqrt{2}}{8}$"
+    }
+   ]
+  },
+  {
+   "id": "conic-areas-loci",
+   "title": "Standard locus patterns, inequality regions and areas bounded by conics",
+   "summary": "Locus elimination methods, circle-touching loci producing parabolas/ellipses/hyperbolas, Archimedes' parabolic areas and lattice regions.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a point $(h, k)$ satisfies a geometric rule involving parameters or moving points on a conic, eliminate the parameter cleanly using algebraic identities or known conic locus definitions."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Geometric condition on centre P",
+      "Resulting locus",
+      "Key equation / invariant"
+     ],
+     "rows": [
+      [
+       "Touches a fixed line and a fixed circle (externally)",
+       "**Parabola**",
+       "Distance to centre $=$ dist to shifted line"
+      ],
+      [
+       "Touches $C_1$ internally (variable circle inside $C_1$) and $C_2$ externally",
+       "**Ellipse**",
+       "$PC_1 + PC_2 = R_1 + R_2$ ($2a$)"
+      ],
+      [
+       "Touches $C_1, C_2$ both externally or internally ($R_1 \\ne R_2$)",
+       "**Hyperbola**",
+       "$|PC_1 - PC_2| = |R_1 - R_2|$ ($2a$, $C_1C_2 > |R_1-R_2|$)"
+      ],
+      [
+       "Midpoint from fixed point $A$ to conic $C$",
+       "**Similar conic**",
+       "Same eccentricity; axes scaled by $1/2$"
+      ],
+      [
+       "Point on rod $AB$ (sliding on axes) at dist $a$ from $B$ ($y$-axis), $b$ from $A$ ($x$-axis)",
+       "**Ellipse**",
+       "$\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$"
+      ]
+     ],
+     "caption": "Classic geometric locus recognitions in JEE."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"50\" width=\"81\" height=\"180\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,4\" /><path d=\"M 121,50 Q -41,140 121,230 Z\" fill=\"#4f46e5\" fill-opacity=\"0.12\" stroke=\"none\" /><path d=\"M 121,50 Q -41,140 121,230\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"121\" y1=\"50\" x2=\"121\" y2=\"230\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"20\" y1=\"140\" x2=\"150\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"80\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">Area = (2/3) b h</text><text x=\"132\" y=\"132\" font-size=\"14\" fill=\"#db2777\">b</text><text x=\"80\" y=\"158\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">h</text><circle cx=\"320\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 365,70 Q 275,130 365,190 A 75,75 0 0,0 365,70 Z\" fill=\"#059669\" fill-opacity=\"0.15\" stroke=\"none\" /><path d=\"M 385,57.9 Q 255,130 385,202.1\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"365\" y1=\"70\" x2=\"365\" y2=\"190\" stroke=\"#db2777\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\" /><line x1=\"235\" y1=\"130\" x2=\"420\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.2\" /><circle cx=\"320\" cy=\"130\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"365\" cy=\"70\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"365\" cy=\"190\" r=\"3.5\" fill=\"#db2777\" /><text x=\"308\" y=\"146\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"355\" y=\"55\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"end\">(x₀, y₀)</text><text x=\"320\" y=\"34\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">Parabola + circular cap</text></svg>",
+     "caption": "Left: Archimedes' parabolic segment area (2/3 bh). Right: splitting a circle–parabola lens at x = x₀.",
+     "alt": "Two area diagrams: left shows a parabolic segment inside its bounding rectangle of area 2/3 bh; right shows the intersection lens of a circle and parabola split vertically at x0."
+    },
+    {
+     "type": "formula",
+     "label": "Fast area shortcuts for conics",
+     "tex": "\\begin{gathered} \\text{Parabolic segment (base } b,\\ \\text{height } h):\\; \\text{Area} = \\frac{2}{3} b h \\\\[4pt] y^2 = 4ax \\text{ and } y = mx\\ (m \\ne 0):\\; \\text{Area} = \\frac{8a^2}{3|m|^3} \\\\[4pt] y^2 = 4ax \\text{ and } x^2 = 4by:\\; \\text{Area} = \\frac{16 a b}{3} \\\\[4pt] \\text{Ellipse } \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1:\\; \\text{Area} = \\pi a b \\end{gathered}",
+     "note": "For **$x^2 + y^2 = r^2$ and $y^2 = 4ax$ ($a > 0$)** meeting at $(x_0, \\pm y_0)$ ($y_0 > 0$), split at $x = x_0$: the parabolic piece has area $\\frac{4}{3} x_0 y_0$, and the circular cap has area $r^2\\sin^{-1}(y_0/r) - x_0 y_0$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Counting lattice points in S(x, y) ≤ 0",
+     "text": "When counting integer points $(x, y) \\in \\mathbb{N} \\times \\mathbb{N}$ lying inside an ellipse and/or circle intersection, fix each integer $y$ (since the range along the minor axis is usually tiny!), find the valid integer interval of $x$ for that $y$, and add the counts."
+    },
+    {
+     "type": "example",
+     "title": "Locus of intersection of parametric lines",
+     "question": "Find the eccentricity of the conic traced by the intersection of $\\sqrt{3}kx + ky - 4\\sqrt{3} = 0$ and $\\sqrt{3}x - y - 4\\sqrt{3}k = 0$ ($k \\ne 0$).",
+     "steps": [
+      "Rearrange: $k(\\sqrt{3}x + y) = 4\\sqrt{3}$ and $\\sqrt{3}x - y = 4\\sqrt{3}k$.",
+      "Multiply both equations: $$k(3x^2 - y^2) = 48k \\implies 3x^2 - y^2 = 48 \\quad (k \\ne 0)$$",
+      "Divide by $48$: $\\frac{x^2}{16} - \\frac{y^2}{48} = 1$ (hyperbola with $a^2 = 16,\\ b^2 = 48$).",
+      "Eccentricity $e = \\sqrt{1 + \\frac{48}{16}} = \\sqrt{4} = 2$."
+     ],
+     "answer": "$e = 2$"
+    },
+    {
+     "type": "example",
+     "title": "Locus of variable diameter touching a fixed circle internally",
+     "question": "Let $A = (3, 0)$ and let circles on variable diameter $AB$ touch $x^2 + y^2 = 36$ internally. Find the eccentricity of the locus of $B$.",
+     "steps": [
+      "Let $M$ be the midpoint of $AB$ (centre of variable circle, radius $r_1 = \\frac{AB}{2}$). Internal tangency to $O(0,0)$ of radius $6$ gives $OM = 6 - \\frac{AB}{2}$.",
+      "Let $A' = (-3, 0)$, so $O$ is the midpoint of $AA'$. By the midpoint theorem in $\\triangle A'AB$, $OM = \\frac{1}{2} A'B$.",
+      "Hence: $$\\frac{1}{2}A'B = 6 - \\frac{1}{2}AB \\implies AB + A'B = 12$$",
+      "Since $AA' = 6 < 12$, $B$ traces an ellipse with $2a = 12 \\implies a = 6$ and $2c = 6 \\implies c = 3$. Eccentricity $e = \\frac{c}{a} = \\frac{1}{2}$."
+     ],
+     "answer": "$e = \\frac{1}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Smaller area cut from a circle by a parabola",
+     "question": "Find the area of the smaller part of the circle $x^2 + y^2 = 5$ cut off by the parabola $y^2 = 4x$.",
+     "steps": [
+      "Intersect $x^2 + 4x = 5 \\implies (x + 5)(x - 1) = 0$. Since $x \\ge 0$ on $y^2 = 4x$, $x_0 = 1$ and $y_0 = \\pm 2$.",
+      "Parabolic piece from $x = 0$ to $x = 1$: $\\text{Area}_1 = \\frac{2}{3} \\times \\text{base } (4) \\times \\text{height } (1) = \\frac{8}{3}$.",
+      "Circular cap from $x = 1$ to $x = \\sqrt{5}$: sector angle $2\\theta$ with $\\sin\\theta = \\frac{2}{\\sqrt{5}}$, minus triangle of base $4$ and height $1$: $$\\text{Area}_2 = \\frac{1}{2}(5)(2\\theta) - \\frac{1}{2}(4)(1) = 5\\sin^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right) - 2$$",
+      "Total smaller area: $$\\text{Area} = \\frac{8}{3} + 5\\sin^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right) - 2 = \\frac{2}{3} + 5\\sin^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right)$$"
+     ],
+     "answer": "$\\frac{2}{3} + 5\\sin^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right)$"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "cone-sections",
+   "label": "Focus–directrix definition",
+   "tex": "SP = e\\,PM",
+   "note": "$e=0$ circle, $0<e<1$ ellipse, $e=1$ parabola, $e>1$ hyperbola"
+  },
+  {
+   "section": "cone-sections",
+   "label": "General 2nd-degree classification",
+   "tex": "ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0",
+   "note": "$\\Delta=0$: pair of lines/point; $\\Delta\\ne 0$: $a=b, h=0$ circle; $h^2=ab$ parabola; $h^2<ab$ ellipse; $h^2>ab$ hyperbola"
+  },
+  {
+   "section": "circle-equations",
+   "label": "Standard circle",
+   "tex": "(x - h)^2 + (y - k)^2 = r^2",
+   "note": "Centre $(h, k)$, radius $r$"
+  },
+  {
+   "section": "circle-equations",
+   "label": "General circle",
+   "tex": "x^2 + y^2 + 2gx + 2fy + c = 0",
+   "note": "Centre $(-g, -f)$, radius $\\sqrt{g^2 + f^2 - c}$"
+  },
+  {
+   "section": "circle-equations",
+   "label": "Diameter form",
+   "tex": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+   "note": "Endpoints $(x_1, y_1), (x_2, y_2)$"
+  },
+  {
+   "section": "circle-axes-loci",
+   "label": "Axes intercepts",
+   "tex": "\\begin{gathered} x\\text{-intercept} = 2\\sqrt{g^2 - c} \\\\[4pt] y\\text{-intercept} = 2\\sqrt{f^2 - c} \\end{gathered}",
+   "note": "Touches $x$-axis iff $g^2 = c$; touches $y$-axis iff $f^2 = c$"
+  },
+  {
+   "section": "circle-axes-loci",
+   "label": "Complex-plane circle",
+   "tex": "a\\,z\\bar{z} + \\bar{\\alpha}z + \\alpha\\bar{z} + d = 0",
+   "note": "Centre $-\\alpha/a$, radius $\\sqrt{|\\alpha|^2 - ad}/|a|$ ($a, d \\in \\mathbb{R},\\ a \\ne 0$)"
+  },
+  {
+   "section": "circle-axes-loci",
+   "label": "Apollonius circle",
+   "tex": "\\left|\\frac{z - z_1}{z - z_2}\\right| = k \\quad (k > 0,\\ k \\ne 1)",
+   "note": "Diameter endpoints divide $z_1 z_2$ internally and externally in $k:1$"
+  },
+  {
+   "section": "circle-line-chords",
+   "label": "Distance bounds and chord length",
+   "tex": "\\begin{gathered} d_{\\min} = |CP - r| \\\\[4pt] d_{\\max} = CP + r \\\\[4pt] L_{\\text{chord}} = 2\\sqrt{r^2 - p^2} \\end{gathered}"
+  },
+  {
+   "section": "circle-line-chords",
+   "label": "Chord with midpoint (x₁, y₁)",
+   "tex": "T = S_1",
+   "note": "Same general form holds for parabola, ellipse and hyperbola"
+  },
+  {
+   "section": "circle-line-chords",
+   "label": "Regular n-gon in circle of radius R",
+   "tex": "\\frac{r}{R} = \\cos\\left(\\frac{\\pi}{n}\\right)",
+   "note": "Equilateral $\\Delta$: side $\\sqrt{3}R$, area $\\frac{3\\sqrt{3}}{4}R^2$"
+  },
+  {
+   "section": "circle-tangents",
+   "label": "Slope tangent to circle",
+   "tex": "y - k = m(x - h) \\pm r\\sqrt{1 + m^2}",
+   "note": "Point form: $T = 0$; normal always passes through centre $(h, k)$"
+  },
+  {
+   "section": "circle-tangents",
+   "label": "Pair of tangents and △PAB",
+   "tex": "\\begin{gathered} L = \\sqrt{S_1} \\\\[4pt] \\tan\\frac{\\theta}{2} = \\frac{r}{L} \\\\[4pt] AB = \\frac{2Lr}{\\sqrt{L^2 + r^2}} \\\\[4pt] \\text{Area}(\\triangle PAB) = \\frac{rL^3}{L^2 + r^2} \\end{gathered}",
+   "note": "Circumcircle of $\\triangle PAB$ has $PC$ as diameter"
+  },
+  {
+   "section": "circle-tangents",
+   "label": "Director circle of circle",
+   "tex": "(x - h)^2 + (y - k)^2 = 2r^2"
+  },
+  {
+   "section": "circle-systems",
+   "label": "Common tangents and orthogonality",
+   "tex": "\\begin{gathered} L_{\\text{DCT}} = \\sqrt{d^2 - (r_1 - r_2)^2} \\\\[4pt] L_{\\text{TCT}} = \\sqrt{d^2 - (r_1 + r_2)^2} \\\\[4pt] d^2 = r_1^2 + r_2^2 \\iff 2g_1 g_2 + 2f_1 f_2 = c_1 + c_2 \\end{gathered}",
+   "note": "Diameter of $S_1$ is chord of $S_2$: $r_2^2 = r_1^2 + d^2$. Radical axis: $S_1 - S_2 = 0$"
+  },
+  {
+   "section": "circle-systems",
+   "label": "Three mutually tangent circles on a line",
+   "tex": "\\frac{1}{\\sqrt{a}} = \\frac{1}{\\sqrt{b}} + \\frac{1}{\\sqrt{c}}",
+   "note": "Radii $a < b < c$"
+  },
+  {
+   "section": "parabola-standard",
+   "label": "Standard parabolas and LR",
+   "tex": "\\begin{gathered} y^2 = \\pm 4ax \\\\[4pt] x^2 = \\pm 4ay \\\\[4pt] \\text{Latus rectum} = 4a \\end{gathered}",
+   "note": "For $y = Ax^2 + Bx + C$, $\\text{LR} = 1/|A|$; for vertex $V$ and directrix $L$, $S = 2V - Z$"
+  },
+  {
+   "section": "parabola-chords",
+   "label": "Parabola focal chord (y² = 4ax)",
+   "tex": "\\begin{gathered} t_1 t_2 = -1 \\\\[4pt] PQ = a\\left(t + \\frac{1}{t}\\right)^2 = 4a\\csc^2\\alpha \\\\[4pt] \\frac{1}{SP} + \\frac{1}{SQ} = \\frac{1}{a} \\\\[4pt] SP \\cdot SQ = a \\cdot PQ \\end{gathered}",
+   "note": "Circle on $PQ$ touches directrix; circle on $PS$ touches tangent at vertex"
+  },
+  {
+   "section": "parabola-chords",
+   "label": "Chord subtending 90° at vertex O",
+   "tex": "t_1 t_2 = -4",
+   "note": "Always passes through $(4a, 0)$. At $P(t_0)$: $(t_0+t_1)(t_0+t_2) = -4$, passes through $(x_0+4a, -y_0)$. Equilateral $\\Delta$ at $O$: side $8a\\sqrt{3}$"
+  },
+  {
+   "section": "parabola-tangents",
+   "label": "Tangents to y² = 4ax",
+   "tex": "\\begin{gathered} yy_1 = 2a(x + x_1) \\\\[4pt] ty = x + at^2 \\\\[4pt] y = mx + \\frac{a}{m} \\\\[4pt] \\text{Contact: } \\left(\\frac{a}{m^2},\\, \\frac{2a}{m}\\right) \\end{gathered}",
+   "note": "For $x^2 = 4ay$: $y = mx - am^2$. Tangents at $t_1, t_2$ meet at $(at_1 t_2,\\ a(t_1+t_2))$"
+  },
+  {
+   "section": "parabola-tangents",
+   "label": "Subtangent, subnormal and focal foot",
+   "tex": "\\begin{gathered} \\text{Subtangent} = 2x_1 \\\\[4pt] \\text{Subnormal} = 2a \\\\[4pt] ST = SP = SG = x_1 + a \\\\[4pt] SY^2 = SA \\cdot SP \\end{gathered}"
+  },
+  {
+   "section": "parabola-normals",
+   "label": "Normals to y² = 4ax and co-normals",
+   "tex": "\\begin{gathered} y + tx = 2at + at^3 \\\\[4pt] y = mx - 2am - am^3 \\\\[4pt] t_2 = -t_1 - \\frac{2}{t_1} \\\\[4pt] am^3 + (2a - h)m + k = 0 \\end{gathered}",
+   "note": "Three distinct normals from $(h, 0)$ iff $h > 2a$; shortest normal chord $= 6\\sqrt{3}\\,a$"
+  },
+  {
+   "section": "ellipse-standard",
+   "label": "Standard ellipse (a > b)",
+   "tex": "\\begin{gathered} \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\\\[4pt] e = \\sqrt{1 - \\frac{b^2}{a^2}} \\\\[4pt] \\text{Foci: } (\\pm ae, 0), \\quad x = \\pm \\frac{a}{e} \\\\[4pt] \\text{LR} = \\frac{2b^2}{a} \\end{gathered}",
+   "note": "Swap $a$ and $b$, $x$ and $y$ if $a < b$"
+  },
+  {
+   "section": "ellipse-standard",
+   "label": "Ellipse focal distances and area",
+   "tex": "\\begin{gathered} SP = a - ex_1 \\\\[4pt] S'P = a + ex_1 \\\\[4pt] SP \\cdot S'P \\in [b^2, a^2] \\\\[4pt] \\text{Area} = \\pi a b \\end{gathered}",
+   "note": "Area of $\\Delta PSS' = c|y_1|$"
+  },
+  {
+   "section": "ellipse-auxiliary-chords",
+   "label": "Ellipse parametric and perpendicular chords",
+   "tex": "\\begin{gathered} P(a\\cos\\phi,\\, b\\sin\\phi) \\\\[4pt] \\tan\\theta = \\frac{b}{a}\\tan\\phi \\\\[4pt] \\frac{1}{OP^2} + \\frac{1}{OQ^2} = \\frac{1}{a^2} + \\frac{1}{b^2} \\quad (OP \\perp OQ) \\end{gathered}",
+   "note": "Max area of inscribed triangle $= \\frac{3\\sqrt{3}}{4}ab$"
+  },
+  {
+   "section": "ellipse-tangents-normals",
+   "label": "Tangents and director circle of ellipse",
+   "tex": "\\begin{gathered} \\frac{x x_1}{a^2} + \\frac{y y_1}{b^2} = 1 \\\\[4pt] y = mx \\pm \\sqrt{a^2 m^2 + b^2} \\\\[4pt] \\text{Director circle: } x^2 + y^2 = a^2 + b^2 \\end{gathered}",
+   "note": "Focal $\\perp$s meet on auxiliary circle with product $b^2$; min axis intercept $= a + b$"
+  },
+  {
+   "section": "ellipse-tangents-normals",
+   "label": "Normals to ellipse and max distance",
+   "tex": "\\begin{gathered} \\frac{a^2 x}{x_1} - \\frac{b^2 y}{y_1} = a^2 - b^2 \\\\[4pt] d_{\\max} = a - b \\quad (a > b) \\end{gathered}",
+   "note": "LR-end normal meets minor vertex iff $e^4 + e^2 - 1 = 0$"
+  },
+  {
+   "section": "hyperbola-standard",
+   "label": "Standard hyperbola and conjugate",
+   "tex": "\\begin{gathered} \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 \\\\[4pt] e = \\sqrt{1 + \\frac{b^2}{a^2}} > 1 \\\\[4pt] \\frac{1}{e^2} + \\frac{1}{(e')^2} = 1 \\\\[4pt] \\text{LR} = \\frac{2b^2}{a} \\end{gathered}",
+   "note": "Focal distances: $|ex_1 \\mp a|$; product $e^2 x_1^2 - a^2$"
+  },
+  {
+   "section": "hyperbola-tangents-normals",
+   "label": "Tangents, normals and director circle of hyperbola",
+   "tex": "\\begin{gathered} y = mx \\pm \\sqrt{a^2 m^2 - b^2} \\\\[4pt] \\frac{a^2 x}{x_1} + \\frac{b^2 y}{y_1} = a^2 + b^2 \\\\[4pt] \\text{Director circle: } x^2 + y^2 = a^2 - b^2 \\end{gathered}",
+   "note": "Tangent exists for $|m| > b/a$; director circle is real for $a > b$."
+  },
+  {
+   "section": "hyperbola-asymptotes",
+   "label": "Asymptotes and rectangular hyperbola xy = c²",
+   "tex": "\\begin{gathered} \\text{Asymptotes: } \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 0 \\\\[4pt] \\theta = 2\\sec^{-1}(e) \\\\[4pt] xy = c^2:\\; e = \\sqrt{2},\\; \\left(ct, \\frac{c}{t}\\right) \\\\[4pt] \\text{Chord: } x + t_1 t_2 y = c(t_1 + t_2) \\\\[4pt] \\frac{x}{t} + t y = 2c, \\quad t_1^3 t_2 = -1 \\end{gathered}",
+   "note": "Triangle formed by tangent and asymptotes has constant area $ab$ (or $2c^2$ for $xy = c^2$). Orthocentre of $\\Delta(t_1,t_2,t_3)$ lies on $xy=c^2$ at $(-c/(t_1 t_2 t_3),\\, -ct_1 t_2 t_3)$"
+  },
+  {
+   "section": "common-tangents-confocal",
+   "label": "Confocal orthogonality",
+   "tex": "a_E^2 - b_E^2 = a_H^2 + b_H^2 \\;\\Longrightarrow\\; E \\perp H",
+   "note": "Confocal ellipse and hyperbola always intersect at $90^\\circ$"
+  },
+  {
+   "section": "conic-areas-loci",
+   "label": "Conic area shortcuts",
+   "tex": "\\begin{gathered} \\text{Parabolic segment} = \\frac{2}{3} b h \\\\[4pt] \\text{Area}(y^2 = 4ax,\\ y = mx) = \\frac{8a^2}{3|m|^3} \\\\[4pt] \\text{Area}(y^2 = 4ax,\\ x^2 = 4by) = \\frac{16 a b}{3} \\end{gathered}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "How does plane angle β compare with semi-vertical angle α for each conic section?",
+   "back": "$\\beta=90^\\circ$ circle; $\\alpha<\\beta<90^\\circ$ ellipse; $\\beta=\\alpha$ parabola; $0\\le\\beta<\\alpha$ hyperbola."
+  },
+  {
+   "front": "What are the three degenerated conic sections when the plane passes through the vertex?",
+   "back": "A **point** ($\\beta>\\alpha$), a **single line** ($\\beta=\\alpha$), or a **pair of intersecting lines** ($\\beta<\\alpha$)."
+  },
+  {
+   "front": "Conditions for ax² + 2hxy + by² + 2gx + 2fy + c = 0 to represent a circle?",
+   "back": "$a = b \\ne 0$, $h = 0$, and $g^2 + f^2 - ac > 0$."
+  },
+  {
+   "front": "Quick circle equation if diameter x-coords solve x²+px+q=0 and y-coords solve y²+ry+s=0?",
+   "back": "$(x^2 + px + q) + (y^2 + ry + s) = 0$"
+  },
+  {
+   "front": "Lengths of intercepts cut by x² + y² + 2gx + 2fy + c = 0 on the x- and y-axes?",
+   "back": "$x$-intercept $= 2\\sqrt{g^2 - c}$; $y$-intercept $= 2\\sqrt{f^2 - c}$."
+  },
+  {
+   "front": "Centre and radius of a z z̄ + ᾱ z + α z̄ + d = 0 in the complex plane?",
+   "back": "Centre $= -\\alpha/a$; radius $= \\dfrac{\\sqrt{|\\alpha|^2 - ad}}{|a|}$ (real iff $|\\alpha|^2 - ad > 0$)."
+  },
+  {
+   "front": "What locus does |(z − z₁)/(z − z₂)| = k represent for k > 0?",
+   "back": "An **Apollonius circle** if $k \\ne 1$; the perpendicular bisector of $z_1 z_2$ if $k = 1$."
+  },
+  {
+   "front": "Equation of the chord of any conic bisected at M(x₁, y₁)?",
+   "back": "$T = S_1$ (provided $T = S_1$ cuts the conic in two distinct real points; for circle/ellipse/parabola this means $S_1 < 0$)."
+  },
+  {
+   "front": "Inradius/circumradius ratio r/R for a regular n-sided polygon?",
+   "back": "$r/R = \\cos(\\pi/n)$"
+  },
+  {
+   "front": "What is the circumcircle of △PAB formed by two tangents from P to circle C?",
+   "back": "The circle with **$PC$ as its diameter** (centre = midpoint of $PC$, radius $= PC/2$)."
+  },
+  {
+   "front": "Area of △PAB formed by external tangents of length L to a circle of radius r?",
+   "back": "$\\dfrac{r L^3}{L^2 + r^2}$"
+  },
+  {
+   "front": "Condition for a diameter of circle S₁ to be a chord of circle S₂?",
+   "back": "$r_2^2 = r_1^2 + d^2$ (contrast with orthogonality: $d^2 = r_1^2 + r_2^2$)."
+  },
+  {
+   "front": "Three circles of radii a < b < c touch each other externally and a common line. Relation?",
+   "back": "$\\dfrac{1}{\\sqrt{a}} = \\dfrac{1}{\\sqrt{b}} + \\dfrac{1}{\\sqrt{c}}$"
+  },
+  {
+   "front": "How do you get focus S and LR of a parabola given only vertex V and directrix L?",
+   "back": "$a = d(V, L)$, so $\\text{LR} = 4a$; find foot $Z$ from $V$ on $L$, then $S = 2V - Z$."
+  },
+  {
+   "front": "Latus rectum of the parabola y = Ax² + Bx + C?",
+   "back": "$\\dfrac{1}{|A|}$"
+  },
+  {
+   "front": "Harmonic mean relation and length of a focal chord PQ (angle α) of y² = 4ax?",
+   "back": "$\\dfrac{1}{SP} + \\dfrac{1}{SQ} = \\dfrac{1}{a}$, and $PQ = a\\left(t + \\dfrac{1}{t}\\right)^2 = 4a\\csc^2\\alpha$."
+  },
+  {
+   "front": "Which line does the circle on a focal chord PQ (or focal radius PS) as diameter touch?",
+   "back": "Circle on **$PQ$** touches the **directrix**; circle on **$PS$** touches the **tangent at vertex**."
+  },
+  {
+   "front": "Fixed point through which every chord subtending 90° at the vertex of y² = 4ax passes?",
+   "back": "$(4a, 0)$ (since $t_1 t_2 = -4$)."
+  },
+  {
+   "front": "Slope form of tangent to (a) y² = 4ax and (b) x² = 4ay?",
+   "back": "(a) $y = mx + \\dfrac{a}{m}$; (b) $y = mx - am^2$."
+  },
+  {
+   "front": "Coordinates of the intersection of tangents at t₁ and t₂ on y² = 4ax?",
+   "back": "$\\big(a t_1 t_2,\\ a(t_1 + t_2)\\big)$"
+  },
+  {
+   "front": "Where do the tangents at the ends of a focal chord intersect?",
+   "back": "At **right angles on the directrix**."
+  },
+  {
+   "front": "Parameter t₂ where the normal at t₁ on y² = 4ax re-intersects the parabola?",
+   "back": "$t_2 = -t_1 - \\dfrac{2}{t_1}$"
+  },
+  {
+   "front": "Condition for three distinct real normals from (h, 0) to y² = 4ax?",
+   "back": "$h > 2a$"
+  },
+  {
+   "front": "Minimum and maximum values of SP · S′P on the ellipse x²/a² + y²/b² = 1 (a > b)?",
+   "back": "Minimum $= b^2$ (at major vertices); maximum $= a^2$ (at minor vertices)."
+  },
+  {
+   "front": "Link between eccentric angle φ and polar angle θ of P(a cos φ, b sin φ) on an ellipse?",
+   "back": "$\\tan\\theta = \\dfrac{b}{a}\\tan\\phi$ (note $\\phi \\ne \\theta$)."
+  },
+  {
+   "front": "Relation for two mutually perpendicular chords OP, OQ through the centre of an ellipse?",
+   "back": "$\\dfrac{1}{OP^2} + \\dfrac{1}{OQ^2} = \\dfrac{1}{a^2} + \\dfrac{1}{b^2}$"
+  },
+  {
+   "front": "Minimum length of a tangent to x²/a² + y²/b² = 1 intercepted between the axes?",
+   "back": "$a + b$"
+  },
+  {
+   "front": "Maximum distance of any normal to x²/a² + y²/b² = 1 (a > b) from the centre?",
+   "back": "$a - b$"
+  },
+  {
+   "front": "Relation between eccentricities e and e′ of a hyperbola and its conjugate?",
+   "back": "$\\dfrac{1}{e^2} + \\dfrac{1}{(e')^2} = 1$"
+  },
+  {
+   "front": "Sign in the point-form normal to a hyperbola vs an ellipse?",
+   "back": "**Plus** for hyperbola ($\\frac{a^2x}{x_1} + \\frac{b^2y}{y_1} = a^2 + b^2$); **minus** for ellipse."
+  },
+  {
+   "front": "Eccentricity, vertices and normal re-intersection for the rectangular hyperbola xy = c²?",
+   "back": "$e = \\sqrt{2}$, vertices $(\\pm c, \\pm c)$, normal at $t_1$ re-meets at $t_2 = -1/t_1^3$."
+  },
+  {
+   "front": "Angle of intersection of a confocal ellipse and hyperbola?",
+   "back": "**$90^\\circ$** (they always intersect orthogonally)."
+  },
+  {
+   "front": "Area enclosed between y² = 4ax and y = mx (m > 0)?",
+   "back": "$\\dfrac{8a^2}{3m^3}$ (and between $y^2=4ax$ and $x^2=4by$: $\\dfrac{16ab}{3}$)."
+  },
+  {
+   "front": "Condition and fixed point for a chord QR subtending 90° at P(t₀) on y² = 4ax?",
+   "back": "$(t_0 + t_1)(t_0 + t_2) = -4$; passes through $(x_0 + 4a,\\, -y_0) = \\big(a(t_0^2 + 4),\\, -2at_0\\big)$."
+  },
+  {
+   "front": "Where does the orthocentre of any triangle inscribed in xy = c² (vertices t₁, t₂, t₃) lie?",
+   "back": "On the hyperbola $xy = c^2$ itself, at $\\left(-\\dfrac{c}{t_1 t_2 t_3},\\, -c\\,t_1 t_2 t_3\\right)$."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Sections of a cone, differential equations and general 2nd degree",
+   "section": "cone-sections",
+   "match": [
+    "sections? of a cone",
+    "degenerated? conic",
+    "differential equation",
+    "\\b2hxy\\b",
+    "general second-degree"
+   ]
+  },
+  {
+   "label": "Circle: standard, general and diameter forms",
+   "section": "circle-equations",
+   "match": [
+    "circle.{0,50}diameter",
+    "diameter.{0,40}circle",
+    "concyclic",
+    "four distinct points.{0,30}circle",
+    "two diameters",
+    "locus of (a |the )?point.{0,60}circle"
+   ]
+  },
+  {
+   "label": "Circle: axes intercepts, touching axes and reflection",
+   "section": "circle-axes-loci",
+   "match": [
+    "intercept.{0,35}(x-axis|y-axis|axes)",
+    "touch(es|ing).{0,35}(x-axis|y-axis|coordinate axes|both axes)",
+    "(mirror )?image of.{0,35}circle",
+    "(first|second|third|fourth) quadrant.{0,45}circle",
+    "circle.{0,45}(first|second|third|fourth) quadrant"
+   ]
+  },
+  {
+   "label": "Circle: complex-plane loci and distances",
+   "section": "circle-axes-loci",
+   "match": [
+    "\\|z",
+    "\\barg\\s*\\(",
+    "unimodular",
+    "complex plane",
+    "Re\\(",
+    "Im\\("
+   ]
+  },
+  {
+   "label": "Circle: chords, bisected chords and inscribed polygons",
+   "section": "circle-line-chords",
+   "match": [
+    "chord of (the )?circle",
+    "bisected by",
+    "subtend.{0,35}at (the )?(origin|centre|center)",
+    "inscribed in (a |the )?circle",
+    "equilateral triangle inscribed",
+    "regular polygon"
+   ]
+  },
+  {
+   "label": "Circle: tangents, chord of contact and △PAB",
+   "section": "circle-tangents",
+   "match": [
+    "tangent(s)?.{0,45}(to |on )(the )?circle",
+    "touch(es|ing) (both )?(the )?lines",
+    "director circle"
+   ]
+  },
+  {
+   "label": "Two circles, common tangents, orthogonality and families",
+   "section": "circle-systems",
+   "match": [
+    "common tangents?.{0,35}circles",
+    "touch(es|ing)? (each other )?(externally|internally)",
+    "common chord",
+    "intersect at two distinct points",
+    "angle between.{0,30}radii",
+    "orthogonal",
+    "intersection of (the )?circles"
+   ]
+  },
+  {
+   "label": "Parabola: standard, shifted and tilted equations",
+   "section": "parabola-standard",
+   "match": [
+    "parabola.{0,55}(vertex|directrix|focus)",
+    "(vertex|directrix|focus).{0,55}parabola",
+    "(mirror )?image of (the )?parabola",
+    "latus rectum of (a |the )?parabola"
+   ]
+  },
+  {
+   "label": "Parabola: focal chords, midpoint chords and inscribed figures",
+   "section": "parabola-chords",
+   "match": [
+    "focal chord",
+    "inscribed in (the )?parabola",
+    "chord of (the )?parabola",
+    "subtends an angle.{0,30}vertex"
+   ]
+  },
+  {
+   "label": "Parabola: tangents and tangent intersections",
+   "section": "parabola-tangents",
+   "match": [
+    "tangent(s)? (drawn )?(to |at ).{0,35}parabola",
+    "touch(es|ing) (the )?parabola",
+    "tangent at (the )?point.{0,30}(y\\^2|y²)"
+   ]
+  },
+  {
+   "label": "Parabola: normals, co-normal points and shortest distance",
+   "section": "parabola-normals",
+   "match": [
+    "normal(s)? (drawn )?(to |at ).{0,35}parabola",
+    "common normal",
+    "shortest distance.{0,40}parabola",
+    "minimum distance.{0,40}parabola",
+    "nearest to.{0,40}parabola"
+   ]
+  },
+  {
+   "label": "Ellipse: standard, vertical and focal properties",
+   "section": "ellipse-standard",
+   "match": [
+    "\\bellipse\\b",
+    "minor axis",
+    "major axis",
+    "focal distance"
+   ]
+  },
+  {
+   "label": "Ellipse: auxiliary circle, midpoint chords and perpendicular chords",
+   "section": "ellipse-auxiliary-chords",
+   "match": [
+    "chord.{0,45}ellipse.{0,35}mid",
+    "mid[- ]point.{0,45}ellipse",
+    "mutually perpendicular.{0,35}origin"
+   ]
+  },
+  {
+   "label": "Ellipse: tangents, normals and inscribed circles",
+   "section": "ellipse-tangents-normals",
+   "match": [
+    "tangent.{0,45}ellipse",
+    "normal.{0,45}ellipse",
+    "largest circle.{0,35}ellipse",
+    "extremities of it(s)? major axis"
+   ]
+  },
+  {
+   "label": "Hyperbola: standard, conjugate and focal properties",
+   "section": "hyperbola-standard",
+   "match": [
+    "hyperbola",
+    "transverse axis",
+    "conjugate (axis|hyperbola)"
+   ]
+  },
+  {
+   "label": "Hyperbola: tangents, normals and director circle",
+   "section": "hyperbola-tangents-normals",
+   "match": [
+    "tangent.{0,45}hyperbola",
+    "normal.{0,45}hyperbola",
+    "director circle.{0,35}hyperbola"
+   ]
+  },
+  {
+   "label": "Hyperbola: asymptotes and rectangular hyperbola (xy = c²)",
+   "section": "hyperbola-asymptotes",
+   "match": [
+    "rectangular hyperbola",
+    "\\bxy\\s*=\\s*-?\\d+",
+    "asymptote"
+   ]
+  },
+  {
+   "label": "Common tangents and confocal conics",
+   "section": "common-tangents-confocal",
+   "match": [
+    "common tangent",
+    "touch(es)? both",
+    "intersect.{0,25}at right angles",
+    "e[_₁1]\\s*e[_₂2]\\s*=\\s*1",
+    "coincide",
+    "smallest circle.{0,35}touch"
+   ]
+  },
+  {
+   "label": "Conic loci and areas bounded by conics",
+   "section": "conic-areas-loci",
+   "match": [
+    "\\blocus of\\b",
+    "area.{0,40}(bounded|enclosed|smaller|outside|region)",
+    "divides the area"
+   ]
+  }
+ ]
+}

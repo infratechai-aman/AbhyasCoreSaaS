@@ -1,0 +1,1360 @@
+{
+ "chapterId": "sequences_and_series",
+ "name": "Sequences and Series",
+ "subject": "Mathematics",
+ "cls": "Class11",
+ "exams": [
+  "JEE"
+ ],
+ "source": "NCERT Mathematics Class 11, Chapter 8 (with Class 10 Chapter 5 for A.P.)",
+ "intro": "Patterns of numbers governed by a rule lie at the heart of algebra, calculus, and probability. Here you master Arithmetic, Geometric, and Harmonic Progressions, mean inequalities, and summation methods for special and telescoping series. Sequences and Series is one of the highest-yield Class 11 topics in JEE Main, with 1 to 2 questions appearing in almost every shift.",
+ "readMinutes": 45,
+ "sections": [
+  {
+   "id": "sequences",
+   "title": "Sequences and recurrence relations",
+   "summary": "Sequences as functions on natural numbers, explicit formulas, and solving linear recurrences.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Sequence",
+     "text": "A **sequence** is an ordered list of numbers arranged according to a definite rule. Formally, a real sequence is a ==function whose domain is the set of natural numbers $\\mathbb{N}$== (or a finite subset $\\{1, 2, \\dots, n\\}$)."
+    },
+    {
+     "type": "text",
+     "text": "The numbers in the list are called the **terms** of the sequence and are denoted by $a_1, a_2, a_3, \\dots, a_n, \\dots$, where $a_n$ is the **$n^{\\text{th}}$ term** or **general term**. A sequence is **finite** if it has a fixed number of terms, and **infinite** otherwise."
+    },
+    {
+     "type": "panels",
+     "title": "Two ways to define a sequence",
+     "items": [
+      {
+       "title": "Explicit formula",
+       "points": [
+        "Gives $a_n$ directly in terms of $n$",
+        "Example: $a_n = 2n^2 - 1$"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "Recurrence relation",
+       "points": [
+        "Gives $a_n$ using earlier terms and starting values",
+        "Example: Fibonacci $a_1 = a_2 = 1$, $a_n = a_{n-1} + a_{n-2}$ ($n \\ge 3$)"
+       ],
+       "icon": "zap"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Recovering the general term from partial sums",
+     "tex": "\\begin{gathered}a_n = S_n - S_{n-1} \\quad (n \\ge 2) \\\\[4pt] a_1 = S_1\\end{gathered}",
+     "where": [
+      {
+       "symbol": "S_n",
+       "meaning": "sum of the first $n$ terms, $\\sum_{k=1}^{n} a_k$"
+      },
+      {
+       "symbol": "a_n",
+       "meaning": "$n^{\\text{th}}$ term of the sequence"
+      }
+     ],
+     "note": "Always check whether the formula obtained from $S_n - S_{n-1}$ gives $S_1$ at $n = 1$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never assume $a_1 = S_1 - S_0$ blindly. If $S_n = 2n^2 + 3n + 5$, then $S_n - S_{n-1} = 4n + 1$ for $n \\ge 2$, which gives $5$ at $n = 1$, whereas $a_1 = S_1 = 10$!"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "For a homogeneous linear recurrence $p a_{n+2} + q a_{n+1} + r a_n = 0$, solve the **characteristic equation** $p t^2 + q t + r = 0$. If roots $\\alpha \\neq \\beta$, then $a_n = A\\alpha^n + B\\beta^n$ (or rewrite $a_{n+2} - \\alpha a_{n+1} = \\beta(a_{n+1} - \\alpha a_n)$ as a G.P. with ratio $\\beta$); if $\\alpha = \\beta$, then $a_n = (A + Bn)\\alpha^n$. For non-homogeneous recurrences: if $a_{n+2} = p a_{n+1} + q a_n + c$, subtract consecutive equations (or take differences) to cancel $c$; if $T_r = p T_{r-1} + f(r)$, divide by $p^r$ so $\\frac{T_r}{p^r} - \\frac{T_{r-1}}{p^{r-1}} = \\frac{f(r)}{p^r}$ telescopes."
+    },
+    {
+     "type": "example",
+     "title": "JEE linear recurrence",
+     "question": "Let a sequence $\\langle a_n \\rangle$ satisfy $a_0 = 0$, $a_1 = \\frac{1}{2}$, and $2a_{n+2} = 5a_{n+1} - 3a_n$ for all $n \\ge 0$. Find $\\sum_{k=1}^{100} a_k$.",
+     "steps": [
+      "Rewrite $2a_{n+2} - 2a_{n+1} = 3a_{n+1} - 3a_n$, so $a_{n+2} - a_{n+1} = \\frac{3}{2}(a_{n+1} - a_n)$.",
+      "The first difference $d_n = a_{n+1} - a_n$ forms a G.P. with $d_0 = a_1 - a_0 = \\frac{1}{2}$ and ratio $\\frac{3}{2}$, giving $a_{n+1} - a_n = \\frac{1}{2}\\left(\\frac{3}{2}\\right)^n$.",
+      "Summing from $n = 0$ to $k - 1$: $$a_k - a_0 = \\frac{1}{2} \\sum_{n=0}^{k-1} \\left(\\frac{3}{2}\\right)^n = \\frac{1}{2} \\cdot \\frac{(3/2)^k - 1}{3/2 - 1} = \\left(\\frac{3}{2}\\right)^k - 1$$",
+      "Since $a_0 = 0$, $a_k = \\left(\\frac{3}{2}\\right)^k - 1$. Now sum from $k = 1$ to $100$: $$\\sum_{k=1}^{100} a_k = \\frac{3}{2} \\cdot \\frac{(3/2)^{100} - 1}{3/2 - 1} - 100 = 3\\left(\\frac{3}{2}\\right)^{100} - 103$$"
+     ],
+     "answer": "$3\\left(\\dfrac{3}{2}\\right)^{100} - 103$"
+    },
+    {
+     "type": "example",
+     "title": "Non-homogeneous first-order recurrence",
+     "question": "Let $T_1 = 6$ and $T_r = 3T_{r-1} + 6^r$ for $r \\ge 2$. Find $T_n$ and $\\sum_{k=1}^{n} T_k$.",
+     "steps": [
+      "Divide $T_r = 3T_{r-1} + 6^r$ by $3^r$: $$\\frac{T_r}{3^r} - \\frac{T_{r-1}}{3^{r-1}} = 2^r \\qquad (r \\ge 2)$$",
+      "Since $\\frac{T_1}{3^1} = 2$, summing from $r = 2$ to $k$ telescopes: $$\\frac{T_k}{3^k} = 2 + \\sum_{r=2}^{k} 2^r = \\sum_{r=1}^{k} 2^r = 2(2^k - 1) = 2^{k+1} - 2$$",
+      "Multiply by $3^k$: $T_k = 2 \\cdot 6^k - 2 \\cdot 3^k$ (also valid at $k = 1$, giving $12 - 6 = 6$).",
+      "Sum the two G.P.s from $k = 1$ to $n$: $$\\sum_{k=1}^{n} T_k = 2 \\cdot \\frac{6(6^n - 1)}{6 - 1} - 2 \\cdot \\frac{3(3^n - 1)}{3 - 1} = \\frac{12}{5}(6^n - 1) - 3(3^n - 1)$$"
+     ],
+     "answer": "$T_n = 2 \\cdot 6^n - 2 \\cdot 3^n$, $\\sum_{k=1}^{n} T_k = \\frac{12}{5}(6^n - 1) - 3(3^n - 1)$"
+    }
+   ]
+  },
+  {
+   "id": "series",
+   "title": "Series and sigma notation",
+   "summary": "Distinction between sequence and series, properties of sigma notation, and index tricks.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Series",
+     "text": "If $a_1, a_2, a_3, \\dots, a_n, \\dots$ is a sequence, the indicated sum $a_1 + a_2 + a_3 + \\dots + a_n + \\dots$ is called a **series**. Using sigma notation, a finite series of $n$ terms is written as $\\sum_{k=1}^{n} a_k$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Sequence",
+      "points": [
+       "An ordered list: $2, 4, 6, 8$",
+       "Focuses on individual terms $a_n$"
+      ]
+     },
+     "right": {
+      "title": "Series",
+      "points": [
+       "An indicated sum: $2 + 4 + 6 + 8$",
+       "Focuses on the total value $S_n$"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Core properties of sigma notation",
+     "tex": "\\begin{gathered}\\sum_{k=1}^{n} (c\\,a_k + d\\,b_k) = c\\sum_{k=1}^{n} a_k + d\\sum_{k=1}^{n} b_k \\\\[4pt] \\sum_{k=1}^{n} c = n\\,c \\qquad \\text{and} \\qquad \\sum_{k=m}^{n} c = (n - m + 1)\\,c\\end{gathered}",
+     "note": "Here $c$ and $d$ are constants independent of the dummy index $k$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The index $k$ is a dummy variable, so $\\sum_{k=1}^n a_k = \\sum_{r=1}^n a_r$. Never pull an expression containing $k$ outside $\\sum_{k=1}^n$, and remember $\\sum_{k=1}^n (a_k b_k) \\neq \\left(\\sum_{k=1}^n a_k\\right)\\left(\\sum_{k=1}^n b_k\\right)$."
+    },
+    {
+     "type": "text",
+     "text": "In JEE problems, three sigma manipulations save time: **splitting** into odd and even indices, **reversing** the order ($\\sum_{k=1}^n a_k = \\sum_{k=1}^n a_{n+1-k}$), and **double sums** over triangular indices ($1 \\le i \\le j \\le n$)."
+    },
+    {
+     "type": "formula",
+     "label": "Double-sum identities",
+     "tex": "\\begin{gathered}\\sum_{i=1}^{n} \\sum_{j=1}^{i} f(i, j) = \\sum_{j=1}^{n} \\sum_{i=j}^{n} f(i, j) \\\\[4pt] \\sum_{1 \\le i < j \\le n} a_i a_j = \\frac{1}{2}\\left[\\left(\\sum_{i=1}^{n} a_i\\right)^2 - \\sum_{i=1}^{n} a_i^2\\right]\\end{gathered}",
+     "note": "To sum a symmetric double product over $i < j$, square the total sum and subtract the diagonal $i = j$ terms before halving."
+    },
+    {
+     "type": "example",
+     "title": "Evaluating a nested sum",
+     "question": "Evaluate $\\sum_{k=1}^{10} \\left(\\sum_{j=1}^{k} j\\right)$.",
+     "steps": [
+      "First compute the inner sum: $\\sum_{j=1}^{k} j = \\frac{k(k+1)}{2} = \\frac{1}{2}(k^2 + k)$.",
+      "Substitute into the outer sum: $$S = \\frac{1}{2}\\left(\\sum_{k=1}^{10} k^2 + \\sum_{k=1}^{10} k\\right)$$",
+      "Using $\\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6}$ and $\\sum_{k=1}^{n} k = \\frac{n(n+1)}{2}$ at $n = 10$: $$S = \\frac{1}{2}\\left(\\frac{10 \\times 11 \\times 21}{6} + \\frac{10 \\times 11}{2}\\right) = \\frac{1}{2}(385 + 55) = 220$$"
+     ],
+     "answer": "$220$"
+    }
+   ]
+  },
+  {
+   "id": "ap-basics",
+   "title": "Arithmetic progression (A.P.): nth term and sum",
+   "summary": "General term, sum of n terms, quadratic character of Sn, and finding the maximum sum.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Arithmetic Progression was shifted out of Class 11 NCERT Chapter 8 in the 2023 rationalisation (it is taught in Class 10 Chapter 5), but it remains a ==core part of the JEE Main syllabus== and accounts for over a fifth of PYQs."
+    },
+    {
+     "type": "definition",
+     "term": "Arithmetic Progression (A.P.)",
+     "text": "A sequence in which the difference between any term and its preceding term is a constant is called an **arithmetic progression**. That constant, $d = a_{n+1} - a_n$, is the **common difference** ($d$ may be positive, zero, or negative)."
+    },
+    {
+     "type": "formula",
+     "label": "General term and sum of n terms of an A.P.",
+     "tex": "\\begin{gathered}a_n = a + (n - 1)d \\\\[4pt] S_n = \\frac{n}{2}\\left[2a + (n - 1)d\\right] = \\frac{n}{2}(a + l)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "a",
+       "meaning": "first term $a_1$"
+      },
+      {
+       "symbol": "d",
+       "meaning": "common difference"
+      },
+      {
+       "symbol": "l",
+       "meaning": "last term $a_n$"
+      }
+     ],
+     "note": "The $k^{\\text{th}}$ term **from the end** of a finite A.P. with last term $l$ is $l - (k - 1)d$, which equals $a_{n - k + 1}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "A sequence is an A.P. **if and only if** its $n^{\\text{th}}$ term has the linear form $a_n = pn + q$ (where $d = p$, with $p = 0$ for a constant A.P.), ==equivalently== its sum $S_n$ has the form $S_n = An^2 + Bn$ (zero constant term; quadratic in $n$ for $d \\neq 0$, and $A = 0$ when $d = 0$)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "If $S_n = An^2 + Bn$, read off the A.P. instantly without computing $S_n - S_{n-1}$: the common difference is ==$d = 2A$== (twice the coefficient of $n^2$), and the first term is $a_1 = A + B$."
+    },
+    {
+     "type": "text",
+     "text": "When an A.P. starts positive ($a > 0$) and decreases ($d < 0$), $S_n$ rises while $a_n > 0$, reaches its **maximum** just before the terms turn negative, and then falls."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ap-basics-arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"50\" y1=\"190\" x2=\"428\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ap-basics-arrow)\" /><line x1=\"50\" y1=\"250\" x2=\"50\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ap-basics-arrow)\" /><text x=\"36\" y=\"206\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"434\" y=\"195\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">n</text><text x=\"58\" y=\"30\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">Value</text><path d=\"M 50 190 L 86 136 L 122 94 L 158 64 L 194 46 L 230 40 L 266 46 L 302 64 L 338 94 L 374 136\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"86\" y1=\"136\" x2=\"374\" y2=\"232\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><circle cx=\"230\" cy=\"40\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"248\" cy=\"190\" r=\"4\" fill=\"#db2777\" /><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#4f46e5\">Sₙ max = 25</text><text x=\"230\" y=\"208\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">n = 5</text><text x=\"60\" y=\"56\" text-anchor=\"start\" font-size=\"14\" fill=\"#4f46e5\">Sₙ = 10n − n²</text><text x=\"130\" y=\"138\" text-anchor=\"start\" font-size=\"14\" fill=\"#db2777\">aₙ = 11 − 2n</text><text x=\"315\" y=\"254\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">aₙ &lt; 0 after n = 5</text></svg>",
+     "caption": "For the decreasing A.P. $a_n = 11 - 2n$, $S_n$ attains its maximum at the last positive term ($n = 5$).",
+     "alt": "Graph showing linear decreasing sequence a_n crossing zero between n=5 and n=6, and parabolic sum S_n peaking at n=5."
+    },
+    {
+     "type": "example",
+     "title": "Using Sn to find an and d",
+     "question": "If the sum of the first $n$ terms of an A.P. is $S_n = 4n^2 - 3n$, find its $n^{\\text{th}}$ term, common difference, and $a_{10}$.",
+     "steps": [
+      "Here $A = 4$ and $B = -3$, so $a_1 = S_1 = 4(1)^2 - 3(1) = 1$ and $d = 2A = 8$.",
+      "Verify by subtraction for $n \\ge 2$: $$a_n = S_n - S_{n-1} = (4n^2 - 3n) - [4(n-1)^2 - 3(n-1)] = 8n - 7$$",
+      "At $n = 1$, $8(1) - 7 = 1 = a_1$, so $a_n = 8n - 7$ holds for all $n \\ge 1$.",
+      "Thus $a_{10} = 8(10) - 7 = 73$."
+     ],
+     "answer": "$a_n = 8n - 7$, $d = 8$, $a_{10} = 73$"
+    },
+    {
+     "type": "example",
+     "title": "Maximum sum of a decreasing A.P.",
+     "question": "Find the maximum sum of the A.P. $25, 22, 19, \\dots$ and the number of terms that give it.",
+     "steps": [
+      "Here $a = 25$ and $d = -3$.",
+      "For $S_n$ to be maximum, we include all non-negative terms: $a_n = 25 + (n - 1)(-3) \\ge 0 \\implies 28 - 3n \\ge 0 \\implies n \\le 9.33$.",
+      "So $a_9 = 1 > 0$ and $a_{10} = -2 < 0$. The maximum sum occurs at $n = 9$.",
+      "Compute $S_9 = \\frac{9}{2}(25 + 1) = 9 \\times 13 = 117$."
+     ],
+     "answer": "Maximum sum is $117$ for $n = 9$ terms. (If some term $a_k = 0$, both $S_{k-1}$ and $S_k$ share the maximum.)"
+    }
+   ]
+  },
+  {
+   "id": "ap-properties",
+   "title": "Properties of A.P., symmetric terms, and common terms",
+   "summary": "Equidistant sums, symmetric term choices, ratios of sums, and intersections of two A.P.s.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Invariance under linear operations**: Adding, subtracting, multiplying, or dividing every term of an A.P. by a non-zero constant $k$ produces another A.P. (with common difference $d, d, kd, d/k$ respectively).",
+      "**Equidistant terms**: In a finite A.P. $a_1, a_2, \\dots, a_n$, the sum of terms equidistant from the ends is constant: ==$a_k + a_{n-k+1} = a_1 + a_n$==.",
+      "**Term as A.M. of neighbours**: For any $k < r$, $a_r = \\frac{a_{r-k} + a_{r+k}}{2}$. In particular, three numbers $a, b, c$ are in A.P. $\\iff 2b = a + c$.",
+      "**Odd and even indices**: If an A.P. has $2n$ terms, then $\\sum_{k=1}^{n} a_{2k} - \\sum_{k=1}^{n} a_{2k-1} = n\\,d$, and $a_{2n} - a_1 = (2n - 1)d$."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Standard symmetric selections of terms in an A.P. (choose when the sum is given)",
+     "head": [
+      "Count",
+      "Chosen terms",
+      "Common diff."
+     ],
+     "rows": [
+      [
+       "3 terms",
+       "$a - d,\\ a,\\ a + d$",
+       "$d$"
+      ],
+      [
+       "4 terms",
+       "$a - 3d,\\ a - d,\\ a + d,\\ a + 3d$",
+       "$2d$"
+      ],
+      [
+       "5 terms",
+       "$a - 2d,\\ a - d,\\ a,\\ a + d,\\ a + 2d$",
+       "$d$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Ratio of sums to ratio of $n^{\\text{th}}$ terms**: If two A.P.s satisfy $\\frac{S_n}{S'_n} = f(n)$, then to find the ratio of their $m^{\\text{th}}$ terms $\\frac{a_m}{a'_m}$, ==replace $n$ by $2m - 1$== in $f(n)$. Why? Because $\\frac{S_{2m-1}}{S'_{2m-1}} = \\frac{(2m-1)a_m}{(2m-1)a'_m} = \\frac{a_m}{a'_m}$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Common terms and set union**: If A.P. 1 has common difference $d_1$ and A.P. 2 has $d_2$, their common terms form a new A.P. with common difference ==$D = \\text{lcm}(d_1, d_2)$== (and for three A.P.s, $D = \\text{lcm}(d_1, d_2, d_3)$). Find the first common term $c_1$ by inspection, enforce $c_k \\le \\min(l_1, l_2)$, and use $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ for union counts."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Alternating squares in A.P.** ($a_1^2 - a_2^2 + a_3^2 - \\dots - a_{2k}^2$): pair adjacent terms as $(a_{2j-1} - a_{2j})(a_{2j-1} + a_{2j}) = -d(a_{2j-1} + a_{2j})$, so the sum collapses to $-d\\,S_{2k}$. Also remember for **polygon interior angles** in A.P., the sum of $n$ interior angles is $(n - 2)\\cdot 180^\\circ$ (if the polygon is **convex**, every angle must be $< 180^\\circ$; general polygons allow angles $> 180^\\circ$)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Block sums and reciprocal indices**: (1) Equal-length block sums $S_k,\\ S_{2k} - S_k,\\ S_{3k} - S_{2k}$ form an A.P. with common difference $k^2 d$, giving ==$S_{3k} = 3(S_{2k} - S_k)$==. (2) If $a_p = \\frac{1}{q}$ and $a_q = \\frac{1}{p}$ ($p \\neq q$), then $d = a_1 = \\frac{1}{pq}$, $a_{pq} = 1$, and ==$S_{pq} = \\frac{pq + 1}{2}$==."
+    },
+    {
+     "type": "example",
+     "title": "Symmetric selection of four A.P. terms",
+     "question": "Find four numbers in A.P. whose sum is $28$ and the sum of whose squares is $216$.",
+     "steps": [
+      "Let the four terms be $a - 3d, a - d, a + d, a + 3d$.",
+      "Their sum is $4a = 28 \\implies a = 7$.",
+      "Sum of squares: $$(a-3d)^2 + (a-d)^2 + (a+d)^2 + (a+3d)^2 = 4a^2 + 20d^2 = 216$$",
+      "Substitute $a = 7$: $4(49) + 20d^2 = 216 \\implies 20d^2 = 20 \\implies d = \\pm 1$."
+     ],
+     "answer": "$4, 6, 8, 10$ (or $10, 8, 6, 4$)"
+    },
+    {
+     "type": "example",
+     "title": "Common terms of two A.P.s",
+     "question": "Find the number and sum of common terms in the A.P.s $2, 7, 12, \\dots$ ($50$ terms) and $5, 12, 19, \\dots$ ($40$ terms).",
+     "steps": [
+      "Last term of A.P. 1: $l_1 = 2 + 49(5) = 247$. Last term of A.P. 2: $l_2 = 5 + 39(7) = 278$.",
+      "By inspection, the first common term is $c_1 = 12$.",
+      "Common difference of common terms: $D = \\text{lcm}(5, 7) = 35$.",
+      "Any common term $c_k = 12 + (k - 1)(35)$ must satisfy $c_k \\le \\min(247, 278) = 247$.",
+      "Solve $12 + 35(k - 1) \\le 247 \\implies 35(k - 1) \\le 235 \\implies k - 1 \\le 6.71$, so $k = 7$.",
+      "Sum of the $7$ common terms: $S = \\frac{7}{2}[2(12) + 6(35)] = \\frac{7}{2}(234) = 819$."
+     ],
+     "answer": "$7$ common terms; sum $= 819$"
+    }
+   ]
+  },
+  {
+   "id": "arithmetic-mean",
+   "title": "Arithmetic mean (A.M.) and inserting n A.M.s",
+   "summary": "Single A.M., inserting n arithmetic means between a and b, and their sum.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Arithmetic Mean (A.M.)",
+     "text": "The **arithmetic mean** of two numbers $a$ and $b$ is $A = \\frac{a + b}{2}$. More generally, $n$ numbers $A_1, A_2, \\dots, A_n$ are said to be **$n$ arithmetic means between $a$ and $b$** if $a, A_1, A_2, \\dots, A_n, b$ form an A.P."
+    },
+    {
+     "type": "formula",
+     "label": "Inserting n A.M.s between a and b",
+     "tex": "\\begin{gathered}d = \\frac{b - a}{n + 1} \\qquad A_k = a + k\\,d \\\\[4pt] \\sum_{k=1}^{n} A_k = n\\left(\\frac{a + b}{2}\\right) = nA\\end{gathered}",
+     "where": [
+      {
+       "symbol": "d",
+       "meaning": "common difference of the $(n+2)$-term A.P."
+      },
+      {
+       "symbol": "A_k",
+       "meaning": "$k^{\\text{th}}$ inserted arithmetic mean ($1 \\le k \\le n$)"
+      }
+     ],
+     "note": "The ==sum of $n$ A.M.s inserted between $a$ and $b$ equals $n$ times the single A.M.== of $a$ and $b$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Sumset characterization of an A.P.**: For a set $A$ of $n$ distinct real numbers, the sumset $A + A = \\{x + y : x, y \\in A\\}$ always has at least $2n - 1$ elements, and $|A + A| = 2n - 1$ **if and only if** the elements of $A$ form an A.P."
+    },
+    {
+     "type": "example",
+     "title": "Inserting n arithmetic means",
+     "question": "If $n$ arithmetic means are inserted between $5$ and $65$ such that the ratio of the $2^{\\text{nd}}$ mean to the $(n - 1)^{\\text{th}}$ mean is $3 : 11$, find $n$.",
+     "steps": [
+      "Let $d$ be the common difference. Then $A_2 = 5 + 2d$ and $A_{n-1} = 65 - 2d$.",
+      "Given $\\frac{5 + 2d}{65 - 2d} = \\frac{3}{11} \\implies 11(5 + 2d) = 3(65 - 2d)$.",
+      "Simplify: $55 + 22d = 195 - 6d \\implies 28d = 140 \\implies d = 5$.",
+      "Now $d = \\frac{65 - 5}{n + 1} = \\frac{60}{n + 1} = 5 \\implies n + 1 = 12 \\implies n = 11$."
+     ],
+     "answer": "$n = 11$"
+    }
+   ]
+  },
+  {
+   "id": "gp-basics",
+   "title": "Geometric progression (G.P.): nth term and finite sum",
+   "summary": "General term, finite sum derivation, term from end, and repeated-digit G.P. series.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Geometric Progression (G.P.)",
+     "text": "A sequence of non-zero numbers in which the ratio of any term to its preceding term is a constant is called a **geometric progression**. That constant, $r = \\frac{a_{n+1}}{a_n}$, is the **common ratio** ($a \\neq 0, r \\neq 0$)."
+    },
+    {
+     "type": "formula",
+     "label": "General term and finite sum of a G.P.",
+     "tex": "\\begin{gathered}a_n = a\\,r^{n-1} \\\\[4pt] S_n = \\begin{cases} \\dfrac{a(r^n - 1)}{r - 1} = \\dfrac{a(1 - r^n)}{1 - r}, & r \\neq 1 \\\\[6pt] n\\,a, & r = 1 \\end{cases}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "a",
+       "meaning": "first term"
+      },
+      {
+       "symbol": "r",
+       "meaning": "common ratio"
+      }
+     ],
+     "note": "Derivation of $S_n$: write $S_n = a + ar + \\dots + ar^{n-1}$ and $rS_n = ar + ar^2 + \\dots + ar^n$; subtracting gives $(1 - r)S_n = a(1 - r^n)$."
+    },
+    {
+     "type": "text",
+     "text": "From the end of an $m$-term G.P. with last term $l$, the $k^{\\text{th}}$ term from the end is $\\frac{l}{r^{k-1}}$. Depending on $r$, a G.P. grows without bound, decays towards zero, or alternates in sign."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"gp-basics-arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"50\" y1=\"185\" x2=\"424\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#gp-basics-arrow)\" /><line x1=\"50\" y1=\"242\" x2=\"50\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#gp-basics-arrow)\" /><text x=\"35\" y=\"200\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"432\" y=\"190\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">n</text><text x=\"58\" y=\"30\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">aₙ</text><polyline points=\"60,160 124,150 188,136 252,116 316,89 380,50\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><polyline points=\"60,160 124,170 188,176 252,180 316,182 380,183\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><polyline points=\"60,160 124,203 188,173 252,194 316,179 380,189\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5 3\" /><circle cx=\"60\" cy=\"160\" r=\"4\" fill=\"#0f172a\" /><text x=\"362\" y=\"38\" text-anchor=\"end\" font-size=\"14\" font-weight=\"600\" fill=\"#059669\">r = 1.4 (grows)</text><text x=\"310\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0284c7\">r = 0.6 (decays to 0)</text><text x=\"210\" y=\"228\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#db2777\">r = −0.7 (damped oscillation)</text></svg>",
+     "caption": "Behaviour of $a_n = r^{n-1}$ starting from $a_1 = 1$ for $r > 1$, $0 < r < 1$, and $-1 < r < 0$.",
+     "alt": "Three polyline plots of r^(n-1): exponential growth for r=1.4, decay toward 0 for r=0.6, and damped sign-alternating oscillation for r=-0.7."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not assume $r > 0$ unless stated. If a question says \"$a_1 = 2, a_3 = 18$\", then $r = \\pm 3$, giving two G.P.s unless the words **\"positive terms\"** or **\"increasing\"** are mentioned."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "For **repeated-digit series** like $7 + 77 + 777 + \\dots$ or $0.5 + 0.55 + 0.555 + \\dots$, factor out $\\frac{d}{9}$ so every term becomes $(10^k - 1)$ or $(1 - 10^{-k})$, turning the sum into $\\frac{d}{9}$ times (a G.P. minus $n$, or $n$ minus a G.P.)."
+    },
+    {
+     "type": "example",
+     "title": "Finding a G.P. term from positive-term relations",
+     "question": "In a G.P. of positive terms, $a_2 + a_4 = 30$ and $a_3 a_5 = 576$. Find $a_6$.",
+     "steps": [
+      "By the G.P. property, $a_3 a_5 = a_4^2$, so $a_4^2 = 576 \\implies a_4 = 24$ (terms are positive).",
+      "Then $a_2 = 30 - 24 = 6$.",
+      "Since $a_4 = a_2 r^2$, we get $r^2 = \\frac{24}{6} = 4 \\implies r = 2$.",
+      "Hence $a_6 = a_4 r^2 = 24 \\times 4 = 96$."
+     ],
+     "answer": "$96$"
+    },
+    {
+     "type": "example",
+     "title": "Repeated-digit decimal series",
+     "question": "Find the sum to $n$ terms of $0.5 + 0.55 + 0.555 + \\dots$",
+     "steps": [
+      "Factor out $\\frac{5}{9}$: $$S_n = \\frac{5}{9}(0.9 + 0.99 + 0.999 + \\dots \\text{ to } n \\text{ terms})$$",
+      "Rewrite each term as $1 - 10^{-k}$: $$S_n = \\frac{5}{9}\\sum_{k=1}^{n} \\left(1 - \\frac{1}{10^k}\\right) = \\frac{5}{9}\\left[n - \\frac{1/10\\,(1 - 10^{-n})}{1 - 1/10}\\right]$$",
+      "Simplify the inner fraction: $\\frac{1/10}{9/10} = \\frac{1}{9}$, so $S_n = \\frac{5}{9}\\left(n - \\frac{1}{9}(1 - 10^{-n})\\right)$."
+     ],
+     "answer": "$\\dfrac{5}{9}\\left(n - \\dfrac{1 - 10^{-n}}{9}\\right)$"
+    }
+   ]
+  },
+  {
+   "id": "gp-infinite",
+   "title": "Infinite G.P. and geometric applications",
+   "summary": "Convergence condition |r| < 1, S_infinity formula, range of first term, and geometric fractals.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Sum of an infinite G.P.",
+     "tex": "S_\\infty = \\sum_{k=0}^{\\infty} a\\,r^k = \\frac{a}{1 - r} \\qquad (|r| < 1)",
+     "where": [
+      {
+       "symbol": "a",
+       "meaning": "first term"
+      },
+      {
+       "symbol": "r",
+       "meaning": "common ratio satisfying $-1 < r < 1$"
+      }
+     ],
+     "note": "As $n \\to \\infty$, $r^n \\to 0$ when $|r| < 1$. If $|r| \\ge 1$ (with $a \\neq 0$), the infinite series diverges."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "If an infinite G.P. has sum $S > 0$ (and $r \\neq 0$), then $a = S(1 - r)$ with $-1 < r < 1$ forces ==$a \\in (0, 2S)$== (and $a \\neq S$ if $r \\neq 0$). Similarly, for any positive integer $k$, the sum of $k^{\\text{th}}$ powers of its terms is $\\sum_{n=0}^{\\infty} a^k r^{kn} = \\frac{a^k}{1 - r^k}$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If three consecutive terms $a, ar, ar^2$ ($r > 1$) of a G.P. form the **sides of a triangle**, the triangle inequality $a + ar > ar^2$ gives $r^2 - r - 1 < 0$, so ==$1 < r < \\frac{1 + \\sqrt{5}}{2}$== (approximately $1.618$). More generally, for $r > 0$, the bounds are $\\frac{\\sqrt{5} - 1}{2} < r < \\frac{\\sqrt{5} + 1}{2}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"160,40 50,230 270,230\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polygon points=\"160,230 105,135 215,135\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><polygon points=\"160,135 132.5,182.5 187.5,182.5\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><polygon points=\"160,182.5 146.2,158.8 173.8,158.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"160\" y=\"248\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Side = a</text><text x=\"86\" y=\"128\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">T₁</text><text x=\"288\" y=\"76\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">Sides: a, a/2, a/4, …</text><text x=\"288\" y=\"114\" font-size=\"14\" fill=\"#4f46e5\">Perimeter ratio: 1/2</text><text x=\"288\" y=\"138\" font-size=\"14\" fill=\"#059669\">Area ratio: 1/4</text><text x=\"288\" y=\"178\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">P = 3a / (1 − 1/2) = 6a</text><text x=\"288\" y=\"202\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">Q = Δ / (1 − 1/4) = 4Δ/3</text></svg>",
+     "caption": "Nested midpoint triangles: perimeters form an infinite G.P. with $r = 1/2$ and areas form one with $r = 1/4$.",
+     "alt": "Nested equilateral triangles formed by joining midpoints infinitely, with perimeter ratio 1/2 and area ratio 1/4."
+    },
+    {
+     "type": "example",
+     "title": "Infinite G.P. and sum of squares",
+     "question": "The sum of an infinite G.P. is $15$, and the sum of the squares of its terms is $45$. Find the first term $a$ and common ratio $r$.",
+     "steps": [
+      "Write both infinite sums (with $|r| < 1$): $$\\frac{a}{1 - r} = 15 \\qquad \\text{and} \\qquad \\frac{a^2}{1 - r^2} = 45$$",
+      "Divide the second equation by the square of the first: $$\\frac{a^2 / (1 - r^2)}{a^2 / (1 - r)^2} = \\frac{1 - r}{1 + r} = \\frac{45}{225} = \\frac{1}{5}$$",
+      "Cross-multiply: $5 - 5r = 1 + r \\implies 6r = 4 \\implies r = \\frac{2}{3}$.",
+      "Substitute back: $a = 15\\left(1 - \\frac{2}{3}\\right) = 5$."
+     ],
+     "answer": "$a = 5$, $r = \\dfrac{2}{3}$"
+    }
+   ]
+  },
+  {
+   "id": "gp-properties",
+   "title": "Properties of G.P., symmetric selection, and mixed A.P.–G.P. problems",
+   "summary": "Equidistant products, symmetric G.P. terms, logarithms in A.P., and A.P.–G.P. bridge problems.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Invariance under powers, products, and scaling**: Multiplying every term of a G.P. by $k \\neq 0$, raising every term to power $p$, or taking reciprocals gives another G.P. (with ratios $r$, $r^p$, $1/r$); multiplying or dividing two G.P.s term-by-term ($a_n b_n$ or $a_n / b_n$) also gives a G.P. (ratios $r_1 r_2$, $r_1 / r_2$).",
+      "**Equidistant products & middle term**: In a finite G.P. $a_1, \\dots, a_n$, ==$a_k \\cdot a_{n-k+1} = a_1 \\cdot a_n$== and $a_r^2 = a_{r-k} a_{r+k}$. Three numbers $a, b, c$ are in G.P. $\\iff b^2 = ac$.",
+      "**Odd/even sums & reciprocals**: For a $2n$-term G.P., $S_{\\text{even}} = r\\,S_{\\text{odd}}$, so ==$S_{2n} = (1 + r)S_{\\text{odd}}$==. Also $\\sum_{k=1}^{n} \\frac{1}{a_k} = \\frac{\\sum_{k=1}^{n} a_k}{a_1 a_n}$.",
+      "**Logarithm bridge**: Positive terms $a_1, a_2, a_3, \\dots$ are in G.P. $\\iff \\log a_1, \\log a_2, \\log a_3, \\dots$ are in A.P. (for any base $> 0, \\neq 1$).",
+      "**$p, q, s$-th terms of A.P. in G.P.**: If $a_p, a_q, a_s$ (with distinct $p, q, s$) of a non-constant A.P. form a G.P., then the common ratio of that G.P. is ==$r = \\dfrac{a_s - a_q}{a_q - a_p} = \\dfrac{s - q}{q - p}$==."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Symmetric selection of terms in a G.P. (choose when the product is given)",
+     "head": [
+      "Count",
+      "Chosen terms",
+      "Common ratio"
+     ],
+     "rows": [
+      [
+       "3 terms",
+       "$\\dfrac{a}{r},\\ a,\\ ar$",
+       "$r$"
+      ],
+      [
+       "4 terms",
+       "$\\dfrac{a}{r^3},\\ \\dfrac{a}{r},\\ ar,\\ ar^3$",
+       "$r^2$"
+      ],
+      [
+       "5 terms",
+       "$\\dfrac{a}{r^2},\\ \\dfrac{a}{r},\\ a,\\ ar,\\ ar^2$",
+       "$r$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "When two sequences $a_k$ (A.P.) and $b_k$ (G.P.) are combined as $c_k = a_k + b_k$, take **consecutive differences** $c_{k+1} - c_k = d + b_k(r - 1)$ or work directly with two given equations for $d$ and $r$."
+    },
+    {
+     "type": "example",
+     "title": "Combined G.P. and A.P. problem",
+     "question": "Three numbers form an increasing G.P. whose product is $216$. If $4$ is added to the first and $6$ to the second, the new numbers are in A.P. Find the original numbers.",
+     "steps": [
+      "Let the numbers be $\\frac{a}{r}, a, ar$ with $r > 1$.",
+      "Product: $\\frac{a}{r} \\cdot a \\cdot ar = a^3 = 216 \\implies a = 6$.",
+      "New numbers $\\frac{6}{r} + 4$, $12$, $6r$ are in A.P., so $2(12) = \\left(\\frac{6}{r} + 4\\right) + 6r$.",
+      "Simplify: $6r + \\frac{6}{r} = 20 \\implies 3r^2 - 10r + 3 = 0 \\implies (3r - 1)(r - 3) = 0$.",
+      "Since the G.P. is increasing ($r > 1$), take $r = 3$, giving $2, 6, 18$."
+     ],
+     "answer": "$2, 6, 18$"
+    }
+   ]
+  },
+  {
+   "id": "geometric-mean",
+   "title": "Geometric mean (G.M.) and inserting n G.M.s",
+   "summary": "Sign rules for G.M., inserting n geometric means between a and b, and product of means.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Geometric Mean (G.M.)",
+     "text": "For two positive numbers $a$ and $b$, their **geometric mean** is $G = \\sqrt{ab}$. More generally, $G_1, G_2, \\dots, G_n$ are **$n$ geometric means between $a$ and $b$** if $a, G_1, G_2, \\dots, G_n, b$ form a G.P."
+    },
+    {
+     "type": "formula",
+     "label": "Inserting n G.M.s between a and b",
+     "tex": "\\begin{gathered}r = \\left(\\frac{b}{a}\\right)^{\\frac{1}{n+1}} \\qquad G_k = a\\,r^k \\\\[4pt] \\prod_{k=1}^{n} G_k = G^n = (\\sqrt{ab})^n \\quad (a, b > 0)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "r",
+       "meaning": "common ratio of the $(n+2)$-term G.P."
+      },
+      {
+       "symbol": "G_k",
+       "meaning": "$k^{\\text{th}}$ inserted geometric mean ($1 \\le k \\le n$)"
+      }
+     ],
+     "note": "The ==product of $n$ G.M.s inserted between $a$ and $b$ equals $G^n$==, the $n^{\\text{th}}$ power of the single G.M. (which equals $(\\sqrt{ab})^n$ when $a, b > 0$, and $(-\\sqrt{ab})^n$ when $a, b < 0$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "**Sign trap for G.M.**: If $a$ and $b$ are both **negative**, their G.M. is $-\\sqrt{ab}$ (not $+\\sqrt{ab}$), so $a, G, b$ keep the same sign. If $a$ and $b$ have **opposite signs**, no real G.M. exists between them."
+    },
+    {
+     "type": "example",
+     "title": "Product and sum of squares of three G.M.s",
+     "question": "If $G_1, G_2, G_3$ are three positive geometric means between $2$ and $162$, find $G_1^2 + G_2^2 + G_3^2$ and $G_1 G_2 G_3$.",
+     "steps": [
+      "The $5$-term G.P. $2, G_1, G_2, G_3, 162$ has $r = \\left(\\frac{162}{2}\\right)^{1/4} = 81^{1/4} = 3$.",
+      "Thus $G_1 = 6$, $G_2 = 18$, and $G_3 = 54$.",
+      "Sum of squares: $6^2 + 18^2 + 54^2 = 36 + 324 + 2916 = 3276$.",
+      "Product: $G_1 G_2 G_3 = (\\sqrt{2 \\times 162})^3 = 18^3 = 5832$."
+     ],
+     "answer": "$G_1^2 + G_2^2 + G_3^2 = 3276$, $G_1 G_2 G_3 = 5832$"
+    }
+   ]
+  },
+  {
+   "id": "am-gm-inequality",
+   "title": "A.M.–G.M. inequality and weighted A.M.–G.M.",
+   "summary": "Proof of A >= G, equality condition, n-variable and weighted A.M.-G.M. optimization, and traps.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "A.M.–G.M. inequality (2 and n positive numbers)",
+     "tex": "\\begin{gathered}\\frac{a + b}{2} \\ge \\sqrt{ab} \\qquad (a, b > 0) \\\\[4pt] \\frac{x_1 + x_2 + \\dots + x_n}{n} \\ge (x_1 x_2 \\dots x_n)^{1/n} \\qquad (x_i > 0)\\end{gathered}",
+     "note": "Proof for two numbers: $A - G = \\frac{a + b - 2\\sqrt{ab}}{2} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2} \\ge 0$. ==Equality holds if and only if all numbers are equal.=="
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 255\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 50 200 A 180 180 0 0 1 410 200\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"44\" y1=\"200\" x2=\"416\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"200\" x2=\"320\" y2=\"44\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"320\" y1=\"44\" x2=\"320\" y2=\"200\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"320\" y1=\"200\" x2=\"253\" y2=\"161\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"200\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"320\" cy=\"200\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"320\" cy=\"44\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"253\" cy=\"161\" r=\"3.5\" fill=\"#db2777\" /><text x=\"36\" y=\"205\" font-size=\"14\" fill=\"#0f172a\">P</text><text x=\"224\" y=\"218\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"320\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">D</text><text x=\"420\" y=\"205\" font-size=\"14\" fill=\"#0f172a\">Q</text><text x=\"328\" y=\"36\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"236\" y=\"156\" font-size=\"14\" fill=\"#db2777\">E</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">PD = a</text><text x=\"365\" y=\"236\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">DQ = b</text><text x=\"264\" y=\"114\" text-anchor=\"end\" font-size=\"14\" font-weight=\"600\" fill=\"#4f46e5\">OC = A</text><text x=\"330\" y=\"128\" font-size=\"14\" font-weight=\"600\" fill=\"#059669\">CD = G</text><text x=\"16\" y=\"32\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\">H = CE ≤ CD ≤ OC</text><text x=\"140\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">CE = G²/A = 2ab/(a+b)</text></svg>",
+     "caption": "Geometric proof on a semicircle of diameter $a + b$: radius $OC = A$, altitude $CD = G$, and projection $CE = H$ satisfy $A \\ge G \\ge H$.",
+     "alt": "Semicircle with diameter PQ = a+b, centre O, altitude CD = sqrt(ab) = G, radius OC = A, and perpendicular DE onto OC giving CE = H."
+    },
+    {
+     "type": "formula",
+     "label": "Weighted A.M.–G.M. inequality",
+     "tex": "\\frac{w_1 x_1 + w_2 x_2 + \\dots + w_n x_n}{w_1 + w_2 + \\dots + w_n} \\ge \\left(x_1^{w_1} x_2^{w_2} \\dots x_n^{w_n}\\right)^{\\frac{1}{w_1 + w_2 + \\dots + w_n}}",
+     "where": [
+      {
+       "symbol": "x_i",
+       "meaning": "positive numbers ($x_i > 0$)"
+      },
+      {
+       "symbol": "w_i",
+       "meaning": "positive weights ($w_i > 0$)"
+      }
+     ],
+     "note": "Equality holds iff $x_1 = x_2 = \\dots = x_n$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "To maximize $x^p y^q z^r$ given $ax + by + cz = K$ ($x, y, z > 0$), ==rewrite the constraint in terms of $\\frac{ax}{p}, \\frac{by}{q}, \\frac{cz}{r}$== with weights $p, q, r$. The maximum occurs when $\\frac{ax}{p} = \\frac{by}{q} = \\frac{cz}{r} = \\frac{K}{p + q + r}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "For $x > 0$, $x + \\frac{1}{x} \\ge 2$ works only if $x = 1$ is reachable (and when $x < 0$, $x + \\frac{1}{x} \\le -2$ instead!). For instance, $\\sin\\theta + 4\\csc\\theta$ on $(0, \\pi/2]$ gives $\\ge 4$ by A.M.–G.M., yet $\\sin\\theta = 2$ is unreachable, so the true minimum is $5$ at $\\theta = \\pi/2$. By contrast, $2^{\\sin x} + 2^{\\cos x}$ reaches its minimum $2^{1 - 1/\\sqrt{2}}$ because $\\sin x = \\cos x$ and $\\sin x + \\cos x = -\\sqrt{2}$ hold **together** at $x = 5\\pi/4$."
+    },
+    {
+     "type": "example",
+     "title": "Weighted A.M.–G.M. optimization",
+     "question": "If $x, y, z > 0$ and $x + y + z = 12$, find the maximum value of $x^3 y^4 z^5$.",
+     "steps": [
+      "Write $x + y + z = 3\\left(\\frac{x}{3}\\right) + 4\\left(\\frac{y}{4}\\right) + 5\\left(\\frac{z}{5}\\right) = 12$.",
+      "Apply weighted A.M. $\\ge$ G.M. with weights $3, 4, 5$ (sum of weights $= 12$): $$\\frac{3(x/3) + 4(y/4) + 5(z/5)}{12} \\ge \\left[\\left(\\frac{x}{3}\\right)^3 \\left(\\frac{y}{4}\\right)^4 \\left(\\frac{z}{5}\\right)^5\\right]^{1/12}$$",
+      "The left side is $\\frac{12}{12} = 1$, so $\\left(\\frac{x}{3}\\right)^3 \\left(\\frac{y}{4}\\right)^4 \\left(\\frac{z}{5}\\right)^5 \\le 1$.",
+      "Multiply by $3^3 \\cdot 4^4 \\cdot 5^5$: $$x^3 y^4 z^5 \\le 27 \\times 256 \\times 3125 = 2.16 \\times 10^7$$Equality holds at $x = 3, y = 4, z = 5$."
+     ],
+     "answer": "$3^3 \\cdot 4^4 \\cdot 5^5 = 21\\,600\\,000$"
+    }
+   ]
+  },
+  {
+   "id": "hp-hm",
+   "title": "Harmonic progression (H.P.) and harmonic mean (H.M.)",
+   "summary": "Definition via reciprocals in A.P., harmonic mean, A >= G >= H, and quadratic from A and G.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Harmonic Progression (H.P.)",
+     "text": "A sequence of non-zero numbers $h_1, h_2, h_3, \\dots$ is called a **harmonic progression** if the reciprocals $\\frac{1}{h_1}, \\frac{1}{h_2}, \\frac{1}{h_3}, \\dots$ form an arithmetic progression."
+    },
+    {
+     "type": "formula",
+     "label": "General term of an H.P. and Harmonic Mean",
+     "tex": "\\begin{gathered}h_n = \\frac{1}{a + (n - 1)d} \\qquad \\left(a = \\frac{1}{h_1},\\ d = \\frac{1}{h_2} - \\frac{1}{h_1}\\right) \\\\[4pt] H = \\frac{2ab}{a + b} \\qquad \\text{and} \\qquad H = \\frac{n}{\\frac{1}{x_1} + \\frac{1}{x_2} + \\dots + \\frac{1}{x_n}}\\end{gathered}",
+     "note": "No term of an H.P. can be $0$. There is **no general closed-form formula** for the sum $S_n$ of an H.P. The second formula gives the H.M. $H$ of $n$ positive numbers $x_1, \\dots, x_n$. To insert $n$ H.M.s $H_1, \\dots, H_n$ between $a$ and $b$, set $d = \\frac{1/b - 1/a}{n+1}$ in the reciprocal A.P. and invert each term."
+    },
+    {
+     "type": "formula",
+     "label": "Relation between A.M., G.M., and H.M. (for two positive numbers)",
+     "tex": "\\begin{gathered}G^2 = A\\,H \\\\[4pt] A \\ge G \\ge H\\end{gathered}",
+     "where": [
+      {
+       "symbol": "A",
+       "meaning": "$\\frac{a+b}{2}$"
+      },
+      {
+       "symbol": "G",
+       "meaning": "$\\sqrt{ab}$"
+      },
+      {
+       "symbol": "H",
+       "meaning": "$\\frac{2ab}{a+b}$"
+      }
+     ],
+     "note": "Thus $A, G, H$ themselves form a G.P.! ($G^2 = AH$ holds specifically for two positive numbers $a, b$, whereas $A \\ge G \\ge H$ holds for any $n$ positive numbers.) Also, ==the quadratic equation with $a, b$ as roots is $x^2 - 2Ax + G^2 = 0$== (NCERT Section 8.5)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Power-mean check (NCERT Ex. 8.2)**: For two distinct positive numbers $a, b > 0$, the expression $\\frac{a^{n+1} + b^{n+1}}{a^n + b^n}$ equals their **A.M.** when $n = 0$, **G.M.** when $n = -\\frac{1}{2}$, and **H.M.** when $n = -1$."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "Three numbers $a, b, c$ are in H.P. $\\iff b = \\frac{2ac}{a+c} \\iff \\frac{a}{c} = \\frac{a - b}{b - c}$. Notice that for A.P., $\\frac{a}{a} = \\frac{a-b}{b-c}$; for G.P., $\\frac{a}{b} = \\frac{a-b}{b-c}$; for H.P., $\\frac{a}{c} = \\frac{a-b}{b-c}$."
+    },
+    {
+     "type": "mnemonic",
+     "title": "ratio test for A.P., G.P., H.P.",
+     "key": "A-B-C under a: (a-b)/(b-c)",
+     "expansion": "Set $\\dfrac{a-b}{b-c}$ equal to $\\dfrac{a}{\\mathbf{a}}$ for **A**.P., $\\dfrac{a}{\\mathbf{b}}$ for G.P., and $\\dfrac{a}{\\mathbf{c}}$ for H.P.",
+     "color": "sky"
+    },
+    {
+     "type": "example",
+     "title": "Finding a term of an H.P.",
+     "question": "If the $3^{\\text{rd}}$ and $8^{\\text{th}}$ terms of an H.P. are $\\frac{1}{8}$ and $\\frac{1}{23}$ respectively, find its $12^{\\text{th}}$ term.",
+     "steps": [
+      "The reciprocals form an A.P. with $a_3 = 8$ and $a_8 = 23$.",
+      "Common difference: $d = \\frac{23 - 8}{8 - 3} = \\frac{15}{5} = 3$.",
+      "First term of A.P.: $a_1 = a_3 - 2d = 8 - 6 = 2$.",
+      "Thus $a_{12} = 2 + 11(3) = 35$, so the $12^{\\text{th}}$ term of the H.P. is $\\frac{1}{35}$."
+     ],
+     "answer": "$\\dfrac{1}{35}$"
+    }
+   ]
+  },
+  {
+   "id": "agp",
+   "title": "Arithmetico-geometric progression (A.G.P.)",
+   "summary": "Shift-and-subtract method for finite and infinite A.G.P.s, plus second-order A.G.P.s.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Arithmetico-Geometric Progression (A.G.P.)",
+     "text": "A sequence formed by multiplying the corresponding terms of an A.P. ($a, a+d, a+2d, \\dots$) and a G.P. ($1, r, r^2, \\dots$) is called an **A.G.P.**: $a, (a+d)r, (a+2d)r^2, \\dots$"
+    },
+    {
+     "type": "formula",
+     "label": "Sum of an A.G.P. (finite and infinite)",
+     "tex": "\\begin{gathered}S_n = \\frac{a}{1 - r} + \\frac{d\\,r\\,(1 - r^{n-1})}{(1 - r)^2} - \\frac{[a + (n - 1)d]r^n}{1 - r} \\qquad (r \\neq 1) \\\\[4pt] S_\\infty = \\frac{a}{1 - r} + \\frac{d\\,r}{(1 - r)^2} \\qquad (|r| < 1)\\end{gathered}",
+     "note": "Do not rote-learn $S_n$; derive it in seconds by **multiplying by $r$ and subtracting one term shifted** ($S_n - rS_n$)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Second-order A.G.P.**: JEE often gives $\\sum_{n=0}^{\\infty} u_n r^n$ where the coefficients $u_n$ are **not** in A.P., but their first differences $u_{n+1} - u_n$ form an A.P. (e.g., $1 + \\frac{5}{6} + \\frac{12}{6^2} + \\frac{22}{6^3} + \\dots$). Apply $S - rS$ **twice** to reduce it to a standard G.P.!"
+    },
+    {
+     "type": "example",
+     "title": "Summing an infinite A.G.P.",
+     "question": "Find the sum $S = \\sum_{k=1}^{\\infty} \\frac{3k - 1}{2^{k-1}}$.",
+     "steps": [
+      "Write out terms: $S = 2 + \\frac{5}{2} + \\frac{8}{2^2} + \\frac{11}{2^3} + \\dots$",
+      "Multiply by the common ratio $r = \\frac{1}{2}$ and shift right: $$\\frac{1}{2}S = \\frac{2}{2} + \\frac{5}{2^2} + \\frac{8}{2^3} + \\dots$$",
+      "Subtract the second equation from the first: $$\\frac{1}{2}S = 2 + \\frac{3}{2} + \\frac{3}{2^2} + \\frac{3}{2^3} + \\dots = 2 + \\frac{3/2}{1 - 1/2} = 2 + 3 = 5$$",
+      "Therefore $S = 10$."
+     ],
+     "answer": "$10$"
+    }
+   ]
+  },
+  {
+   "id": "special-series",
+   "title": "Sum of n terms of special series",
+   "summary": "Summations of k, k^2, k^3, polynomial terms, alternating signs, and grouped series.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Special series ($\\sum k, \\sum k^2, \\sum k^3$) were removed from Class 11 NCERT in 2023, yet remain a staple of JEE Main (2024–2026)."
+    },
+    {
+     "type": "formula",
+     "label": "Standard power sums of the first n natural numbers",
+     "tex": "\\begin{gathered}\\sum_{k=1}^{n} k = \\frac{n(n + 1)}{2} \\\\[4pt] \\sum_{k=1}^{n} k^2 = \\frac{n(n + 1)(2n + 1)}{6} \\\\[4pt] \\sum_{k=1}^{n} k^3 = \\left[\\frac{n(n + 1)}{2}\\right]^2 = \\left(\\sum_{k=1}^{n} k\\right)^2\\end{gathered}",
+     "note": "Also remember: sum of first $n$ **odd** natural numbers $\\sum_{k=1}^n (2k - 1) = n^2$, and sum of first $n$ **even** natural numbers $\\sum_{k=1}^n 2k = n(n + 1)$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Alternating sign sums** like $1^3 - 2^3 + 3^3 - 4^3 + \\dots$: never split into awkward odd formulas if you can simply write ==$(S_{\\text{all}} ) - 2\\,(S_{\\text{even}})$==, or pair consecutive terms $(2k - 1)^3 - (2k)^3$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "For **grouped-set problems** (e.g., $\\{3\\}, \\{6, 9\\}, \\{12, 15, 18\\}, \\dots$), the $k^{\\text{th}}$ group has $k$ elements, so the first $k - 1$ groups use $\\frac{(k-1)k}{2}$ elements; the $k^{\\text{th}}$ group starts at index $\\frac{k(k-1)}{2} + 1$."
+    },
+    {
+     "type": "example",
+     "title": "Alternating sum of cubes",
+     "question": "Evaluate $S = 1^3 - 2^3 + 3^3 - 4^3 + \\dots + 15^3$.",
+     "steps": [
+      "Rewrite $S$ by adding and subtracting the even cubes twice: $$S = \\sum_{k=1}^{15} k^3 - 2\\sum_{k=1}^{7} (2k)^3 = \\sum_{k=1}^{15} k^3 - 16\\sum_{k=1}^{7} k^3$$",
+      "Use $\\sum_{k=1}^n k^3 = \\left(\\frac{n(n+1)}{2}\\right)^2$: $$S = \\left(\\frac{15 \\times 16}{2}\\right)^2 - 16\\left(\\frac{7 \\times 8}{2}\\right)^2 = 120^2 - 16 \\times 28^2$$",
+      "Calculate: $14400 - 16 \\times 784 = 14400 - 12544 = 1856$."
+     ],
+     "answer": "$1856$"
+    },
+    {
+     "type": "example",
+     "title": "General term as a ratio of special sums",
+     "question": "Find the sum of the first $8$ terms of $\\frac{1^3}{1} + \\frac{1^3 + 2^3}{1 + 3} + \\frac{1^3 + 2^3 + 3^3}{1 + 3 + 5} + \\dots$",
+     "steps": [
+      "Write the $r^{\\text{th}}$ term: numerator is $\\left(\\frac{r(r+1)}{2}\\right)^2$ and denominator is the sum of $r$ odd numbers, $r^2$.",
+      "Simplify: $T_r = \\frac{r^2(r+1)^2}{4 r^2} = \\frac{(r + 1)^2}{4} = \\frac{1}{4}(r^2 + 2r + 1)$.",
+      "Sum from $r = 1$ to $8$: $$S_8 = \\frac{1}{4}\\left(\\frac{8 \\times 9 \\times 17}{6} + 2 \\cdot \\frac{8 \\times 9}{2} + 8\\right) = \\frac{1}{4}(204 + 72 + 8) = \\frac{284}{4} = 71$$"
+     ],
+     "answer": "$71$"
+    }
+   ]
+  },
+  {
+   "id": "method-of-differences",
+   "title": "Method of differences and telescoping series (Vn method)",
+   "summary": "Successive differences for general Tn and telescoping cancellation identities.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Two powerful methods handle series that are neither A.P. nor G.P.: **successive differences** (to find $T_n$) and the **$V_n$ telescoping method** (to collapse $S_n$ directly)."
+    },
+    {
+     "type": "panels",
+     "title": "Successive differences rule for Tn",
+     "items": [
+      {
+       "title": "Differences in A.P.",
+       "points": [
+        "If $\\Delta T_n = T_{n+1} - T_n$ is an A.P., then $T_n$ is **quadratic**: $T_n = an^2 + bn + c$",
+        "If second differences are in A.P., $T_n$ is **cubic**"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Differences in G.P.",
+       "points": [
+        "If $\\Delta T_n$ is a G.P. with ratio $r \\neq 1$, then $T_n = a\\,r^{n-1} + b$ (if $r = 1$, $T_n$ is linear)",
+        "Find constants by fitting $T_1, T_2, T_3$ or summing $\\Delta T_k$"
+       ],
+       "icon": "zap"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In the **telescoping ($V_n$) method**, express the $r^{\\text{th}}$ term as a difference of consecutive values of an auxiliary sequence $V_r$, so every intermediate term cancels in pairs:"
+    },
+    {
+     "type": "formula",
+     "label": "Telescoping sum (Vn method)",
+     "tex": "\\text{If } T_r = V_{r-1} - V_r, \\quad \\text{then } \\sum_{r=1}^{n} T_r = V_0 - V_n",
+     "note": "Equivalently, if $T_r = V_r - V_{r+1}$, then $S_n = V_1 - V_{n+1}$. Only the boundary terms survive."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"142\" y=\"28\" width=\"42\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><rect x=\"258\" y=\"154\" width=\"42\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"108\" y=\"46\" text-anchor=\"end\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">T₁ =</text><text x=\"163\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#059669\">V₀</text><text x=\"221\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"279\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">V₁</text><text x=\"108\" y=\"82\" text-anchor=\"end\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">T₂ =</text><text x=\"163\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">V₁</text><text x=\"221\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"279\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">V₂</text><text x=\"108\" y=\"118\" text-anchor=\"end\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">T₃ =</text><text x=\"163\" y=\"118\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">V₂</text><text x=\"221\" y=\"118\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"279\" y=\"118\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">V₃</text><text x=\"221\" y=\"144\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">⋮</text><text x=\"108\" y=\"172\" text-anchor=\"end\" font-size=\"15\" font-weight=\"600\" fill=\"#0f172a\">Tₙ =</text><text x=\"163\" y=\"172\" text-anchor=\"middle\" font-size=\"15\" fill=\"#64748b\">Vₙ₋₁</text><text x=\"221\" y=\"172\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"279\" y=\"172\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#4f46e5\">Vₙ</text><line x1=\"264\" y1=\"50\" x2=\"178\" y2=\"72\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"264\" y1=\"86\" x2=\"178\" y2=\"108\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"68\" y1=\"190\" x2=\"312\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"108\" y=\"216\" text-anchor=\"end\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\">Sₙ =</text><text x=\"163\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#059669\">V₀</text><text x=\"221\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\">−</text><text x=\"279\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#4f46e5\">Vₙ</text><text x=\"334\" y=\"100\" font-size=\"14\" fill=\"#db2777\">Inner terms</text><text x=\"334\" y=\"120\" font-size=\"14\" fill=\"#db2777\">cancel diagonally</text></svg>",
+     "caption": "Telescoping cancellation: all intermediate $V_r$ cancel diagonally, leaving only $V_0 - V_n$.",
+     "alt": "Schematic equations T_r = V_{r-1} - V_r stacked vertically with diagonal dashed cancellation lines showing only V_0 and V_n survive in S_n."
+    },
+    {
+     "type": "table",
+     "caption": "Essential telescoping decompositions tested in JEE Main",
+     "head": [
+      "Term $T_r$",
+      "Key identity / Split"
+     ],
+     "rows": [
+      [
+       "$\\dfrac{1}{a_r a_{r+1}}$ ($a_r$ A.P.)",
+       "$\\dfrac{1}{d}\\left(\\dfrac{1}{a_r} - \\dfrac{1}{a_{r+1}}\\right)$"
+      ],
+      [
+       "$\\dfrac{1}{r(r+1)(r+2)}$",
+       "$\\dfrac{1}{2}\\left[\\dfrac{1}{r(r+1)} - \\dfrac{1}{(r+1)(r+2)}\\right]$"
+      ],
+      [
+       "$\\dfrac{4r}{1 + 4r^4}$",
+       "$\\dfrac{1}{2r^2 - 2r + 1} - \\dfrac{1}{2r^2 + 2r + 1}$"
+      ],
+      [
+       "$\\dfrac{r}{1 + r^2 + r^4}$",
+       "$\\dfrac{1}{2}\\left(\\dfrac{1}{r^2 - r + 1} - \\dfrac{1}{r^2 + r + 1}\\right)$"
+      ],
+      [
+       "$\\dfrac{2r + 1}{r^2(r+1)^2}$",
+       "$\\dfrac{1}{r^2} - \\dfrac{1}{(r+1)^2}$"
+      ],
+      [
+       "$\\dfrac{1}{\\sqrt{a_r} + \\sqrt{a_{r+1}}}$ ($a_r$ A.P.)",
+       "$\\dfrac{1}{d}\\left(\\sqrt{a_{r+1}} - \\sqrt{a_r}\\right)$"
+      ],
+      [
+       "$(r^2 + 1)\\,r!$",
+       "$r(r+1)! - (r-1)r!$ (via $r^2+1 = r(r+1)-(r-1)$)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "The two quartic factorisations behind 2022–2026 JEE telescoping questions are **Sophie Germain's identity** $$1 + 4r^4 = (2r^2 - 2r + 1)(2r^2 + 2r + 1)$$ and $$1 + r^2 + r^4 = (r^2 - r + 1)(r^2 + r + 1).$$ More generally, complete the square via $r^4 + a r^2 + b^2 = (r^2 + b)^2 - (2b - a)r^2$ whenever $2b - a$ is a square (e.g., $r^4 + 3r^2 + 4 = (r^2 - r + 2)(r^2 + r + 2)$). Also remember $\\frac{1}{x - 1} - \\frac{1}{x + 1} = \\frac{2}{x^2 - 1}$ in disguise: writing $\\frac{2^k}{x^{2^k} + 1} = \\frac{2^k}{x^{2^k} - 1} - \\frac{2^{k+1}}{x^{2^{k+1}} - 1}$ ($x \\neq \\pm 1$) telescopes $\\sum_{k=0}^{n} \\frac{2^k}{x^{2^k} + 1}$ to $\\frac{1}{x - 1} - \\frac{2^{n+1}}{x^{2^{n+1}} - 1}$. Finally, if a split leaves a gap of $2$, $\\sum_{r=1}^n (V_r - V_{r+2}) = V_1 + V_2 - V_{n+1} - V_{n+2}$."
+    },
+    {
+     "type": "example",
+     "title": "Method of successive differences",
+     "question": "Find the sum of the first $10$ terms of $3 + 7 + 14 + 24 + 37 + \\dots$",
+     "steps": [
+      "First differences are $4, 7, 10, 13, \\dots$, which form an A.P. with $d = 3$.",
+      "Express $T_n = 3 + \\sum_{k=1}^{n-1} [4 + 3(k - 1)] = 3 + \\frac{(n - 1)(3n + 2)}{2} = \\frac{3n^2 - n + 4}{2}$.",
+      "Sum to $n = 10$: $$S_{10} = \\frac{1}{2}\\left(3\\sum_{k=1}^{10} k^2 - \\sum_{k=1}^{10} k + 40\\right) = \\frac{1}{2}(3 \\times 385 - 55 + 40) = \\frac{1140}{2} = 570$$"
+     ],
+     "answer": "$570$"
+    },
+    {
+     "type": "example",
+     "title": "Sophie Germain telescoping series",
+     "question": "Evaluate $\\sum_{r=1}^{10} \\frac{4r}{1 + 4r^4}$.",
+     "steps": [
+      "Factor the denominator: $$1 + 4r^4 = (2r^2 + 1)^2 - (2r)^2 = (2r^2 - 2r + 1)(2r^2 + 2r + 1)$$",
+      "Notice the difference of factors is $4r$, which equals the numerator.",
+      "Split: $T_r = \\frac{1}{2r^2 - 2r + 1} - \\frac{1}{2r^2 + 2r + 1}$. Put $V_r = \\frac{1}{2r^2 + 2r + 1}$; since $2(r-1)^2 + 2(r-1) + 1 = 2r^2 - 2r + 1$, we have $T_r = V_{r-1} - V_r$.",
+      "Telescope: $S_{10} = V_0 - V_{10} = 1 - \\frac{1}{2(100) + 2(10) + 1} = 1 - \\frac{1}{221} = \\frac{220}{221}$."
+     ],
+     "answer": "$\\dfrac{220}{221}$"
+    },
+    {
+     "type": "example",
+     "title": "Completing the square in a quartic denominator",
+     "question": "Evaluate $\\sum_{r=1}^{10} \\frac{4r}{r^4 + 3r^2 + 4}$.",
+     "steps": [
+      "Complete the square on the outer terms: $$r^4 + 3r^2 + 4 = (r^2 + 2)^2 - r^2 = (r^2 - r + 2)(r^2 + r + 2)$$",
+      "Notice $(r^2 + r + 2) - (r^2 - r + 2) = 2r$, so $$T_r = 2\\left(\\frac{1}{r^2 - r + 2} - \\frac{1}{r^2 + r + 2}\\right)$$",
+      "Put $V_r = \\frac{1}{r^2 + r + 2}$; since $(r - 1)^2 + (r - 1) + 2 = r^2 - r + 2$, we have $T_r = 2(V_{r-1} - V_r)$.",
+      "Telescope: $S_{10} = 2(V_0 - V_{10}) = 2\\left(\\frac{1}{2} - \\frac{1}{112}\\right) = 1 - \\frac{1}{56} = \\frac{55}{56}$."
+     ],
+     "answer": "$\\dfrac{55}{56}$"
+    }
+   ]
+  },
+  {
+   "id": "exponential-and-inequalities",
+   "title": "Infinite factorial series, symmetry sums, and Cauchy–Schwarz",
+   "summary": "Summing polynomial-over-factorial series via e, pairing f(x) + f(a-x), and Cauchy-Schwarz.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Exponential series and hyperbolic splits",
+     "tex": "\\begin{gathered}e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!} \\qquad e = \\sum_{n=0}^{\\infty} \\frac{1}{n!} \\qquad e^{-1} = \\sum_{n=0}^{\\infty} \\frac{(-1)^n}{n!} \\\\[4pt] \\sum_{n=0}^{\\infty} \\frac{1}{(2n)!} = \\frac{e + e^{-1}}{2} \\qquad \\sum_{n=0}^{\\infty} \\frac{1}{(2n+1)!} = \\frac{e - e^{-1}}{2}\\end{gathered}",
+     "note": "To sum $\\sum \\frac{P(n)}{n!}$ for a polynomial $P(n)$, express $P(n)$ in **falling factorials** $A\\,n(n-1) + B\\,n + C$ so that $n$ cancels with $n!$. When the denominator is $(2n)!$ or $(2n + 1)!$, substitute $m = 2n$ or $m = 2n + 1$ first, expand $P$ in falling factorials of $m$, and use $\\sum \\frac{1}{(2k)!} = \\frac{e + e^{-1}}{2}$ and $\\sum \\frac{1}{(2k + 1)!} = \\frac{e - e^{-1}}{2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Functional symmetry sum**: When asked for $\\sum_{k=1}^{m-1} f\\left(\\frac{c\\,k}{m}\\right)$, check if $f(x) + f(c - x) = K$ (for example, $f(x) = \\frac{a^x}{a^x + a^{c/2}}$ satisfies ==$f(x) + f(c - x) = 1$==, with $c = 1$ giving $a^{1/2} = \\sqrt{a}$). Pairing symmetric terms gives $\\frac{m - 1}{2}\\,K$ instantly."
+    },
+    {
+     "type": "formula",
+     "label": "Cauchy–Schwarz inequality",
+     "tex": "\\left(\\sum_{i=1}^{n} a_i^2\\right)\\left(\\sum_{i=1}^{n} b_i^2\\right) \\ge \\left(\\sum_{i=1}^{n} a_i b_i\\right)^2",
+     "note": "Equality holds iff the tuples are proportional: $a_i = \\lambda b_i$ for all $i$ (or $b_i = \\lambda a_i$, i.e., $\\frac{a_1}{b_1} = \\frac{a_2}{b_2} = \\dots = \\frac{a_n}{b_n}$ when $b_i \\neq 0$). Also remember two JEE sum-of-squares identities: $$(a^2+b^2+c^2)p^2 - 2(ab+bc+cd)p + (b^2+c^2+d^2) \\le 0$$ factors as $(ap-b)^2 + (bp-c)^2 + (cp-d)^2 \\le 0$ (forcing $a, b, c, d$ into a G.P.), and $$x^2 + y^2 + z^2 - xy - yz - zx = \\frac{1}{2}\\left[(x-y)^2 + (y-z)^2 + (z-x)^2\\right] \\ge 0$$ with equality iff $x = y = z$."
+    },
+    {
+     "type": "example",
+     "title": "Polynomial-over-factorial infinite series",
+     "question": "Find the sum $S = \\sum_{n=1}^{\\infty} \\frac{n^2 + n + 1}{n!}$.",
+     "steps": [
+      "Write $n^2 + n + 1 = n(n - 1) + 2n + 1$.",
+      "Split into three sums: $$S = \\sum_{n=2}^{\\infty} \\frac{n(n-1)}{n!} + 2\\sum_{n=1}^{\\infty} \\frac{n}{n!} + \\sum_{n=1}^{\\infty} \\frac{1}{n!}$$",
+      "Cancel factorials: $$S = \\sum_{n=2}^{\\infty} \\frac{1}{(n-2)!} + 2\\sum_{n=1}^{\\infty} \\frac{1}{(n-1)!} + \\left(\\sum_{n=0}^{\\infty} \\frac{1}{n!} - 1\\right)$$",
+      "Evaluate using $e = \\sum_{m=0}^{\\infty} \\frac{1}{m!}$: $S = e + 2e + (e - 1) = 4e - 1$."
+     ],
+     "answer": "$4e - 1$"
+    },
+    {
+     "type": "example",
+     "title": "Sum-of-squares trick for G.P. detection",
+     "question": "If $a, b, c, d$ and $p$ are non-zero real numbers satisfying $(a^2 + b^2 + c^2)p^2 - 2(ab + bc + cd)p + (b^2 + c^2 + d^2) = 0$, show that $a, b, c, d$ are in G.P.",
+     "steps": [
+      "Group terms by pairs: $$(a^2 p^2 - 2ab p + b^2) + (b^2 p^2 - 2bc p + c^2) + (c^2 p^2 - 2cd p + d^2) = 0$$",
+      "Rewrite as a sum of squares: $(ap - b)^2 + (bp - c)^2 + (cp - d)^2 = 0$.",
+      "Since real squares are non-negative, each bracket is zero: $b = ap$, $c = bp$, $d = cp$.",
+      "Thus $\\frac{b}{a} = \\frac{c}{b} = \\frac{d}{c} = p$, so $a, b, c, d$ are in G.P. with common ratio $p$."
+     ],
+     "answer": "$a, b, c, d$ form a G.P. with common ratio $p$."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "sequences",
+   "label": "General term from partial sum",
+   "tex": "a_n = S_n - S_{n-1}\\ (n\\ge 2),\\quad a_1 = S_1"
+  },
+  {
+   "section": "ap-basics",
+   "label": "A.P. general term",
+   "tex": "a_n = a + (n-1)d"
+  },
+  {
+   "section": "ap-basics",
+   "label": "A.P. sum to n terms",
+   "tex": "S_n = \\frac{n}{2}[2a + (n-1)d] = \\frac{n}{2}(a + l)"
+  },
+  {
+   "section": "ap-basics",
+   "label": "A.P. from quadratic Sn",
+   "tex": "S_n = An^2 + Bn \\implies d = 2A,\\ a_1 = A + B"
+  },
+  {
+   "section": "ap-properties",
+   "label": "Equidistant terms in A.P.",
+   "tex": "a_k + a_{n-k+1} = a_1 + a_n"
+  },
+  {
+   "section": "ap-properties",
+   "label": "Common terms of two A.P.s",
+   "tex": "D = \\text{lcm}(d_1, d_2)"
+  },
+  {
+   "section": "ap-properties",
+   "label": "Block sums in A.P.",
+   "tex": "S_{3k} = 3(S_{2k} - S_k)"
+  },
+  {
+   "section": "arithmetic-mean",
+   "label": "Inserting n A.M.s between a and b",
+   "tex": "d = \\frac{b - a}{n + 1},\\quad \\sum_{k=1}^n A_k = n\\left(\\frac{a+b}{2}\\right)"
+  },
+  {
+   "section": "gp-basics",
+   "label": "G.P. general term",
+   "tex": "a_n = a\\,r^{n-1}"
+  },
+  {
+   "section": "gp-basics",
+   "label": "G.P. sum to n terms",
+   "tex": "S_n = \\frac{a(r^n - 1)}{r - 1}\\quad (r \\neq 1)"
+  },
+  {
+   "section": "gp-infinite",
+   "label": "Infinite G.P. sum",
+   "tex": "S_\\infty = \\frac{a}{1 - r}\\quad (|r| < 1)"
+  },
+  {
+   "section": "gp-properties",
+   "label": "Equidistant product in G.P.",
+   "tex": "a_k\\,a_{n-k+1} = a_1\\,a_n"
+  },
+  {
+   "section": "geometric-mean",
+   "label": "Inserting n G.M.s between a and b",
+   "tex": "r = \\left(\\frac{b}{a}\\right)^{\\frac{1}{n+1}},\\quad \\prod_{k=1}^n G_k = (\\sqrt{ab})^n\\ (a, b > 0)"
+  },
+  {
+   "section": "am-gm-inequality",
+   "label": "A.M.–G.M. inequality",
+   "tex": "\\frac{x_1 + \\dots + x_n}{n} \\ge (x_1\\dots x_n)^{1/n}\\quad (x_i > 0)"
+  },
+  {
+   "section": "am-gm-inequality",
+   "label": "Weighted A.M.–G.M.",
+   "tex": "\\frac{\\sum w_i x_i}{\\sum w_i} \\ge \\left(\\prod x_i^{w_i}\\right)^{1/\\sum w_i}"
+  },
+  {
+   "section": "hp-hm",
+   "label": "Harmonic mean & A-G-H relation",
+   "tex": "H = \\frac{2ab}{a+b},\\quad G^2 = AH,\\quad A \\ge G \\ge H"
+  },
+  {
+   "section": "hp-hm",
+   "label": "Power-mean identity",
+   "tex": "\\frac{a^{n+1}+b^{n+1}}{a^n+b^n} = \\begin{cases} A, & n = 0 \\\\ G, & n = -\\tfrac{1}{2} \\\\ H, & n = -1 \\end{cases}"
+  },
+  {
+   "section": "agp",
+   "label": "Infinite A.G.P. sum",
+   "tex": "S_\\infty = \\frac{a}{1 - r} + \\frac{dr}{(1 - r)^2}\\quad (|r| < 1)"
+  },
+  {
+   "section": "special-series",
+   "label": "Sum of first n natural numbers",
+   "tex": "\\sum_{k=1}^n k = \\frac{n(n+1)}{2}"
+  },
+  {
+   "section": "special-series",
+   "label": "Sum of squares",
+   "tex": "\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}"
+  },
+  {
+   "section": "special-series",
+   "label": "Sum of cubes",
+   "tex": "\\sum_{k=1}^n k^3 = \\left[\\frac{n(n+1)}{2}\\right]^2"
+  },
+  {
+   "section": "method-of-differences",
+   "label": "Sophie Germain identities",
+   "tex": "1 + 4r^4 = (2r^2 - 2r + 1)(2r^2 + 2r + 1)"
+  },
+  {
+   "section": "method-of-differences",
+   "label": "Quartic trinomial split",
+   "tex": "1 + r^2 + r^4 = (r^2 - r + 1)(r^2 + r + 1)"
+  },
+  {
+   "section": "exponential-and-inequalities",
+   "label": "Exponential & hyperbolic sums",
+   "tex": "\\sum_{n=0}^\\infty \\frac{1}{n!} = e,\\quad \\sum_{n=0}^\\infty \\frac{1}{(2n)!} = \\frac{e + e^{-1}}{2}"
+  },
+  {
+   "section": "exponential-and-inequalities",
+   "label": "Cauchy–Schwarz inequality",
+   "tex": "\\left(\\sum a_i^2\\right)\\left(\\sum b_i^2\\right) \\ge \\left(\\sum a_i b_i\\right)^2"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "How do you recover $a_n$ from $S_n$?",
+   "back": "$a_n = S_n - S_{n-1}$ for $n \\ge 2$, and $a_1 = S_1$ (always check $n = 1$ separately)."
+  },
+  {
+   "front": "If $S_n = An^2 + Bn$ for an A.P., what are $d$ and $a_1$?",
+   "back": "$d = 2A$ and $a_1 = A + B$."
+  },
+  {
+   "front": "What is the $k^{\\text{th}}$ term from the end of an A.P. with last term $l$?",
+   "back": "$l - (k - 1)d$."
+  },
+  {
+   "front": "If $\\frac{S_n}{S'_n} = f(n)$ for two A.P.s, how do you get $\\frac{a_m}{a'_m}$?",
+   "back": "Replace $n$ with $2m - 1$ in $f(n)$."
+  },
+  {
+   "front": "What is the common difference of the common terms of two A.P.s with differences $d_1, d_2$?",
+   "back": "$D = \\text{lcm}(d_1, d_2)$."
+  },
+  {
+   "front": "What is the sum of $n$ arithmetic means inserted between $a$ and $b$?",
+   "back": "$n\\left(\\dfrac{a + b}{2}\\right)$ — $n$ times the single A.M."
+  },
+  {
+   "front": "When does $|A + A| = 2n - 1$ for an $n$-element set $A$?",
+   "back": "If and only if the elements of $A$ form an **A.P.**"
+  },
+  {
+   "front": "When does an infinite G.P. $a + ar + ar^2 + \\dots$ converge, and to what?",
+   "back": "When $|r| < 1$; its sum is $S_\\infty = \\dfrac{a}{1 - r}$."
+  },
+  {
+   "front": "If an infinite G.P. ($r \\neq 0$) has sum $S > 0$, what is the range of its first term $a$?",
+   "back": "$a \\in (0, 2S) \\setminus \\{S\\}$."
+  },
+  {
+   "front": "If $a, ar, ar^2$ ($r > 1$) are sides of a triangle, what is the bound on $r$?",
+   "back": "$1 < r < \\dfrac{1 + \\sqrt{5}}{2}$."
+  },
+  {
+   "front": "If $a_p, a_q, a_s$ of a non-constant A.P. are in G.P., what is the G.P.'s common ratio?",
+   "back": "$r = \\dfrac{s - q}{q - p}$."
+  },
+  {
+   "front": "What is the G.M. of two negative numbers $a$ and $b$?",
+   "back": "$-\\sqrt{ab}$ (keeps the same sign as $a$ and $b$)."
+  },
+  {
+   "front": "What is the product of $n$ geometric means inserted between $a$ and $b$ ($a, b > 0$)?",
+   "back": "$(\\sqrt{ab})^n$."
+  },
+  {
+   "front": "When does equality hold in the A.M.–G.M. inequality?",
+   "back": "If and only if all positive terms $x_1 = x_2 = \\dots = x_n$ are **equal**."
+  },
+  {
+   "front": "What is the quadratic equation whose roots have A.M. $A$ and G.M. $G$?",
+   "back": "$x^2 - 2Ax + G^2 = 0$."
+  },
+  {
+   "front": "How are $A$, $G$, and $H$ of two positive numbers related?",
+   "back": "$G^2 = AH$ and $A \\ge G \\ge H$."
+  },
+  {
+   "front": "Does a Harmonic Progression have a general closed-form formula for $S_n$?",
+   "back": "**No.** Solve H.P. problems by converting to the reciprocal A.P."
+  },
+  {
+   "front": "What is the sum of an infinite A.G.P. with $|r| < 1$?",
+   "back": "$S_\\infty = \\dfrac{a}{1 - r} + \\dfrac{dr}{(1 - r)^2}$."
+  },
+  {
+   "front": "Give $\\sum_{k=1}^n k^2$ and $\\sum_{k=1}^n k^3$.",
+   "back": "$\\dfrac{n(n+1)(2n+1)}{6}$ and $\\left[\\dfrac{n(n+1)}{2}\\right]^2$."
+  },
+  {
+   "front": "What is the sum of the first $n$ odd natural numbers?",
+   "back": "$n^2$."
+  },
+  {
+   "front": "How do you factorise $1 + 4r^4$ for telescoping series?",
+   "back": "$(2r^2 - 2r + 1)(2r^2 + 2r + 1)$ (Sophie Germain's identity)."
+  },
+  {
+   "front": "How do you factorise $1 + r^2 + r^4$ for telescoping series?",
+   "back": "$(r^2 - r + 1)(r^2 + r + 1)$."
+  },
+  {
+   "front": "If $\\Delta T_n = T_{n+1} - T_n$ is in A.P., what type of function of $n$ is $T_n$?",
+   "back": "A **quadratic** polynomial in $n$: $T_n = an^2 + bn + c$."
+  },
+  {
+   "front": "What is $\\sum_{n=0}^\\infty \\frac{1}{(2n)!}$ in terms of $e$?",
+   "back": "$\\dfrac{e + e^{-1}}{2}$."
+  },
+  {
+   "front": "What is $\\sum_{n=0}^\\infty \\frac{1}{(2n+1)!}$ in terms of $e$?",
+   "back": "$\\dfrac{e - e^{-1}}{2}$."
+  },
+  {
+   "front": "What is the block-sum identity for an A.P.?",
+   "back": "$S_k,\\ S_{2k} - S_k,\\ S_{3k} - S_{2k}$ form an A.P. with common difference $k^2 d$, so $S_{3k} = 3(S_{2k} - S_k)$."
+  },
+  {
+   "front": "For distinct $a, b > 0$, for which $n$ is $\\frac{a^{n+1}+b^{n+1}}{a^n+b^n}$ equal to A.M., G.M., and H.M.?",
+   "back": "$n = 0$ gives A.M., $n = -\\frac{1}{2}$ gives G.M., and $n = -1$ gives H.M."
+  },
+  {
+   "front": "When does equality hold in Cauchy–Schwarz $\\left(\\sum a_i^2\\right)\\left(\\sum b_i^2\\right) \\ge \\left(\\sum a_i b_i\\right)^2$?",
+   "back": "When the tuples are proportional: $a_i = \\lambda b_i$ for all $i$ (or $b_i = \\lambda a_i$, i.e., $\\dfrac{a_1}{b_1} = \\dfrac{a_2}{b_2} = \\dots = \\dfrac{a_n}{b_n}$ when $b_i \\neq 0$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "A.P. general term, sum, and Sn formulas",
+   "section": "ap-basics",
+   "match": [
+    "arithmetic progression",
+    "\\bA\\.P\\.(?!\\w)|\\bAP\\b",
+    "common difference",
+    "S_n|Sₙ"
+   ]
+  },
+  {
+   "label": "Common terms of A.P.s and set cardinality",
+   "section": "ap-properties",
+   "match": [
+    "common terms",
+    "A\\s*∩\\s*B",
+    "A\\s*∪\\s*B",
+    "divisible by"
+   ]
+  },
+  {
+   "label": "Arithmetic mean and insertion of A.M.s",
+   "section": "arithmetic-mean",
+   "match": [
+    "arithmetic means?",
+    "\\bA\\.M\\.(?:s\\b|(?!\\w))|\\bAMs?\\b",
+    "A\\s*\\+\\s*A"
+   ]
+  },
+  {
+   "label": "G.P. terms, sums, and repeated digits",
+   "section": "gp-basics",
+   "match": [
+    "geometric progression",
+    "\\bG\\.P\\.(?!\\w)|\\bGP\\b",
+    "common ratio",
+    "0\\.77"
+   ]
+  },
+  {
+   "label": "Infinite G.P. and geometric applications",
+   "section": "gp-infinite",
+   "match": [
+    "infinite G\\.?P",
+    "infinite geometric",
+    "sum to infinity",
+    "sides of a triangle"
+   ]
+  },
+  {
+   "label": "Mixed A.P. and G.P. problems",
+   "section": "gp-properties",
+   "match": [
+    "c_k|cₖ",
+    "consecutive terms.*G\\.?P",
+    "log.*(?:\\bA\\.P\\.(?!\\w)|\\bAP\\b)"
+   ]
+  },
+  {
+   "label": "Geometric mean and insertion of G.M.s",
+   "section": "geometric-mean",
+   "match": [
+    "geometric means?",
+    "\\bG\\.M\\.(?:s\\b|(?!\\w))|\\bGMs?\\b",
+    "G₁|G_1"
+   ]
+  },
+  {
+   "label": "A.M.–G.M. and weighted A.M.–G.M. inequality",
+   "section": "am-gm-inequality",
+   "match": [
+    "least value",
+    "minimum value",
+    "maximum value",
+    "x\\^3\\s*y\\^4|a\\^5\\s*b\\^3"
+   ]
+  },
+  {
+   "label": "Harmonic progression and H.M.",
+   "section": "hp-hm",
+   "match": [
+    "1/x|1/h|1/a.*1/b",
+    "harmonic"
+   ]
+  },
+  {
+   "label": "Arithmetico-geometric progression (A.G.P.)",
+   "section": "agp",
+   "match": [
+    "arithmetico-geometric",
+    "\\b1/4\\(3\\+p\\)|12/6|8/k|\\+\\s*\\d+/\\d+\\^2"
+   ]
+  },
+  {
+   "label": "Special series and alternating sums",
+   "section": "special-series",
+   "match": [
+    "1\\^3|1³",
+    "1\\^2|1²",
+    "upto \\d+ terms|up to \\d+ terms"
+   ]
+  },
+  {
+   "label": "Method of differences and telescoping (Vn)",
+   "section": "method-of-differences",
+   "match": [
+    "1\\+4\\s*·|1\\+4r\\^4|1\\+.*\\^4",
+    "1\\+r\\^2\\+r\\^4|1\\s*\\+\\s*2\\^2\\s*\\+\\s*2\\^4",
+    "n\\(n\\+1\\)\\(n\\+2\\)",
+    "\\(4n\\s*-\\s*1\\)\\(4n\\s*\\+\\s*3\\)"
+   ]
+  },
+  {
+   "label": "Recurrence relations",
+   "section": "sequences",
+   "match": [
+    "a_\\{?n\\+2\\}?|aₙ₊₂|a_\\(n \\+ 2\\)",
+    "T_r|Tᵣ"
+   ]
+  },
+  {
+   "label": "Infinite factorial series and Cauchy–Schwarz",
+   "section": "exponential-and-inequalities",
+   "match": [
+    "\\(2n\\)!|\\(2n \\+ 1\\)!|\\(n-2\\)!",
+    "\\(a\\^2\\s*\\+\\s*b\\^2\\s*\\+\\s*c\\^2\\)|\\(a²\\+b²\\+c²\\)"
+   ]
+  }
+ ]
+}

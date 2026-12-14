@@ -1,0 +1,2077 @@
+{
+ "chapterId": "work_energy_power",
+ "name": "Work, Energy and Power",
+ "subject": "Physics",
+ "cls": "Class11",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Physics Class 11, Part I, Chapter 5",
+ "intro": "Work, energy and power turn messy force–acceleration problems into simple scalar bookkeeping. Instead of tracking vectors and time at every instant, you compare the start and end states. This chapter anchors mechanics and supplies high-frequency questions on variable forces, springs, vertical circles, constant-power motion and collisions in both JEE and NEET.",
+ "readMinutes": 45,
+ "sections": [
+  {
+   "id": "scalar-product",
+   "title": "Scalar (dot) product and mathematical toolkit",
+   "summary": "Everyday vs physics terms, and the dot product used to define work and power.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In daily speech, holding a heavy bag or studying for hours feels like hard work. In physics, **work**, **energy** and **power** carry strict mathematical meanings: a force does mechanical work ==only when its point of application moves== with a component along the force. Energy measures the capacity to do work, and power measures how fast work is done."
+    },
+    {
+     "type": "definition",
+     "term": "Scalar (dot) product",
+     "text": "The scalar product of two vectors $\\vec{A}$ and $\\vec{B}$ inclined at angle $\\theta$ ($0^\\circ \\le \\theta \\le 180^\\circ$) is a ==scalar number== equal to the product of their magnitudes and the cosine of the angle between them."
+    },
+    {
+     "type": "formula",
+     "label": "Scalar product (angle and component forms)",
+     "tex": "\\begin{gathered}\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta \\\\[4pt] \\vec{A}\\cdot\\vec{B} = A_x B_x + A_y B_y + A_z B_z\\end{gathered}",
+     "where": [
+      {
+       "symbol": "A, B",
+       "meaning": "magnitudes of $\\vec{A}$ and $\\vec{B}$"
+      },
+      {
+       "symbol": "\\theta",
+       "meaning": "smaller angle between $\\vec{A}$ and $\\vec{B}$ drawn tail-to-tail"
+      }
+     ],
+     "note": "Geometrically, $A(B\\cos\\theta)$ is the magnitude of $\\vec{A}$ multiplied by the projection of $\\vec{B}$ onto $\\vec{A}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"scalar-product-arr-ink\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\" /></marker><marker id=\"scalar-product-arr-indigo\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker><marker id=\"scalar-product-arr-emerald\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#059669\" /></marker></defs><line x1=\"80\" y1=\"165\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#scalar-product-arr-ink)\" /><line x1=\"80\" y1=\"165\" x2=\"258\" y2=\"46\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#scalar-product-arr-indigo)\" /><line x1=\"258\" y1=\"46\" x2=\"258\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><polyline points=\"246,165 246,153 258,153\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"80\" y1=\"178\" x2=\"255\" y2=\"178\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#scalar-product-arr-emerald)\" /><path d=\"M 124 165 A 44 44 0 0 0 116 141\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"60\" y=\"174\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"375\" y=\"170\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">A⃗</text><text x=\"265\" y=\"42\" font-size=\"16\" font-weight=\"bold\" fill=\"#4f46e5\">B⃗</text><text x=\"134\" y=\"152\" font-size=\"15\" fill=\"#db2777\">θ</text><text x=\"168\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#059669\">B cos θ (projection on A⃗)</text><text x=\"272\" y=\"112\" font-size=\"14\" fill=\"#64748b\">B sin θ</text></svg>",
+     "caption": "The dot product multiplies $A$ by $B\\cos\\theta$, the component of $\\vec{B}$ along $\\vec{A}$.",
+     "alt": "Two vectors A and B starting at origin O separated by angle theta, with a dashed perpendicular showing B cos theta along A."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Commutative:** $\\vec{A}\\cdot\\vec{B} = \\vec{B}\\cdot\\vec{A}$.",
+      "**Distributive:** $\\vec{A}\\cdot(\\vec{B}+\\vec{C}) = \\vec{A}\\cdot\\vec{B} + \\vec{A}\\cdot\\vec{C}$.",
+      "**Orthogonal unit vectors:** $\\hat{i}\\cdot\\hat{i}=\\hat{j}\\cdot\\hat{j}=\\hat{k}\\cdot\\hat{k}=1$, and $\\hat{i}\\cdot\\hat{j}=\\hat{j}\\cdot\\hat{k}=\\hat{k}\\cdot\\hat{i}=0$.",
+      "**Self-dot product:** $\\vec{A}\\cdot\\vec{A} = A^2$, so $|\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2}$.",
+      "**Angle between vectors:** $\\cos\\theta = \\dfrac{\\vec{A}\\cdot\\vec{B}}{AB}$.",
+      "**Perpendicularity test:** two non-zero vectors are perpendicular if and only if ==$\\vec{A}\\cdot\\vec{B} = 0$==.",
+      "**Projection of $\\vec{B}$ onto $\\vec{A}$:** scalar projection $= \\vec{B}\\cdot\\hat{A} = \\dfrac{\\vec{A}\\cdot\\vec{B}}{A}$; vector projection $= \\left(\\dfrac{\\vec{A}\\cdot\\vec{B}}{A^2}\\right)\\vec{A}$."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Perpendicular force and displacement",
+     "question": "Find $b$ so that force $\\vec{F} = (2\\hat{i} + b\\hat{j} + 2\\hat{k})\\text{ N}$ does zero work during a displacement $\\vec{d} = (5\\hat{i} - 2\\hat{j} - 4\\hat{k})\\text{ m}$. Also find the angle $\\vec{F}$ makes with the $+x$-axis.",
+     "steps": [
+      "We require $\\vec{F}\\cdot\\vec{d} = 0$, so $2(5) + b(-2) + 2(-4) = 0$.",
+      "$10 - 2b - 8 = 0$, which gives $b = 1$.",
+      "With $b = 1$, $|\\vec{F}| = \\sqrt{2^2 + 1^2 + 2^2} = \\sqrt{9} = 3\\text{ N}$.",
+      "Angle with $\\hat{i}$: $\\cos\\theta = \\dfrac{\\vec{F}\\cdot\\hat{i}}{|\\vec{F}|\\cdot 1} = \\dfrac{2}{3}$."
+     ],
+     "answer": "$b = 1$, and the angle with the $+x$-axis is $\\cos^{-1}(2/3)$."
+    }
+   ]
+  },
+  {
+   "id": "work-constant-force",
+   "title": "Work done by a constant force",
+   "summary": "W = F · d, signs of work, units, reference-frame dependence, and virtual work.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Work done by a constant force",
+     "text": "When a constant force $\\vec{F}$ displaces its point of application through $\\vec{d}$, the work done by $\\vec{F}$ is the ==scalar product of the force and the displacement==."
+    },
+    {
+     "type": "formula",
+     "label": "Work by a constant force",
+     "tex": "\\begin{gathered}W = \\vec{F}\\cdot\\vec{d} = Fd\\cos\\theta \\\\[4pt] W = F_x\\Delta x + F_y\\Delta y + F_z\\Delta z\\end{gathered}",
+     "where": [
+      {
+       "symbol": "F",
+       "meaning": "magnitude of the constant force",
+       "unit": "newton (N)"
+      },
+      {
+       "symbol": "d",
+       "meaning": "magnitude of displacement $\\vec{r}_2 - \\vec{r}_1$",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\theta",
+       "meaning": "angle between $\\vec{F}$ and $\\vec{d}$",
+       "unit": "rad or degree"
+      }
+     ],
+     "note": "SI unit: **joule (J)**, where $1\\text{ J} = 1\\text{ N}\\cdot\\text{m} = 1\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-2}$. Dimensional formula: $[\\text{M}\\text{L}^2\\text{T}^{-2}]$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"wcf-arr-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"wcf-arr-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"wcf-arr-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"18\" y1=\"152\" x2=\"155\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"42\" y=\"122\" width=\"46\" height=\"30\" fill=\"#0284c7\" fill-opacity=\"0.14\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"65\" y1=\"137\" x2=\"140\" y2=\"137\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-emerald)\" /><line x1=\"65\" y1=\"137\" x2=\"116\" y2=\"86\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-indigo)\" /><path d=\"M 92 137 A 27 27 0 0 0 84 118\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><text x=\"86\" y=\"28\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">W &gt; 0</text><text x=\"86\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">θ &lt; 90°</text><text x=\"122\" y=\"82\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">F⃗</text><text x=\"146\" y=\"141\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">d⃗</text><text x=\"97\" y=\"128\" font-size=\"14\" fill=\"#4f46e5\">θ</text><text x=\"86\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Positive</text><line x1=\"178\" y1=\"152\" x2=\"316\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"208\" y=\"122\" width=\"46\" height=\"30\" fill=\"#0284c7\" fill-opacity=\"0.14\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"231\" y1=\"137\" x2=\"298\" y2=\"137\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-emerald)\" /><line x1=\"231\" y1=\"137\" x2=\"231\" y2=\"72\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-indigo)\" /><polyline points=\"231,123 245,123 245,137\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"246\" y=\"28\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">W = 0</text><text x=\"246\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">θ = 90°</text><text x=\"214\" y=\"78\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">F⃗</text><text x=\"304\" y=\"141\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">d⃗</text><text x=\"260\" y=\"118\" font-size=\"14\" fill=\"#64748b\">90°</text><text x=\"246\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Zero</text><line x1=\"336\" y1=\"152\" x2=\"474\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"384\" y=\"122\" width=\"46\" height=\"30\" fill=\"#0284c7\" fill-opacity=\"0.14\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"407\" y1=\"137\" x2=\"462\" y2=\"137\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-emerald)\" /><line x1=\"407\" y1=\"137\" x2=\"356\" y2=\"84\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#wcf-arr-pink)\" /><path d=\"M 433 137 A 26 26 0 0 0 389 119\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"408\" y=\"28\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">W &lt; 0</text><text x=\"408\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">θ &gt; 90°</text><text x=\"342\" y=\"80\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">F⃗</text><text x=\"468\" y=\"141\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">d⃗</text><text x=\"416\" y=\"104\" font-size=\"14\" fill=\"#db2777\">θ</text><text x=\"408\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Negative</text></svg>",
+     "caption": "Work is positive for acute $\\theta$, zero when force is perpendicular to displacement (or $d=0$), and negative for obtuse $\\theta$.",
+     "alt": "Three panels illustrating positive work (acute angle), zero work (90 degree angle), and negative work (obtuse angle)."
+    },
+    {
+     "type": "panels",
+     "title": "When is work positive, zero, or negative?",
+     "items": [
+      {
+       "title": "Positive work ($0^\\circ \\le \\theta < 90^\\circ$)",
+       "points": [
+        "Gravity on a falling stone",
+        "Pulling a sled forward",
+        "Normal force of a rising lift floor on a passenger"
+       ],
+       "icon": "zap",
+       "color": "mint"
+      },
+      {
+       "title": "Zero work ($\\theta = 90^\\circ$ or $d = 0$)",
+       "points": [
+        "Tension in a swinging pendulum",
+        "Normal reaction on a flat table",
+        "Magnetic Lorentz force $q(\\vec{v}\\times\\vec{B})$ on any moving charge",
+        "Force on a wall that does not move"
+       ],
+       "icon": "gauge",
+       "color": "sky"
+      },
+      {
+       "title": "Negative work ($90^\\circ < \\theta \\le 180^\\circ$)",
+       "points": [
+        "Kinetic friction on a sliding box",
+        "Gravity on a ball thrown upward",
+        "Braking force stopping a car"
+       ],
+       "icon": "atom",
+       "color": "pink"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Alternative units of work and energy in joules (NCERT Table 5.1)",
+     "head": [
+      "Unit",
+      "Symbol",
+      "Value in J",
+      "Common context"
+     ],
+     "rows": [
+      [
+       "erg",
+       "erg",
+       "$10^{-7}\\text{ J}$",
+       "CGS unit ($1\\text{ g}\\,\\text{cm}^2\\,\\text{s}^{-2}$)"
+      ],
+      [
+       "electron volt",
+       "eV",
+       "$1.6\\times 10^{-19}\\text{ J}$",
+       "Atomic and nuclear physics"
+      ],
+      [
+       "calorie",
+       "cal",
+       "$4.186\\text{ J}$",
+       "Heat ($\\approx 4.2\\text{ J}$ in many problems)"
+      ],
+      [
+       "kilowatt hour",
+       "kWh",
+       "$3.6\\times 10^{6}\\text{ J}$",
+       "Electrical energy ($1\\text{ unit}$)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "NCERT nuances you must know",
+     "text": "1. Always state ==work done by a specific force on a specific body==; saying just 'work done' is incomplete.\n2. Work is a **frame-dependent** scalar because displacement $\\vec{d}$ depends on the observer's reference frame (even if the force $\\vec{F}$ does not).\n3. **Internal forces** inside a system sum to zero vectorially by Newton's third law ($\\vec{F}_{12}+\\vec{F}_{21}=\\vec{0}$), yet their works need **not** cancel because the two particles can undergo different displacements!\n4. **Friction pair work on a two-body system:** Static friction between two surfaces moving without relative slipping does equal and opposite works on the two bodies, so its **net work on the system is always zero** ($W_{f_s,\\text{net}} = 0$, frame-independent). Kinetic friction, however, always produces **negative net work on the system**, $W_{f_k,\\text{net}} = -f_k\\,s_{\\text{rel}} < 0$ (dissipated as heat), even when it does positive work on one body individually."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Students often think **friction always does negative work**. Not true! Kinetic friction does positive work on a parcel placed onto a moving conveyor belt (accelerating it forward). Even **static friction** can do positive, negative, or zero work when the supporting surface itself moves."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"wcf-mi-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"wcf-mi-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"wcf-mi-sky\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0284c7\" /></marker><marker id=\"wcf-mi-grey\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#64748b\" /></marker></defs><polygon points=\"80,210 300,210 300,83\" fill=\"#64748b\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" /><polygon points=\"172,157 210,135 196,111 158,133\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"184\" y1=\"134\" x2=\"184\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#wcf-mi-grey)\" /><line x1=\"184\" y1=\"134\" x2=\"154\" y2=\"82\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#wcf-mi-sky)\" /><line x1=\"184\" y1=\"134\" x2=\"238\" y2=\"103\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#wcf-mi-emerald)\" /><line x1=\"348\" y1=\"195\" x2=\"348\" y2=\"85\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#wcf-mi-indigo)\" /><text x=\"126\" y=\"202\" font-size=\"14\" fill=\"#0f172a\">30°</text><text x=\"176\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">mg</text><text x=\"138\" y=\"80\" font-size=\"15\" font-weight=\"bold\" fill=\"#0284c7\">N</text><text x=\"244\" y=\"100\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">fₛ</text><text x=\"362\" y=\"135\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">v (upward)</text><text x=\"362\" y=\"157\" font-size=\"14\" fill=\"#059669\">W(fₛ) &gt; 0</text><text x=\"190\" y=\"236\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Assembly moving up at steady speed</text></svg>",
+     "caption": "When a rough $30^\\circ$ incline is lifted vertically, static friction $f_s$ along the slope has an upward component, so it does positive work in the ground frame.",
+     "alt": "Block at rest on a 30-degree wedge moving vertically upward, showing weight downward, normal force perpendicular to slope, and static friction up the slope."
+    },
+    {
+     "type": "example",
+     "title": "Resultant force in 3D",
+     "question": "Two forces $\\vec{F}_1 = (3\\hat{i} + 2\\hat{j} - \\hat{k})\\text{ N}$ and $\\vec{F}_2 = (\\hat{i} - 5\\hat{j} + 3\\hat{k})\\text{ N}$ act together on a particle moving from $P(1, -2, 3)\\text{ m}$ to $Q(5, 2, 6)\\text{ m}$. Find the total work done.",
+     "steps": [
+      "Net force: $\\vec{F}_{\\text{net}} = \\vec{F}_1 + \\vec{F}_2 = (4\\hat{i} - 3\\hat{j} + 2\\hat{k})\\text{ N}$.",
+      "Displacement: $$\\vec{d} = (5-1)\\hat{i} + (2-(-2))\\hat{j} + (6-3)\\hat{k} = (4\\hat{i} + 4\\hat{j} + 3\\hat{k})\\text{ m}$$",
+      "$$W = \\vec{F}_{\\text{net}}\\cdot\\vec{d} = 4(4) + (-3)(4) + 2(3) = 10\\text{ J}$$"
+     ],
+     "answer": "$W = 10\\text{ J}$"
+    },
+    {
+     "type": "example",
+     "title": "Static friction on a rising wedge",
+     "question": "A $2\\text{ kg}$ block rests without slipping on a rough $30^\\circ$ wedge. The entire wedge is lifted vertically upward at a constant speed of $3\\text{ m s}^{-1}$ for $4\\text{ s}$. Find the work done by static friction in $4\\text{ s}$ ($g = 10\\text{ m s}^{-2}$).",
+     "steps": [
+      "Since velocity is constant, acceleration is zero and static friction balances gravity along the slope: $$f_s = mg\\sin 30^\\circ = 2(10)(0.5) = 10\\text{ N}$$ directed up the incline ($30^\\circ$ above horizontal).",
+      "Vertical displacement in $4\\text{ s}$: $d = vt = 12\\text{ m}$ upward.",
+      "Angle between $\\vec{f}_s$ and vertical $\\vec{d}$ is $90^\\circ - 30^\\circ = 60^\\circ$.",
+      "$$W_f = f_s d\\cos 60^\\circ = 10 \\times 12 \\times 0.5 = 60\\text{ J}$$"
+     ],
+     "answer": "$W_f = +60\\text{ J}$"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Virtual work for pulley constraints",
+     "text": "Ideal inextensible strings and frictionless pulleys are rigid constraints, so the **instantaneous net power of string tension on the whole system is always zero**: $\\sum \\vec{T}_i\\cdot\\vec{v}_i = 0$ (and $\\sum \\vec{T}_i\\cdot d\\vec{r}_i = 0$ for infinitesimal displacements). When all string segments keep fixed directions (parallel-string pulleys) or the system starts from rest ($\\vec{v}_i = \\vec{0}$), this gives ==$\\sum \\vec{T}_i\\cdot\\vec{a}_i = 0$==. Draw tensions $T, 2T, 4T,\\dots$ on each block and write $\\sum T_i a_i = 0$ (positive along $T$) to link pulley accelerations in seconds!"
+    }
+   ]
+  },
+  {
+   "id": "work-variable-force",
+   "title": "Work done by a variable force and graphical integration",
+   "summary": "Definite integrals, area under the F–x graph, 2D line integrals, and time-dependent forces.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Real forces—such as a stretching spring, gravity far from Earth, or air drag—rarely stay constant. When $\\vec{F}$ varies in magnitude or direction with position, divide the path into tiny steps $\\Delta x$ over which $F(x)$ is nearly constant, sum $\\Delta W = F(x)\\,\\Delta x$, and take the limit $\\Delta x \\to 0$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"wvf-1-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"60\" y1=\"202\" x2=\"425\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#wvf-1-ink)\" /><line x1=\"60\" y1=\"202\" x2=\"60\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#wvf-1-ink)\" /><rect x=\"98\" y=\"130\" width=\"30\" height=\"72\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"128\" y=\"104\" width=\"30\" height=\"98\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"158\" y=\"84\" width=\"30\" height=\"118\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"188\" y=\"72\" width=\"30\" height=\"130\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"218\" y=\"68\" width=\"30\" height=\"134\" fill=\"#db2777\" fill-opacity=\"0.28\" stroke=\"#db2777\" stroke-width=\"1.5\" /><rect x=\"248\" y=\"74\" width=\"30\" height=\"128\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"278\" y=\"88\" width=\"30\" height=\"114\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><rect x=\"308\" y=\"108\" width=\"30\" height=\"94\" fill=\"#4f46e5\" fill-opacity=\"0.14\" stroke=\"#4f46e5\" stroke-width=\"1\" /><path d=\"M 86 146 C 145 62, 225 32, 375 128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"44\" y=\"212\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"434\" y=\"206\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"34\" y=\"36\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">F(x)</text><text x=\"98\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">x₁</text><text x=\"338\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">x₂</text><text x=\"233\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Δx</text><text x=\"320\" y=\"48\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">W = ∫ F(x) dx</text><text x=\"233\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">ΔW = F(x) Δx</text></svg>",
+     "caption": "Summing rectangular strips of area $F(x)\\,\\Delta x$ from $x_1$ to $x_2$ yields the exact area under the curve as $\\Delta x \\to 0$.",
+     "alt": "Force versus position curve F(x) divided into thin vertical rectangular strips between x1 and x2 with one middle strip highlighted."
+    },
+    {
+     "type": "formula",
+     "label": "Work by a variable force",
+     "tex": "\\begin{gathered}W_{1\\to 2} = \\int_{x_1}^{x_2} F(x)\\,dx \\\\[4pt] W_{1\\to 2} = \\int_{\\vec{r}_1}^{\\vec{r}_2} \\vec{F}\\cdot d\\vec{r} \\\\[4pt] = \\int_{x_1}^{x_2} F_x\\,dx + \\int_{y_1}^{y_2} F_y\\,dy + \\int_{z_1}^{z_2} F_z\\,dz\\end{gathered}",
+     "note": "In 1D, $W$ is the ==signed area under the $F$–$x$ graph==: area above the $x$-axis is positive, area below is negative."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"wvf-2-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><polygon points=\"65,140 65,60 185,60 254,140\" fill=\"#059669\" fill-opacity=\"0.16\" /><polygon points=\"254,140 305,200 365,200 395,140\" fill=\"#db2777\" fill-opacity=\"0.16\" /><line x1=\"55\" y1=\"140\" x2=\"428\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#wvf-2-ink)\" /><line x1=\"65\" y1=\"226\" x2=\"65\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#wvf-2-ink)\" /><polyline points=\"65,60 185,60 305,200 365,200 395,140\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"185\" y1=\"60\" x2=\"185\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"305\" y1=\"140\" x2=\"305\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"365\" y1=\"140\" x2=\"365\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"46\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"36\" y=\"34\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">F</text><text x=\"436\" y=\"145\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"56\" y=\"64\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">+F₁</text><text x=\"56\" y=\"204\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">−F₂</text><text x=\"185\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₁</text><text x=\"254\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₂</text><text x=\"305\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₃</text><text x=\"395\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₄</text><text x=\"135\" y=\"106\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">W₁ &gt; 0</text><text x=\"330\" y=\"182\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">W₂ &lt; 0</text></svg>",
+     "caption": "Net work from $F$–$x$ graph: $W_{\\text{net}} = W_1 - |W_2|$ when moving in the $+x$ direction.",
+     "alt": "Piecewise linear F versus x graph showing shaded positive trapezoidal area above the axis and negative trapezoidal area below the axis."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Four common JEE/NEET variable-force setups:\n1. **Polynomial or non-linear restoring force:** $F = ax + bx^2$ or $F = -kx^3$ — integrate $\\int F(x)\\,dx$ directly.\n2. **Force changing angle with distance:** if a force of constant magnitude $F$ makes angle $\\theta = kx$ with the $x$-axis, then $W = \\int_0^x F\\cos(kx')\\,dx' = \\dfrac{F}{k}\\sin(kx)$.\n3. **2D line integral along a given path:** if $\\vec{F}$ is non-conservative (e.g. $F_x = y, F_y = -x$, where $\\partial F_x/\\partial y \\ne \\partial F_y/\\partial x$), substitute the path equation $y(x)$ before integrating (whereas conservative combinations like $F_x = y, F_y = x$ simplify directly via $y\\,dx + x\\,dy = d(xy)$); if $F_x(x)$ and $F_y(y)$ separate, integrate each coordinate independently.\n4. **Time-dependent force $\\vec{F}(t)$:** find $\\vec{v}(t) = \\vec{u} + \\int (\\vec{F}/m)\\,dt$, then use either $W = \\int \\vec{F}\\cdot\\vec{v}\\,dt$ or $W = \\Delta K$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The area under an $F$–$x$ graph equals work **only if** the particle moves toward increasing $x$. If the particle moves **backward** ($x_2 < x_1$), the integral flips sign ($\\int_{x_1}^{x_2} F\\,dx = -\\int_{x_2}^{x_1} F\\,dx$). Also, never confuse an $F$–$x$ graph (area = **work**) with an $F$–$t$ graph (area = **impulse**)."
+    },
+    {
+     "type": "example",
+     "title": "2D variable force integration",
+     "question": "A particle moves from $(1\\text{ m}, 2\\text{ m})$ to $(3\\text{ m}, 5\\text{ m})$ under the force $\\vec{F} = (6x^2\\hat{i} + 4y\\hat{j})\\text{ N}$. Calculate the work done by $\\vec{F}$.",
+     "steps": [
+      "Since $F_x = 6x^2$ depends only on $x$ and $F_y = 4y$ depends only on $y$, the integrals separate cleanly.",
+      "$$W_x = \\int_{1}^{3} 6x^2\\,dx = \\left[2x^3\\right]_1^3 = 52\\text{ J}$$",
+      "$$W_y = \\int_{2}^{5} 4y\\,dy = \\left[2y^2\\right]_2^5 = 42\\text{ J}$$",
+      "Total work: $W = W_x + W_y = 52 + 42 = 94\\text{ J}$."
+     ],
+     "answer": "$W = 94\\text{ J}$"
+    },
+    {
+     "type": "example",
+     "title": "Signed area under an F–x graph",
+     "question": "A particle moving along the $+x$-axis experiences a force of $+12\\text{ N}$ from $x = 0$ to $x = 4\\text{ m}$. From $x = 4\\text{ m}$ to $x = 10\\text{ m}$, the force decreases linearly from $+12\\text{ N}$ to $-6\\text{ N}$, and then remains $-6\\text{ N}$ up to $x = 12\\text{ m}$. Find the total work done.",
+     "steps": [
+      "Work from $0$ to $4\\text{ m}$ (rectangle): $W_1 = 12 \\times 4 = +48\\text{ J}$.",
+      "Between $4\\text{ m}$ and $10\\text{ m}$ (trapezium): $$W_2 = \\frac{12 + (-6)}{2}\\times (10 - 4) = +18\\text{ J}$$",
+      "Work from $10\\text{ m}$ to $12\\text{ m}$ (rectangle below axis): $W_3 = (-6) \\times 2 = -12\\text{ J}$.",
+      "Net work: $W = 48 + 18 - 12 = 54\\text{ J}$."
+     ],
+     "answer": "$W = 54\\text{ J}$"
+    }
+   ]
+  },
+  {
+   "id": "kinetic-energy",
+   "title": "Kinetic energy, momentum relation and scaling",
+   "summary": "K = ½mv² = p²/2m, percentage-change traps, projectile KE, and p–h graphs.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Kinetic energy ($K$)",
+     "text": "The energy possessed by a body by virtue of its motion. It equals the work required to accelerate the body from rest to its current speed $v$."
+    },
+    {
+     "type": "formula",
+     "label": "Kinetic energy and linear momentum",
+     "tex": "\\begin{gathered}K = \\frac{1}{2}mv^2 = \\frac{1}{2}m(\\vec{v}\\cdot\\vec{v}) \\\\[4pt] K = \\frac{p^2}{2m} \\\\[4pt] p = \\sqrt{2mK}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "m",
+       "meaning": "mass of the body",
+       "unit": "kg"
+      },
+      {
+       "symbol": "v",
+       "meaning": "speed of the body",
+       "unit": "$\\text{m s}^{-1}$"
+      },
+      {
+       "symbol": "p",
+       "meaning": "magnitude of linear momentum ($mv$)",
+       "unit": "$\\text{kg m s}^{-1}$"
+      }
+     ],
+     "note": "Kinetic energy is a **non-negative scalar** ($K \\ge 0$), and like velocity, its value depends on the inertial reference frame."
+    },
+    {
+     "type": "table",
+     "caption": "Typical kinetic energies across physical scales",
+     "head": [
+      "Object / system",
+      "Mass (kg)",
+      "Speed ($\\text{m s}^{-1}$)",
+      "Kinetic energy (J)"
+     ],
+     "rows": [
+      [
+       "Nitrogen molecule ($300\\text{ K}$)",
+       "$4.65\\times 10^{-26}$",
+       "$515$",
+       "$\\approx 6.2\\times 10^{-21}$"
+      ],
+      [
+       "Falling hailstone",
+       "$2\\times 10^{-3}$",
+       "$12$",
+       "$0.144$"
+      ],
+      [
+       "Fast cricket ball",
+       "$0.16$",
+       "$40$",
+       "$128$"
+      ],
+      [
+       "Sprinter",
+       "$65$",
+       "$10$",
+       "$3.25\\times 10^{3}$"
+      ],
+      [
+       "Express train coach",
+       "$4\\times 10^{4}$",
+       "$30$",
+       "$1.8\\times 10^{7}$"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ke-arr-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker><marker id=\"ke-arr-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"ke-arr-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"46\" y1=\"196\" x2=\"212\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ke-arr-ink)\" /><line x1=\"46\" y1=\"196\" x2=\"46\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ke-arr-ink)\" /><path d=\"M 46 196 Q 124 185 174 46\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 46 196 Q 134 190 202 96\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"30\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"30\" y=\"38\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">K</text><text x=\"218\" y=\"200\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">p</text><text x=\"178\" y=\"44\" font-size=\"14\" fill=\"#4f46e5\">m₁</text><text x=\"190\" y=\"84\" font-size=\"14\" fill=\"#059669\">m₂ (&gt; m₁)</text><text x=\"128\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">K = p² / (2m)</text><line x1=\"280\" y1=\"120\" x2=\"444\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ke-arr-ink)\" /><line x1=\"286\" y1=\"210\" x2=\"286\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ke-arr-ink)\" /><path d=\"M 286 45 Q 416 82.5 416 120\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 416 120 Q 416 157.5 286 195\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"377\" y1=\"79\" x2=\"386\" y2=\"84\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#ke-arr-indigo)\" /><line x1=\"386\" y1=\"156\" x2=\"377\" y2=\"161\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#ke-arr-pink)\" /><text x=\"286\" y=\"20\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">p</text><text x=\"452\" y=\"124\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">h</text><text x=\"260\" y=\"50\" font-size=\"14\" fill=\"#4f46e5\">+p₀</text><text x=\"260\" y=\"198\" font-size=\"14\" fill=\"#db2777\">−p₀</text><text x=\"420\" y=\"138\" font-size=\"14\" fill=\"#0f172a\">H</text><text x=\"364\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">p² = p₀² − 2m²gh</text></svg>",
+     "caption": "Left: $K$–$p$ parabolas ($m_1 < m_2$ rises steeper). Right: $p$–$h$ sideways parabola for a stone thrown vertically up to height $H$.",
+     "alt": "Two plots side by side: K versus p parabolas for two masses on the left, and sideways p versus h parabola for a vertical throw on the right."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Same linear momentum ($p$ equal)",
+      "points": [
+       "$K = \\dfrac{p^2}{2m} \\implies K \\propto \\dfrac{1}{m}$",
+       "The **lighter** body has **more** kinetic energy",
+       "Explosion / recoil from rest: $\\dfrac{K_1}{K_2} = \\dfrac{m_2}{m_1}$"
+      ]
+     },
+     "right": {
+      "title": "Same kinetic energy ($K$ equal)",
+      "points": [
+       "$p = \\sqrt{2mK} \\implies p \\propto \\sqrt{m}$",
+       "The **heavier** body has **more** momentum",
+       "Ratio of momenta: $\\dfrac{p_1}{p_2} = \\sqrt{\\dfrac{m_1}{m_2}}$"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Exact percentage change and small-error shortcuts",
+     "text": "Never use $\\Delta K/K \\approx 2\\Delta p/p$ unless the percentage change is tiny ($\\le 5\\%$) or an error bound is asked!\n- **Exact change:** if $p$ changes by fraction $f$, then ==$\\dfrac{\\Delta K}{K} = (1+f)^2 - 1 = 2f + f^2$==. Example: $+20\\%$ in $p$ gives $2(0.2)+0.04 = +44\\%$ in $K$ ($+50\\%$ gives $+125\\%$). Conversely, if $K$ becomes $n$ times, $p$ becomes $\\sqrt{n}$ times (e.g. $K\\to 36K$ gives $p\\to 6p$, a $500\\%$ rise).\n- **Measurement error:** for small uncertainties in $m$ and $v$, $\\dfrac{\\Delta K}{K} = \\dfrac{\\Delta m}{m} + 2\\dfrac{\\Delta v}{v}$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Projectile kinetic energy:** a ball thrown with speed $u$ and kinetic energy $K_0$ at angle $\\theta$ to the horizontal has only horizontal velocity $u\\cos\\theta$ at its highest point. Thus ==$K_{\\text{top}} = K_0\\cos^2\\theta$==, and the kinetic energy lost while rising is $\\Delta K = K_0\\sin^2\\theta = U_{\\max}$."
+    },
+    {
+     "type": "example",
+     "title": "Momentum–KE scaling and recoil split",
+     "question": "(a) The linear momentum of a body increases by $50\\%$. Find the percentage increase in its kinetic energy. (b) A stationary shell of mass $6\\text{ kg}$ splits into two pieces of masses $2\\text{ kg}$ and $4\\text{ kg}$. If the lighter piece gains $24\\text{ J}$, find the kinetic energy of the heavier piece.",
+     "steps": [
+      "(a) $p_2 = 1.5\\,p_1$, so $K_2 = \\dfrac{p_2^2}{2m} = (1.5)^2 K_1 = 2.25\\,K_1$. Percentage increase $= (2.25 - 1)\\times 100\\% = 125\\%$.",
+      "(b) From conservation of momentum, the two fragments have equal and opposite momenta ($p_1 = p_2$).",
+      "Since $K = p^2/(2m)$, $\\dfrac{K_2}{K_1} = \\dfrac{m_1}{m_2} = \\dfrac{2}{4} = \\dfrac{1}{2}$, so $K_2 = \\dfrac{24}{2} = 12\\text{ J}$."
+     ],
+     "answer": "(a) $125\\%$; (b) $12\\text{ J}$"
+    }
+   ]
+  },
+  {
+   "id": "work-energy-theorem",
+   "title": "The work–energy theorem",
+   "summary": "Derivation for constant and variable forces, stopping distances, and v(x) problems.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The **work–energy theorem** connects Newton's second law directly to changes in speed without involving time. For constant acceleration in 3D, $\\vec{v}\\cdot\\vec{v} - \\vec{u}\\cdot\\vec{u} = 2\\vec{a}\\cdot\\vec{d}$. Multiplying both sides by $\\frac{1}{2}m$ gives $$\\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = m\\vec{a}\\cdot\\vec{d} = \\vec{F}_{\\text{net}}\\cdot\\vec{d}$$"
+    },
+    {
+     "type": "text",
+     "text": "**General proof for variable forces:** Differentiate $K = \\frac{1}{2}m(\\vec{v}\\cdot\\vec{v})$ with respect to time: $$\\frac{dK}{dt} = m\\vec{v}\\cdot\\frac{d\\vec{v}}{dt} = \\vec{F}_{\\text{net}}\\cdot\\vec{v} = \\vec{F}_{\\text{net}}\\cdot\\frac{d\\vec{r}}{dt}$$ Multiplying by $dt$ and integrating from the initial state to the final state proves the theorem for **any** force in 3D:"
+    },
+    {
+     "type": "formula",
+     "label": "Work–energy theorem",
+     "tex": "\\begin{aligned}\\Delta K &= K_f - K_i \\\\ &= \\tfrac{1}{2}mv_f^2 - \\tfrac{1}{2}mv_i^2 \\\\ &= W_{\\text{net}} = \\sum W_{\\text{all forces}}\\end{aligned}",
+     "note": "Includes **every** force acting on the body: conservative, non-conservative, external, internal, and (in a non-inertial frame) pseudo-forces."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Work–energy theorem is a **scalar integral of Newton's second law** ($\\vec{F}_{\\text{net}} = m\\vec{a}$), so it holds even along curved paths where acceleration changes direction. Notice that a force perpendicular to velocity (such as normal reaction on a curved smooth track or magnetic force) changes the **direction** of velocity but does **zero work**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"wet-arr-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"wet-arr-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><rect x=\"58\" y=\"154\" width=\"190\" height=\"76\" fill=\"#d97706\" fill-opacity=\"0.16\" stroke=\"#d97706\" stroke-width=\"1.5\" /><line x1=\"58\" y1=\"154\" x2=\"248\" y2=\"154\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"152\" cy=\"42\" r=\"11\" fill=\"#0284c7\" fill-opacity=\"0.25\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"152\" cy=\"154\" r=\"11\" fill=\"#0284c7\" fill-opacity=\"0.25\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"152\" cy=\"204\" r=\"11\" fill=\"#0284c7\" fill-opacity=\"0.4\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"96\" y1=\"42\" x2=\"96\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"204\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"152\" y1=\"56\" x2=\"152\" y2=\"136\" stroke=\"#4f46e5\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" marker-end=\"url(#wet-arr-indigo)\" /><text x=\"82\" y=\"100\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#0f172a\">h</text><text x=\"82\" y=\"184\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#d97706\">d</text><text x=\"172\" y=\"46\" font-size=\"14\" fill=\"#64748b\">v = 0</text><text x=\"172\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">v = 0</text><text x=\"226\" y=\"222\" font-size=\"14\" text-anchor=\"end\" fill=\"#d97706\">Sand</text><circle cx=\"338\" cy=\"130\" r=\"14\" fill=\"#0284c7\" fill-opacity=\"0.25\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"338\" y1=\"116\" x2=\"338\" y2=\"46\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#wet-arr-pink)\" /><line x1=\"338\" y1=\"144\" x2=\"338\" y2=\"184\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#wet-arr-indigo)\" /><text x=\"352\" y=\"62\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">F_avg</text><text x=\"352\" y=\"178\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">mg</text><text x=\"348\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">W_g = mg(h + d)</text><text x=\"348\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">mg(h + d) = F_avg d</text></svg>",
+     "caption": "Ball falling height $h$ and penetrating sand depth $d$: gravity acts over the full vertical drop $h + d$, not just $h$.",
+     "alt": "Left: sphere dropped from height h penetrating distance d into sand. Right: free body diagram inside sand showing upward resistive force F_avg and downward weight mg."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When a ball drops from height $h$ and sinks a distance $d$ into mud or sand, ==gravity keeps working during the penetration $d$==! Writing $mgh = F_{\\text{avg}} d$ misses $mgd$. Applying $W_{\\text{net}} = 0$ from top to final rest gives $mg(h+d) - F_{\\text{avg}} d = 0$, so $F_{\\text{avg}} = mg\\left(1 + \\dfrac{h}{d}\\right)$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Stopping distance and speed intervals",
+     "text": "- **Stopping distance under braking force $F$:** $Fs = K_i$, so ==$s = \\dfrac{K_i}{F} = \\dfrac{p_i^2}{2mF}$==. A truck and a car with the **same kinetic energy** and **same braking force** stop in the **exact same distance**. With the same **momentum**, the heavier vehicle stops sooner ($s \\propto 1/m$). With the same **initial speed** and friction coefficient ($F=\\mu mg$), stopping distance $u^2/(2\\mu g)$ is independent of mass!\n- **Stopping time under braking force $F$:** $Ft = p_i = \\sqrt{2mK_i}$, so ==$t = \\dfrac{p_i}{F}$==. Under the same $F$: equal **momentum** bodies stop in the **same time** (lighter travels farther); equal **kinetic energy** bodies stop in the **same distance**, while the heavier body takes **longer time** ($t \\propto \\sqrt{m}$).\n- **Equal speed steps:** accelerating from rest to $u$ requires work $E = \\frac{1}{2}mu^2$; from $u$ to $2u$ requires $\\frac{1}{2}m(4u^2-u^2) = 3E$; from $2u$ to $3u$ requires $5E$ ($1 : 3 : 5$ rule).\n- **Velocity as $v(x)$:** when $v$ is given as a function of position (like $v = \\alpha\\sqrt{x}$ or $v = 2x^2$), compute $W = \\frac{1}{2}m(v_f^2 - v_i^2)$ directly, or find force via $F = mv\\,\\dfrac{dv}{dx} = \\dfrac{dK}{dx}$."
+    },
+    {
+     "type": "example",
+     "title": "Stopping inside sand",
+     "question": "A $1.5\\text{ kg}$ stone is dropped from a height of $12\\text{ m}$ onto soft sand and stops after penetrating $0.15\\text{ m}$ vertically into the sand. Find the average resistive force offered by the sand ($g = 10\\text{ m s}^{-2}$).",
+     "steps": [
+      "Take the initial state at release ($v_i = 0$) and final state at rest inside the sand ($v_f = 0$), so $\\Delta K = 0$.",
+      "Total vertical displacement is $h + d = 12 + 0.15 = 12.15\\text{ m}$.",
+      "By $W_{\\text{gravity}} + W_{\\text{sand}} = 0$: $$mg(h+d) - F_{\\text{avg}}d = 0$$",
+      "$$F_{\\text{avg}} = \\frac{1.5\\times 10\\times 12.15}{0.15} = 15\\times 81 = 1215\\text{ N}$$"
+     ],
+     "answer": "$F_{\\text{avg}} = 1215\\text{ N}$ (upward)"
+    },
+    {
+     "type": "example",
+     "title": "Work from v(x) and circular tangential work",
+     "question": "(a) A $0.8\\text{ kg}$ block moves along the $x$-axis with speed $v = 3x^2 + 2$ (SI units). Find the net work done from $x = 0$ to $x = 2\\text{ m}$. (b) A $20\\text{ g}$ bead moves on a circle of radius $0.5\\text{ m}$ with constant tangential acceleration $a_t$, starting from rest. If its kinetic energy is $0.08\\text{ J}$ after 2 revolutions, find $a_t$.",
+     "steps": [
+      "(a) $v_i = v(0) = 2\\text{ m s}^{-1}$ and $v_f = v(2) = 3(4)+2 = 14\\text{ m s}^{-1}$.",
+      "$$W = \\frac{1}{2}m(v_f^2 - v_i^2) = \\frac{1}{2}(0.8)(196 - 4) = 76.8\\text{ J}$$",
+      "(b) Normal/centripetal force does zero work; only tangential force $F_t = ma_t$ does work over arc length $s = 2(2\\pi R) = 2\\pi\\text{ m}$.",
+      "$$ma_t s = \\Delta K \\implies (0.02)a_t(2\\pi) = 0.08 \\implies a_t = \\frac{2}{\\pi} \\approx 0.64\\text{ m s}^{-2}$$"
+     ],
+     "answer": "(a) $76.8\\text{ J}$; (b) $a_t = 2/\\pi \\approx 0.64\\text{ m s}^{-2}$"
+    }
+   ]
+  },
+  {
+   "id": "conservative-forces-pe",
+   "title": "Conservative forces, potential energy and equilibrium",
+   "summary": "Path independence, system potential energy, chains and vessels, U–x curves, and equilibrium.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Conservative force",
+     "text": "A force whose work on a particle moving between two points depends ==only on the initial and final positions== and not on the path taken. Equivalently, the work done over any closed loop is zero: $\\oint \\vec{F}\\cdot d\\vec{r} = 0$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Conservative forces",
+      "points": [
+       "Work is **path-independent**; zero around any closed loop",
+       "Potential energy $U$ is well-defined ($\\Delta U = -W_c$)",
+       "Mechanical energy is conserved when only these act",
+       "Examples: gravity, ideal spring force, electrostatic force, central forces $\\vec{F}=f(r)\\hat{r}$"
+      ]
+     },
+     "right": {
+      "title": "Non-conservative forces",
+      "points": [
+       "Work **depends on the path**; non-zero around a closed loop",
+       "No potential energy function $U$ can be defined",
+       "Mechanical energy changes (friction turns it into heat)",
+       "Examples: kinetic friction, air drag, viscous force, non-conservative induced electric field"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cf-arr-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"cf-arr-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker></defs><path d=\"M 95 162 Q 200 32 365 65\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 215 73 L 228 68\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#cf-arr-indigo)\" /><path d=\"M 95 162 Q 258 192 365 65\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 244 151 L 256 146\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#cf-arr-emerald)\" /><circle cx=\"95\" cy=\"162\" r=\"6\" fill=\"#0f172a\" /><circle cx=\"365\" cy=\"65\" r=\"6\" fill=\"#0f172a\" /><text x=\"76\" y=\"174\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">A</text><text x=\"378\" y=\"62\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">B</text><text x=\"198\" y=\"58\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">Path 1 (W₁)</text><text x=\"265\" y=\"174\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">Path 2 (W₂)</text><text x=\"230\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Conservative: W₁ = W₂ (closed loop W = 0)</text></svg>",
+     "caption": "For a conservative force, moving from $A$ to $B$ via Path 1 or Path 2 yields the same work, so reversing along Path 2 gives $W_{\\text{loop}} = W_1 - W_2 = 0$.",
+     "alt": "Points A and B connected by two curved paths, upper Path 1 and lower Path 2, illustrating equal work for conservative forces."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Testing whether a 2D/3D force field is conservative",
+     "text": "A force $\\vec{F} = F_x\\hat{i} + F_y\\hat{j}$ is conservative if $\\dfrac{\\partial F_x}{\\partial y} = \\dfrac{\\partial F_y}{\\partial x}$ (in 3D, $\\nabla \\times \\vec{F} = \\vec{0}$). Every purely position-dependent 1D force $F(x)$ and every radial **central force** $\\vec{F} = f(r)\\hat{r}$ is automatically conservative."
+    },
+    {
+     "type": "definition",
+     "term": "Potential energy ($U$, written $V$ in NCERT)",
+     "text": "The energy stored in a **system** by virtue of the relative configuration of its parts interacting through conservative forces. The change in potential energy equals the ==negative of the work done by the conservative internal force==."
+    },
+    {
+     "type": "formula",
+     "label": "Potential energy and force relation",
+     "tex": "\\begin{gathered}\\Delta U = U_f - U_i = -W_c = -\\int_{\\vec{r}_i}^{\\vec{r}_f}\\vec{F}_c\\cdot d\\vec{r} \\\\[4pt] F_x = -\\frac{dU}{dx} \\\\[4pt] \\vec{F}_c = -\\left(\\frac{\\partial U}{\\partial x}\\hat{i} + \\frac{\\partial U}{\\partial y}\\hat{j} + \\frac{\\partial U}{\\partial z}\\hat{k}\\right)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "U",
+       "meaning": "potential energy of the system (written $V$ in NCERT)",
+       "unit": "J"
+      },
+      {
+       "symbol": "W_c",
+       "meaning": "work done **by** the conservative force",
+       "unit": "J"
+      }
+     ],
+     "note": "Near Earth's surface ($h \\ll R_E$), choosing $U = 0$ at ground level gives $U(h) = mgh$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "- Potential energy belongs to the **system** (e.g. Earth + block), never to a single isolated object.\n- The zero reference level of $U$ is **arbitrary**; only differences $\\Delta U$ are physically measurable.\n- System potential energy **increases** when work is done **by the system against a conservative force** (or by an external agent pushing it up against that conservative force). Left free, a system always moves in the direction that **decreases** its potential energy ($\\vec{F}_c = -\\nabla U$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"32,88 156,88 156,200\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"46\" y1=\"84\" x2=\"156\" y2=\"84\" stroke=\"#4f46e5\" stroke-width=\"4\" stroke-linecap=\"round\" /><line x1=\"160\" y1=\"88\" x2=\"160\" y2=\"168\" stroke=\"#4f46e5\" stroke-width=\"4\" stroke-linecap=\"round\" /><circle cx=\"160\" cy=\"128\" r=\"4\" fill=\"#db2777\" /><line x1=\"182\" y1=\"88\" x2=\"182\" y2=\"128\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><text x=\"188\" y=\"114\" font-size=\"14\" fill=\"#db2777\">L / (2n)</text><text x=\"174\" y=\"158\" font-size=\"14\" fill=\"#4f46e5\">L / n</text><text x=\"96\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Smooth table</text><text x=\"108\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">W_lift = MgL / (2n²)</text><rect x=\"276\" y=\"52\" width=\"58\" height=\"138\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"378\" y=\"52\" width=\"58\" height=\"138\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"334\" y1=\"180\" x2=\"378\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"334\" y1=\"190\" x2=\"378\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"278\" y=\"70\" width=\"54\" height=\"118\" fill=\"#0284c7\" fill-opacity=\"0.16\" /><rect x=\"380\" y=\"130\" width=\"54\" height=\"58\" fill=\"#0284c7\" fill-opacity=\"0.16\" /><line x1=\"272\" y1=\"100\" x2=\"440\" y2=\"100\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><text x=\"264\" y=\"74\" font-size=\"14\" text-anchor=\"end\" fill=\"#0284c7\">h₁</text><text x=\"264\" y=\"104\" font-size=\"14\" text-anchor=\"end\" fill=\"#db2777\">h_f</text><text x=\"448\" y=\"134\" font-size=\"14\" fill=\"#0284c7\">h₂</text><text x=\"356\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">W_g = ρAg[(h₁ − h₂)/2]²</text></svg>",
+     "caption": "Continuous-mass gravitational work: track the centre of mass of the segment that changes height.",
+     "alt": "Left: hanging chain of length L/n over edge of smooth table with CM at depth L/2n. Right: two connected cylindrical vessels with water heights h1 and h2 equalising to hf."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Chain and water-vessel shortcuts",
+     "text": "For extended bodies in uniform gravity, use $U = Mgy_{\\text{cm}}$:\n- **Hanging chain:** a uniform chain ($M, L$) with fraction $1/n$ hanging over a smooth table edge has hanging mass $M/n$ and hanging CM at depth $L/(2n)$ below the table. So **work to pull it back onto the table** is ==$W = \\dfrac{MgL}{2n^2}$==. If released from rest, its **KE when it completely slips off** is $\\dfrac{MgL}{2}\\left(1 - \\dfrac{1}{n^2}\\right)$.\n- **Connected vessels:** two identical cylindrical vessels (area $A$) with water heights $h_1$ and $h_2$ equalise to $(h_1+h_2)/2$. A slab of height $(h_1-h_2)/2$ drops by $(h_1-h_2)/2$, so **$W_{\\text{gravity}} = \\rho A g\\left(\\dfrac{h_1 - h_2}{2}\\right)^2$**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cf-ux-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker><marker id=\"cf-ux-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker></defs><polygon points=\"185,105 204,78 225,70 246,78 263,105\" fill=\"#db2777\" fill-opacity=\"0.14\" /><line x1=\"50\" y1=\"206\" x2=\"448\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cf-ux-ink)\" /><line x1=\"50\" y1=\"206\" x2=\"50\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cf-ux-ink)\" /><path d=\"M 68 42 C 92 128, 114 170, 140 170 C 168 170, 198 70, 225 70 C 254 70, 282 145, 305 145 L 368 145 C 392 145, 412 110, 428 60\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"50\" y1=\"105\" x2=\"440\" y2=\"105\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><line x1=\"140\" y1=\"105\" x2=\"140\" y2=\"170\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#cf-ux-emerald)\" /><circle cx=\"140\" cy=\"170\" r=\"4\" fill=\"#059669\" /><circle cx=\"225\" cy=\"70\" r=\"4\" fill=\"#db2777\" /><circle cx=\"336\" cy=\"145\" r=\"4\" fill=\"#d97706\" /><text x=\"34\" y=\"216\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"28\" y=\"34\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">U(x)</text><text x=\"454\" y=\"210\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"436\" y=\"96\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#db2777\">E</text><text x=\"140\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Stable</text><text x=\"225\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Unstable</text><text x=\"336\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">Neutral</text><text x=\"148\" y=\"144\" font-size=\"14\" fill=\"#059669\">Kₘ</text><text x=\"225\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">U &gt; E</text><text x=\"82\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₁</text><text x=\"184\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₂</text><text x=\"264\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₃</text><text x=\"410\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x₄</text></svg>",
+     "caption": "Reading a $U(x)$ curve: motion is allowed only where $U(x) \\le E$, $K = E - U$ peaks at the lowest $U$, and $F_x = -dU/dx = 0$ marks equilibrium points.",
+     "alt": "Potential energy U(x) curve with total energy line E showing turning points x1 to x4, forbidden barrier where U > E, stable minimum, unstable maximum, and neutral flat plateau."
+    },
+    {
+     "type": "table",
+     "caption": "Three types of equilibrium ($F = -dU/dx = 0$)",
+     "head": [
+      "Equilibrium",
+      "Condition on $U(x)$",
+      "Small displacement",
+      "Example"
+     ],
+     "rows": [
+      [
+       "**Stable**",
+       "$\\dfrac{dU}{dx}=0,\\ \\dfrac{d^2U}{dx^2} > 0$ (minimum)",
+       "Restoring force pulls back",
+       "Marble at bottom of a bowl"
+      ],
+      [
+       "**Unstable**",
+       "$\\dfrac{dU}{dx}=0,\\ \\dfrac{d^2U}{dx^2} < 0$ (maximum)",
+       "Force pushes further away",
+       "Marble balanced atop a dome"
+      ],
+      [
+       "**Neutral**",
+       "$\\dfrac{dU}{dx}=0,\\ \\dfrac{d^2U}{dx^2} = 0$ (flat)",
+       "Zero force; stays in new place",
+       "Marble on a flat horizontal table"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cf-lj-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker><marker id=\"cf-lj-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"55\" y1=\"115\" x2=\"428\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cf-lj-ink)\" /><line x1=\"60\" y1=\"224\" x2=\"60\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cf-lj-ink)\" /><path d=\"M 172 24 L 176 115 L 182 179 L 190 195 L 203 180 L 223 151 L 255 128 L 320 117 L 398 116\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"190\" y1=\"115\" x2=\"190\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"285\" y1=\"115\" x2=\"285\" y2=\"195\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#cf-lj-pink)\" /><line x1=\"190\" y1=\"195\" x2=\"295\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"190\" cy=\"195\" r=\"4\" fill=\"#059669\" /><text x=\"42\" y=\"120\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"30\" y=\"34\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">U(r)</text><text x=\"436\" y=\"119\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">r</text><text x=\"190\" y=\"102\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">r₀</text><text x=\"296\" y=\"164\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">D (depth)</text><text x=\"114\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Repulsive</text><text x=\"114\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">(r &lt; r₀)</text><text x=\"330\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Attractive (r &gt; r₀)</text></svg>",
+     "caption": "Interatomic potential $U(r) = A/r^{12} - B/r^6$: stable equilibrium occurs at $r_0 = (2A/B)^{1/6}$ with well depth $D = B^2/(4A)$.",
+     "alt": "Lennard-Jones interatomic potential curve U(r) rising sharply at small r, dipping to minimum -D at equilibrium separation r0, and approaching zero as r increases."
+    },
+    {
+     "type": "example",
+     "title": "Diatomic potential energy and equilibrium",
+     "question": "The potential energy between two atoms is $U(r) = \\dfrac{A}{r^{12}} - \\dfrac{B}{r^6}$, with $A, B > 0$. Find (a) the equilibrium separation $r_0$, (b) whether it is stable, and (c) the dissociation energy $D = U(\\infty) - U(r_0)$.",
+     "steps": [
+      "Force: $F = -\\dfrac{dU}{dr} = \\dfrac{12A}{r^{13}} - \\dfrac{6B}{r^7}$. Setting $F = 0$ gives $r_0^6 = \\dfrac{2A}{B}$, so $r_0 = \\left(\\dfrac{2A}{B}\\right)^{1/6}$.",
+      "Second derivative at $r_0$: $$\\frac{d^2U}{dr^2} = \\frac{156A}{r_0^{14}} - \\frac{42B}{r_0^8} = \\frac{156A - 84A}{r_0^{14}} = \\frac{72A}{r_0^{14}} > 0$$ Since it is positive, the equilibrium is **stable**.",
+      "Substitute $r_0^6 = 2A/B$: $$U(r_0) = \\frac{A}{(2A/B)^2} - \\frac{B}{2A/B} = \\frac{B^2}{4A} - \\frac{B^2}{2A} = -\\frac{B^2}{4A}$$",
+      "Since $U(\\infty) = 0$, dissociation energy $D = 0 - U(r_0) = \\dfrac{B^2}{4A}$."
+     ],
+     "answer": "$r_0 = (2A/B)^{1/6}$ (stable); $D = \\dfrac{B^2}{4A}$"
+    },
+    {
+     "type": "example",
+     "title": "Water levels in connected vessels",
+     "question": "Two identical cylindrical tanks of cross-sectional area $0.5\\text{ m}^2$ hold water ($\\rho = 1000\\text{ kg m}^{-3}$) to heights $8\\text{ m}$ and $4\\text{ m}$. A bottom pipe connects them until levels equalise. Find the work done by gravity ($g = 10\\text{ m s}^{-2}$).",
+     "steps": [
+      "Common final height: $h_f = \\dfrac{8 + 4}{2} = 6\\text{ m}$.",
+      "A water column of height $8 - 6 = 2\\text{ m}$ leaves the left tank (where its CM is at $7\\text{ m}$) and fills the right tank from $4\\text{ m}$ to $6\\text{ m}$ (CM at $5\\text{ m}$).",
+      "Mass transferred: $m = \\rho A (2) = 1000 \\times 0.5 \\times 2 = 1000\\text{ kg}$.",
+      "CM drops by $\\Delta h_{\\text{cm}} = 7 - 5 = 2\\text{ m}$: $$W_g = mg\\Delta h_{\\text{cm}} = 1000\\times 10\\times 2 = 20\\text{ kJ}$$"
+     ],
+     "answer": "$W_g = 20\\text{ kJ}$"
+    }
+   ]
+  },
+  {
+   "id": "mechanical-energy-conservation",
+   "title": "Conservation of mechanical energy",
+   "summary": "When K + U stays constant, free-fall and curved-track problems, and non-conservative losses.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Mechanical energy ($E$)",
+     "text": "The sum of the kinetic energy and potential energy of a system: $E = K + U$."
+    },
+    {
+     "type": "text",
+     "text": "Split the total work in the work–energy theorem into conservative forces ($W_c = -\\Delta U$) and all other forces—non-conservative plus external ($W_{\\text{nc}} + W_{\\text{ext}}$). Then $W_c + W_{\\text{nc}} + W_{\\text{ext}} = \\Delta K$, which rearranges immediately into the **generalised mechanical energy equation**:"
+    },
+    {
+     "type": "formula",
+     "label": "Conservation of mechanical energy",
+     "tex": "\\begin{gathered}W_{\\text{nc}} + W_{\\text{ext}} = \\Delta E \\\\[2pt] \\Delta E = (K_f + U_f) - (K_i + U_i) \\\\[6pt] \\text{If } W_{\\text{nc}} + W_{\\text{ext}} = 0: \\\\[2pt] K_i + U_i = K_f + U_f = \\text{constant}\\end{gathered}",
+     "note": "If only conservative forces do work, total mechanical energy $E = K + U$ is conserved, even along frictionless curved tracks where normal reaction $N$ acts perpendicular to motion and does zero work."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mec-ff-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"78\" y1=\"198\" x2=\"424\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mec-ff-ink)\" /><line x1=\"78\" y1=\"198\" x2=\"78\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mec-ff-ink)\" /><line x1=\"78\" y1=\"50\" x2=\"390\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"78\" y1=\"198\" x2=\"390\" y2=\"50\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"78\" y1=\"50\" x2=\"390\" y2=\"198\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"234\" y1=\"124\" x2=\"234\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"78\" y1=\"124\" x2=\"234\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"234\" cy=\"124\" r=\"4\" fill=\"#db2777\" /><text x=\"60\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"70\" y=\"34\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#0f172a\">Energy</text><text x=\"432\" y=\"202\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">y</text><text x=\"66\" y=\"54\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">mgH</text><text x=\"66\" y=\"128\" font-size=\"14\" text-anchor=\"end\" fill=\"#db2777\">mgH/2</text><text x=\"234\" y=\"218\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">H/2</text><text x=\"390\" y=\"218\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">H</text><text x=\"320\" y=\"40\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">E = K + U</text><text x=\"316\" y=\"104\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">U = mgy</text><text x=\"316\" y=\"148\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">K = mg(H−y)</text></svg>",
+     "caption": "Free fall from height $H$: $U$ and $K$ vary linearly with height $y$ and cross at $y = H/2$, keeping $E = mgH$ constant.",
+     "alt": "Linear graphs of potential energy U increasing with height y, kinetic energy K decreasing with height y, and constant total energy E = mgH."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mec-tr-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker></defs><line x1=\"36\" y1=\"196\" x2=\"430\" y2=\"196\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 65 46 C 95 156, 150 184, 190 176 C 220 170, 236 146, 260 146\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" /><path d=\"M 260 146 Q 345 146 392 196\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"6 4\" /><circle cx=\"65\" cy=\"46\" r=\"7\" fill=\"#0284c7\" /><circle cx=\"260\" cy=\"146\" r=\"7\" fill=\"#4f46e5\" /><line x1=\"260\" y1=\"146\" x2=\"320\" y2=\"146\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#mec-tr-indigo)\" /><line x1=\"65\" y1=\"46\" x2=\"65\" y2=\"196\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"260\" y1=\"146\" x2=\"260\" y2=\"196\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"80\" y=\"48\" font-size=\"15\" font-weight=\"bold\" fill=\"#0284c7\">A (v = 0)</text><text x=\"46\" y=\"124\" font-size=\"14\" fill=\"#0f172a\">H</text><text x=\"256\" y=\"132\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">B</text><text x=\"244\" y=\"178\" font-size=\"14\" fill=\"#0f172a\">h_B</text><text x=\"334\" y=\"138\" font-size=\"14\" fill=\"#4f46e5\">v_B</text><text x=\"354\" y=\"182\" font-size=\"14\" fill=\"#059669\">Projectile</text></svg>",
+     "caption": "On a frictionless track of any shape, $v_B = \\sqrt{2g(H - h_B)}$ regardless of the intermediate dip or curve.",
+     "alt": "Particle starting from rest at height H on a curved smooth track, rising to horizontal launch point B at height hB, then following a parabolic projectile path."
+    },
+    {
+     "type": "text",
+     "text": "For a horizontal launch at height $h_B$ after starting from rest at height $H$, the flight time is $\\sqrt{2h_B/g}$ and the horizontal range is $$R = v_B\\sqrt{\\frac{2h_B}{g}} = 2\\sqrt{h_B(H - h_B)}$$ which peaks at $R_{\\max} = H$ when $h_B = H/2$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Free-fall energy ratio shortcut",
+     "text": "When a particle is dropped from height $H$, its kinetic energy equals $n$ times its potential energy ($K = nU$) at height ==$h = \\dfrac{H}{n+1}$==, where its speed is $v = \\sqrt{\\dfrac{2n}{n+1}gH}$."
+    },
+    {
+     "type": "example",
+     "title": "Smooth release and rough track energy loss",
+     "question": "(a) A ball is released from rest at height $24\\text{ m}$. At what height above the ground is its kinetic energy three times its potential energy, and what is its speed there ($g = 10\\text{ m s}^{-2}$)? (b) A $2\\text{ kg}$ block slides from rest down a rough ramp of vertical drop $5\\text{ m}$ and reaches the bottom at $8\\text{ m s}^{-1}$. Find the work done by friction.",
+     "steps": [
+      "(a) Since $K + U = mgH$ and $K = 3U$, we have $4U = mgH$, so $mgh = mgH/4$ and $h = 24/4 = 6\\text{ m}$.",
+      "At $h = 6\\text{ m}$, $K = \\frac{3}{4}mgH$, giving $$v = \\sqrt{\\frac{3}{2}gH} = \\sqrt{1.5\\times 10\\times 24} = 6\\sqrt{10}\\text{ m s}^{-1}$$",
+      "(b) $E_i = mgh = 2\\times 10\\times 5 = 100\\text{ J}$ and $E_f = \\frac{1}{2}mv^2 = 64\\text{ J}$.",
+      "Work by friction: $W_f = E_f - E_i = 64 - 100 = -36\\text{ J}$."
+     ],
+     "answer": "(a) $h = 6\\text{ m}$, $v = 6\\sqrt{10}\\text{ m s}^{-1}$; (b) $W_f = -36\\text{ J}$"
+    }
+   ]
+  },
+  {
+   "id": "spring-potential-energy",
+   "title": "Potential energy of a spring and spring systems",
+   "summary": "Hooke's law, ½kx², energy parabolas, cutting and combining springs, and spring–mass collisions.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Hooke's law for an ideal spring",
+     "text": "For small deformations of a massless ideal spring, the restoring force is proportional to the displacement $x$ from its natural (relaxed) length and always acts opposite to $x$."
+    },
+    {
+     "type": "formula",
+     "label": "Spring force and elastic potential energy",
+     "tex": "\\begin{gathered}F_s = -k\\,x \\\\[4pt] U_s(x) = -\\int_0^x (-kx')\\,dx' = \\frac{1}{2}kx^2 \\\\[4pt] W_{\\text{ext}}(x_1 \\to x_2) = \\frac{1}{2}k(x_2^2 - x_1^2)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "k",
+       "meaning": "spring (force) constant (stiffness)",
+       "unit": "$\\text{N m}^{-1}$"
+      },
+      {
+       "symbol": "x",
+       "meaning": "extension or compression from natural length",
+       "unit": "m"
+      }
+     ],
+     "note": "Since $F_s$ is conservative and $x$ is squared, $U_s = \\frac{1}{2}kx^2 \\ge 0$ for **both** stretching ($x > 0$) and compression ($x < 0$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"spe-fa-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"24\" y1=\"25\" x2=\"24\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"212\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><polyline points=\"24,48 40,48 46,38 56,58 66,38 76,58 86,38 96,58 104,48 118,48\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"118\" y=\"34\" width=\"24\" height=\"28\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><polyline points=\"24,114 48,114 58,104 72,124 86,104 100,124 114,104 128,124 140,114 156,114\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><rect x=\"156\" y=\"100\" width=\"24\" height=\"28\" fill=\"#059669\" fill-opacity=\"0.18\" stroke=\"#059669\" stroke-width=\"2\" /><polyline points=\"24,180 34,180 40,170 46,190 52,170 58,190 64,170 70,190 76,180 86,180\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><rect x=\"86\" y=\"166\" width=\"24\" height=\"28\" fill=\"#db2777\" fill-opacity=\"0.18\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"162\" y=\"52\" font-size=\"14\" fill=\"#0f172a\">x = 0</text><text x=\"190\" y=\"118\" font-size=\"14\" fill=\"#059669\">+x</text><text x=\"134\" y=\"196\" font-size=\"14\" fill=\"#db2777\">−x</text><polygon points=\"356,120 426,120 426,190\" fill=\"#4f46e5\" fill-opacity=\"0.16\" /><line x1=\"268\" y1=\"120\" x2=\"446\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#spe-fa-ink)\" /><line x1=\"356\" y1=\"208\" x2=\"356\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#spe-fa-ink)\" /><line x1=\"286\" y1=\"50\" x2=\"426\" y2=\"190\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"342\" y=\"38\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Fₛ</text><text x=\"452\" y=\"124\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"426\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">xₘ</text><text x=\"412\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">−½kxₘ²</text><text x=\"264\" y=\"108\" font-size=\"14\" fill=\"#4f46e5\">Fₛ = −kx</text></svg>",
+     "caption": "Spring force $F_s = -kx$ is linear; the shaded triangle gives $W_s = -\\frac{1}{2}kx_m^2$, so stored potential energy is $+\\frac{1}{2}kx_m^2$.",
+     "alt": "Left: spring at x=0, stretched to +x, and compressed to -x. Right: linear F_s = -kx graph with shaded triangular area equal to -1/2 k x_m^2."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"spe-ec-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"46\" y1=\"205\" x2=\"418\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#spe-ec-ink)\" /><line x1=\"230\" y1=\"205\" x2=\"230\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#spe-ec-ink)\" /><line x1=\"80\" y1=\"55\" x2=\"380\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 80 55 L 102 103 L 124 130 L 155 167 L 192 196 L 230 205 L 268 196 L 305 167 L 336 130 L 358 103 L 380 55\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 80 205 L 102 157 L 124 130 L 155 93 L 192 64 L 230 55 L 268 64 L 305 93 L 336 130 L 358 157 L 380 205\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"124\" y1=\"130\" x2=\"124\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"336\" y1=\"130\" x2=\"336\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"124\" cy=\"130\" r=\"4\" fill=\"#db2777\" /><circle cx=\"336\" cy=\"130\" r=\"4\" fill=\"#db2777\" /><text x=\"222\" y=\"34\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#0f172a\">Energy</text><text x=\"426\" y=\"209\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"80\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">−A</text><text x=\"124\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">−A/√2</text><text x=\"230\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">0</text><text x=\"336\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">+A/√2</text><text x=\"380\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">+A</text><text x=\"384\" y=\"48\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">E = ½kA²</text><text x=\"362\" y=\"122\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Uₛ</text><text x=\"286\" y=\"104\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">K</text></svg>",
+     "caption": "Energy curves of a spring–block oscillator between $-A$ and $+A$: $K$ and $U_s$ are equal ($= E/2$) at $x = \\pm A/\\sqrt{2}$.",
+     "alt": "Parabolic potential energy U_s opening upward, parabolic kinetic energy K opening downward, and constant total energy E line, crossing at plus and minus A over root 2."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The extra work needed to stretch a spring from $x_1$ to $x_2$ is ==$\\frac{1}{2}k(x_2^2 - x_1^2)$==, **not** $\\frac{1}{2}k(x_2 - x_1)^2$! Because the spring force increases with distance, stretching the second centimetre takes **three times** as much work as the first centimetre ($2^2 - 1^2 = 3$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Stretched by same force $F$",
+      "points": [
+       "$x = \\dfrac{F}{k}$, so $U_s = \\dfrac{1}{2}kx^2 = \\dfrac{F^2}{2k}$",
+       "Therefore ==$W \\propto \\dfrac{1}{k}$==",
+       "The **softer** spring (smaller $k$) stretches more and stores **more** energy"
+      ]
+     },
+     "right": {
+      "title": "Stretched by same distance $x$",
+      "points": [
+       "$U_s = \\dfrac{1}{2}kx^2$",
+       "Therefore ==$W \\propto k$==",
+       "The **stiffer** spring (larger $k$) stores **more** energy"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"80\" y=\"26\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Cutting a spring</text><polyline points=\"22,60 32,60 38,50 48,70 58,50 68,70 78,50 88,70 98,50 108,70 116,60 132,60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"78\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">k, l</text><polyline points=\"22,130 30,130 36,120 44,140 52,120 60,140 66,130 74,130\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"84,130 92,130 98,120 108,140 118,120 128,140 136,130 146,130\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"48\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">k₁, l₁</text><text x=\"115\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">k₂, l₂</text><text x=\"80\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">kl = k₁l₁ = k₂l₂</text><text x=\"240\" y=\"26\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Series</text><line x1=\"178\" y1=\"50\" x2=\"178\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"3\" /><polyline points=\"178,90 186,90 192,80 200,100 208,80 216,100 222,90 230,90\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"230,90 238,90 244,80 252,100 260,80 268,100 274,90 282,90\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><rect x=\"282\" y=\"76\" width=\"24\" height=\"28\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><text x=\"205\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">k₁</text><text x=\"256\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">k₂</text><text x=\"242\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">1/kₛ = 1/k₁ + 1/k₂</text><text x=\"405\" y=\"26\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Parallel</text><line x1=\"346\" y1=\"46\" x2=\"346\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"3\" /><polyline points=\"346,70 358,70 364,60 374,80 384,60 394,80 404,60 414,80 422,70 434,70\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"346,114 358,114 364,104 374,124 384,104 394,124 404,104 414,124 422,114 434,114\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><rect x=\"434\" y=\"58\" width=\"24\" height=\"68\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><text x=\"390\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">k₁</text><text x=\"390\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">k₂</text><text x=\"405\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">kₚ = k₁ + k₂</text></svg>",
+     "caption": "Spring stiffness laws: cutting makes each piece stiffer ($k\\propto 1/l$), series softens ($1/k_s = \\sum 1/k_i$), and parallel stiffens ($k_p = \\sum k_i$).",
+     "alt": "Three panels showing cutting a spring into pieces with k*l constant, series combination 1/ks = 1/k1 + 1/k2, and parallel combination kp = k1 + k2."
+    },
+    {
+     "type": "formula",
+     "label": "Cutting and combining springs",
+     "tex": "\\begin{gathered}k\\,l = k_1\\,l_1 = k_2\\,l_2 \\implies k \\propto \\frac{1}{l} \\\\[4pt] \\frac{1}{k_s} = \\frac{1}{k_1} + \\frac{1}{k_2} \\qquad \\text{(series)} \\\\[4pt] k_p = k_1 + k_2 \\qquad \\text{(parallel)}\\end{gathered}",
+     "note": "Remember: resistors add in series ($R_1+R_2$), whereas springs add in **parallel** ($k_1+k_2$)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Block pulled by constant force F or gravity",
+     "text": "If a block attached to an unstretched spring is suddenly pulled by a constant force $F$ (or hung vertically with $F = mg$):\n- **Equilibrium extension:** $x_{\\text{eq}} = \\dfrac{F}{k}$ (where speed is **maximum**).\n- **Maximum extension:** at the turning point $v = 0$, $Fx_{\\max} = \\frac{1}{2}kx_{\\max}^2$, so ==$x_{\\max} = \\dfrac{2F}{k} = 2x_{\\text{eq}}$== (twice the static stretch!).\n- **Maximum speed:** at $x = F/k$, $\\frac{1}{2}mv_{\\max}^2 = \\frac{F^2}{k} - \\frac{F^2}{2k} = \\frac{F^2}{2k}$, giving **$v_{\\max} = \\dfrac{F}{\\sqrt{mk}}$**.\n- **Block dropped from height $h$ onto a vertical spring ($k$):** gravity acts through the full vertical drop $h + x_{\\max}$ until rest: ==$mg(h + x_{\\max}) = \\frac{1}{2}kx_{\\max}^2$==. Maximum speed occurs **after** contact at equilibrium $x_{\\text{eq}} = \\dfrac{mg}{k}$ (not on first touching the spring!), where $$\\frac{1}{2}mv_{\\max}^2 = mg(h + x_{\\text{eq}}) - \\frac{1}{2}kx_{\\text{eq}}^2 = mgh + \\frac{m^2g^2}{2k}$$"
+    },
+    {
+     "type": "example",
+     "title": "Cutting springs and spring–friction compression",
+     "question": "(a) A spring of force constant $600\\text{ N m}^{-1}$ is cut in length ratio $1 : 2$. Find the spring constants of the pieces and their parallel combination. (b) A $2\\text{ kg}$ block moving at $5\\text{ m s}^{-1}$ compresses a horizontal spring ($k = 160\\text{ N m}^{-1}$) on a rough floor ($\\mu = 0.5$, $g = 10\\text{ m s}^{-2}$). Find the maximum compression $x$.",
+     "steps": [
+      "(a) $l_1 = l/3$ and $l_2 = 2l/3$. Since $kl = \\text{constant}$, $k_1 = 3(600) = 1800\\text{ N m}^{-1}$ and $k_2 = \\frac{3}{2}(600) = 900\\text{ N m}^{-1}$. In parallel: $k_p = k_1 + k_2 = 2700\\text{ N m}^{-1}$.",
+      "(b) By the work–energy theorem to rest ($v_f = 0$): $$0 - \\frac{1}{2}mv^2 = -\\frac{1}{2}kx^2 - \\mu m g x$$",
+      "$$\\frac{1}{2}(2)(25) = \\frac{1}{2}(160)x^2 + (0.5)(2)(10)x \\implies 25 = 80x^2 + 10x$$",
+      "Divide by 5: $16x^2 + 2x - 5 = 0$, or $(8x + 5)(2x - 1) = 0$. Since $x > 0$, $x = 0.5\\text{ m}$."
+     ],
+     "answer": "(a) $1800\\text{ N m}^{-1}$, $900\\text{ N m}^{-1}$, $k_p = 2700\\text{ N m}^{-1}$; (b) $x = 0.5\\text{ m}$"
+    },
+    {
+     "type": "example",
+     "title": "Block dropped onto a vertical spring",
+     "question": "A $2\\text{ kg}$ block is dropped from rest from a height of $0.4\\text{ m}$ onto an uncompressed vertical spring of force constant $k = 200\\text{ N m}^{-1}$ ($g = 10\\text{ m s}^{-2}$). Find (a) the maximum compression $x_{\\max}$ of the spring, and (b) the maximum speed of the block.",
+     "steps": [
+      "(a) From release to momentary rest at maximum compression, the total vertical drop is $h + x_{\\max}$: $$mg(h + x_{\\max}) = \\frac{1}{2}kx_{\\max}^2 \\implies 20(0.4 + x_{\\max}) = 100x_{\\max}^2$$",
+      "Dividing by $20$ gives $5x_{\\max}^2 - x_{\\max} - 0.4 = 0$, so $x_{\\max} = \\dfrac{1 + \\sqrt{1 + 8}}{10} = 0.4\\text{ m}$ (taking the positive root).",
+      "(b) Maximum speed occurs at equilibrium compression $x_{\\text{eq}} = \\dfrac{mg}{k} = \\dfrac{20}{200} = 0.1\\text{ m}$, where net force is zero.",
+      "Applying energy conservation at $x_{\\text{eq}}$: $$\\frac{1}{2}mv_{\\max}^2 = mg(h + x_{\\text{eq}}) - \\frac{1}{2}kx_{\\text{eq}}^2 = 20(0.5) - 100(0.01) = 9\\text{ J}$$",
+      "Thus $v_{\\max} = \\sqrt{\\dfrac{2\\times 9}{2}} = 3\\text{ m s}^{-1}$."
+     ],
+     "answer": "(a) $x_{\\max} = 0.4\\text{ m}$; (b) $v_{\\max} = 3\\text{ m s}^{-1}$"
+    }
+   ]
+  },
+  {
+   "id": "vertical-circular-motion",
+   "title": "Motion in a vertical circle",
+   "summary": "Speed and tension at any angle, looping-the-loop thresholds, slack-string release, and rigid rods.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a bob of mass $m$ tied to a light string of length $R$ moves in a vertical plane, gravity speeds it up on the way down and slows it on the way up, making it **non-uniform circular motion**. Because tension $T$ (or normal reaction $N$) is always perpendicular to velocity, it does **zero work**, so mechanical energy is conserved throughout."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vcm-f-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker><marker id=\"vcm-f-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"vcm-f-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"vcm-f-sky\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0284c7\" /></marker></defs><circle cx=\"175\" cy=\"135\" r=\"90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"175\" y1=\"45\" x2=\"175\" y2=\"225\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"85\" y1=\"135\" x2=\"265\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"175\" y1=\"135\" x2=\"235\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"235\" y1=\"202\" x2=\"270\" y2=\"240\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"235\" y1=\"202\" x2=\"200\" y2=\"162\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#vcm-f-pink)\" /><line x1=\"235\" y1=\"202\" x2=\"235\" y2=\"248\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#vcm-f-indigo)\" /><line x1=\"235\" y1=\"202\" x2=\"260\" y2=\"230\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vcm-f-emerald)\" /><line x1=\"235\" y1=\"202\" x2=\"210\" y2=\"224\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#vcm-f-sky)\" /><circle cx=\"175\" cy=\"135\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"235\" cy=\"202\" r=\"6\" fill=\"#0284c7\" /><path d=\"M 175 166 A 31 31 0 0 0 196 158\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"158\" y=\"132\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">O</text><text x=\"175\" y=\"250\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">A (u)</text><text x=\"276\" y=\"139\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">B</text><text x=\"175\" y=\"32\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">C (top)</text><text x=\"189\" y=\"180\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"190\" y=\"160\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">T</text><text x=\"235\" y=\"266\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">mg</text><text x=\"268\" y=\"236\" font-size=\"14\" fill=\"#059669\">mg cos θ</text><text x=\"202\" y=\"218\" font-size=\"14\" text-anchor=\"end\" fill=\"#0284c7\">mg sin θ</text><text x=\"314\" y=\"76\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">At angle θ:</text><text x=\"314\" y=\"100\" font-size=\"14\" fill=\"#4f46e5\">v² = u² − 2gR(1 − cos θ)</text><text x=\"314\" y=\"124\" font-size=\"14\" fill=\"#db2777\">T − mg cos θ = mv²/R</text></svg>",
+     "caption": "Vertical circle of radius $R$: radial net force $T - mg\\cos\\theta$ supplies centripetal acceleration $mv^2/R$.",
+     "alt": "Vertical circle showing center O, lowest point A, horizontal point B, top point C, and bob at angle theta with forces T, mg, mg cos theta, and mg sin theta."
+    },
+    {
+     "type": "formula",
+     "label": "Speed and tension at angle $\\theta$ from the lowest point",
+     "tex": "\\begin{gathered}v^2 = u^2 - 2gR(1 - \\cos\\theta) \\\\[4pt] T = \\frac{mv^2}{R} + mg\\cos\\theta \\\\[4pt] = \\frac{mu^2}{R} - 2mg + 3mg\\cos\\theta\\end{gathered}",
+     "where": [
+      {
+       "symbol": "u",
+       "meaning": "speed at the lowest point $A$ ($\\theta = 0^\\circ$)",
+       "unit": "$\\text{m s}^{-1}$"
+      },
+      {
+       "symbol": "\\theta",
+       "meaning": "angle measured upward from the lowest point",
+       "unit": "rad"
+      }
+     ],
+     "note": "Notice a golden identity: for any bob completing a vertical circle, ==$T_{\\text{bottom}} - T_{\\text{top}} = 6mg$==, independent of $u$ and $R$!"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 210\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"85\" cy=\"100\" r=\"52\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><path d=\"M 44 132 A 52 52 0 0 0 126 132\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><circle cx=\"85\" cy=\"100\" r=\"3\" fill=\"#0f172a\" /><text x=\"85\" y=\"26\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">u ≤ √(2gR)</text><text x=\"85\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Oscillates</text><text x=\"85\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">(lower half)</text><circle cx=\"245\" cy=\"100\" r=\"52\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><path d=\"M 245 152 A 52 52 0 0 0 287 69\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.5\" /><path d=\"M 287 69 Q 254 44 218 118\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5 4\" /><circle cx=\"245\" cy=\"100\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"287\" cy=\"69\" r=\"4\" fill=\"#db2777\" /><text x=\"245\" y=\"26\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#d97706\">√(2gR) &lt; u &lt; √(5gR)</text><text x=\"245\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">String slacks</text><text x=\"245\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">(parabola inside)</text><circle cx=\"405\" cy=\"100\" r=\"52\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"405\" cy=\"100\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"405\" cy=\"48\" r=\"4\" fill=\"#4f46e5\" /><text x=\"405\" y=\"26\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">u ≥ √(5gR)</text><text x=\"405\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Complete loop</text><text x=\"405\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">v_C ≥ √(gR)</text></svg>",
+     "caption": "Three motion regimes for a bob on a string: oscillation ($u \\le \\sqrt{2gR}$), slack string & projectile flight, and complete looping ($u \\ge \\sqrt{5gR}$).",
+     "alt": "Three vertical circles side by side showing oscillation in lower half, string slacking and parabolic fall in upper half, and complete circular loop."
+    },
+    {
+     "type": "table",
+     "caption": "Critical vertical circle conditions (string/track vs rigid rod/tube)",
+     "head": [
+      "Quantity",
+      "String or inner track",
+      "Light rigid rod or tube"
+     ],
+     "rows": [
+      [
+       "Condition at top $C$",
+       "$T_C \\ge 0 \\implies v_C \\ge \\sqrt{gR}$",
+       "$v_C \\ge 0$ (rod pushes outward)"
+      ],
+      [
+       "Min speed at bottom $A$",
+       "$u_{\\min} = \\sqrt{5gR}$",
+       "$u_{\\min} = \\sqrt{4gR} = 2\\sqrt{gR}$"
+      ],
+      [
+       "Speed at horizontal $B$ (at $u_{\\min}$)",
+       "$v_B = \\sqrt{3gR}$",
+       "$v_B = \\sqrt{2gR}$"
+      ],
+      [
+       "Tension at bottom $A$ (at $u_{\\min}$)",
+       "$T_A = 6mg$ ($T_B = 3mg,\\ T_C = 0$)",
+       "$T_A = 5mg$ ($T_C = -mg$ upward)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "- **Slack-string / track-loss angle:** if $\\sqrt{2gR} < u < \\sqrt{5gR}$, the string goes slack ($T = 0$) in the upper half at angle $\\theta$ from the bottom given by ==$\\cos\\theta = \\dfrac{2gR - u^2}{3gR}$== (negative, meaning above horizontal), or height $h = \\dfrac{u^2 + gR}{3g}$ above the bottom. Beyond that point, the bob moves as a **parabolic projectile**!\n- **Sliding down a smooth incline into a vertical loop:** to complete the loop ($u \\ge \\sqrt{5gR}$), the release height must satisfy $mgh \\ge \\frac{1}{2}m(5gR)$, so **$h_{\\min} = \\dfrac{5}{2}R$**.\n- **Critical kinetic energy ratio (NCERT classic):** at the minimum looping speed $u = \\sqrt{5gR}$, $K_A : K_B : K_C = 5 : 3 : 1$. If $v_{\\text{top}} = n\\sqrt{gR}$ ($n\\ge 1$), then $\\dfrac{K_{\\text{bottom}}}{K_{\\text{top}}} = \\dfrac{n^2 + 4}{n^2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Pendulum swings, acceleration components and loop normal force",
+     "text": "- **Pendulum released from rest at angle $\\theta_0$:** at angle $\\theta$ from the downward vertical, speed is $v^2 = 2gL(\\cos\\theta - \\cos\\theta_0)$ and tension is $T(\\theta) = mg(3\\cos\\theta - 2\\cos\\theta_0)$, peaking at the bottom ($T_{\\max} = mg(3 - 2\\cos\\theta_0)$).\n- **Centripetal and tangential acceleration:** at angle $\\theta$ from the lowest point, $a_c = \\dfrac{v^2}{R}$ (radially inward) and $a_t = g\\sin\\theta$ (tangential), giving $a_{\\text{net}} = \\sqrt{a_c^2 + a_t^2}$. At the extreme position ($v = 0$), $a_{\\text{extreme}} = g\\sin\\theta_0$; at the lowest point ($\\theta = 0$), $a_{\\text{lowest}} = a_c = 2g(1 - \\cos\\theta_0)$.\n- **Inner circular track:** replace tension $T$ with normal reaction $N$; at the top point $C$, $N_C + mg = \\dfrac{mv_C^2}{R}$. If a block released from height $h$ exerts normal force $N_C = n\\,mg$ on the loop at height $2R$, then $v_C^2 = (n+1)gR$ and $h = 2R + \\dfrac{n+1}{2}R$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vcm-d-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"vcm-d-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker></defs><path d=\"M 75 190 A 130 130 0 0 1 335 190\" fill=\"#64748b\" fill-opacity=\"0.1\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"55\" y1=\"190\" x2=\"415\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"205\" y1=\"190\" x2=\"205\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"205\" y1=\"190\" x2=\"302\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"205\" y1=\"60\" x2=\"302\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"302\" y1=\"103\" x2=\"302\" y2=\"60\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><path d=\"M 302 103 Q 345 128 368 190\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"5 4\" /><circle cx=\"205\" cy=\"54\" r=\"5\" fill=\"#64748b\" /><circle cx=\"302\" cy=\"103\" r=\"6\" fill=\"#db2777\" /><line x1=\"302\" y1=\"103\" x2=\"302\" y2=\"150\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#vcm-d-indigo)\" /><line x1=\"302\" y1=\"103\" x2=\"335\" y2=\"136\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vcm-d-emerald)\" /><text x=\"205\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">v ≈ 0</text><text x=\"222\" y=\"148\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"320\" y=\"84\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">h = R/3</text><text x=\"294\" y=\"152\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#4f46e5\">mg</text><text x=\"344\" y=\"138\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">v</text><text x=\"122\" y=\"164\" font-size=\"14\" fill=\"#0f172a\">cos θ = 2/3</text><text x=\"122\" y=\"182\" font-size=\"14\" fill=\"#64748b\">(N = 0)</text></svg>",
+     "caption": "Particle sliding from rest atop a smooth sphere of radius $R$ leaves contact when $N = 0$, at $\\cos\\theta = 2/3$ ($h = R/3$ below top).",
+     "alt": "Hemisphere of radius R showing a small block sliding from the top, losing contact at angle theta where cos theta equals 2/3 and vertical drop equals R/3."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "**Sliding off a smooth hemisphere:** starting from rest at the top, $\\frac{1}{2}mv^2 = mgR(1-\\cos\\theta)$ and $mg\\cos\\theta - N = \\frac{mv^2}{R}$. Setting $N = 0$ gives $3\\cos\\theta = 2$, so ==$\\cos\\theta = \\dfrac{2}{3}$== ($\\theta \\approx 48.2^\\circ$ from vertical, vertical drop $R/3$, height $2R/3$ above the sphere's centre)."
+    },
+    {
+     "type": "example",
+     "title": "Finding where a string goes slack",
+     "question": "A $0.5\\text{ kg}$ stone tied to a $1\\text{ m}$ light string is projected horizontally from its lowest point with speed $u = \\sqrt{35}\\text{ m s}^{-1}$ ($g = 10\\text{ m s}^{-2}$). Show that it cannot loop the loop and find the angle above the horizontal where the string becomes slack.",
+     "steps": [
+      "Minimum looping speed: $\\sqrt{5gR} = \\sqrt{5\\times 10\\times 1} = \\sqrt{50}\\text{ m s}^{-1}$, while horizontal-level speed requires $\\sqrt{2gR} = \\sqrt{20}\\text{ m s}^{-1}$.",
+      "Since $\\sqrt{20} < \\sqrt{35} < \\sqrt{50}$, the bob crosses the horizontal but goes slack at some angle $\\alpha$ above the horizontal.",
+      "Speed at angle $\\alpha$ above the horizontal ($h = R + R\\sin\\alpha$): $$v^2 = u^2 - 2gR(1 + \\sin\\alpha) = 15 - 20\\sin\\alpha$$",
+      "At slackness, $T = 0$, so gravity's radial component supplies centripetal force: $$mg\\sin\\alpha = \\frac{mv^2}{R} \\implies 10\\sin\\alpha = 15 - 20\\sin\\alpha \\implies \\sin\\alpha = \\frac{1}{2}$$"
+     ],
+     "answer": "The string goes slack at $\\alpha = 30^\\circ$ above the horizontal (i.e. $120^\\circ$ from the bottom)."
+    },
+    {
+     "type": "example",
+     "title": "Pendulum acceleration and loop normal reaction",
+     "question": "(a) A $0.4\\text{ kg}$ pendulum bob on a $1\\text{ m}$ thread is released from rest at $\\theta_0 = 60^\\circ$ to the vertical ($g = 10\\text{ m s}^{-2}$). Find its acceleration at the extreme position and at the lowest point, and the maximum tension. (b) A small block slides from rest down a smooth incline into a vertical circular loop of radius $R$. If it presses the track with $N_C = 3mg$ at the highest point, find the release height $h$ in terms of $R$.",
+     "steps": [
+      "(a) At the extreme position ($v = 0$), $a_c = 0$ and $a_{\\text{extreme}} = a_t = g\\sin 60^\\circ = 5\\sqrt{3}\\text{ m s}^{-2}$.",
+      "At the lowest point ($\\theta = 0^\\circ$), $a_t = 0$ and $$v_{\\max}^2 = 2gL(1 - \\cos 60^\\circ) = 2(10)(1)(0.5) = 10\\text{ m}^2\\text{ s}^{-2}$$ giving $a_{\\text{lowest}} = a_c = \\dfrac{v_{\\max}^2}{L} = 10\\text{ m s}^{-2}$.",
+      "Maximum tension at the bottom: $T_{\\max} = mg(3 - 2\\cos 60^\\circ) = 0.4(10)(3 - 1) = 8\\text{ N}$.",
+      "(b) At the top $C$ (height $2R$), $N_C + mg = \\dfrac{mv_C^2}{R}$. With $N_C = 3mg$, $4mg = \\dfrac{mv_C^2}{R}$, so $v_C^2 = 4gR$.",
+      "By conservation of mechanical energy: $$mgh = mg(2R) + \\frac{1}{2}mv_C^2 = 2mgR + 2mgR = 4mgR \\implies h = 4R$$"
+     ],
+     "answer": "(a) $a_{\\text{extreme}} = 5\\sqrt{3}\\text{ m s}^{-2}$, $a_{\\text{lowest}} = 10\\text{ m s}^{-2}$, $T_{\\max} = 8\\text{ N}$; (b) $h = 4R$"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Power, efficiency and variable-mass systems",
+   "summary": "Average vs instantaneous power, constant-power kinematics, pumps, elevators, and conveyor belts.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Power ($P$)",
+     "text": "The time rate at which work is done or energy is transferred. **Average power** is $P_{\\text{avg}} = \\Delta W / \\Delta t$, while **instantaneous power** is the derivative $P = dW/dt$."
+    },
+    {
+     "type": "formula",
+     "label": "Average and instantaneous power",
+     "tex": "\\begin{gathered}P_{\\text{avg}} = \\frac{\\Delta W}{\\Delta t} \\\\[4pt] P = \\frac{dW}{dt} = \\vec{F}\\cdot\\vec{v} = Fv\\cos\\theta \\\\[4pt] W = \\int_{t_1}^{t_2} P\\,dt\\end{gathered}",
+     "where": [
+      {
+       "symbol": "P",
+       "meaning": "power (scalar)",
+       "unit": "watt (W), $1\\text{ W} = 1\\text{ J s}^{-1}$"
+      },
+      {
+       "symbol": "\\vec{v}",
+       "meaning": "instantaneous velocity of the point of application",
+       "unit": "$\\text{m s}^{-1}$"
+      }
+     ],
+     "note": "Dimensional formula: $[\\text{M}\\text{L}^2\\text{T}^{-3}]$. Common engineering unit: **1 horsepower ($\\text{hp}$) $= 746\\text{ W}$**. Work equals the area under the $P$–$t$ curve. Warning (NCERT): **kilowatt-hour (kWh) is a unit of energy ($3.6\\times 10^6\\text{ J}$), not power**."
+    },
+    {
+     "type": "text",
+     "text": "**Constant-power kinematics:** Suppose an engine delivers a constant power $P$ to a body of mass $m$ starting from rest ($u = 0$) along a straight line. Using $P = Fv = mv\\dfrac{dv}{dt}$ and separating variables: $v\\,dv = \\dfrac{P}{m}\\,dt$. Integrating from $0$ to $t$ gives all key scaling laws:"
+    },
+    {
+     "type": "formula",
+     "label": "Motion from rest under constant power $P$",
+     "tex": "\\begin{gathered}v(t) = \\sqrt{\\frac{2Pt}{m}} \\propto t^{1/2} \\\\[4pt] s(t) = \\int_0^t v\\,dt = \\sqrt{\\frac{8P}{9m}}\\,t^{3/2} \\propto t^{3/2} \\\\[4pt] a(t) = \\sqrt{\\frac{P}{2mt}} \\propto t^{-1/2} \\\\[4pt] F(t) = \\sqrt{\\frac{Pm}{2t}} \\propto t^{-1/2}\\end{gathered}",
+     "note": "Eliminating $t$ between $s$ and $v$ gives $v = \\left(\\dfrac{3Ps}{m}\\right)^{1/3} \\propto s^{1/3}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"pwr-c-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"32\" y1=\"168\" x2=\"148\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><line x1=\"32\" y1=\"168\" x2=\"32\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><path d=\"M 32 168 L 44 128 L 62 104 L 86 86 L 114 70 L 142 58\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"22\" y=\"42\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">v</text><text x=\"152\" y=\"172\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"88\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">v ∝ t¹/²</text><line x1=\"188\" y1=\"168\" x2=\"304\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><line x1=\"188\" y1=\"168\" x2=\"188\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><path d=\"M 202 46 L 214 96 L 232 122 L 258 138 L 296 148\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"174\" y=\"42\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">F</text><text x=\"308\" y=\"172\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"246\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">F ∝ t⁻¹/²</text><line x1=\"346\" y1=\"168\" x2=\"462\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><line x1=\"346\" y1=\"168\" x2=\"346\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pwr-c-ink)\" /><path d=\"M 346 168 L 368 162 L 392 146 L 416 120 L 440 84 L 456 54\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"334\" y=\"42\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">s</text><text x=\"466\" y=\"172\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"404\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">s ∝ t³/²</text></svg>",
+     "caption": "Graphs for motion from rest at constant power $P$: speed grows as $t^{1/2}$, driving force falls as $t^{-1/2}$, and displacement steepens as $t^{3/2}$.",
+     "alt": "Three time graphs for constant power motion: concave-down v versus t, decaying F versus t, and concave-up s versus t."
+    },
+    {
+     "type": "panels",
+     "title": "High-yield JEE/NEET power setups",
+     "items": [
+      {
+       "title": "Elevators and inclines",
+       "points": [
+        "Constant speed up: $F = mg + f$, $P = (mg + f)v$",
+        "Accelerating up an incline $\\theta$: $F = mg\\sin\\theta + f + ma$, $P = Fv$",
+        "Downhill at constant speed: engine pull $F = f - mg\\sin\\theta$ (if $f > mg\\sin\\theta$)"
+       ],
+       "icon": "gauge",
+       "color": "sky"
+      },
+      {
+       "title": "Efficiency ($\\eta$) and turbines",
+       "points": [
+        "$\\eta = \\dfrac{P_{\\text{out}}}{P_{\\text{in}}} = \\dfrac{W_{\\text{useful}}}{E_{\\text{input}}}$",
+        "Hydro-turbine / falling water: $P_{\\text{out}} = \\eta\\,\\dfrac{dm}{dt}\\,gh$",
+        "Water pump raising mass $m$ to height $h$ and speed $v$: $P_{\\text{useful}} = \\dfrac{dm}{dt}\\left(gh + \\dfrac{1}{2}v^2\\right)$"
+       ],
+       "icon": "droplet",
+       "color": "mint"
+      },
+      {
+       "title": "Fluid pressure & heart pump",
+       "points": [
+        "Pump pushing volume rate $\\dot{V} = dV/dt$ at pressure $\\Delta P$:",
+        "$P = \\Delta P\\,\\dfrac{dV}{dt}$",
+        "Convert pressure in mm Hg via $\\Delta P = \\rho_{\\text{Hg}}gh$"
+       ],
+       "icon": "heart",
+       "color": "pink"
+      },
+      {
+       "title": "Non-uniform circular motion",
+       "points": [
+        "Centripetal force does **zero** power",
+        "If $a_c(t)$ is given, find $v(t) = \\sqrt{r\\,a_c(t)}$",
+        "Then $P = \\dfrac{dK}{dt} = mv\\,\\dfrac{dv}{dt} = m a_t v$"
+       ],
+       "icon": "zap",
+       "color": "lilac"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"pwr-cb-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"pwr-cb-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker></defs><polygon points=\"80,26 124,26 110,68 94,68\" fill=\"#d97706\" fill-opacity=\"0.2\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"102\" cy=\"82\" r=\"3\" fill=\"#d97706\" /><circle cx=\"104\" cy=\"98\" r=\"3\" fill=\"#d97706\" /><circle cx=\"100\" cy=\"112\" r=\"3\" fill=\"#d97706\" /><rect x=\"55\" y=\"122\" width=\"296\" height=\"26\" rx=\"13\" fill=\"#64748b\" fill-opacity=\"0.14\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"68\" cy=\"135\" r=\"11\" fill=\"#64748b\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><circle cx=\"338\" cy=\"135\" r=\"11\" fill=\"#64748b\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"262\" y1=\"98\" x2=\"332\" y2=\"98\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#pwr-cb-emerald)\" /><line x1=\"356\" y1=\"135\" x2=\"412\" y2=\"135\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#pwr-cb-indigo)\" /><text x=\"136\" y=\"54\" font-size=\"14\" fill=\"#d97706\">dm/dt</text><text x=\"296\" y=\"88\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">v = const</text><text x=\"392\" y=\"120\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">F = v(dm/dt)</text><text x=\"230\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Motor power P = Fv = v²(dm/dt)</text><text x=\"230\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">50% → KE of sand  |  50% → heat via friction</text></svg>",
+     "caption": "Sand dropping onto a conveyor belt moving at constant speed $v$: the drive force is $F = v\\,(dm/dt)$, so motor power is $v^2(dm/dt)$—twice the sand's KE gain rate.",
+     "alt": "Hopper dropping sand onto a horizontal conveyor belt moving right at speed v under pulling force F = v dm/dt."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Conveyor belt and water hose power nuance",
+     "text": "- **Conveyor belt:** stationary sand lands on a belt moving at speed $v$. Force needed to keep the belt at constant $v$ is $F = v\\,\\dfrac{dm}{dt}$. Total power delivered by the motor is ==$P = Fv = v^2\\,\\dfrac{dm}{dt}$==. Meanwhile, the sand's kinetic energy increases at only $\\dfrac{dK}{dt} = \\dfrac{1}{2}v^2\\,\\dfrac{dm}{dt}$; the other half is lost as heat due to kinetic friction while the sand accelerates!\n- **Water through a uniform hose:** if water of mass per unit length $\\mu$ leaves a hose at speed $v$, then $\\dfrac{dm}{dt} = \\mu v$, reaction thrust is $F = v\\,\\dfrac{dm}{dt} = \\mu v^2$, and the mechanical power $Fv$ equals **$\\mu v^3$** (whereas pure rate of kinetic energy without internal dissipation is $\\frac{1}{2}\\mu v^3$; NEET/AIPMT questions asking for 'power of the engine' pumping through a hose test $P = Fv = \\mu v^3$).\n- **Machine gun / free jet kinetic power:** firing $n$ bullets/s of mass $m$ at speed $v$ (or a free jet of area $A$, density $\\rho$) gives average force $F = nmv$ (or $\\rho A v^2$), while the kinetic power carried by the bullets or jet is ==$P_{\\text{KE}} = \\frac{1}{2}nmv^2 = \\frac{1}{2}Fv$== (or $\\frac{1}{2}\\rho A v^3$)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "When a body starts from rest under a **constant force** (or for the **net force** under constant acceleration), $v_{\\text{avg}} = \\dfrac{v_f}{2}$, so the **average power** over time $t$ is exactly **half** the instantaneous power at time $t$: $P_{\\text{avg}} = \\frac{1}{2}P_{\\text{inst}}(t)$."
+    },
+    {
+     "type": "example",
+     "title": "Elevator efficiency and conveyor belt power",
+     "question": "(a) An elevator of total mass $1800\\text{ kg}$ rises at a constant speed of $2\\text{ m s}^{-1}$ against $4000\\text{ N}$ friction ($g = 10\\text{ m s}^{-2}$). If its motor is $80\\%$ efficient, find the electrical input power. (b) Sand falls at $0.8\\text{ kg s}^{-1}$ onto a conveyor belt moving at $5\\text{ m s}^{-1}$. Find the driving force, motor power, and rate of kinetic energy gain.",
+     "steps": [
+      "(a) Steady upward pull: $$F = mg + f = 18{,}000 + 4000 = 22{,}000\\text{ N}$$",
+      "Mechanical output power: $$P_{\\text{out}} = Fv = 22{,}000 \\times 2 = 44\\text{ kW}$$",
+      "Input electrical power: $P_{\\text{in}} = \\dfrac{P_{\\text{out}}}{\\eta} = \\dfrac{44}{0.8} = 55\\text{ kW}$.",
+      "(b) Driving force: $F = v\\,(dm/dt) = 5 \\times 0.8 = 4\\text{ N}$.",
+      "Motor power: $P = Fv = 20\\text{ W}$. Rate of KE gain: $$\\frac{dK}{dt} = \\frac{1}{2}v^2\\,\\frac{dm}{dt} = \\frac{1}{2}(25)(0.8) = 10\\text{ W}$$"
+     ],
+     "answer": "(a) $P_{\\text{in}} = 55\\text{ kW}$; (b) $F = 4\\text{ N}$, $P_{\\text{motor}} = 20\\text{ W}$, $dK/dt = 10\\text{ W}$"
+    },
+    {
+     "type": "example",
+     "title": "Machine gun recoil force and kinetic power",
+     "question": "A machine gun held stationary fires $50$ bullets per second, each of mass $10\\text{ g}$, at a muzzle speed of $200\\text{ m s}^{-1}$. Find the average force needed to hold the gun steady and the kinetic power imparted to the bullets.",
+     "steps": [
+      "Mass fired per second: $\\dfrac{dm}{dt} = nm = 50 \\times 0.01 = 0.5\\text{ kg s}^{-1}$.",
+      "Average force required: $F = v\\,\\dfrac{dm}{dt} = 200 \\times 0.5 = 100\\text{ N}$.",
+      "Kinetic power imparted to the bullets: $$P_{\\text{KE}} = \\frac{1}{2}nmv^2 = \\frac{1}{2}Fv = \\frac{1}{2}(100)(200) = 10\\text{ kW}$$"
+     ],
+     "answer": "$F = 100\\text{ N}$, $P_{\\text{KE}} = 10\\text{ kW}$"
+    }
+   ]
+  },
+  {
+   "id": "various-forms-energy",
+   "title": "Various forms of energy and conservation of energy",
+   "summary": "Heat, chemical, electrical, mass–energy equivalence (E = mc²), nuclear energy, and total energy conservation.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Section 6.10 ('Various Forms of Energy : The Law of Conservation of Energy') and Table 6.3 were **removed from NCERT in the 2023 rationalisation**, though mass–energy equivalence ($E = \\Delta m c^2$) and heat-conversion losses still appear in JEE and NEET PYQs."
+    },
+    {
+     "type": "panels",
+     "title": "Forms of energy in nature",
+     "items": [
+      {
+       "title": "Heat (thermal energy)",
+       "points": [
+        "Macroscopic mechanical energy lost to friction becomes disordered kinetic energy of molecules",
+        "$1\\text{ cal} = 4.186\\text{ J}$ ($\\approx 4.2\\text{ J}$)",
+        "Motor/machine power loss: $P_{\\text{loss}} = (1 - \\eta)P_{\\text{in}}$"
+       ],
+       "icon": "thermometer",
+       "color": "peach"
+      },
+      {
+       "title": "Chemical energy",
+       "points": [
+        "Arises from electrostatic potential energy and rearrangement of electrons and nuclei in molecules",
+        "Exothermic reactions release energy ($\\Delta H < 0$); endothermic absorb it",
+        "Fuels and food (e.g. fat oxidation in exercise) convert chemical energy to heat and mechanical work"
+       ],
+       "icon": "flask",
+       "color": "mint"
+      },
+      {
+       "title": "Electrical energy",
+       "points": [
+        "Associated with electric charges, currents and fields ($P = VI$, $E = Pt$)",
+        "Commercial unit: $1\\text{ kWh} = 3.6\\times 10^6\\text{ J}$",
+        "Easy long-distance transmission at high voltage"
+       ],
+       "icon": "zap",
+       "color": "sky"
+      },
+      {
+       "title": "Nuclear energy",
+       "points": [
+        "Released in nuclear **fission** (heavy nuclei splitting, e.g. ${}^{235}\\text{U}$) and **fusion** (light nuclei joining inside stars)",
+        "Typically millions of times greater per atom than chemical reactions",
+        "Originates from mass defect converted to energy"
+       ],
+       "icon": "atom",
+       "color": "lilac"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Einstein's mass–energy equivalence",
+     "text": "Mass and energy are not separately conserved in relativistic and nuclear processes; instead, mass $m$ itself represents an equivalent amount of energy $E = mc^2$."
+    },
+    {
+     "type": "formula",
+     "label": "Mass–energy equivalence and conservation of energy",
+     "tex": "\\begin{gathered}E = \\Delta m\\,c^2 \\\\[4pt] E_{\\text{total}} = \\text{constant} \\\\ \\text{(isolated system)}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\Delta m",
+       "meaning": "mass converted into energy",
+       "unit": "kg"
+      },
+      {
+       "symbol": "c",
+       "meaning": "speed of light in vacuum ($3\\times 10^8\\text{ m s}^{-1}$)",
+       "unit": "$\\text{m s}^{-1}$"
+      }
+     ],
+     "note": "In atomic units, $1\\text{ u} = 1.66\\times 10^{-27}\\text{ kg}$ corresponds to about $931.5\\text{ MeV}$."
+    },
+    {
+     "type": "text",
+     "text": "**Principle of conservation of energy:** Energy can never be created or destroyed; it only changes form. Even when friction destroys mechanical energy, the sum of all forms of energy in an isolated system stays strictly unchanged."
+    },
+    {
+     "type": "example",
+     "title": "Mass consumed in a nuclear reactor",
+     "question": "A nuclear power plant generates $900\\text{ MW}$ of power by converting mass directly into energy. Find the mass consumed in $1\\text{ hour}$ ($c = 3\\times 10^8\\text{ m s}^{-1}$).",
+     "steps": [
+      "Total energy in $t = 3600\\text{ s}$: $$E = P\\,t = (9\\times 10^8)(3600) = 3.24\\times 10^{12}\\text{ J}$$",
+      "$$\\Delta m = \\frac{E}{c^2} = \\frac{3.24\\times 10^{12}}{(3\\times 10^8)^2} = \\frac{3.24\\times 10^{12}}{9\\times 10^{16}} = 3.6\\times 10^{-5}\\text{ kg}$$"
+     ],
+     "answer": "$\\Delta m = 3.6\\times 10^{-5}\\text{ kg}$ ($36\\text{ mg}$)"
+    }
+   ]
+  },
+  {
+   "id": "collisions-1d",
+   "title": "Collisions and elastic collisions in one dimension",
+   "summary": "Momentum conservation in all collisions, head-on elastic velocity formulas, special cases, and energy transfer.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Collision",
+     "text": "An isolated event in which two or more bodies exert strong impulsive forces on one another for a very short duration. Physical contact is not mandatory (for example, Rutherford $\\alpha$-particle scattering)."
+    },
+    {
+     "type": "text",
+     "text": "Because impulsive internal forces act in equal-and-opposite action–reaction pairs over an extremely short time $\\Delta t$, the impulse of finite external forces (like gravity) during the impact is negligible. Therefore, ==total linear momentum is conserved in every collision== ($\\vec{p}_i = \\vec{p}_f$), and the **centre of mass velocity $\\vec{v}_{\\text{cm}}$ remains unchanged**."
+    },
+    {
+     "type": "text",
+     "text": "In a **head-on (1D) elastic collision**, both linear momentum and total kinetic energy are conserved: $$\\begin{gathered}m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2 \\\\[4pt] \\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2\\end{gathered}$$ Rearranging gives $m_1(u_1^2 - v_1^2) = m_2(v_2^2 - u_2^2)$. Dividing by $m_1(u_1 - v_1) = m_2(v_2 - u_2)$ yields $u_1 + v_1 = u_2 + v_2$, i.e. **relative speed of approach equals relative speed of separation**: $u_1 - u_2 = v_2 - v_1$. Solving these two linear equations gives:"
+    },
+    {
+     "type": "formula",
+     "label": "1D elastic collision final velocities",
+     "tex": "\\begin{gathered}v_1 = \\left(\\frac{m_1 - m_2}{m_1 + m_2}\\right)u_1 + \\left(\\frac{2m_2}{m_1 + m_2}\\right)u_2 \\\\[4pt] v_2 = \\left(\\frac{2m_1}{m_1 + m_2}\\right)u_1 + \\left(\\frac{m_2 - m_1}{m_1 + m_2}\\right)u_2\\end{gathered}",
+     "where": [
+      {
+       "symbol": "u_1, u_2",
+       "meaning": "initial 1D velocities (with signs along the line)",
+       "unit": "$\\text{m s}^{-1}$"
+      },
+      {
+       "symbol": "v_1, v_2",
+       "meaning": "final 1D velocities after impact",
+       "unit": "$\\text{m s}^{-1}$"
+      }
+     ],
+     "note": "To get $v_2$ from $v_1$, simply swap indices $1 \\leftrightarrow 2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c1d-el-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"c1d-el-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"c1d-el-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><text x=\"22\" y=\"42\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">1. m₁ = m₂</text><circle cx=\"134\" cy=\"38\" r=\"14\" fill=\"#4f46e5\" fill-opacity=\"0.18\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"216\" cy=\"38\" r=\"14\" fill=\"#059669\" fill-opacity=\"0.18\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"134\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">v₁ = 0</text><line x1=\"232\" y1=\"38\" x2=\"274\" y2=\"38\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#c1d-el-emerald)\" /><text x=\"286\" y=\"42\" font-size=\"14\" fill=\"#059669\">v₁ = 0, v₂ = u₁ (exchange)</text><line x1=\"20\" y1=\"76\" x2=\"460\" y2=\"76\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><text x=\"22\" y=\"114\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">2. m₁ ≫ m₂</text><circle cx=\"134\" cy=\"110\" r=\"20\" fill=\"#4f46e5\" fill-opacity=\"0.18\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"216\" cy=\"110\" r=\"8\" fill=\"#059669\" fill-opacity=\"0.18\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"156\" y1=\"110\" x2=\"190\" y2=\"110\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#c1d-el-indigo)\" /><line x1=\"226\" y1=\"110\" x2=\"282\" y2=\"110\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#c1d-el-emerald)\" /><text x=\"294\" y=\"114\" font-size=\"14\" fill=\"#4f46e5\">v₁ ≈ u₁, v₂ ≈ 2u₁</text><line x1=\"20\" y1=\"148\" x2=\"460\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><text x=\"22\" y=\"188\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3. m₁ ≪ m₂</text><circle cx=\"134\" cy=\"184\" r=\"8\" fill=\"#db2777\" fill-opacity=\"0.2\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"124\" y1=\"184\" x2=\"90\" y2=\"184\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#c1d-el-pink)\" /><circle cx=\"216\" cy=\"184\" r=\"22\" fill=\"#64748b\" fill-opacity=\"0.2\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"254\" y=\"188\" font-size=\"14\" fill=\"#db2777\">v₁ ≈ −u₁, v₂ ≈ 0</text><text x=\"240\" y=\"220\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Target m₂ initially at rest (u₂ = 0)</text></svg>",
+     "caption": "Three key limiting cases for 1D elastic collision against a stationary target ($u_2 = 0$): velocity exchange, light target shot at $2u_1$, and bounce-back off a wall.",
+     "alt": "Three horizontal rows illustrating 1D elastic collisions with a stationary target for equal masses, heavy projectile on light target, and light projectile on heavy target."
+    },
+    {
+     "type": "table",
+     "caption": "Special cases of 1D elastic collision (target initially at rest, $u_2 = 0$)",
+     "head": [
+      "Mass ratio",
+      "Final $v_1$",
+      "Final $v_2$",
+      "Physical meaning"
+     ],
+     "rows": [
+      [
+       "$m_1 = m_2$",
+       "$0$",
+       "$u_1$",
+       "Complete velocity exchange (100% KE transferred)"
+      ],
+      [
+       "$m_1 \\gg m_2$",
+       "$\\approx u_1$",
+       "$\\approx 2u_1$",
+       "Truck hits tennis ball; target gets twice initial speed"
+      ],
+      [
+       "$m_1 \\ll m_2$",
+       "$\\approx -u_1$",
+       "$\\approx 0$",
+       "Ball hits wall; rebounds with same speed, wall stays still"
+      ],
+      [
+       "$m_2 = 3m_1$",
+       "$-u_1/2$",
+       "$+u_1/2$",
+       "Both rebound at **equal opposite speeds**"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Moving massive wall or bat ($m_1 \\gg m_2$, both moving):** $v_1 \\approx u_1$ and $v_2 \\approx 2u_1 - u_2$ (elastic), or $v_2 \\approx (1+e)u_1 - e u_2$ with restitution $e$. For example, a bat moving forward at $U$ hits an incoming ball moving at $-u$ ($u_2 = -u$) and returns it at $2U + u$ when $e = 1$."
+    },
+    {
+     "type": "formula",
+     "label": "Fractional kinetic energy transferred to stationary target ($u_2 = 0$)",
+     "tex": "\\begin{gathered}f_{\\text{transfer}} = \\frac{\\Delta K_1}{K_1} = \\frac{K_{2f}}{K_{1i}} \\\\[4pt] = \\frac{4m_1 m_2}{(m_1 + m_2)^2} = \\frac{4r}{(1+r)^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "r",
+       "meaning": "target-to-projectile mass ratio $m_2 / m_1$"
+      }
+     ],
+     "note": "Fraction retained by projectile: $\\dfrac{K_{1f}}{K_{1i}} = \\left(\\dfrac{m_1 - m_2}{m_1 + m_2}\\right)^2$. Notice $f_{\\text{transfer}}$ is symmetric under $m_1 \\leftrightarrow m_2$ and peaks at $1$ ($100\\%$) when $m_1 = m_2$!"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c1d-tr-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"56\" y1=\"190\" x2=\"402\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#c1d-tr-ink)\" /><line x1=\"56\" y1=\"190\" x2=\"56\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#c1d-tr-ink)\" /><path d=\"M 56 190 L 69 112 L 88 66 L 120 50 L 152 56 L 184 66 L 248 85 L 312 100 L 376 112\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"190\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"56\" y1=\"50\" x2=\"120\" y2=\"50\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"120\" cy=\"50\" r=\"4\" fill=\"#db2777\" /><text x=\"38\" y=\"200\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"38\" y=\"54\" font-size=\"14\" fill=\"#db2777\">1.0</text><text x=\"28\" y=\"34\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">f</text><text x=\"408\" y=\"194\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">m₂/m₁</text><text x=\"120\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">1</text><text x=\"184\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">2</text><text x=\"248\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">3</text><text x=\"312\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">4</text><text x=\"376\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">5</text><text x=\"260\" y=\"46\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">Peak = 100% at m₁ = m₂</text></svg>",
+     "caption": "Fractional energy transfer $4r/(1+r)^2$ in a 1D elastic collision peaks at $100\\%$ when $m_2 = m_1$ (why light moderators like $\\text{D}_2\\text{O}$ or graphite slow reactor neutrons efficiently).",
+     "alt": "Curve of fractional kinetic energy transfer f versus mass ratio m2/m1 rising sharply from zero to a maximum of 1.0 at ratio 1, then falling gradually."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Momentum vs KE during impact (NCERT) & spring–block collisions",
+     "text": "Total linear momentum is conserved at **every instant** of a collision, whereas total kinetic energy (even in an elastic collision) matches **before and after** the collision—**not during** it! At maximum deformation, both bodies move at the common speed $v_{\\text{cm}}$, and the relative KE $\\frac{1}{2}\\mu(u_1 - u_2)^2$ is temporarily stored as elastic potential energy. Likewise, if $m_1$ moving at $u_1$ collides with stationary $m_2$ attached to an ideal spring ($k$) on a smooth surface, maximum compression occurs when both move at $v_{\\text{cm}}$: $$\\frac{1}{2}k x_{\\max}^2 = \\frac{1}{2}\\mu u_1^2 = \\frac{1}{2}\\left(\\frac{m_1 m_2}{m_1 + m_2}\\right)u_1^2$$ (For a block hitting a wall-fixed spring, $x_{\\max} = u_1\\sqrt{m_1/k}$.)"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Multi-sphere chain trick:** when identical spheres aligned on a line undergo 1D elastic collisions, each collision simply ==exchanges their velocities==. Keep colliding any adjacent faster-behind-slower pair until velocities are strictly increasing from back to front—then no further collision can occur!"
+    },
+    {
+     "type": "example",
+     "title": "Unequal-mass 1D elastic collision",
+     "question": "A $2\\text{ kg}$ sphere moving at $12\\text{ m s}^{-1}$ collides head-on elastically with a stationary $6\\text{ kg}$ sphere. Find (a) their final velocities, (b) the percentage of kinetic energy transferred to the $6\\text{ kg}$ sphere, and (c) the velocity of the centre of mass after collision.",
+     "steps": [
+      "(a) $$v_1 = \\left(\\frac{2 - 6}{2 + 6}\\right)(12) = -6\\text{ m s}^{-1}$$",
+      "$$v_2 = \\left(\\frac{2\\times 2}{2 + 6}\\right)(12) = +6\\text{ m s}^{-1}$$",
+      "(b) Fractional energy transferred: $$f = \\frac{4m_1 m_2}{(m_1+m_2)^2} = \\frac{4(2)(6)}{64} = \\frac{3}{4} = 75\\%$$",
+      "(c) No external impulse acts, so $v_{\\text{cm}}$ stays unchanged: $v_{\\text{cm}} = \\dfrac{2(12) + 6(0)}{2 + 6} = 3\\text{ m s}^{-1}$."
+     ],
+     "answer": "(a) $v_1 = -6\\text{ m s}^{-1}$, $v_2 = +6\\text{ m s}^{-1}$; (b) $75\\%$; (c) $v_{\\text{cm}} = 3\\text{ m s}^{-1}$"
+    },
+    {
+     "type": "example",
+     "title": "Spring–block collision compression and moving bat rebound",
+     "question": "(a) A $2\\text{ kg}$ block moving at $6\\text{ m s}^{-1}$ on a smooth floor collides with a stationary $4\\text{ kg}$ block attached to an ideal spring ($k = 300\\text{ N m}^{-1}$). Find the maximum compression of the spring. (b) A heavy bat moving forward at $10\\text{ m s}^{-1}$ strikes an incoming ball approaching at $20\\text{ m s}^{-1}$ ($e = 0.8$). Find the ball's rebound speed.",
+     "steps": [
+      "(a) Reduced mass: $\\mu = \\dfrac{2\\times 4}{2 + 4} = \\dfrac{4}{3}\\text{ kg}$. At maximum compression, both blocks move at $v_{\\text{cm}}$ and all relative KE goes into spring energy: $$\\frac{1}{2}k x_{\\max}^2 = \\frac{1}{2}\\mu u_1^2 \\implies 300\\,x_{\\max}^2 = \\frac{4}{3}(6^2) = 48$$",
+      "Thus $x_{\\max}^2 = 0.16 \\implies x_{\\max} = 0.4\\text{ m}$.",
+      "(b) Take the bat's direction as positive: $u_1 = +10\\text{ m s}^{-1}$ and $u_2 = -20\\text{ m s}^{-1}$. With $m_1 \\gg m_2$: $$v_2 \\approx (1+e)u_1 - e u_2 = (1 + 0.8)(10) - 0.8(-20) = 18 + 16 = 34\\text{ m s}^{-1}$$"
+     ],
+     "answer": "(a) $x_{\\max} = 0.4\\text{ m}$; (b) $34\\text{ m s}^{-1}$ in the bat's direction"
+    }
+   ]
+  },
+  {
+   "id": "inelastic-restitution",
+   "title": "Coefficient of restitution, inelastic collisions and rebounds",
+   "summary": "Restitution e, CM energy loss formula, completely inelastic collisions, ballistic pendulum, and bounces.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Coefficient of restitution ($e$)",
+     "text": "The ratio of the relative velocity of separation after impact to the relative velocity of approach before impact, measured along the **line of impact**."
+    },
+    {
+     "type": "formula",
+     "label": "Coefficient of restitution and general 1D collision formulas",
+     "tex": "\\begin{gathered}e = \\frac{v_2 - v_1}{u_1 - u_2} \\\\[4pt] v_1 = \\frac{(m_1 - e m_2)u_1 + m_2(1+e)u_2}{m_1 + m_2} \\\\[4pt] v_2 = \\frac{m_1(1+e)u_1 + (m_2 - e m_1)u_2}{m_1 + m_2}\\end{gathered}",
+     "note": "$e = 1$: perfectly elastic; $0 < e < 1$: partially inelastic; $e = 0$: **completely (perfectly) inelastic** (bodies stick together, $v_1 = v_2$); $e > 1$: super-elastic/explosive (internal energy released)."
+    },
+    {
+     "type": "formula",
+     "label": "Centre-of-mass kinetic energy decomposition and loss",
+     "tex": "\\begin{gathered}K_{\\text{total}} = \\tfrac{1}{2}(m_1 + m_2)v_{\\text{cm}}^2 \\\\ \\quad + \\tfrac{1}{2}\\mu\\,v_{\\text{rel}}^2 \\\\[6pt] \\mu = \\frac{m_1 m_2}{m_1 + m_2} \\\\[6pt] \\Delta K_{\\text{loss}} = K_i - K_f \\\\ = \\tfrac{1}{2}\\mu(1 - e^2)(u_1 - u_2)^2\\end{gathered}",
+     "note": "Maximum kinetic energy loss happens when $e = 0$ (bodies stick together). Notice $K_{\\text{cm}}$ **cannot** be lost because $v_{\\text{cm}}$ is conserved—two bodies moving in the same direction can never lose $100\\%$ of their kinetic energy!"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When a projectile $m$ hits a stationary target $M$ completely inelastically ($e = 0$), the **fraction of initial kinetic energy lost** is ==$\\dfrac{\\Delta K_{\\text{loss}}}{K_i} = \\dfrac{M}{m + M}$== (with $M$ in the numerator, **not** $m$!). A tiny bullet embedding into a heavy block loses almost all its energy; a heavy truck hitting a stationary pebble loses almost none."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ir-p-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker></defs><line x1=\"140\" y1=\"24\" x2=\"340\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"220\" y1=\"24\" x2=\"220\" y2=\"144\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"196\" y=\"144\" width=\"48\" height=\"34\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"100\" cy=\"161\" r=\"5\" fill=\"#db2777\" /><line x1=\"110\" y1=\"161\" x2=\"172\" y2=\"161\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#ir-p-indigo)\" /><line x1=\"220\" y1=\"24\" x2=\"302\" y2=\"128\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"5 3\" /><rect x=\"286\" y=\"114\" width=\"48\" height=\"34\" transform=\"rotate(-38 310 131)\" fill=\"#059669\" fill-opacity=\"0.18\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 220 161 A 136 136 0 0 0 310 131\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"244\" y1=\"161\" x2=\"378\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"330\" y1=\"131\" x2=\"378\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"364\" y1=\"131\" x2=\"364\" y2=\"161\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"100\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">m, u</text><text x=\"220\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">M (at rest)</text><text x=\"246\" y=\"88\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"376\" y=\"151\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">h</text><text x=\"205\" y=\"100\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">L</text></svg>",
+     "caption": "Ballistic pendulum: conserve **momentum** during the brief collision ($mu = (m+M)V$), then conserve **mechanical energy** during the swing ($\\frac{1}{2}V^2 = gh$).",
+     "alt": "Ballistic pendulum showing bullet m hitting stationary block M, embedding into it, and swinging together up to vertical height h."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In a **ballistic pendulum**, mechanical energy is **not** conserved during the bullet impact (most KE turns into heat!). Conserve **momentum** for the impact ($V = \\frac{mu}{m+M}$), and only then conserve **mechanical energy** for the swing ($V = \\sqrt{2gh}$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ir-b-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker></defs><line x1=\"36\" y1=\"188\" x2=\"424\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"80\" cy=\"42\" r=\"7\" fill=\"#4f46e5\" /><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"180\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#ir-b-indigo)\" /><path d=\"M 80 188 Q 130 28 180 188\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 180 188 Q 220 96 260 188\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 260 188 Q 292 136 324 188\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><path d=\"M 324 188 Q 348 160 372 188\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"62\" y=\"114\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#4f46e5\">h₀</text><text x=\"130\" y=\"96\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">h₁ = e²h₀</text><text x=\"220\" y=\"128\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0284c7\">h₂ = e⁴h₀</text><text x=\"292\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">h₃</text><text x=\"230\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">H_total = h₀(1 + e²) / (1 − e²)</text></svg>",
+     "caption": "Successive rebounds from a horizontal floor with coefficient of restitution $e$: heights decay geometrically by $e^2$ per bounce.",
+     "alt": "Ball dropped from height h0 bouncing repeatedly on a flat floor with decaying parabolic peaks h1 = e^2 h0, h2 = e^4 h0, h3."
+    },
+    {
+     "type": "formula",
+     "label": "Bouncing ball on a fixed floor (dropped from height $h_0$)",
+     "tex": "\\begin{gathered}v_n = e^n u_0 \\\\[4pt] h_n = e^{2n} h_0 \\\\[4pt] H_{\\text{total}} = h_0\\left(\\frac{1 + e^2}{1 - e^2}\\right) \\\\[4pt] T_{\\text{total}} = \\sqrt{\\frac{2h_0}{g}}\\left(\\frac{1 + e}{1 - e}\\right)\\end{gathered}",
+     "note": "If a ball loses fraction $f$ of its kinetic energy on each bounce, then $e^2 = 1 - f$. For $50\\%$ KE loss per bounce ($e^2 = 1/2$), total distance $= h_0\\frac{1.5}{0.5} = 3h_0$!"
+    },
+    {
+     "type": "example",
+     "title": "Restitution collision and infinite bounces",
+     "question": "(a) A $2\\text{ kg}$ block moving at $9\\text{ m s}^{-1}$ collides head-on with a stationary $4\\text{ kg}$ block with $e = 0.5$. Find their final velocities and the kinetic energy lost. (b) A ball dropped from $16\\text{ m}$ rebounds repeatedly on a floor with $e = 0.5$. Find the height after the second bounce and the total distance travelled before stopping.",
+     "steps": [
+      "(a) $$v_1 = \\frac{(2 - 0.5\\times 4)(9)}{2 + 4} = 0\\text{ m s}^{-1}$$",
+      "$$v_2 = \\frac{2(1 + 0.5)(9)}{6} = 4.5\\text{ m s}^{-1}$$",
+      "KE loss: $$\\Delta K = \\frac{1}{2}\\left(\\frac{2\\times 4}{2+4}\\right)(1 - 0.5^2)(9^2) = 40.5\\text{ J}$$",
+      "(b) After 2 bounces: $h_2 = e^4 h_0 = (0.5)^4(16) = 1\\text{ m}$.",
+      "Total distance: $$H_{\\text{total}} = 16\\left(\\frac{1 + 0.25}{1 - 0.25}\\right) = \\frac{80}{3}\\text{ m} \\approx 26.7\\text{ m}$$"
+     ],
+     "answer": "(a) $v_1 = 0$, $v_2 = 4.5\\text{ m s}^{-1}$, loss $= 40.5\\text{ J}$; (b) $h_2 = 1\\text{ m}$, $H_{\\text{total}} = 26.7\\text{ m}$"
+    }
+   ]
+  },
+  {
+   "id": "collisions-2d-explosions",
+   "title": "Collisions in two dimensions and explosions",
+   "summary": "Glancing collisions, perpendicular scattering of equal masses, explosions, recoil, and inelastic excitation.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When two spheres do not collide head-on, the impulsive contact force acts strictly along the **line of impact** (joining their centres at impact, assuming smooth surfaces). Therefore:"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Tangential components stay unchanged:** along the common tangent (perpendicular to the line of impact), no impulsive force acts on either sphere, so each sphere's tangential velocity component stays the same.",
+      "**Apply 1D momentum & restitution along the line of impact:** $e = \\dfrac{v_{2n} - v_{1n}}{u_{1n} - u_{2n}}$.",
+      "**Conserve total momentum along perpendicular axes ($x$ and $y$):** $$\\begin{gathered}m_1 u_1 = m_1 v_1\\cos\\theta_1 + m_2 v_2\\cos\\theta_2 \\\\[4pt] 0 = m_1 v_1\\sin\\theta_1 - m_2 v_2\\sin\\theta_2 \\quad (u_2 = 0)\\end{gathered}$$",
+      "**For elastic 2D collision ($u_2 = 0$):** conserve kinetic energy as well: $$\\frac{1}{2}m_1 u_1^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2$$"
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c2d-ob-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"c2d-ob-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"c2d-ob-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"46\" y1=\"120\" x2=\"424\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><circle cx=\"174\" cy=\"106\" r=\"16\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"196\" cy=\"129\" r=\"16\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"62\" y1=\"106\" x2=\"150\" y2=\"106\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#c2d-ob-indigo)\" /><line x1=\"196\" y1=\"120\" x2=\"328\" y2=\"40\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#c2d-ob-emerald)\" /><line x1=\"196\" y1=\"120\" x2=\"292\" y2=\"208\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#c2d-ob-pink)\" /><path d=\"M 244 120 A 48 48 0 0 0 237 95\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><path d=\"M 240 120 A 44 44 0 0 1 229 150\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"96\" y=\"96\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">u₁</text><text x=\"160\" y=\"158\" font-size=\"14\" fill=\"#db2777\">m₂ (rest)</text><text x=\"162\" y=\"82\" font-size=\"14\" fill=\"#4f46e5\">m₁</text><text x=\"336\" y=\"38\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">v₁</text><text x=\"300\" y=\"214\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">v₂</text><text x=\"254\" y=\"108\" font-size=\"14\" fill=\"#059669\">θ₁</text><text x=\"246\" y=\"148\" font-size=\"14\" fill=\"#db2777\">θ₂</text><text x=\"316\" y=\"174\" font-size=\"14\" fill=\"#0f172a\">If m₁ = m₂ (elastic):</text><text x=\"316\" y=\"194\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">θ₁ + θ₂ = 90°</text></svg>",
+     "caption": "2D glancing collision with a stationary target ($u_2 = 0$): $m_2$ moves along the line of impact, and for equal masses in an elastic impact, $\\theta_1 + \\theta_2 = 90^\\circ$.",
+     "alt": "Oblique 2D collision of projectile m1 hitting stationary m2, scattering at angles theta1 above and theta2 below the incoming horizontal axis."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Equal-mass glancing elastic collision ($\\theta_1 + \\theta_2 = 90^\\circ$)",
+     "text": "When two **identical** smooth balls ($m_1 = m_2$) collide elastically with one initially at rest, vector momentum conservation gives $\\vec{u}_1 = \\vec{v}_1 + \\vec{v}_2$, while KE conservation gives $u_1^2 = v_1^2 + v_2^2$. By the converse of Pythagoras' theorem, $\\vec{v}_1$ and $\\vec{v}_2$ are perpendicular: ==$\\theta_1 + \\theta_2 = 90^\\circ$== (unless it is a dead-on hit where $\\vec{v}_1 = \\vec{0}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Oblique rebound from a fixed smooth floor",
+     "text": "When a ball strikes a smooth floor at speed $u$ and angle $\\alpha$ to the vertical normal (restitution $e$), tangential speed stays unchanged ($v\\sin\\beta = u\\sin\\alpha$) and normal speed scales by $e$ ($v\\cos\\beta = e\\,u\\cos\\alpha$). Thus ==$\\tan\\beta = \\dfrac{\\tan\\alpha}{e}$== ($\\beta > \\alpha$ for $e < 1$), $v = u\\sqrt{\\sin^2\\alpha + e^2\\cos^2\\alpha}$, and $\\Delta K_{\\text{loss}} = \\frac{1}{2}mu^2(1 - e^2)\\cos^2\\alpha$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"c2d-ex-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"c2d-ex-emerald\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"c2d-ex-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><circle cx=\"235\" cy=\"122\" r=\"8\" fill=\"#0f172a\" /><line x1=\"235\" y1=\"122\" x2=\"335\" y2=\"122\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#c2d-ex-indigo)\" /><line x1=\"235\" y1=\"122\" x2=\"235\" y2=\"38\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#c2d-ex-emerald)\" /><line x1=\"235\" y1=\"122\" x2=\"138\" y2=\"198\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#c2d-ex-pink)\" /><polyline points=\"335,122 335,38 235,38\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"344\" y=\"126\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">p₁ = mv (m)</text><text x=\"235\" y=\"24\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#059669\">p₂ = mv (m)</text><text x=\"128\" y=\"192\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#db2777\">p₃ = −(p₁+p₂)</text><text x=\"335\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">p₃ = √(p₁² + p₂²)</text></svg>",
+     "caption": "Three-fragment explosion from rest: the third fragment must carry momentum equal and opposite to the vector sum of the first two.",
+     "alt": "Origin bursting into three momentum vectors: p1 right, p2 upward, and p3 diagonally down-left equal to -(p1 + p2)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Explosions and inelastic excitation threshold",
+     "text": "- **Explosions / radioactive decay from rest:** momentum is conserved ($\\sum \\vec{p}_i = \\vec{0}$), while internal chemical/nuclear energy turns into kinetic energy. Use $K = \\sum \\dfrac{p_i^2}{2m_i}$.\n- **Minimum KE for inelastic excitation ($\\Delta E$):** when projectile $m_1$ hits stationary target $m_2$, the maximum kinetic energy available for internal excitation is the relative CM kinetic energy $\\Delta K_{\\max} = \\dfrac{1}{2}\\mu u_1^2 = K_1\\dfrac{m_2}{m_1 + m_2}$. Setting this $\\ge \\Delta E$ gives ==$K_{1,\\min} = \\Delta E\\left(1 + \\dfrac{m_1}{m_2}\\right)$==. For a neutron hitting a stationary H atom ($m_1 \\approx m_2$), exciting $n=1\\to 2$ ($\\Delta E = 10.2\\text{ eV}$) needs $K_{1,\\min} = 20.4\\text{ eV}$!"
+    },
+    {
+     "type": "example",
+     "title": "Three-piece explosion and 2D completely inelastic hit",
+     "question": "(a) A body of mass $5m$ at rest explodes into three fragments. Two fragments of mass $m$ each move at right angles with speed $v$. Find the total kinetic energy released. (b) A $1\\text{ kg}$ puck moving along $+x$ at $6\\text{ m s}^{-1}$ sticks to a $2\\text{ kg}$ puck moving along $+y$ at $3\\text{ m s}^{-1}$. Find the kinetic energy lost.",
+     "steps": [
+      "(a) Net momentum before explosion is zero, so $\\vec{p}_3 = -(\\vec{p}_1 + \\vec{p}_2)$. Since $\\vec{p}_1 \\perp \\vec{p}_2$, $p_3 = \\sqrt{(mv)^2 + (mv)^2} = \\sqrt{2}\\,mv$.",
+      "Mass of third fragment is $5m - m - m = 3m$. Its kinetic energy is $K_3 = \\dfrac{p_3^2}{2(3m)} = \\dfrac{2m^2v^2}{6m} = \\dfrac{1}{3}mv^2$.",
+      "Total KE released: $$K = \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 + \\frac{1}{3}mv^2 = \\frac{4}{3}mv^2$$",
+      "(b) Initial KE: $$K_i = \\frac{1}{2}(1)(6^2) + \\frac{1}{2}(2)(3^2) = 18 + 9 = 27\\text{ J}$$",
+      "Final momentum: $p_x = 1(6) = 6$, $p_y = 2(3) = 6 \\;\\Rightarrow\\; p_f = 6\\sqrt{2}\\text{ kg m s}^{-1}$.",
+      "Final KE of combined $3\\text{ kg}$ mass: $K_f = \\dfrac{p_f^2}{2(3)} = \\dfrac{72}{6} = 12\\text{ J}$. Loss $= 27 - 12 = 15\\text{ J}$."
+     ],
+     "answer": "(a) $\\dfrac{4}{3}mv^2$; (b) $15\\text{ J}$ ($55.6\\%$ loss)"
+    },
+    {
+     "type": "example",
+     "title": "Oblique rebound from a smooth floor",
+     "question": "A $1\\text{ kg}$ ball strikes a smooth horizontal floor at $10\\text{ m s}^{-1}$ making angle $\\alpha = 37^\\circ$ with the vertical normal. If $e = 3/4$, find (a) the rebound angle $\\beta$ with the normal, (b) the rebound speed $v$, and (c) the kinetic energy lost.",
+     "steps": [
+      "(a) Horizontal component is unchanged: $v\\sin\\beta = u\\sin 37^\\circ = 10(0.6) = 6\\text{ m s}^{-1}$.",
+      "Vertical component scales by $e$: $v\\cos\\beta = e\\,u\\cos 37^\\circ = \\dfrac{3}{4}(10)(0.8) = 6\\text{ m s}^{-1}$.",
+      "Dividing gives $\\tan\\beta = \\dfrac{6}{6} = 1 \\implies \\beta = 45^\\circ$ (matching $\\tan\\beta = \\dfrac{\\tan 37^\\circ}{3/4} = 1$).",
+      "(b) Rebound speed: $v = \\sqrt{6^2 + 6^2} = 6\\sqrt{2}\\text{ m s}^{-1}$.",
+      "(c) Kinetic energy loss: $$\\Delta K_{\\text{loss}} = \\frac{1}{2}(1)(10^2) - \\frac{1}{2}(1)(72) = 50 - 36 = 14\\text{ J}$$ ($28\\%$ of initial KE)."
+     ],
+     "answer": "(a) $\\beta = 45^\\circ$; (b) $v = 6\\sqrt{2}\\text{ m s}^{-1}$; (c) $14\\text{ J}$ ($28\\%$ loss)"
+    }
+   ]
+  },
+  {
+   "id": "cross-chapter-bridges",
+   "title": "Cross-chapter bridges: rotation, fields, SHM and power",
+   "summary": "High-yield energy, work and power links tested alongside WEP in JEE and NEET PYQs.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The JEE and NEET PYQ bank groups several energy and power questions from rotational motion, gravitation, SHM, electromagnetism, fluids and circuits under this chapter because they directly apply $W = \\Delta K$, $K + U = \\text{const}$, $K = p^2/2m$ and $P = dW/dt$. Keep these compact bridge formulas handy."
+    },
+    {
+     "type": "text",
+     "text": "**1. Rotational and rolling kinetic energy:** A rigid body rotating with angular speed $\\omega$ has $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{L^2}{2I}$, and constant torque $\\tau$ turning through angle $\\theta$ does rotational work $W = \\tau\\theta = \\Delta K_{\\text{rot}}$. For **pure rolling** ($v_{\\text{cm}} = \\omega R$, where $I = mk^2$):"
+    },
+    {
+     "type": "formula",
+     "label": "Rolling kinetic energy and incline speed",
+     "tex": "\\begin{gathered}K_{\\text{roll}} = K_t + K_r = \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right) \\\\[4pt] \\frac{K_r}{K_{\\text{roll}}} = \\frac{k^2/R^2}{1 + k^2/R^2} \\\\[4pt] v_{\\text{bottom}} = \\sqrt{\\frac{2gh}{1 + k^2/R^2}}\\end{gathered}",
+     "note": "Static friction does **zero work** during pure rolling, so mechanical energy is conserved on an incline of height $h$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ccb-r-indigo\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"ccb-r-pink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker></defs><polygon points=\"65,185 385,185 385,55\" fill=\"#64748b\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"285\" cy=\"68\" r=\"26\" fill=\"#0284c7\" fill-opacity=\"0.18\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"285\" cy=\"68\" r=\"3\" fill=\"#0f172a\" /><path d=\"M 298 56 A 16 16 0 0 0 272 56\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#ccb-r-pink)\" /><line x1=\"285\" y1=\"68\" x2=\"225\" y2=\"92\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#ccb-r-indigo)\" /><line x1=\"402\" y1=\"55\" x2=\"402\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"414\" y=\"124\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">h</text><text x=\"122\" y=\"177\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"212\" y=\"78\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">v</text><text x=\"285\" y=\"34\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">ω = v/R</text><text x=\"225\" y=\"208\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">mgh = ½mv²(1 + k²/R²)</text></svg>",
+     "caption": "Pure rolling down an incline of height $h$: gravitational potential energy splits between translation and rotation according to $k^2/R^2$.",
+     "alt": "Rigid round body of radius R rolling without slipping down an inclined plane of vertical height h with translational speed v and angular speed omega."
+    },
+    {
+     "type": "table",
+     "caption": "Rolling energy splits for common uniform bodies",
+     "head": [
+      "Body",
+      "$k^2 / R^2$",
+      "$K_t / K_{\\text{roll}}$",
+      "$K_r / K_{\\text{roll}}$"
+     ],
+     "rows": [
+      [
+       "Ring / hollow cylinder",
+       "$1$",
+       "$1/2$",
+       "$1/2$"
+      ],
+      [
+       "Hollow sphere",
+       "$2/3$",
+       "$3/5$",
+       "$2/5$"
+      ],
+      [
+       "Disc / solid cylinder",
+       "$1/2$",
+       "$2/3$",
+       "$1/3$"
+      ],
+      [
+       "Solid sphere",
+       "$2/5$",
+       "$5/7$",
+       "$2/7$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**2. Large-height gravitation and orbits:** For heights $h$ comparable to Earth's radius $R$, $g$ varies, so use exact gravitational potential energy $U = -\\dfrac{GMm}{r}$ ($g = GM/R^2$): work done to lift mass $m$ from Earth's surface to height $h$ is ==$\\Delta U = \\dfrac{mgh}{1 + h/R}$==. Minimum energy to escape Earth's surface to infinity ($h \\to \\infty$) is $E_{\\text{esc}} = \\dfrac{GMm}{R} = mgR$, giving escape speed $v_e = \\sqrt{2gR}$. For a satellite in a circular orbit of radius $r$:"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ccb-o-ink\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"56\" y1=\"110\" x2=\"424\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ccb-o-ink)\" /><line x1=\"62\" y1=\"224\" x2=\"62\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#ccb-o-ink)\" /><path d=\"M 126 60 L 150 73 L 180 83 L 240 92 L 330 98 L 408 101\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 126 160 L 150 147 L 180 138 L 240 128 L 330 122 L 408 119\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 126 210 L 150 183 L 180 165 L 240 147 L 330 134 L 408 129\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"42\" y=\"115\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"72\" y=\"34\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Energy</text><text x=\"432\" y=\"114\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">r</text><text x=\"114\" y=\"64\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#059669\">K</text><text x=\"114\" y=\"164\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#4f46e5\">E</text><text x=\"114\" y=\"214\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"end\" fill=\"#db2777\">U</text><text x=\"276\" y=\"40\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">K = +GMm / (2r)</text><text x=\"276\" y=\"62\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">E = −GMm / (2r)</text><text x=\"276\" y=\"84\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">U = −GMm / r</text></svg>",
+     "caption": "Circular orbit energies satisfy $K = -E = -U/2$. Raising an orbit increases $U$ and $E$ while lowering $K$.",
+     "alt": "Hyperbolic plots of orbital kinetic energy K above the axis, and total energy E and potential energy U below the axis versus radius r."
+    },
+    {
+     "type": "panels",
+     "title": "Other high-frequency energy and power bridges",
+     "items": [
+      {
+       "title": "Electric & magnetic fields",
+       "points": [
+        "Electric work: $W_{1\\to 2} = q(V_1 - V_2) = -\\Delta U$",
+        "Magnetic Lorentz force is always $\\perp \\vec{v}$: ==$W_B = 0$==, so speed and $K$ never change",
+        "Radius in perpendicular $B$: $r = \\dfrac{\\sqrt{2mK}}{qB}$",
+        "Accelerated from rest across $\\Delta V$: $K = q\\Delta V \\implies v = \\sqrt{2q\\Delta V/m}$"
+       ],
+       "icon": "magnet",
+       "color": "sky"
+      },
+      {
+       "title": "Quantum & de Broglie",
+       "points": [
+        "de Broglie wavelength: $\\lambda = \\dfrac{h}{p} = \\dfrac{h}{\\sqrt{2mK}}$",
+        "For equal $K$, $\\lambda \\propto 1/\\sqrt{m}$",
+        "Distance of closest approach ($\\alpha$-target): $K = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{2Ze^2}{d}$"
+       ],
+       "icon": "atom",
+       "color": "lilac"
+      },
+      {
+       "title": "SHM & stretched wires",
+       "points": [
+        "In SHM: $U = \\frac{1}{2}kx^2$, $K = \\frac{1}{2}k(A^2 - x^2)$, and averaged over one full time period, $\\langle K\\rangle = \\langle U\\rangle = E/2$ (not equal over an arbitrary interval)",
+        "Elastic wire stiffness: $k = \\dfrac{YA}{L}$",
+        "Elastic energy stored under load $F$: $U = \\frac{1}{2}Fl = \\frac{1}{2}kl^2$"
+       ],
+       "icon": "cable",
+       "color": "mint"
+      },
+      {
+       "title": "Electrical & fluid power",
+       "points": [
+        "Resistor/bulb power: $P = VI = I^2R = \\dfrac{V^2}{R}$, bulb resistance $R = \\dfrac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$",
+        "Hydraulic press work conservation: $F_1 d_1 = F_2 d_2$",
+        "Bernoulli KE per unit volume: $k = \\frac{1}{2}\\rho v^2$",
+        "At rated supply $V$, bulbs combine as $\\dfrac{1}{P_s} = \\dfrac{1}{P_1} + \\dfrac{1}{P_2}$ (series, $P_{\\text{actual}} \\propto R \\propto 1/P_{\\text{rated}}$) and $P_p = P_1 + P_2$ (parallel)"
+       ],
+       "icon": "bulb",
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rolling heights and equal-KE magnetic radii",
+     "question": "(a) A solid sphere ($k^2 = \\frac{2}{5}R^2$) and a hollow cylinder ($k^2 = R^2$) roll without slipping up the same incline with identical initial speed $v$. Find the ratio of maximum heights $h_1 : h_2$ they reach. (b) A proton ($m, e$) and an $\\alpha$-particle ($4m, 2e$) enter a uniform perpendicular magnetic field with the same kinetic energy. Find the ratio of their circular radii $r_p : r_\\alpha$.",
+     "steps": [
+      "(a) Energy conservation: $$mgh = \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right) \\implies h \\propto 1 + \\frac{k^2}{R^2}$$",
+      "For solid sphere: $1 + \\dfrac{2}{5} = \\dfrac{7}{5}$. For hollow cylinder: $1 + 1 = 2$.",
+      "Ratio: $\\dfrac{h_1}{h_2} = \\dfrac{7/5}{2} = \\dfrac{7}{10}$.",
+      "(b) Radius $r = \\dfrac{\\sqrt{2mK}}{qB}$. With same $K$ and $B$, $r \\propto \\dfrac{\\sqrt{m}}{q}$.",
+      "$\\dfrac{r_p}{r_\\alpha} = \\dfrac{\\sqrt{m}/e}{\\sqrt{4m}/(2e)} = \\dfrac{1}{2/2} = 1 : 1$."
+     ],
+     "answer": "(a) $h_1 : h_2 = 7 : 10$; (b) $r_p : r_\\alpha = 1 : 1$"
+    },
+    {
+     "type": "example",
+     "title": "Escape energy and bulbs in series",
+     "question": "(a) Find the minimum energy needed to launch a $500\\text{ kg}$ probe from Earth's surface to infinity ($g = 10\\text{ m s}^{-2}$, $R = 6.4\\times 10^6\\text{ m}$). (b) Two bulbs rated $(25\\text{ W}, 220\\text{ V})$ and $(100\\text{ W}, 220\\text{ V})$ are connected in series across a $220\\text{ V}$ supply. Find the total power drawn and the power consumed by each bulb.",
+     "steps": [
+      "(a) Escape energy from the surface: $$E_{\\text{esc}} = \\frac{GMm}{R} = mgR = 500\\times 10\\times (6.4\\times 10^6) = 3.2\\times 10^{10}\\text{ J}$$",
+      "(b) Total power in series at rated voltage: $\\dfrac{1}{P_s} = \\dfrac{1}{25} + \\dfrac{1}{100} = \\dfrac{5}{100} \\implies P_s = 20\\text{ W}$.",
+      "Since current is the same in series, $P_{\\text{actual}} = I^2 R \\propto R \\propto \\dfrac{1}{P_{\\text{rated}}}$, so $P_{25} : P_{100} = 100 : 25 = 4 : 1$.",
+      "Splitting $20\\text{ W}$ in ratio $4 : 1$ gives $P_{25} = 16\\text{ W}$ and $P_{100} = 4\\text{ W}$ (the lower-wattage bulb glows brighter)."
+     ],
+     "answer": "(a) $3.2\\times 10^{10}\\text{ J}$; (b) total $20\\text{ W}$ ($16\\text{ W}$ in $25\\text{ W}$ bulb, $4\\text{ W}$ in $100\\text{ W}$ bulb)"
+    },
+    {
+     "type": "mnemonic",
+     "title": "five-step solver for any mechanics WEP problem",
+     "key": "S-F-C-W-P",
+     "expansion": "**S**ystem boundaries → **F**orces list (mark conservative vs non-conservative) → **C**heck frame & constraint zero-work → **W**rite $W_{\\text{nc}}+W_{\\text{ext}} = \\Delta K + \\Delta U$ → **P**ower/momentum check if time or impact appears",
+     "color": "lilac"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "scalar-product",
+   "label": "Scalar (dot) product",
+   "tex": "\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta = A_x B_x + A_y B_y + A_z B_z",
+   "note": "Perpendicular if $\\vec{A}\\cdot\\vec{B} = 0$; scalar projection of $\\vec{B}$ on $\\vec{A}$ is $\\vec{A}\\cdot\\vec{B}/A$"
+  },
+  {
+   "section": "work-constant-force",
+   "label": "Work by a constant force",
+   "tex": "W = \\vec{F}\\cdot\\vec{d} = Fd\\cos\\theta",
+   "note": "$1\\text{ J} = 10^7\\text{ erg}$, $1\\text{ eV} = 1.6\\times 10^{-19}\\text{ J}$, $1\\text{ kWh} = 3.6\\times 10^6\\text{ J}$"
+  },
+  {
+   "section": "work-constant-force",
+   "label": "Virtual work for pulley constraints",
+   "tex": "\\sum \\vec{T}_i\\cdot\\vec{a}_i = 0",
+   "note": "General constraint: $\\sum \\vec{T}_i\\cdot\\vec{v}_i = 0$; $\\sum \\vec{T}_i\\cdot\\vec{a}_i = 0$ holds when string directions stay fixed (parallel pulleys) or from rest."
+  },
+  {
+   "section": "work-variable-force",
+   "label": "Work by a variable force",
+   "tex": "W = \\int_{\\vec{r}_1}^{\\vec{r}_2} \\vec{F}\\cdot d\\vec{r} = \\int_{x_1}^{x_2} F(x)\\,dx",
+   "note": "Signed area under the $F$–$x$ graph"
+  },
+  {
+   "section": "kinetic-energy",
+   "label": "Kinetic energy and momentum",
+   "tex": "\\begin{gathered}K = \\frac{1}{2}mv^2 = \\frac{p^2}{2m} \\\\[4pt] p = \\sqrt{2mK}\\end{gathered}",
+   "note": "Exact change: $\\Delta K/K = (1 + \\Delta p/p)^2 - 1$"
+  },
+  {
+   "section": "kinetic-energy",
+   "label": "Projectile KE at highest point",
+   "tex": "K_{\\text{top}} = K_0\\cos^2\\theta",
+   "note": "KE lost from launch to top $= K_0\\sin^2\\theta$"
+  },
+  {
+   "section": "work-energy-theorem",
+   "label": "Work–energy theorem",
+   "tex": "W_{\\text{all forces}} = \\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2",
+   "note": "Stopping distance: $s = K_i / F$; stopping time: $t = p_i / F$"
+  },
+  {
+   "section": "conservative-forces-pe",
+   "label": "Potential energy and conservative force",
+   "tex": "\\begin{gathered}\\Delta U = -W_c \\\\[4pt] F_x = -\\frac{dU}{dx},\\quad \\vec{F}_c = -\\nabla U\\end{gathered}",
+   "note": "Equilibrium: $dU/dx = 0$; stable if $d^2U/dx^2 > 0$, unstable if $< 0$"
+  },
+  {
+   "section": "conservative-forces-pe",
+   "label": "Hanging chain & connected vessels",
+   "tex": "\\begin{gathered}W_{\\text{lift chain}} = \\frac{MgL}{2n^2} \\\\[4pt] W_{\\text{vessels}} = \\rho A g\\left(\\frac{h_1 - h_2}{2}\\right)^2\\end{gathered}"
+  },
+  {
+   "section": "conservative-forces-pe",
+   "label": "Lennard–Jones equilibrium & depth",
+   "tex": "\\begin{gathered}r_0 = \\left(\\frac{2A}{B}\\right)^{1/6} \\\\[4pt] D = \\frac{B^2}{4A}\\end{gathered}",
+   "note": "For $U(r) = A/r^{12} - B/r^6$"
+  },
+  {
+   "section": "mechanical-energy-conservation",
+   "label": "Mechanical energy conservation",
+   "tex": "W_{\\text{nc}} + W_{\\text{ext}} = \\Delta K + \\Delta U",
+   "note": "Free fall $K = nU$ at $h = H/(n+1)$; track launch range $R = 2\\sqrt{h_B(H-h_B)}$"
+  },
+  {
+   "section": "spring-potential-energy",
+   "label": "Elastic potential energy of a spring",
+   "tex": "\\begin{gathered}F_s = -kx \\\\[4pt] U_s = \\frac{1}{2}kx^2 \\\\[4pt] W_{1\\to 2} = \\frac{1}{2}k(x_2^2 - x_1^2)\\end{gathered}",
+   "note": "Same $F$: $W\\propto 1/k$; same $x$: $W\\propto k$"
+  },
+  {
+   "section": "spring-potential-energy",
+   "label": "Spring cutting and combinations",
+   "tex": "\\begin{gathered}kl = \\text{const} \\\\[4pt] \\frac{1}{k_s} = \\frac{1}{k_1} + \\frac{1}{k_2} \\\\[4pt] k_p = k_1 + k_2\\end{gathered}"
+  },
+  {
+   "section": "spring-potential-energy",
+   "label": "Block dropped onto a vertical spring",
+   "tex": "mg(h + x_{\\max}) = \\frac{1}{2}kx_{\\max}^2",
+   "note": "Maximum speed occurs at $x_{\\text{eq}} = mg/k$, not at $x = 0$"
+  },
+  {
+   "section": "vertical-circular-motion",
+   "label": "Vertical circular motion",
+   "tex": "\\begin{gathered}v^2 = u^2 - 2gR(1-\\cos\\theta) \\\\[4pt] T = \\frac{mu^2}{R} - 2mg + 3mg\\cos\\theta\\end{gathered}",
+   "note": "String loop: $u_{\\min} = \\sqrt{5gR}$; rod: $2\\sqrt{gR}$; $T_{\\text{bot}} - T_{\\text{top}} = 6mg$"
+  },
+  {
+   "section": "vertical-circular-motion",
+   "label": "Slack string & sphere separation",
+   "tex": "\\begin{gathered}\\cos\\theta_{\\text{slack}} = \\frac{2gR - u^2}{3gR} \\\\[4pt] \\cos\\theta_{\\text{dome}} = \\frac{2}{3}\\end{gathered}",
+   "note": "$\\theta_{\\text{slack}}$ is measured from the lowest point ($>90^\\circ$); $\\theta_{\\text{dome}}$ is measured from the top vertical ($\\approx 48.2^\\circ$)."
+  },
+  {
+   "section": "vertical-circular-motion",
+   "label": "Pendulum release & loop top normal",
+   "tex": "\\begin{gathered}v^2 = 2gL(\\cos\\theta - \\cos\\theta_0) \\\\[4pt] T(\\theta) = mg(3\\cos\\theta - 2\\cos\\theta_0) \\\\[4pt] N_C + mg = \\frac{mv_C^2}{R}\\end{gathered}",
+   "note": "$a_{\\text{net}} = \\sqrt{a_c^2 + a_t^2}$ with $a_c = v^2/R$ and $a_t = g\\sin\\theta$"
+  },
+  {
+   "section": "power",
+   "label": "Instantaneous and constant-power motion",
+   "tex": "\\begin{gathered}P = \\vec{F}\\cdot\\vec{v} \\\\[4pt] v = \\sqrt{\\frac{2Pt}{m}} \\\\[4pt] s = \\sqrt{\\frac{8P}{9m}}\\,t^{3/2}\\end{gathered}",
+   "note": "$1\\text{ hp} = 746\\text{ W}$; conveyor belt $P = v^2(dm/dt)$; gun/jet $P_{\\text{KE}} = \\frac{1}{2}Fv$"
+  },
+  {
+   "section": "various-forms-energy",
+   "label": "Mass–energy equivalence",
+   "tex": "E = \\Delta m\\,c^2",
+   "note": "Removed from NCERT 2023; still in PYQs"
+  },
+  {
+   "section": "collisions-1d",
+   "label": "1D elastic collision velocities",
+   "tex": "\\begin{gathered}v_1 = \\frac{(m_1-m_2)u_1 + 2m_2 u_2}{m_1+m_2} \\\\[4pt] v_2 = \\frac{2m_1 u_1 + (m_2-m_1)u_2}{m_1+m_2}\\end{gathered}",
+   "note": "Fractional transfer ($u_2=0$): $4m_1m_2/(m_1+m_2)^2$"
+  },
+  {
+   "section": "collisions-1d",
+   "label": "Spring–block collision & moving heavy wall",
+   "tex": "\\begin{gathered}\\frac{1}{2}k x_{\\max}^2 = \\frac{1}{2}\\left(\\frac{m_1 m_2}{m_1 + m_2}\\right)u_1^2 \\\\[4pt] v_2 \\approx (1+e)u_1 - e u_2 \\quad (m_1 \\gg m_2)\\end{gathered}"
+  },
+  {
+   "section": "inelastic-restitution",
+   "label": "Restitution and KE loss",
+   "tex": "\\begin{gathered}e = \\frac{v_2 - v_1}{u_1 - u_2} \\\\[4pt] \\Delta K_{\\text{loss}} = \\frac{1}{2}\\frac{m_1m_2}{m_1+m_2}(1-e^2)(u_1-u_2)^2\\end{gathered}"
+  },
+  {
+   "section": "inelastic-restitution",
+   "label": "Infinite bouncing ball",
+   "tex": "\\begin{gathered}h_n = e^{2n}h_0 \\\\[4pt] H_{\\text{total}} = h_0\\left(\\frac{1+e^2}{1-e^2}\\right) \\\\[4pt] T_{\\text{total}} = \\sqrt{\\frac{2h_0}{g}}\\left(\\frac{1+e}{1-e}\\right)\\end{gathered}"
+  },
+  {
+   "section": "collisions-2d-explosions",
+   "label": "2D elastic equal-mass & threshold KE",
+   "tex": "\\begin{gathered}\\theta_1 + \\theta_2 = 90^\\circ \\\\[4pt] K_{\\min} = \\Delta E\\left(1 + \\frac{m_1}{m_2}\\right)\\end{gathered}"
+  },
+  {
+   "section": "collisions-2d-explosions",
+   "label": "Oblique rebound from a smooth floor",
+   "tex": "\\begin{gathered}\\tan\\beta = \\frac{\\tan\\alpha}{e} \\\\[4pt] \\Delta K_{\\text{loss}} = \\frac{1}{2}mu^2(1 - e^2)\\cos^2\\alpha\\end{gathered}",
+   "note": "Angles $\\alpha, \\beta$ measured from the vertical normal"
+  },
+  {
+   "section": "cross-chapter-bridges",
+   "label": "Rolling, orbits & magnetic radius",
+   "tex": "\\begin{gathered}K_{\\text{roll}} = \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right) \\\\[4pt] r = \\frac{\\sqrt{2mK}}{qB} \\\\[4pt] \\Delta U_{\\text{grav}} = \\frac{mgh}{1+h/R}\\end{gathered}"
+  },
+  {
+   "section": "cross-chapter-bridges",
+   "label": "Escape energy, charge acceleration & bulbs",
+   "tex": "\\begin{gathered}E_{\\text{esc}} = mgR = \\frac{GMm}{R} \\\\[4pt] K = q\\Delta V \\\\[4pt] \\frac{1}{P_s} = \\frac{1}{P_1} + \\frac{1}{P_2},\\quad P_p = P_1 + P_2\\end{gathered}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Is work frame-dependent or frame-independent?",
+   "back": "**Frame-dependent**, because displacement $\\vec{d}$ depends on the observer's reference frame."
+  },
+  {
+   "front": "Can static friction do positive work?",
+   "back": "**Yes.** If the surface moves in a way that gives $\\vec{f}_s\\cdot\\vec{d} > 0$ (e.g. a wedge lifted upward)."
+  },
+  {
+   "front": "What does the signed area under an $F$–$x$ graph give?",
+   "back": "The **work done** by the force: $W = \\int_{x_1}^{x_2} F(x)\\,dx$."
+  },
+  {
+   "front": "Express $1\\text{ kWh}$ and $1\\text{ eV}$ in joules.",
+   "back": "$1\\text{ kWh} = 3.6\\times 10^6\\text{ J}$; $1\\text{ eV} = 1.6\\times 10^{-19}\\text{ J}$."
+  },
+  {
+   "front": "A body's momentum increases by $20\\%$. How much does its KE increase?",
+   "back": "**$44\\%$**, since $(1.2)^2 - 1 = 0.44$."
+  },
+  {
+   "front": "Two particles have equal KE. Which has greater momentum?",
+   "back": "The **heavier** particle, since $p = \\sqrt{2mK} \\propto \\sqrt{m}$."
+  },
+  {
+   "front": "A projectile with KE $K_0$ is launched at angle $\\theta$. What is its KE at the highest point?",
+   "back": "$K_0\\cos^2\\theta$."
+  },
+  {
+   "front": "Truck and car have equal KE and equal braking force. Which stops in a shorter distance?",
+   "back": "**Both stop in the exact same distance**, since $s = K/F$."
+  },
+  {
+   "front": "A ball drops from height $h$ and sinks distance $d$ into sand. Work done by gravity?",
+   "back": "$mg(h + d)$, because gravity acts through the full drop $h + d$."
+  },
+  {
+   "front": "Can potential energy be defined for friction?",
+   "back": "**No.** Potential energy exists only for **conservative** forces."
+  },
+  {
+   "front": "What is the sign of $d^2U/dx^2$ at stable equilibrium?",
+   "back": "**Positive** ($d^2U/dx^2 > 0$, local minimum of $U$)."
+  },
+  {
+   "front": "For a given total energy $E$, which $x$-regions are forbidden on a $U(x)$ curve?",
+   "back": "Regions where **$U(x) > E$**, since $K = E - U$ cannot be negative."
+  },
+  {
+   "front": "Work to pull back $1/n$ of a uniform chain ($M, L$) hanging off a smooth table?",
+   "back": "$\\dfrac{MgL}{2n^2}$."
+  },
+  {
+   "front": "Two springs ($k_1 < k_2$) are stretched by the same force. On which is more work done?",
+   "back": "On the **softer** spring ($k_1$), because $W = F^2/(2k) \\propto 1/k$."
+  },
+  {
+   "front": "A spring of constant $k$ is cut into two pieces in length ratio $1 : 2$. What are their constants?",
+   "back": "$3k$ (shorter) and $1.5k$ (longer), since $k \\propto 1/l$."
+  },
+  {
+   "front": "Minimum speed at the lowest point to complete a vertical circle: (a) string, (b) rigid rod?",
+   "back": "(a) **$\\sqrt{5gR}$** for a string; (b) **$2\\sqrt{gR}$** for a light rigid rod."
+  },
+  {
+   "front": "What is $T_{\\text{bottom}} - T_{\\text{top}}$ when a bob completes a vertical circle?",
+   "back": "**$6mg$**, independent of radius and speed."
+  },
+  {
+   "front": "Where does a particle sliding from rest atop a smooth sphere of radius $R$ lose contact?",
+   "back": "At **$\\cos\\theta = 2/3$** from the top vertical (a vertical drop of $R/3$)."
+  },
+  {
+   "front": "Starting from rest at constant power $P$, how do $v$, $F$ and $s$ scale with time $t$?",
+   "back": "$v \\propto t^{1/2}$, $F \\propto t^{-1/2}$, and $s \\propto t^{3/2}$."
+  },
+  {
+   "front": "What is $1\\text{ horsepower (hp)}$ in watts?",
+   "back": "$746\\text{ W}$."
+  },
+  {
+   "front": "Sand drops at rate $dm/dt$ onto a belt moving at constant $v$. Power required by motor?",
+   "back": "$P = v^2\\,\\dfrac{dm}{dt}$ (twice the rate of KE gain; half goes to heat)."
+  },
+  {
+   "front": "Condition for maximum kinetic energy transfer in a 1D elastic collision with a stationary target?",
+   "back": "Equal masses: **$m_1 = m_2$** ($100\\%$ transfer)."
+  },
+  {
+   "front": "When a heavy body ($m_1 \\gg m_2$) hits a stationary light body elastically, what speed does $m_2$ get?",
+   "back": "Approximately **$2u_1$**."
+  },
+  {
+   "front": "Write the kinetic energy lost in a 1D collision with coefficient of restitution $e$.",
+   "back": "$\\Delta K = \\dfrac{1}{2}\\,\\dfrac{m_1 m_2}{m_1 + m_2}(1 - e^2)(u_1 - u_2)^2$."
+  },
+  {
+   "front": "Total distance covered by a ball dropped from $h_0$ after infinite bounces with restitution $e$?",
+   "back": "$H_{\\text{total}} = h_0\\left(\\dfrac{1 + e^2}{1 - e^2}\\right)$."
+  },
+  {
+   "front": "Two identical smooth balls undergo a **glancing** (non-head-on) elastic collision in 2D with one initially at rest. Angle between final velocities?",
+   "back": "**$90^\\circ$** ($\\theta_1 + \\theta_2 = 90^\\circ$)."
+  },
+  {
+   "front": "How much work does a magnetic field $\\vec{B}$ do on a moving charge?",
+   "back": "**Zero**, because the magnetic force is always perpendicular to velocity."
+  },
+  {
+   "front": "Proton and $\\alpha$-particle enter perpendicular $B$ with equal KE. Ratio of path radii $r_p : r_\\alpha$?",
+   "back": "**$1 : 1$**, since $r = \\dfrac{\\sqrt{2mK}}{qB}$ and $\\sqrt{4m}/(2e) = \\sqrt{m}/e$."
+  },
+  {
+   "front": "On a two-body system, what is the net work done by static friction vs kinetic friction?",
+   "back": "Static friction does **zero** net work ($W_{f_s,\\text{net}} = 0$); kinetic friction always does **negative** net work ($-f_k s_{\\text{rel}} < 0$)."
+  },
+  {
+   "front": "Two bodies have equal momentum and equal braking force. Which stops sooner in time, and which in distance?",
+   "back": "Both stop in the **same time** ($t = p_i/F$); the **heavier** body stops in a **shorter distance** ($s = p_i^2/(2mF)$)."
+  },
+  {
+   "front": "A block drops from height $h$ onto a vertical spring ($k$). Where is its speed maximum?",
+   "back": "At equilibrium compression **$x_{\\text{eq}} = mg/k$** (not when it first touches the spring)."
+  },
+  {
+   "front": "During an elastic collision, are momentum and kinetic energy conserved at every instant?",
+   "back": "**Momentum** is conserved at every instant; **kinetic energy** is **not** conserved during impact (it temporarily turns into elastic deformation energy)."
+  },
+  {
+   "front": "A ball strikes a smooth floor at angle $\\alpha$ to the normal with restitution $e$. What is the rebound angle $\\beta$?",
+   "back": "$\\tan\\beta = \\dfrac{\\tan\\alpha}{e}$ (so $\\beta > \\alpha$ for $e < 1$)."
+  },
+  {
+   "front": "What is the minimum energy needed to launch mass $m$ from Earth's surface to infinity?",
+   "back": "**$mgR$** ($= GMm/R$), not $\\frac{1}{2}mgR$."
+  },
+  {
+   "front": "A $25\\text{ W}$ and a $100\\text{ W}$ bulb (both rated $220\\text{ V}$) are wired in series across $220\\text{ V}$. Which glows brighter?",
+   "back": "The **$25\\text{ W}$** bulb, since $P_{\\text{actual}} = I^2 R \\propto R \\propto 1/P_{\\text{rated}}$ (total power $P_s = 20\\text{ W}$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Scalar product & vector work",
+   "section": "scalar-product",
+   "match": [
+    "scalar product",
+    "dot product",
+    "perpendicular.{0,30}force",
+    "orthogonal"
+   ]
+  },
+  {
+   "label": "Work done by a constant force",
+   "section": "work-constant-force",
+   "match": [
+    "work.{0,25}(done|against).{0,35}(force|gravity|friction|porter|incline|lifting)",
+    "displaced.{0,45}(î|\\\\hat\\{i\\})"
+   ]
+  },
+  {
+   "label": "Work by variable force & F–x graphs",
+   "section": "work-variable-force",
+   "match": [
+    "variable force",
+    "F\\s*=.*x",
+    "F\\s*=.*y",
+    "graph.{0,30}work done",
+    "work done.{0,30}from [xy]\\s*=",
+    "rubber[- ]band.{0,25}restoring"
+   ]
+  },
+  {
+   "label": "Kinetic energy & momentum relation",
+   "section": "kinetic-energy",
+   "match": [
+    "momentum.{0,35}kinetic energy",
+    "kinetic energy.{0,35}momentum",
+    "equal kinetic energ",
+    "same kinetic energ",
+    "highest point.{0,25}(flight|projectile)"
+   ]
+  },
+  {
+   "label": "Work–energy theorem & stopping distance",
+   "section": "work-energy-theorem",
+   "match": [
+    "work[- ]energy",
+    "stopping distance",
+    "brakes",
+    "resistive force",
+    "penetrat.{0,25}sand",
+    "retarding force",
+    "plywood",
+    "velocity.{0,20}v\\s*=.*√[xs]"
+   ]
+  },
+  {
+   "label": "Conservative forces, U(x) & equilibrium",
+   "section": "conservative-forces-pe",
+   "match": [
+    "conservative force",
+    "potential energy.{0,25}(function|region|curve|molecule|diatomic)",
+    "stable equilibrium",
+    "equilibrium distance",
+    "dissociation energy",
+    "hanging.{0,25}(chain|cable)",
+    "cylindrical vessels"
+   ]
+  },
+  {
+   "label": "Conservation of mechanical energy",
+   "section": "mechanical-energy-conservation",
+   "match": [
+    "conservation of mechanical energy",
+    "frictionless track",
+    "released from height",
+    "reaches.{0,25}height.{0,25}kinetic energy"
+   ]
+  },
+  {
+   "label": "Potential energy of a spring",
+   "section": "spring-potential-energy",
+   "match": [
+    "\\bspring\\b",
+    "force constant",
+    "spring constant",
+    "Hooke",
+    "shock absorber",
+    "catapult"
+   ]
+  },
+  {
+   "label": "Motion in a vertical circle",
+   "section": "vertical-circular-motion",
+   "match": [
+    "vertical circle",
+    "vertical circular",
+    "vertical plane.{0,40}(string|thread|pendulum|circle)",
+    "becomes slack",
+    "circular loop"
+   ]
+  },
+  {
+   "label": "Power, efficiency & constant-power motion",
+   "section": "power",
+   "match": [
+    "instantaneous power",
+    "average power",
+    "constant power",
+    "power (delivered|developed|produced|used|required|needed|exerted)",
+    "efficiency",
+    "(elevator|lift).{0,35}power",
+    "conveyor belt",
+    "turbine",
+    "hose pipe",
+    "machine gun"
+   ]
+  },
+  {
+   "label": "Mass–energy equivalence & energy forms",
+   "section": "various-forms-energy",
+   "match": [
+    "mass decay",
+    "converts all given mass",
+    "reactor.{0,30}power",
+    "cal\\s*/\\s*s"
+   ]
+  },
+  {
+   "label": "1D elastic collisions",
+   "section": "collisions-1d",
+   "match": [
+    "elastic collision",
+    "elastically",
+    "head[- ]on.{0,25}elastic",
+    "fraction of.{0,15}energy (lost|transferred)",
+    "deuterium|carbon nucleus"
+   ]
+  },
+  {
+   "label": "Inelastic collisions, restitution & rebounds",
+   "section": "inelastic-restitution",
+   "match": [
+    "inelastic collision",
+    "coefficient of restitution",
+    "rebounds?",
+    "loses.*kinetic energy",
+    "embedded in",
+    "completely inelastic",
+    "perfectly inelastic"
+   ]
+  },
+  {
+   "label": "2D collisions, explosions & recoil",
+   "section": "collisions-2d-explosions",
+   "match": [
+    "breaks on its own",
+    "explodes",
+    "splits into",
+    "two pieces|three fragments",
+    "artillery",
+    "recoil",
+    "scattering angle|θ₁|θ₂",
+    "minimum kinetic energy.{0,30}inelastic"
+   ]
+  },
+  {
+   "label": "Rotational & rolling energy",
+   "section": "cross-chapter-bridges",
+   "match": [
+    "rolls? (without slipping|up|down)",
+    "rolling",
+    "rotational kinetic energy",
+    "flywheel",
+    "moment of inertia"
+   ]
+  },
+  {
+   "label": "Energy & power bridges (fields, gravity, SHM)",
+   "section": "cross-chapter-bridges",
+   "match": [
+    "magnetic field.{0,35}kinetic energy",
+    "work done by B",
+    "circular orbit",
+    "simple harmonic",
+    "escape energy",
+    "de-Broglie",
+    "electric(al)? bulb|filament bulb|bulb rated|heaters?",
+    "accelerated.{0,30}potential difference"
+   ]
+  }
+ ]
+}

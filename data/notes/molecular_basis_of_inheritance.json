@@ -1,0 +1,2190 @@
+{
+  "chapterId": "molecular_basis_of_inheritance",
+  "name": "Molecular Basis of Inheritance",
+  "subject": "Biology",
+  "cls": "Class12",
+  "exams": [
+    "NEET"
+  ],
+  "source": "NCERT Biology Class 12, Chapter 5",
+  "intro": "This chapter explains how genetic information is stored in DNA, copied accurately across generations, transcribed into RNA, and translated into proteins. It covers everything from polynucleotide chemistry and classic experiments to gene regulation, the Human Genome Project, and DNA fingerprinting, making it one of the highest-weightage chapters in NEET.",
+  "readMinutes": 52,
+  "sections": [
+    {
+      "id": "polynucleotide-chain",
+      "title": "Polynucleotide chain: nucleotides, linkages and polarity",
+      "summary": "Building blocks of DNA and RNA, N-glycosidic and phosphodiester bonds, chain polarity, and genome sizes.",
+      "color": "pink",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "DNA was first identified as an acidic substance in the nucleus by **Friedrich Meischer** in **1869**, who named it **'Nuclein'**. Chemically, DNA (deoxyribonucleic acid) and RNA (ribonucleic acid) are ==polymers of nucleotides== (polynucleotides). The length of DNA is usually defined as the number of **nucleotides** (or **base pairs**, bp, if double-stranded) and is characteristic of an organism."
+        },
+        {
+          "type": "table",
+          "caption": "NCERT genome sizes you must memorise exactly",
+          "head": [
+            "Organism / DNA",
+            "Genetic material type",
+            "Length"
+          ],
+          "rows": [
+            [
+              "Bacteriophage $\\phi\\times 174$",
+              "Single-stranded DNA",
+              "$5386$ **nucleotides**"
+            ],
+            [
+              "Bacteriophage $\\lambda$ (lambda)",
+              "Double-stranded DNA",
+              "$48502\\text{ bp}$"
+            ],
+            [
+              "**Escherichia coli**",
+              "Double-stranded DNA",
+              "$4.6\\times 10^6\\text{ bp}$"
+            ],
+            [
+              "Human (haploid DNA content)",
+              "Double-stranded DNA",
+              "$3.3\\times 10^9\\text{ bp}$"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "Watch the units for **bacteriophage $\\phi\\times 174$**: it is $5386$ **nucleotides**, ==not base pairs==, because its genome is single-stranded. Also remember a **diploid** human cell has $6.6 \\times 10^9\\text{ bp}$ (twice the haploid $3.3 \\times 10^9\\text{ bp}$)."
+        },
+        {
+          "type": "text",
+          "text": "Every **nucleotide** has three chemical parts: a **nitrogenous base**, a **pentose sugar** (ribose in RNA, $2'$-deoxyribose in DNA), and a **phosphate group**. Phosphorus is a constituent of nucleic acids and cell membranes, though not of all proteins."
+        },
+        {
+          "type": "panels",
+          "title": "Nitrogenous bases in nucleic acids",
+          "items": [
+            {
+              "title": "Purines (9-membered double ring)",
+              "points": [
+                "**Adenine (A)** and **Guanine (G)**",
+                "Present in **both** DNA and RNA",
+                "Attach to sugar via nitrogen at position $9$"
+              ],
+              "icon": "atom",
+              "color": "sky"
+            },
+            {
+              "title": "Pyrimidines (6-membered single ring)",
+              "points": [
+                "**Cytosine (C)** in both DNA and RNA",
+                "**Thymine (T)** ($5$-methyl uracil) in **DNA only**",
+                "**Uracil (U)** in **RNA only**; attach at position $1$"
+              ],
+              "icon": "flask",
+              "color": "lilac"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Nucleoside vs Nucleotide",
+          "text": "A nitrogenous base linked to the **$-\\text{OH}$ of $1'\\text{C}$** of a pentose sugar through an **$N$-glycosidic linkage** forms a **nucleoside**. When a phosphate group is esterified to the **$-\\text{OH}$ of $5'\\text{C}$** of a nucleoside via a **phosphoester linkage**, it becomes a ==nucleotide== (or deoxynucleotide)."
+        },
+        {
+          "type": "table",
+          "caption": "Names of nucleosides and nucleotides (ribonucleosides/ribonucleotides use no deoxy- prefix; DNA forms take deoxy-)",
+          "head": [
+            "Base",
+            "Nucleoside (Base + Sugar)",
+            "Nucleotide (Nucleoside + Phosphate)"
+          ],
+          "rows": [
+            [
+              "Adenine",
+              "Adenosine / Deoxyadenosine",
+              "**Adenylic acid** (AMP / dAMP)"
+            ],
+            [
+              "Guanine",
+              "Guanosine / Deoxyguanosine",
+              "Guanylic acid (GMP / dGMP)"
+            ],
+            [
+              "Cytosine",
+              "Cytidine / Deoxycytidine",
+              "Cytidylic acid (CMP / dCMP)"
+            ],
+            [
+              "Uracil (RNA only)",
+              "**Uridine**",
+              "Uridylic acid (UMP)"
+            ],
+            [
+              "Thymine (DNA only)",
+              "Deoxythymidine (often simply called thymidine)",
+              "Deoxythymidylic acid (dTMP)"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/polynucleotide-chain.webp",
+          "alt": "Diagram of a single polynucleotide chain showing alternating pentose sugars and phosphate groups with bases projecting sideways",
+          "caption": "NCERT Fig. 5.1: A single polynucleotide chain showing the sugar-phosphate backbone, $3'\\text{--}5'$ phosphodiester linkages, $5'$-phosphate end, and $3'$-hydroxyl end."
+        },
+        {
+          "type": "text",
+          "text": "Two nucleotides are joined by a **$3'\\text{--}5'$ phosphodiester linkage** (a phosphate esterified to both the $3'\\text{-OH}$ of one sugar and the $5'\\text{-OH}$ of the next) to form a dinucleotide, and repeating this yields a polynucleotide chain. The **backbone** consists of alternating ==sugar and phosphate==, while the nitrogenous bases project sideways from it (pointing inward in the double helix)."
+        },
+        {
+          "type": "text",
+          "text": "Every linear polynucleotide has clear **polarity**: one end carries a free phosphate moiety at the **$5'$-carbon** (**$5'$-end**), and the opposite end carries a free hydroxyl ($-\\text{OH}$) group at the **$3'$-carbon** (**$3'$-end**). Because of ionisable phosphate groups, DNA and RNA fragments are ==negatively charged== at physiological pH. Across scales, genetic material is organised from largest to smallest as **Genome $>$ Chromosome $>$ Gene $>$ Nucleotide**."
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "DNA (Deoxyribonucleic acid)",
+            "points": [
+              "Sugar: **$2'$-deoxyribose** (lacks $-\\text{OH}$ at $2'\\text{C}$)",
+              "Bases: A, G, C, **Thymine** ($5$-methyl uracil)",
+              "Usually **double-stranded**; obeys Chargaff's rule",
+              "Chemically stable; primary genetic storage"
+            ]
+          },
+          "right": {
+            "title": "RNA (Ribonucleic acid)",
+            "points": [
+              "Sugar: **ribose** (extra reactive $-\\text{OH}$ at every $2'\\text{C}$)",
+              "Bases: A, G, C, **Uracil**",
+              "Usually **single-stranded**; does **not** obey Chargaff's rule",
+              "Labile and catalytic; used for expression and viruses"
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "kind": "pyq",
+          "text": "NEET frequently pairs **adenylic acid** (a nucleotide) against **uridine** and **guanosine** (nucleosides) or **guanine** (a base). Remember the '-sine'/'-dine' ending marks a nucleoside, whereas '-ylic acid' marks a nucleotide."
+        }
+      ]
+    },
+    {
+      "id": "dna-double-helix",
+      "title": "DNA double helix model and Chargaff's rules",
+      "summary": "Watson-Crick B-DNA geometry, Chargaff's base-pairing ratios, DNA length numericals, and organelle circular DNA.",
+      "color": "sky",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In **1953**, using the X-ray diffraction data produced by **Maurice Wilkins** and **Rosalind Franklin**, **James Watson** and **Francis Crick** proposed the iconic **Double Helix model** of DNA (receiving the Nobel Prize with Wilkins in 1962). A cornerstone of their model was the base-equivalence observation of **Erwin Chargaff**."
+        },
+        {
+          "type": "definition",
+          "term": "Chargaff's rules (for double-stranded DNA)",
+          "text": "In any double-stranded DNA, the molar ratios of Adenine and Thymine are equal ($[\\text{A}]=[\\text{T}]$) and those of Guanine and Cytosine are equal ($[\\text{G}]=[\\text{C}]$), so total purines equal total pyrimidines ($[\\text{A}]+[\\text{G}]=[\\text{T}]+[\\text{C}]$). The ratio ==$(\\text{A}+\\text{T})/(\\text{G}+\\text{C})$ is constant== for a given species."
+        },
+        {
+          "type": "formula",
+          "label": "Chargaff's base-pair relations (dsDNA only)",
+          "tex": "\\begin{gathered}[\\text{A}] = [\\text{T}] \\\\[4pt] [\\text{G}] = [\\text{C}] \\\\[4pt] \\frac{[\\text{A}]+[\\text{G}]}{[\\text{T}]+[\\text{C}]} = 1 \\\\[4pt] \\%\\text{A} + \\%\\text{T} + \\%\\text{G} + \\%\\text{C} = 100\\%\\end{gathered}",
+          "note": "Does **not** apply to single-stranded RNA or single-stranded DNA (such as $\\phi\\times 174$)."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/double-stranded-dna.webp",
+          "alt": "Untwisted double-stranded DNA ladder showing antiparallel backbones and complementary hydrogen bonding between purines and pyrimidines",
+          "caption": "NCERT Fig. 5.2: Double-stranded polynucleotide chains showing antiparallel polarity ($5'\\rightarrow 3'$ and $3'\\rightarrow 5'$) and complementary hydrogen bonds ($\\text{A}=\\text{T}$, $\\text{G}\\equiv\\text{C}$)."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Two polynucleotide chains**: sugar-phosphate forms the outer backbone, and the bases project inside.",
+            "**Antiparallel polarity**: one chain runs $5'\\rightarrow 3'$ while the complementary chain runs $3'\\rightarrow 5'$.",
+            "**Hydrogen bonding**: Adenine pairs with Thymine via **two H-bonds** ($\\text{A}=\\text{T}$), and Guanine pairs with Cytosine via **three H-bonds** ($\\text{G}\\equiv\\text{C}$). Consequently, $\\text{GC}$-rich DNA has a higher melting temperature ($T_m$).",
+            "**Uniform diameter ($2.0\\text{ nm}$ / $20\\text{ \\AA}$)**: a two-ring **purine** always faces a single-ring **pyrimidine**, keeping the inter-strand distance nearly constant.",
+            "**Right-handed coiling (B-DNA)**: the pitch of one complete turn is **$3.4\\text{ nm}$** ($34\\text{ \\AA}$) and accommodates roughly **$10\\text{ bp}$**, giving a consecutive base-pair spacing of **$0.34\\text{ nm}$** ($0.34\\times 10^{-9}\\text{ m}$).",
+            "**Stacking stability**: the plane of one base pair stacks over the next; this ==hydrophobic base stacking==, together with H-bonds, stabilises the double helix."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/dna-double-helix-3d.webp",
+          "alt": "Three-dimensional right-handed B-DNA double helix showing pitch of 3.4 nm, 0.34 nm rise per base pair, and major and minor grooves",
+          "caption": "NCERT Fig. 5.3: Three-dimensional B-DNA double helix showing the $3.4\\text{ nm}$ helical pitch, $0.34\\text{ nm}$ distance between consecutive base pairs, and $2.0\\text{ nm}$ width."
+        },
+        {
+          "type": "formula",
+          "label": "Length of a DNA double helix",
+          "tex": "L = N_{\\text{bp}} \\times 0.34\\text{ nm} = N_{\\text{bp}} \\times 0.34\\times 10^{-9}\\text{ m}",
+          "where": [
+            {
+              "symbol": "L",
+              "meaning": "total contour length of the dsDNA molecule",
+              "unit": "m"
+            },
+            {
+              "symbol": "N_{\\text{bp}}",
+              "meaning": "total number of base pairs",
+              "unit": "bp"
+            }
+          ],
+          "note": "Also useful for bonds: $N_{\\text{H-bonds}} = 2N_{\\text{AT}} + 3N_{\\text{GC}}$; phosphodiester bonds $= 2(N_{\\text{bp}}-1)$ in linear dsDNA and $2N_{\\text{bp}}$ in circular dsDNA."
+        },
+        {
+          "type": "table",
+          "caption": "Forms of DNA double helix (coaching extension beyond NCERT)",
+          "head": [
+            "Form",
+            "Handedness",
+            "bp per turn",
+            "Pitch"
+          ],
+          "rows": [
+            [
+              "A-DNA",
+              "Right-handed",
+              "$11\\text{ bp}$",
+              "$2.8\\text{ nm}$"
+            ],
+            [
+              "**B-DNA** (cellular NCERT model)",
+              "**Right-handed**",
+              "**$10\\text{ bp}$**",
+              "**$3.4\\text{ nm}$**"
+            ],
+            [
+              "Z-DNA (zig-zag backbone)",
+              "Left-handed",
+              "$12\\text{ bp}$",
+              "$4.5\\text{ nm}$"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "Not all cellular DNA is linear! **Prokaryotic genomic DNA**, bacterial **plasmids**, **mitochondrial DNA**, and **chloroplast DNA** are all ==circular and double-stranded== (though bacterial DNA still lacks histones)."
+        },
+        {
+          "type": "example",
+          "title": "DNA length calculation (forward & reverse)",
+          "question": "(a) Calculate the approximate length of DNA in a typical diploid mammalian cell ($6.6\\times 10^9\\text{ bp}$). (b) If a haploid DNA stretch measures $1.1\\text{ m}$, how many base pairs does it contain?",
+          "steps": [
+            "(a) $L = 6.6\\times 10^9 \\times 0.34\\times 10^{-9}\\text{ m} = 2.244\\text{ m} \\approx 2.2\\text{ m}$.",
+            "(b) $N_{\\text{bp}} = \\dfrac{1.1\\text{ m}}{0.34\\times 10^{-9}\\text{ m}} \\approx 3.24\\times 10^9 \\approx 3.3\\times 10^9\\text{ bp}$ (consistent with NCERT's $2.2\\text{ m} \\leftrightarrow 6.6\\times 10^9\\text{ bp}$ benchmark, halving $2.2\\text{ m}$ gives $3.3\\times 10^9\\text{ bp}$)."
+          ],
+          "answer": "(a) $\\approx 2.2\\text{ m}$; (b) $\\approx 3.3\\times 10^9\\text{ bp}$."
+        },
+        {
+          "type": "example",
+          "title": "Chargaff base percentage & H-bond count",
+          "question": "A linear dsDNA molecule of $1000\\text{ bp}$ has $17\\%$ Cytosine. (a) Find the percentages of G, A, and T. (b) How many hydrogen bonds and phosphodiester bonds does it contain?",
+          "steps": [
+            "(a) By Chargaff's rule, $\\text{G} = \\text{C} = 17\\%$. Remaining $\\text{A} + \\text{T} = 100\\% - 34\\% = 66\\%$, so $\\text{A} = \\text{T} = 33\\%$.",
+            "(b) Of $1000\\text{ bp}$, $\\text{G}\\equiv\\text{C}$ pairs $= 34\\%$ of $1000 = 340\\text{ bp}$ and $\\text{A}=\\text{T}$ pairs $= 660\\text{ bp}$ (check: $\\text{C}$ is $340$ out of $2000$ total bases $= 17\\%$).",
+            "Hydrogen bonds $= (660\\times 2) + (340\\times 3) = 1320 + 1020 = 2340$.",
+            "Phosphodiester bonds in linear dsDNA $= 2(1000 - 1) = 1998$."
+          ],
+          "answer": "(a) $\\text{G}=17\\%$, $\\text{A}=33\\%$, $\\text{T}=33\\%$; (b) $2340$ H-bonds and $1998$ phosphodiester bonds."
+        }
+      ]
+    },
+    {
+      "id": "dna-packaging",
+      "title": "Packaging of DNA helix and chromatin",
+      "summary": "How 2.2 m of DNA fits inside a micrometre nucleus using nucleosomes, H1, NHC proteins, and chromatin states.",
+      "color": "mint",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A typical mammalian nucleus has a diameter of roughly $10^{-6}\\text{ m}$ ($1\\ \\mu\\text{m}$), yet it holds **$2.2\\text{ m}$ of DNA**—over two million times longer than the nucleus itself. Even E. coli, only $1\\text{--}2\\ \\mu\\text{m}$ wide, packs **$1.36\\text{ mm}$** of DNA (corresponding to $\\approx 4\\times 10^6\\text{ bp}$; NCERT cites $4.6\\times 10^6\\text{ bp}$ overall for E. coli)."
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "In prokaryotes (E. coli), there is no nuclear membrane, yet DNA is **not** scattered freely. ==Negatively charged DNA== is held together with **positively charged non-histone proteins** (and polyamines) in large loops inside the **nucleoid**. NEET traps flip the signs—never pick \"positively charged DNA with negatively charged proteins\"!"
+        },
+        {
+          "type": "text",
+          "text": "In **eukaryotes**, packaging is far more complex and relies on a set of positively charged, basic proteins called **histones**. A protein acquires its charge from the abundance of amino acid residues with charged side chains: histones are specifically rich in the basic amino acids ==lysine and arginine== (which carry positive charges in their side chains)."
+        },
+        {
+          "type": "definition",
+          "term": "Nucleosome",
+          "text": "Eight histone molecules—two copies each of **H2A, H2B, H3, and H4**—assemble into a positively charged **histone octamer**. The negatively charged DNA wraps around this octamer (about $1.75$ turns) to form a **nucleosome**, containing typically ==$200\\text{ bp}$ of DNA helix== ($\\approx 146\\text{ bp}$ on the core + linker DNA)."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/nucleosome-chromatin.webp",
+          "alt": "Diagram of a single nucleosome with DNA wrapped around a histone octamer and H1 histone, beside a beads-on-string chromatin view",
+          "caption": "NCERT Fig. 5.4: (a) Nucleosome with histone octamer core and H1 histone; (b) 'Beads-on-string' appearance of chromatin under the electron microscope."
+        },
+        {
+          "type": "text",
+          "text": "Nucleosomes form the repeating structural unit of **chromatin**—thread-like stained bodies seen in the nucleus. Under an electron microscope, nucleosomes on chromatin appear as **'beads-on-string'**. Histone **H1** binds where DNA enters and exits the core particle, sealing the octamer and promoting condensation into a thicker chromatin fibre."
+        },
+        {
+          "type": "formula",
+          "label": "Nucleosome count in mammalian DNA",
+          "tex": "N_{\\text{nucleosomes}} = \\frac{\\text{Total bp}}{200\\text{ bp/nucleosome}} = \\frac{6.6\\times 10^9}{200} = 3.3\\times 10^7",
+          "note": "Each nucleosome holds $200\\text{ bp}$ (not $400\\text{ bp}$)."
+        },
+        {
+          "type": "text",
+          "text": "Packaging chromatin at higher levels (such as metaphase chromosomes) requires an additional set of proteins collectively called **Non-histone Chromosomal (NHC) proteins**. In a typical interphase nucleus, chromatin exists in two transcriptionally distinct regions:"
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Euchromatin",
+            "points": [
+              "**Loosely packed** chromatin fibres",
+              "Stains **light** with nuclear dyes",
+              "==Transcriptionally active=="
+            ]
+          },
+          "right": {
+            "title": "Heterochromatin",
+            "points": [
+              "**Densely packed** chromatin fibres",
+              "Stains **dark** with nuclear dyes",
+              "==Transcriptionally inactive=="
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Chromosome classification by centromere position and special transcription puffs (PYQ links)",
+          "head": [
+            "Feature / Type",
+            "Centromere / Structure",
+            "Shape / Function"
+          ],
+          "rows": [
+            [
+              "**Metacentric**",
+              "Middle centromere; two equal arms",
+              "V-shaped during anaphase"
+            ],
+            [
+              "**Sub-metacentric**",
+              "Slightly away from middle; two unequal arms",
+              "L-shaped during anaphase"
+            ],
+            [
+              "**Acrocentric**",
+              "Close to one end; one extremely short, one very long arm",
+              "J-shaped during anaphase"
+            ],
+            [
+              "**Telocentric**",
+              "Terminal centromere at the tip",
+              "I-shaped during anaphase"
+            ],
+            [
+              "**Balbiani rings**",
+              "Unfolded DNA puffs on giant polytene chromosomes",
+              "Active sites of **RNA and protein synthesis**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search-genetic-material",
+      "title": "The search for genetic material",
+      "summary": "From Mendel and Meischer to Griffith's transformation, Avery-MacLeod-McCarty, and the unequivocal Hershey-Chase proof.",
+      "color": "yellow",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Even though **Meischer** discovered nuclein in **1869** and **Mendel** proposed his laws of inheritance in **1865**, it took until **1926**—building on **Walter Sutton**, **Thomas Hunt Morgan**, and others—for the quest to pinpoint the genetic material to narrow down to chromosomes. Early biochemists favoured proteins because $20$ amino acids seemed far more diverse than $4$ nucleotides. Three landmark experiments finally settled the debate in favour of DNA."
+        },
+        {
+          "type": "text",
+          "text": "**1. Griffith's Transforming Principle (1928):** **Frederick Griffith** worked with **Streptococcus pneumoniae** (pneumococcus, a spherical diplococcus), which forms two distinct colony types on culture plates: **S strain** (smooth, shiny colonies due to a **mucous/polysaccharide coat**, virulent—causes pneumonia) and **R strain** (rough colonies lacking the coat, non-virulent)."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/griffith-transformation.webp",
+          "alt": "Four experimental injections into mice showing S strain lethal, R strain harmless, heat-killed S harmless, and heat-killed S plus live R lethal",
+          "caption": "Griffith's 1928 experiment: live R bacteria were transformed into virulent S bacteria by a heat-stable 'transforming principle' from dead S cells."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**S strain (live)** $\\rightarrow$ Inject into mice $\\rightarrow$ **Mice die**.",
+            "**R strain (live)** $\\rightarrow$ Inject into mice $\\rightarrow$ **Mice live**.",
+            "**S strain (heat-killed)** $\\rightarrow$ Inject into mice $\\rightarrow$ **Mice live**.",
+            "**S strain (heat-killed) + R strain (live)** $\\rightarrow$ Inject into mice $\\rightarrow$ **Mice die**; Griffith recovered **living S bacteria** from the dead mice!"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Griffith concluded that some **'transforming principle'** transferred from the heat-killed S strain enabled live R bacteria to synthesise a smooth polysaccharide coat and become virulent—meaning the genetic material had moved. However, its biochemical identity remained unknown."
+        },
+        {
+          "type": "text",
+          "text": "**2. Biochemical Characterisation (1933–1944):** **Oswald Avery**, **Colin MacLeod**, and **Maclyn McCarty** purified proteins, DNA, and RNA from heat-killed S cells and tested which fraction transformed live R cells into S cells. ==Only DNA caused transformation==. Digestion with **proteases** or **RNases** did not stop transformation, whereas digestion with **DNase** completely inhibited transformation, proving DNA is the hereditary material—yet many biologists remained sceptical."
+        },
+        {
+          "type": "text",
+          "text": "**3. The Unequivocal Proof (1952):** **Alfred Hershey** and **Martha Chase** provided the ==unequivocal proof that DNA is the genetic material== using **bacteriophages** (specifically T2 phage, which infects E. coli). They exploited the elemental difference between DNA and protein: DNA contains **phosphorus** but no sulphur, whereas proteins contain **sulphur** (in cysteine and methionine) but no phosphorus."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/hershey-chase-experiment.webp",
+          "alt": "Side-by-side Hershey-Chase blender experiment comparing 35S-labelled protein coats in supernatant with 32P-labelled DNA in the bacterial pellet",
+          "caption": "NCERT Fig. 5.5: The Hershey-Chase experiment showing $^{32}\\text{P}$-labelled DNA entering E. coli cells (pellet) while $^{35}\\text{S}$-labelled protein coats remain outside (supernatant)."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Labelling**: One batch of phages was grown on medium containing radioactive phosphorus (**$^{32}\\text{P}$**) $\\rightarrow$ **radioactive DNA** (proteins unlabelled). A second batch was grown on radioactive sulphur (**$^{35}\\text{S}$**) $\\rightarrow$ **radioactive protein coat** (DNA unlabelled).",
+            "**Infection**: Radioactive phages were allowed to attach and infect E. coli bacteria.",
+            "**Blending**: As infection proceeded, viral coats were agitated off the bacterial surface in a blender.",
+            "**Centrifugation**: Spinning separated heavier infected bacterial cells into the **pellet** and lighter empty viral coats into the **supernatant**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "Result of Hershey and Chase: Bacteria infected with **$^{32}\\text{P}$-DNA phages** were radioactive (radioactivity in the **pellet**), whereas bacteria infected with **$^{35}\\text{S}$-protein phages** were non-radioactive (**$^{35}\\text{S}$** stayed in the **supernatant**). Therefore, ==DNA passed from virus to bacterium== and is the genetic material."
+        },
+        {
+          "type": "example",
+          "title": "NEET isotope-swap trap on Hershey-Chase",
+          "question": "If, hypothetically, DNA contained sulphur instead of phosphorus and proteins contained phosphorus instead of sulphur, what would Hershey and Chase have observed inside the bacterial pellet after centrifugation?",
+          "steps": [
+            "Only the genetic material (DNA) enters the bacterial cell; the protein coat stays outside in the supernatant.",
+            "Under the hypothetical swap, DNA carries radioactive sulphur ($^{35}\\text{S}$) and protein carries phosphorus ($^{32}\\text{P}$).",
+            "Hence radioactivity inside the bacterial pellet would be due to $^{35}\\text{S}$ (radioactive sulphur), while $^{32}\\text{P}$ would remain in the supernatant."
+          ],
+          "answer": "Radioactive sulphur ($^{35}\\text{S}$) in the bacterial cells (pellet), and no radioactive phosphorus in the bacterial cells."
+        }
+      ]
+    },
+    {
+      "id": "properties-genetic-material-rna-world",
+      "title": "Properties of genetic material, RNA world and central dogma",
+      "summary": "Four criteria of a genetic molecule, chemical stability of DNA vs RNA, RNA viruses and viroids, and the central dogma.",
+      "color": "lilac",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Both DNA and RNA can act as genetic material in nature—most organisms use DNA, whereas some viruses (such as **Tobacco Mosaic Virus**, **QB bacteriophage**, and **HIV**) use RNA. To serve as genetic material, a molecule must fulfil **four essential criteria**:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "It should be able to generate its replica (**replication**).",
+            "It should be **stable** chemically and structurally.",
+            "It should provide scope for slow changes (**mutation**) required for evolution.",
+            "It should be able to express itself in the form of **'Mendelian characters'**."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Because of **base complementarity**, both DNA and RNA can direct their own duplication (proteins fail this first criterion). Stability is crucial so genetic material does not break down with age, physiology, or environmental change—remember **Griffith's** experiment, where heat killed the bacteria but left the transforming DNA intact!"
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Why DNA is better for storage",
+            "points": [
+              "Lacks the reactive $2'\\text{-OH}$ group; chemically much **more stable**",
+              "Presence of **Thymine** instead of Uracil adds extra stability and lets repair enzymes spot $\\text{C}\\rightarrow\\text{U}$ deamination",
+              "Double-stranded complementary strands resist damage by evolving **DNA repair mechanisms**"
+            ]
+          },
+          "right": {
+            "title": "Why RNA mutates and expresses faster",
+            "points": [
+              "Reactive **$2'\\text{-OH}$** group at every nucleotide makes RNA **labile and easily degradable**",
+              "RNA is catalytic (**ribozyme**), making it chemically reactive and unstable",
+              "**Mutates at a faster rate** (RNA viruses with short lifespans evolve rapidly); codes **directly** for protein synthesis"
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "Summary rule of NCERT Section 5.2.2: ==DNA is preferred for storage of genetic information== because it is more stable, whereas ==RNA is better for transmission of genetic information== because it directly codes for protein synthesis."
+        },
+        {
+          "type": "text",
+          "text": "**RNA World (NCERT 5.3):** Evidence indicates **RNA was the first genetic material**. Essential life processes—metabolism, translation, and splicing—evolved around RNA. Early RNA acted both as **genetic material** and as a **catalyst** for key biochemical reactions. Because RNA was reactive and unstable, **DNA evolved from RNA** with chemical modifications (loss of $2'\\text{-OH}$, $\\text{U}\\rightarrow\\text{T}$, double-stranded repair) that made it more stable."
+        },
+        {
+          "type": "definition",
+          "term": "Central Dogma of Molecular Biology",
+          "text": "Proposed by **Francis Crick**, the Central Dogma states that genetic information flows unidirectionally ==from DNA to RNA to protein== ($\\text{DNA} \\rightarrow \\text{mRNA} \\rightarrow \\text{protein}$), with DNA also replicating itself."
+        },
+        {
+          "type": "formula",
+          "label": "Central Dogma pathway",
+          "tex": "\\text{DNA} \\xrightarrow{\\text{transcription}} \\text{mRNA} \\xrightarrow{\\text{translation}} \\text{Protein}",
+          "note": "DNA also undergoes self-replication; retroviruses reverse the first arrow."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/central-dogma.webp",
+          "alt": "Central Dogma flow from DNA to mRNA to protein with DNA self-replication loop and reverse transcription arrow from RNA to DNA",
+          "caption": "Central Dogma of Molecular Biology (Francis Crick) along with its viral exception: reverse transcription in retroviruses such as HIV."
+        },
+        {
+          "type": "callout",
+          "kind": "pyq",
+          "text": "Exception to unidirectional Central Dogma: **retroviruses** such as **HIV** carry an RNA genome and use **reverse transcriptase** to synthesise DNA from RNA (**reverse transcription** / Teminism). Also recall two NEET viral facts: **TMV** has a coiled ssRNA inside protein capsomeres, whereas **viroids** consist of **free low-molecular-weight RNA without any protein coat**, and viruses carry **either** DNA **or** RNA (never both) inside a protein coat."
+        }
+      ]
+    },
+    {
+      "id": "semiconservative-replication",
+      "title": "Semiconservative DNA replication and experimental proof",
+      "summary": "Watson-Crick copying scheme, Meselson-Stahl CsCl density gradient experiment, Taylor's Vicia faba proof, and cell-cycle timing.",
+      "color": "peach",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "When Watson and Crick proposed the double helix in 1953, they immediately spotted its copying mechanism: the two strands separate and each acts as a template for building a new complementary strand. After replication, each daughter DNA molecule retains **one parental strand and one newly synthesised strand**—this scheme is called **semiconservative DNA replication**."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/semiconservative-replication-model.webp",
+          "alt": "Watson and Crick semiconservative replication model showing separation of parental strands and synthesis of one new strand on each template",
+          "caption": "NCERT Fig. 5.6: Watson and Crick model for semiconservative DNA replication."
+        },
+        {
+          "type": "text",
+          "text": "**Meselson and Stahl's Experiment (1958):** **Matthew Meselson** and **Franklin Stahl** first proved semiconservative replication experimentally in the bacterium **Escherichia coli** (which divides every **$20\\text{ minutes}$**):"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "They grew E. coli for many generations in a medium containing **$^{15}\\text{NH}_4\\text{Cl}$** as the sole nitrogen source ($^{15}\\text{N}$ is a ==heavy non-radioactive isotope== of nitrogen), so $^{15}\\text{N}$ became incorporated into both strands of DNA (**heavy DNA**, $^{15}\\text{N}/^{15}\\text{N}$).",
+            "They transferred these cells to a medium with normal **$^{14}\\text{NH}_4\\text{Cl}$** (**light** nitrogen) and collected samples at intervals.",
+            "Extracted DNA was spun in **caesium chloride ($\\text{CsCl}$) equilibrium density gradient centrifugation** to separate heavy, hybrid, and light DNA molecules by density."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/meselson-stahl-experiment.webp",
+          "alt": "Meselson and Stahl density gradient bands across 0, 20, and 40 minutes showing transition from heavy to hybrid to equal hybrid and light bands",
+          "caption": "NCERT Fig. 5.7: Meselson and Stahl's experiment in E. coli showing heavy ($0\\text{ min}$), hybrid ($20\\text{ min}$), and $50\\%$ hybrid $+\\ 50\\%$ light ($40\\text{ min}$) DNA bands."
+        },
+        {
+          "type": "table",
+          "caption": "Meselson-Stahl results across generations in 14N medium (starting from 1 heavy 15N/15N DNA molecule)",
+          "head": [
+            "Time (Generation)",
+            "Total dsDNA",
+            "Heavy : Hybrid : Light",
+            "What it proves"
+          ],
+          "rows": [
+            [
+              "$0\\text{ min}$ (Gen 0)",
+              "$1$",
+              "$1 : 0 : 0$",
+              "Baseline heavy DNA"
+            ],
+            [
+              "$20\\text{ min}$ (Gen I)",
+              "$2$",
+              "$0 : 2 : 0$ ($100\\%$ hybrid)",
+              "Rules out conservative mode"
+            ],
+            [
+              "$40\\text{ min}$ (Gen II)",
+              "$4$",
+              "$0 : 2 : 2$ ($50\\%$ hybrid, $50\\%$ light)",
+              "Rules out dispersive mode; confirms semiconservative mode"
+            ],
+            [
+              "$60\\text{ min}$ (Gen III)",
+              "$8$",
+              "$0 : 2 : 6$ ($25\\%$ hybrid, $75\\%$ light)",
+              "Hybrid count always stays $2$"
+            ],
+            [
+              "$80\\text{ min}$ (Gen IV)",
+              "$16$",
+              "$0 : 2 : 14$ ($12.5\\%$ hybrid, $87.5\\%$ light)",
+              "NCERT 80-min problem ($1:7$ ratio)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Meselson-Stahl isotope distribution after n generations in 14N",
+          "tex": "\\begin{gathered}N_{\\text{total}} = N_0 \\cdot 2^n \\\\[4pt] N_{\\text{hybrid}\\,(15/14)} = 2 N_0 \\\\[4pt] N_{\\text{light}\\,(14/14)} = N_0(2^n - 2)\\end{gathered}",
+          "where": [
+            {
+              "symbol": "N_0",
+              "meaning": "initial number of heavy ($^{15}\\text{N}/^{15}\\text{N}$) dsDNA molecules or cells"
+            },
+            {
+              "symbol": "n",
+              "meaning": "number of generations in $^{14}\\text{N}$ medium ($n \\ge 1$)"
+            }
+          ],
+          "note": "Heavy ($^{15}\\text{N}/^{15}\\text{N}$) DNA $= 0$ for all $n \\ge 1$. At the **strand level**, total single strands $= 2N_0 \\cdot 2^n$, while original $^{15}\\text{N}$ strands stay constant at $2N_0$ (fraction $1/2^n$, vs hybrid dsDNA fraction $1/2^{n-1}$)."
+        },
+        {
+          "type": "text",
+          "text": "**Eukaryotic proof (1958):** **Taylor** and colleagues demonstrated semiconservative chromosome replication in root tip cells of **Vicia faba** (faba beans) using **radioactive thymidine** ($^3\\text{H}$-thymidine)."
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "**When does DNA replicate?** In **eukaryotes**, DNA replication occurs during the **S phase** of interphase (DNA content doubles from $2\\text{C}$ to $4\\text{C}$, while chromosome number remains $2n$; $\\text{G}_1$ precedes S-phase without DNA replication, and a stalled fork activates the **$\\text{G}_2/\\text{M}$ checkpoint**). Replication and cell division must stay coordinated—a failure in cell division after DNA replication results in **polyploidy**. Similarly, human morula cells have nearly the same cytoplasm as the zygote but far more DNA due to repeated S phases. In **bacteria**, DNA replicates **prior to binary fission**, assisted by **mesosomes** (extensions of the bacterial plasma membrane that aid DNA replication and cell-wall formation)."
+        },
+        {
+          "type": "example",
+          "title": "Counting cells free from 15N",
+          "question": "Ten E. coli cells containing purely $^{15}\\text{N}$-labelled dsDNA are transferred to $^{14}\\text{N}$ medium and incubated for $60\\text{ minutes}$. How many cells will have DNA completely free from $^{15}\\text{N}$?",
+          "steps": [
+            "Generation time of E. coli $= 20\\text{ min}$, so in $60\\text{ min}$ there are $n = 60/20 = 3$ generations.",
+            "Total cells after $3$ generations $= 10 \\times 2^3 = 80\\text{ cells}$.",
+            "Number of cells retaining a hybrid $^{15}\\text{N}/^{14}\\text{N}$ DNA molecule $= 2 \\times 10 = 20\\text{ cells}$.",
+            "Cells completely free from $^{15}\\text{N}$ ($^{14}\\text{N}/^{14}\\text{N}$ only) $= 80 - 20 = 60\\text{ cells}$."
+          ],
+          "answer": "$60\\text{ cells}$ ($75\\%$ of the population)."
+        }
+      ]
+    },
+    {
+      "id": "replication-machinery",
+      "title": "DNA replication machinery, enzymes and the replication fork",
+      "summary": "Origin of replication, dNTP dual role, 5' to 3' DNA polymerase speed, and continuous vs discontinuous synthesis.",
+      "color": "pink",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "DNA replication in living cells requires an origin of replication, activated building blocks, and a coordinated set of enzymes working at high speed and extraordinary accuracy—because even a rare mistake can cause a mutation."
+        },
+        {
+          "type": "definition",
+          "term": "Origin of replication (ori)",
+          "text": "A specific DNA sequence in a chromosome or plasmid where replication initiates. It ==controls the copy number== of linked DNA; an alien piece of DNA lacking an **ori** cannot multiply independently in a host unless it **integrates into the host genome** and replicates along with host DNA (prokaryotes typically have a single **ori**, whereas eukaryotes have multiple **ori** sites per chromosome)."
+        },
+        {
+          "type": "text",
+          "text": "The main polymerising enzyme is **DNA-dependent DNA polymerase**, which uses a DNA template to polymerise deoxynucleotides. **Deoxyribonucleoside triphosphates (dNTPs)**—dATP, dGTP, dCTP, dTTP—serve a ==dual purpose==: (1) they act as **substrates** for chain elongation, and (2) they provide **energy** for polymerisation through their two terminal high-energy phosphates (just like ATP)."
+        },
+        {
+          "type": "formula",
+          "label": "Average polymerisation rate in E. coli",
+          "tex": "v_{\\text{pol}} \\approx \\frac{4.6\\times 10^6\\text{ bp}}{2 \\times (18 \\times 60\\text{ s})} \\approx 2130\\text{ bp s}^{-1} \\approx 2000\\text{ bp s}^{-1}",
+          "note": "NCERT benchmark: E. coli ($4.6\\times 10^6\\text{ bp}$) completes replication in **$18\\text{ minutes}$** via **two bidirectional forks** (the factor of $2$ in the denominator, each copying half the circular chromosome), giving an average rate of **$\\approx 2000\\text{ bp s}^{-1}$**."
+        },
+        {
+          "type": "text",
+          "text": "Long DNA helices cannot separate along their entire length at once because the energy required would be enormous. Instead, replication opens only a small Y-shaped region called the **replication fork**. Crucially, DNA-dependent DNA polymerases can catalyse polymerisation in **only one direction: $5'\\rightarrow 3'$** (reading the template $3'\\rightarrow 5'$), which creates asymmetry at the fork:"
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/replication-fork.webp",
+          "alt": "Y-shaped replication fork showing continuous leading strand synthesis toward the fork and discontinuous Okazaki fragments away from the fork",
+          "caption": "NCERT Fig. 5.8: Replicating fork showing continuous synthesis on the $3'\\rightarrow 5'$ template and discontinuous Okazaki fragments on the $5'\\rightarrow 3'$ template."
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Leading strand (on $3'\\rightarrow 5'$ template)",
+            "points": [
+              "Synthesis is **continuous**",
+              "Grows $5'\\rightarrow 3'$ **towards** the moving replication fork",
+              "Needs only **one** RNA primer at the start"
+            ]
+          },
+          "right": {
+            "title": "Lagging strand (on $5'\\rightarrow 3'$ template)",
+            "points": [
+              "Synthesis is **discontinuous** in short **Okazaki fragments**",
+              "Grows $5'\\rightarrow 3'$ **away from** the replication fork",
+              "Needs a new RNA primer per fragment; joined later by **DNA ligase**"
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Enzymes and proteins of DNA replication (NCERT + coaching detail)",
+          "head": [
+            "Enzyme / Protein",
+            "Role at the replication fork"
+          ],
+          "rows": [
+            [
+              "**DNA helicase**",
+              "Unwinds the DNA double helix by breaking hydrogen bonds"
+            ],
+            [
+              "**Topoisomerase (DNA gyrase)**",
+              "Relieves torsional strain / supercoiling ahead of the fork"
+            ],
+            [
+              "**SSBPs** (Single-Stranded Binding Proteins)",
+              "Stabilise separated single-stranded templates and prevent re-annealing"
+            ],
+            [
+              "**Primase** (RNA polymerase)",
+              "Synthesises short **RNA primer** providing a free $3'\\text{-OH}$"
+            ],
+            [
+              "**DNA-dependent DNA polymerase** (Pol III / Pol I)",
+              "In prokaryotes, Pol III elongates DNA strictly $5'\\rightarrow 3'$ and proofreads ($3'\\rightarrow 5'$ exonuclease); Pol I removes RNA primers and fills gaps"
+            ],
+            [
+              "**DNA ligase**",
+              "Joins Okazaki fragments by sealing phosphodiester nicks"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "DNA polymerase can **never** start a new strand from scratch (de novo) and can **never** polymerise $3'\\rightarrow 5'$. Both leading and lagging strands are synthesised strictly **$5'\\rightarrow 3'$**; only their direction relative to fork movement differs!"
+        }
+      ]
+    },
+    {
+      "id": "transcription-unit",
+      "title": "Transcription unit, strand polarity and gene architecture",
+      "summary": "Promoter, structural gene, terminator, template vs coding strand conversions, cistrons, and split genes.",
+      "color": "sky",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Transcription",
+          "text": "The process of copying genetic information from ==one strand of DNA into RNA==, governed by complementarity except that **Adenine** on DNA pairs with **Uracil** (instead of Thymine) in RNA."
+        },
+        {
+          "type": "text",
+          "text": "Why are **both strands of DNA not copied** during transcription? NCERT gives two exact reasons: (1) if both strands acted as templates, they would produce two RNA molecules with different sequences, coding for two completely different proteins and complicating genetic information transfer; (2) the two complementary RNA strands would base-pair to form **double-stranded RNA (dsRNA)**, preventing RNA from being translated into protein."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/transcription-unit.webp",
+          "alt": "Linear schematic of a transcription unit with promoter at 5' upstream end, structural gene in middle, and terminator at 3' downstream end",
+          "caption": "NCERT Fig. 5.9: Schematic structure of a transcription unit (positions $5'$ upstream and $3'$ downstream are defined with respect to the **coding strand**)."
+        },
+        {
+          "type": "text",
+          "text": "A **transcription unit** in DNA is defined primarily by **three regions**: a **promoter**, the **structural gene**, and a **terminator** (an inducer is **not** part of a transcription unit). Because **DNA-dependent RNA polymerase** catalyses polymerisation in only one direction—**$5'\\rightarrow 3'$**—the two DNA strands take opposite roles:"
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Template strand ($3'\\rightarrow 5'$)",
+            "points": [
+              "Read by RNA polymerase from **$3'$ to $5'$**",
+              "Directly copied into complementary RNA",
+              "Promoter sits at its **$3'$-end**"
+            ]
+          },
+          "right": {
+            "title": "Coding strand ($5'\\rightarrow 3'$)",
+            "points": [
+              "Does **not** code for RNA (not copied)",
+              "Sequence is **identical to the RNA** (with $\\text{T}\\rightarrow\\text{U}$)",
+              "Promoter sits at its **$5'$-end (upstream)**; terminator at **$3'$-end (downstream)**"
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "The **promoter** is located towards the **$5'$-end (upstream)** of the **coding strand** and provides the binding site for RNA polymerase (such as the **Pribnow box** at $-10$ in prokaryotes and the **TATA / Hogness box** in eukaryotes). ==It is the presence of a promoter that defines the template and coding strands==; switching the promoter with the terminator reverses which strand is template and which is coding."
+        },
+        {
+          "type": "callout",
+          "kind": "trick",
+          "text": "**5-second NEET strand shortcut:** Given the **$5'\\rightarrow 3'$ coding strand**, simply swap **$\\text{T} \\rightarrow \\text{U}$** with the **same $5'\\rightarrow 3'$ polarity** to get the mRNA! Given the **$3'\\rightarrow 5'$ template strand**, take its complement ($\\text{A}\\rightarrow\\text{U}$, $\\text{T}\\rightarrow\\text{A}$, $\\text{G}\\rightarrow\\text{C}$, $\\text{C}\\rightarrow\\text{G}$) and flip polarity to **$5'\\rightarrow 3'$**. (If a question gives an unpolarised DNA template without $5'/3'$ labels and asks for the complementary RNA sequence, directly substitute $\\text{A}\\rightarrow\\text{U}, \\text{T}\\rightarrow\\text{A}, \\text{G}\\rightarrow\\text{C}, \\text{C}\\rightarrow\\text{G}$.)"
+        },
+        {
+          "type": "example",
+          "title": "Converting DNA strands to mRNA sequence",
+          "question": "A DNA segment has template strand $3'\\text{-TACCGTAGCTAGTTCATT-}5'$. Write (a) the coding strand sequence and (b) the transcribed mRNA sequence with polarities.",
+          "steps": [
+            "(a) Coding strand is complementary to template ($\\text{T}\\leftrightarrow\\text{A}$, $\\text{C}\\leftrightarrow\\text{G}$) and antiparallel: $5'\\text{-ATGGCATCGATCAAGTAA-}3'$.",
+            "(b) Reading template $3'\\rightarrow 5'$ with $\\text{A}\\rightarrow\\text{U}$ gives mRNA: $5'\\text{-AUGGCAUCGAUCAAGUAA-}3'$.",
+            "Cross-check: replacing $\\text{T}$ with $\\text{U}$ in the $5'\\rightarrow 3'$ coding strand yields the exact same mRNA sequence."
+          ],
+          "answer": "Coding strand: $5'\\text{-ATGGCATCGATCAAGTAA-}3'$; mRNA: $5'\\text{-AUGGCAUCGAUCAAGUAA-}3'$."
+        },
+        {
+          "type": "text",
+          "text": "**Transcription Unit and the Gene (NCERT 5.5.2):** A **gene** is the functional unit of inheritance, though sequences coding for tRNA or rRNA also qualify as genes. A **cistron** is defined as a segment of DNA coding for a polypeptide (the structural gene equivalent; compare with **muton**, unit of mutation, and **recon**, unit of recombination). **Regulatory sequences** do not code for any RNA or protein, yet they affect inheritance and are sometimes loosely termed regulatory genes."
+        },
+        {
+          "type": "panels",
+          "title": "Gene organisation: prokaryotes vs eukaryotes",
+          "items": [
+            {
+              "title": "Polycistronic (mostly prokaryotes)",
+              "points": [
+                "One transcription unit carries **multiple structural genes**",
+                "Example: bacterial lac operon ($z, y, a$)"
+              ],
+              "icon": "plug",
+              "color": "mint"
+            },
+            {
+              "title": "Monocistronic (mostly eukaryotes)",
+              "points": [
+                "One transcription unit codes for **one polypeptide**",
+                "Coding sequences are **split** (interrupted)"
+              ],
+              "icon": "leaf",
+              "color": "sky"
+            },
+            {
+              "title": "Exons vs Introns",
+              "points": [
+                "**Exons**: expressed sequences appearing in mature RNA",
+                "**Introns**: intervening non-coding sequences removed by splicing"
+              ],
+              "icon": "atom",
+              "color": "peach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcription-prokaryotes-eukaryotes",
+      "title": "Types of RNA and transcription in bacteria vs eukaryotes",
+      "summary": "Roles of mRNA, tRNA, rRNA; bacterial sigma/rho transcription; and eukaryotic RNA polymerases I, II, III and hnRNA processing.",
+      "color": "mint",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In bacteria, **three major types of RNA**—**mRNA, tRNA, and rRNA**—are all required to synthesise a protein in a cell (**siRNA** is involved in gene silencing and is **not** required for protein synthesis). Among cellular RNAs, ==rRNA is the most abundant== (~$80\\%$), followed by tRNA (~$10\\text{--}15\\%$) and mRNA (~$5\\%$)."
+        },
+        {
+          "type": "panels",
+          "title": "The three protein-synthesis RNAs",
+          "items": [
+            {
+              "title": "mRNA (Messenger RNA)",
+              "points": [
+                "Provides the **template** carrying codons for amino acids",
+                "Least abundant and shortest-lived"
+              ],
+              "icon": "cable",
+              "color": "sky"
+            },
+            {
+              "title": "tRNA (Transfer RNA)",
+              "points": [
+                "Adapter molecule; **brings amino acids** and **reads the genetic code**"
+              ],
+              "icon": "plug",
+              "color": "yellow"
+            },
+            {
+              "title": "rRNA (Ribosomal RNA)",
+              "points": [
+                "Plays **structural and catalytic (ribozyme)** roles during translation",
+                "**Most abundant RNA** in animal cells"
+              ],
+              "icon": "atom",
+              "color": "pink"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Transcription in Bacteria:** A ==single DNA-dependent RNA polymerase== catalyses the transcription of **all** types of RNA in bacteria, and it also **facilitates the opening of the DNA helix** during transcription (do not confuse this with helicase in replication!). By itself, the core RNA polymerase is **only capable of catalysing elongation**; it associates transiently with accessory factors to alter specificity and complete **initiation, elongation, and termination**:"
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/prokaryotic-transcription.webp",
+          "alt": "Three-stage bacterial transcription showing initiation with sigma factor, elongation by RNA polymerase, and termination with rho factor",
+          "caption": "NCERT Fig. 5.10: Process of transcription in bacteria: initiation ($\\sigma$ factor), elongation (core RNA polymerase), and termination ($\\rho$ factor)."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Initiation**: Core RNA polymerase associates transiently with the **initiation factor $\\sigma$ (sigma)** to recognise and bind the promoter.",
+            "**Elongation**: RNA polymerase alone (without $\\sigma$) uses **ribonucleoside triphosphates (rNTPs)** as substrates and polymerises $5'\\rightarrow 3'$, keeping only a short stretch of RNA bound to the enzyme.",
+            "**Termination**: Reaching the terminator, RNA polymerase associates transiently with the **termination factor $\\rho$ (rho)**; both nascent RNA and the enzyme fall off."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "In bacteria, **transcription and translation are coupled** (translation begins even before mRNA is fully transcribed) for two NCERT reasons: (1) bacterial mRNA needs **no processing** to become active, and (2) both processes occur in the **same compartment** with no separation between cytosol and nucleus."
+        },
+        {
+          "type": "text",
+          "text": "**Transcription in Eukaryotes** has **two extra complexities** absent in bacteria: a **division of labour among three nuclear RNA polymerases** (in addition to the RNA polymerase present inside mitochondria and chloroplasts), and **post-transcriptional processing** inside the **nucleus**."
+        },
+        {
+          "type": "table",
+          "caption": "Division of labour among eukaryotic nuclear RNA polymerases",
+          "head": [
+            "Enzyme",
+            "Site",
+            "Products transcribed"
+          ],
+          "rows": [
+            [
+              "**RNA Polymerase I**",
+              "**Nucleolus** (non-membranous; larger in active protein-synthesising cells)",
+              "**rRNAs**: **$28\\text{S}$, $18\\text{S}$, and $5.8\\text{S}$**"
+            ],
+            [
+              "**RNA Polymerase II**",
+              "Nucleoplasm",
+              "Precursor of mRNA (**hnRNA** — heterogeneous nuclear RNA)"
+            ],
+            [
+              "**RNA Polymerase III**",
+              "Nucleoplasm",
+              "**tRNA**, **$5\\text{S rRNA}$**, and **snRNAs** (small nuclear RNAs)"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Eukaryotic RNA Polymerases I, II, III",
+          "key": "1 Ribosome, 2 Messenger, 3 Tiny RNAs",
+          "expansion": "Pol **I** $\\rightarrow$ **r**RNA ($28\\text{S}, 18\\text{S}, 5.8\\text{S}$) · Pol **II** $\\rightarrow$ hn**RNA** (**m**RNA precursor) · Pol **III** $\\rightarrow$ **t**RNA, $5\\text{S}$ rRNA, **s**nRNAs",
+          "color": "lilac"
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/eukaryotic-transcription-splicing.webp",
+          "alt": "Eukaryotic hnRNA processing showing 5' methyl-guanosine capping, 3' poly-A tailing, and spliceosome removal of introns",
+          "caption": "NCERT Fig. 5.11: Eukaryotic post-transcriptional processing inside the nucleus: capping ($5'$), poly-A tailing ($3'$), and splicing of introns."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Capping**: An unusual nucleotide, **methyl guanosine triphosphate ($\\text{m}^7\\text{Gppp}$)**, is added to the **$5'$-end** of hnRNA.",
+            "**Tailing (Polyadenylation)**: **$200\\text{--}300$ adenylate (A) residues** are added to the **$3'$-end** in a **template-independent** manner.",
+            "**Splicing**: Non-coding **introns** are removed and coding **exons** are joined in a defined order by **spliceosomes** (made of **snRNPs** + proteins; ==spliceosomes are absent in bacteria==). The split-gene arrangement represents an ancient feature, and splicing reflects the dominance of the **RNA world**."
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Prokaryotic transcription",
+            "points": [
+              "**One** RNA polymerase for all RNAs",
+              "Uses $\\sigma$ (initiation) and $\\rho$ (termination)",
+              "No introns or spliceosomes; no capping/tailing",
+              "**Coupled** with translation in cytosol"
+            ]
+          },
+          "right": {
+            "title": "Eukaryotic transcription",
+            "points": [
+              "**Three** nuclear RNA polymerases (I, II, III) + organellar",
+              "Promoter elements like **TATA box**",
+              "Requires **capping, tailing, and splicing** inside the nucleus **before** export (pre-mRNA is not transported to cytoplasm prior to splicing)",
+              "Mature mRNA exits through **nuclear pores** (which allow bidirectional passage of RNA and proteins)"
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "Watch two classic NEET traps: (1) **$\\rho$ (rho)** factor **terminates** bacterial transcription, whereas **$\\sigma$ (sigma)** **initiates** it; (2) **$5\\text{S rRNA}$** is transcribed by **RNA polymerase III**, even though $28\\text{S}$, $18\\text{S}$, and $5.8\\text{S}$ rRNAs are transcribed by RNA polymerase I!"
+        }
+      ]
+    },
+    {
+      "id": "genetic-code-mutations",
+      "title": "Genetic code, mutations and tRNA as the adapter",
+      "summary": "Cracking the triplet code, full 64-codon tables, salient features, point and frameshift mutations, and tRNA adapter geometry.",
+      "color": "yellow",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Deciphering how $4$ nucleic acid bases specify $20$ amino acids required physicists, organic chemists, and biochemists:"
+        },
+        {
+          "type": "panels",
+          "title": "Pioneers who cracked the genetic code",
+          "items": [
+            {
+              "title": "George Gamow",
+              "points": [
+                "Physicist; argued a **triplet** code ($4^3 = 64$) is needed since $4^1=4$ and $4^2=16 < 20$"
+              ],
+              "icon": "calculator",
+              "color": "sky"
+            },
+            {
+              "title": "Har Gobind Khorana",
+              "points": [
+                "Chemical synthesis of RNA molecules with defined base **homopolymers and copolymers**"
+              ],
+              "icon": "flask",
+              "color": "mint"
+            },
+            {
+              "title": "Marshall Nirenberg",
+              "points": [
+                "**Cell-free system** for protein synthesis; deciphered first codon ($\\text{UUU} = \\text{Phe}$)"
+              ],
+              "icon": "zap",
+              "color": "peach"
+            },
+            {
+              "title": "Severo Ochoa enzyme",
+              "points": [
+                "**Polynucleotide phosphorylase**: polymerises RNA in a **template-independent** manner"
+              ],
+              "icon": "atom",
+              "color": "lilac"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "NCERT Table 5.1 (Part A): Codons with second base U or C (read 5' to 3')",
+          "head": [
+            "1st",
+            "2nd = U",
+            "2nd = C",
+            "3rd"
+          ],
+          "rows": [
+            [
+              "U",
+              "UUU (Phe)",
+              "UCU (Ser)",
+              "U"
+            ],
+            [
+              "U",
+              "UUC (Phe)",
+              "UCC (Ser)",
+              "C"
+            ],
+            [
+              "U",
+              "UUA (Leu)",
+              "UCA (Ser)",
+              "A"
+            ],
+            [
+              "U",
+              "UUG (Leu)",
+              "UCG (Ser)",
+              "G"
+            ],
+            [
+              "C",
+              "CUU (Leu)",
+              "CCU (Pro)",
+              "U"
+            ],
+            [
+              "C",
+              "CUC (Leu)",
+              "CCC (Pro)",
+              "C"
+            ],
+            [
+              "C",
+              "CUA (Leu)",
+              "CCA (Pro)",
+              "A"
+            ],
+            [
+              "C",
+              "CUG (Leu)",
+              "CCG (Pro)",
+              "G"
+            ],
+            [
+              "A",
+              "AUU (Ile)",
+              "ACU (Thr)",
+              "U"
+            ],
+            [
+              "A",
+              "AUC (Ile)",
+              "ACC (Thr)",
+              "C"
+            ],
+            [
+              "A",
+              "AUA (Ile)",
+              "ACA (Thr)",
+              "A"
+            ],
+            [
+              "A",
+              "**AUG (Met, Start)**",
+              "ACG (Thr)",
+              "G"
+            ],
+            [
+              "G",
+              "GUU (Val)",
+              "GCU (Ala)",
+              "U"
+            ],
+            [
+              "G",
+              "GUC (Val)",
+              "GCC (Ala)",
+              "C"
+            ],
+            [
+              "G",
+              "GUA (Val)",
+              "GCA (Ala)",
+              "A"
+            ],
+            [
+              "G",
+              "GUG (Val)",
+              "GCG (Ala)",
+              "G"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "NCERT Table 5.1 (Part B): Codons with second base A or G (read 5' to 3')",
+          "head": [
+            "1st",
+            "2nd = A",
+            "2nd = G",
+            "3rd"
+          ],
+          "rows": [
+            [
+              "U",
+              "UAU (Tyr)",
+              "UGU (Cys)",
+              "U"
+            ],
+            [
+              "U",
+              "UAC (Tyr)",
+              "UGC (Cys)",
+              "C"
+            ],
+            [
+              "U",
+              "**UAA (Stop)**",
+              "**UGA (Stop)**",
+              "A"
+            ],
+            [
+              "U",
+              "**UAG (Stop)**",
+              "**UGG (Trp)**",
+              "G"
+            ],
+            [
+              "C",
+              "CAU (His)",
+              "CGU (Arg)",
+              "U"
+            ],
+            [
+              "C",
+              "CAC (His)",
+              "CGC (Arg)",
+              "C"
+            ],
+            [
+              "C",
+              "CAA (Gln)",
+              "CGA (Arg)",
+              "A"
+            ],
+            [
+              "C",
+              "CAG (Gln)",
+              "CGG (Arg)",
+              "G"
+            ],
+            [
+              "A",
+              "AAU (Asn)",
+              "AGU (Ser)",
+              "U"
+            ],
+            [
+              "A",
+              "AAC (Asn)",
+              "AGC (Ser)",
+              "C"
+            ],
+            [
+              "A",
+              "AAA (Lys)",
+              "AGA (Arg)",
+              "A"
+            ],
+            [
+              "A",
+              "AAG (Lys)",
+              "AGG (Arg)",
+              "G"
+            ],
+            [
+              "G",
+              "GAU (Asp)",
+              "GGU (Gly)",
+              "U"
+            ],
+            [
+              "G",
+              "GAC (Asp)",
+              "GGC (Gly)",
+              "C"
+            ],
+            [
+              "G",
+              "GAA (Glu)",
+              "GGA (Gly)",
+              "A"
+            ],
+            [
+              "G",
+              "GAG (Glu)",
+              "GGG (Gly)",
+              "G"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Triplet**: Out of $64$ codons, **$61$** code for amino acids and **$3$ stop (nonsense/termination) codons** (**UAA** Ochre, **UAG** Amber, **UGA** Opal) do **not** code for any amino acid.",
+            "**Unambiguous and specific**: One codon specifies ==only one amino acid== (never two different amino acids).",
+            "**Degenerate (redundant)**: Most amino acids are coded by more than one codon (exceptions: **AUG** for Met and **UGG** for Trp have only $1$ codon each; **Leu, Ser, Arg** have $6$ codons each; **Ile** has $3$). Wobble base pairing at the $3'$ codon base ($5'$ anticodon base) lets one tRNA recognise multiple synonymous codons.",
+            "**Commaless and non-overlapping**: Codons are read in mRNA in a contiguous fashion without any punctuation or overlap.",
+            "**Nearly universal**: From bacteria to humans, $\\text{UUU}$ codes for Phenylalanine—which is why bacteria can produce **human insulin** via recombinant DNA technology! Minor exceptions occur in **mitochondrial codons** and some **protozoans**.",
+            "**Dual role of AUG**: **AUG** codes for **Methionine (Met)** and acts as the **initiator (starter) codon**."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Mutations and the Genetic Code (NCERT 5.6.1):** Mutations (induced by mutagens like UV or gamma rays, or occurring spontaneously) generate new **alleles** (different molecular forms of a gene), while chromosomal aberrations are commonly observed in cancer cells. Even a single base-pair change causes mutation:"
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Point mutation",
+            "points": [
+              "Change of a **single base pair**",
+              "Example: **Sickle-cell anaemia** ($\\beta$-globin DNA coding strand $\\text{GAG}\\rightarrow\\text{GTG}$, template strand $\\text{CTC}\\rightarrow\\text{CAC}$, giving mRNA codon $\\text{GAG}\\rightarrow\\text{GUG}$)",
+              "Substitutes **Glutamic acid (Glu)** with **Valine (Val)** at position $6$"
+            ]
+          },
+          "right": {
+            "title": "Frameshift mutation",
+            "points": [
+              "Insertion or deletion of **$1$ or $2$ bases** alters the **reading frame** from that point onward",
+              "Insertion or deletion of **$3$ bases (or multiples of $3$)** adds or removes amino acids **without** shifting the reading frame"
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "Frameshift codon calculation",
+          "question": "An mRNA coding region has $900$ bases ($300$ codons for $300$ amino acids). If the base at position $751$ is deleted, leaving $899$ bases, how many codons will be altered?",
+          "steps": [
+            "Bases $1$ to $750$ form $750 / 3 = 250$ complete codons before the deletion and remain unchanged.",
+            "From position $751$ onward, the remaining $300 - 250 = 50$ codons lose their reading frame and are altered."
+          ],
+          "answer": "$50$ codons are altered."
+        },
+        {
+          "type": "text",
+          "text": "**tRNA — The Adapter Molecule (NCERT 5.6.2):** **Francis Crick** postulated an **adapter molecule** (originally called **sRNA**, soluble RNA) that could read the mRNA code on one hand and bind a specific amino acid on the other. Each amino acid has at least one specific tRNA (an initiator tRNA recognises AUG, while **no tRNA exists for stop codons**)."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/trna-adapter.webp",
+          "alt": "tRNA clover-leaf secondary structure showing anticodon loop pairing with mRNA and 3' amino acid acceptor end, beside its inverted-L 3D shape",
+          "caption": "NCERT Fig. 5.12: tRNA—the adapter molecule: secondary **clover-leaf** form showing the anticodon loop and $3'$ amino acid acceptor end, alongside its compact **inverted-L** 3D structure."
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "**Anticodon polarity trap:** Codon and anticodon pair in **antiparallel** fashion! If an mRNA codon is $5'\\text{-UAC-}3'$, the complementary tRNA anticodon reads $3'\\text{-AUG-}5'$, which when written in the standard **$5'\\rightarrow 3'$** direction is ==$5'\\text{-GUA-}3'$== (NOT $5'\\text{-AUG-}3'$!)."
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Translation and protein synthesis",
+      "summary": "Aminoacylation of tRNA, ribosome composition, 23S rRNA ribozyme, initiation, elongation, UTRs, and polysomes.",
+      "color": "peach",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Translation",
+          "text": "The process of ==polymerisation of amino acids to form a polypeptide==. The order and sequence of amino acids are dictated by the base sequence of mRNA, and amino acids are joined by **peptide bonds** in an energy-requiring process."
+        },
+        {
+          "type": "text",
+          "text": "**First Phase — Charging of tRNA (Aminoacylation of tRNA):** Before peptide synthesis begins, amino acids are activated in the presence of **ATP** and linked to their cognate tRNA (catalysed by aminoacyl-tRNA synthetase). Once two charged tRNAs are brought close together inside the ribosome, peptide bond formation between them is energetically favoured in the presence of a catalyst."
+        },
+        {
+          "type": "text",
+          "text": "The cellular factory for synthesising proteins is the **ribosome**, which consists of structural RNAs and about **$80$ different proteins** (in eukaryotes; free ribosomes and rough ER also make up neuronal Nissl's bodies). In its inactive state, a ribosome exists as two subunits—a large subunit and a small subunit ($70\\text{S} = 50\\text{S}+30\\text{S}$ in prokaryotes; $80\\text{S} = 60\\text{S}+40\\text{S}$ in eukaryotes)."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/translation-ribosome.webp",
+          "alt": "Ribosome translating mRNA with charged tRNAs bound to P and A sites and growing polypeptide chain",
+          "caption": "NCERT Fig. 5.13: Translation showing the small and large ribosomal subunits, mRNA template, P and A sites, incoming charged tRNA, and elongating polypeptide."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Initiation**: Translation begins the moment the ==small subunit of the ribosome encounters an mRNA==. The initiator tRNA (carrying Methionine in eukaryotes, $N$-formylmethionine in prokaryotes) binds the start codon **AUG** at the **P site** of the large subunit.",
+            "**Elongation**: The large subunit has **two primary sites** (**P** and **A**, plus an exit **E** site) holding subsequent aminoacyl-tRNAs close enough for peptide bond formation. A **ribozyme** (**$23\\text{S rRNA}$** in bacteria and $28\\text{S rRNA}$ in eukaryotes—acting as **peptidyl transferase**, both structural and catalytic!) forms the peptide bond as the ribosome moves codon-by-codon ($5'\\rightarrow 3'$) along mRNA, synthesising the polypeptide from **N-terminus to C-terminus**. A chain of $N_{\\text{aa}}$ amino acids contains $N_{\\text{aa}}-1$ peptide bonds.",
+            "**Termination**: When a **stop codon** (**UAA, UAG, UGA**) enters the A site, a **release factor** binds to it, terminating translation and releasing the complete polypeptide from the ribosome."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "**Untranslated Regions (UTRs):** An mRNA also carries extra sequences that are **not translated**, located at both the **$5'$-end** (before the start codon) and the **$3'$-end** (after the stop codon). Even though they do not code for amino acids, ==UTRs are required for an efficient translation process==."
+        },
+        {
+          "type": "text",
+          "text": "Multiple ribosomes often attach to a single mRNA simultaneously to make many copies of the polypeptide at once; this beaded complex is called a **polysome** (or **polyribosome**). Once synthesised, the polypeptide folds into its functional secondary/tertiary structure (confirmed using a **Ramachandran plot** of backbone dihedral angles $\\phi$ and $\\psi$)."
+        }
+      ]
+    },
+    {
+      "id": "gene-regulation-lac-operon",
+      "title": "Regulation of gene expression and the lac operon",
+      "summary": "Differential gene expression, four eukaryotic regulation levels, and Jacob-Monod's inducible lac operon model.",
+      "color": "pink",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Although the **insulin gene is present in every somatic cell** of the human body, insulin is produced only in pancreatic $\\beta$-cells because gene expression is tightly regulated. Metabolic, physiological, or environmental conditions govern which genes switch on—and the coordinated regulation of sets of genes drives embryonic development and cell differentiation."
+        },
+        {
+          "type": "panels",
+          "title": "Four levels where gene expression is regulated in eukaryotes",
+          "items": [
+            {
+              "title": "1. Transcriptional level",
+              "points": [
+                "Formation of primary transcript (main control point)"
+              ],
+              "icon": "zap",
+              "color": "pink"
+            },
+            {
+              "title": "2. Processing level",
+              "points": [
+                "Regulation of splicing, capping, and tailing"
+              ],
+              "icon": "flask",
+              "color": "sky"
+            },
+            {
+              "title": "3. Transport level",
+              "points": [
+                "Transport of mRNA from nucleus to cytoplasm"
+              ],
+              "icon": "cable",
+              "color": "mint"
+            },
+            {
+              "title": "4. Translational level",
+              "points": [
+                "Control of polypeptide synthesis on ribosomes"
+              ],
+              "icon": "plug",
+              "color": "yellow"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "In **prokaryotes**, control of the **rate of transcriptional initiation** is the predominant site for regulating gene expression. Accessory proteins recognise sequences near the promoter—typically binding at a DNA region called the **operator**—and act either positively (**activators**) or negatively (**repressors**)."
+        },
+        {
+          "type": "definition",
+          "term": "Operon (Jacob and Monod, 1961)",
+          "text": "Elucidated by geneticist **François Jacob** and biochemist **Jacque Monod**, an **operon** is a prokaryotic transcriptional unit in which a ==polycistronic structural gene is regulated by a common promoter and regulatory genes== (examples: lac, trp, ara, his, val operons). Note: **enhancers** are eukaryotic regulatory sites and are **not** part of an operon."
+        },
+        {
+          "type": "table",
+          "caption": "Components of the E. coli lac operon (1 regulatory gene + 3 structural genes)",
+          "head": [
+            "Gene / Site",
+            "Role / Product",
+            "Specific function"
+          ],
+          "rows": [
+            [
+              "**$i$ gene** (regulatory)",
+              "Codes for **repressor protein**",
+              "$i$ stands for **inhibitor** (constitutively expressed)"
+            ],
+            [
+              "**$p$** (Promoters) & **$o$** (Operator)",
+              "Control sites",
+              "One promoter lies upstream of $i$ ($p\\,i\\,p\\,o\\,z\\,y\\,a$) for repressor transcription; the operon promoter $p$ binds RNA polymerase for $z, y, a$; $o$ binds active repressor"
+            ],
+            [
+              "**$lac\\ z$**",
+              "**$\\beta$-galactosidase**",
+              "Hydrolyses disaccharide **lactose** into **galactose + glucose**"
+            ],
+            [
+              "**$lac\\ y$**",
+              "**Permease**",
+              "Increases cell permeability to $\\beta$-galactosides (lactose)"
+            ],
+            [
+              "**$lac\\ a$**",
+              "**Transacetylase**",
+              "Transfers an acetyl group to $\\beta$-galactosides"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Reaction catalysed by beta-galactosidase",
+          "tex": "\\text{Lactose} + \\text{H}_2\\text{O} \\xrightarrow{\\beta\\text{-galactosidase}} \\text{Galactose} + \\text{Glucose}"
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/lac-operon.webp",
+          "alt": "Two-panel diagram of the lac operon showing active repressor blocking transcription without inducer and inactivated repressor allowing transcription with lactose",
+          "caption": "NCERT Fig. 5.14: The lac Operon in the absence of inducer (switch OFF) and in the presence of inducer lactose/allolactose (switch ON)."
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "In absence of inducer (Switch OFF)",
+            "points": [
+              "The $i$ gene continuously synthesises **repressor protein**",
+              "Active repressor binds the **operator ($o$)** region",
+              "RNA polymerase is blocked from transcribing $z, y, a$"
+            ]
+          },
+          "right": {
+            "title": "In presence of inducer (Switch ON)",
+            "points": [
+              "**Lactose** (or **allolactose**) enters via a low basal level of permease",
+              "Inducer binds and **inactivates the repressor**, freeing the operator",
+              "RNA polymerase transcribes polycistronic lac mRNA ($z, y, a$)"
+            ]
+          }
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "Three favourite NEET lac operon traps: (1) **$i$ stands for inhibitor**, NOT inducer! (2) **Glucose or galactose cannot induce** the lac operon—only **lactose** (allolactose) acts as the inducer. (3) Regulation of the lac operon by its repressor is ==negative and inducible== (off until induced; unlike **repressible operons** such as **trp**, which stay ON until a corepressor switches them OFF). Under positive regulation (CAP-cAMP), if **both glucose and lactose** are present, E. coli prefers glucose and lac transcription stays very low."
+        },
+        {
+          "type": "example",
+          "title": "Predicting outcomes of lac operon mutations",
+          "question": "Predict the outcome when lactose is provided to E. coli carrying: (a) a mutation in the $i$ gene whose repressor cannot bind the inducer, and (b) a nonsense mutation in the $lac\\ y$ gene.",
+          "steps": [
+            "(a) If the mutated repressor cannot bind lactose, it remains active even in the presence of lactose, stays bound to the operator, and blocks RNA polymerase—so $z, y, a$ are **not transcribed or translated**.",
+            "(b) Because $z$ lies upstream of $y$ in the polycistronic mRNA, RNA polymerase transcribes $z$ normally, producing functional **$\\beta$-galactosidase**, while the nonsense stop in $y$ prevents synthesis of permease and transacetylase. (Conversely, if an $i$ mutation prevents the repressor from binding the operator at all, the operon becomes **constitutively ON** even without lactose.)"
+          ],
+          "answer": "(a) No $z, y, a$ translation; (b) only **$\\beta$-galactosidase** is produced."
+        }
+      ]
+    },
+    {
+      "id": "human-genome-project",
+      "title": "Human Genome Project (HGP) and bioinformatics",
+      "summary": "Timeline, goals, ESTs vs sequence annotation, BAC/YAC vectors, Sanger sequencing, and exact salient HGP numbers.",
+      "color": "sky",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Launched in **1990** and completed in **2003**, the **Human Genome Project (HGP)** was an ambitious **13-year mega project** coordinated by the **U.S. Department of Energy** and the **National Institute of Health (NIH)**, with the **Wellcome Trust (U.K.)** as a major partner and contributions from Japan, France, Germany, and China. Note that **Chromosome 1**—the final chromosome sequenced—was completed only in **May 2006**."
+        },
+        {
+          "type": "text",
+          "text": "At roughly **USD 3 per base pair** for $\\approx 3\\times 10^9\\text{ bp}$, the estimated cost was **USD 9 billion**. Storing the sequence in typed books ($1000$ pages per book, $1000$ letters per page) would fill **$3300$ books**. Handling this massive sequence data created the new field of **Bioinformatics**."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**HGP Goals**: Identify all ~$20{,}000\\text{--}25{,}000$ genes in human DNA; determine sequences of the $3\\text{ billion}$ chemical base pairs; store data in databases; improve data-analysis tools; transfer related technologies to industries; and address **ELSI** (Ethical, Legal, and Social Issues).",
+            "**Non-human genomes sequenced**: bacteria, yeast, **Caenorhabditis elegans** (free-living non-pathogenic nematode), **Drosophila** (fruit fly), and plants (**rice** and **Arabidopsis**)."
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Expressed Sequence Tags (ESTs)",
+            "points": [
+              "Focuses only on identifying ==all genes expressed as RNA==",
+              "Skips non-coding intergenic DNA"
+            ]
+          },
+          "right": {
+            "title": "Sequence Annotation",
+            "points": [
+              "Blindly sequences the **whole set of genome** (both coding and non-coding)",
+              "Later assigns functions to different regions"
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/hgp-workflow.webp",
+          "alt": "Human Genome Project pipeline from DNA fragmentation and BAC/YAC cloning to automated Sanger sequencing and computer assembly",
+          "caption": "NCERT Fig. 5.15: Representative workflow of the Human Genome Project using BAC/YAC cloning vectors and automated Sanger DNA sequencers."
+        },
+        {
+          "type": "text",
+          "text": "In the sequencing workflow, total cellular DNA is broken into random fragments and cloned in suitable hosts (bacteria or yeast) using specialised vectors—**BAC** (**Bacterial Artificial Chromosomes**) and **YAC** (**Yeast Artificial Chromosomes**). Fragments are sequenced using automated DNA sequencers working on the principle developed by **Frederick Sanger** (who also pioneered amino acid sequencing of proteins), overlapped by computers, and assigned to chromosomes using restriction-site polymorphisms and **microsatellites**."
+        },
+        {
+          "type": "table",
+          "caption": "Salient features of the Human Genome (NCERT 5.9.1 — every number is NEET-tested)",
+          "head": [
+            "Feature",
+            "Exact NCERT figure"
+          ],
+          "rows": [
+            [
+              "Total nucleotides in human genome",
+              "**$3164.7\\text{ million bp}$**"
+            ],
+            [
+              "Total estimated genes",
+              "**~$30{,}000$** (much lower than earlier $80{,}000\\text{--}140{,}000$)"
+            ],
+            [
+              "Average gene size / Largest gene",
+              "**$3000$ bases** average; **dystrophin** $= \\mathbf{2.4\\text{ million bases}}$"
+            ],
+            [
+              "Similarity among all humans",
+              "**$99.9\\%$** identical (only $0.1\\%$ differs)"
+            ],
+            [
+              "Genes with unknown function / Coding %",
+              "**$>50\\%$** unknown function; **$<2\\%$** codes for proteins"
+            ],
+            [
+              "Most genes vs Fewest genes",
+              "**Chromosome 1 ($2968$ genes)**; **Chromosome Y ($231$ genes)**"
+            ],
+            [
+              "Single Nucleotide Polymorphisms (**SNPs**)",
+              "**~$1.4\\text{ million}$ locations** (single-base differences)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Repeated sequences** make up a very large portion of the human genome; though they have no direct coding functions, they shed light on chromosome structure, dynamics, and evolution. Future challenges lie in high-throughput functional genomics—studying all genes in a tissue, organ, or tumour working together simultaneously."
+        }
+      ]
+    },
+    {
+      "id": "dna-fingerprinting",
+      "title": "DNA polymorphism, VNTRs and DNA fingerprinting",
+      "summary": "Satellite DNA, polymorphism threshold, VNTR inheritance, Southern blotting steps, PCR amplification, and forensic/paternity uses.",
+      "color": "lilac",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Although $99.9\\%$ of human DNA base sequences are identical, comparing the remaining $0.1\\%$ across the entire genome would be far too costly. **DNA fingerprinting**, developed by **Alec Jeffreys**, solves this by comparing specific regions called **repetitive DNA**, where short DNA stretches repeat many times."
+        },
+        {
+          "type": "text",
+          "text": "When genomic DNA is spun in density gradient centrifugation, the main sequence forms one major peak (**bulk DNA**), while repetitive sequences separate as smaller peaks called **satellite DNA**. Depending on base composition ($\\text{A:T}$-rich vs $\\text{G:C}$-rich), segment length, and repeat number, satellite DNA is grouped into **micro-satellites**, **mini-satellites**, and related families."
+        },
+        {
+          "type": "definition",
+          "term": "DNA Polymorphism",
+          "text": "Variation at the genetic level arising through mutations. By convention, an inheritable mutation observed in a population at ==high frequency ($>0.01$, i.e. $>1\\%$) is called DNA polymorphism==. Because mutations in non-coding repetitive sequences often do not immediately affect reproductive ability, they accumulate across generations and form the **basis of both genetic mapping and DNA fingerprinting**."
+        },
+        {
+          "type": "text",
+          "text": "The probe used in classic DNA fingerprinting targets **VNTR** (**Variable Number of Tandem Repeats**), a class of **mini-satellite DNA** spanning **$0.1\\text{ to }20\\text{ kb}$**. Each chromosome (paternal and maternal homolog) carries a different copy number of tandem repeats, creating a unique, **heritable** pattern that is **identical in every tissue** (blood, hair follicle, skin, bone, saliva, sperm) of an individual."
+        },
+        {
+          "type": "callout",
+          "kind": "important",
+          "text": "Only **monozygotic (identical) twins** share an identical DNA fingerprint. **Dizygotic (fraternal) twins** (such as a boy-and-girl twin pair) develop from two separate fertilised eggs, so they share roughly $50\\%$ genetic identity and have **different** DNA fingerprints."
+        },
+        {
+          "type": "image",
+          "src": "/notes/molecular_basis_of_inheritance/dna-fingerprinting.webp",
+          "alt": "Schematic DNA fingerprinting comparing homologous chromosome VNTRs and gel electrophoresis bands of crime scene DNA matching Individual B",
+          "caption": "NCERT Fig. 5.16: Schematic representation of DNA fingerprinting showing VNTR alleles on paternal/maternal chromosomes and an exact match between crime-scene DNA and Individual B."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Isolation of DNA**: Extracted from cells (precipitated cleanly using **chilled ethanol**).",
+            "**Digestion by restriction endonucleases**: Cuts DNA into variable-length fragments (**RFLP** — Restriction Fragment Length Polymorphism).",
+            "**Separation by gel electrophoresis**: Negatively charged DNA fragments migrate toward the anode through agarose gel and separate by size.",
+            "**Southern blotting**: Separated DNA bands are transferred (blotted) onto synthetic membranes such as **nitrocellulose or nylon**.",
+            "**Hybridisation with labelled VNTR probe**: After **denaturing** dsDNA fragments into single strands, single-stranded radioactive DNA probes bind complementary VNTR fragments.",
+            "**Autoradiography**: Hybridised bands appear as dark bands of differing sizes on X-ray photographic film."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "6 steps of DNA fingerprinting in order",
+          "key": "I Do Electrophoresis, Blot, Hybridise, Autoradiograph",
+          "expansion": "**I**solation $\\rightarrow$ **D**igestion (restriction enzyme) $\\rightarrow$ **E**lectrophoresis $\\rightarrow$ Southern **B**lotting $\\rightarrow$ **H**ybridisation (VNTR probe) $\\rightarrow$ **A**utoradiography",
+          "color": "peach"
+        },
+        {
+          "type": "callout",
+          "kind": "pyq",
+          "text": "Adding **PCR (Polymerase Chain Reaction)** boosts sensitivity so even DNA from a **single cell** suffices. Applications include **forensic science** (matching crime-scene evidence), **paternity and maternity disputes** (every non-maternal band in a child matches the biological father, and every band matches either mother or father), and **population genetic diversity** studies. Note: **zinc finger analysis** is **not** part of DNA fingerprinting!"
+        }
+      ]
+    },
+    {
+      "id": "molecular-tools-cross-links",
+      "title": "Molecular biology tools and biotechnology connections in PYQs",
+      "summary": "RNA interference (RNAi), restriction enzymes and palindromes, ethanol precipitation, vectors, probes, and molecular diagnostics.",
+      "color": "mint",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "syllabus",
+          "text": "The tools below are taught formally in NCERT's **Biotechnology** chapters, but they are frequently tested alongside DNA, RNA, and fingerprinting in NEET PYQs—so the key facts are summarised here for complete readiness."
+        },
+        {
+          "type": "text",
+          "text": "**1. RNA Interference (RNAi) and Gene Silencing:** RNAi is a natural cellular defence mechanism in eukaryotes that silences specific mRNA using a ==complementary double-stranded RNA (dsRNA)== molecule that binds and prevents mRNA translation. Sources of complementary RNA include RNA viruses and mobile genetic elements (**transposons**) that replicate via an RNA intermediate."
+        },
+        {
+          "type": "text",
+          "text": "In biotechnology, tobacco plants resistant to the root-infecting nematode **Meloidogyne incognita** were engineered using **Agrobacterium tumefaciens** (**T-DNA** vector) to introduce nematode-specific genes producing **both sense and anti-sense RNA** inside the host—forming dsRNA that triggers RNAi and kills the parasite."
+        },
+        {
+          "type": "table",
+          "caption": "Key enzymes, vectors, and diagnostic tools tested alongside Molecular Biology",
+          "head": [
+            "Tool / Technique",
+            "Mechanism & Key NCERT Fact"
+          ],
+          "rows": [
+            [
+              "**Restriction endonucleases**",
+              "'Molecular scissors' (e.g., first isolated **Hind II**; **EcoRI** recognises palindrome $5'\\text{-GAATTC-}3'$ / $3'\\text{-CTTAAG-}5'$); cut internally vs **exonucleases** (remove from ends)"
+            ],
+            [
+              "**DNA ligase**",
+              "Joins two DNA molecules by forming phosphodiester bonds"
+            ],
+            [
+              "**Chilled ethanol**",
+              "Added during DNA purification to **precipitate out purified DNA** as fine threads"
+            ],
+            [
+              "**Cloning vectors & markers**",
+              "Circular dsDNA **plasmids** (e.g. **pBR322**), **BAC**, **YAC** carry **ori** (recombinant DNA techniques enable genetic engineering); **antibiotic resistance genes** act as **selectable markers**, while antibiotics in culture media keep cultures bacteria-free / select transformants (not probes!)"
+            ],
+            [
+              "**Radioactive probe**",
+              "Single-stranded DNA or RNA tagged with radioactivity; in cancer detection, a **mutated gene fails to bind the normal probe** and does **not** appear on autoradiography film"
+            ],
+            [
+              "**PCR, RAPD & ELISA**",
+              "**PCR** amplifies DNA (used with RFLP and **RAPD**—Random Amplified Polymorphic DNA—to verify in vitro clonal propagation); **ELISA** (antigen-antibody interaction) and PCR allow **early disease diagnosis**; **Golden rice** prevents Vitamin A deficiency blindness"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "mistake",
+          "text": "Do not confuse a **probe** with a **cloning vector**! A **probe** is a short single-stranded tagged nucleic acid used to detect complementary sequences by hybridisation, whereas **pBR322, plasmids, BAC, and YAC** are cloning vectors capable of self-replication."
+        }
+      ]
+    }
+  ],
+  "formulaSheet": [
+    {
+      "section": "polynucleotide-chain",
+      "label": "NCERT genome lengths",
+      "tex": "\\begin{gathered}\\phi\\times 174 = 5386\\text{ nt}, \\quad \\lambda = 48502\\text{ bp} \\\\[4pt] \\text{E. coli} = 4.6\\times 10^6\\text{ bp}, \\quad \\text{Human (}n\\text{)} = 3.3\\times 10^9\\text{ bp}\\end{gathered}",
+      "note": "Diploid human cell ($2n$) $= 6.6\\times 10^9\\text{ bp}$. $\\phi\\times 174$ is single-stranded (nucleotides, not bp)."
+    },
+    {
+      "section": "dna-double-helix",
+      "label": "B-DNA double helix geometry",
+      "tex": "\\begin{gathered}\\text{Pitch} = 3.4\\text{ nm}, \\quad \\text{Rise/bp} = 0.34\\text{ nm} \\\\[4pt] \\text{Diameter} = 2.0\\text{ nm}, \\quad 10\\text{ bp/turn}\\end{gathered}",
+      "note": "Right-handed helix; $1\\text{ nm} = 10\\text{ \\AA} = 10^{-9}\\text{ m}$."
+    },
+    {
+      "section": "dna-double-helix",
+      "label": "Contour length of dsDNA",
+      "tex": "L = N_{\\text{bp}} \\times 0.34\\times 10^{-9}\\text{ m}",
+      "note": "Mammalian diploid DNA ($6.6\\times 10^9\\text{ bp}$) $\\approx 2.2\\text{ m}$."
+    },
+    {
+      "section": "dna-double-helix",
+      "label": "Chargaff's rules (dsDNA only)",
+      "tex": "\\begin{gathered}[\\text{A}] = [\\text{T}], \\quad [\\text{G}] = [\\text{C}] \\\\[4pt] \\frac{[\\text{A}]+[\\text{G}]}{[\\text{T}]+[\\text{C}]} = 1\\end{gathered}",
+      "note": "Does not apply to ssRNA or ssDNA."
+    },
+    {
+      "section": "dna-double-helix",
+      "label": "H-bonds and phosphodiester bonds",
+      "tex": "\\begin{gathered}N_{\\text{H-bonds}} = 2N_{\\text{AT}} + 3N_{\\text{GC}} \\\\[4pt] N_{\\text{phosphodiester}} = 2(N_{\\text{bp}} - 1)\\text{ (linear)} \\\\[4pt] N_{\\text{phosphodiester}} = 2N_{\\text{bp}}\\text{ (circular)}\\end{gathered}",
+      "note": "$\\text{A}=\\text{T}$ ($2$ H-bonds); $\\text{G}\\equiv\\text{C}$ ($3$ H-bonds)."
+    },
+    {
+      "section": "dna-packaging",
+      "label": "Nucleosomes in eukaryotic chromatin",
+      "tex": "N_{\\text{nucleosomes}} = \\frac{\\text{Total bp}}{200}",
+      "note": "$1$ nucleosome $\\approx 200\\text{ bp}$ wrapped around $8$-histone octamer (2 each of H2A, H2B, H3, H4) + H1."
+    },
+    {
+      "section": "properties-genetic-material-rna-world",
+      "label": "Central Dogma of Molecular Biology",
+      "tex": "\\text{DNA} \\xrightarrow{\\text{transcription}} \\text{mRNA} \\xrightarrow{\\text{translation}} \\text{Protein}",
+      "note": "Retroviruses (HIV) also run $\\text{RNA} \\xrightarrow{\\text{reverse transcriptase}} \\text{DNA}$."
+    },
+    {
+      "section": "semiconservative-replication",
+      "label": "Meselson-Stahl distribution (n generations in 14N)",
+      "tex": "\\begin{gathered}N_{\\text{total}} = N_0 2^n \\\\[4pt] N_{\\text{hybrid}} = 2N_0 \\\\[4pt] N_{\\text{light}} = N_0(2^n - 2)\\end{gathered}",
+      "note": "Heavy ($^{15}\\text{N}/^{15}\\text{N}$) $= 0$ for $n \\ge 1$; E. coli generation time $= 20\\text{ min}$."
+    },
+    {
+      "section": "replication-machinery",
+      "label": "Bacterial DNA polymerisation speed",
+      "tex": "v_{\\text{pol}} \\approx \\frac{4.6\\times 10^6\\text{ bp}}{2 \\times 18 \\times 60\\text{ s}} \\approx 2000\\text{ bp s}^{-1}",
+      "note": "DNA polymerase catalyses strictly $5'\\rightarrow 3'$; the factor of $2$ accounts for two bidirectional replication forks."
+    },
+    {
+      "section": "transcription-unit",
+      "label": "Transcription strand mapping",
+      "tex": "\\begin{gathered}\\text{Template }(3'\\rightarrow 5') \\xrightarrow{\\text{RNA pol }(5'\\rightarrow 3')} \\text{mRNA }(5'\\rightarrow 3') \\\\[4pt] \\text{mRNA }(5'\\rightarrow 3') \\equiv \\text{Coding }(5'\\rightarrow 3')_{\\text{T}\\rightarrow\\text{U}}\\end{gathered}"
+    },
+    {
+      "section": "genetic-code-mutations",
+      "label": "Triplet genetic code count",
+      "tex": "4^3 = 64\\text{ codons} = 61\\text{ sense} + 3\\text{ stop}",
+      "note": "Stop codons: **UAA, UAG, UGA**. **AUG** = Methionine + initiator; **UGG** = Tryptophan ($1$ codon only)."
+    },
+    {
+      "section": "translation",
+      "label": "Codons, amino acids and peptide bonds",
+      "tex": "\\begin{gathered}N_{\\text{aa}} = \\frac{N_{\\text{coding bases}}}{3} \\\\[4pt] N_{\\text{peptide bonds}} = N_{\\text{aa}} - 1\\end{gathered}",
+      "note": "Where $N_{\\text{coding bases}}$ counts sense codons only (excluding the $3$-base stop codon). If an mRNA coding region of $B$ bases includes the terminal stop codon, $N_{\\text{aa}} = (B/3) - 1$."
+    },
+    {
+      "section": "gene-regulation-lac-operon",
+      "label": "Hydrolysis by lacZ beta-galactosidase",
+      "tex": "\\text{Lactose} + \\text{H}_2\\text{O} \\xrightarrow{\\beta\\text{-galactosidase}} \\text{Galactose} + \\text{Glucose}",
+      "note": "Inducer is lactose (allolactose), not glucose or galactose."
+    },
+    {
+      "section": "human-genome-project",
+      "label": "Human Genome Project headline figures",
+      "tex": "\\begin{gathered}3164.7\\times 10^6\\text{ bp}, \\quad \\approx 30{,}000\\text{ genes} \\\\[4pt] 99.9\\%\\text{ identical}, \\quad <2\\%\\text{ coding}\\end{gathered}",
+      "note": "Dystrophin $= 2.4\\times 10^6\\text{ bp}$; Chr 1 $= 2968$ genes; Chr Y $= 231$ genes; $\\approx 1.4\\times 10^6$ SNPs."
+    },
+    {
+      "section": "dna-fingerprinting",
+      "label": "VNTR and polymorphism criteria",
+      "tex": "\\begin{gathered}\\text{VNTR length} = 0.1\\text{--}20\\text{ kb} \\\\[4pt] \\text{Polymorphism frequency} > 0.01\\end{gathered}",
+      "note": "Mini-satellite repetitive DNA; identical only in monozygotic twins."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Who first isolated DNA as an acidic substance in 1869 and what did he name it?",
+      "back": "**Friedrich Meischer**; he named it **'Nuclein'**."
+    },
+    {
+      "front": "Which carbon of pentose sugar attaches to the nitrogenous base, and by which bond?",
+      "back": "The **$-\\text{OH}$ of $1'\\text{C}$**, via an **$N$-glycosidic linkage**."
+    },
+    {
+      "front": "What is the length of bacteriophage $\\phi\\times 174$ and $\\lambda$ phage genomes?",
+      "back": "$\\phi\\times 174$: **$5386$ nucleotides** (ssDNA); $\\lambda$ phage: **$48502\\text{ bp}$** (dsDNA)."
+    },
+    {
+      "front": "Which nitrogenous base is chemically known as 5-methyl uracil?",
+      "back": "**Thymine** (present in DNA)."
+    },
+    {
+      "front": "Does Chargaff's rule apply to single-stranded RNA?",
+      "back": "**No.** Chargaff's rule ($[\\text{A}]=[\\text{T}]$, $[\\text{G}]=[\\text{C}]$) holds only for **double-stranded DNA**."
+    },
+    {
+      "front": "What are the pitch, rise per base pair, and bp per turn of B-DNA?",
+      "back": "Pitch $= \\mathbf{3.4\\text{ nm}}$, distance per bp $= \\mathbf{0.34\\text{ nm}}$, and **$10\\text{ bp}$** per right-handed turn."
+    },
+    {
+      "front": "Which two amino acids are histones rich in, and why?",
+      "back": "**Lysine** and **arginine**, which have positively charged side chains that bind negatively charged DNA."
+    },
+    {
+      "front": "How many histones and base pairs make up one typical nucleosome?",
+      "back": "**$8$ histones** (octamer: two each of H2A, H2B, H3, H4) wrapped by **$200\\text{ bp}$** of DNA (with **H1** at the linker)."
+    },
+    {
+      "front": "Contrast euchromatin and heterochromatin.",
+      "back": "**Euchromatin**: loosely packed, light-stained, **transcriptionally active**. **Heterochromatin**: densely packed, dark-stained, **transcriptionally inactive**."
+    },
+    {
+      "front": "In prokaryotes (E. coli), what are the charges of DNA and nucleoid proteins?",
+      "back": "**Negatively charged DNA** held with **positively charged non-histone proteins** (never histones!)."
+    },
+    {
+      "front": "Which experiment gave the unequivocal proof that DNA is the genetic material, and using which isotopes?",
+      "back": "**Alfred Hershey and Martha Chase (1952)**, using **$^{32}\\text{P}$** (labels DNA) and **$^{35}\\text{S}$** (labels protein) in bacteriophages."
+    },
+    {
+      "front": "Why does RNA mutate faster and why is DNA chemically more stable?",
+      "back": "RNA has a reactive **$2'\\text{-OH}$** and catalytic activity; DNA lacks $2'\\text{-OH}$, uses **thymine** instead of uracil, and repairs damage via complementary strands."
+    },
+    {
+      "front": "Which organisms violate the unidirectional Central Dogma, and how?",
+      "back": "**Retroviruses** (such as **HIV**), which synthesise DNA from RNA using **reverse transcriptase**."
+    },
+    {
+      "front": "What did Meselson and Stahl observe at $20\\text{ min}$ and $40\\text{ min}$ in $^{14}\\text{N}$ medium?",
+      "back": "$20\\text{ min}$ (Gen I): **$100\\%$ hybrid ($^{15}\\text{N}/^{14}\\text{N}$)**. $40\\text{ min}$ (Gen II): **$50\\%$ hybrid + $50\\%$ light ($^{14}\\text{N}/^{14}\\text{N}$)**."
+    },
+    {
+      "front": "Who proved semiconservative chromosome replication in Vicia faba using radioactive thymidine?",
+      "back": "**Taylor** and colleagues (1958)."
+    },
+    {
+      "front": "What dual role do dNTPs play during DNA replication?",
+      "back": "They act as **substrates** and **provide energy** via their two terminal phosphate bonds."
+    },
+    {
+      "front": "In which direction do Okazaki fragments elongate relative to the replication fork?",
+      "back": "In the **$5'\\rightarrow 3'$** direction, **away from** the replication fork on the lagging strand (joined by **DNA ligase**)."
+    },
+    {
+      "front": "Where are the promoter and terminator located on a transcription unit?",
+      "back": "Promoter at **$5'$-end (upstream)** and terminator at **$3'$-end (downstream)** of the **coding strand**."
+    },
+    {
+      "front": "Which enzyme opens the DNA helix during transcription?",
+      "back": "**RNA polymerase** itself (not helicase!)."
+    },
+    {
+      "front": "Match the three eukaryotic nuclear RNA polymerases with their products.",
+      "back": "**Pol I**: $28\\text{S}, 18\\text{S}, 5.8\\text{S}$ rRNAs · **Pol II**: hnRNA (pre-mRNA) · **Pol III**: tRNA, $5\\text{S}$ rRNA, snRNAs."
+    },
+    {
+      "front": "Name the three post-transcriptional modifications of hnRNA inside the eukaryotic nucleus.",
+      "back": "**Capping** ($\\text{m}^7\\text{Gppp}$ at $5'$-end), **Tailing** ($200\\text{--}300$ A residues at $3'$-end), and **Splicing** (removal of introns by spliceosomes)."
+    },
+    {
+      "front": "Which is the most abundant RNA in an animal cell, and which RNA is NOT needed for protein synthesis?",
+      "back": "Most abundant: **rRNA** (~$80\\%$). Not needed for protein synthesis: **siRNA**."
+    },
+    {
+      "front": "What is the Severo Ochoa enzyme and what does it do?",
+      "back": "**Polynucleotide phosphorylase**; it polymerises RNA with defined sequences in a **template-independent** manner."
+    },
+    {
+      "front": "List the 3 stop codons and the dual-role start codon.",
+      "back": "Stop codons: **UAA, UAG, UGA**. Start codon: **AUG** (also codes for **Methionine**)."
+    },
+    {
+      "front": "Codon on mRNA is $5'\\text{-UAC-}3'$. Write the tRNA anticodon in $5'\\rightarrow 3'$ order.",
+      "back": "**$5'\\text{-GUA-}3'$** (pairs antiparallel as $3'\\text{-AUG-}5'$)."
+    },
+    {
+      "front": "What event marks the beginning of translation, and what is its first preparatory phase?",
+      "back": "Preparatory phase: **aminoacylation (charging) of tRNA**. Assembly begins as soon as the **small ribosomal subunit encounters mRNA**."
+    },
+    {
+      "front": "Which rRNA acts as a ribozyme (peptidyl transferase) in bacteria?",
+      "back": "**$23\\text{S rRNA}$** (in the large $50\\text{S}$ subunit)."
+    },
+    {
+      "front": "What do the **i, z, y, a** genes of the lac operon encode, and what is the inducer?",
+      "back": "**i**: repressor, **z**: **$\\beta$-galactosidase**, **y**: permease, **a**: transacetylase. Inducer: **lactose** (allolactose)."
+    },
+    {
+      "front": "What are ESTs in the Human Genome Project?",
+      "back": "**Expressed Sequence Tags**—identifying all genes that are **expressed as RNA**."
+    },
+    {
+      "front": "Which human chromosome has the most genes (and was sequenced last) and which has the fewest?",
+      "back": "Most (and sequenced last in May 2006): **Chromosome 1 ($2968$)**. Fewest: **Chromosome Y ($231$)**."
+    },
+    {
+      "front": "What forms the basis of both genetic mapping and DNA fingerprinting?",
+      "back": "**DNA polymorphism** (specifically repetitive / satellite DNA such as **VNTRs**)."
+    },
+    {
+      "front": "What is used to precipitate purified DNA, and why is a mutated cancer gene invisible with a normal probe?",
+      "back": "**Chilled ethanol** precipitates DNA. A mutated gene fails to appear on autoradiography film because the radioactive normal **probe has no complementarity** with it."
+    }
+  ],
+  "pyqTopics": [
+    {
+      "label": "Polynucleotides, nucleotides & genome sizes",
+      "section": "polynucleotide-chain",
+      "match": [
+        "nucleoside",
+        "nucleotide",
+        "nuclein",
+        "phosphodiester",
+        "purines?",
+        "pyrimidines?",
+        "uridine",
+        "adenylic",
+        "5386",
+        "48502",
+        "negatively charged"
+      ]
+    },
+    {
+      "label": "DNA double helix & Chargaff's rules",
+      "section": "dna-double-helix",
+      "match": [
+        "chargaff",
+        "0\\.34\\s*nm",
+        "length of.*dna",
+        "base pairs?.*1\\.1",
+        "adenine.*thymine",
+        "h-bonds",
+        "chloroplast",
+        "plasmid"
+      ]
+    },
+    {
+      "label": "DNA packaging, nucleosomes & chromatin",
+      "section": "dna-packaging",
+      "match": [
+        "histone",
+        "nucleosome",
+        "euchromatin",
+        "heterochromatin",
+        "beads-on-string",
+        "nucleoid",
+        "lysine.*arginine",
+        "balbiani",
+        "metacentric"
+      ]
+    },
+    {
+      "label": "Search for genetic material",
+      "section": "search-genetic-material",
+      "match": [
+        "griffith",
+        "transforming principle",
+        "transformation",
+        "hershey",
+        "chase",
+        "avery",
+        "macleod",
+        "pneumoniae",
+        "32p|³²p",
+        "35s|³⁵s"
+      ]
+    },
+    {
+      "label": "RNA world, stability & central dogma",
+      "section": "properties-genetic-material-rna-world",
+      "match": [
+        "rna world",
+        "central dogma",
+        "reverse transcription",
+        "\\bhiv\\b",
+        "viroids?",
+        "tobaco|tobacco mosaic",
+        "mutate.*faster",
+        "directly code for synthesis"
+      ]
+    },
+    {
+      "label": "Semiconservative replication & cell cycle",
+      "section": "semiconservative-replication",
+      "match": [
+        "semi-?conservative",
+        "meselson",
+        "stahl",
+        "taylor",
+        "vicia faba",
+        "¹⁵n|15n",
+        "s[- ]phase",
+        "fission",
+        "mesosome",
+        "checkpoint",
+        "morula"
+      ]
+    },
+    {
+      "label": "Replication machinery, ori & Okazaki fragments",
+      "section": "replication-machinery",
+      "match": [
+        "ori site",
+        "origin of replication",
+        "okazaki",
+        "leading strand",
+        "lagging strand",
+        "rate of polymerisation",
+        "dna-dependent dna polymerase",
+        "dna polymerase.*5'.*3'"
+      ]
+    },
+    {
+      "label": "Transcription unit, polarity & cistron",
+      "section": "transcription-unit",
+      "match": [
+        "transcription unit",
+        "template strand",
+        "coding strand",
+        "given template",
+        "cistron",
+        "promot(er|or)",
+        "terminator",
+        "compl(e|i)mentary rna",
+        "sequence of.*mrna"
+      ]
+    },
+    {
+      "label": "Transcription in prokaryotes, eukaryotes & RNA types",
+      "section": "transcription-prokaryotes-eukaryotes",
+      "match": [
+        "rna polymerase",
+        "rho factor",
+        "σ.*ρ|sigma|rho",
+        "splicing",
+        "spliceosome",
+        "capping",
+        "hnrna",
+        "snrnps?",
+        "tata box",
+        "nucleolus",
+        "most abundant.*rna",
+        "sirna"
+      ]
+    },
+    {
+      "label": "Genetic code, mutations & tRNA adapter",
+      "section": "genetic-code-mutations",
+      "match": [
+        "genetic code",
+        "gamow",
+        "khorana",
+        "anticodon",
+        "starter codon",
+        "reading frame",
+        "frameshift",
+        "999 bases",
+        "alleles?",
+        "single base pair",
+        "universal"
+      ]
+    },
+    {
+      "label": "Translation, aminoacylation & ribosomes",
+      "section": "translation",
+      "match": [
+        "translation",
+        "aminoacylation",
+        "polysome",
+        "23\\s*s rrna",
+        "ribozyme",
+        "small subunit of ribosome",
+        "proteins does the ribosome",
+        "ramachandran"
+      ]
+    },
+    {
+      "label": "Gene regulation & lac operon",
+      "section": "gene-regulation-lac-operon",
+      "match": [
+        "lac operon",
+        "operon",
+        "beta-?galactosidase|β\\s*-galactosidase",
+        "permease",
+        "transacetylase",
+        "repressor",
+        "inducer",
+        "lactose",
+        "jacob.*monod",
+        "insulin.*body cell"
+      ]
+    },
+    {
+      "label": "Human Genome Project & ESTs",
+      "section": "human-genome-project",
+      "match": [
+        "human genome",
+        "expressed sequence tags",
+        "\\bests?\\b",
+        "chromosome 1",
+        "bac and yac",
+        "bioinformatics"
+      ]
+    },
+    {
+      "label": "DNA polymorphism, VNTR & fingerprinting",
+      "section": "dna-fingerprinting",
+      "match": [
+        "finger ?printing",
+        "satellite dna",
+        "repetitive dna",
+        "polymorphism",
+        "\\bvntr\\b",
+        "rflp",
+        "forensic",
+        "fraternal twins"
+      ]
+    },
+    {
+      "label": "Molecular & biotech tools (RNAi, enzymes, probes)",
+      "section": "molecular-tools-cross-links",
+      "match": [
+        "rnai|rna interference",
+        "transposons?",
+        "gene silencing",
+        "restriction",
+        "palindromic",
+        "exonuclease",
+        "ligase",
+        "chilled ethanol",
+        "\\bprobe\\b",
+        "autoradiography",
+        "cloning vector",
+        "selectable marker",
+        "polymerase chain reaction",
+        "agrobacterium",
+        "golden rice",
+        "elisa"
+      ]
+    }
+  ]
+}
