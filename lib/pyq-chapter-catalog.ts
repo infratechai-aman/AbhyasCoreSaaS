@@ -267,10 +267,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Organic Chemistry - Some Basic Principles and Techniques",
     "subject": "Chemistry",
     "cls": "Class11",
-    "total": 352,
-    "jee": 286,
+    "total": 351,
+    "jee": 285,
     "neet": 66,
-    "figs": 123
+    "figs": 122
   },
   {
     "fileId": "hydrocarbons",
@@ -847,10 +847,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Chemical Kinetics",
     "subject": "Chemistry",
     "cls": "Class12",
-    "total": 356,
-    "jee": 281,
+    "total": 355,
+    "jee": 280,
     "neet": 75,
-    "figs": 109
+    "figs": 108
   },
   {
     "fileId": "surface_chemistry",

@@ -1567,9 +1567,9 @@ export const PYQ_CATALOG: PyqPaperMeta[] = [
     "exam": "JEE",
     "year": 2020,
     "title": "JEE Main 2020",
-    "subtitle": "5th September Evening Slot • 75 Real Qs",
-    "count": 75,
-    "diagrams": 13,
+    "subtitle": "5th September Evening Slot • 74 Real Qs",
+    "count": 74,
+    "diagrams": 12,
     "isPrimary": false
   },
   {
@@ -1897,9 +1897,9 @@ export const PYQ_CATALOG: PyqPaperMeta[] = [
     "exam": "JEE",
     "year": 2016,
     "title": "JEE Main 2016",
-    "subtitle": "10th April Morning Slot • 90 Real Qs",
-    "count": 90,
-    "diagrams": 12,
+    "subtitle": "10th April Morning Slot • 89 Real Qs",
+    "count": 89,
+    "diagrams": 11,
     "isPrimary": false
   },
   {
