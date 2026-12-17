@@ -1,0 +1,2091 @@
+{
+ "chapterId": "differential_equations",
+ "name": "Differential Equations",
+ "subject": "Mathematics",
+ "cls": "Class12",
+ "exams": [
+  "JEE"
+ ],
+ "source": "NCERT Mathematics Class 12, Part II, Chapter 9",
+ "intro": "Differential Equations connects calculus to real-world modelling by relating a function to its derivatives. Mastering order, degree, curve-family formation, and first-order solution techniques—especially linear, homogeneous, exact, and reducible forms—consistently earns 1–2 high-scoring questions in every JEE Main shift.",
+ "readMinutes": 65,
+ "sections": [
+  {
+   "id": "introduction-and-basic-concepts",
+   "title": "Introduction & Basic Concepts",
+   "summary": "What a differential equation is, derivative notations, ODE vs PDE, linearity, and a roadmap of first-order types.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In science and geometry, laws often link a quantity to its ==rate of change== rather than giving the quantity directly. Radioactive decay ($dN/dt = -\\lambda N$), Newton's second law ($m\\,d^2x/dt^2 = F$), bacterial growth, and curves whose tangent slope follows a rule all lead to equations containing derivatives."
+    },
+    {
+     "type": "definition",
+     "term": "Differential equation (DE)",
+     "text": "An equation involving **derivatives** (or differentials) of one or more ==dependent variables== with respect to one or more ==independent variables==."
+    },
+    {
+     "type": "text",
+     "text": "In $dy/dx = 2x + y$, $x$ is the **independent variable** and $y$ is the **dependent variable**. Four notations appear across NCERT and JEE problems:"
+    },
+    {
+     "type": "table",
+     "caption": "Standard derivative notations for y = f(x) (or y = f(t)).",
+     "head": [
+      "Notation",
+      "1st",
+      "2nd",
+      "nth"
+     ],
+     "rows": [
+      [
+       "Leibniz",
+       "$dy/dx$",
+       "$d^2y/dx^2$",
+       "$d^ny/dx^n$"
+      ],
+      [
+       "Lagrange",
+       "$y'$",
+       "$y''$",
+       "$y^{(n)}$"
+      ],
+      [
+       "Subscript",
+       "$y_1$",
+       "$y_2$",
+       "$y_n$"
+      ],
+      [
+       "Newton (time $t$)",
+       "$\\dot{y}$",
+       "$\\ddot{y}$",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Ordinary DE (ODE)",
+      "points": [
+       "Only **one** independent variable",
+       "Contains ordinary derivatives like $dy/dx$, $d^2y/dx^2$",
+       "Example: $x\\,y'' + y' - 2y = e^x$",
+       "==JEE scope covers ODEs only=="
+      ]
+     },
+     "right": {
+      "title": "Partial DE (PDE)",
+      "points": [
+       "**Two or more** independent variables",
+       "Contains partial derivatives like $\\partial z/\\partial x$, $\\partial^2 u/\\partial t^2$",
+       "Example: $\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} = 0$",
+       "Not in Class 12 NCERT or JEE syllabus"
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "term": "Linear vs non-linear ODE",
+     "text": "An ODE is **linear** if the dependent variable $y$ and all its derivatives $y', y'', \\dots, y^{(n)}$ appear only in the ==first degree==, with no products among them (like $y\\,y'$) and no transcendental functions of them (like $\\sin y$ or $e^{y'}$). Its general form is $a_0(x)y^{(n)} + a_1(x)y^{(n-1)} + \\dots + a_n(x)y = g(x)$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Coefficients of $y$ and its derivatives in a linear ODE can be **any** functions of the independent variable $x$ (such as $x^2 y'' + (\\sin x) y' + e^x y = \\ln x$). Only $y$ and its derivatives must stay linear."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"introduction-and-basic-concepts-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker></defs><rect x=\"110\" y=\"14\" width=\"280\" height=\"38\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"250\" y=\"38\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">First-Order DE: dy/dx = f(x, y)</text><line x1=\"250\" y1=\"52\" x2=\"250\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"70\" y1=\"74\" x2=\"430\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"70\" y1=\"74\" x2=\"70\" y2=\"94\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#introduction-and-basic-concepts-arrow)\" /><line x1=\"190\" y1=\"74\" x2=\"190\" y2=\"94\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#introduction-and-basic-concepts-arrow)\" /><line x1=\"310\" y1=\"74\" x2=\"310\" y2=\"94\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#introduction-and-basic-concepts-arrow)\" /><line x1=\"430\" y1=\"74\" x2=\"430\" y2=\"94\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#introduction-and-basic-concepts-arrow)\" /><rect x=\"15\" y=\"96\" width=\"110\" height=\"138\" rx=\"8\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"70\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">Separable</text><text x=\"70\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">f(x) · g(y)</text><text x=\"70\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Split dx &amp; dy,</text><text x=\"70\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">integrate</text><text x=\"70\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">(Direct split)</text><rect x=\"135\" y=\"96\" width=\"110\" height=\"138\" rx=\"8\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\" /><text x=\"190\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0284c7\">Homogeneous</text><text x=\"190\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">F(y / x)</text><text x=\"190\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Put y = vx</text><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">to separate</text><text x=\"190\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0284c7\">(Set y = vx)</text><rect x=\"255\" y=\"96\" width=\"110\" height=\"138\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"2\" /><text x=\"310\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#7c3aed\">Linear</text><text x=\"310\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">y' + Py = Q</text><text x=\"310\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Use IF =</text><text x=\"310\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">exp(∫P dx)</text><text x=\"310\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#7c3aed\">(IF method)</text><rect x=\"375\" y=\"96\" width=\"110\" height=\"138\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"430\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#d97706\">Exact</text><text x=\"430\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Mdx + Ndy=0</text><text x=\"430\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">∂M/∂y = ∂N/∂x</text><text x=\"430\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">or inspect</text><text x=\"430\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">(Group du)</text></svg>",
+     "caption": "Decision roadmap for solving first-order, first-degree ODEs across the chapter.",
+     "alt": "Flowchart branching from first-order DE dy/dx = f(x, y) into four methods: Separable, Homogeneous, Linear, and Exact."
+    }
+   ]
+  },
+  {
+   "id": "order-and-degree",
+   "title": "Order & Degree of a Differential Equation",
+   "summary": "How to read order and degree, when degree is undefined, and traps involving integrals and curve families.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Order of a DE",
+     "text": "The order of the ==highest-order derivative== of the dependent variable with respect to the independent variable appearing in the differential equation. Order is always a **positive integer**."
+    },
+    {
+     "type": "definition",
+     "term": "Degree of a DE",
+     "text": "When the differential equation is expressed as a **polynomial in derivatives** (free from radicals, fractional powers, and negative powers of any derivative), the degree is the ==highest positive-integer exponent== of the highest-order derivative."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Clear integrals** first: if $\\int y\\,dx$ or $\\int_a^x f(t)\\,dt$ appears, differentiate the equation to remove the integral sign.",
+      "**Rationalise derivatives**: eliminate all fractional exponents ($1/2, 3/2$) and negative powers ($1/y'$) on **every** derivative, not just the highest-order one.",
+      "**Check polynomial form**: verify that no derivative sits inside $\\sin(\\cdot), \\cos(\\cdot), e^{(\\cdot)}, \\log(\\cdot), \\tan^{-1}(\\cdot)$, or $|\\cdot|$. If one does, ==degree is not defined==.",
+      "**Read order and degree**: pick the highest-order derivative; its highest power is the degree."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Order and degree across standard and edge-case differential equations.",
+     "head": [
+      "Differential Equation",
+      "Order",
+      "Degree",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "$(y''')^2 + (y'')^3 + y' = 0$",
+       "$3$",
+       "$2$",
+       "Highest derivative is $y'''$, power $2$"
+      ],
+      [
+       "$y'' = \\sqrt{1 + (y')^3}$",
+       "$2$",
+       "$2$",
+       "Squaring gives $(y'')^2 = 1 + (y')^3$"
+      ],
+      [
+       "$y' = (1 + (y')^2)^{3/2}$",
+       "$1$",
+       "$6$",
+       "Squaring gives $(y')^2 = (1 + (y')^2)^3$"
+      ],
+      [
+       "$y'' + \\sin(y') = x$",
+       "$2$",
+       "Not defined",
+       "Not a polynomial in $y'$ due to $\\sin(y')$"
+      ],
+      [
+       "$y'' + \\int y\\,dx = x$",
+       "$3$",
+       "$1$",
+       "Differentiating gives $y''' + y = 1$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** stop rationalising just because the highest-order derivative has an integer power. For instance, in $y'' + (y')^{1/2} = x$, you must isolate $(y')^{1/2} = x - y''$ and square both sides to get $(x - y'')^2 = y'$, which has **degree 2**, not 1."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Radicals or transcendental functions of $x$ or $y$ **alone** (with no derivative inside them) do **not** affect the degree. For instance, $y'' + \\sin y = 0$ and $y'' + \\sqrt{y} = x$ are both polynomials in derivatives ($y''$), so both have **order 2, degree 1**—only non-polynomial terms containing derivatives (like $\\sin(y')$ or $(y')^{1/2}$) change or undefine the degree."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "When asked for the order and degree of the DE representing a **family of curves** (e.g. $y^2 = a(x + \\sqrt{a}/2)$), ==form the DE first== by eliminating all parameters and clearing any fractional powers of the substituted expressions. Do not guess the degree from the curve equation."
+    },
+    {
+     "type": "example",
+     "title": "Order & degree of a curve family",
+     "question": "Find the value of $(\\text{degree} - \\text{order})$ for the differential equation representing the family of curves $y^2 = 2a(x + \\sqrt{a})$, where $a > 0$ is a parameter.",
+     "steps": [
+      "Differentiate $y^2 = 2ax + 2a^{3/2}$ with respect to $x$: $$2y y' = 2a \\implies a = y y'$$",
+      "Substitute $a = y y'$ back into the original curve equation: $$y^2 = 2x y y' + 2(y y')^{3/2}$$",
+      "Isolate the fractional power and square both sides to make it a polynomial in $y'$: $$(y^2 - 2xy y')^2 = 4y^3 (y')^3$$",
+      "Expanding shows the highest-order derivative is $y'$ (order $= 1$), and its highest power is $3$ (from $(y')^3$, since the LHS only has $(y')^2$). Thus degree $= 3$."
+     ],
+     "answer": "$\\text{degree} - \\text{order} = 3 - 1 = 2$"
+    }
+   ]
+  },
+  {
+   "id": "general-and-particular-solutions",
+   "title": "General, Particular & Singular Solutions",
+   "summary": "Verifying solutions, counting essential arbitrary constants, uniqueness of integral curves, and reverse verification.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Solution of a DE",
+     "text": "A relation between $x$ and $y$, free from derivatives, that satisfies the DE identically on an interval $I$. It may be **explicit**, $y = \\phi(x)$, or **implicit**, $F(x, y) = 0$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "General Solution",
+      "points": [
+       "Contains **essential arbitrary constants** equal in number to the **order** of the DE",
+       "Represents the entire family of integral curves",
+       "Example: $y = A\\cos x + B\\sin x$ for $y'' + y = 0$ (2 constants)"
+      ]
+     },
+     "right": {
+      "title": "Particular Solution",
+      "points": [
+       "Contains **no** arbitrary constants",
+       "Obtained by fixing constants using initial-value (IVP) or boundary conditions",
+       "Example: $y = 2\\cos x$ when $y(0) = 2, y'(0) = 0$"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "To **verify** a proposed solution, differentiate it up to the order of the DE and substitute into the equation. For implicit relations like $x^k + y^k = a^k$ or parametric forms, differentiate directly with respect to $x$ (or use logarithmic differentiation) rather than solving for $y$ first."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Counting essential constants**: always collapse algebraically redundant constants before counting. Look out for four classic traps:\n1. $y = c_1 e^{x + c_2} = (c_1 e^{c_2}) e^x = C e^x$ $\\rightarrow$ **1** constant.\n2. $y = c_1 + \\log(c_2 x) = (c_1 + \\log c_2) + \\log x = C + \\log x$ $\\rightarrow$ **1** constant.\n3. $y = c_1 e^x + c_2 e^{x + c_3} = (c_1 + c_2 e^{c_3}) e^x = C e^x$ $\\rightarrow$ **1** constant.\n4. $y = c_1\\cos(x+c_2) + c_3\\sin(x+c_4) = A\\cos x + B\\sin x$ $\\rightarrow$ **2** constants."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Uniqueness (non-intersection) of first-order solutions**: if $f(x, y)$ and $\\partial f/\\partial y$ are continuous (which holds for all linear DEs $y' + P(x)y = Q(x)$ with continuous $P, Q$, such as $y' = y + 7$ or $y' = x + y$), ==at most one solution curve passes through any given point $(x_0, y_0)$==. Hence two distinct solutions with $y_1(0) \\neq y_2(0)$ **never intersect** (0 points of intersection)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"general-and-particular-solutions-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"30\" y1=\"180\" x2=\"430\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#general-and-particular-solutions-arrow)\" /><line x1=\"180\" y1=\"240\" x2=\"180\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#general-and-particular-solutions-arrow)\" /><text x=\"438\" y=\"185\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"192\" y=\"24\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"164\" y=\"198\" font-size=\"14\" fill=\"#0f172a\">O</text><line x1=\"30\" y1=\"225\" x2=\"420\" y2=\"225\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,5\" /><text x=\"36\" y=\"216\" font-size=\"14\" fill=\"#64748b\">y = −1</text><line x1=\"94\" y1=\"209\" x2=\"106\" y2=\"207\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"134\" y1=\"199\" x2=\"146\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"214\" y1=\"154\" x2=\"226\" y2=\"144\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"94\" y1=\"194\" x2=\"106\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"134\" y1=\"174\" x2=\"146\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"214\" y1=\"86\" x2=\"226\" y2=\"66\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"295\" y1=\"138\" x2=\"305\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"295\" y1=\"160\" x2=\"305\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 100 208.4 Q 140 198 180 180 T 260 102.7 L 284 59.9\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 100 191.9 Q 140 172 180 135 T 244 24.7\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"180\" cy=\"180\" r=\"4\" fill=\"#4f46e5\" /><circle cx=\"180\" cy=\"135\" r=\"4\" fill=\"#db2777\" /><text x=\"168\" y=\"130\" text-anchor=\"end\" font-size=\"14\" fill=\"#db2777\">y₂(0) = 1</text><text x=\"254\" y=\"34\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">y₂(x) = 2eˣ − 1</text><text x=\"292\" y=\"68\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">y₁(x) = eˣ − 1</text></svg>",
+     "caption": "Distinct solution curves of y' = y + 1 with y₁(0) = 0 and y₂(0) = 1 follow the slope field and never intersect.",
+     "alt": "Graph showing two non-intersecting exponential curves y₁ = e^x - 1 and y₂ = 2e^x - 1 above the asymptote y = -1, with short slope-field segments."
+    },
+    {
+     "type": "text",
+     "text": "A **singular solution** is a solution that cannot be obtained from the general solution for any choice of the arbitrary constants. Geometrically, it is the ==envelope== (common tangent curve) of the family—for instance, $y = 0$ for $(y')^2 = 4y$ (general solution $y = (x - c)^2$), or $x^2 + 4y = 0$ for the Clairaut equation $y = x y' + (y')^2$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A boundary condition at infinity (e.g. $\\lim_{x \\to \\infty} y(x) = 0$) does **not** work like a finite point $(x_0, y_0)$: it kills the growing exponential term rather than fixing $C$ by substitution. See the Linear DE section later in these notes for solving limit-type IVPs."
+    },
+    {
+     "type": "example",
+     "title": "Reverse verification: finding an unknown coefficient",
+     "question": "If $y = \\left(\\dfrac{3x}{\\pi} - 1\\right)\\csc x$ is a solution of $\\dfrac{dy}{dx} + p(x)y = \\dfrac{3}{\\pi}\\csc x$ for $0 < x < \\dfrac{\\pi}{2}$, find $p(x)$.",
+     "steps": [
+      "Multiply both sides by $\\sin x$ to avoid differentiating $\\csc x$ directly: $$y\\sin x = \\frac{3x}{\\pi} - 1$$",
+      "Differentiate both sides with respect to $x$: $$\\frac{dy}{dx}\\sin x + y\\cos x = \\frac{3}{\\pi}$$",
+      "Divide through by $\\sin x$ (valid for $0 < x < \\dfrac{\\pi}{2}$): $$\\frac{dy}{dx} + (\\cot x)\\,y = \\frac{3}{\\pi}\\csc x$$",
+      "Compare term by term with $\\dfrac{dy}{dx} + p(x)y = \\dfrac{3}{\\pi}\\csc x$."
+     ],
+     "answer": "$p(x) = \\cot x$"
+    },
+    {
+     "type": "example",
+     "title": "Finding an exponent from an implicit solution",
+     "question": "If $x^k + y^k = a^k$ ($a, k > 0$) satisfies $\\dfrac{dy}{dx} + \\left(\\dfrac{y}{x}\\right)^{1/3} = 0$, find $k$.",
+     "steps": [
+      "Differentiate $x^k + y^k = a^k$ implicitly with respect to $x$: $$k x^{k-1} + k y^{k-1}\\frac{dy}{dx} = 0$$",
+      "Solve for $\\dfrac{dy}{dx}$: $$\\frac{dy}{dx} = -\\left(\\frac{x}{y}\\right)^{k-1} = -\\left(\\frac{y}{x}\\right)^{1-k}$$",
+      "Compare with $\\dfrac{dy}{dx} = -\\left(\\dfrac{y}{x}\\right)^{1/3}$: $1 - k = \\dfrac{1}{3} \\implies k = \\dfrac{2}{3}$."
+     ],
+     "answer": "$k = \\dfrac{2}{3}$"
+    }
+   ]
+  },
+  {
+   "id": "formation-of-differential-equations",
+   "title": "Formation of Differential Equations",
+   "summary": "Eliminating essential constants by differentiation, shortcuts, and standard curve families.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Formation of a differential equation from a given family of curves was **removed from NCERT in the 2023 rationalisation**, but it remains a ==high-frequency JEE topic==."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Write the equation of the family and count the **essential independent arbitrary constants** $n$ (collapse any redundant constants first).",
+      "**Differentiate** the equation $n$ times with respect to $x$, producing $n + 1$ equations in total.",
+      "**Eliminate** all $n$ constants from these $n + 1$ equations. The resulting $n$th-order equation is the required DE."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Constant-isolation shortcut**: before differentiating, rearrange the equation so that one constant stands **alone** on one side (or divide by $e^{\\lambda x}$ / $x^m$). Its derivative vanishes in a single step, saving algebra."
+    },
+    {
+     "type": "table",
+     "caption": "Standard 1-, 2-, and 3-parameter curve families and their differential equations.",
+     "head": [
+      "Curve Family",
+      "Constants",
+      "Differential Equation"
+     ],
+     "rows": [
+      [
+       "Lines through origin: $y = mx$",
+       "$1$ ($m$)",
+       "$x\\,y' - y = 0$"
+      ],
+      [
+       "All non-vertical lines: $y = mx + c$",
+       "$2$ ($m, c$)",
+       "$y'' = 0$"
+      ],
+      [
+       "Circles: origin, centre on $x$-axis",
+       "$1$ ($a$)",
+       "$x^2 - y^2 + 2xy\\,y' = 0$"
+      ],
+      [
+       "Circles: origin, centre on $y = x$",
+       "$1$ ($a$)",
+       "$(x^2 - y^2 - 2xy)y' = x^2 - y^2 + 2xy$"
+      ],
+      [
+       "Circles through $(0, \\pm a)$",
+       "$1$ ($h$)",
+       "$2xy\\,y' + x^2 - y^2 + a^2 = 0$"
+      ],
+      [
+       "Central conics: $ax^2 + by^2 = 1$",
+       "$2$ ($a, b$)",
+       "$x(y\\,y'' + (y')^2) = y\\,y'$"
+      ],
+      [
+       "All circles in a plane",
+       "$3$ ($g, f, c$)",
+       "$(1 + (y')^2)y''' = 3y'(y'')^2$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Deriving the circle-on-$y=x$ formula directly: a circle through $(0, 0)$ with centre $(a, a)$ on $y = x$ has equation $x^2 + y^2 - 2a(x + y) = 0$. Isolating $2a$ gives $\\frac{x^2 + y^2}{x + y} = 2a$. Differentiating:"
+    },
+    {
+     "type": "formula",
+     "label": "Circles through origin with centre on y = x",
+     "tex": "(x^2 - y^2 - 2xy)\\frac{dy}{dx} = x^2 - y^2 + 2xy",
+     "note": "Obtained directly by differentiating $(x^2+y^2)/(x+y) = 2a$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"formation-of-differential-equations-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"20\" y1=\"150\" x2=\"215\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#formation-of-differential-equations-arrow)\" /><line x1=\"100\" y1=\"210\" x2=\"100\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#formation-of-differential-equations-arrow)\" /><text x=\"222\" y=\"155\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"110\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"86\" y=\"166\" font-size=\"14\" fill=\"#0f172a\">O</text><line x1=\"50\" y1=\"200\" x2=\"190\" y2=\"60\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"5,4\" /><text x=\"194\" y=\"56\" font-size=\"14\" fill=\"#059669\">y = x</text><circle cx=\"122\" cy=\"128\" r=\"31.1\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"138\" cy=\"112\" r=\"53.7\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><circle cx=\"100\" cy=\"150\" r=\"3.5\" fill=\"#db2777\" /><text x=\"120\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Centre (a, a) on y = x</text><line x1=\"250\" y1=\"16\" x2=\"250\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"275\" y1=\"130\" x2=\"480\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#formation-of-differential-equations-arrow)\" /><line x1=\"380\" y1=\"205\" x2=\"380\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#formation-of-differential-equations-arrow)\" /><text x=\"486\" y=\"135\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"390\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">y</text><circle cx=\"380\" cy=\"130\" r=\"40\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"410\" cy=\"130\" r=\"50\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><circle cx=\"350\" cy=\"130\" r=\"50\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"380\" cy=\"90\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"380\" cy=\"170\" r=\"3.5\" fill=\"#db2777\" /><text x=\"392\" y=\"72\" font-size=\"14\" fill=\"#db2777\">(0, 2)</text><text x=\"392\" y=\"196\" font-size=\"14\" fill=\"#db2777\">(0, −2)</text><text x=\"380\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Through (0, ±2), centre (h, 0)</text></svg>",
+     "caption": "Left: circles through O with centre on y = x. Right: coaxial circles through (0, 2) and (0, −2) with centres on the x-axis.",
+     "alt": "Two side-by-side diagrams: on the left, circles passing through the origin with centres along the line y = x; on the right, circles passing through (0, 2) and (0, -2) with centres on the x-axis."
+    },
+    {
+     "type": "panels",
+     "title": "Special curve & identity families in JEE",
+     "items": [
+      {
+       "title": "Shifted Parabolas",
+       "icon": "calculator",
+       "color": "sky",
+       "points": [
+        "$y^2 = 4a(x + a)$: $2yy' = 4a \\implies a = yy'/2$; substitute back: $y^2 = 2xyy' + (yy')^2$",
+        "$x^2 = 4b(y + b)$: $2x = 4b y' \\implies b = x/(2y')$; substitute back: $x(y')^2 - 2yy' - x = 0$"
+       ]
+      },
+      {
+       "title": "Power-Sum Identities",
+       "icon": "zap",
+       "color": "lilac",
+       "points": [
+        "For $y^{1/m} + y^{-1/m} = 2x$ (i.e. $y = [x \\pm \\sqrt{x^2-1}]^m$): $(x^2 - 1)(y')^2 = m^2 y^2$",
+        "For $y = [x + \\sqrt{x^2-1}]^m + [x - \\sqrt{x^2-1}]^m$: $(x^2 - 1)(y')^2 = m^2(y^2 - 4)$",
+        "Differentiating either & dividing by $2y'$ gives ==$(x^2 - 1)y'' + x y' - m^2 y = 0$=="
+       ]
+      },
+      {
+       "title": "Area-Integral Families",
+       "icon": "eye",
+       "color": "mint",
+       "points": [
+        "If area $\\int_0^a f(x)\\,dx = A(a)$, then $f(a) = A'(a)$ by Leibniz rule",
+        "For $y = c_1 f(x) + c_2$: $y' = c_1 f'(x)$ and $y'' = c_1 f''(x)$, so ==$y''/y' = f''(x)/f'(x)$=="
+       ]
+      },
+      {
+       "title": "Exponential & Trig Families",
+       "icon": "leaf",
+       "color": "peach",
+       "points": [
+        "$y = c_1 e^{\\alpha x} + c_2 e^{\\beta x}$: ==$y'' - (\\alpha + \\beta)y' + \\alpha\\beta y = 0$==",
+        "$y = e^{\\alpha x}(c_1\\cos\\beta x + c_2\\sin\\beta x)$: ==$y'' - 2\\alpha y' + (\\alpha^2 + \\beta^2)y = 0$=="
+       ]
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ellipses with foci on axes passing through (0, 3)",
+     "question": "Form the differential equation of all ellipses centred at the origin, having foci on either the $x$-axis or the $y$-axis, and passing through $(0, 3)$.",
+     "steps": [
+      "The general central ellipse is $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$. Since it passes through $(0, 3)$, $b^2 = 9$, leaving **one** parameter $a^2$: $$\\frac{x^2}{a^2} + \\frac{y^2}{9} = 1$$",
+      "Isolate $1/a^2$: $\\dfrac{1}{a^2} = \\dfrac{9 - y^2}{9x^2}$.",
+      "Differentiate $\\dfrac{9 - y^2}{x^2} = \\dfrac{9}{a^2}$ with respect to $x$: $$\\frac{x^2(-2y y') - (9 - y^2)(2x)}{x^4} = 0 \\implies -x y y' - (9 - y^2) = 0$$"
+     ],
+     "answer": "$x y\\,\\dfrac{dy}{dx} - y^2 + 9 = 0$"
+    },
+    {
+     "type": "example",
+     "title": "Second-order DE from an area function",
+     "question": "Let $f(x) > 0$ satisfy $\\int_0^a f(x)\\,dx = e^{-a} + 4a^2 + a - 1$ for $a > 0$. Form the differential equation whose general solution is $y = c_1 f(x) + c_2$.",
+     "steps": [
+      "Differentiate the area relation with respect to $a$ and replace $a$ by $x$: $$f(x) = -e^{-x} + 8x + 1$$",
+      "Compute $f'(x) = e^{-x} + 8$ and $f''(x) = -e^{-x}$.",
+      "From $y = c_1 f(x) + c_2$, we have $y' = c_1 f'(x)$ and $y'' = c_1 f''(x)$.",
+      "Eliminate $c_1$ by taking the ratio $\\dfrac{y''}{y'} = \\dfrac{f''(x)}{f'(x)} = \\dfrac{-e^{-x}}{e^{-x} + 8} = -\\dfrac{1}{1 + 8e^x}$."
+     ],
+     "answer": "$(1 + 8e^x)\\dfrac{d^2y}{dx^2} + \\dfrac{dy}{dx} = 0$"
+    }
+   ]
+  },
+  {
+   "id": "variable-separable-equations",
+   "title": "Variable Separable Differential Equations",
+   "summary": "Separating variables, algebraic and trig factorisation tricks, rational integrals, and domain/lost-solution checks.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Variable separable DE",
+     "text": "A first-order, first-degree DE that can be written in the form $\\dfrac{dy}{dx} = f(x)\\,g(y)$ or $f_1(x)g_1(y)\\,dx + f_2(x)g_2(y)\\,dy = 0$."
+    },
+    {
+     "type": "formula",
+     "label": "Variable separable solution",
+     "tex": "\\int \\frac{dy}{g(y)} = \\int f(x)\\,dx + C",
+     "note": "Valid wherever $g(y) \\neq 0$. Use a single arbitrary constant $C$."
+    },
+    {
+     "type": "text",
+     "text": "Often the variables are **hidden** inside a sum, root, logarithm, or trig expression. Factorise or rewrite before separating:"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Polynomial grouping**: $xy - 1 + x - y = x(y+1) - (y+1) = (x - 1)(y + 1)$.",
+      "**Radical grouping**: $\\sqrt{1 + x^2 + y^2 + x^2 y^2} = \\sqrt{(1 + x^2)(1 + y^2)} = \\sqrt{1 + x^2}\\sqrt{1 + y^2}$.",
+      "**Exponential / power laws**: $2^{x+y} = 2^x \\cdot 2^y$; $\\log_e(y') = ax + by \\implies y' = e^{ax}\\,e^{by}$.",
+      "**Trig sum-to-product**: $\\sin(x+y) + \\sin(x-y) = 2\\sin x\\cos y$, so $\\sec y\\,y' - 2\\sin x\\cos y = 0$ separates as $\\sec^2 y\\,dy = 2\\sin x\\,dx$."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Choose the constant's form smartly**: if every integrated term is a logarithm, write $+\\ln|C|$ instead of $+C$ so you can combine into a single product. If terms are $\\tan^{-1}$, write $+\\tan^{-1} C$ when simplifying algebraic answers."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. **Lost constant solutions**: dividing by $g(y)$ assumes $g(y) \\neq 0$. Always check whether $g(y) = 0$ (e.g. $y = 0, 3$ in $y^2 - 3y$) is itself a solution, and use the initial condition (or \"slope is never zero\") to pick the right branch.\n2. **Dropping $|\\cdot|$ in $\\ln|y|$**: if the initial condition has $y_0 < 0$ or $x_0 < 0$, keep $\\ln|y|$ (or use $-y$ for $y < 0$)."
+    },
+    {
+     "type": "example",
+     "title": "Completing the square in separated variables",
+     "question": "Let $y = y(x)$ satisfy $\\dfrac{dy}{dx} = (1 + x + x^2)(1 - y + y^2)$ with $y(0) = \\dfrac{1}{2}$. Find $2y(1/2) - 1$.",
+     "steps": [
+      "Separate variables: $\\dfrac{dy}{y^2 - y + 1} = (1 + x + x^2)\\,dx$.",
+      "Complete the square: $y^2 - y + 1 = \\left(y - \\dfrac{1}{2}\\right)^2 + \\left(\\dfrac{\\sqrt{3}}{2}\\right)^2$.",
+      "Integrate both sides: $$\\frac{2}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\frac{2y - 1}{\\sqrt{3}}\\right) = x + \\frac{x^2}{2} + \\frac{x^3}{3} + C$$",
+      "Put $x = 0, y = \\dfrac{1}{2}$: $\\tan^{-1}(0) = 0 \\implies C = 0$.",
+      "Put $x = \\dfrac{1}{2}$: $\\dfrac{2}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\dfrac{2y(1/2) - 1}{\\sqrt{3}}\\right) = \\dfrac{1}{2} + \\dfrac{1}{8} + \\dfrac{1}{24} = \\dfrac{2}{3}$, so $\\tan^{-1}\\!\\left(\\dfrac{2y(1/2) - 1}{\\sqrt{3}}\\right) = \\dfrac{1}{\\sqrt{3}} < \\dfrac{\\pi}{2}$."
+     ],
+     "answer": "$2y(1/2) - 1 = \\sqrt{3}\\tan\\!\\left(\\dfrac{1}{\\sqrt{3}}\\right)$"
+    },
+    {
+     "type": "example",
+     "title": "Rational function factoring & partial fractions",
+     "question": "If $y = y(x)$ satisfies $(x^4 + 2x^3 + 3x^2 + 2x + 2)\\,dy - (2x^2 + 2x + 3)\\,dx = 0$ with $y(-1) = -\\dfrac{\\pi}{4}$, find $y(0)$.",
+     "steps": [
+      "Factor the quartic: $x^4 + 2x^3 + 3x^2 + 2x + 2 = (x^2 + 1)(x^2 + 2x + 2)$.",
+      "Separate and split by partial fractions: $$\\frac{2x^2 + 2x + 3}{(x^2 + 1)(x^2 + 2x + 2)} = \\frac{1}{x^2 + 1} + \\frac{1}{(x+1)^2 + 1}$$",
+      "Integrate: $y(x) = \\tan^{-1} x + \\tan^{-1}(x + 1) + C$.",
+      "At $x = -1$: $-\\dfrac{\\pi}{4} = -\\dfrac{\\pi}{4} + 0 + C \\implies C = 0$.",
+      "At $x = 0$: $y(0) = \\tan^{-1}(0) + \\tan^{-1}(1) = \\dfrac{\\pi}{4}$."
+     ],
+     "answer": "$y(0) = \\dfrac{\\pi}{4}$"
+    },
+    {
+     "type": "example",
+     "title": "Partial fractions in y & branch selection",
+     "question": "If $y = y(x)$ satisfies $(x^2 - 4)\\,dy - (y^2 - 3y)\\,dx = 0$ for $x > 2$, $y(4) = \\dfrac{3}{2}$, and the slope $y'$ is never zero, find $y(10)$.",
+     "steps": [
+      "Since $y' \\neq 0$, $y(y - 3) \\neq 0$. Separate variables: $$\\frac{dy}{y(y - 3)} = \\frac{dx}{x^2 - 4}$$",
+      "Use partial fractions on both sides and multiply by $12$: $$4\\left(\\frac{1}{y-3} - \\frac{1}{y}\\right)dy = 3\\left(\\frac{1}{x-2} - \\frac{1}{x+2}\\right)dx$$",
+      "Integrate: $4\\ln\\left|\\dfrac{y-3}{y}\\right| = 3\\ln\\left|\\dfrac{x-2}{x+2}\\right| + \\ln C$.",
+      "At $x = 4, y = \\dfrac{3}{2}$: $\\left|\\dfrac{y-3}{y}\\right| = 1$ and $\\dfrac{x-2}{x+2} = \\dfrac{1}{3}$, so $1 = C\\left(\\dfrac{1}{3}\\right)^3 \\implies C = 27$.",
+      "At $x = 10$: $\\left|\\dfrac{y-3}{y}\\right|^4 = 27\\left(\\dfrac{8}{12}\\right)^3 = 27 \\cdot \\dfrac{8}{27} = 8$, so $\\left|\\dfrac{y-3}{y}\\right| = 2^{3/4}$. Since $y(4) = 3/2 \\in (0, 3)$ and $y$ cannot cross $0$ or $3$ (as $y' \\neq 0$), $0 < y < 3$, so $\\dfrac{3-y}{y} = 2^{3/4}$."
+     ],
+     "answer": "$y(10) = \\dfrac{3}{1 + 2^{3/4}}$"
+    }
+   ]
+  },
+  {
+   "id": "reducible-to-variable-separable",
+   "title": "Equations Reducible to Variable Separable",
+   "summary": "Linear-combination substitutions t = ax + by + c, parallel-line forms, non-linear target substitutions, and domain checks.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Many first-order differential equations are not separable as written, because $x$ and $y$ are locked inside a single function. A well-chosen substitution $t = g(x, y)$ ==untangles the variables== and turns the equation into a standard separable form."
+    },
+    {
+     "type": "definition",
+     "term": "Linear-combination form",
+     "text": "An equation of the form $\\dfrac{dy}{dx} = f(ax + by + c)$ (with $b \\neq 0$) reduces to a separable equation under the substitution $t = ax + by + c$."
+    },
+    {
+     "type": "formula",
+     "label": "Standard substitution for dy/dx = f(ax + by + c)",
+     "tex": "\\begin{gathered} t = ax + by + c \\\\[4pt] \\frac{dt}{dx} = a + b\\frac{dy}{dx} = a + bf(t) \\\\[4pt] \\frac{dt}{a + bf(t)} = dx \\end{gathered}",
+     "note": "Check whether $a + bf(t) = 0$ gives any constant solution before dividing."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** forget the constant term $a$ when differentiating $t = ax + by + c$. Writing $\\frac{dt}{dx} = b\\frac{dy}{dx}$ is the single most frequent error here. Also keep track of **branch restrictions** on $\\tan(x + C)$ or $\\log_e|\\cdots|$ fixed by the initial condition."
+    },
+    {
+     "type": "example",
+     "title": "Linear combination and post-solution extrema",
+     "question": "Let $y = y(x)$ satisfy $(x + y + 1)^2\\,dx = dy$ with $y(0) = -1$. Find the maximum and minimum values of $y(x)$ on $[0, \\pi/4]$.",
+     "steps": [
+      "Put $t = x + y + 1$, so $\\dfrac{dt}{dx} = 1 + \\dfrac{dy}{dx} = 1 + t^2$.",
+      "Separate and integrate: $\\dfrac{dt}{1 + t^2} = dx \\implies \\tan^{-1} t = x + C$.",
+      "At $x = 0, y = -1$, we get $t = 0$, so $C = 0$. Hence $t = \\tan x$, i.e. $y(x) = \\tan x - x - 1$.",
+      "Differentiate: $y'(x) = \\sec^2 x - 1 = \\tan^2 x \\ge 0$ on $[0, \\pi/4]$, so $y(x)$ is increasing.",
+      "Minimum at $x = 0$: $y(0) = -1$. Maximum at $x = \\pi/4$: $y(\\pi/4) = 1 - \\dfrac{\\pi}{4} - 1 = -\\dfrac{\\pi}{4}$."
+     ],
+     "answer": "Minimum $= -1$, Maximum $= -\\dfrac{\\pi}{4}$."
+    },
+    {
+     "type": "text",
+     "text": "When the equation has the **parallel-lines form** $(a_1 x + b_1 y + c_1)\\,dx + (a_2 x + b_2 y + c_2)\\,dy = 0$ with $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2}$, the two linear expressions share the same direction. Put $t = a_1 x + b_1 y$ so the second bracket becomes a scalar multiple of $t$ plus a constant."
+    },
+    {
+     "type": "example",
+     "title": "Parallel-lines reduction",
+     "question": "Solve $(2x + 3y - 1)\\,dx + (4x + 6y - 5)\\,dy = 0$ given $y(0) = 1$.",
+     "steps": [
+      "Here $\\dfrac{2}{4} = \\dfrac{3}{6}$, so substitute $t = 2x + 3y$. Then $4x + 6y = 2t$ and $dy = \\dfrac{dt - 2\\,dx}{3}$.",
+      "Substitute: $(t - 1)\\,dx + (2t - 5)\\dfrac{dt - 2\\,dx}{3} = 0$.",
+      "Collect $dx$ and $dt$: $(7 - t)\\,dx + (2t - 5)\\,dt = 0 \\implies dx + \\left(-2 + \\dfrac{9}{7 - t}\\right)dt = 0$.",
+      "Integrate: $x - 2t - 9\\log_e|7 - t| = C$.",
+      "Replace $t = 2x + 3y$: $-3x - 6y - 9\\log_e|7 - 2x - 3y| = C$.",
+      "Use $y(0) = 1$: $-6 - 9\\log_e 4 = C$. Dividing by $-3$ gives $x + 2y + 3\\log_e|2x + 3y - 7| = 2 + 3\\log_e 4$."
+     ],
+     "answer": "$x + 2y + 3\\log_e|2x + 3y - 7| = 2 + 6\\log_e 2$"
+    },
+    {
+     "type": "table",
+     "caption": "Pattern-to-substitution guide for reducible separable equations",
+     "head": [
+      "Pattern in the DE",
+      "Substitution",
+      "Reduced equation"
+     ],
+     "rows": [
+      [
+       "$\\dfrac{dy}{dx} = 1 + x e^{y-x}$",
+       "$t = y - x$",
+       "$e^{-t}\\,dt = x\\,dx$"
+      ],
+      [
+       "$\\dfrac{dy}{dx} = 2x(x+y)^3 - x(x+y) - 1$",
+       "$t = x + y$",
+       "$\\dfrac{dt}{t(2t^2 - 1)} = x\\,dx$"
+      ],
+      [
+       "$\\dfrac{dy}{dx} - \\dfrac{y + 3x}{\\log_e(y + 3x)} + 3 = 0$",
+       "$t = y + 3x$",
+       "$\\dfrac{\\log_e t}{t}\\,dt = dx$"
+      ],
+      [
+       "$e^{\\sin y}\\cos y\\,\\dfrac{dy}{dx} + e^{\\sin y}\\cos x = \\cos x$",
+       "$t = e^{\\sin y}$",
+       "$\\dfrac{dt}{1 - t} = \\cos x\\,dx$"
+      ],
+      [
+       "$\\dfrac{dy}{1 + y^2} + \\text{terms in }(\\tan^{-1} y, x)\\,dx = 0$",
+       "$t = \\tan^{-1} y$",
+       "Separable in $(t, x)$"
+      ],
+      [
+       "$x\\,dy + y\\,dx = f(xy)\\,dx$",
+       "$t = xy$",
+       "$\\dfrac{dt}{f(t)} = dx$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Algebraic cancellation & base-2 tricks:** Before substituting, factor out common exponentials! For example, in $\\dfrac{dy}{dx} = \\dfrac{2^x y + 2^{x+y}}{2^x + 2^{x+y}\\log_e 2}$, cancel $2^x$ from numerator and denominator to get $\\dfrac{y + 2^y}{1 + 2^y\\log_e 2}$. The denominator is now $\\dfrac{d}{dy}(y + 2^y)$, so $\\log_e|y + 2^y| = x + C$ immediately."
+    },
+    {
+     "type": "example",
+     "title": "Difference substitution and finding minimum",
+     "question": "Solve $\\dfrac{dy}{dx} = 1 + x e^{y - x}$ for $x \\in (-\\sqrt{2}, \\sqrt{2})$ with $y(0) = 0$, and find the minimum value of $y(x)$.",
+     "steps": [
+      "Let $t = y - x$, so $\\dfrac{dt}{dx} = \\dfrac{dy}{dx} - 1 = x e^t$.",
+      "Separate: $e^{-t}\\,dt = x\\,dx \\implies -e^{-t} = \\dfrac{x^2}{2} + C$.",
+      "At $x = 0, y = 0 \\implies t = 0$, so $C = -1$. Thus $e^{-(y - x)} = 1 - \\dfrac{x^2}{2}$.",
+      "Take $\\log_e$: $y(x) = x - \\log_e\\!\\left(1 - \\dfrac{x^2}{2}\\right)$ (valid for $|x| < \\sqrt{2}$).",
+      "For extrema: $y'(x) = 1 + \\dfrac{x}{1 - x^2/2} = 0 \\implies x^2 - 2x - 2 = 0 \\implies x = 1 - \\sqrt{3}$ (since $|x| < \\sqrt{2}$).",
+      "Check $y''(x) > 0$ (as $y'' = \\dfrac{2 + x^2}{2(1 - x^2/2)^2} > 0$), so $x = 1 - \\sqrt{3}$ gives the global minimum."
+     ],
+     "answer": "$y_{\\min} = 1 - \\sqrt{3} - \\log_e(\\sqrt{3} - 1)$"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "For $\\dfrac{dy}{dx} = 2x(x+y)^3 - x(x+y) - 1$, putting $t = x + y$ gives $\\dfrac{dt}{2t^3 - t} = x\\,dx$. Divide numerator and denominator of the LHS by $t^3$ to get $\\dfrac{t^{-3}\\,dt}{2 - t^{-2}} = x\\,dx$, which integrates directly to $\\dfrac{1}{2}\\log_e|2 - t^{-2}| = \\dfrac{x^2}{2} + C$ without partial fractions."
+    }
+   ]
+  },
+  {
+   "id": "homogeneous-differential-equations",
+   "title": "Homogeneous Differential Equations",
+   "summary": "Homogeneous functions of degree n, y = vx and x = vy substitutions, radical sign traps, and isobaric equations.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Homogeneous function of degree $n$",
+     "text": "A function $F(x, y)$ is called ==homogeneous of degree $n$== if $F(\\lambda x, \\lambda y) = \\lambda^n F(x, y)$ for any non-zero constant $\\lambda$."
+    },
+    {
+     "type": "text",
+     "text": "A first-order differential equation $\\dfrac{dy}{dx} = \\dfrac{F(x, y)}{G(x, y)}$ is **homogeneous** (of degree $0$) when $F(x, y)$ and $G(x, y)$ are homogeneous functions of the ==same degree $n$==. Dividing numerator and denominator by $x^n$ (or $y^n$) expresses the right-hand side purely as a function of $y/x$ (or $x/y$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"homogeneous-differential-equations-arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"30\" y1=\"220\" x2=\"445\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#homogeneous-differential-equations-arrow)\" /><line x1=\"60\" y1=\"245\" x2=\"60\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#homogeneous-differential-equations-arrow)\" /><text x=\"452\" y=\"225\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"42\" y=\"32\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"42\" y=\"236\" font-size=\"14\" fill=\"#64748b\">O</text><line x1=\"60\" y1=\"220\" x2=\"400\" y2=\"101\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><line x1=\"60\" y1=\"220\" x2=\"280\" y2=\"33\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"60\" y1=\"220\" x2=\"170\" y2=\"44\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><line x1=\"165\" y1=\"190\" x2=\"195\" y2=\"166\" stroke=\"#db2777\" stroke-width=\"2.5\" /><line x1=\"285\" y1=\"148\" x2=\"315\" y2=\"124\" stroke=\"#db2777\" stroke-width=\"2.5\" /><line x1=\"122\" y1=\"156\" x2=\"158\" y2=\"148\" stroke=\"#059669\" stroke-width=\"2.5\" /><line x1=\"202\" y1=\"88\" x2=\"238\" y2=\"80\" stroke=\"#059669\" stroke-width=\"2.5\" /><line x1=\"85\" y1=\"148\" x2=\"115\" y2=\"164\" stroke=\"#d97706\" stroke-width=\"2.5\" /><line x1=\"125\" y1=\"84\" x2=\"155\" y2=\"100\" stroke=\"#d97706\" stroke-width=\"2.5\" /><text x=\"408\" y=\"105\" font-size=\"14\" fill=\"#64748b\">v₁</text><text x=\"288\" y=\"38\" font-size=\"15\" fill=\"#4f46e5\">y = vx</text><text x=\"176\" y=\"42\" font-size=\"14\" fill=\"#64748b\">v₂</text><text x=\"292\" y=\"178\" font-size=\"14\" fill=\"#059669\">same slope along ray</text></svg>",
+     "caption": "Geometric meaning of homogeneity: along any ray y = vx from the origin O, the slope dy/dx = g(v) stays constant.",
+     "alt": "Coordinate axes with three rays from the origin O, showing parallel tangent slope segments along each ray."
+    },
+    {
+     "type": "formula",
+     "label": "Standard substitution (y = vx)",
+     "tex": "\\begin{gathered} \\frac{dy}{dx} = g\\!\\left(\\frac{y}{x}\\right), \\quad y = vx \\\\[4pt] v + x\\frac{dv}{dx} = g(v) \\\\[4pt] \\frac{dv}{g(v) - v} = \\frac{dx}{x} \\end{gathered}",
+     "note": "Check $g(v) - v = 0$ separately: any root $v = v_0$ gives a line solution $y = v_0 x$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Use $y = vx$",
+      "points": [
+       "Equation has $\\sin(y/x)$, $e^{y/x}$, $\\log_e(y/x)$",
+       "$\\dfrac{dy}{dx} = g(y/x)$ has simpler denominator",
+       "Differentiate: $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$"
+      ]
+     },
+     "right": {
+      "title": "Use $x = vy$",
+      "points": [
+       "Equation has $\\sin(x/y)$, $e^{x/y}$, $\\log_e(x/y)$",
+       "$\\dfrac{dx}{dy} = h(x/y)$ has simpler denominator",
+       "Differentiate: $\\dfrac{dx}{dy} = v + y\\dfrac{dv}{dy}$"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Radical sign trap:** When pulling $x^2$ out of a square root, remember $\\sqrt{x^2} = |x|$. Thus $\\sqrt{x^2 + y^2} = |x|\\sqrt{1 + v^2}$ and $\\sqrt{x^2 - y^2} = |x|\\sqrt{1 - v^2}$. Use the ==domain sign== ($x > 0$ gives $+x$; $x < 0$ gives $-x$) from the given interval or initial point before separating."
+    },
+    {
+     "type": "example",
+     "title": "Radical sign and y = vx",
+     "question": "Solve $x\\dfrac{dy}{dx} - y = \\sqrt{y^2 + 9x^2}$ for $x > 0$ with $y(1) = 4$, and find $y(2)$.",
+     "steps": [
+      "Since $x > 0$, $\\sqrt{y^2 + 9x^2} = x\\sqrt{(y/x)^2 + 9}$. Divide by $x$: $\\dfrac{dy}{dx} = \\dfrac{y}{x} + \\sqrt{\\left(\\dfrac{y}{x}\\right)^2 + 9}$.",
+      "Put $y = vx \\implies v + x\\dfrac{dv}{dx} = v + \\sqrt{v^2 + 9} \\implies \\dfrac{dv}{\\sqrt{v^2 + 9}} = \\dfrac{dx}{x}$.",
+      "Integrate: $\\log_e\\!\\left|v + \\sqrt{v^2 + 9}\\right| = \\log_e x + \\log_e C \\implies v + \\sqrt{v^2 + 9} = Cx$.",
+      "At $x = 1, y = 4 \\implies v = 4$: $4 + \\sqrt{16 + 9} = 9 = C$.",
+      "At $x = 2$: $\\dfrac{y(2)}{2} + \\sqrt{\\left(\\dfrac{y(2)}{2}\\right)^2 + 9} = 18$. Let $v_2 = \\dfrac{y(2)}{2}$: $\\sqrt{v_2^2 + 9} = 18 - v_2$.",
+      "Square both sides: $v_2^2 + 9 = 324 - 36v_2 + v_2^2 \\implies 36v_2 = 315 \\implies v_2 = \\dfrac{35}{4}$, so $y(2) = \\dfrac{35}{2}$."
+     ],
+     "answer": "$y(2) = \\dfrac{35}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Dual substitution x = vy",
+     "question": "Let $x = x(y)$ satisfy $y = \\left(x - y\\dfrac{dx}{dy}\\right)\\sin\\!\\left(\\dfrac{x}{y}\\right)$ for $y > 0$ with $x(1) = \\dfrac{\\pi}{2}$. Find $\\cos(x(2))$.",
+     "steps": [
+      "The term $\\sin(x/y)$ signals $x = vy$, so $\\dfrac{dx}{dy} = v + y\\dfrac{dv}{dy}$.",
+      "Substitute: $y = \\left(vy - y\\left(v + y\\dfrac{dv}{dy}\\right)\\right)\\sin v = -y^2 \\sin v \\dfrac{dv}{dy}$.",
+      "Since $y > 0$, divide by $y$: $\\sin v\\,dv = -\\dfrac{dy}{y}$.",
+      "Integrate: $-\\cos v = -\\log_e y + C \\implies \\cos\\!\\left(\\dfrac{x}{y}\\right) = \\log_e y + C'$.",
+      "At $y = 1, x = \\pi/2$: $\\cos(\\pi/2) = 0 = 0 + C' \\implies C' = 0$.",
+      "At $y = 2$: $\\cos\\!\\left(\\dfrac{x(2)}{2}\\right) = \\log_e 2$. Thus $\\cos(x(2)) = 2\\cos^2\\!\\left(\\dfrac{x(2)}{2}\\right) - 1 = 2(\\log_e 2)^2 - 1$."
+     ],
+     "answer": "$\\cos(x(2)) = 2(\\log_e 2)^2 - 1$"
+    },
+    {
+     "type": "text",
+     "text": "**Weighted (isobaric) equations:** Sometimes $x$ and $y$ do not have equal degree, yet $x$ and $y^2$ (or $x^2$ and $y$) carry equal weight. Look for terms like $e^{x/y^2}$ or $(x - y^2)\\,dx + y(5x + y^2)\\,dy = 0$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "When every term balances under weight$(x) = 2$ and weight$(y) = 1$, either substitute **$y^2 = t$** ($2y\\,dy = dt$) to get an ordinary homogeneous equation in $(x, t)$, or substitute **$x = v y^2$** directly when $e^{x/y^2}$ appears."
+    },
+    {
+     "type": "example",
+     "title": "Isobaric equation with x = vy²",
+     "question": "Solve $2y e^{x/y^2}\\,dx + \\left(y^2 - 4x e^{x/y^2}\\right)dy = 0$ given $x(1) = 0$. Find $x(e)$.",
+     "steps": [
+      "The exponent $x/y^2$ suggests $x = v y^2$, so $dx = y^2\\,dv + 2vy\\,dy$.",
+      "Substitute: $2y e^v(y^2\\,dv + 2vy\\,dy) + (y^2 - 4vy^2 e^v)\\,dy = 0$.",
+      "The $4vy^2 e^v\\,dy$ terms cancel! Dividing by $y^2$: $2y e^v\\,dv + dy = 0 \\implies 2e^v\\,dv + \\dfrac{dy}{y} = 0$.",
+      "Integrate: $2e^{x/y^2} + \\log_e|y| = C$.",
+      "At $y = 1, x = 0$: $2(1) + 0 = C \\implies C = 2$.",
+      "At $y = e$: $2e^{x(e)/e^2} + 1 = 2 \\implies e^{x(e)/e^2} = \\dfrac{1}{2} \\implies x(e) = -e^2\\log_e 2$."
+     ],
+     "answer": "$x(e) = -e^2\\log_e 2$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two classic traps: (1) writing $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$ when you actually substituted $x = vy$, and (2) forgetting to check if $v = 0$ ($y = 0$) was lost when dividing by $g(v) - v$."
+    }
+   ]
+  },
+  {
+   "id": "reducible-to-homogeneous",
+   "title": "Equations Reducible to Homogeneous Form",
+   "summary": "Shifting the origin (h, k) for intersecting lines, circle/conic shortcuts, pre-shifted forms, and maximal open-interval domains.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A first-order equation with linear numerator and denominator has the **general linear fractional form**:"
+    },
+    {
+     "type": "formula",
+     "label": "Non-homogeneous linear fractional DE",
+     "tex": "\\frac{dy}{dx} = \\frac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}"
+    },
+    {
+     "type": "panels",
+     "title": "Two cases by line intersection",
+     "items": [
+      {
+       "title": "Case 1: Intersecting lines",
+       "icon": "eye",
+       "color": "lilac",
+       "points": [
+        "Condition: $a_1 b_2 - a_2 b_1 \\neq 0$",
+        "Solve $a_1 h + b_1 k + c_1 = 0$ and $a_2 h + b_2 k + c_2 = 0$",
+        "Shift origin: $x = X + h$, $y = Y + k$",
+        "Reduces to $\\dfrac{dY}{dX} = \\dfrac{a_1 X + b_1 Y}{a_2 X + b_2 Y}$"
+       ]
+      },
+      {
+       "title": "Case 2: Parallel lines",
+       "icon": "calculator",
+       "color": "sky",
+       "points": [
+        "Condition: $a_1 b_2 - a_2 b_1 = 0$",
+        "Lines do not intersect; do **not** shift origin",
+        "Substitute $t = a_1 x + b_1 y$ instead",
+        "See *Equations Reducible to Variable Separable*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"reducible-to-homogeneous-arrow-grey\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker><marker id=\"reducible-to-homogeneous-arrow-indigo\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><line x1=\"30\" y1=\"220\" x2=\"445\" y2=\"220\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#reducible-to-homogeneous-arrow-grey)\" /><line x1=\"60\" y1=\"245\" x2=\"60\" y2=\"22\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#reducible-to-homogeneous-arrow-grey)\" /><text x=\"452\" y=\"225\" font-size=\"15\" fill=\"#64748b\">x</text><text x=\"42\" y=\"32\" font-size=\"15\" fill=\"#64748b\">y</text><text x=\"42\" y=\"236\" font-size=\"14\" fill=\"#64748b\">O</text><line x1=\"110\" y1=\"130\" x2=\"430\" y2=\"130\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#reducible-to-homogeneous-arrow-indigo)\" /><line x1=\"210\" y1=\"210\" x2=\"210\" y2=\"28\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#reducible-to-homogeneous-arrow-indigo)\" /><text x=\"438\" y=\"135\" font-size=\"15\" fill=\"#4f46e5\">X</text><text x=\"222\" y=\"36\" font-size=\"15\" fill=\"#4f46e5\">Y</text><line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"220\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><line x1=\"60\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><text x=\"205\" y=\"238\" font-size=\"14\" fill=\"#64748b\">h</text><text x=\"40\" y=\"135\" font-size=\"14\" fill=\"#64748b\">k</text><line x1=\"130\" y1=\"210\" x2=\"290\" y2=\"50\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"110\" y1=\"50\" x2=\"310\" y2=\"210\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"210\" cy=\"130\" r=\"4.5\" fill=\"#4f46e5\" /><text x=\"232\" y=\"124\" font-size=\"14\" fill=\"#4f46e5\">O'(h, k)</text><text x=\"296\" y=\"52\" font-size=\"14\" fill=\"#db2777\">L₁ = 0</text><text x=\"316\" y=\"206\" font-size=\"14\" fill=\"#059669\">L₂ = 0</text></svg>",
+     "caption": "Shifting the origin to the intersection O'(h, k) removes the constant terms c₁, c₂, turning L₁ and L₂ into concurrent lines through the new origin (X, Y).",
+     "alt": "Old axes x, y with origin O and new axes X, Y with origin O'(h, k) at the intersection of lines L1 and L2."
+    },
+    {
+     "type": "example",
+     "title": "Origin shift to homogeneous form",
+     "question": "Find the solution curve of $\\dfrac{dy}{dx} = \\dfrac{x + y - 2}{x - y}$ passing through $(2, 1)$.",
+     "steps": [
+      "Solve $h + k - 2 = 0$ and $h - k = 0 \\implies h = 1, k = 1$.",
+      "Shift origin: $X = x - 1$, $Y = y - 1$, so $\\dfrac{dY}{dX} = \\dfrac{X + Y}{X - Y}$.",
+      "Put $Y = vX$: $v + X\\dfrac{dv}{dX} = \\dfrac{1 + v}{1 - v} \\implies X\\dfrac{dv}{dX} = \\dfrac{1 + v^2}{1 - v}$.",
+      "Separate and integrate: $\\dfrac{1 - v}{1 + v^2}\\,dv = \\dfrac{dX}{X} \\implies \\tan^{-1} v - \\dfrac{1}{2}\\log_e(1 + v^2) = \\log_e|X| + C$.",
+      "At $(2, 1)$, $X = 1, Y = 0 \\implies v = 0$, giving $C = 0$.",
+      "Substitute back $v = \\dfrac{y - 1}{x - 1}$ and $X = x - 1$."
+     ],
+     "answer": "$\\tan^{-1}\\!\\left(\\dfrac{y - 1}{x - 1}\\right) - \\dfrac{1}{2}\\log_e\\!\\left(1 + \\left(\\dfrac{y - 1}{x - 1}\\right)^2\\right) = \\log_e|x - 1|$"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Direct conic / circle shortcut ($b_1 + a_2 = 0$):** Cross-multiply $\\dfrac{dy}{dx} = \\dfrac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}$ to get $(a_2 x + b_2 y + c_2)\\,dy - (a_1 x + b_1 y + c_1)\\,dx = 0$. Whenever $b_1 + a_2 = 0$, the cross terms combine into $a_2(x\\,dy + y\\,dx) = a_2\\,d(xy)$, so ==every term integrates directly in one line== without shifting! If the solution is a **circle**, set the $xy$ coefficient to $0$ ($a_2 = b_1 = 0$) and equate the $x^2$ and $y^2$ coefficients ($a_1 + b_2 = 0$)."
+    },
+    {
+     "type": "text",
+     "text": "**Pre-shifted homogeneous equations & maximal domain:** Often JEE gives an equation already written in shifted coordinates $(x - h)$ and $(y - k)$, such as $((x + 2)e^{(y+1)/(x+2)} + (y + 1))\\,dx = (x + 2)\\,dy$. Spot $X = x + 2$ and $Y = y + 1$ immediately without expanding! After solving, find the **maximal open interval** $(\\alpha, \\beta)$ containing $x_0$ by excluding points where $X = 0$ or a logarithm/denominator becomes undefined."
+    },
+    {
+     "type": "example",
+     "title": "Pre-shifted equation and maximal domain",
+     "question": "Let $y = y(x)$ satisfy $\\left((x + 2)e^{(y+1)/(x+2)} + (y + 1)\\right)dx = (x + 2)\\,dy$ with $y(1) = 1$. Find the maximal open-interval domain $(\\alpha, \\beta)$ of $y(x)$.",
+     "steps": [
+      "Put $X = x + 2$, $Y = y + 1$. Then $\\left(X e^{Y/X} + Y\\right)dX = X\\,dY \\implies \\dfrac{dY}{dX} = e^{Y/X} + \\dfrac{Y}{X}$.",
+      "Put $Y = vX$: $v + X\\dfrac{dv}{dX} = e^v + v \\implies e^{-v}\\,dv = \\dfrac{dX}{X}$.",
+      "Integrate: $-e^{-v} = \\log_e|X| + C$.",
+      "At $x = 1, y = 1$, we have $X = 3, Y = 2$, so $v = 2/3$ and $C = -e^{-2/3} - \\log_e 3$.",
+      "Hence $e^{-Y/X} = \\log_e\\!\\left(\\dfrac{3}{|X|}\\right) + e^{-2/3}$. For $Y$ to be real, the RHS must be strictly positive, and $X \\neq 0$.",
+      "Since $X = 3 > 0$ at the initial point, we stay on the branch $X > 0$ ($x > -2$). Solving $\\log_e(3/X) + e^{-2/3} > 0$ gives $X < 3e^{e^{-2/3}}$.",
+      "Thus $0 < x + 2 < 3e^{e^{-2/3}}$, giving $\\alpha = -2$ and $\\beta = 3e^{e^{-2/3}} - 2$."
+     ],
+     "answer": "Domain is $\\left(-2,\\; 3e^{e^{-2/3}} - 2\\right)$."
+    }
+   ]
+  },
+  {
+   "id": "linear-differential-equations-y",
+   "title": "Linear Differential Equations: Standard Form in y",
+   "summary": "Integrating factor e^(∫P dx), algebraic/trig reductions, partial-fraction and log-derivative IFs, piecewise Q(x), and limit conditions.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Linear differential equation (Form I)",
+     "text": "A first-order equation is **linear in $y$** if it can be written as $\\dfrac{dy}{dx} + P(x)y = Q(x)$, where $P(x)$ and $Q(x)$ are functions of $x$ alone (or constants)."
+    },
+    {
+     "type": "text",
+     "text": "To solve it, multiply both sides by a function $\\mu(x)$—called the **Integrating Factor (IF)**—chosen so that the left-hand side becomes the exact derivative $\\dfrac{d}{dx}(\\mu y) = \\mu\\dfrac{dy}{dx} + \\mu' y$. Comparing with $\\mu\\dfrac{dy}{dx} + \\mu P y$ gives $\\dfrac{\\mu'}{\\mu} = P(x)$, so $\\mu(x) = e^{\\int P(x)\\,dx}$."
+    },
+    {
+     "type": "formula",
+     "label": "Integrating Factor and General Solution (Form I)",
+     "tex": "\\begin{gathered} \\text{IF} = e^{\\int P(x)\\,dx} \\\\[4pt] y \\cdot \\text{IF} = \\int \\left(Q(x) \\cdot \\text{IF}\\right)dx + C \\end{gathered}",
+     "note": "Always divide by the coefficient of $\\dfrac{dy}{dx}$ first to put the equation in standard form."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Dropping $|\\cdot|$ in $e^{\\ln|g(x)|} = |g(x)|$:** On any connected interval where $g(x)$ keeps a constant sign, $|g(x)| = \\pm g(x)$. Because $\\text{IF}$ multiplies **both** sides of the equation, the $\\pm$ sign cancels out (with $\\pm C$ renamed $C$). However, you must ==never cross a zero of $g(x)$== without checking continuity."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two common errors: (1) forgetting to divide $Q(x)$ by the leading coefficient of $\\dfrac{dy}{dx}$ when computing $P(x)$, and (2) writing $y = \\dfrac{1}{\\text{IF}}\\int Q\\cdot\\text{IF}\\,dx + C$ instead of keeping $+C$ inside the numerator: $y = \\dfrac{\\int Q\\cdot\\text{IF}\\,dx + C}{\\text{IF}}$."
+    },
+    {
+     "type": "text",
+     "text": "**Algebraic & trigonometric reductions:** JEE problems often disguise $P(x)$ behind rationalisation or inverse-trig identities. Look for $(x - \\sqrt{x^2 - 1})(x + \\sqrt{x^2 - 1}) = 1$, or substitute $t = \\sin^{-1}(x/2)$ when $\\sqrt{4 - x^2}$ appears alongside $\\sin^{-1}(x/2)$. For rational $P(x)$, use **partial fractions** or split $P(x) = \\dfrac{f'(x)}{f(x)} + \\dfrac{g'(x)}{g(x)}$ so $\\text{IF}$ collapses to a product/quotient of polynomials and exponentials."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Fast RHS integrals after multiplying by IF:**\n- **Exponential product rule**: $\\int e^{kx}\\big(k f(x) + f'(x)\\big)\\,dx = e^{kx}f(x) + C$ (especially $\\int e^x(f(x) + f'(x))\\,dx = e^x f(x) + C$).\n- **Standard $e^{ax}\\sin bx$ / $\\cos bx$**: $\\int e^{ax}\\sin bx\\,dx = \\dfrac{e^{ax}}{a^2 + b^2}(a\\sin bx - b\\cos bx) + C$ and $\\int e^{ax}\\cos bx\\,dx = \\dfrac{e^{ax}}{a^2 + b^2}(a\\cos bx + b\\sin bx) + C$.\n- **Exponent substitution**: when $\\text{IF} = e^{u(x)}$ and the integrand contains $u(x)u'(x)$, put $t = u(x)$ to turn $\\int u(x)e^{u(x)}u'(x)\\,dx$ into $\\int t e^t\\,dt = (t - 1)e^t + C$."
+    },
+    {
+     "type": "example",
+     "title": "Log-derivative Integrating Factor",
+     "question": "Solve $\\dfrac{dy}{dx} + \\dfrac{6x^2 + (3x^2 + 2x^3 + 4)e^{-2x}}{(x^3 + 2)(2 + e^{-2x})}\\,y = 2 + e^{-2x}$ for $x \\in (-1, 2)$ with $y(0) = \\dfrac{3}{2}$, and find $y(1)$.",
+     "steps": [
+      "Split $P(x)$: $\\dfrac{3x^2(2 + e^{-2x}) + 2e^{-2x}(x^3 + 2)}{(x^3 + 2)(2 + e^{-2x})} = \\dfrac{3x^2}{x^3 + 2} + \\dfrac{2e^{-2x}}{2 + e^{-2x}}$.",
+      "Integrate: $\\int P(x)\\,dx = \\log_e(x^3 + 2) - \\log_e(2 + e^{-2x})$, since $x^3 + 2 > 0$ on $(-1, 2)$.",
+      "Thus $\\text{IF} = \\dfrac{x^3 + 2}{2 + e^{-2x}}$.",
+      "Multiply: $y\\cdot\\dfrac{x^3 + 2}{2 + e^{-2x}} = \\int (2 + e^{-2x})\\cdot\\dfrac{x^3 + 2}{2 + e^{-2x}}\\,dx = \\int (x^3 + 2)\\,dx = \\dfrac{x^4}{4} + 2x + C$.",
+      "At $x = 0, y = 3/2$: $\\dfrac{3}{2}\\cdot\\dfrac{2}{3} = 1 = C$.",
+      "At $x = 1$: $y(1)\\cdot\\dfrac{3}{2 + e^{-2}} = \\dfrac{1}{4} + 2 + 1 = \\dfrac{13}{4} \\implies y(1) = \\dfrac{13}{12}(2 + e^{-2})$."
+     ],
+     "answer": "$y(1) = \\dfrac{13}{12}(2 + e^{-2})$"
+    },
+    {
+     "type": "example",
+     "title": "Rationalisation and limit boundary condition",
+     "question": "Solve $x\\sqrt{1 - x^2}\\,dy + \\left(y\\sqrt{1 - x^2} - x\\cos^{-1} x\\right)dx = 0$ for $x \\in (0, 1)$ with $\\lim_{x \\to 1^-} y(x) = 1$. Find $y(1/2)$.",
+     "steps": [
+      "Divide by $x\\sqrt{1 - x^2}\\,dx$: $\\dfrac{dy}{dx} + \\dfrac{1}{x}y = \\dfrac{\\cos^{-1} x}{\\sqrt{1 - x^2}}$.",
+      "Here $P(x) = \\dfrac{1}{x} \\implies \\text{IF} = e^{\\log_e x} = x$ (since $x > 0$).",
+      "Solution: $xy = \\int \\dfrac{x\\cos^{-1} x}{\\sqrt{1 - x^2}}\\,dx$. Put $\\theta = \\cos^{-1} x \\implies x = \\cos\\theta,\\; dx = -\\sin\\theta\\,d\\theta = -\\sqrt{1 - x^2}\\,d\\theta$.",
+      "Integral becomes $-\\int \\theta\\cos\\theta\\,d\\theta = -(\\theta\\sin\\theta + \\cos\\theta) + C = -\\sqrt{1 - x^2}\\cos^{-1} x - x + C$.",
+      "Use $\\lim_{x \\to 1^-} y(x) = 1$: $1(1) = 0 - 1 + C \\implies C = 2$.",
+      "At $x = 1/2$: $\\dfrac{1}{2}y\\!\\left(\\dfrac{1}{2}\\right) = -\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{\\pi}{3} - \\dfrac{1}{2} + 2 = \\dfrac{3}{2} - \\dfrac{\\pi\\sqrt{3}}{6} \\implies y\\!\\left(\\dfrac{1}{2}\\right) = 3 - \\dfrac{\\pi}{\\sqrt{3}}$."
+     ],
+     "answer": "$y\\!\\left(\\dfrac{1}{2}\\right) = 3 - \\dfrac{\\pi}{\\sqrt{3}}$"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"linear-differential-equations-y-arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"30\" y1=\"210\" x2=\"445\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#linear-differential-equations-y-arrow)\" /><line x1=\"55\" y1=\"235\" x2=\"55\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#linear-differential-equations-y-arrow)\" /><text x=\"452\" y=\"215\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"38\" y=\"32\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"38\" y=\"226\" font-size=\"14\" fill=\"#64748b\">O</text><line x1=\"220\" y1=\"210\" x2=\"220\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><text x=\"205\" y=\"230\" font-size=\"14\" fill=\"#64748b\">x = 1</text><path d=\"M 55 210 Q 120 120 220 100\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><path d=\"M 220 100 Q 290 175 410 198\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><circle cx=\"220\" cy=\"100\" r=\"4.5\" fill=\"#db2777\" /><text x=\"232\" y=\"92\" font-size=\"14\" fill=\"#db2777\">C₁, C₂ matched</text><text x=\"102\" y=\"116\" font-size=\"14\" fill=\"#4f46e5\">Q₁(x)</text><text x=\"316\" y=\"148\" font-size=\"14\" fill=\"#059669\">Q₂(x)</text></svg>",
+     "caption": "Piecewise continuous Q(x): solve on each sub-interval with constants C₁ and C₂, then match the left- and right-hand limits at the breakpoint x = 1.",
+     "alt": "Graph of y(x) showing two smooth branches meeting continuously at x = 1."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Limit conditions at infinity & piecewise $Q(x)$:**\n- If $\\lim_{x \\to \\infty} y(x)$ is **finite** in a solution like $y = C e^x - 2 + \\frac{1}{2}e^{-x}$, the unbounded term $e^x$ forces **$C = 0$** immediately.\n- For piecewise $Q(x)$ (e.g. $f(x) = 1$ on $[0, 1]$ and $0$ otherwise), solve on $[0, 1]$ using $y(0)$, find $y(1)$, and use continuity $\\lim_{x \\to 1^+} y(x) = y(1)$ to fix $C_2$ on $(1, \\infty)$."
+    }
+   ]
+  },
+  {
+   "id": "linear-differential-equations-x",
+   "title": "Linear Differential Equations in x (Form II)",
+   "summary": "Inverting to dx/dy + P(y)x = Q(y), diagnostic checklist, composite log/trig IFs, and integration by parts.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Linear differential equation in $x$ (Form II)",
+     "text": "An equation of the form $\\dfrac{dx}{dy} + P(y)x = Q(y)$, where $P(y)$ and $Q(y)$ are functions of $y$ alone (or constants)."
+    },
+    {
+     "type": "formula",
+     "label": "Integrating Factor and General Solution (Form II)",
+     "tex": "\\begin{gathered} \\text{IF} = e^{\\int P(y)\\,dy} \\\\[4pt] x \\cdot \\text{IF} = \\int \\left(Q(y) \\cdot \\text{IF}\\right)dy + C \\end{gathered}",
+     "note": "Notice that $x$ plays the role of the dependent variable and $y$ is the independent variable."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Diagnostic checklist — when to invert $\\frac{dy}{dx}$ to $\\frac{dx}{dy}$:**\n- $x$ appears **only with degree $1$** (never $x^2$, $e^x$, $\\sin x$, or $\\log_e x$).\n- $y$ appears inside **non-linear functions** ($y^2$, $y^3$, $e^y$, $\\tan^{-1} y$, $\\log_e(\\cos y)$)."
+    },
+    {
+     "type": "table",
+     "caption": "Standard JEE Form II patterns and their Integrating Factors",
+     "head": [
+      "Given equation",
+      "Standard Form II",
+      "IF"
+     ],
+     "rows": [
+      [
+       "$y^2\\,dx + \\left(x - \\dfrac{1}{y}\\right)dy = 0$",
+       "$\\dfrac{dx}{dy} + \\dfrac{1}{y^2}x = \\dfrac{1}{y^3}$",
+       "$e^{-1/y}$"
+      ],
+      [
+       "$(\\tan^{-1} y - x)\\,dy = (1 + y^2)\\,dx$",
+       "$\\dfrac{dx}{dy} + \\dfrac{1}{1+y^2}x = \\dfrac{\\tan^{-1} y}{1+y^2}$",
+       "$e^{\\tan^{-1} y}$"
+      ],
+      [
+       "$(y^2 - x)\\dfrac{dy}{dx} = 1$",
+       "$\\dfrac{dx}{dy} + x = y^2$",
+       "$e^y$"
+      ],
+      [
+       "$(2x - 10y^3)\\,dy + y\\,dx = 0$",
+       "$\\dfrac{dx}{dy} + \\dfrac{2}{y}x = 10y^2$",
+       "$y^2$"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Form II with inverse-tangent IF",
+     "question": "Solve $(1 + y^2)\\,dx + (x - 2e^{\\tan^{-1} y})\\,dy = 0$ for $y \\in (-\\pi/2, \\pi/2)$ with $x(0) = 1$, and find $x(1/\\sqrt{3})$.",
+     "steps": [
+      "Divide by $(1 + y^2)\\,dy$: $\\dfrac{dx}{dy} + \\dfrac{1}{1 + y^2}x = \\dfrac{2e^{\\tan^{-1} y}}{1 + y^2}$.",
+      "Here $\\text{IF} = e^{\\int \\frac{dy}{1+y^2}} = e^{\\tan^{-1} y}$.",
+      "Multiply: $x\\,e^{\\tan^{-1} y} = \\int \\dfrac{2e^{2\\tan^{-1} y}}{1 + y^2}\\,dy = e^{2\\tan^{-1} y} + C$.",
+      "At $y = 0, x = 1$: $1\\cdot e^0 = e^0 + C \\implies C = 0$.",
+      "Hence $x = e^{\\tan^{-1} y}$. At $y = 1/\\sqrt{3}$, $\\tan^{-1}(1/\\sqrt{3}) = \\pi/6$."
+     ],
+     "answer": "$x(1/\\sqrt{3}) = e^{\\pi/6}$"
+    },
+    {
+     "type": "example",
+     "title": "Form II with integration by parts",
+     "question": "Solve $(\\tan^{-1} y - x)\\,dy = (1 + y^2)\\,dx$ given $x(0) = 1$, and find $x(\\tan 1)$.",
+     "steps": [
+      "Divide by $(1 + y^2)\\,dy$: $\\dfrac{dx}{dy} + \\dfrac{1}{1 + y^2}x = \\dfrac{\\tan^{-1} y}{1 + y^2}$.",
+      "Here $\\text{IF} = e^{\\tan^{-1} y}$. Multiply: $x\\,e^{\\tan^{-1} y} = \\int \\tan^{-1} y \\cdot \\dfrac{e^{\\tan^{-1} y}}{1 + y^2}\\,dy$.",
+      "Put $t = \\tan^{-1} y \\implies dt = \\dfrac{dy}{1 + y^2}$ and integrate by parts: $$\\int t e^t\\,dt = (t - 1)e^t + C = (\\tan^{-1} y - 1)e^{\\tan^{-1} y} + C$$",
+      "At $y = 0, x = 1$: $1 = -1 + C \\implies C = 2$, so $x(y) = \\tan^{-1} y - 1 + 2e^{-\\tan^{-1} y}$.",
+      "At $y = \\tan 1$: $\\tan^{-1}(\\tan 1) = 1$, giving $x(\\tan 1) = 1 - 1 + 2e^{-1} = \\dfrac{2}{e}$."
+     ],
+     "answer": "$x(\\tan 1) = \\dfrac{2}{e}$"
+    },
+    {
+     "type": "text",
+     "text": "**Composite log/trig $P(y)$:** Watch for logarithmic derivatives of a composite function, such as $P(y) = \\dfrac{1}{(y+2)\\log_e(y+2)}$ or $P(y) = \\dfrac{-3\\sin y}{\\cos y\\log_e(\\cos y)}$. Substituting $u = \\log_e(y+2)$ or $u = \\log_e(\\cos y)$ reduces $\\int P(y)\\,dy$ to $\\int \\dfrac{k}{u}\\,du$, giving $\\text{IF} = |u|^k$."
+    },
+    {
+     "type": "example",
+     "title": "Composite log-trig Integrating Factor",
+     "question": "Solve $(\\log_e(\\cos y))^2\\cos y\\,dx - (1 + 3x\\log_e(\\cos y))\\sin y\\,dy = 0$ for $y \\in (0, \\pi/2)$ with $x(\\pi/3) = \\dfrac{1}{2\\log_e 2}$. Find $x(\\pi/6)$.",
+     "steps": [
+      "Divide by $(\\log_e(\\cos y))^2\\cos y\\,dy$: $\\dfrac{dx}{dy} - \\dfrac{3\\tan y}{\\log_e(\\cos y)}x = \\dfrac{\\tan y}{(\\log_e(\\cos y))^2}$.",
+      "Put $u = \\log_e(\\cos y)$, so $du = -\\tan y\\,dy$. Then $\\int P(y)\\,dy = \\int \\dfrac{3\\,du}{u} = 3\\log_e|u|$.",
+      "Hence $\\text{IF} = (\\log_e(\\cos y))^3$ (the negative sign cancels across both sides).",
+      "Solution: $x(\\log_e(\\cos y))^3 = \\int \\log_e(\\cos y)\\cdot\\tan y\\,dy = -\\int u\\,du = -\\dfrac{u^2}{2} + C$.",
+      "At $y = \\pi/3$, $u = \\log_e(1/2) = -\\log_e 2$ and $x = \\dfrac{1}{2\\log_e 2}$: LHS $= -\\dfrac{(\\log_e 2)^2}{2}$, RHS $= -\\dfrac{(\\log_e 2)^2}{2} + C \\implies C = 0$.",
+      "Thus $x = -\\dfrac{1}{2\\log_e(\\cos y)}$. At $y = \\pi/6$, $\\cos(\\pi/6) = \\dfrac{\\sqrt{3}}{2}$, so $x(\\pi/6) = \\dfrac{1}{\\log_e 4 - \\log_e 3}$."
+     ],
+     "answer": "$x(\\pi/6) = \\dfrac{1}{\\log_e 4 - \\log_e 3}$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In Form II, always write **$x \\cdot \\text{IF}$** (not $y \\cdot \\text{IF}$) on the left-hand side! Also, when inverting $\\dfrac{dy}{dx} = \\dfrac{f}{g}$ to $\\dfrac{dx}{dy} = \\dfrac{g}{f}$, double-check signs if the equation was given in differential form $M\\,dx + N\\,dy = 0$ (which gives $\\dfrac{dx}{dy} = -\\dfrac{N}{M}$)."
+    }
+   ]
+  },
+  {
+   "id": "bernoulli-and-reducible-linear",
+   "title": "Bernoulli's Equation & Reducible to Linear Form",
+   "summary": "Converting Bernoulli and generalised f(y) differential equations into standard linear form.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Bernoulli's Differential Equation",
+     "text": "A first-order equation of the form $\\frac{dy}{dx} + P(x)y = Q(x)y^n$, where $n \\in \\mathbf{R}$, is called ==Bernoulli's differential equation==. It is non-linear for $n \\neq 0, 1$, but reduces to a linear DE in one substitution."
+    },
+    {
+     "type": "formula",
+     "label": "Bernoulli's equation and its dual form",
+     "tex": "\\begin{gathered}\\frac{dy}{dx} + P(x)y = Q(x)y^n \\\\[4pt] \\frac{dx}{dy} + P(y)x = Q(y)x^n\\end{gathered}",
+     "where": [
+      {
+       "symbol": "P, Q",
+       "meaning": "continuous functions of the independent variable"
+      },
+      {
+       "symbol": "n",
+       "meaning": "any real constant ($n \\neq 0, 1$)"
+      }
+     ],
+     "note": "If $n > 0$, note that $y = 0$ (or $x = 0$ in the dual form) is a trivial solution lost when dividing."
+    },
+    {
+     "type": "text",
+     "text": "**Derivation of the reduction:** Divide $\\frac{dy}{dx} + P(x)y = Q(x)y^n$ by $y^n$ to get $y^{-n}\\frac{dy}{dx} + P(x)y^{1-n} = Q(x)$. Substitute $v = y^{1-n}$, so $\\frac{dv}{dx} = (1-n)y^{-n}\\frac{dy}{dx}$. Multiplying by $(1-n)$ gives a ==linear DE in $v$== (see Linear Differential Equations: Standard Form in y)."
+    },
+    {
+     "type": "formula",
+     "label": "Reduced linear form (n != 0, 1)",
+     "tex": "\\frac{dv}{dx} + (1-n)P(x)v = (1-n)Q(x)",
+     "where": [
+      {
+       "symbol": "v",
+       "meaning": "substituted variable, $v = y^{1-n}$"
+      }
+     ],
+     "note": "For the dual form in $x$, substitute $v = x^{1-n}$ to get $\\frac{dv}{dy} + (1-n)P(y)v = (1-n)Q(y)$."
+    },
+    {
+     "type": "panels",
+     "title": "Special cases of Bernoulli's equation",
+     "items": [
+      {
+       "title": "Case n = 0",
+       "icon": "calculator",
+       "points": [
+        "Equation is $\\frac{dy}{dx} + P(x)y = Q(x)$",
+        "Already a **standard linear DE** in $y$; no substitution needed"
+       ]
+      },
+      {
+       "title": "Case n = 1",
+       "icon": "gauge",
+       "points": [
+        "Equation becomes $\\frac{dy}{dx} = (Q(x) - P(x))y$",
+        "Directly **variable separable**: $\\int \\frac{dy}{y} = \\int (Q(x) - P(x))\\,dx$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Generalised equations reducible to linear form:** An equation of the type $f'(y)\\frac{dy}{dx} + P(x)f(y) = Q(x)$ becomes linear immediately on putting ==$v = f(y)$==, giving $\\frac{dv}{dx} + P(x)v = Q(x)$. Similarly, $f'(x)\\frac{dx}{dy} + P(y)f(x) = Q(y)$ reduces via $v = f(x)$."
+    },
+    {
+     "type": "table",
+     "caption": "Target substitutions f(y) or f(x) frequently tested in JEE",
+     "head": [
+      "Derivative clue",
+      "Substitution",
+      "Transformed term"
+     ],
+     "rows": [
+      [
+       "$y\\frac{dy}{dx}$",
+       "$v = y^2$",
+       "$\\frac{1}{2}\\frac{dv}{dx}$"
+      ],
+      [
+       "$\\frac{1}{y^2}\\frac{dy}{dx}$",
+       "$v = \\frac{1}{y}$",
+       "$-\\frac{dv}{dx}$"
+      ],
+      [
+       "$e^{\\pm y}\\frac{dy}{dx}$",
+       "$v = e^{\\pm y}$",
+       "$\\pm\\frac{dv}{dx}$"
+      ],
+      [
+       "$\\sec^2 y\\frac{dy}{dx}$",
+       "$v = \\tan y$",
+       "$\\frac{dv}{dx}$"
+      ],
+      [
+       "$\\sin y\\frac{dy}{dx}$",
+       "$v = \\cos y$",
+       "$-\\frac{dv}{dx}$"
+      ],
+      [
+       "$\\sec^2 x\\frac{dx}{dy}$",
+       "$v = \\tan x$",
+       "$\\frac{dv}{dy}$"
+      ],
+      [
+       "$(1+\\ln x)\\frac{dx}{dy}$",
+       "$v = x\\ln x$",
+       "$\\frac{dv}{dy}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "JEE often disguises Bernoulli equations in product or differential form. For example, $\\frac{dy}{dx} = \\frac{y}{x}(1 + xy^2(1+\\ln x))$ rearranges to $\\frac{dy}{dx} - \\frac{y}{x} = y^3(1+\\ln x)$ ($n=3$), while $2y^2\\frac{dx}{dy} - 2xy + x^2 = 0$ divides by $2y^2$ to give dual Bernoulli $\\frac{dx}{dy} - \\frac{1}{y}x = -\\frac{1}{2y^2}x^2$ ($n=2$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** drop the factor $(1-n)$ when substituting $v = y^{1-n}$: $\\frac{dv}{dx} + P(x)v = Q(x)$ is wrong unless $n=0$. Also watch for shifted variables like $(y+1)$ acting as the Bernoulli variable in $\\frac{dy}{dx} = (y+1)((y+1)e^{x^2/2} - x)$, where $u = y+1$ gives $\\frac{du}{dx} + xu = u^2 e^{x^2/2}$."
+    },
+    {
+     "type": "example",
+     "title": "Rewriting product form into Bernoulli",
+     "question": "Solve $\\frac{dy}{dx} = \\frac{y}{x}\\left(1 + xy^2(1 + \\ln x)\\right)$ for $x > 0$, given $y(1) = 1$.",
+     "steps": [
+      "Expand and rearrange: $\\frac{dy}{dx} - \\frac{y}{x} = y^3(1 + \\ln x)$.",
+      "Divide by $y^3$: $y^{-3}\\frac{dy}{dx} - \\frac{1}{x}y^{-2} = 1 + \\ln x$.",
+      "Put $v = y^{-2}$, so $\\frac{dv}{dx} = -2y^{-3}\\frac{dy}{dx}$. Multiplying by $-2$ gives $\\frac{dv}{dx} + \\frac{2}{x}v = -2(1 + \\ln x)$.",
+      "Integrating factor $\\text{IF} = e^{\\int \\frac{2}{x}\\,dx} = x^2$.",
+      "Solution: $vx^2 = -2\\int x^2(1 + \\ln x)\\,dx = -\\frac{2x^3}{9}(2 + 3\\ln x) + C$.",
+      "Put $x = 1, y = 1$ ($v = 1$): $1 = -\\frac{4}{9} + C \\implies C = \\frac{13}{9}$."
+     ],
+     "answer": "$\\frac{x^2}{y^2} = \\frac{13 - 2x^3(2 + 3\\ln x)}{9}$"
+    },
+    {
+     "type": "example",
+     "title": "Trigonometric substitution f(y)",
+     "question": "Solve $\\sec y\\frac{dy}{dx} + 2x\\sin y = x^3\\cos y$, given $y(0) = 0$.",
+     "steps": [
+      "Divide by $\\cos y$: $\\sec^2 y\\frac{dy}{dx} + 2x\\tan y = x^3$.",
+      "Substitute $v = \\tan y$, so $\\frac{dv}{dx} = \\sec^2 y\\frac{dy}{dx}$.",
+      "Linear DE in $v$: $\\frac{dv}{dx} + 2xv = x^3$, with $\\text{IF} = e^{\\int 2x\\,dx} = e^{x^2}$.",
+      "Integrate using $t = x^2$: $ve^{x^2} = \\int x^3 e^{x^2}\\,dx = \\frac{1}{2}(x^2 - 1)e^{x^2} + C$.",
+      "At $x = 0, y = 0$ ($v = 0$): $0 = -\\frac{1}{2} + C \\implies C = \\frac{1}{2}$."
+     ],
+     "answer": "$\\tan y = \\frac{1}{2}(x^2 - 1 + e^{-x^2})$"
+    }
+   ]
+  },
+  {
+   "id": "exact-equations-and-inspection",
+   "title": "Exact Differential Equations & Inspection Method",
+   "summary": "Testing exactness and solving equations fast using exact differentials and integrating factors.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Exact Differential Equation",
+     "text": "A differential equation $M(x, y)\\,dx + N(x, y)\\,dy = 0$ is **exact** if $M\\,dx + N\\,dy = du$ for some function $u(x, y)$. On a simply connected region, it is exact ==if and only if $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$==."
+    },
+    {
+     "type": "formula",
+     "label": "General solution of an exact DE",
+     "tex": "\\int_{y\\text{ const}} M\\,dx + \\int (\\text{terms of } N \\text{ free of } x)\\,dy = C",
+     "note": "Here $\\frac{\\partial M}{\\partial y}$ differentiates $M$ w.r.t. $y$ treating $x$ as constant, and $\\frac{\\partial N}{\\partial x}$ treats $y$ as constant."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When using the exact-DE shortcut formula, integrate **only** the terms of $N$ that are completely free of $x$. Any term in $N$ containing $x$ is already accounted for by $\\int_{y\\text{ const}} M\\,dx$."
+    },
+    {
+     "type": "table",
+     "caption": "Essential exact differentials to memorise for 2-line solutions",
+     "head": [
+      "Exact differential",
+      "Expanded form",
+      "Divisor clue"
+     ],
+     "rows": [
+      [
+       "$d(xy)$",
+       "$x\\,dy + y\\,dx$",
+       "None"
+      ],
+      [
+       "$d\\!\\left(\\frac{y}{x}\\right)$",
+       "$\\frac{x\\,dy - y\\,dx}{x^2}$",
+       "$x^2$"
+      ],
+      [
+       "$d\\!\\left(\\frac{x}{y}\\right)$",
+       "$\\frac{y\\,dx - x\\,dy}{y^2}$",
+       "$y^2$"
+      ],
+      [
+       "$d\\!\\left(\\ln\\frac{y}{x}\\right)$",
+       "$\\frac{x\\,dy - y\\,dx}{xy}$",
+       "$xy$"
+      ],
+      [
+       "$d(\\ln(xy))$",
+       "$\\frac{x\\,dy + y\\,dx}{xy}$",
+       "$xy$"
+      ],
+      [
+       "$d\\!\\left(\\tan^{-1}\\frac{y}{x}\\right)$",
+       "$\\frac{x\\,dy - y\\,dx}{x^2 + y^2}$",
+       "$x^2 + y^2$"
+      ],
+      [
+       "$d\\!\\left(\\sin^{-1}\\frac{y}{x}\\right)$",
+       "$\\frac{x\\,dy - y\\,dx}{|x|\\sqrt{x^2 - y^2}}$",
+       "$|x|\\sqrt{x^2 - y^2}$ ($x\\sqrt{x^2 - y^2}$ if $x > 0$)"
+      ],
+      [
+       "$d\\!\\left(\\frac{1}{2}\\ln(x^2+y^2)\\right)$",
+       "$\\frac{x\\,dx + y\\,dy}{x^2 + y^2}$",
+       "$x^2 + y^2$"
+      ],
+      [
+       "$d\\!\\left(-\\frac{1}{xy}\\right)$",
+       "$\\frac{x\\,dy + y\\,dx}{x^2 y^2}$",
+       "$x^2 y^2$"
+      ],
+      [
+       "$d(x^m y^n)$",
+       "$x^{m-1}y^{n-1}(my\\,dx + nx\\,dy)$",
+       "$x^{1-m}y^{1-n}$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Inspection and grouping method:** Instead of converting to standard linear or homogeneous form, regroup $M\\,dx + N\\,dy = 0$ into exact differentials plus a single-variable term. When $x\\,dy - y\\,dx$ or $x\\,dy + y\\,dx$ appears, divide by $x^2$, $y^2$, $xy$, $x^2+y^2$, or $x\\sqrt{x^2-y^2}$ as an ==integrating factor by inspection==."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Product-rule shortcuts for disguised LDEs:** Spot exact derivatives directly before computing integrating factors: $(x^2+4)\\,dy + 2xy\\,dx = d((x^2+4)y)$; $\\sin x\\,dy + y\\cos x\\,dx = d(y\\sin x)$; and dividing $(x\\cos x)\\,dy + (xy\\sin x + y\\cos x)\\,dx$ by $\\cos^2 x$ gives $d(xy\\sec x)$."
+    },
+    {
+     "type": "example",
+     "title": "Integrating factor by inspection",
+     "question": "Solve $x\\,dy - y\\,dx + 2xy(x\\,dy + y\\,dx) = 0$ in the first quadrant, given $y(1) = 1$.",
+     "steps": [
+      "Divide throughout by $xy$ ($x, y > 0$): $\\frac{x\\,dy - y\\,dx}{xy} + 2(x\\,dy + y\\,dx) = 0$.",
+      "Recognise exact differentials: $d\\!\\left(\\ln\\frac{y}{x}\\right) + 2\\,d(xy) = 0$.",
+      "Integrate directly: $\\ln\\frac{y}{x} + 2xy = C$.",
+      "Substitute $x = 1, y = 1$: $\\ln 1 + 2(1)(1) = C \\implies C = 2$."
+     ],
+     "answer": "$y = x e^{2 - 2xy}$"
+    },
+    {
+     "type": "example",
+     "title": "Product-rule shortcut on a disguised LDE",
+     "question": "Solve $(x^2 + 1)^2\\,dy + (2x^3 y + 2xy - 3)\\,dx = 0$, given $y(0) = 0$.",
+     "steps": [
+      "Factor $2xy$ from the first two $dx$ terms: $(x^2+1)^2\\,dy + 2xy(x^2+1)\\,dx = 3\\,dx$.",
+      "Divide by $(x^2+1)$: $(x^2+1)\\,dy + 2xy\\,dx = \\frac{3}{x^2+1}\\,dx$.",
+      "Rewrite LHS as a single differential: $d\\big((x^2+1)y\\big) = \\frac{3}{x^2+1}\\,dx$.",
+      "Integrate: $(x^2+1)y = 3\\tan^{-1} x + C$. Put $x = 0, y = 0$ to get $C = 0$."
+     ],
+     "answer": "$y = \\frac{3\\tan^{-1} x}{x^2 + 1}$"
+    }
+   ]
+  },
+  {
+   "id": "integral-and-functional-de",
+   "title": "Integral & Functional Equations Leading to DEs",
+   "summary": "Differentiating Volterra integral equations, solving functional equations, and post-DE calculus.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "JEE frequently pairs differential equations with **Volterra-type integral equations** of the form $\\int_a^x F(t, g(t))\\,dt = H(x, g(x))$. Differentiating both sides w.r.t. $x$ eliminates the integral and produces a first-order DE."
+    },
+    {
+     "type": "formula",
+     "label": "Newton-Leibniz differentiation rule",
+     "tex": "\\frac{d}{dx}\\int_{\\phi(x)}^{\\psi(x)} f(t)\\,dt = f(\\psi(x))\\psi'(x) - f(\\phi(x))\\phi'(x)",
+     "note": "For $\\int_a^x F(t, g(t))\\,dt$, the derivative is simply $F(x, g(x))$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Hidden initial condition:** Always substitute the lower limit $x = a$ into the original integral equation *before* differentiating. Since $\\int_a^a (\\dots)\\,dt = 0$, you get $H(a, g(a)) = 0$, which fixes the arbitrary constant $C$."
+    },
+    {
+     "type": "table",
+     "caption": "Standard continuous functional equations used inside DE problems",
+     "head": [
+      "Functional equation",
+      "Condition",
+      "Solution"
+     ],
+     "rows": [
+      [
+       "$f(xy) = f(x)f(y)$",
+       "$f(0) \\neq 0$",
+       "$f(x) = 1$"
+      ],
+      [
+       "$f(xy) = f(x)f(y)$",
+       "Non-constant, $x > 0$",
+       "$f(x) = x^k$"
+      ],
+      [
+       "$f(x+y) = f(x)f(y)$",
+       "Non-zero",
+       "$f(x) = e^{kx}$"
+      ],
+      [
+       "$f(x+y) = f(x)+f(y)$",
+       "Continuous",
+       "$f(x) = kx$"
+      ],
+      [
+       "$f(xy) = f(x)+f(y)$",
+       "$x, y > 0$",
+       "$f(x) = k\\ln x$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch out for $f(xy) = f(x)f(y)$ with $f(0) \\neq 0$: putting $y = 0$ gives $f(0) = f(x)f(0)$, which forces ==$f(x) = 1$ identically== (not $x^k$). Also, never forget the **product rule** on terms like $x^2 g(x)$ when differentiating an integral equation."
+    },
+    {
+     "type": "text",
+     "text": "**Area-under-curve integral equations:** Statements like 'the area under $y = y(x)$ from $3$ to $x$ is $(y/x)^3$' translate to $\\int_3^x y(t)\\,dt = \\frac{y^3}{x^3}$. Differentiating gives $y = \\frac{3y^2 y'}{x^3} - \\frac{3y^3}{x^4}$, a Bernoulli DE ($y' - \\frac{y}{x} = \\frac{x^3}{3}y^{-1}$, solved by putting $v = y^2$)."
+    },
+    {
+     "type": "panels",
+     "title": "Post-solution calculus workflows in JEE",
+     "items": [
+      {
+       "title": "Symmetric integrals",
+       "icon": "calculator",
+       "points": [
+        "For $\\int_{-a}^a y(x)\\,dx$, split $y(x)$ into even and odd parts",
+        "Odd parts integrate to $0$; even parts double $\\int_0^a$"
+       ]
+      },
+      {
+       "title": "Extrema of y(x) or z(x)",
+       "icon": "gauge",
+       "points": [
+        "Set $y'(x) = 0$ (or $z'(x) = 0$) to locate stationary points",
+        "Check sign change of derivative for local max/min"
+       ]
+      },
+      {
+       "title": "Higher derivatives y''(x₀)",
+       "icon": "eye",
+       "points": [
+        "Differentiate the DE directly w.r.t. $x$ instead of differentiating closed-form $y(x)$",
+        "Plug in $x_0$, $y(x_0)$, and $y'(x_0)$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Volterra integral equation with product rule",
+     "question": "Let $g:[1, \\infty) \\to \\mathbf{R}$ be differentiable and satisfy $x^2 g(x) = \\int_1^x (2t - t g(t))\\,dt$. Find $g(2)$.",
+     "steps": [
+      "Put $x = 1$: $1^2 g(1) = \\int_1^1 (\\dots)\\,dt = 0 \\implies g(1) = 0$.",
+      "Differentiate w.r.t. $x$: $x^2 g'(x) + 2x g(x) = 2x - x g(x)$.",
+      "Rearrange and divide by $x^2$ ($x \\ge 1$): $g'(x) + \\frac{3}{x}g(x) = \\frac{2}{x}$.",
+      "Linear DE with $\\text{IF} = e^{\\int \\frac{3}{x}\\,dx} = x^3$: $x^3 g(x) = \\int 2x^2\\,dx = \\frac{2}{3}x^3 + C$.",
+      "Since $g(1) = 0$, $C = -\\frac{2}{3}$, so $g(x) = \\frac{2}{3}\\left(1 - \\frac{1}{x^3}\\right)$."
+     ],
+     "answer": "$g(2) = \\frac{7}{12}$"
+    },
+    {
+     "type": "example",
+     "title": "Post-DE symmetric definite integral",
+     "question": "If $(x^2+1)y' - 2xy = (x^2+1)^2\\cos x$ with $y(0) = 1$, evaluate $\\int_{-2}^{2} y(x)\\,dx$.",
+     "steps": [
+      "Divide by $(x^2+1)$: $y' - \\frac{2x}{x^2+1}y = (x^2+1)\\cos x$.",
+      "Integrating factor $\\text{IF} = e^{-\\ln(x^2+1)} = \\frac{1}{x^2+1}$.",
+      "Integrate: $\\frac{y}{x^2+1} = \\int \\cos x\\,dx = \\sin x + C$.",
+      "At $x = 0, y = 1$: $C = 1$, so $y(x) = (x^2+1)\\sin x + (x^2+1)$.",
+      "On $[-2, 2]$, $(x^2+1)\\sin x$ is odd (integral $= 0$) and $(x^2+1)$ is even: $2\\int_0^2 (x^2+1)\\,dx = 2\\left[\\frac{x^3}{3} + x\\right]_0^2$."
+     ],
+     "answer": "$\\frac{28}{3}$"
+    }
+   ]
+  },
+  {
+   "id": "geometrical-applications-and-orthogonal-trajectories",
+   "title": "Geometrical Applications & Orthogonal Trajectories",
+   "summary": "Translating tangent, normal, and area properties into DEs, plus orthogonal trajectories.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "At any point $P(x, y)$ on a smooth curve $y = f(x)$, the **slope of the tangent** is $m_T = \\frac{dy}{dx}$ and the **slope of the normal** is $m_N = -\\frac{dx}{dy}$. Geometric conditions on intercepts, segment ratios, or normals translate directly into first-order DEs."
+    },
+    {
+     "type": "table",
+     "caption": "Standard tangent and normal expressions at P(x, y)",
+     "head": [
+      "Geometric quantity",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Tangent equation",
+       "$Y - y = \\frac{dy}{dx}(X - x)$"
+      ],
+      [
+       "$x$-intercept of tangent ($A$)",
+       "$x_A = x - y\\frac{dx}{dy}$"
+      ],
+      [
+       "$y$-intercept of tangent ($B$)",
+       "$y_B = y - x\\frac{dy}{dx}$"
+      ],
+      [
+       "Length of subtangent",
+       "$\\left|y\\frac{dx}{dy}\\right|$"
+      ],
+      [
+       "Length of subnormal",
+       "$\\left|y\\frac{dy}{dx}\\right|$"
+      ],
+      [
+       "Ratio $PA : PB = 1 : k$ ($P$ between $A, B$)",
+       "$x_A = \\frac{1+k}{k}x,\\; y_B = (1+k)y$"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"geometrical-applications-and-orthogonal-trajectories-arr\" markerWidth=\"8\" markerHeight=\"6\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><text x=\"125\" y=\"20\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" text-anchor=\"middle\">(a) Tangent &amp; PA : PB = 1 : k</text><line x1=\"30\" y1=\"190\" x2=\"220\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#geometrical-applications-and-orthogonal-trajectories-arr)\" /><line x1=\"45\" y1=\"205\" x2=\"45\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#geometrical-applications-and-orthogonal-trajectories-arr)\" /><text x=\"30\" y=\"206\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"216\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"26\" y=\"36\" font-size=\"14\" fill=\"#0f172a\">y</text><path d=\"M 95 65 Q 140 161 205 181\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"45\" y1=\"45\" x2=\"195\" y2=\"190\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"45\" cy=\"45\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"145\" cy=\"142\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"195\" cy=\"190\" r=\"3.5\" fill=\"#db2777\" /><text x=\"26\" y=\"50\" font-size=\"14\" fill=\"#db2777\">B</text><text x=\"156\" y=\"135\" font-size=\"14\" fill=\"#0f172a\">P(x, y)</text><text x=\"195\" y=\"208\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">A</text><text x=\"102\" y=\"92\" font-size=\"14\" fill=\"#d97706\">k</text><text x=\"176\" y=\"162\" font-size=\"14\" fill=\"#d97706\">1</text><text x=\"368\" y=\"20\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" text-anchor=\"middle\">(b) Orthogonal trajectories</text><line x1=\"265\" y1=\"190\" x2=\"460\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#geometrical-applications-and-orthogonal-trajectories-arr)\" /><line x1=\"280\" y1=\"205\" x2=\"280\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#geometrical-applications-and-orthogonal-trajectories-arr)\" /><text x=\"266\" y=\"206\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"454\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"262\" y=\"36\" font-size=\"14\" fill=\"#0f172a\">y</text><path d=\"M 295 55 Q 325 145 430 175\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 320 45 Q 355 125 445 155\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 315 190 Q 345 140 420 60\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5,4\" /><path d=\"M 355 190 Q 380 155 445 90\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5,4\" /><path d=\"M 354 134 L 361 127 L 368 134\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"338\" y=\"146\" text-anchor=\"end\" font-size=\"14\" fill=\"#059669\">90°</text></svg>",
+     "caption": "(a) Tangent at P(x, y) meeting axes at A and B with PA : PB = 1 : k; (b) perpendicular intersection of a family and its orthogonal trajectories.",
+     "alt": "Two-panel geometry diagram showing tangent intercepts A and B with ratio 1:k on the left, and curves intersecting at 90 degrees on the right."
+    },
+    {
+     "type": "text",
+     "text": "**Geometric loci and areas:** If the normal at every point passes through a fixed point $(a, b)$, then $\\frac{y-b}{x-a} = -\\frac{dx}{dy} \\implies (x-a)^2 + (y-b)^2 = r^2$, a circle centred at $(a, b)$. If a curve passes through the centre of a circle $x^2 + y^2 + 2gx + 2fy + c = 0$, use $(-g, -f)$ as the initial condition. Once $y(x)$ is solved, compute enclosed areas via $\\int_a^b |y_1(x) - y_2(x)|\\,dx$."
+    },
+    {
+     "type": "definition",
+     "term": "Orthogonal Trajectories (OT)",
+     "text": "A curve that intersects every member of a given family of curves at ==right angles ($90^\\circ$)== is called an orthogonal trajectory of that family."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Differentiate the 1-parameter family $F(x, y, c) = 0$ and **eliminate the parameter $c$** to obtain $f\\!\\left(x, y, \\frac{dy}{dx}\\right) = 0$.",
+      "Replace $\\frac{dy}{dx}$ by ==$-\\frac{dx}{dy}$== (negative reciprocal slope).",
+      "Solve the resulting differential equation to get the orthogonal family."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never replace $\\frac{dy}{dx}$ with $-\\frac{dx}{dy}$ while the family parameter $c$ is still present. You **must** eliminate $c$ first using the original equation."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Self-orthogonal families & confocal conics:** Confocal parabolas $y^2 = 4a(x+a)$ are self-orthogonal (replacing $y'$ with $-1/y'$ leaves the DE unchanged). Two central conics $\\frac{x^2}{a} + \\frac{y^2}{b} = 1$ and $\\frac{x^2}{c} + \\frac{y^2}{d} = 1$ intersect orthogonally iff ==$a - b = c - d$== (confocal conics). Likewise, two curves $C_1, C_2$ intersect orthogonally when their slopes satisfy $m_1 m_2 = -1$ at their intersection point(s) (e.g., $x^2+y^2=2x$ and $x^2+y^2=2y$; or to find $k$ when $x = y^4$ and $xy = k$ cut at $90^\\circ$, equate $m_1 m_2 = \\left(\\frac{1}{4y^3}\\right)\\left(-\\frac{y}{x}\\right) = -1$ at their intersection)."
+    },
+    {
+     "type": "example",
+     "title": "Tangent segment ratio PA : PB",
+     "question": "The tangent at $P(x, y)$ on a first-quadrant curve meets the positive $x$-axis at $A$ and positive $y$-axis at $B$ with $PA : PB = 1 : 2$. If the curve passes through $(1, 4)$, find its equation.",
+     "steps": [
+      "By section formula, $P$ divides $AB$ in ratio $1 : 2$, so $x = \\frac{2x_A + 0}{3} \\implies x_A = \\frac{3}{2}x$.",
+      "Equate to the $x$-intercept formula: $x - y\\frac{dx}{dy} = \\frac{3}{2}x \\implies -y\\frac{dx}{dy} = \\frac{x}{2}$.",
+      "Separate variables: $\\frac{dy}{y} = -2\\frac{dx}{x}$.",
+      "Integrate: $\\ln y = -2\\ln x + \\ln C \\implies x^2 y = C$.",
+      "Passing through $(1, 4)$ gives $C = 4$."
+     ],
+     "answer": "$x^2 y = 4$"
+    },
+    {
+     "type": "example",
+     "title": "Orthogonal trajectories of parabolas",
+     "question": "Find the orthogonal trajectories of the family of parabolas $y^2 = 4ax$, where $a$ is a parameter.",
+     "steps": [
+      "Differentiate w.r.t. $x$: $2y\\frac{dy}{dx} = 4a \\implies a = \\frac{y}{2}\\frac{dy}{dx}$.",
+      "Eliminate $a$ in $y^2 = 4ax$: $y^2 = 2xy\\frac{dy}{dx} \\implies y = 2x\\frac{dy}{dx}$.",
+      "Replace $\\frac{dy}{dx}$ by $-\\frac{dx}{dy}$: $y = -2x\\frac{dx}{dy} \\implies 2x\\,dx + y\\,dy = 0$.",
+      "Integrate both sides: $x^2 + \\frac{y^2}{2} = C$."
+     ],
+     "answer": "$2x^2 + y^2 = 2C$ (family of ellipses)"
+    }
+   ]
+  },
+  {
+   "id": "physical-and-rate-applications",
+   "title": "Growth, Decay, Cooling & Rate Applications",
+   "summary": "Exponential growth, radioactive decay, harvesting models, Newton's cooling, and coupled rates.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When the rate of change of a quantity $P(t)$ is proportional to its present value, $\\frac{dP}{dt} = kP$, separating variables gives ==$P(t) = P_0 e^{kt}$==, where $P_0 = P(0)$."
+    },
+    {
+     "type": "formula",
+     "label": "Exponential growth, decay & half-life",
+     "tex": "\\begin{gathered}P(t) = P_0 e^{kt} \\\\[4pt] t_{1/2} = \\frac{\\ln 2}{\\lambda} \\quad (k = -\\lambda < 0) \\\\[4pt] t_d = \\frac{\\ln 2}{k} \\quad (k > 0)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "P_0",
+       "meaning": "initial value at $t = 0$"
+      },
+      {
+       "symbol": "t_{1/2}",
+       "meaning": "half-life (time to halve)"
+      },
+      {
+       "symbol": "t_d",
+       "meaning": "doubling time"
+      }
+     ],
+     "note": "Continuous compound interest follows the same law: $\\frac{dA}{dt} = \\frac{r}{100}A \\implies A(t) = A_0 e^{rt/100}$."
+    },
+    {
+     "type": "text",
+     "text": "**Population with constant harvesting or immigration:** For $\\frac{dP}{dt} = kP - c$ ($k, c > 0$), either separate variables as $\\frac{dP}{kP - c} = dt$ or treat as linear $\\frac{dP}{dt} - kP = -c$. The ==equilibrium population== is $P_{\\text{eq}} = \\frac{c}{k}$. If $P_0 < \\frac{c}{k}$, $P(t)$ declines to extinction ($P = 0$) at $t_{\\text{ext}} = \\frac{1}{k}\\ln\\!\\left(\\frac{c}{c - kP_0}\\right)$."
+    },
+    {
+     "type": "definition",
+     "term": "Newton's Law of Cooling",
+     "text": "The rate of cooling of a body is proportional to the excess temperature over its surroundings: $\\frac{dT}{dt} = -K(T - T_0)$, where $K > 0$ and $T_0$ is the constant ambient temperature."
+    },
+    {
+     "type": "formula",
+     "label": "Newton's cooling solution & equal-interval shortcut",
+     "tex": "\\begin{gathered}T(t) - T_0 = (T_i - T_0)e^{-Kt} \\\\[4pt] \\frac{T(t + \\Delta t) - T_0}{T(t) - T_0} = e^{-K\\Delta t} = \\text{constant}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "T_i",
+       "meaning": "initial temperature at $t = 0$"
+      },
+      {
+       "symbol": "T_0",
+       "meaning": "ambient temperature"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"physical-and-rate-applications-arr\" markerWidth=\"8\" markerHeight=\"6\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><line x1=\"45\" y1=\"190\" x2=\"455\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#physical-and-rate-applications-arr)\" /><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#physical-and-rate-applications-arr)\" /><text x=\"40\" y=\"206\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"448\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"66\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">T, P</text><line x1=\"55\" y1=\"145\" x2=\"435\" y2=\"145\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\" /><text x=\"32\" y=\"150\" font-size=\"14\" fill=\"#64748b\">T₀</text><text x=\"32\" y=\"46\" font-size=\"14\" fill=\"#4f46e5\">Tᵢ</text><circle cx=\"55\" cy=\"42\" r=\"3.5\" fill=\"#4f46e5\" /><path d=\"M 55 42 C 95 78 145 105 220 122 S 350 139 430 142\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"210\" y=\"72\" font-size=\"14\" fill=\"#4f46e5\">Cooling: dT/dt = -K(T - T₀)</text><text x=\"32\" y=\"99\" font-size=\"14\" fill=\"#059669\">P₀</text><circle cx=\"55\" cy=\"95\" r=\"3.5\" fill=\"#059669\" /><path d=\"M 55 95 C 95 128 145 152 220 170 S 350 185 430 187\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"255\" y=\"164\" font-size=\"14\" fill=\"#059669\">Decay: P(t) = P₀e⁻ᵏᵗ</text></svg>",
+     "caption": "Newton's cooling curve T(t) approaching the ambient asymptote T₀, compared with pure exponential decay P(t) approaching 0.",
+     "alt": "Graph of temperature T and population P versus time t showing Newton's cooling curve approaching horizontal asymptote T0 and decay curve approaching 0."
+    },
+    {
+     "type": "text",
+     "text": "**Time-dependent rates & coupled systems:** For depreciation like $\\frac{dV}{dt} = -k(T - t)$ ($k > 0$, total life $T$, initial value $I$), direct integration gives $V(t) = I - k\\!\\left(Tt - \\frac{t^2}{2}\\right)$ and scrap value $V(T) = I - \\frac{1}{2}kT^2$. For coupled independent equations $\\frac{dx}{dt} + ax = 0$ and $\\frac{dy}{dt} + by = 0$, solve separately as $x(t) = x_0 e^{-at}$ and $y(t) = y_0 e^{-bt}$, then equate $x(t) = y(t)$ to find the intersection time."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** set $T_0 = 0$ in cooling problems (writing $T(t) = T_i e^{-Kt}$ ignores ambient temperature), and keep the negative sign with $K > 0$ in $\\frac{dT}{dt} = -K(T - T_0)$."
+    },
+    {
+     "type": "example",
+     "title": "Newton's cooling over equal intervals",
+     "question": "A body cools from $100^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $10\\text{ min}$ in a room at $20^\\circ\\text{C}$ following $\\frac{dT}{dt} = -K(T - 20)$. Find its temperature after $30\\text{ min}$.",
+     "steps": [
+      "Compute excess temperature $\\Delta T = T - 20$: $\\Delta T(0) = 100 - 20 = 80^\\circ\\text{C}$ and $\\Delta T(10) = 60 - 20 = 40^\\circ\\text{C}$.",
+      "Ratio over $\\Delta t = 10\\text{ min}$ is $\\frac{40}{80} = \\frac{1}{2}$.",
+      "After $30\\text{ min}$ (three $10$-minute intervals): $\\Delta T(30) = 80 \\times \\left(\\frac{1}{2}\\right)^3 = 10^\\circ\\text{C}$.",
+      "Add ambient temperature: $T(30) = 20 + 10 = 30^\\circ\\text{C}$."
+     ],
+     "answer": "$30^\\circ\\text{C}$"
+    },
+    {
+     "type": "example",
+     "title": "Population model with harvesting",
+     "question": "A population $P(t)$ satisfies $\\frac{dP}{dt} = 0.5P - 300$ with $P(0) = 500$. Find the time $t$ when the population becomes zero.",
+     "steps": [
+      "Separate variables: $\\frac{dP}{P - 600} = 0.5\\,dt$.",
+      "Integrate: $\\ln|P - 600| = 0.5t + C$.",
+      "At $t = 0, P = 500$: $C = \\ln 100$, so $\\ln\\!\\left(\\frac{600 - P}{100}\\right) = 0.5t$.",
+      "Set $P = 0$: $\\ln 6 = 0.5t \\implies t = 2\\ln 6$."
+     ],
+     "answer": "$t = 2\\ln 6$"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "introduction-and-basic-concepts",
+   "label": "Linear ODE of order n",
+   "tex": "a_0(x)y^{(n)} + a_1(x)y^{(n-1)} + \\dots + a_n(x)y = g(x)",
+   "note": "No products or non-linear functions of $y$ or its derivatives"
+  },
+  {
+   "section": "order-and-degree",
+   "label": "Order and degree rule",
+   "tex": "\\text{Clear radicals/integrals} \\implies \\text{polynomial in derivatives}",
+   "note": "Degree is undefined if any derivative is inside $\\sin, \\cos, e^{(\\cdot)}, \\log$"
+  },
+  {
+   "section": "general-and-particular-solutions",
+   "label": "Essential constants count",
+   "tex": "\\text{Number of essential constants} = \\text{Order of DE}",
+   "note": "Collapse $c_1 e^{x+c_2} \\to C e^x$ before counting"
+  },
+  {
+   "section": "general-and-particular-solutions",
+   "label": "Uniqueness of 1st-order IVP",
+   "tex": "y' = f(x, y),\\quad y(x_0) = y_0",
+   "note": "Distinct solutions never intersect if $f, \\partial f/\\partial y$ are continuous"
+  },
+  {
+   "section": "formation-of-differential-equations",
+   "label": "Circles through origin, centre on x-axis",
+   "tex": "x^2 - y^2 + 2xy\\frac{dy}{dx} = 0",
+   "note": "From $x^2 + y^2 - 2ax = 0$"
+  },
+  {
+   "section": "formation-of-differential-equations",
+   "label": "Circles through origin, centre on y = x",
+   "tex": "(x^2 - y^2 - 2xy)\\frac{dy}{dx} = x^2 - y^2 + 2xy",
+   "note": "From $x^2 + y^2 - 2a(x + y) = 0$"
+  },
+  {
+   "section": "formation-of-differential-equations",
+   "label": "Circles through (0, a) and (0, -a)",
+   "tex": "2xy\\frac{dy}{dx} + x^2 - y^2 + a^2 = 0",
+   "note": "From $x^2 + y^2 - 2hx - a^2 = 0$"
+  },
+  {
+   "section": "formation-of-differential-equations",
+   "label": "Power-sum identity DE",
+   "tex": "(x^2 - 1)y'' + xy' - m^2 y = 0",
+   "note": "Satisfied by $y^{1/m} + y^{-1/m} = 2x$"
+  },
+  {
+   "section": "formation-of-differential-equations",
+   "label": "Exponential & trig linear families",
+   "tex": "\\begin{gathered} y = c_1 e^{\\alpha x} + c_2 e^{\\beta x} \\implies y'' - (\\alpha + \\beta)y' + \\alpha\\beta y = 0 \\\\[4pt] y = e^{\\alpha x}(c_1\\cos\\beta x + c_2\\sin\\beta x) \\implies y'' - 2\\alpha y' + (\\alpha^2 + \\beta^2)y = 0 \\end{gathered}"
+  },
+  {
+   "section": "variable-separable-equations",
+   "label": "Variable separable form",
+   "tex": "\\int \\frac{dy}{g(y)} = \\int f(x)\\,dx + C",
+   "note": "Check $g(y) = 0$ separately for constant solutions"
+  },
+  {
+   "section": "reducible-to-variable-separable",
+   "label": "Linear combination reduction",
+   "tex": "\\begin{gathered} \\frac{dy}{dx} = f(ax+by+c) \\\\[4pt] \\frac{dt}{a+bf(t)} = dx \\end{gathered}",
+   "note": "$t = ax + by + c$"
+  },
+  {
+   "section": "reducible-to-variable-separable",
+   "label": "Parallel lines form",
+   "tex": "\\begin{gathered} (a_1 x+b_1 y+c_1)\\,dx \\\\[4pt] +\\,k(a_1 x+b_1 y+c_2)\\,dy = 0 \\end{gathered}",
+   "note": "Substitute $t = a_1 x + b_1 y$"
+  },
+  {
+   "section": "homogeneous-differential-equations",
+   "label": "Homogeneous DE (y = vx)",
+   "tex": "\\begin{gathered} \\frac{dy}{dx} = g\\!\\left(\\frac{y}{x}\\right) \\\\[4pt] \\frac{dv}{g(v)-v} = \\frac{dx}{x} \\end{gathered}",
+   "note": "Check $g(v) = v$ for lost line solutions"
+  },
+  {
+   "section": "homogeneous-differential-equations",
+   "label": "Dual homogeneous (x = vy)",
+   "tex": "\\begin{gathered} \\frac{dx}{dy} = h\\!\\left(\\frac{x}{y}\\right) \\\\[4pt] \\frac{dv}{h(v)-v} = \\frac{dy}{y} \\end{gathered}",
+   "note": "Best for $\\sin(x/y)$, $e^{x/y}$, $\\log_e(x/y)$"
+  },
+  {
+   "section": "homogeneous-differential-equations",
+   "label": "Radical sign rule",
+   "tex": "\\sqrt{x^2 \\pm y^2} = |x|\\sqrt{1 \\pm v^2}",
+   "note": "Use $x > 0$ or $x < 0$ from domain"
+  },
+  {
+   "section": "reducible-to-homogeneous",
+   "label": "Origin shift (intersecting lines)",
+   "tex": "\\begin{gathered} x = X + h,\\; y = Y + k \\\\[4pt] \\frac{dY}{dX} = \\frac{a_1 X + b_1 Y}{a_2 X + b_2 Y} \\end{gathered}",
+   "note": "$(h, k)$ solves $a_i h + b_i k + c_i = 0$ when $a_1 b_2 \\neq a_2 b_1$"
+  },
+  {
+   "section": "linear-differential-equations-y",
+   "label": "Linear DE Form I (in y)",
+   "tex": "\\begin{gathered} \\frac{dy}{dx} + P(x)y = Q(x) \\\\[4pt] \\text{IF} = e^{\\int P(x)\\,dx} \\end{gathered}",
+   "note": "Solution: $y\\cdot\\text{IF} = \\int Q(x)\\cdot\\text{IF}\\,dx + C$"
+  },
+  {
+   "section": "linear-differential-equations-y",
+   "label": "Exponential product-rule integral",
+   "tex": "\\int e^{kx}\\big(kf(x) + f'(x)\\big)\\,dx = e^{kx}f(x) + C",
+   "note": "Also $\\int e^{ax}\\sin bx\\,dx = \\frac{e^{ax}}{a^2+b^2}(a\\sin bx - b\\cos bx) + C$"
+  },
+  {
+   "section": "linear-differential-equations-x",
+   "label": "Linear DE Form II (in x)",
+   "tex": "\\begin{gathered} \\frac{dx}{dy} + P(y)x = Q(y) \\\\[4pt] \\text{IF} = e^{\\int P(y)\\,dy} \\end{gathered}",
+   "note": "Solution: $x\\cdot\\text{IF} = \\int Q(y)\\cdot\\text{IF}\\,dy + C$"
+  },
+  {
+   "label": "Bernoulli's DE",
+   "tex": "\\frac{dy}{dx} + P(x)y = Q(x)y^n",
+   "note": "Substitute $v = y^{1-n}$ ($n \\neq 0, 1$).",
+   "section": "bernoulli-and-reducible-linear"
+  },
+  {
+   "label": "Reduced linear form",
+   "tex": "\\frac{dv}{dx} + (1-n)P(x)v = (1-n)Q(x)",
+   "note": "Do not forget the $(1-n)$ factor.",
+   "section": "bernoulli-and-reducible-linear"
+  },
+  {
+   "label": "Generalised f(y) reduction",
+   "tex": "f'(y)\\frac{dy}{dx} + P(x)f(y) = Q(x)",
+   "note": "Put $v = f(y)$ to get $\\frac{dv}{dx} + P(x)v = Q(x)$.",
+   "section": "bernoulli-and-reducible-linear"
+  },
+  {
+   "label": "Exactness condition",
+   "tex": "\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}",
+   "note": "For $M\\,dx + N\\,dy = 0$.",
+   "section": "exact-equations-and-inspection"
+  },
+  {
+   "label": "Exact DE solution",
+   "tex": "\\int_{y\\text{ const}} M\\,dx + \\int (N\\text{ free of }x)\\,dy = C",
+   "section": "exact-equations-and-inspection"
+  },
+  {
+   "label": "Key exact differentials",
+   "tex": "\\begin{gathered}d\\!\\left(\\frac{y}{x}\\right) = \\frac{x\\,dy - y\\,dx}{x^2} \\\\[4pt] d\\!\\left(\\tan^{-1}\\frac{y}{x}\\right) = \\frac{x\\,dy - y\\,dx}{x^2+y^2}\\end{gathered}",
+   "section": "exact-equations-and-inspection"
+  },
+  {
+   "label": "Newton-Leibniz rule",
+   "tex": "\\frac{d}{dx}\\int_{\\phi(x)}^{\\psi(x)} f(t)\\,dt = f(\\psi(x))\\psi'(x) - f(\\phi(x))\\phi'(x)",
+   "note": "Check $x = a$ first for hidden IC.",
+   "section": "integral-and-functional-de"
+  },
+  {
+   "label": "Tangent intercepts at P(x, y)",
+   "tex": "\\begin{gathered}x_A = x - y\\frac{dx}{dy} \\\\[4pt] y_B = y - x\\frac{dy}{dx}\\end{gathered}",
+   "section": "geometrical-applications-and-orthogonal-trajectories"
+  },
+  {
+   "label": "Orthogonal trajectory rule",
+   "tex": "\\frac{dy}{dx} \\longrightarrow -\\frac{dx}{dy}",
+   "note": "Eliminate parameter $c$ before replacing.",
+   "section": "geometrical-applications-and-orthogonal-trajectories"
+  },
+  {
+   "label": "Confocal conics orthogonality",
+   "tex": "a - b = c - d",
+   "note": "For $\\frac{x^2}{a}+\\frac{y^2}{b}=1$ and $\\frac{x^2}{c}+\\frac{y^2}{d}=1$.",
+   "section": "geometrical-applications-and-orthogonal-trajectories"
+  },
+  {
+   "label": "Exponential growth / decay",
+   "tex": "P(t) = P_0 e^{kt}, \\quad t_{1/2} = \\frac{\\ln 2}{\\lambda}",
+   "note": "For decay, $k = -\\lambda < 0$; for growth ($k > 0$), doubling time $t_d = \\frac{\\ln 2}{k}$.",
+   "section": "physical-and-rate-applications"
+  },
+  {
+   "label": "Newton's Law of Cooling",
+   "tex": "T(t) - T_0 = (T_i - T_0)e^{-Kt}",
+   "note": "Ratio $\\frac{T(t+\\Delta t)-T_0}{T(t)-T_0}$ is constant for fixed $\\Delta t$.",
+   "section": "physical-and-rate-applications"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the degree of $y'' + \\sin(y') = x$?",
+   "back": "**Not defined.** Because of $\\sin(y')$, the equation cannot be written as a polynomial in derivatives."
+  },
+  {
+   "front": "What are the order and degree of $y'' + \\sin y = 0$ vs $y'' + \\sin(y') = 0$?",
+   "back": "$y'' + \\sin y = 0$ has **order 2, degree 1** (since $\\sin y$ contains no derivative); $y'' + \\sin(y') = 0$ has **order 2, degree not defined**."
+  },
+  {
+   "front": "What are the order and degree of $y'' + \\int y\\,dx = x$?",
+   "back": "**Order 3, degree 1.** Differentiating once removes the integral, giving $y''' + y = 1$."
+  },
+  {
+   "front": "How many essential arbitrary constants are in $y = c_1 e^{x + c_2} + c_3 e^x$?",
+   "back": "**1 constant.** It collapses to $(c_1 e^{c_2} + c_3)e^x = C e^x$."
+  },
+  {
+   "front": "At how many points do two distinct solutions of $y' = y + 7$ with $y_1(0) = 0$ and $y_2(0) = 1$ intersect?",
+   "back": "**0 points.** By uniqueness for first-order linear DEs, distinct integral curves never intersect."
+  },
+  {
+   "front": "How do you form the DE of an $n$-parameter family of curves?",
+   "back": "Differentiate $n$ times and eliminate all $n$ essential constants from the $n + 1$ equations."
+  },
+  {
+   "front": "What second-order linear DE is satisfied by $y^{1/m} + y^{-1/m} = 2x$?",
+   "back": "$(x^2 - 1)y'' + x y' - m^2 y = 0$."
+  },
+  {
+   "front": "How do you separate $\\sqrt{1 + x^2 + y^2 + x^2 y^2} + xy\\,y' = 0$?",
+   "back": "Factor under the root as $\\sqrt{(1+x^2)(1+y^2)}$, giving $\\dfrac{y\\,dy}{\\sqrt{1+y^2}} = -\\dfrac{\\sqrt{1+x^2}}{x}\\,dx$."
+  },
+  {
+   "front": "Why must you check $g(y) = 0$ when solving $y' = f(x)g(y)$?",
+   "back": "Dividing by $g(y)$ excludes $g(y) = 0$, which can hide valid constant (singular or particular) solutions."
+  },
+  {
+   "front": "What is $\\dfrac{dt}{dx}$ when you substitute $t = ax + by + c$?",
+   "back": "$\\dfrac{dt}{dx} = a + b\\dfrac{dy}{dx}$ (never forget the $+a$ term)."
+  },
+  {
+   "front": "When should you use $x = vy$ instead of $y = vx$ in a homogeneous DE?",
+   "back": "When the equation contains $\\sin(x/y)$, $e^{x/y}$, $\\log_e(x/y)$, or has a simpler denominator in $y$."
+  },
+  {
+   "front": "What is $\\sqrt{x^2 + y^2}$ in terms of $v = y/x$ for $x < 0$?",
+   "back": "$-x\\sqrt{1 + v^2}$ (because $\\sqrt{x^2} = |x| = -x$ for $x < 0$)."
+  },
+  {
+   "front": "What substitution solves $(x - y^2)\\,dx + y(5x + y^2)\\,dy = 0$?",
+   "back": "$y^2 = t$ (or $x = v y^2$), turning it into a homogeneous equation in $(x, t)$."
+  },
+  {
+   "front": "In $\\dfrac{dy}{dx} = \\dfrac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}$, what do you do if $a_1 b_2 - a_2 b_1 = 0$?",
+   "back": "Do **not** shift origin (lines are parallel); substitute $t = a_1 x + b_1 y$ to separate variables."
+  },
+  {
+   "front": "When does $\\dfrac{dy}{dx} = \\dfrac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}$ integrate directly as a conic without shifting?",
+   "back": "When $b_1 + a_2 = 0$, because $a_2 x\\,dy - b_1 y\\,dx = a_2\\,d(xy)$."
+  },
+  {
+   "front": "If $\\lim_{x \\to \\infty} y(x)$ is finite and $y(x) = C e^x - 2 + \\dfrac{1}{2}e^{-x}$, what is $C$?",
+   "back": "$C = 0$, because $e^x \\to \\infty$ as $x \\to \\infty$."
+  },
+  {
+   "front": "How do you spot a Linear DE in $x$ (Form II)?",
+   "back": "$x$ and $dx/dy$ appear only with degree $1$ (no $x^2, e^x, \\sin x$), while $y$ has non-linear terms."
+  },
+  {
+   "front": "What substitution converts Bernoulli's DE dy/dx + P(x)y = Q(x)y^n into a linear DE, and what is the reduced equation?",
+   "back": "Substitute v = y^(1 - n); the linear DE is dv/dx + (1 - n)P(x)v = (1 - n)Q(x)."
+  },
+  {
+   "front": "What is the exactness condition for M(x, y)dx + N(x, y)dy = 0?",
+   "back": "∂M/∂y = ∂N/∂x."
+  },
+  {
+   "front": "Which exact differentials correspond to (x dy - y dx)/xy and (x dy - y dx)/(x^2 + y^2)?",
+   "back": "d(ln(y/x)) and d(tan^(-1)(y/x)) respectively."
+  },
+  {
+   "front": "If f(xy) = f(x)f(y) for all real x, y and f(0) != 0, what is f(x)?",
+   "back": "f(x) = 1 identically (putting y = 0 gives f(0) = f(x)f(0))."
+  },
+  {
+   "front": "How do you extract the hidden initial condition from an integral equation int_a^x F(t, g(t))dt = H(x, g(x))?",
+   "back": "Substitute x = a into the integral equation before differentiating; the integral vanishes, giving H(a, g(a)) = 0."
+  },
+  {
+   "front": "What are the lengths of the subtangent and subnormal at P(x, y)?",
+   "back": "Subtangent = |y dx/dy|; Subnormal = |y dy/dx|."
+  },
+  {
+   "front": "What is the 3-step procedure to find orthogonal trajectories of F(x, y, c) = 0?",
+   "back": "(1) Differentiate and eliminate c; (2) replace dy/dx with -dx/dy; (3) solve the new DE."
+  },
+  {
+   "front": "In Newton's Law of Cooling, why is (T(t + Δt) - T_0)/(T(t) - T_0) constant for equal Δt?",
+   "back": "Because T(t) - T_0 = (T_i - T_0)e^(-Kt), so advancing by Δt multiplies the excess temperature by the constant factor e^(-KΔt)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Order & Degree of DE",
+   "section": "order-and-degree",
+   "match": [
+    "\\border\\b",
+    "\\bdegree\\b"
+   ]
+  },
+  {
+   "label": "General & Particular Solutions",
+   "section": "general-and-particular-solutions",
+   "match": [
+    "y₁\\(x\\).*y₂\\(x\\)",
+    "is the solution of the.*differential equation,.*p\\(x\\)",
+    "x\\^k \\+ y\\^k"
+   ]
+  },
+  {
+   "label": "Formation of DE & Higher-Order Identities",
+   "section": "formation-of-differential-equations",
+   "match": [
+    "family of",
+    "differential equation.*whose general solution",
+    "differential equation representing",
+    "differential equation satisfied by the system",
+    "\\(x² ?- ?1\\).*\\(d²y\\)/\\(dx²\\)"
+   ]
+  },
+  {
+   "label": "Variable Separable Method",
+   "section": "variable-separable-equations",
+   "match": [
+    "1 ?\\+ ?x² ?\\+ ?y² ?\\+ ?x²y²",
+    "\\(1 ?- ?y ?\\+ ?y²\\)",
+    "2 ?\\+ ?log_e ?x",
+    "\\(1 ?\\+ ?sin ?x\\)",
+    "\\(2 ?\\+ ?sin ?x\\)",
+    "log ?_?\\(?dy/dx\\)?",
+    "e\\^\\(αx ?\\+ ?y\\)",
+    "\\(1 ?\\+ ?y²\\)\\(1 ?\\+ ?log",
+    "2\\^\\(x ?\\+ ?y\\)",
+    "\\(x² ?- ?4\\) ?dy",
+    "y\\(x ?\\+ ?1\\) ?dx",
+    "\\(3 ?\\+ ?y\\) ?e\\^\\(2x\\)",
+    "xy ?- ?1 ?\\+ ?x ?- ?y",
+    "sin ?\\(x ?\\+ ?y\\) ?- ?sin ?\\(x ?- ?y\\)"
+   ]
+  },
+  {
+   "label": "Reducible to Variable Separable",
+   "section": "reducible-to-variable-separable",
+   "match": [
+    "\\(x ?- ?y\\)²",
+    "\\(x ?\\+ ?y ?\\+ ?2\\)²",
+    "y ?\\+ ?3x",
+    "e\\^\\(y ?- ?x\\)",
+    "2x\\(x ?\\+ ?y\\)³",
+    "e\\^\\(sin ?y\\)",
+    "\\(2 ?x ?\\+ ?3 ?y ?- ?2\\)"
+   ]
+  },
+  {
+   "label": "Homogeneous Differential Equations",
+   "section": "homogeneous-differential-equations",
+   "match": [
+    "cos ?\\(y/x\\)",
+    "sin ?\\(x/y\\)",
+    "tan ?\\(y/x\\)",
+    "e\\^\\(y/x\\)",
+    "x/y²",
+    "log_e ?x ?- ?log_e ?y",
+    "√\\(y² ?\\+ ?16x²\\)",
+    "√\\(x² ?\\+ ?y²\\)",
+    "\\(x² ?\\+ ?y²\\) ?dx ?- ?5xy",
+    "\\(x² ?- ?3y²\\) ?dx ?\\+ ?3xy",
+    "3y² ?- ?5x²",
+    "3x² ?\\+ ?y²",
+    "2x² ?dy ?= ?\\(2xy ?\\+ ?y²\\)",
+    "x² ?- ?xy ?\\+ ?y²",
+    "4y³ ?\\+ ?2yx²",
+    "xy/\\(x² ?\\+ ?y²\\)"
+   ]
+  },
+  {
+   "label": "Reducible to Homogeneous (Shift of Origin)",
+   "section": "reducible-to-homogeneous",
+   "match": [
+    "\\(x ?\\+ ?y ?- ?2\\)/\\(x ?- ?y\\)",
+    "e\\^\\(\\(y ?\\+ ?1\\)/\\(x ?\\+ ?2\\)\\)",
+    "\\(2 ?\\+ ?α\\) ?x ?- ?β ?y"
+   ]
+  },
+  {
+   "label": "Linear DE in y (dy/dx + Py = Q)",
+   "section": "linear-differential-equations-y",
+   "match": [
+    "tan ?x\\)? ?y|y ?tan ?x|y ?sec",
+    "\\(1 ?\\+ ?x²\\).*dy/dx|\\(x² ?\\+ ?1\\)y'|\\(1 ?- ?x²\\) ?dy",
+    "x ?dy/dx ?\\+ ?2y|xdy/dx ?\\+ ?2y|xdy/dx ?\\+ ?y",
+    "log_e ?x\\)? ?dy/dx|log_e ?\\(cos ?x\\)",
+    "dy/dx ?- ?y ?=",
+    "dy/dx ?\\+ ?2y ?=",
+    "\\(x ?\\+ ?1\\) ?dy",
+    "x³ ?dy ?\\+ ?\\(xy",
+    "\\(x² ?\\+ ?4\\)² ?dy",
+    "cos ?x ?dy/dx",
+    "sin ?x ?dy/dx",
+    "x² ?- ?x\\\\sqrt\\{x² ?- ?1\\}"
+   ]
+  },
+  {
+   "label": "Linear DE in x (dx/dy + Px = Q)",
+   "section": "linear-differential-equations-x",
+   "match": [
+    "dx/dy",
+    "d ?x/d ?y",
+    "tan.*-1.*y.*- ?x",
+    "y² ?~?dx ?\\+ ?\\(x",
+    "y ?dx ?- ?\\(x ?\\+ ?3y²\\)",
+    "\\(y² ?- ?x\\) ?dy/dx",
+    "2x ?- ?10y³",
+    "x ?\\+ ?4 ?- ?2 ?log_e\\(y ?\\+ ?2\\)",
+    "log_e\\(cos ?y\\)\\)² ?cos ?y ?dx"
+   ]
+  },
+  {
+   "label": "Bernoulli & Reducible to Linear DE",
+   "section": "bernoulli-and-reducible-linear",
+   "match": [
+    "2y².*dx",
+    "e\\^y ?\\(?dy/dx",
+    "e\\^y ?dy/dx",
+    "sec ?y ?dy/dx ?\\+ ?2x ?sin ?y",
+    "cot ?y.*dx/dy",
+    "y/2 ?sec ?x ?= ?\\(tan ?x\\)/2y",
+    "y\\( ?sin ?x ?- ?y ?\\)",
+    "y\\(x ?- ?y\\) ?dx",
+    "xy²\\(1 ?\\+ ?log",
+    "2x² ?dy ?\\+ ?\\(e\\^y",
+    "2x² ?y ?dy ?- ?\\(1 ?- ?xy²\\)"
+   ]
+  },
+  {
+   "label": "Exact Differentials & Inspection Method",
+   "section": "exact-equations-and-inspection",
+   "match": [
+    "x ?~?dy ?- ?y ?~?dx",
+    "xdy ?- ?ydx",
+    "\\(1 ?- ?x²y²\\) ?dx ?= ?y ?dx ?\\+ ?x ?dy",
+    "y\\(1 ?\\+ ?xy\\) ?dx ?= ?x ?dy",
+    "\\(2xy² ?- ?y\\) ?dx ?\\+ ?x ?dy"
+   ]
+  },
+  {
+   "label": "Integral & Functional Equations via DE",
+   "section": "integral-and-functional-de",
+   "match": [
+    "f\\(xy\\) ?= ?f\\(x\\)",
+    "∫_0\\^x ?g\\(t\\)",
+    "∫_1\\^x",
+    "\\\\int_1\\^x",
+    "\\(y/x\\)³"
+   ]
+  },
+  {
+   "label": "Geometrical Applications & Orthogonal Trajectories",
+   "section": "geometrical-applications-and-orthogonal-trajectories",
+   "match": [
+    "slope of the tangent",
+    "tangent at any point P",
+    "normals at all the points",
+    "angle of 90",
+    "curves C₁ and C₂"
+   ]
+  },
+  {
+   "label": "Growth, Decay, Cooling & Rate Models",
+   "section": "physical-and-rate-applications",
+   "match": [
+    "population",
+    "temperature T\\(t\\)",
+    "depreciates at a rate"
+   ]
+  }
+ ]
+}

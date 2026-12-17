@@ -1,0 +1,2197 @@
+{
+ "chapterId": "oscillations",
+ "name": "Oscillations",
+ "subject": "Physics",
+ "cls": "Class11",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Physics Class 11, Part II, Chapter 13 (Oscillations); pre-2023 Chapter 14 sections 14.9–14.10 (Damped & Forced Oscillations, Resonance) omitted in rationalised NCERT and current JEE Main / NMC NEET-UG bullet lists, included for pre-2023 PYQs, JEE Advanced, and wave-resonance foundation",
+ "intro": "Oscillations develops the kinematics, dynamics, and energy of periodic to-and-fro motion, centered on Simple Harmonic Motion (SHM) and its realization in springs, pendulums, and continuous systems. It is a high-yield JEE Main and NEET chapter whose phase, phasor, energy, and small-oscillation methods directly underpin Waves, AC Circuits, and Wave Optics.",
+ "readMinutes": 65,
+ "sections": [
+  {
+   "id": "periodic-and-oscillatory-motion",
+   "title": "Periodic and Oscillatory Motion",
+   "summary": "Distinguishing periodic, oscillatory, and simple harmonic motions, finding periods of combined functions, and spotting non-SHM traps.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Periodic motion",
+     "text": "Any motion that ==repeats itself identically after a fixed interval of time== is called **periodic motion**. Examples: uniform circular motion (UCM), revolution of planets, and a vibrating tuning fork."
+    },
+    {
+     "type": "definition",
+     "term": "Oscillatory motion",
+     "text": "A periodic motion in which a body moves **to and fro repeatedly about a fixed mean (equilibrium) position** is called **oscillatory** (or vibratory) motion. ==Every oscillatory motion is periodic, but every periodic motion is not oscillatory== (for example, UCM is periodic but not oscillatory)."
+    },
+    {
+     "type": "formula",
+     "label": "Period, frequency, and angular frequency",
+     "tex": "\\begin{gathered} \\nu = \\frac{1}{T} \\\\[4pt] \\omega = \\frac{2\\pi}{T} = 2\\pi\\nu \\end{gathered}",
+     "where": [
+      {
+       "symbol": "T",
+       "meaning": "time period (smallest repeat interval)",
+       "unit": "s"
+      },
+      {
+       "symbol": "\\nu",
+       "meaning": "frequency (cycles per second)",
+       "unit": "Hz (s⁻¹)"
+      },
+      {
+       "symbol": "\\omega",
+       "meaning": "angular frequency",
+       "unit": "rad s⁻¹"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In oscillations, the **displacement** $x(t)$ is a general physical variable measured from equilibrium. It need not be a linear distance: it can be an **angle** $\\theta(t)$ for a pendulum, **pressure variation** $\\Delta P(t)$ in a sound wave, or **voltage** $V(t)$ in an AC circuit."
+    },
+    {
+     "type": "panels",
+     "title": "Classifying functions of time",
+     "items": [
+      {
+       "title": "Non-periodic functions",
+       "icon": "calculator",
+       "color": "pink",
+       "points": [
+        "Unbounded polynomials like $1 + \\omega t + \\omega^2 t^2$ or exponentials like $e^{-\\omega t}$ never repeat.",
+        "Sums with **irrational period ratios**, e.g. $\\sin(\\omega t) + \\cos(\\pi\\omega t)$, have $T_1/T_2 = \\pi$ (irrational), so they ==never repeat==."
+       ]
+      },
+      {
+       "title": "Periodic but NOT SHM",
+       "icon": "gauge",
+       "color": "yellow",
+       "points": [
+        "Higher odd powers like $\\sin^3(\\omega t) = \\frac{1}{4}(3\\sin\\omega t - \\sin 3\\omega t)$ mix two frequencies ($T = 2\\pi/\\omega$).",
+        "Elastic bouncing ball or charged particle bouncing off a wall under constant field: acceleration is constant, not $\\propto -x$."
+       ]
+      },
+      {
+       "title": "Simple Harmonic Motion (SHM)",
+       "icon": "atom",
+       "color": "mint",
+       "points": [
+        "Single frequency: $A\\sin(\\omega t + \\phi)$, $A\\cos(\\omega t + \\phi)$, or $a\\sin\\omega t + b\\cos\\omega t$.",
+        "Watch out: $\\sin^2(\\omega t) = \\frac{1 - \\cos 2\\omega t}{2}$ ==is SHM== about mean $1/2$ with angular frequency $2\\omega$ and $T = \\pi/\\omega$."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Fourier's theorem and LCM rule",
+     "text": "By **Fourier's theorem**, any periodic function can be expressed as a linear combination of sine and cosine harmonics. For a sum $f_1(t) + f_2(t)$ with rational $T_1/T_2$, the resultant is periodic with $T = \\text{LCM}(T_1, T_2)$ (for fractions, $\\text{LCM}(a/b, c/d) = \\text{LCM}(a,c)/\\text{HCF}(b,d)$). Example: $\\cos\\omega t + \\cos 2\\omega t$ has $T_1 = 2\\pi/\\omega$, $T_2 = \\pi/\\omega \\implies T = 2\\pi/\\omega$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Students often mark $x = a\\sin^2(\\omega t)$ as non-SHM or take its period as $2\\pi/\\omega$. Writing $a\\sin^2(\\omega t) = \\frac{a}{2} - \\frac{a}{2}\\cos(2\\omega t)$ shows it is **SHM** with amplitude $a/2$, shifted mean $a/2$, and period $\\pi/\\omega$."
+    },
+    {
+     "type": "text",
+     "text": "A 2D vector equation $\\vec{r} = (\\hat{i} + 2\\hat{j})A\\cos\\omega t$ gives $x = A\\cos\\omega t$ and $y = 2A\\cos\\omega t$, so $y = 2x$. The particle moves along a **straight line** (not an ellipse or parabola) executing both **periodic motion** and **SHM**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"10\" width=\"216\" height=\"112\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" /><text x=\"120\" y=\"28\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">1. Non-periodic</text><line x1=\"32\" y1=\"104\" x2=\"212\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"32\" y1=\"36\" x2=\"32\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"215\" y=\"108\" font-size=\"14\" fill=\"#64748b\">t</text><text x=\"22\" y=\"46\" font-size=\"14\" fill=\"#64748b\">x</text><path d=\"M 32 94 Q 118 88 202 38\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><rect x=\"252\" y=\"10\" width=\"216\" height=\"112\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" /><text x=\"360\" y=\"28\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">2. Periodic, not oscillatory</text><line x1=\"272\" y1=\"104\" x2=\"452\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"455\" y=\"108\" font-size=\"14\" fill=\"#64748b\">t</text><text x=\"261\" y=\"46\" font-size=\"14\" fill=\"#64748b\">θ</text><polyline points=\"272,104 326,44 326,104 380,44 380,104 434,44 434,104\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><rect x=\"12\" y=\"136\" width=\"216\" height=\"112\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" /><text x=\"120\" y=\"154\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">3. Oscillatory, not SHM</text><line x1=\"32\" y1=\"230\" x2=\"212\" y2=\"230\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"32\" y1=\"162\" x2=\"32\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"215\" y=\"234\" font-size=\"14\" fill=\"#64748b\">t</text><text x=\"22\" y=\"172\" font-size=\"14\" fill=\"#64748b\">x</text><path d=\"M 32 230 Q 60 162 88 230 Q 116 162 144 230 Q 172 162 200 230\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><rect x=\"252\" y=\"136\" width=\"216\" height=\"112\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" /><text x=\"360\" y=\"154\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">4. Sinusoidal SHM</text><line x1=\"272\" y1=\"200\" x2=\"452\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"272\" y1=\"162\" x2=\"272\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"455\" y=\"204\" font-size=\"14\" fill=\"#64748b\">t</text><text x=\"261\" y=\"172\" font-size=\"14\" fill=\"#64748b\">x</text><path d=\"M 272 200 C 281 183 288 170 297 170 C 306 170 313 183 322 200 C 331 217 338 230 347 230 C 356 230 363 217 372 200 C 381 183 388 170 397 170 C 406 170 413 183 422 200 C 431 217 438 230 447 230\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /></svg>",
+     "caption": "Comparing four classes of motion: (1) non-periodic, (2) periodic non-oscillatory, (3) periodic oscillatory non-SHM (bouncing ball), and (4) sinusoidal SHM.",
+     "alt": "Four x-t plots comparing non-periodic, periodic non-oscillatory, bouncing periodic non-SHM, and sinusoidal SHM curves."
+    },
+    {
+     "type": "example",
+     "title": "Identifying SHM and periods",
+     "question": "Classify each function and find its time period if periodic: (a) $\\sin^3(2\\omega t)$, (b) $5\\cos(3\\pi/4 - 3\\omega t)$, (c) $\\sin\\omega t - \\cos\\omega t$, (d) $\\sin\\omega t + \\cos\\pi\\omega t$.",
+     "steps": [
+      "(a) $\\sin^3(2\\omega t) = \\frac{1}{4}[3\\sin(2\\omega t) - \\sin(6\\omega t)]$: two frequencies $\\implies$ **periodic, not SHM**; $T = \\text{LCM}(\\frac{\\pi}{\\omega}, \\frac{\\pi}{3\\omega}) = \\frac{\\pi}{\\omega}$.",
+      "(b) $5\\cos(3\\pi/4 - 3\\omega t) = 5\\cos(3\\omega t - 3\\pi/4)$: single frequency $3\\omega \\implies$ **SHM**, $T = \\frac{2\\pi}{3\\omega}$.",
+      "(c) $\\sin\\omega t - \\cos\\omega t = \\sqrt{2}\\sin(\\omega t - \\pi/4)$: single frequency $\\omega \\implies$ **SHM**, $T = \\frac{2\\pi}{\\omega}$.",
+      "(d) $T_1 = \\frac{2\\pi}{\\omega}$, $T_2 = \\frac{2}{\\omega} \\implies \\frac{T_1}{T_2} = \\pi$ (irrational) $\\implies$ **non-periodic**."
+     ],
+     "answer": "(b) and (c) are SHM; (a) is periodic non-SHM ($T = \\pi/\\omega$); (d) is non-periodic."
+    },
+    {
+     "type": "example",
+     "title": "Elastic bouncing in a uniform electric field",
+     "question": "A body of specific charge $8\\ \\mu\\text{C g}^{-1}$ rests on a frictionless plane $10\\ \\text{cm}$ from a wall. A uniform electric field $100\\ \\text{V m}^{-1}$ is switched on towards the wall. If collisions with the wall are perfectly elastic, find the time period and nature of motion.",
+     "steps": [
+      "Specific charge: $\\frac{q}{m} = 8\\times 10^{-6}\\ \\text{C} / 10^{-3}\\ \\text{kg} = 8\\times 10^{-3}\\ \\text{C kg}^{-1}$.",
+      "Constant acceleration towards wall: $a = \\frac{qE}{m} = (8\\times 10^{-3})(100) = 0.8\\ \\text{m s}^{-2}$.",
+      "Time to reach the wall ($d = 0.1\\ \\text{m}$ from rest): $t_1 = \\sqrt{\\frac{2d}{a}} = \\sqrt{\\frac{0.2}{0.8}} = 0.5\\ \\text{s}$.",
+      "After elastic rebound, it decelerates to rest at $0.1\\ \\text{m}$ in another $0.5\\ \\text{s}$, so $T = 2t_1 = 1.0\\ \\text{s}$."
+     ],
+     "answer": "Periodic and oscillatory (not SHM, as $a$ is constant) with $T = 1.0\\ \\text{s}$."
+    }
+   ]
+  },
+  {
+   "id": "shm-equation-and-phase",
+   "title": "Equation of SHM, Phase, and Path Calculations",
+   "summary": "Standard SHM equations, fixing amplitude and initial phase from initial conditions, distance vs displacement, and equal-interval shortcuts.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Standard equations of SHM",
+     "tex": "\\begin{gathered} x(t) = A\\cos(\\omega t + \\phi) \\\\[4pt] x(t) = A\\sin(\\omega t + \\phi_0) \\end{gathered}",
+     "where": [
+      {
+       "symbol": "A",
+       "meaning": "amplitude (max displacement from mean)",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\omega t + \\phi",
+       "meaning": "phase (specifies position and direction)",
+       "unit": "rad"
+      },
+      {
+       "symbol": "\\phi, \\phi_0",
+       "meaning": "initial phase (phase constant at t = 0)",
+       "unit": "rad"
+      }
+     ],
+     "note": "If the mean position is shifted to $x_{\\text{eq}}$, write $x(t) = x_{\\text{eq}} + A\\sin(\\omega t + \\phi_0)$."
+    },
+    {
+     "type": "text",
+     "text": "Given the angular frequency $\\omega$, knowing the **initial position** $x_0$ and **initial velocity** $v_0$ (or momentum $p_0 = mv_0$) ==uniquely determines the entire SHM trajectory== $x(t)$ and $p(t)$ for all future times."
+    },
+    {
+     "type": "formula",
+     "label": "Amplitude and initial phase from (x₀, v₀)",
+     "tex": "\\begin{gathered} A = \\sqrt{x_0^2 + \\left(\\frac{v_0}{\\omega}\\right)^2} \\\\[6pt] \\tan\\phi_0 = \\frac{\\omega x_0}{v_0} \\end{gathered}",
+     "note": "Here $x(t) = A\\sin(\\omega t + \\phi_0)$, so $x_0 = A\\sin\\phi_0$ and $v_0 = \\omega A\\cos\\phi_0$. Always use the **signs of $x_0$ and $v_0$** to pick the exact quadrant of $\\phi_0$. (For $x(t) = A\\cos(\\omega t + \\phi)$, $\\tan\\phi = -\\frac{v_0}{\\omega x_0}$; for $A\\cos(\\omega t - \\phi)$, $\\tan\\phi = +\\frac{v_0}{\\omega x_0}$. To find the earliest $t > 0$ when $v = 0$ or $a = 0$, equate the total phase to the next zero of $v$ or $x$.)"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Distance vs displacement in SHM",
+     "text": "In one full time period $T$, the particle covers a **distance of $4A$** while its **net displacement is $0$**. For $t = nT + \\Delta t$, distance is $4nA + \\Delta D$. Be careful: a particle covers distance $A$ in $T/4$ ==only if $\\Delta t$ starts from the mean or an extreme position==; from any intermediate point, compute start and end positions explicitly."
+    },
+    {
+     "type": "formula",
+     "label": "Three consecutive equal-time positions",
+     "tex": "\\cos(\\omega t_0) = \\frac{a + c}{2b}",
+     "where": [
+      {
+       "symbol": "a, b, c",
+       "meaning": "positions at $t_0, 2t_0, 3t_0$",
+       "unit": "m"
+      }
+     ],
+     "note": "Follows from $\\sin(\\omega t_0 + \\phi) + \\sin(3\\omega t_0 + \\phi) = 2\\sin(2\\omega t_0 + \\phi)\\cos(\\omega t_0)$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Starting from rest: a then 2a",
+     "text": "If a particle starts from rest ($x = A$) and covers $a$ in time $\\tau$ and $2a$ in the next $\\tau$, then $A - a = A\\cos\\omega\\tau$ and $A - 3a = A\\cos 2\\omega\\tau$. Using $\\cos 2\\theta = 2\\cos^2\\theta - 1$ gives $\\cos\\omega\\tau = 1/2$, so **amplitude $A = 2a$**, $\\omega\\tau = \\pi/3$, and $T = 6\\tau$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"120\" x2=\"455\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"45\" y1=\"24\" x2=\"45\" y2=\"216\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"460\" y=\"124\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"32\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"28\" y=\"125\" font-size=\"14\" fill=\"#64748b\">O</text><line x1=\"45\" y1=\"50\" x2=\"445\" y2=\"50\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 4\" /><line x1=\"45\" y1=\"190\" x2=\"445\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 4\" /><text x=\"18\" y=\"55\" font-size=\"14\" fill=\"#0f172a\">+A</text><text x=\"18\" y=\"195\" font-size=\"14\" fill=\"#0f172a\">-A</text><polyline points=\"45,120 60,93 75,70 90,55 105,50 120,55 135,70 150,93 165,120 180,147 195,170 210,185 225,190 240,185 255,170 270,147 285,120 300,93 315,70 330,55 345,50 360,55 375,70 390,93 405,120 420,147 435,170\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"45,84 55,78 65,84 75,99 85,120 95,141 105,156 115,162 125,156 135,141 145,120 155,99 165,84 175,78 185,84 195,99 205,120 215,141 225,156 235,162 245,156 255,141 265,120 275,99 285,84 295,78 305,84 315,99 325,120 335,141 345,156 355,162 365,156 375,141 385,120 395,99 405,84 415,78 425,84 435,99\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"6 3\" /><line x1=\"45\" y1=\"206\" x2=\"285\" y2=\"206\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><line x1=\"45\" y1=\"200\" x2=\"45\" y2=\"212\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><line x1=\"285\" y1=\"200\" x2=\"285\" y2=\"212\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><text x=\"165\" y=\"222\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">T₁</text><text x=\"345\" y=\"40\" font-size=\"14\" fill=\"#4f46e5\">A sin(ωt)</text><text x=\"265\" y=\"182\" font-size=\"14\" fill=\"#db2777\">0.6A sin(2ωt + π/3)</text></svg>",
+     "caption": "Comparing two SHMs: $A\\sin(\\omega t)$ (solid indigo, period $T_1$) and $0.6A\\sin(2\\omega t + \\pi/3)$ (dashed pink, half the period and non-zero initial phase).",
+     "alt": "Two sinusoidal x-t curves comparing different amplitudes, periods, and initial phases."
+    },
+    {
+     "type": "example",
+     "title": "Finding amplitude and initial phase",
+     "question": "For $x(t) = A\\sin(\\omega t + \\phi_0)$: (a) if $x(0) = A/2$ and the particle moves along $-x$, find $\\phi_0$. (b) If $x(0) = 2\\ \\text{cm}$ and $v(0) = 2\\omega\\ \\text{cm s}^{-1}$, find $A$.",
+     "steps": [
+      "(a) $x(0) = A\\sin\\phi_0 = A/2 \\implies \\sin\\phi_0 = 1/2$.",
+      "Moving along $-x$ means $v(0) = \\omega A\\cos\\phi_0 < 0 \\implies \\cos\\phi_0 < 0$ (2nd quadrant), so $\\phi_0 = 5\\pi/6$.",
+      "(b) $A = \\sqrt{x_0^2 + (v_0/\\omega)^2} = \\sqrt{2^2 + (2\\omega/\\omega)^2} = \\sqrt{4 + 4} = 2\\sqrt{2}\\ \\text{cm}$."
+     ],
+     "answer": "(a) $\\phi_0 = 5\\pi/6$; (b) $A = 2\\sqrt{2}\\ \\text{cm}$."
+    },
+    {
+     "type": "example",
+     "title": "Distance-to-displacement ratio",
+     "question": "A particle executes SHM with $T = 2\\ \\text{s}$ and $A = 1\\ \\text{cm}$, starting from the mean position. Find the ratio $D/d$ of total distance to net displacement in $t = 12.5\\ \\text{s}$.",
+     "steps": [
+      "Number of periods: $t = 12.5\\ \\text{s} = 6T + 0.5\\ \\text{s} = 6T + T/4$.",
+      "In $6T$: distance $= 6 \\times 4A = 24A$, displacement $= 0$.",
+      "In the remaining $T/4$ from the mean position, it reaches $x = A$: extra distance $= A$, net displacement $d = A$.",
+      "Total distance $D = 25A = 25\\ \\text{cm}$, displacement $d = 1\\ \\text{cm}$."
+     ],
+     "answer": "$D/d = 25$"
+    },
+    {
+     "type": "example",
+     "title": "Earliest positive times for v = 0 and a = 0",
+     "question": "The displacement of a particle in SHM is $x = a\\sin(50t + \\pi/3)\\text{ cm}$. Find the earliest positive times $t_1$ when it comes to rest ($v = 0$) and $t_2$ when its acceleration is zero ($a = 0$).",
+     "steps": [
+      "Velocity $v = 50a\\cos(50t + \\pi/3) = 0$ at the next phase $\\pi/2$ above $\\pi/3$: $50t_1 + \\frac{\\pi}{3} = \\frac{\\pi}{2} \\implies 50t_1 = \\frac{\\pi}{6} \\implies t_1 = \\frac{\\pi}{300}\\text{ s}$.",
+      "Acceleration $a = -\\omega^2 x = 0$ at $x = 0$, i.e. the next phase $\\pi$ above $\\pi/3$ (setting $50t + \\pi/3 = 0$ gives $t < 0$): $50t_2 + \\frac{\\pi}{3} = \\pi \\implies 50t_2 = \\frac{2\\pi}{3} \\implies t_2 = \\frac{\\pi}{75}\\text{ s}$."
+     ],
+     "answer": "$t_1 = \\frac{\\pi}{300}\\text{ s}$, $t_2 = \\frac{\\pi}{75}\\text{ s}$"
+    }
+   ]
+  },
+  {
+   "id": "shm-and-uniform-circular-motion",
+   "title": "SHM as Projection of Uniform Circular Motion",
+   "summary": "Reference circle proof, phasor mapping of position and velocity, time-fraction shortcuts, and phase coincidence of two oscillators.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Consider a reference particle $P'$ moving at uniform angular speed $\\omega$ on a circle of radius $A$ (the **reference circle**). Its perpendicular projection $P$ onto any diameter executes SHM."
+    },
+    {
+     "type": "formula",
+     "label": "Projection on the x-diameter",
+     "tex": "\\begin{gathered} x(t) = A\\cos(\\omega t + \\phi) \\\\[4pt] a_x = -a_c\\cos(\\omega t + \\phi) = -\\omega^2 x \\end{gathered}",
+     "note": "Here $a_c = \\omega^2 A$ is the centripetal acceleration of $P'$. At the extreme ($P$ at $x = A$), the restoring force per unit mass is $|a_x| = \\omega^2 A$."
+    },
+    {
+     "type": "text",
+     "text": "In the **phasor representation**, the rotating radius vector $\\vec{OP'}$ of length $A$ at angle $\\theta = \\omega t + \\phi$ (counter-clockwise from $+x$) gives both $x = A\\cos\\theta$ and direction of motion: in the **upper semicircle** ($0 < \\theta < \\pi$), $P$ moves left ($v_x < 0$); in the **lower semicircle** ($\\pi < \\theta < 2\\pi$), $P$ moves right ($v_x > 0$). For **clockwise** UCM starting from angle $\\theta_0$, use $\\theta(t) = \\theta_0 - \\omega t$ (for instance, clockwise motion from $(0, A)$ gives $x$-projection $A\\cos(\\pi/2 - \\omega t) = A\\sin\\omega t$ and $y$-projection $A\\cos\\omega t$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"shm-and-uniform-circular-motion-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"shm-and-uniform-circular-motion-arr-p\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#db2777\" /></marker><marker id=\"shm-and-uniform-circular-motion-arr-v\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#059669\" /></marker></defs><circle cx=\"130\" cy=\"115\" r=\"78\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"36\" y1=\"115\" x2=\"226\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 4\" /><text x=\"116\" y=\"132\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"32\" y=\"134\" font-size=\"14\" fill=\"#0f172a\">-A</text><text x=\"212\" y=\"134\" font-size=\"14\" fill=\"#0f172a\">+A</text><line x1=\"130\" y1=\"115\" x2=\"180\" y2=\"55\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#shm-and-uniform-circular-motion-arr)\" /><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"#4f46e5\" /><text x=\"188\" y=\"52\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">P'</text><line x1=\"180\" y1=\"55\" x2=\"152\" y2=\"32\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#shm-and-uniform-circular-motion-arr-v)\" /><text x=\"150\" y=\"24\" font-size=\"14\" fill=\"#059669\">v</text><line x1=\"180\" y1=\"55\" x2=\"180\" y2=\"115\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#db2777\" /><text x=\"176\" y=\"134\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">P</text><line x1=\"180\" y1=\"115\" x2=\"148\" y2=\"115\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#shm-and-uniform-circular-motion-arr-p)\" /><text x=\"156\" y=\"106\" font-size=\"14\" fill=\"#4f46e5\">θ</text><text x=\"140\" y=\"78\" font-size=\"14\" fill=\"#4f46e5\">A</text><line x1=\"260\" y1=\"50\" x2=\"460\" y2=\"50\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 4\" /><line x1=\"260\" y1=\"115\" x2=\"460\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"260\" y1=\"180\" x2=\"460\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 4\" /><circle cx=\"360\" cy=\"115\" r=\"65\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"360\" y1=\"115\" x2=\"416\" y2=\"82\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"360\" y1=\"115\" x2=\"406\" y2=\"69\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"360\" y1=\"115\" x2=\"392\" y2=\"59\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"422\" y=\"84\" font-size=\"14\" fill=\"#0284c7\">T/12</text><text x=\"412\" y=\"64\" font-size=\"14\" fill=\"#0284c7\">T/8</text><text x=\"388\" y=\"42\" font-size=\"14\" fill=\"#0284c7\">T/6</text><text x=\"360\" y=\"205\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">T-fraction clock wheel</text></svg>",
+     "caption": "Left: $P'$ in UCM of radius $A$ projects to $P$ in SHM on the $x$-diameter. Right: standard $T$-fraction angles ($30^\\circ \\to T/12$, $45^\\circ \\to T/8$, $60^\\circ \\to T/6$).",
+     "alt": "Reference circle with rotating phasor P' projecting onto diameter at P, plus a T-fraction clock wheel."
+    },
+    {
+     "type": "table",
+     "caption": "Time taken for standard SHM intervals (from reference circle angle Δθ = ωΔt)",
+     "head": [
+      "Interval",
+      "Angle Δθ",
+      "Time Δt"
+     ],
+     "rows": [
+      [
+       "$0 \\to A/2$",
+       "$\\pi/6$ ($30^\\circ$)",
+       "$T/12$"
+      ],
+      [
+       "$A/2 \\to A$",
+       "$\\pi/3$ ($60^\\circ$)",
+       "$T/6$"
+      ],
+      [
+       "$0 \\to A/\\sqrt{2}$",
+       "$\\pi/4$ ($45^\\circ$)",
+       "$T/8$"
+      ],
+      [
+       "$0 \\to \\frac{\\sqrt{3}}{2}A$",
+       "$\\pi/3$ ($60^\\circ$)",
+       "$T/6$"
+      ],
+      [
+       "$\\frac{\\sqrt{3}}{2}A \\to A$",
+       "$\\pi/6$ ($30^\\circ$)",
+       "$T/12$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never assume uniform speed along the SHM path (e.g. taking $T/8$ for $0 \\to A/2$). The particle is fastest near $x = 0$ and slowest near $x = \\pm A$: $0 \\to A/2$ takes $T/12$, whereas $A/2 \\to A$ takes **twice as long** ($T/6$)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Two-particle phasors & phase coincidence",
+     "text": "1. Two identical SHMs passing each other in **opposite directions** at $x = A/2$ have phasors at $\\pi/6$ and $5\\pi/6$ (for $x = A\\sin\\theta$), so $\\Delta\\phi = 2\\pi/3$ ($120^\\circ$).\\n2. If two parallel oscillators have mean-position separation $X_0$, same $A, \\omega$ and phase difference $\\Delta\\phi$, their **maximum separation** is $X_0 + 2A\\sin(\\Delta\\phi/2)$.\\n3. Two oscillators of slightly different periods $T_1, T_2$ regain the same phase after $n_1 T_1 = n_2 T_2$ (minimum integers $n_1, n_2$).\\n4. **Crossing/meeting time (equal $A, \\omega$):** Two oscillators cross ($x_1 = x_2$) when their phasors are symmetric about the projection axis—giving $\\theta_1 + \\theta_2 = 2n\\pi$ for $x = A\\cos\\theta$, or $\\theta_1 + \\theta_2 = (2n+1)\\pi$ for $x = A\\sin\\theta$."
+    },
+    {
+     "type": "example",
+     "title": "Using the reference circle",
+     "question": "(a) A particle in SHM ($T = 5\\ \\text{s}$) moves from $x = A$ to $x = A/\\sqrt{2}$; find the time taken. (b) Find the time to complete $5/8$ oscillations (by path) starting from the mean position.",
+     "steps": [
+      "(a) $x = A \\to A/\\sqrt{2}$ corresponds to $\\Delta\\theta = \\pi/4$, so $\\Delta t = T/8 = 5/8 = 0.625\\ \\text{s}$.",
+      "(b) $1$ full oscillation covers $4A$, so $5/8$ oscillation $= \\frac{5}{8}(4A) = 2.5A = 2A + A/2$.",
+      "From mean position, $0 \\to +A \\to 0$ ($2A$) takes $T/2$, and $0 \\to -A/2$ takes $T/12$.",
+      "Total time $= \\frac{T}{2} + \\frac{T}{12} = \\frac{7}{12}T$."
+     ],
+     "answer": "(a) $0.625\\ \\text{s}$; (b) $\\frac{7}{12}T$"
+    },
+    {
+     "type": "example",
+     "title": "Phase coincidence of two pendulums",
+     "question": "Two pendulums of lengths $121\\ \\text{cm}$ and $100\\ \\text{cm}$ start in phase at the mean position. Find the minimum vibrations of the shorter pendulum after which they are again in phase.",
+     "steps": [
+      "Since $T \\propto \\sqrt{L}$, $\\frac{T_1}{T_2} = \\sqrt{\\frac{121}{100}} = \\frac{11}{10}$.",
+      "For phase coincidence, $n_1 T_1 = n_2 T_2 \\implies \\frac{n_2}{n_1} = \\frac{11}{10}$.",
+      "Smallest integers: $n_1 = 10$ (longer) and $n_2 = 11$ (shorter)."
+     ],
+     "answer": "$11$ vibrations of the shorter pendulum."
+    }
+   ]
+  },
+  {
+   "id": "velocity-and-acceleration-in-shm",
+   "title": "Velocity, Acceleration, and Phase-Space Graphs",
+   "summary": "Deriving v(x) and a(x), phase shifts between x, v, a, two-position shortcuts, impulse changes, and v-x / a-x graphs.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Differentiating $x(t) = A\\cos(\\omega t + \\phi)$ with respect to time gives the velocity and acceleration in SHM."
+    },
+    {
+     "type": "formula",
+     "label": "Velocity and acceleration in SHM",
+     "tex": "\\begin{gathered} v(t) = -\\omega A\\sin(\\omega t + \\phi) = \\pm\\omega\\sqrt{A^2 - x^2} \\\\[6pt] a(t) = -\\omega^2 A\\cos(\\omega t + \\phi) = -\\omega^2 x \\end{gathered}",
+     "note": "At mean ($x=0$): $|v|_{\\max} = \\omega A$, $a = 0$. At extremes ($x = \\pm A$): $v = 0$, $|a|_{\\max} = \\omega^2 A$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Phase relations and max-value shortcuts",
+     "text": "Velocity $v$ **leads** $x$ by $\\pi/2$; acceleration $a$ **leads** $v$ by $\\pi/2$; ==$a$ and $x$ are out of phase by $\\pi$ ($180^\\circ$)==.\\nFrom $v_{\\max} = \\omega A$ and $a_{\\max} = \\omega^2 A$, we get $T = 2\\pi\\frac{v_{\\max}}{a_{\\max}}$, $A = \\frac{v_{\\max}^2}{a_{\\max}}$, and $\\omega = \\sqrt{\\frac{|a|}{|x|}}$."
+    },
+    {
+     "type": "formula",
+     "label": "Two-position and instantaneous shortcuts",
+     "tex": "\\begin{gathered} T = 2\\pi\\sqrt{\\frac{x_2^2 - x_1^2}{v_1^2 - v_2^2}} \\\\[6pt] A = \\sqrt{\\frac{v_1^2 x_2^2 - v_2^2 x_1^2}{v_1^2 - v_2^2}} = \\sqrt{x^2 + \\frac{v^2 |x|}{|a|}} \\end{gathered}",
+     "note": "Here $A = \\sqrt{x^2 + v^2|x|/|a|}$ applies for $x \\neq 0$ (at $x = 0$, $a = 0$). If given $v^2 = \\alpha - \\beta x^2$, compare with $v^2 = \\omega^2 A^2 - \\omega^2 x^2$ to read $\\omega = \\sqrt{\\beta}$ and $A = \\sqrt{\\alpha/\\beta}$. From an $x$–$t$ graph, read $T$ and displacement $x(t_0)$ directly to get $a(t_0) = -\\left(\\frac{2\\pi}{T}\\right)^2 x(t_0)$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Sudden velocity impulse at position x",
+     "text": "If the speed is suddenly changed to $v'$ at displacement $x$ (without changing mass or restoring stiffness), $\\omega$ **remains unchanged**. The new amplitude is simply $A' = \\sqrt{x^2 + (v'/\\omega)^2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When a problem says the numerical magnitude of $v$ equals that of $a$ ($|v| = |a|$), check units! If $A$ and $x$ are in $\\text{cm}$, $v$ is in $\\text{cm s}^{-1}$ and $a$ in $\\text{cm s}^{-2}$—consistent, so you can equate them directly; never mix $\\text{cm}$ with $\\text{m}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 268\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"48\" x2=\"440\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"50\" y1=\"16\" x2=\"50\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"32\" y=\"30\" font-size=\"14\" fill=\"#4f46e5\">x</text><line x1=\"50\" y1=\"132\" x2=\"440\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"50\" y1=\"100\" x2=\"50\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"32\" y=\"114\" font-size=\"14\" fill=\"#059669\">v</text><line x1=\"50\" y1=\"216\" x2=\"440\" y2=\"216\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"50\" y1=\"184\" x2=\"50\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"32\" y=\"198\" font-size=\"14\" fill=\"#db2777\">a</text><line x1=\"110\" y1=\"16\" x2=\"110\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"170\" y1=\"16\" x2=\"170\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"230\" y1=\"16\" x2=\"230\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"290\" y1=\"16\" x2=\"290\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><text x=\"100\" y=\"262\" font-size=\"14\" fill=\"#64748b\">T/4</text><text x=\"160\" y=\"262\" font-size=\"14\" fill=\"#64748b\">T/2</text><text x=\"216\" y=\"262\" font-size=\"14\" fill=\"#64748b\">3T/4</text><text x=\"285\" y=\"262\" font-size=\"14\" fill=\"#64748b\">T</text><text x=\"446\" y=\"220\" font-size=\"14\" fill=\"#0f172a\">t</text><polyline points=\"50,22 65,24 80,30 95,38 110,48 125,58 140,66 155,72 170,74 185,72 200,66 215,58 230,48 245,38 260,30 275,24 290,22 305,24 320,30 335,38 350,48 365,58 380,66 395,72 410,74\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><polyline points=\"50,132 65,142 80,150 95,156 110,158 125,156 140,150 155,142 170,132 185,122 200,114 215,108 230,106 245,108 260,114 275,122 290,132 305,142 320,150 335,156 350,158 365,156 380,150 395,142 410,132\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><polyline points=\"50,242 65,240 80,234 95,226 110,216 125,206 140,198 155,192 170,190 185,192 200,198 215,206 230,216 245,226 260,234 275,240 290,242 305,240 320,234 335,226 350,216 365,206 380,198 395,192 410,190\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /></svg>",
+     "caption": "Stacked $x(t) = A\\cos\\omega t$, $v(t) = -\\omega A\\sin\\omega t$, and $a(t) = -\\omega^2 A\\cos\\omega t$ curves. Notice $a$ is an inverted copy of $x$ ($\\pi$ phase shift).",
+     "alt": "Stacked x-t, v-t, and a-t graphs over more than one period showing phase shifts."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"105\" x2=\"215\" y2=\"105\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"122\" y1=\"25\" x2=\"122\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.5\" /><ellipse cx=\"122\" cy=\"105\" rx=\"72\" ry=\"54\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"218\" y=\"109\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"128\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">v</text><text x=\"196\" y=\"122\" font-size=\"14\" fill=\"#64748b\">+A</text><text x=\"30\" y=\"122\" font-size=\"14\" fill=\"#64748b\">-A</text><text x=\"128\" y=\"46\" font-size=\"14\" fill=\"#4f46e5\">ωA</text><text x=\"122\" y=\"202\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">v vs x (Ellipse)</text><line x1=\"265\" y1=\"105\" x2=\"455\" y2=\"105\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"360\" y1=\"25\" x2=\"360\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"295\" y1=\"45\" x2=\"425\" y2=\"165\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"458\" y=\"109\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"366\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">a</text><text x=\"398\" y=\"72\" font-size=\"14\" fill=\"#db2777\">slope = -ω²</text><text x=\"360\" y=\"202\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">a vs x (Line)</text></svg>",
+     "caption": "Phase-space graphs: $v$ vs $x$ is an ellipse $\\frac{x^2}{A^2} + \\frac{v^2}{(\\omega A)^2} = 1$; $a$ vs $x$ is a straight line with slope $-\\omega^2$. ($v^2$ vs $x^2$ is also a line of slope $-\\omega^2$.)",
+     "alt": "Left: ellipse for v vs x. Right: negative-slope straight line for a vs x."
+    },
+    {
+     "type": "example",
+     "title": "Amplitude from (x, v, a) and velocity impulse",
+     "question": "(a) At a certain instant, a particle in SHM has $|x| = 4\\ \\text{m}$, $|v| = 2\\ \\text{m s}^{-1}$, and $|a| = 16\\ \\text{m s}^{-2}$. Find its amplitude. (b) A particle in SHM of amplitude $A$ has its speed tripled when $x = 2A/3$. Find the new amplitude.",
+     "steps": [
+      "(a) $\\omega^2 = \\frac{|a|}{|x|} = \\frac{16}{4} = 4 \\implies \\omega = 2\\ \\text{rad s}^{-1}$.",
+      "$A = \\sqrt{x^2 + (v/\\omega)^2} = \\sqrt{4^2 + (2/2)^2} = \\sqrt{17}\\ \\text{m}$.",
+      "(b) Initial speed at $x = 2A/3$: $v^2 = \\omega^2\\left(A^2 - \\frac{4A^2}{9}\\right) = \\frac{5}{9}\\omega^2 A^2$.",
+      "New speed $v' = 3v \\implies v'^2 = 9v^2 = 5\\omega^2 A^2$.",
+      "New amplitude: $A' = \\sqrt{\\left(\\frac{2A}{3}\\right)^2 + \\frac{v'^2}{\\omega^2}} = \\sqrt{\\frac{4}{9}A^2 + 5A^2} = \\sqrt{\\frac{49}{9}A^2} = \\frac{7A}{3}$."
+     ],
+     "answer": "(a) $\\sqrt{17}\\ \\text{m}$; (b) $\\frac{7A}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Reading v²–x² equation",
+     "question": "The velocity of a particle in SHM varies as $4v^2 = 50 - x^2$. Find its time period (take $\\pi = 22/7$).",
+     "steps": [
+      "Rewrite as $v^2 = \\frac{25}{2} - \\frac{1}{4}x^2$.",
+      "Compare with $v^2 = \\omega^2 A^2 - \\omega^2 x^2$: $\\omega^2 = \\frac{1}{4} \\implies \\omega = \\frac{1}{2}\\ \\text{rad s}^{-1}$.",
+      "$T = \\frac{2\\pi}{\\omega} = 4\\pi = 4 \\times \\frac{22}{7} = \\frac{88}{7}\\ \\text{s}$."
+     ],
+     "answer": "$T = \\frac{88}{7}\\ \\text{s}$"
+    }
+   ]
+  },
+  {
+   "id": "superposition-of-shms-and-lissajous",
+   "title": "Superposition of SHMs and Lissajous Figures",
+   "summary": "Combining collinear SHMs using phasor addition, DC-offset SHMs, and Lissajous trajectories for perpendicular SHMs.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When two **collinear SHMs of the same frequency** $x_1 = A_1\\sin(\\omega t + \\phi_1)$ and $x_2 = A_2\\sin(\\omega t + \\phi_2)$ act on a particle, the resultant motion $x = x_1 + x_2 = A_{\\text{net}}\\sin(\\omega t + \\phi_{\\text{net}})$ is also SHM with the same $\\omega$."
+    },
+    {
+     "type": "formula",
+     "label": "Collinear superposition (phasor addition)",
+     "tex": "\\begin{gathered} A_{\\text{net}} = \\sqrt{A_1^2 + A_2^2 + 2A_1 A_2\\cos\\Delta\\phi} \\\\[6pt] \\tan\\phi_{\\text{net}} = \\frac{A_1\\sin\\phi_1 + A_2\\sin\\phi_2}{A_1\\cos\\phi_1 + A_2\\cos\\phi_2} \\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\Delta\\phi",
+       "meaning": "phase difference $\\phi_2 - \\phi_1$",
+       "unit": "rad"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Special cases of collinear superposition",
+     "text": "1. $y = a\\sin\\omega t + b\\cos\\omega t$: here $\\Delta\\phi = \\pi/2$, so the motion is SHM with amplitude $\\sqrt{a^2 + b^2}$.\\n2. $y = A_0 + A\\sin\\omega t + B\\cos\\omega t$: the constant $A_0$ only shifts the mean position to $y = A_0$; ==the amplitude is still $\\sqrt{A^2 + B^2}$==, independent of $A_0$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"superposition-of-shms-and-lissajous-a1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#0284c7\" /></marker><marker id=\"superposition-of-shms-and-lissajous-a2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"superposition-of-shms-and-lissajous-net\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#4f46e5\" /></marker></defs><line x1=\"50\" y1=\"155\" x2=\"410\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"36\" y=\"160\" font-size=\"14\" fill=\"#0f172a\">O</text><line x1=\"60\" y1=\"155\" x2=\"220\" y2=\"110\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#superposition-of-shms-and-lissajous-a1)\" /><line x1=\"220\" y1=\"110\" x2=\"320\" y2=\"35\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#superposition-of-shms-and-lissajous-a2)\" /><line x1=\"60\" y1=\"155\" x2=\"320\" y2=\"35\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#superposition-of-shms-and-lissajous-net)\" /><line x1=\"220\" y1=\"110\" x2=\"310\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\" /><text x=\"140\" y=\"146\" font-size=\"14\" fill=\"#0284c7\">A₁</text><text x=\"300\" y=\"58\" font-size=\"14\" fill=\"#059669\">A₂</text><text x=\"168\" y=\"84\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">A_net</text><text x=\"276\" y=\"88\" font-size=\"14\" fill=\"#64748b\">Δφ</text><text x=\"126\" y=\"148\" font-size=\"14\" fill=\"#0284c7\">φ₁</text></svg>",
+     "caption": "Phasor triangle for collinear SHMs: $A_{\\text{net}}$ behaves just like vector addition of amplitudes $A_1$ and $A_2$ separated by angle $\\Delta\\phi$.",
+     "alt": "Phasor triangle showing A1, A2 at angle delta-phi, and resultant A_net."
+    },
+    {
+     "type": "text",
+     "text": "When two **perpendicular SHMs** act simultaneously, $x = A\\sin(\\omega_x t + \\delta)$ and $y = B\\sin(\\omega_y t)$, the particle traces a 2D path called a **Lissajous figure**. For equal frequencies ($\\omega_x = \\omega_y = \\omega$), eliminating $t$ gives the general conic:"
+    },
+    {
+     "type": "formula",
+     "label": "Lissajous trajectory (equal frequencies)",
+     "tex": "\\frac{x^2}{A^2} + \\frac{y^2}{B^2} - \\frac{2xy}{AB}\\cos\\delta = \\sin^2\\delta"
+    },
+    {
+     "type": "table",
+     "caption": "Lissajous shapes for equal frequencies (ωₓ = ωᵧ)",
+     "head": [
+      "Phase δ",
+      "Equation",
+      "Shape"
+     ],
+     "rows": [
+      [
+       "$0$",
+       "$y = \\frac{B}{A}x$",
+       "Straight line (1st–3rd quad.)"
+      ],
+      [
+       "$\\pi$",
+       "$y = -\\frac{B}{A}x$",
+       "Straight line (2nd–4th quad.)"
+      ],
+      [
+       "$\\pi/2$ or $3\\pi/2$",
+       "$\\frac{x^2}{A^2} + \\frac{y^2}{B^2} = 1$",
+       "Standard ellipse (circle if $A = B$)"
+      ],
+      [
+       "Other $\\delta$ (e.g. $\\pi/4$)",
+       "Cross term $xy \\neq 0$",
+       "Tilted (oblique) ellipse"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For **unequal frequencies** ($\\omega_x \\neq \\omega_y$), the curve closes if $\\omega_x/\\omega_y$ is rational. For $\\omega_x : \\omega_y = 1 : 2$, $x = A\\cos\\omega t, y = B\\sin 2\\omega t$ gives a **figure-8**, while $x = A\\sin\\omega t, y = B\\cos 2\\omega t$ gives a **parabola**. To read the frequency ratio from any closed Lissajous loop, count intersections with a vertical and a horizontal line: $\\frac{\\omega_x}{\\omega_y} = \\frac{\\text{vertical line cuts}}{\\text{horizontal line cuts}}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"16\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"18\" y1=\"86\" x2=\"82\" y2=\"22\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"50\" y=\"114\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">δ = 0</text><rect x=\"106\" y=\"16\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><ellipse cx=\"144\" cy=\"54\" rx=\"34\" ry=\"16\" transform=\"rotate(-45 144 54)\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><text x=\"144\" y=\"114\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">δ = π/4</text><rect x=\"200\" y=\"16\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><ellipse cx=\"238\" cy=\"54\" rx=\"32\" ry=\"22\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"238\" y=\"114\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">δ = π/2</text><rect x=\"294\" y=\"16\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><line x1=\"300\" y1=\"22\" x2=\"364\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"332\" y=\"114\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">δ = π</text><rect x=\"388\" y=\"16\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" /><path d=\"M 426 54 C 446 20 462 20 458 54 C 454 88 438 88 426 54 C 414 20 398 20 394 54 C 390 88 406 88 426 54 Z\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><text x=\"426\" y=\"114\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">ωₓ:ωᵧ = 1:2</text></svg>",
+     "caption": "Lissajous figures inside the bounding box $[-A,A] \\times [-B,B]$ for equal frequencies ($\\delta = 0, \\pi/4, \\pi/2, \\pi$) and for $\\omega_x : \\omega_y = 1:2$ (figure-8).",
+     "alt": "Five Lissajous figures: lines for delta=0 and pi, tilted ellipse for pi/4, aligned ellipse for pi/2, and figure-8 for 1:2 frequency ratio."
+    },
+    {
+     "type": "example",
+     "title": "Resultant amplitude and max acceleration",
+     "question": "A particle is subjected to $x_1 = \\sqrt{7}\\sin(5t)\\ \\text{cm}$ and $x_2 = 2\\sqrt{7}\\sin(5t + \\pi/3)\\ \\text{cm}$. Find its maximum acceleration.",
+     "steps": [
+      "Here $A_1 = \\sqrt{7}\\ \\text{cm}$, $A_2 = 2\\sqrt{7}\\ \\text{cm}$, $\\Delta\\phi = \\pi/3$, and $\\omega = 5\\ \\text{rad s}^{-1}$.",
+      "$A_{\\text{net}} = \\sqrt{7 + 28 + 2(\\sqrt{7})(2\\sqrt{7})\\cos(\\pi/3)} = \\sqrt{35 + 14} = 7\\ \\text{cm} = 0.07\\ \\text{m}$.",
+      "$a_{\\max} = \\omega^2 A_{\\text{net}} = 5^2 \\times 0.07 = 1.75\\ \\text{m s}^{-2}$."
+     ],
+     "answer": "$a_{\\max} = 1.75\\ \\text{m s}^{-2}$"
+    },
+    {
+     "type": "example",
+     "title": "Amplitude of a+b form",
+     "question": "Find the amplitude and time period of $y = 5(\\sin 3\\pi t + \\sqrt{3}\\cos 3\\pi t)\\ \\text{cm}$.",
+     "steps": [
+      "Expand: $y = 5\\sin(3\\pi t) + 5\\sqrt{3}\\cos(3\\pi t)$, so $a = 5\\ \\text{cm}$, $b = 5\\sqrt{3}\\ \\text{cm}$, $\\omega = 3\\pi$.",
+      "Amplitude $A = \\sqrt{a^2 + b^2} = 5\\sqrt{1 + 3} = 10\\ \\text{cm}$.",
+      "Time period $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{3\\pi} = \\frac{2}{3}\\ \\text{s}$."
+     ],
+     "answer": "$A = 10\\ \\text{cm}$, $T = \\frac{2}{3}\\ \\text{s}$"
+    }
+   ]
+  },
+  {
+   "id": "force-law-and-equilibrium-analysis",
+   "title": "Force Law for SHM and Equilibrium Potential Wells",
+   "summary": "Restoring force F = -kx, potential-well stability, small-oscillation stiffness, and contact loss.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Force law for SHM",
+     "text": "A particle executes **linear simple harmonic motion (SHM)** about its mean position $x = 0$ when the net restoring force is ==proportional to displacement and directed towards the mean position==."
+    },
+    {
+     "type": "formula",
+     "label": "Restoring force and differential equation",
+     "tex": "\\begin{gathered}F(x) = -kx = -m\\omega^2 x \\\\[4pt] \\frac{d^2x}{dt^2} + \\omega^2 x = 0\\end{gathered}",
+     "where": [
+      {
+       "symbol": "k",
+       "meaning": "force constant (stiffness)",
+       "unit": "$\\text{N m}^{-1}$"
+      },
+      {
+       "symbol": "m",
+       "meaning": "mass of particle",
+       "unit": "kg"
+      },
+      {
+       "symbol": "\\omega",
+       "meaning": "angular frequency",
+       "unit": "$\\text{rad s}^{-1}$"
+      }
+     ],
+     "note": "Here $k = m\\omega^2$, so $\\omega = \\sqrt{k/m}$ and $T = 2\\pi\\sqrt{m/k}$."
+    },
+    {
+     "type": "text",
+     "text": "Acceleration is $a = F/m = -\\omega^2 x$. Thus $a$ and $x$ are always opposite in direction: $a = 0$ at $x = 0$ (where speed $v_{\\max} = \\omega A$ is maximum), while $|a|_{\\max} = \\omega^2 A$ occurs at the extremes $x = \\pm A$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"force-law-and-equilibrium-analysis-arr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"40\" y1=\"125\" x2=\"430\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr)\" /><line x1=\"230\" y1=\"230\" x2=\"230\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr)\" /><line x1=\"110\" y1=\"45\" x2=\"350\" y2=\"205\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><line x1=\"110\" y1=\"45\" x2=\"110\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"350\" y1=\"125\" x2=\"350\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><circle cx=\"110\" cy=\"45\" r=\"3.5\" fill=\"#4f46e5\" /><circle cx=\"350\" cy=\"205\" r=\"3.5\" fill=\"#4f46e5\" /><text x=\"434\" y=\"130\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"240\" y=\"28\" font-size=\"15\" fill=\"#0f172a\">F(x)</text><text x=\"214\" y=\"143\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"98\" y=\"144\" font-size=\"14\" fill=\"#0f172a\">-A</text><text x=\"342\" y=\"116\" font-size=\"14\" fill=\"#0f172a\">+A</text><text x=\"240\" y=\"52\" font-size=\"14\" fill=\"#4f46e5\">F = -kx (slope = -k)</text><text x=\"118\" y=\"42\" font-size=\"14\" fill=\"#db2777\">+kA</text><text x=\"358\" y=\"210\" font-size=\"14\" fill=\"#db2777\">-kA</text></svg>",
+     "caption": "Restoring force $F(x) = -kx$ is linear with negative slope $-k$, reaching $\\pm kA$ at the extremes $\\pm A$.",
+     "alt": "Linear graph of restoring force F versus displacement x with negative slope passing through the origin between -A and +A."
+    },
+    {
+     "type": "text",
+     "text": "In a solid, each atom oscillates about its lattice site under interatomic bonds modelled as tiny springs. From the oscillation frequency $\\nu$ and atomic mass $m = M_{\\text{mol}}/N_A$ (in kg), the ==interatomic bond force constant== is $k = 4\\pi^2 \\nu^2 m$."
+    },
+    {
+     "type": "example",
+     "title": "Bond stiffness and SHM parameters",
+     "question": "A silver atom ($M = 108\\text{ g mol}^{-1}$, $N_A = 6.02\\times 10^{23}\\text{ mol}^{-1}$) oscillates at $\\nu = 10^{12}\\text{ s}^{-1}$. Estimate its bond force constant $k$.",
+     "steps": [
+      "Mass of one Ag atom: $m = \\dfrac{0.108}{6.02\\times 10^{23}} \\approx 1.79\\times 10^{-25}\\text{ kg}$.",
+      "$k = m\\omega^2 = 4\\pi^2 \\nu^2 m = 4(9.87)(10^{24})(1.79\\times 10^{-25}) \\approx 7.1\\text{ N m}^{-1}$."
+     ],
+     "answer": "$k \\approx 7.1\\text{ N m}^{-1}$"
+    },
+    {
+     "type": "text",
+     "text": "For any conservative force $F(x) = -\\dfrac{dU}{dx}$, equilibrium occurs where $F = 0$. The second derivative $\\dfrac{d^2U}{dx^2}$ at $x_0$ classifies the equilibrium:"
+    },
+    {
+     "type": "panels",
+     "title": "Equilibrium types from U(x)",
+     "items": [
+      {
+       "title": "Stable",
+       "points": [
+        "$dU/dx = 0$, $d^2U/dx^2 > 0$",
+        "Local minimum of $U(x)$",
+        "Small shift gives SHM"
+       ],
+       "icon": "gauge",
+       "color": "mint"
+      },
+      {
+       "title": "Unstable",
+       "points": [
+        "$dU/dx = 0$, $d^2U/dx^2 < 0$",
+        "Local maximum of $U(x)$",
+        "Particle accelerates away"
+       ],
+       "icon": "zap",
+       "color": "pink"
+      },
+      {
+       "title": "Neutral",
+       "points": [
+        "$dU/dx = 0$, $d^2U/dx^2 = 0$",
+        "Flat $U(x)$ region",
+        "No force on small shift"
+       ],
+       "icon": "plug",
+       "color": "sky"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Expanding $U(x)$ as a Taylor series about a stable equilibrium $x_0$ gives $U(x) \\approx U(x_0) + \\frac{1}{2}\\left.\\frac{d^2U}{dx^2}\\right|_{x_0}(x - x_0)^2$. Comparing with $\\frac{1}{2}k_{\\text{eff}}(x-x_0)^2$ yields the ==effective spring constant== for small oscillations."
+    },
+    {
+     "type": "formula",
+     "label": "Small oscillations in a potential well",
+     "tex": "\\begin{gathered}k_{\\text{eff}} = \\left.\\frac{d^2U}{dx^2}\\right|_{x=x_0} > 0 \\\\[4pt] \\omega = \\sqrt{\\frac{k_{\\text{eff}}}{m}}\\end{gathered}",
+     "note": "For $U = U_0(1 - \\cos\\alpha x)$, $x_0 = 0$ gives $k_{\\text{eff}} = \\alpha^2 U_0$. On a smooth parabolic track $y = cx^2$, $U = mgcx^2$ gives $k_{\\text{eff}} = 2mgc$ and $\\omega = \\sqrt{2gc}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"force-law-and-equilibrium-analysis-arr2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"40\" y1=\"215\" x2=\"435\" y2=\"215\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr2)\" /><line x1=\"55\" y1=\"230\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr2)\" /><path d=\"M 80 55 C 120 203, 200 203, 240 120 C 275 58, 315 58, 355 120 C 375 150, 400 140, 420 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 110 85 Q 160 263 210 85\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"6 4\" /><line x1=\"160\" y1=\"174\" x2=\"160\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"295\" y1=\"73\" x2=\"295\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><circle cx=\"160\" cy=\"174\" r=\"4\" fill=\"#059669\" /><circle cx=\"295\" cy=\"73\" r=\"4\" fill=\"#db2777\" /><text x=\"438\" y=\"220\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"64\" y=\"28\" font-size=\"15\" fill=\"#0f172a\">U(x)</text><text x=\"152\" y=\"233\" font-size=\"14\" fill=\"#059669\">x₀</text><text x=\"118\" y=\"196\" font-size=\"14\" fill=\"#059669\">Stable</text><text x=\"287\" y=\"233\" font-size=\"14\" fill=\"#db2777\">x₁</text><text x=\"264\" y=\"56\" font-size=\"14\" fill=\"#db2777\">Unstable</text><text x=\"160\" y=\"68\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">SHM parabola</text></svg>",
+     "caption": "Potential energy $U(x)$: stable minimum at $x_0$ ($d^2U/dx^2 > 0$) matches a dashed SHM parabola for small displacements; $x_1$ is an unstable maximum.",
+     "alt": "Potential energy curve U(x) showing a stable local minimum at x0 approximated by a dashed parabola, and an unstable local maximum at x1."
+    },
+    {
+     "type": "example",
+     "title": "Small oscillation in a potential well",
+     "question": "A $4\\text{ kg}$ particle moves along the $x$-axis with potential energy $U = 4(1 - \\cos 4x)\\text{ J}$. Find its time period for small oscillations about $x = 0$.",
+     "steps": [
+      "$\\dfrac{dU}{dx} = 16\\sin 4x = 0$ at $x = 0$.",
+      "$k_{\\text{eff}} = \\left.\\dfrac{d^2U}{dx^2}\\right|_{x=0} = \\left.64\\cos 4x\\right|_{x=0} = 64\\text{ N m}^{-1}$.",
+      "$\\omega = \\sqrt{\\dfrac{k_{\\text{eff}}}{m}} = \\sqrt{\\dfrac{64}{4}} = 4\\text{ rad s}^{-1}$, so $T = \\dfrac{2\\pi}{4} = \\dfrac{\\pi}{2}\\text{ s}$."
+     ],
+     "answer": "$T = \\pi/2\\text{ s}$"
+    },
+    {
+     "type": "text",
+     "text": "For **constrained small oscillations** (such as a bead sliding on a smooth vertical circular hoop of radius $R$ attached to a spring of constant $k$ and zero natural length fixed at the bottom), write total potential energy $U(\\theta) = mgR(1-\\cos\\theta) + \\frac{1}{2}k(2R\\sin\\frac{\\theta}{2})^2$. Using $\\sin\\frac{\\theta}{2}\\approx\\frac{\\theta}{2}$ and $1-\\cos\\theta\\approx\\frac{\\theta^2}{2}$ gives $U(\\theta)\\approx\\frac{1}{2}(mgR + kR^2)\\theta^2$. With kinetic energy $K = \\frac{1}{2}mR^2\\dot{\\theta}^2$, $\\omega = \\sqrt{\\dfrac{g}{R} + \\dfrac{k}{m}}$."
+    },
+    {
+     "type": "text",
+     "text": "When a washer rests on a **vertically oscillating piston** ($y = A\\sin\\omega t$), the upward normal force is $N = m(g + a_y) = m(g - \\omega^2 y)$. At the highest point ($y = +A$), $N$ is minimum: $N_{\\min} = m(g - \\omega^2 A)$. The washer ==loses contact== when $N_{\\min} \\le 0$:"
+    },
+    {
+     "type": "formula",
+     "label": "Loss of contact on a vertical piston",
+     "tex": "\\begin{gathered}\\omega^2 A = g \\\\[4pt] f_{\\max} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{A}}\\end{gathered}",
+     "note": "Contact is always lost first at the **highest point** ($y = +A$), where downward acceleration $\\omega^2 A$ is greatest."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"force-law-and-equilibrium-analysis-arr3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><rect x=\"35\" y=\"135\" width=\"140\" height=\"18\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"82\" y=\"115\" width=\"46\" height=\"20\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"105\" y1=\"115\" x2=\"105\" y2=\"90\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"3 3\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr3)\" /><line x1=\"105\" y1=\"135\" x2=\"105\" y2=\"178\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#force-law-and-equilibrium-analysis-arr3)\" /><text x=\"115\" y=\"96\" font-size=\"14\" fill=\"#db2777\">N → 0</text><text x=\"115\" y=\"178\" font-size=\"14\" fill=\"#db2777\">mg</text><text x=\"48\" y=\"198\" font-size=\"14\" fill=\"#0f172a\">At y = +A: N → 0</text><text x=\"46\" y=\"42\" font-size=\"14\" fill=\"#0284c7\">a = ω²A ↓</text><circle cx=\"340\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"340\" y1=\"40\" x2=\"340\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"340\" y1=\"105\" x2=\"384\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"340\" y1=\"170\" x2=\"384\" y2=\"152\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"384\" cy=\"152\" r=\"7\" fill=\"#4f46e5\" /><circle cx=\"340\" cy=\"170\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"344\" y=\"135\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"396\" y=\"156\" font-size=\"14\" fill=\"#4f46e5\">m</text><text x=\"354\" y=\"182\" font-size=\"14\" fill=\"#059669\">k</text><text x=\"272\" y=\"198\" font-size=\"14\" fill=\"#0f172a\">Bead on smooth hoop</text></svg>",
+     "caption": "Left: washer on a vertical piston loses contact at $y = +A$ when $N = 0$ ($\\omega^2 A = g$). Right: bead of mass $m$ on a smooth vertical hoop of radius $R$ with bottom spring $k$.",
+     "alt": "Two-panel diagram: left shows a washer on a piston with forces N and mg; right shows a bead on a vertical circular hoop connected by a spring to the bottom."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If a particle is released from rest on a smooth parabolic bowl $y = cx^2$ at small $x_0$, it executes SHM starting from an extreme: $x(t) = x_0\\cos(\\omega t)$, so its $x$–$t$ graph is a **cosine** curve with zero initial slope."
+    }
+   ]
+  },
+  {
+   "id": "energy-in-shm",
+   "title": "Energy in Simple Harmonic Motion",
+   "summary": "Kinetic, potential, and total energy derivations, energy partition, time vs space averages, and graphs.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In undamped SHM, the restoring force $F = -kx$ is conservative, so ==total mechanical energy $E = K + U$ stays constant==. Taking $x = A\\cos(\\omega t + \\phi)$ and $v = -\\omega A\\sin(\\omega t + \\phi)$:"
+    },
+    {
+     "type": "formula",
+     "label": "Kinetic, potential, and total energy",
+     "tex": "\\begin{gathered}K = \\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kA^2\\sin^2(\\omega t + \\phi) \\\\[4pt] U = \\frac{1}{2}kx^2 = \\frac{1}{2}kA^2\\cos^2(\\omega t + \\phi) \\\\[4pt] E = K + U = \\frac{1}{2}kA^2 = \\frac{1}{2}m\\omega^2 A^2\\end{gathered}",
+     "note": "If $x = A\\sin\\omega t$, then $U = \\frac{1}{2}kA^2\\sin^2\\omega t$ and $K = \\frac{1}{2}kA^2\\cos^2\\omega t$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "For a given spring ($k$ fixed) and fixed amplitude $A$, total energy $E = \\frac{1}{2}kA^2$ is **independent of mass** $m$. Doubling $m$ does not change $E$. However, if $\\omega$ and $A$ are held fixed instead of $k$, then $E = \\frac{1}{2}m\\omega^2 A^2 \\propto m$."
+    },
+    {
+     "type": "formula",
+     "label": "Energy partition fractions",
+     "tex": "\\begin{gathered}\\frac{U}{E} = \\frac{x^2}{A^2}, \\quad \\frac{K}{E} = 1 - \\frac{x^2}{A^2} \\\\[4pt] \\frac{U}{K} = \\frac{x^2}{A^2 - x^2}\\end{gathered}",
+     "note": "$K = U = E/2$ at $x = \\pm\\dfrac{A}{\\sqrt{2}}$ and at $t = \\dfrac{T}{8}$ (from $x = 0$ or $x = A$)."
+    },
+    {
+     "type": "text",
+     "text": "Using $\\sin^2\\omega t = \\frac{1}{2}(1 - \\cos 2\\omega t)$, both $K(t)$ and $U(t)$ oscillate with ==frequency $2\\nu$== (time period $T/2$) between $0$ and $E$. For $x = A\\sin\\omega t$, the slope $\\dfrac{dU}{dt} = \\frac{1}{2}kA^2\\omega\\sin(2\\omega t)$ is maximum when $\\sin(2\\omega t) = 1$, i.e. at $t = \\dfrac{T}{8}$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Time average (over period T)",
+      "points": [
+       "$\\langle\\sin^2\\omega t\\rangle_t = \\langle\\cos^2\\omega t\\rangle_t = 1/2$",
+       "$\\langle K\\rangle_t = \\langle U\\rangle_t = \\dfrac{E}{2} = \\dfrac{1}{4}kA^2$",
+       "Equal split between $K$ and $U$"
+      ]
+     },
+     "right": {
+      "title": "Space average (over -A to +A)",
+      "points": [
+       "$\\langle x^2\\rangle_x = \\dfrac{1}{2A}\\int_{-A}^{A} x^2\\,dx = \\dfrac{A^2}{3}$",
+       "$\\langle U\\rangle_x = \\dfrac{1}{6}kA^2 = \\dfrac{E}{3}$",
+       "$\\langle K\\rangle_x = \\dfrac{1}{3}kA^2 = \\dfrac{2E}{3}$"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"energy-in-shm-arr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"40\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#energy-in-shm-arr)\" /><line x1=\"230\" y1=\"225\" x2=\"230\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#energy-in-shm-arr)\" /><line x1=\"90\" y1=\"50\" x2=\"370\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 90 50 Q 230 350 370 50\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><path d=\"M 90 200 Q 230 -100 370 200\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.2\" /><line x1=\"131\" y1=\"125\" x2=\"131\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"329\" y1=\"125\" x2=\"329\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><circle cx=\"131\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\" /><circle cx=\"329\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"434\" y=\"205\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"240\" y=\"28\" font-size=\"15\" fill=\"#0f172a\">Energy</text><text x=\"80\" y=\"220\" font-size=\"14\" fill=\"#0f172a\">-A</text><text x=\"362\" y=\"220\" font-size=\"14\" fill=\"#0f172a\">+A</text><text x=\"108\" y=\"220\" font-size=\"14\" fill=\"#64748b\">-A/√2</text><text x=\"310\" y=\"220\" font-size=\"14\" fill=\"#64748b\">+A/√2</text><text x=\"285\" y=\"42\" font-size=\"14\" fill=\"#059669\">E = ½kA²</text><text x=\"376\" y=\"64\" font-size=\"14\" fill=\"#4f46e5\">U(x)</text><text x=\"376\" y=\"192\" font-size=\"14\" fill=\"#db2777\">K(x) = E - U</text></svg>",
+     "caption": "Parabolic variation of $U(x)$ and $K(x) = E - U(x)$ with displacement $x$. They intersect at $x = \\pm A/\\sqrt{2}$ where $K = U = E/2$.",
+     "alt": "Parabolic graphs of potential energy U(x) opening upward and kinetic energy K(x) opening downward, with constant total energy E as a horizontal line."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"energy-in-shm-arr2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"45\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#energy-in-shm-arr2)\" /><line x1=\"55\" y1=\"205\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#energy-in-shm-arr2)\" /><line x1=\"55\" y1=\"50\" x2=\"415\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 55 190 C 85 190, 115 50, 145 50 C 175 50, 205 190, 235 190 C 265 190, 295 50, 325 50 C 355 50, 385 190, 415 190\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><path d=\"M 55 50 C 85 50, 115 190, 145 190 C 175 190, 205 50, 235 50 C 265 50, 295 190, 325 190 C 355 190, 385 50, 415 50\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" /><line x1=\"100\" y1=\"120\" x2=\"100\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" /><text x=\"434\" y=\"195\" font-size=\"15\" fill=\"#0f172a\">t</text><text x=\"64\" y=\"28\" font-size=\"15\" fill=\"#0f172a\">Energy</text><text x=\"92\" y=\"210\" font-size=\"14\" fill=\"#64748b\">T/8</text><text x=\"228\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">T/2</text><text x=\"410\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">T</text><text x=\"360\" y=\"42\" font-size=\"14\" fill=\"#059669\">E</text><text x=\"136\" y=\"42\" font-size=\"14\" fill=\"#4f46e5\">U(t)</text><text x=\"236\" y=\"42\" font-size=\"14\" fill=\"#db2777\">K(t)</text></svg>",
+     "caption": "Time variation of $U(t)$ (solid) and $K(t)$ (dashed) for $x = A\\sin\\omega t$. Both repeat every $T/2$ (frequency $2\\nu$) and intersect at $t = T/8$.",
+     "alt": "Sinusoidal-squared curves of U(t) and K(t) oscillating between 0 and E with period T/2, intersecting at T/8."
+    },
+    {
+     "type": "example",
+     "title": "Finding amplitude from K and U at a point",
+     "question": "A $0.2\\text{ kg}$ object executes SHM with frequency $\\nu = \\dfrac{25}{\\pi}\\text{ Hz}$. At $x = 0.04\\text{ m}$, $K = 0.5\\text{ J}$ and $U = 0.4\\text{ J}$. Find the amplitude $A$.",
+     "steps": [
+      "$\\omega = 2\\pi\\nu = 2\\pi\\left(\\dfrac{25}{\\pi}\\right) = 50\\text{ rad s}^{-1}$.",
+      "$k = m\\omega^2 = 0.2\\times 50^2 = 500\\text{ N m}^{-1}$ (check: $U = \\frac{1}{2}(500)(0.04)^2 = 0.4\\text{ J}$).",
+      "$E = K + U = 0.5 + 0.4 = 0.9\\text{ J} = \\frac{1}{2}kA^2$.",
+      "$A^2 = \\dfrac{2\\times 0.9}{500} = 0.0036 \\Rightarrow A = 0.06\\text{ m} = 6\\text{ cm}$."
+     ],
+     "answer": "$A = 6\\text{ cm}$"
+    }
+   ]
+  },
+  {
+   "id": "spring-mass-systems-basics",
+   "title": "Spring-Mass Systems: Horizontal, Vertical, Inclined, and Cut Springs",
+   "summary": "Horizontal, vertical, and inclined spring-mass SHM, constant external forces, spring cutting, and heavy springs.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "For an ideal massless spring of constant $k$ attached to a mass $m$ on a smooth horizontal table, Hooke's law gives $F = -kx$, so $\\omega = \\sqrt{k/m}$ and $T = 2\\pi\\sqrt{m/k}$. Work done to stretch by $x$ is $W = \\frac{1}{2}kx^2 = \\dfrac{F^2}{2k}$: for the **same extension**, $W \\propto k$; for the **same force**, $W \\propto 1/k$. Since $F = k(l - l_0)$ is linear, if total spring lengths are $l_1$ and $l_2$ under tensions $T_1$ and $T_2$, the natural length is $l_0 = \\dfrac{T_2 l_1 - T_1 l_2}{T_2 - T_1}$ (and tension at elongation $a x_1 + b x_2$ is $a F_1 + b F_2$)."
+    },
+    {
+     "type": "text",
+     "text": "In a **vertical spring-mass system**, gravity stretches the spring to a static equilibrium $y_0 = \\dfrac{mg}{k}$ (where $ky_0 = mg$). Displacing the mass further by $y$ below $y_0$ gives net force $F_{\\text{net}} = mg - k(y_0 + y) = -ky$. Thus gravity ==only shifts the equilibrium position==:"
+    },
+    {
+     "type": "formula",
+     "label": "Vertical spring-mass period",
+     "tex": "T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{y_0}{g}}",
+     "note": "Here $y_0 = mg/k$ is the static elongation; $T$ is **independent of $g$** (same on the Moon or in a lift)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "If a mass $m$ is attached to an **unstretched** vertical spring ($y = 0$) and released from rest, its mean position is $y_0 = mg/k$, so its amplitude is $A = y_0$ and lowest point is $2y_0$. Its position from the unstretched end is $y(t) = y_0(1 - \\cos\\omega_0 t) = 2y_0\\sin^2(\\omega_0 t / 2)$, where $\\omega_0 = \\sqrt{k/m}$. Watch out: if a question writes $y(t) = y_0'\\sin^2(\\omega t)$, then $\\omega = \\dfrac{\\omega_0}{2} = \\dfrac{1}{2}\\sqrt{\\dfrac{k}{m}}$!"
+    },
+    {
+     "type": "text",
+     "text": "Any **constant external force** $F_0$ (such as $mg\\sin\\theta$ on a smooth inclined plane of angle $\\theta$, or $qE$ on a charged block in a uniform electric field $E$) shifts the equilibrium position by $x_0 = F_0/k$ along $\\vec{F}_0$, while leaving $\\omega = \\sqrt{k/m}$ and $T = 2\\pi\\sqrt{m/k}$ **unchanged**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"140\" x2=\"155\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"25\" y1=\"90\" x2=\"25\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 25 118 L 35 118 L 41 108 L 49 128 L 57 108 L 65 128 L 73 108 L 81 128 L 87 118 L 97 118\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"97\" y=\"100\" width=\"34\" height=\"38\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"108\" y=\"124\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"46\" y=\"195\" font-size=\"14\" fill=\"#0f172a\">Horizontal</text><line x1=\"185\" y1=\"25\" x2=\"265\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 225 25 L 225 35 L 215 41 L 235 49 L 215 57 L 235 65 L 215 73 L 235 81 L 225 87 L 225 97\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"210\" y=\"97\" width=\"30\" height=\"28\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"185\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"185\" y1=\"111\" x2=\"270\" y2=\"111\" stroke=\"#059669\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"185\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#db2777\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><text x=\"274\" y=\"65\" font-size=\"14\" fill=\"#64748b\">Natural</text><text x=\"274\" y=\"115\" font-size=\"14\" fill=\"#059669\">y₀=mg/k</text><text x=\"274\" y=\"154\" font-size=\"14\" fill=\"#db2777\">+A</text><text x=\"202\" y=\"195\" font-size=\"14\" fill=\"#0f172a\">Vertical</text><line x1=\"330\" y1=\"155\" x2=\"460\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"330\" y1=\"155\" x2=\"445\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"445\" y1=\"68\" x2=\"435\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 440 61 L 432 67 L 421 63 L 429 82 L 411 78 L 419 97 L 403 91 L 392 93\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"365\" y=\"87\" width=\"30\" height=\"26\" rx=\"2\" transform=\"rotate(-37 380 100)\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"346\" y=\"150\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"368\" y=\"195\" font-size=\"14\" fill=\"#0f172a\">Inclined</text></svg>",
+     "caption": "Horizontal, vertical (showing natural length, equilibrium $y_0 = mg/k$, and extreme $+A$), and smooth inclined spring-mass systems all share $T = 2\\pi\\sqrt{m/k}$.",
+     "alt": "Three spring-mass configurations: horizontal, vertical with natural and equilibrium levels, and on a smooth inclined plane."
+    },
+    {
+     "type": "text",
+     "text": "For a uniform spring of length $l$ and stiffness $k$, stretching by $x$ stretches each element proportionally, so ==$kl = \\text{constant}$==. Cutting a spring into shorter pieces makes each piece stiffer:"
+    },
+    {
+     "type": "formula",
+     "label": "Cutting a spring and heavy-spring correction",
+     "tex": "\\begin{gathered}k_1 l_1 = k_2 l_2 = k l \\\\[4pt] k_1 = k\\frac{l_1 + l_2}{l_1}, \\quad k_{\\text{equal }n} = nk \\\\[4pt] m_{\\text{eff}} = m + \\frac{m_s}{3}\\end{gathered}",
+     "note": "If the spring itself has mass $m_s$, its effective mass is $m_s/3$ (assuming linear velocity profile along the spring)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 140\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 30 35 L 45 35 L 55 23 L 67 47 L 79 23 L 91 47 L 103 23 L 115 47 L 127 23 L 139 47 L 151 23 L 163 47 L 175 23 L 185 35 L 200 35\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"92\" y=\"68\" font-size=\"14\" fill=\"#0f172a\">k, l = l₁ + l₂</text><line x1=\"225\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#0284c7\" stroke-width=\"2\" /><polygon points=\"255,30 265,35 255,40\" fill=\"#0284c7\" /><path d=\"M 285 35 L 295 35 L 303 23 L 315 47 L 327 23 L 339 47 L 347 35 L 357 35\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"292\" y=\"68\" font-size=\"14\" fill=\"#4f46e5\">l₁, k₁ = k(l/l₁)</text><path d=\"M 285 100 L 295 100 L 303 88 L 315 112 L 327 88 L 339 112 L 351 88 L 363 112 L 375 88 L 387 112 L 395 100 L 405 100\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"292\" y=\"130\" font-size=\"14\" fill=\"#db2777\">l₂, k₂ = k(l/l₂)</text></svg>",
+     "caption": "Cutting a spring of stiffness $k$ and length $l = l_1 + l_2$ yields stiffer segments with $k_1 = k(l/l_1)$ and $k_2 = k(l/l_2)$.",
+     "alt": "A spring of length l and constant k cut into two segments of lengths l1 and l2 with constants k1 and k2."
+    },
+    {
+     "type": "example",
+     "title": "Vertical spring energy, cut spring, and comparing systems",
+     "question": "(a) A $200\\text{ g}$ mass stretches a vertical spring by $2\\text{ mm}$. From equilibrium, it is pulled down by $2\\text{ mm}$ and released ($g = 10\\text{ m s}^{-2}$). Find the frequency and maximum elastic energy in the spring. (b) Two identical masses $P, Q$ on springs $k_1, k_2$ oscillate with equal $v_{\\max}$; find $A_Q/A_P$.",
+     "steps": [
+      "(a) $k = \\dfrac{mg}{y_0} = \\dfrac{0.2\\times 10}{2\\times 10^{-3}} = 1000\\text{ N m}^{-1}$. Frequency $\\nu = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{1000}{0.2}} = \\dfrac{25\\sqrt{2}}{\\pi}\\text{ Hz}$.",
+      "Maximum extension from natural length is $y_0 + A = 4\\text{ mm}$, so $U_{\\max} = \\frac{1}{2}(1000)(4\\times 10^{-3})^2 = 8\\times 10^{-3}\\text{ J}$. (SHM oscillation energy alone is $\\frac{1}{2}kA^2 = 2\\times 10^{-3}\\text{ J}$.)",
+      "(b) Equal $v_{\\max} = \\omega A \\Rightarrow \\sqrt{\\dfrac{k_1}{m}}A_P = \\sqrt{\\dfrac{k_2}{m}}A_Q \\Rightarrow \\dfrac{A_Q}{A_P} = \\sqrt{\\dfrac{k_1}{k_2}}$."
+     ],
+     "answer": "(a) $\\nu = \\dfrac{25\\sqrt{2}}{\\pi}\\text{ Hz}$, $U_{\\max} = 8\\times 10^{-3}\\text{ J}$; (b) $A_Q/A_P = \\sqrt{k_1/k_2}$"
+    },
+    {
+     "type": "example",
+     "title": "Unknown mass from two periods",
+     "question": "A mass $m$ on a spring has period $3\\text{ s}$. Adding $1\\text{ kg}$ increases the period to $5\\text{ s}$. Find $m$.",
+     "steps": [
+      "$T \\propto \\sqrt{m} \\Rightarrow \\dfrac{T_2}{T_1} = \\sqrt{\\dfrac{m + 1}{m}} = \\dfrac{5}{3}$.",
+      "Squaring: $\\dfrac{m+1}{m} = \\dfrac{25}{9} \\Rightarrow 9m + 9 = 25m \\Rightarrow 16m = 9$."
+     ],
+     "answer": "$m = 9/16\\text{ kg}$"
+    }
+   ]
+  },
+  {
+   "id": "spring-combinations-and-reduced-mass",
+   "title": "Spring Combinations, Pulley-Springs, and Reduced Mass",
+   "summary": "Series and parallel springs, block between two walls, pulley constraints, reduced mass, and spring collisions.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When multiple springs connect to one mass, find $k_{\\text{eff}}$ from $F_{\\text{restoring}} = -k_{\\text{eff}} x$. In **series**, the same tension $F$ acts through each spring and extensions add ($x = x_1 + x_2$); in **parallel**, both springs undergo the same displacement $x$ and forces add ($F = F_1 + F_2$)."
+    },
+    {
+     "type": "formula",
+     "label": "Series and parallel spring combinations",
+     "tex": "\\begin{gathered}\\frac{1}{k_{\\text{series}}} = \\frac{1}{k_1} + \\frac{1}{k_2} + \\dots, \\quad T_{\\text{series}}^2 = T_1^2 + T_2^2 \\\\[4pt] k_{\\text{parallel}} = k_1 + k_2 + \\dots, \\quad \\frac{1}{T_{\\text{parallel}}^2} = \\frac{1}{T_1^2} + \\frac{1}{T_2^2}\\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A block placed **between two rigid walls** with springs $k_1$ and $k_2$ on opposite sides looks like a series chain, but it is a ==parallel combination== ($k_{\\text{eff}} = k_1 + k_2$)! Displacing the block by $x$ compresses one spring by $x$ and stretches the other by $x$, so both push it back together."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"25\" x2=\"35\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 35 52 L 45 52 L 51 42 L 59 62 L 67 42 L 75 62 L 83 52 L 93 52\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 93 52 L 103 52 L 109 42 L 117 62 L 125 42 L 133 62 L 141 52 L 151 52\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><rect x=\"151\" y=\"36\" width=\"28\" height=\"32\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"56\" y=\"36\" font-size=\"14\" fill=\"#4f46e5\">k₁</text><text x=\"114\" y=\"36\" font-size=\"14\" fill=\"#db2777\">k₂</text><text x=\"55\" y=\"96\" font-size=\"14\" fill=\"#0f172a\">Series</text><line x1=\"35\" y1=\"125\" x2=\"35\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 35 140 L 47 140 L 55 130 L 67 150 L 79 130 L 91 150 L 99 140 L 115 140\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 35 170 L 47 170 L 55 160 L 67 180 L 79 160 L 91 180 L 99 170 L 115 170\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><rect x=\"115\" y=\"132\" width=\"32\" height=\"46\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"162\" y=\"160\" font-size=\"14\" fill=\"#0f172a\">Parallel</text><line x1=\"255\" y1=\"75\" x2=\"255\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"450\" y1=\"75\" x2=\"450\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 255 105 L 267 105 L 275 95 L 287 115 L 299 95 L 311 115 L 319 105 L 331 105\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"331\" y=\"88\" width=\"38\" height=\"34\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 369 105 L 381 105 L 389 95 L 401 115 L 413 95 L 425 115 L 433 105 L 450 105\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"286\" y=\"84\" font-size=\"14\" fill=\"#4f46e5\">k₁</text><text x=\"402\" y=\"84\" font-size=\"14\" fill=\"#db2777\">k₂</text><text x=\"344\" y=\"110\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"272\" y=\"158\" font-size=\"14\" fill=\"#0f172a\">Also parallel: k₁ + k₂</text></svg>",
+     "caption": "Left: series ($k_{\\text{eff}}^{-1} = k_1^{-1}+k_2^{-1}$) and parallel ($k_{\\text{eff}} = k_1+k_2$). Right: a block between two rigid walls acts in parallel ($k_{\\text{eff}} = k_1 + k_2$).",
+     "alt": "Spring combinations: series, parallel, and a block between two rigid walls."
+    },
+    {
+     "type": "text",
+     "text": "For **pulley-spring constraint systems**, use the **energy method**: if displacing the mass by $x$ from equilibrium stretches a spring by $x_s = \\alpha x$, then $U = \\frac{1}{2}k(\\alpha x)^2 = \\frac{1}{2}(\\alpha^2 k)x^2$, giving ==$k_{\\text{eff}} = \\alpha^2 k$==. Thus if the spring stretches by $x/n$, $k_{\\text{eff}} = k/n^2$; if it stretches by $nx$, $k_{\\text{eff}} = n^2 k$."
+    },
+    {
+     "type": "example",
+     "title": "Pulley-spring constraint",
+     "question": "A block of mass $M$ hangs from a light movable pulley. One end of the rope is fixed to the ceiling, and the other end is attached to a spring of constant $k$ fixed to the ceiling. Find the time period.",
+     "steps": [
+      "If the block and movable pulley move down by $x$, the rope length on the spring side increases by $2x$, so the spring stretches by $x_s = 2x$.",
+      "Using $U = \\frac{1}{2}k(2x)^2 = \\frac{1}{2}(4k)x^2$, we get $k_{\\text{eff}} = 4k$.",
+      "$T = 2\\pi\\sqrt{\\dfrac{M}{4k}} = \\pi\\sqrt{\\dfrac{M}{k}}$."
+     ],
+     "answer": "$T = \\pi\\sqrt{M/k}$"
+    },
+    {
+     "type": "text",
+     "text": "When two free blocks of masses $m_1$ and $m_2$ are connected by a spring of constant $k$ on a smooth surface, they oscillate about their centre of mass (COM) with opposite displacements satisfying $m_1 x_1 = m_2 x_2$. The system behaves like a single ==reduced mass $\\mu$== attached to a fixed spring $k$:"
+    },
+    {
+     "type": "formula",
+     "label": "Two-body SHM and spring collisions",
+     "tex": "\\begin{gathered}\\mu = \\frac{m_1 m_2}{m_1 + m_2} \\\\[4pt] \\omega = \\sqrt{\\frac{k}{\\mu}}, \\quad T = 2\\pi\\sqrt{\\frac{\\mu}{k}}, \\quad \\frac{A_1}{A_2} = \\frac{m_2}{m_1} \\\\[4pt] \\frac{1}{2}\\mu v_{\\text{rel}}^2 = \\frac{1}{2}k x_{\\max}^2\\end{gathered}",
+     "note": "In a collision where $m_1$ hits $m_2$ (with spring attached), total momentum sets $v_{\\text{cm}}$; only the relative kinetic energy $\\frac{1}{2}\\mu v_{\\text{rel}}^2$ converts into spring compression $\\frac{1}{2}kx_{\\max}^2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 155\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"22\" x2=\"125\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"55\" y1=\"22\" x2=\"55\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"70\" cy=\"95\" r=\"15\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"85\" y1=\"95\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 85 55 L 85 47 L 78 43 L 92 37 L 78 31 L 92 27 L 85 22\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"55\" y=\"120\" width=\"30\" height=\"22\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"70\" cy=\"95\" r=\"3\" fill=\"#0f172a\" /><text x=\"63\" y=\"136\" font-size=\"14\" fill=\"#0f172a\">M</text><text x=\"102\" y=\"44\" font-size=\"14\" fill=\"#4f46e5\">k (x_s=2x)</text><text x=\"102\" y=\"132\" font-size=\"14\" fill=\"#0f172a\">k_eff = 4k</text><line x1=\"215\" y1=\"115\" x2=\"440\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"235\" y=\"83\" width=\"34\" height=\"32\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 269 99 L 281 99 L 289 89 L 301 109 L 313 89 L 325 109 L 337 89 L 349 109 L 357 99 L 370 99\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"370\" y=\"79\" width=\"42\" height=\"36\" rx=\"2\" fill=\"#fce7f3\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"314\" cy=\"99\" r=\"3.5\" fill=\"#db2777\" /><text x=\"244\" y=\"104\" font-size=\"14\" fill=\"#0f172a\">m₁</text><text x=\"383\" y=\"102\" font-size=\"14\" fill=\"#0f172a\">m₂</text><text x=\"300\" y=\"75\" font-size=\"14\" fill=\"#db2777\">COM</text><text x=\"264\" y=\"138\" font-size=\"14\" fill=\"#0f172a\">μ = m₁m₂/(m₁+m₂)</text></svg>",
+     "caption": "Left: pulley-spring setup where block displacement $x$ stretches the spring by $2x$ ($k_{\\text{eff}} = 4k$). Right: two-body SHM about the COM with reduced mass $\\mu$.",
+     "alt": "Left shows a pulley-spring system with block M; right shows two blocks m1 and m2 connected by a spring oscillating about their centre of mass."
+    },
+    {
+     "type": "example",
+     "title": "Two-block spring collision",
+     "question": "Block $A$ ($m_1 = 10\\text{ kg}$) moves at $v = 3\\text{ m s}^{-1}$ towards block $B$ ($m_2 = 5\\text{ kg}$, at rest) carrying a spring ($k = 3000\\text{ N m}^{-1}$) on a smooth table. Find the maximum compression of the spring.",
+     "steps": [
+      "Reduced mass: $\\mu = \\dfrac{10\\times 5}{10+5} = \\dfrac{10}{3}\\text{ kg}$; initial relative speed $v_{\\text{rel}} = 3\\text{ m s}^{-1}$.",
+      "At maximum compression, relative velocity is zero: $\\frac{1}{2}\\mu v_{\\text{rel}}^2 = \\frac{1}{2}k x_{\\max}^2$.",
+      "$x_{\\max} = v_{\\text{rel}}\\sqrt{\\dfrac{\\mu}{k}} = 3\\sqrt{\\dfrac{10/3}{3000}} = 3\\sqrt{\\dfrac{1}{900}} = 0.1\\text{ m} = 10\\text{ cm}$."
+     ],
+     "answer": "$x_{\\max} = 10\\text{ cm}$"
+    }
+   ]
+  },
+  {
+   "id": "mass-change-friction-and-variable-shm",
+   "title": "Mass Changes at Equilibrium, Two-Block Friction, and Variable Mass",
+   "summary": "Adding or removing mass at mean vs extreme, two-block friction limits, leaking sand, and rotating disc SHM.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When mass is changed **gently** during SHM, the new amplitude depends critically on *where* and *how* the mass changes:"
+    },
+    {
+     "type": "table",
+     "caption": "Effect of gentle mass change on amplitude A and period T",
+     "head": [
+      "Event",
+      "Conserved quantity",
+      "New amplitude $A_2$",
+      "New period $T_2$"
+     ],
+     "rows": [
+      [
+       "Add $m$ at mean ($x=0$)",
+       "Momentum: $Mv_1 = (M+m)v_2$",
+       "$A_1\\sqrt{\\dfrac{M}{M+m}}$",
+       "$T_1\\sqrt{\\dfrac{M+m}{M}}$"
+      ],
+      [
+       "Detach part at mean ($x=0$)",
+       "Speed of remaining $M_{\\text{rem}}$: $v_2 = v_1$",
+       "$A_1\\sqrt{\\dfrac{M_{\\text{rem}}}{M}}$",
+       "$T_1\\sqrt{\\dfrac{M_{\\text{rem}}}{M}}$"
+      ],
+      [
+       "Add/remove at extreme ($v=0$)",
+       "Potential energy: $\\frac{1}{2}kA^2$",
+       "$A_1$ (unchanged)",
+       "$T_1\\sqrt{\\dfrac{M_{\\text{new}}}{M}}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Check the **detached mass at mean position** trap! When half of mass $M$ breaks off gently at $x = 0$, the detached half leaves with the same velocity $v_1$, so the remaining mass $M_{\\text{rem}} = M/2$ keeps **the same speed $v_1$** (not $2v_1$!). Its kinetic energy halves, so $\\frac{1}{2}kA_2^2 = \\frac{1}{2}M_{\\text{rem}}v_1^2 \\Rightarrow A_2 = A_1\\sqrt{M_{\\text{rem}}/M} = A_1/\\sqrt{2}$, and $T_2 = T_1\\sqrt{M_{\\text{rem}}/M} = T_1/\\sqrt{2}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"85\" width=\"64\" height=\"34\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"59\" y=\"42\" width=\"36\" height=\"22\" rx=\"2\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"77\" y1=\"64\" x2=\"77\" y2=\"82\" stroke=\"#db2777\" stroke-width=\"2\" /><polygon points=\"73,77 81,77 77,84\" fill=\"#db2777\" /><text x=\"69\" y=\"107\" font-size=\"14\" fill=\"#0f172a\">M</text><text x=\"71\" y=\"58\" font-size=\"14\" fill=\"#db2777\">m</text><text x=\"122\" y=\"98\" font-size=\"14\" fill=\"#0f172a\">v₁ →</text><text x=\"30\" y=\"138\" font-size=\"14\" fill=\"#0f172a\">Drop at x=0: Mv₁=(M+m)v₂</text><rect x=\"270\" y=\"85\" width=\"36\" height=\"34\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"312\" y=\"85\" width=\"36\" height=\"34\" rx=\"2\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"4 3\" /><text x=\"278\" y=\"107\" font-size=\"14\" fill=\"#0f172a\">M/2</text><text x=\"320\" y=\"107\" font-size=\"14\" fill=\"#64748b\">M/2</text><text x=\"360\" y=\"98\" font-size=\"14\" fill=\"#0f172a\">v₂ = v₁</text><text x=\"250\" y=\"138\" font-size=\"14\" fill=\"#0f172a\">Detach at x=0: A₂ = A₁/√2</text></svg>",
+     "caption": "Mass change at $x = 0$: dropping $m$ onto $M$ slows it via momentum conservation; detaching $M/2$ leaves the remaining half at the same speed $v_1$.",
+     "alt": "Left shows mass m dropped onto oscillating mass M at x=0; right shows half of mass M detaching at x=0 with velocity remaining v1."
+    },
+    {
+     "type": "text",
+     "text": "If a particle of mass $m$ with speed $u$ repeatedly collides **completely inelastically** with an oscillator $M$ every time it crosses equilibrium, apply **signed** momentum conservation $p_{\\text{before}} = p_{\\text{after}}$ at each crossing to update $v_{\\max}$ and $A = v_{\\max}/\\omega$ (using the updated $\\omega = \\sqrt{k/M_{\\text{total}}}$). Keep velocity signs carefully: if incoming particles always arrive from the same side, the oscillator reverses direction between crossings, so opposing momenta can cancel ($+mu - mu = 0$)."
+    },
+    {
+     "type": "example",
+     "title": "Adding mass at equilibrium",
+     "question": "A $0.9\\text{ kg}$ block on a horizontal spring oscillates with amplitude $A_1$. At $x = 0$, a $124\\text{ g}$ mass is placed gently on it. If $A_1/A_2 = \\alpha/(\\alpha - 1)$, find $\\alpha$.",
+     "steps": [
+      "$M = 0.9\\text{ kg}$, $M + m = 0.9 + 0.124 = 1.024\\text{ kg}$.",
+      "$\\dfrac{A_1}{A_2} = \\sqrt{\\dfrac{M+m}{M}} = \\sqrt{\\dfrac{1.024}{0.9}} = \\sqrt{\\dfrac{1024}{900}} = \\dfrac{32}{30} = \\dfrac{16}{15}$.",
+      "Comparing $\\dfrac{16}{15} = \\dfrac{\\alpha}{\\alpha - 1}$ gives $\\alpha = 16$."
+     ],
+     "answer": "$\\alpha = 16$"
+    },
+    {
+     "type": "text",
+     "text": "In a **two-block spring system** ($m$ resting on $M$ with friction coefficient $\\mu$ between them, $M$ attached to spring $k$ on a smooth floor), both blocks oscillate together with $\\omega = \\sqrt{\\dfrac{k}{M+m}}$ as long as static friction can supply $m a_{\\max} \\le \\mu m g$, i.e. $a_{\\max} \\le \\mu g$."
+    },
+    {
+     "type": "formula",
+     "label": "Maximum amplitude without slipping",
+     "tex": "A_{\\max} = \\frac{\\mu (M+m) g}{k}",
+     "note": "Since $a_{\\max} = \\omega^2 A_{\\max} = \\dfrac{k A_{\\max}}{M+m} = \\mu g$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 155\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"125\" x2=\"260\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"35\" y1=\"60\" x2=\"35\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"3\" /><path d=\"M 35 102 L 45 102 L 51 92 L 59 112 L 67 92 L 75 112 L 83 102 L 95 102\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"95\" y=\"82\" width=\"90\" height=\"42\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"115\" y=\"48\" width=\"50\" height=\"34\" rx=\"2\" fill=\"#fce7f3\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"132\" y=\"108\" font-size=\"14\" fill=\"#0f172a\">M</text><text x=\"134\" y=\"70\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"190\" y=\"88\" font-size=\"14\" fill=\"#059669\">μ</text><rect x=\"335\" y=\"52\" width=\"75\" height=\"46\" rx=\"2\" fill=\"#fce7f3\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"335\" y1=\"75\" x2=\"290\" y2=\"75\" stroke=\"#db2777\" stroke-width=\"2\" /><polygon points=\"295,70 285,75 295,80\" fill=\"#db2777\" /><text x=\"262\" y=\"63\" font-size=\"14\" fill=\"#db2777\">f ≤ μmg</text><text x=\"365\" y=\"80\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"320\" y=\"125\" font-size=\"14\" fill=\"#0f172a\">a_max = μg</text></svg>",
+     "caption": "Two-block spring system: upper block $m$ is driven solely by static friction $f \\le \\mu mg$, limiting $a_{\\max}$ to $\\mu g$.",
+     "alt": "Two-block spring system with m on top of M, and free-body diagram of upper block m showing friction force f."
+    },
+    {
+     "type": "text",
+     "text": "When sand **leaks slowly** and vertically from an oscillating spring-mass box ($m(t)$ decreases), the angular frequency $\\omega(t) = \\sqrt{k/m(t)}$ ==increases continuously==. Because each grain of sand leaves with the box's instantaneous velocity $v$ and carries away kinetic energy $\\frac{1}{2}|dm|v^2$, the average energy drops as $\\langle dE \\rangle = \\frac{E}{2m}dm$, so $E \\propto m^{1/2}$ and the amplitude $A(t) \\propto m(t)^{1/4}$ **decreases** with time. (Note: the closed-system adiabatic invariant $E/\\omega = \\text{const}$ does not apply here because leaking mass carries away energy.)"
+    },
+    {
+     "type": "text",
+     "text": "In a **rotating spring-mass system** on a horizontal disc turning at $\\omega_{\\text{rot}}$ (spring of natural length $l$ fixed at the centre), the outward centrifugal force stretches the spring to a new equilibrium extension $x_0$. Small radial oscillations about $l + x_0$ occur only if $k > m\\omega_{\\text{rot}}^2$:"
+    },
+    {
+     "type": "formula",
+     "label": "Rotating disc spring-mass system",
+     "tex": "\\begin{gathered}\\frac{x_0}{l} = \\frac{m\\omega_{\\text{rot}}^2}{k - m\\omega_{\\text{rot}}^2} \\approx \\frac{m\\omega_{\\text{rot}}^2}{k} \\\\[4pt] \\omega_{\\text{eff}} = \\sqrt{\\frac{k}{m} - \\omega_{\\text{rot}}^2}\\end{gathered}",
+     "note": "The approximation $x_0/l \\approx m\\omega_{\\text{rot}}^2/k$ holds when $k \\gg m\\omega_{\\text{rot}}^2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 155\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"45\" y1=\"135\" x2=\"45\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 45 100 Q 130 92 205 32\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><path d=\"M 45 38 Q 130 55 205 88\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.2\" /><text x=\"218\" y=\"130\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"150\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\">ω(t) ↑</text><text x=\"150\" y=\"100\" font-size=\"14\" fill=\"#db2777\">A(t) ↓</text><text x=\"55\" y=\"145\" font-size=\"14\" fill=\"#0f172a\">Leaking sand box</text><ellipse cx=\"355\" cy=\"92\" rx=\"85\" ry=\"35\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"355\" cy=\"92\" r=\"3.5\" fill=\"#0f172a\" /><path d=\"M 355 92 L 365 92 L 370 84 L 378 100 L 386 84 L 394 100 L 400 92 L 408 92\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><rect x=\"408\" y=\"81\" width=\"20\" height=\"22\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"372\" y=\"76\" font-size=\"14\" fill=\"#4f46e5\">l+x₀</text><text x=\"412\" y=\"96\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"308\" y=\"145\" font-size=\"14\" fill=\"#0f172a\">Rotating disc (ω_rot)</text></svg>",
+     "caption": "Left: as sand leaks vertically, $\\omega(t)$ rises while $A(t)$ falls. Right: rotating disc stretches spring to $l + x_0$ with radial frequency $\\omega_{\\text{eff}} = \\sqrt{k/m - \\omega_{\\text{rot}}^2}$.",
+     "alt": "Left shows omega(t) increasing and A(t) decreasing for a leaking sand box; right shows a spring-mass system on a rotating horizontal disc."
+    }
+   ]
+  },
+  {
+   "id": "simple-pendulum-and-seconds-pendulum",
+   "title": "The Simple Pendulum and Second's Pendulum",
+   "summary": "Time period of a simple pendulum, effective length, second's pendulum, string tension, very long pendulums, and elastic bob collisions.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Simple pendulum",
+     "text": "A point mass $m$ (the **bob**) suspended by a light, inextensible string of length $L$ from a rigid support, free to swing in a vertical plane."
+    },
+    {
+     "type": "text",
+     "text": "When displaced by an angle $\\theta$, gravity pulls the bob back with tangential force $F = -mg\\sin\\theta$ (or restoring torque $\\tau = -mgL\\sin\\theta$ about the pivot). For ==small angular displacements== ($\\theta \\le 5^\\circ$, in radians), $\\sin\\theta \\approx \\theta = x/L$, so the angular acceleration is $\\alpha = -(g/L)\\theta$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"simple-pendulum-and-seconds-pendulum-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\"/></marker><marker id=\"simple-pendulum-and-seconds-pendulum-arr-r\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\"/></marker></defs><line x1=\"150\" y1=\"24\" x2=\"270\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"210\" y1=\"24\" x2=\"210\" y2=\"225\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"210\" y1=\"24\" x2=\"279\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M210,66 A42,42 0 0,0 227,62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"224\" y=\"80\" font-size=\"15\" fill=\"#0f172a\">θ</text><text x=\"252\" y=\"100\" font-size=\"15\" fill=\"#0f172a\">L</text><circle cx=\"279\" cy=\"179\" r=\"11\" fill=\"#0284c7\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"279\" y1=\"179\" x2=\"254\" y2=\"123\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#simple-pendulum-and-seconds-pendulum-arr)\"/><text x=\"236\" y=\"132\" font-size=\"15\" fill=\"#4f46e5\">T</text><line x1=\"279\" y1=\"179\" x2=\"279\" y2=\"242\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#simple-pendulum-and-seconds-pendulum-arr-r)\"/><text x=\"248\" y=\"242\" font-size=\"15\" fill=\"#db2777\">mg</text><line x1=\"279\" y1=\"179\" x2=\"303\" y2=\"233\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"310\" y=\"232\" font-size=\"14\" fill=\"#059669\">mg cosθ</text><line x1=\"279\" y1=\"179\" x2=\"255\" y2=\"190\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"216\" y=\"212\" font-size=\"14\" fill=\"#d97706\">mg sinθ</text><text x=\"196\" y=\"244\" font-size=\"14\" fill=\"#64748b\">O</text></svg>",
+     "caption": "Free-body diagram of a simple pendulum at small angle $\\theta$.",
+     "alt": "Simple pendulum at angle theta showing string tension T and weight mg resolved into mg cos theta and restoring force mg sin theta."
+    },
+    {
+     "type": "formula",
+     "label": "Time period of a simple pendulum",
+     "tex": "\\begin{gathered}T = 2\\pi\\sqrt{\\frac{L}{g}} \\\\[4pt] T \\approx T_0\\left(1 + \\frac{\\theta_0^2}{16}\\right)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "L",
+       "meaning": "effective length (pivot to bob COM)",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\theta_0",
+       "meaning": "angular amplitude (large-angle correction)",
+       "unit": "rad"
+      }
+     ],
+     "note": "For small oscillations, $T$ is **independent of bob mass $m$** and **independent of amplitude $\\theta_0$** (isochronous). Also, $L = l + r$ for a string of length $l$ and a uniform spherical bob of radius $r$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "For two uniform spherical bobs of radii $r_1$ and $r_2$ on the same string, $\\Delta L = |r_1 - r_2|$, so the relative period difference is $\\dfrac{\\Delta T}{T} = \\dfrac{\\Delta L}{2L}$. Similarly, for small oscillations ($\\alpha = -g\\theta/l$), if two pendulums of lengths $l_1, l_2$ have equal angular accelerations, $\\dfrac{\\theta_1}{l_1} = \\dfrac{\\theta_2}{l_2}$."
+    },
+    {
+     "type": "text",
+     "text": "Squaring the period formula gives $T^2 = \\dfrac{4\\pi^2}{g}L$. Plotting $L$ against $T^2$ yields a ==straight line passing through the origin==: its slope is $\\dfrac{g}{4\\pi^2}$ when $L$ is on the vertical axis, or $\\dfrac{4\\pi^2}{g}$ when $T^2$ is on the vertical axis."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"simple-pendulum-and-seconds-pendulum-ax\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"60\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#simple-pendulum-and-seconds-pendulum-ax)\"/><line x1=\"60\" y1=\"195\" x2=\"60\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#simple-pendulum-and-seconds-pendulum-ax)\"/><line x1=\"60\" y1=\"195\" x2=\"350\" y2=\"40\" stroke=\"#4f46e5\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"131\" x2=\"280\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"280\" y1=\"131\" x2=\"280\" y2=\"77\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"42\" y=\"212\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"362\" y=\"216\" font-size=\"15\" fill=\"#0f172a\">T² (s²)</text><text x=\"22\" y=\"36\" font-size=\"15\" fill=\"#0f172a\">L (m)</text><text x=\"218\" y=\"150\" font-size=\"14\" fill=\"#64748b\">Δ(T²)</text><text x=\"288\" y=\"110\" font-size=\"14\" fill=\"#64748b\">ΔL</text><text x=\"115\" y=\"52\" font-size=\"15\" fill=\"#4f46e5\">slope = g / (4π²)</text></svg>",
+     "caption": "Straight-line $L$ vs $T^2$ plot through the origin.",
+     "alt": "Linear graph of pendulum length L on the vertical axis versus T squared on the horizontal axis passing through the origin."
+    },
+    {
+     "type": "definition",
+     "term": "Second's pendulum",
+     "text": "A simple pendulum whose time period is **exactly $T = 2\\text{ s}$**. On Earth ($g \\approx 9.8\\text{ m s}^{-2}$), its length is $L = \\dfrac{g}{\\pi^2} \\approx 0.993\\text{ m} \\approx 1\\text{ m}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A second's pendulum has a time period of **$2\\text{ s}$**, **not** $1\\text{ s}$! It takes $T/2 = 1\\text{ s}$ to swing from one extreme position to the other."
+    },
+    {
+     "type": "text",
+     "text": "Using energy conservation from extreme angle $\\theta_0$ to angle $\\theta$, the bob's speed satisfies $\\frac{1}{2}mv^2 = mgL(\\cos\\theta - \\cos\\theta_0)$. At the lowest point ($\\theta = 0$), the kinetic energy and string tension $\\mathcal{T} = mg + mv^2/L$ reach their maxima."
+    },
+    {
+     "type": "formula",
+     "label": "Maximum KE and extreme string tensions",
+     "tex": "\\begin{aligned}K_{\\max} &= mgL(1 - \\cos\\theta_0) \\approx \\frac{1}{2}mgL\\theta_0^2 \\\\[4pt] \\mathcal{T}_{\\max} &= mg(3 - 2\\cos\\theta_0) \\approx mg(1 + \\theta_0^2) \\\\[4pt] \\mathcal{T}_{\\min} &= mg\\cos\\theta_0 \\approx mg\\left(1 - \\frac{\\theta_0^2}{2}\\right)\\end{aligned}",
+     "note": "If linear amplitude $A = L\\theta_0$ is fixed, $K_{\\max} = \\dfrac{mgA^2}{2L} \\propto \\dfrac{1}{L}$. If angular amplitude $\\theta_0$ is fixed, $K_{\\max} \\propto L$."
+    },
+    {
+     "type": "text",
+     "text": "When the string length $L$ is comparable to Earth's radius $R_E$, gravity is no longer parallel to the vertical at the displaced bob; it points toward Earth's centre $C$. Resolving both forces gives an effective restoring acceleration proportional to $(1/L + 1/R_E)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 245\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"210\" cy=\"170\" r=\"65\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"180\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"210\" y1=\"20\" x2=\"243\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"210\" y1=\"170\" x2=\"243\" y2=\"114\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"243\" cy=\"114\" r=\"6\" fill=\"#4f46e5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"170\" r=\"3\" fill=\"#0f172a\"/><text x=\"214\" y=\"86\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"213\" y=\"138\" font-size=\"14\" fill=\"#db2777\">φ</text><text x=\"234\" y=\"68\" font-size=\"15\" fill=\"#0f172a\">L</text><text x=\"236\" y=\"154\" font-size=\"15\" fill=\"#db2777\">R_E</text><text x=\"192\" y=\"184\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"186\" y=\"212\" font-size=\"14\" fill=\"#0284c7\">Earth</text></svg>",
+     "caption": "Geometry of a very long pendulum of length $L$ comparable to Earth's radius $R_E$.",
+     "alt": "Pendulum of length L above Earth of radius R_E showing angles theta at pivot and phi at Earth centre C."
+    },
+    {
+     "type": "formula",
+     "label": "Very long pendulum",
+     "tex": "T = 2\\pi\\sqrt{\\frac{1}{g\\left(\\frac{1}{L} + \\frac{1}{R_E}\\right)}}",
+     "note": "Limit $L \\to \\infty$: $T = 2\\pi\\sqrt{R_E/g} \\approx 84.6\\text{ min}$. For $L = R_E$: $T = 84.6/\\sqrt{2} \\approx 60\\text{ min}$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Elastic bob-block collision:** A bob of mass $m$ released from small angle $\\theta_0$ hits a stationary block of mass $M$ elastically at the lowest point and rebounds to angle $\\theta_1$. Since $v_{\\text{lowest}} \\propto \\theta_{\\max}$, $\\dfrac{\\theta_1}{\\theta_0} = \\dfrac{M - m}{M + m} \\implies M = m\\dfrac{\\theta_0 + \\theta_1}{\\theta_0 - \\theta_1}$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Experimental error in $g$:** From $g = \\dfrac{4\\pi^2 L}{T^2}$, the fractional error in measuring $g$ is $\\dfrac{\\Delta g}{g} = \\dfrac{\\Delta L}{L} + 2\\dfrac{\\Delta T}{T} = \\dfrac{\\Delta L}{L} + 2\\dfrac{\\Delta t}{t}$, where $t = nT$ is the total time for $n$ oscillations measured with stopwatch resolution $\\Delta t$."
+    },
+    {
+     "type": "example",
+     "title": "Maximum tension and elastic collision",
+     "question": "A simple pendulum of length $1.6\\text{ m}$ and bob mass $0.40\\text{ kg}$ swings with linear amplitude $8.0\\text{ cm}$. (a) Find the maximum tension in the string ($g = 10\\text{ m s}^{-2}$). (b) If at the lowest point it collides elastically with a resting block and rebounds to half its initial angle, find the block's mass.",
+     "steps": [
+      "(a) Angular amplitude $\\theta_0 = A/L = 0.08 / 1.6 = 0.05\\text{ rad}$.",
+      "$\\mathcal{T}_{\\max} = mg(1 + \\theta_0^2) = 0.40 \\times 10 \\times (1 + 0.0025) = 4.01\\text{ N}$.",
+      "(b) With $\\theta_1 = \\theta_0/2$, $M = m\\dfrac{\\theta_0 + \\theta_0/2}{\\theta_0 - \\theta_0/2} = 3m = 1.20\\text{ kg}$."
+     ],
+     "answer": "$\\mathcal{T}_{\\max} = 4.01\\text{ N}$; $M = 1.20\\text{ kg}$."
+    }
+   ]
+  },
+  {
+   "id": "pendulum-effective-g-and-clocks",
+   "title": "Effective Gravity, Non-Inertial Frames, Fluids, and Pendulum Clocks",
+   "summary": "Effective gravity in accelerating frames, fluids, and electric fields; altitude, depth, thermal expansion, elastic stretch, and clock errors.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a pendulum oscillates in a non-inertial frame or experiences extra constant forces (buoyancy, electric force), replace $g$ by the magnitude of the ==effective acceleration due to gravity== $\\vec{g}_{\\text{eff}}$."
+    },
+    {
+     "type": "formula",
+     "label": "General effective gravity",
+     "tex": "\\begin{gathered}T = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}} \\\\[4pt] \\vec{g}_{\\text{eff}} = \\vec{g} - \\vec{a}_{\\text{frame}} + \\frac{\\vec{F}_{\\text{other}}}{m}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\vec{a}_{\\text{frame}}",
+       "meaning": "acceleration of the support frame",
+       "unit": "$\\text{m s}^{-2}$"
+      },
+      {
+       "symbol": "\\vec{F}_{\\text{other}}",
+       "meaning": "constant non-gravitational force on bob",
+       "unit": "N"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"pendulum-effective-g-and-clocks-a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#4f46e5\"/></marker></defs><rect x=\"10\" y=\"8\" width=\"220\" height=\"122\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"24\" width=\"75\" height=\"82\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"112\" y1=\"24\" x2=\"128\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"78\" r=\"7\" fill=\"#0284c7\"/><line x1=\"172\" y1=\"80\" x2=\"172\" y2=\"36\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#pendulum-effective-g-and-clocks-a)\"/><text x=\"180\" y=\"62\" font-size=\"14\" fill=\"#4f46e5\">a</text><text x=\"18\" y=\"122\" font-size=\"14\" fill=\"#0f172a\">Lift: g_eff = g ± a</text><rect x=\"250\" y=\"8\" width=\"220\" height=\"122\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><polygon points=\"270,104 420,104 270,36\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"372\" y=\"99\" font-size=\"14\" fill=\"#0f172a\">α</text><g transform=\"translate(335,65) rotate(24)\"><rect x=\"-22\" y=\"-26\" width=\"44\" height=\"26\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"0\" y1=\"-26\" x2=\"0\" y2=\"-6\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-6\" r=\"4\" fill=\"#4f46e5\"/></g><text x=\"260\" y=\"122\" font-size=\"14\" fill=\"#0f172a\">Incline: g_eff = g cosα</text><rect x=\"10\" y=\"140\" width=\"220\" height=\"122\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"68\" y=\"154\" width=\"88\" height=\"78\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><line x1=\"112\" y1=\"150\" x2=\"112\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"112\" cy=\"200\" r=\"8\" fill=\"#d97706\"/><line x1=\"112\" y1=\"192\" x2=\"112\" y2=\"168\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"124\" y=\"178\" font-size=\"14\" fill=\"#059669\">F_B</text><text x=\"18\" y=\"253\" font-size=\"14\" fill=\"#0f172a\">Fluid: g(1 − ρ_L/ρ_bob)</text><rect x=\"250\" y=\"140\" width=\"220\" height=\"122\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"152\" x2=\"280\" y2=\"228\" stroke=\"#db2777\" stroke-width=\"3\"/><line x1=\"430\" y1=\"152\" x2=\"430\" y2=\"228\" stroke=\"#0284c7\" stroke-width=\"3\"/><line x1=\"355\" y1=\"150\" x2=\"378\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"378\" cy=\"204\" r=\"7\" fill=\"#7c3aed\"/><line x1=\"300\" y1=\"175\" x2=\"342\" y2=\"175\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#pendulum-effective-g-and-clocks-a)\"/><text x=\"316\" y=\"169\" font-size=\"14\" fill=\"#4f46e5\">E</text><text x=\"260\" y=\"253\" font-size=\"14\" fill=\"#0f172a\">E-field: √(g² + (qE/m)²)</text></svg>",
+     "caption": "Four standard effective-gravity setups for a simple pendulum.",
+     "alt": "Four panels showing pendulum in accelerating lift, sliding car on incline, submerged in fluid, and between charged capacitor plates."
+    },
+    {
+     "type": "panels",
+     "title": "Common effective-gravity cases",
+     "items": [
+      {
+       "title": "Accelerating lift",
+       "points": [
+        "Upward $a$: $g_{\\text{eff}} = g + a$",
+        "Downward $a$: $g_{\\text{eff}} = g - a$",
+        "Free fall ($a = g$): $g_{\\text{eff}} = 0$, $T \\to \\infty$"
+       ],
+       "icon": "gauge",
+       "color": "sky"
+      },
+      {
+       "title": "Car & frictionless incline",
+       "points": [
+        "Horizontal $a$: $g_{\\text{eff}} = \\sqrt{g^2 + a^2}$, $\\tan\\theta_{\\text{eq}} = a/g$",
+        "Sliding down incline $\\alpha$: $g_{\\text{eff}} = g\\cos\\alpha$ (string $\\perp$ plane)"
+       ],
+       "icon": "zap",
+       "color": "mint"
+      },
+      {
+       "title": "Submerged in liquid",
+       "points": [
+        "Non-viscous liquid density $\\rho_L < \\rho_{\\text{bob}}$",
+        "$g_{\\text{eff}} = g\\left(1 - \\dfrac{\\rho_L}{\\rho_{\\text{bob}}}\\right)$"
+       ],
+       "icon": "droplet",
+       "color": "lilac"
+      },
+      {
+       "title": "Charged bob in E-field",
+       "points": [
+        "Vertical $E$: $g_{\\text{eff}} = g \\pm qE/m$",
+        "Horizontal $E$: $g_{\\text{eff}} = \\sqrt{g^2 + (qE/m)^2}$, $\\tan\\theta_{\\text{eq}} = qE/(mg)$"
+       ],
+       "icon": "battery",
+       "color": "peach"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "If the pivot itself oscillates vertically as $y_s = A_s\\sin(\\omega_s t)$ with $\\omega_s \\ll \\omega_0$, the support's acceleration $a_s = -\\omega_s^2 y_s$ modulates $g_{\\text{eff}}$ between $g \\pm \\omega_s^2 A_s$, giving a fractional frequency shift of $\\pm\\dfrac{\\omega_s^2 A_s}{2g}$ from the mean (a peak-to-peak relative change $\\dfrac{\\Delta\\omega}{\\omega} = \\dfrac{\\omega_s^2 A_s}{g}$ between extremes)."
+    },
+    {
+     "type": "table",
+     "caption": "Variation of pendulum time period $T$ with gravity, temperature, and wire elasticity",
+     "head": [
+      "Situation",
+      "Exact / general relation",
+      "Small-change form"
+     ],
+     "rows": [
+      [
+       "Altitude $h$ above Earth",
+       "$\\dfrac{T'}{T} = 1 + \\dfrac{h}{R_E}$",
+       "$\\dfrac{\\Delta T}{T} = \\dfrac{h}{R_E}$ (exact for all $h$)"
+      ],
+      [
+       "Depth $d$ below surface",
+       "$\\dfrac{T'}{T} = \\left(1 - \\dfrac{d}{R_E}\\right)^{-1/2}$",
+       "$\\dfrac{\\Delta T}{T} = \\dfrac{d}{2R_E}$ ($d \\ll R_E$)"
+      ],
+      [
+       "Other planet ($M', R'$)",
+       "$g' = \\dfrac{GM'}{R'^2}$",
+       "$\\dfrac{T'}{T} = \\sqrt{\\dfrac{g}{g'}}$"
+      ],
+      [
+       "Thermal expansion ($\\alpha$)",
+       "$L' = L_0(1 + \\alpha\\Delta\\theta)$",
+       "$\\dfrac{\\Delta T}{T} = \\dfrac{1}{2}\\alpha\\Delta\\theta$"
+      ],
+      [
+       "Wire stretch (load $M$, wire area $A$)",
+       "$\\dfrac{1}{Y} = \\dfrac{A}{Mg}\\left(\\dfrac{T_M^2}{T^2} - 1\\right)$",
+       "$\\dfrac{1}{Y} \\approx \\dfrac{2A}{Mg}\\left(\\dfrac{T_M}{T} - 1\\right)$"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Pendulum clock error per day",
+     "tex": "\\Delta t = \\frac{\\Delta T}{T} \\times 86400\\text{ s/day}",
+     "note": "For thermal expansion, $\\Delta T = \\frac{1}{2}T_0\\alpha\\Delta\\theta$, so plotting $\\Delta T$ vs temperature $\\theta$ gives slope $S = \\frac{1}{2}T_0\\alpha$ (while daily error $\\Delta t$ vs $\\theta$ gives slope $\\frac{1}{2}\\alpha\\times 86400$). If a clock loses $\\Delta t_1$ at $\\theta_1$ and gains $\\Delta t_2$ at $\\theta_2$, the correct temperature is $\\theta_0 = \\dfrac{\\theta_1 \\Delta t_2 + \\theta_2 \\Delta t_1}{\\Delta t_1 + \\Delta t_2}$ and $\\alpha = \\dfrac{2(\\Delta t_1 + \\Delta t_2)}{86400(\\theta_1 - \\theta_2)}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When $T$ **increases** (at high altitude, in a hotter room, or on the Moon), each swing takes longer, so the pendulum clock **runs SLOW (loses time)**—not fast!"
+    },
+    {
+     "type": "example",
+     "title": "Buoyancy and clock temperature",
+     "question": "(a) A pendulum has period $2.0\\text{ s}$ in air and is immersed in a non-viscous liquid of density $\\rho_{\\text{bob}}/5$. Find the new period. (b) A clock loses $10\\text{ s/day}$ at $35^\\circ\\text{C}$ and gains $5\\text{ s/day}$ at $20^\\circ\\text{C}$. Find the temperature at which it keeps correct time.",
+     "steps": [
+      "(a) $g_{\\text{eff}} = g(1 - 1/5) = \\frac{4}{5}g$, so $T' = T\\sqrt{5/4} = 2.0 \\times \\dfrac{\\sqrt{5}}{2} = \\sqrt{5}\\text{ s}$.",
+      "(b) Let correct temperature be $\\theta_0$. Losing at $35^\\circ\\text{C}$ and gaining at $20^\\circ\\text{C}$ gives $\\dfrac{35 - \\theta_0}{\\theta_0 - 20} = \\dfrac{10}{5} = 2$.",
+      "Solving: $35 - \\theta_0 = 2\\theta_0 - 40 \\implies 3\\theta_0 = 75 \\implies \\theta_0 = 25^\\circ\\text{C}$."
+     ],
+     "answer": "(a) $T' = \\sqrt{5}\\text{ s}$; (b) $\\theta_0 = 25^\\circ\\text{C}$."
+    }
+   ]
+  },
+  {
+   "id": "physical-torsional-and-angular-shm",
+   "title": "Angular SHM, Physical Pendulum, and Torsional Pendulum",
+   "summary": "Angular SHM, compound pendulum minimum period, spring-coupled rods, torsional wire oscillations, and magnetic dipoles in B-fields.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Angular SHM",
+     "text": "Oscillatory rotation where the restoring torque is proportional to angular displacement: $\\tau = -C\\theta = I\\alpha$, giving $\\omega = \\sqrt{C/I}$, $T = 2\\pi\\sqrt{I/C}$, and $\\theta(t) = \\theta_0\\sin(\\omega t + \\phi)$."
+    },
+    {
+     "type": "text",
+     "text": "A **physical (compound) pendulum** is any rigid body of mass $m$ pivoted about a horizontal axis at distance $d$ from its centre of mass (COM). For small $\\theta$, gravity gives $\\tau = -mgd\\sin\\theta \\approx -mgd\\,\\theta$, so $C = mgd$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"physical-torsional-and-angular-shm-a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\"/></marker></defs><path d=\"M95,24 C150,18 185,78 168,140 C154,188 102,202 72,170 C45,140 52,32 95,24 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"105\" y1=\"42\" x2=\"105\" y2=\"210\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"105\" y1=\"42\" x2=\"128\" y2=\"130\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"42\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"128\" cy=\"130\" r=\"4\" fill=\"#db2777\"/><line x1=\"128\" y1=\"130\" x2=\"128\" y2=\"186\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#physical-torsional-and-angular-shm-a)\"/><text x=\"88\" y=\"42\" font-size=\"14\" fill=\"#0f172a\">P</text><text x=\"136\" y=\"132\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"124\" y=\"92\" font-size=\"14\" fill=\"#4f46e5\">d</text><text x=\"108\" y=\"108\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"134\" y=\"182\" font-size=\"14\" fill=\"#db2777\">mg</text><circle cx=\"345\" cy=\"125\" r=\"68\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"345\" y1=\"125\" x2=\"413\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><circle cx=\"345\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"345\" cy=\"85\" r=\"4.5\" fill=\"#db2777\"/><line x1=\"345\" y1=\"125\" x2=\"345\" y2=\"85\" stroke=\"#4f46e5\" stroke-width=\"2\"/><text x=\"352\" y=\"84\" font-size=\"14\" fill=\"#db2777\">A</text><text x=\"330\" y=\"108\" font-size=\"14\" fill=\"#4f46e5\">d</text><text x=\"375\" y=\"118\" font-size=\"14\" fill=\"#0284c7\">R</text><text x=\"306\" y=\"214\" font-size=\"14\" fill=\"#0f172a\">Off-centre disc</text></svg>",
+     "caption": "Left: General compound pendulum pivoted at $P$, distance $d$ from COM $C$. Right: Uniform disc pivoted at off-centre axis $A$.",
+     "alt": "Compound pendulum diagram on the left and off-centre pivoted uniform disc on the right."
+    },
+    {
+     "type": "formula",
+     "label": "Physical pendulum and minimum period",
+     "tex": "\\begin{gathered}T = 2\\pi\\sqrt{\\frac{I}{mgd}} = 2\\pi\\sqrt{\\frac{k_{\\text{gyr}}^2 + d^2}{gd}} \\\\[4pt] L_{\\text{eq}} = \\frac{I}{md} = \\frac{k_{\\text{gyr}}^2}{d} + d \\\\[4pt] T_{\\min} = 2\\pi\\sqrt{\\frac{2k_{\\text{gyr}}}{g}}\\quad(\\text{at } d = k_{\\text{gyr}})\\end{gathered}",
+     "where": [
+      {
+       "symbol": "I",
+       "meaning": "moment of inertia about pivot",
+       "unit": "$\\text{kg m}^2$"
+      },
+      {
+       "symbol": "k_{\\text{gyr}}",
+       "meaning": "radius of gyration about COM",
+       "unit": "m"
+      }
+     ],
+     "note": "For any period $T > T_{\\min}$, two pivot distances $d_1$ and $d_2$ on either side of the COM share the same period whenever $d_1 d_2 = k_{\\text{gyr}}^2$ (with $L_{\\text{eq}} = d_1 + d_2$), giving four collinear pivot points of equal $T$."
+    },
+    {
+     "type": "table",
+     "caption": "Standard physical pendulums ($I_{\\text{pivot}} = I_{\\text{cm}} + md^2$)",
+     "head": [
+      "Body & pivot",
+      "$d$",
+      "$L_{\\text{eq}}$",
+      "Time period $T$"
+     ],
+     "rows": [
+      [
+       "Uniform rod ($L$) at end",
+       "$L/2$",
+       "$2L/3$",
+       "$2\\pi\\sqrt{2L/(3g)}$"
+      ],
+      [
+       "Uniform disc ($R$) at rim (axis $\\perp$ plane)",
+       "$R$",
+       "$3R/2$",
+       "$2\\pi\\sqrt{3R/(2g)}$"
+      ],
+      [
+       "Uniform disc ($R$) at $d$ (axis $\\perp$ plane)",
+       "$d$",
+       "$\\dfrac{R^2 + 2d^2}{2d}$",
+       "$2\\pi\\sqrt{\\dfrac{R^2 + 2d^2}{2gd}}$"
+      ],
+      [
+       "Uniform disc ($R$) about tangent in plane",
+       "$R$",
+       "$5R/4$",
+       "$2\\pi\\sqrt{5R/(4g)}$"
+      ],
+      [
+       "Uniform ring ($R$) at rim (axis $\\perp$ plane)",
+       "$R$",
+       "$2R$",
+       "$2\\pi\\sqrt{2R/g}$"
+      ],
+      [
+       "Uniform ring ($R$) about tangent in plane",
+       "$R$",
+       "$3R/2$",
+       "$2\\pi\\sqrt{3R/(2g)}$"
+      ],
+      [
+       "Uniform solid sphere ($R$) at rim",
+       "$R$",
+       "$7R/5$",
+       "$2\\pi\\sqrt{7R/(5g)}$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In **spring-coupled angular SHM**, write the restoring torque from the spring extensions. For a uniform rod of mass $m$, length $l$, pivoted at its centre $O$ with two identical springs $k$ at its ends, a small rotation $\\theta$ compresses/stretches each spring by $(l/2)\\theta$, giving $\\tau = -2k(l/2)^2\\theta = -\\frac{1}{2}kl^2\\theta$, so with $I = \\frac{1}{12}ml^2$, $\\omega = \\sqrt{\\dfrac{C}{I}} = \\sqrt{\\dfrac{6k}{m}}$ and $T = 2\\pi\\sqrt{\\dfrac{m}{6k}}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 205\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"35\" x2=\"30\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"3\"/><polyline points=\"30,50 46,50 52,40 62,60 72,40 82,60 92,50 105,50\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><polyline points=\"135,160 148,160 158,150 168,170 178,150 188,170 194,160 210,160\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><line x1=\"105\" y1=\"50\" x2=\"135\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"120\" cy=\"105\" r=\"4\" fill=\"#db2777\"/><text x=\"128\" y=\"106\" font-size=\"14\" fill=\"#db2777\">O</text><text x=\"64\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\">k</text><text x=\"166\" y=\"144\" font-size=\"14\" fill=\"#4f46e5\">k</text><text x=\"46\" y=\"188\" font-size=\"14\" fill=\"#0f172a\">Spring-coupled rod</text><line x1=\"310\" y1=\"25\" x2=\"390\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"350\" y1=\"25\" x2=\"350\" y2=\"110\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"115\" rx=\"55\" ry=\"16\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><path d=\"M330,136 A26,10 0 0,0 374,136\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"346\" y=\"158\" font-size=\"14\" fill=\"#db2777\">θ</text><text x=\"360\" y=\"72\" font-size=\"14\" fill=\"#64748b\">C</text><text x=\"290\" y=\"188\" font-size=\"14\" fill=\"#0f172a\">Torsional pendulum</text></svg>",
+     "caption": "Left: Rod pivoted at $O$ with two end springs. Right: Torsional pendulum with restoring constant $C$.",
+     "alt": "Spring-coupled pivoted rod on the left and torsional wire pendulum on the right."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Torsional pendulum",
+      "points": [
+       "Restoring torque $\\tau = -C\\theta$ from wire twist",
+       "$T = 2\\pi\\sqrt{I/C}$ (**independent of $g$**)",
+       "Attaching two masses $m$ at $r$: $f'/f = \\sqrt{I/(I + 2mr^2)}$"
+      ]
+     },
+     "right": {
+      "title": "Magnetic dipole in uniform $B$",
+      "points": [
+       "Restoring torque $\\tau = -MB\\sin\\theta \\approx -MB\\theta$",
+       "$T = 2\\pi\\sqrt{I/(MB)}$ ($M = NIA$ for a coil)",
+       "Circular loop ($m, a$, current $I_c$) about diameter: $T = 2\\pi\\sqrt{\\frac{m}{2\\pi I_c B}} = \\sqrt{\\frac{2\\pi m}{I_c B}}$"
+      ]
+     }
+    },
+    {
+     "type": "example",
+     "title": "Torsional frequency drop & magnetic needle",
+     "question": "(a) A uniform bar of mass $M$ and length $2L$ hangs at its midpoint on a torsion wire. Two small masses $m$ are attached at $L/2$ on each side, reducing the frequency by $20\\%$. Find $m/M$. (b) A magnetic needle ($I = 9.8\\times 10^{-6}\\text{ kg m}^2$) makes $20$ oscillations in $5\\text{ s}$ in $B = 0.049\\text{ T}$. Find its magnetic moment $M_{\\text{mag}}$.",
+     "steps": [
+      "(a) $I_0 = \\dfrac{M(2L)^2}{12} = \\dfrac{ML^2}{3}$. New $I' = \\dfrac{ML^2}{3} + 2m\\left(\\dfrac{L}{2}\\right)^2 = \\left(\\dfrac{M}{3} + \\dfrac{m}{2}\\right)L^2$.",
+      "Since $f' = 0.8 f = \\frac{4}{5}f$, $\\dfrac{I'}{I_0} = \\left(\\dfrac{5}{4}\\right)^2 = \\dfrac{25}{16} \\implies 1 + \\dfrac{3m}{2M} = \\dfrac{25}{16} \\implies \\dfrac{m}{M} = \\dfrac{3}{8} = 0.375$.",
+      "(b) $T = \\dfrac{5}{20} = 0.25\\text{ s}$. From $T = 2\\pi\\sqrt{\\dfrac{I}{M_{\\text{mag}}B}}$, $M_{\\text{mag}} = \\dfrac{4\\pi^2 I}{B T^2}$.",
+      "Taking $\\pi^2 \\approx 10$: $M_{\\text{mag}} = \\dfrac{4 \\times 10 \\times 9.8\\times 10^{-6}}{0.049 \\times (0.25)^2} = \\dfrac{392\\times 10^{-6}}{3.0625\\times 10^{-3}} \\approx 0.128\\text{ A m}^2$ (with $\\pi^2 = 9.87$, $0.126\\text{ A m}^2$)."
+     ],
+     "answer": "(a) $m/M = 0.375$; (b) $M_{\\text{mag}} \\approx 0.126\\text{ A m}^2$."
+    },
+    {
+     "type": "text",
+     "text": "When a rigid body of mass $m$, radius $R$, and centroidal moment of inertia $I = \\beta m R^2$ **rolls without slipping** while attached at its centre to a spring $k$ (or over a **massive pulley** of inertia $I_p$ and radius $R$), static friction enforces $v = \\omega R$ without dissipating energy. Writing total kinetic energy $K = \\frac{1}{2}mv^2 + \\frac{1}{2}I(v/R)^2 = \\frac{1}{2}(m + I/R^2)v^2$ yields an ==effective inertial mass $m_{\\text{eff}} = m + I/R^2$==."
+    },
+    {
+     "type": "formula",
+     "label": "Rolling SHM and massive-pulley effective mass",
+     "tex": "\\begin{gathered}T_{\\text{roll}} = 2\\pi\\sqrt{\\frac{m + I/R^2}{k}} = 2\\pi\\sqrt{\\frac{m(1 + \\beta)}{k}} \\\\[4pt] T_{\\text{pulley}} = 2\\pi\\sqrt{\\frac{m + I_p/R^2}{k}}, \\quad T_{\\text{bowl}} = 2\\pi\\sqrt{\\frac{(1 + \\beta)(R_{\\text{bowl}} - r)}{g}}\\end{gathered}",
+     "note": "Here $\\beta = I/(mR^2)$ ($1/2$ for solid cylinder/disc, $2/5$ for solid sphere, $1$ for thin ring). $T_{\\text{bowl}}$ gives small pure-rolling oscillations of a body of radius $r$ inside a concave cylindrical/spherical bowl of radius $R_{\\text{bowl}}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 155\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"115\" x2=\"215\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"25\" y1=\"50\" x2=\"25\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"3\" /><circle cx=\"145\" cy=\"83\" r=\"32\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 25 83 L 37 83 L 43 73 L 51 93 L 59 73 L 67 93 L 75 73 L 83 93 L 89 83 L 105 83 L 145 83\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"145\" cy=\"83\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"58\" y=\"65\" font-size=\"14\" fill=\"#4f46e5\">k</text><text x=\"182\" y=\"72\" font-size=\"14\" fill=\"#0284c7\">m, I</text><text x=\"24\" y=\"140\" font-size=\"14\" fill=\"#0f172a\">Pure rolling: m + I/R²</text><line x1=\"325\" y1=\"14\" x2=\"375\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"350\" y1=\"14\" x2=\"350\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"350\" cy=\"52\" r=\"22\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"350\" cy=\"52\" r=\"3\" fill=\"#0f172a\" /><line x1=\"328\" y1=\"52\" x2=\"328\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 328 82 L 328 88 L 321 92 L 335 98 L 321 104 L 335 110 L 328 114 L 328 122\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"305\" y1=\"122\" x2=\"350\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"372\" y1=\"52\" x2=\"372\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><rect x=\"358\" y=\"86\" width=\"28\" height=\"24\" rx=\"2\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"380\" y=\"54\" font-size=\"14\" fill=\"#0284c7\">I_p, R</text><text x=\"304\" y=\"106\" font-size=\"14\" fill=\"#4f46e5\">k</text><text x=\"366\" y=\"103\" font-size=\"14\" fill=\"#0f172a\">m</text><text x=\"255\" y=\"140\" font-size=\"14\" fill=\"#0f172a\">Massive pulley: m + I_p/R²</text></svg>",
+     "caption": "Left: pure rolling cylinder/sphere attached to spring $k$ has $m_{\\text{eff}} = m + I/R^2$. Right: mass $m$ over a pulley of inertia $I_p$ and radius $R$ has $m_{\\text{eff}} = m + I_p/R^2$.",
+     "alt": "Left shows a rolling disc connected to a horizontal spring; right shows a block hanging over a massive pulley attached to a vertical spring."
+    },
+    {
+     "type": "example",
+     "title": "Pure rolling cylinder & tangent-in-plane disc",
+     "question": "(a) A uniform solid cylinder ($m = 2\\text{ kg}$) attached at its axle to a spring ($k = 300\\text{ N m}^{-1}$) rolls without slipping on a rough horizontal floor. Find its time period. (b) A uniform disc of radius $R = 0.32\\text{ m}$ oscillates about a horizontal tangent in its plane. Find its period ($g = 10\\text{ m s}^{-2}$).",
+     "steps": [
+      "(a) For a solid cylinder, $\\beta = 1/2$, so $m_{\\text{eff}} = m(1 + 1/2) = 1.5 \\times 2 = 3\\text{ kg}$.",
+      "$T = 2\\pi\\sqrt{\\dfrac{m_{\\text{eff}}}{k}} = 2\\pi\\sqrt{\\dfrac{3}{300}} = \\dfrac{\\pi}{5}\\text{ s}$.",
+      "(b) Tangent in plane: $I = \\frac{1}{4}MR^2 + MR^2 = \\frac{5}{4}MR^2$, $d = R \\implies L_{\\text{eq}} = \\frac{5}{4}R = \\frac{5}{4}(0.32) = 0.40\\text{ m}$.",
+      "$T = 2\\pi\\sqrt{\\dfrac{0.40}{10}} = 2\\pi(0.2) = \\dfrac{2\\pi}{5}\\text{ s}$."
+     ],
+     "answer": "(a) $\\pi/5\\text{ s}$; (b) $2\\pi/5\\text{ s}$."
+    }
+   ]
+  },
+  {
+   "id": "tunnel-fluid-and-thermodynamic-shm",
+   "title": "SHM in Earth Tunnels, Fluids, Gas Pistons, and Electrostatics",
+   "summary": "Non-spring SHM systems: Earth chord tunnels, floating bodies, U-tube columns, ideal gas pistons, and two-charge electrostatic oscillators.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Inside a uniform solid Earth of radius $R$ and mass $M$, the gravitational field at distance $r$ from the centre is $g(r) = \\dfrac{GM}{R^3}r = \\dfrac{g}{R}r$. Along any frictionless straight tunnel—whether a diameter or a **chord** at perpendicular distance $d$ from the centre—the component of gravity along the tunnel at displacement $x$ from the midpoint is $F_x = -mg(r)\\dfrac{x}{r} = -\\dfrac{mg}{R}x$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"tunnel-fluid-and-thermodynamic-shm-a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\"/></marker></defs><circle cx=\"210\" cy=\"112\" r=\"90\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><line x1=\"130\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"210\" y1=\"112\" x2=\"210\" y2=\"70\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"210\" y1=\"112\" x2=\"266\" y2=\"70\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"266\" cy=\"70\" r=\"5.5\" fill=\"#db2777\"/><line x1=\"266\" y1=\"70\" x2=\"238\" y2=\"70\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#tunnel-fluid-and-thermodynamic-shm-a)\"/><circle cx=\"210\" cy=\"112\" r=\"3\" fill=\"#0f172a\"/><text x=\"196\" y=\"128\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"196\" y=\"96\" font-size=\"14\" fill=\"#64748b\">d</text><text x=\"236\" y=\"62\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"242\" y=\"100\" font-size=\"14\" fill=\"#4f46e5\">r</text><text x=\"138\" y=\"178\" font-size=\"14\" fill=\"#0284c7\">R</text></svg>",
+     "caption": "Chord tunnel at perpendicular distance $d$ from Earth's centre $C$.",
+     "alt": "Circle representing Earth with a horizontal chord tunnel at distance d from the centre and a particle at displacement x."
+    },
+    {
+     "type": "formula",
+     "label": "Earth tunnel SHM",
+     "tex": "T = 2\\pi\\sqrt{\\frac{R}{g}} \\approx 84.6\\text{ min}",
+     "note": "Independent of both the **chord distance $d$** and the **particle mass $m$**."
+    },
+    {
+     "type": "text",
+     "text": "In **fluid SHM**, pushing a floating body (cross-section $A$, mass $m$) down by $x$ increases buoyancy by $\\rho_L A g x$. In a **U-tube** containing liquid of total length $L$, depressing one arm by $x$ creates a vertical level difference $2x$ (or $x(\\sin\\theta_1 + \\sin\\theta_2)$ for inclined arms)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"25\" width=\"170\" height=\"150\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"2\"/><rect x=\"25\" y=\"82\" width=\"168\" height=\"92\" fill=\"#e0f2fe\"/><rect x=\"75\" y=\"48\" width=\"68\" height=\"72\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"24\" y1=\"82\" x2=\"194\" y2=\"82\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><line x1=\"148\" y1=\"82\" x2=\"148\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"144\" y1=\"82\" x2=\"152\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"144\" y1=\"120\" x2=\"152\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"154\" y=\"106\" font-size=\"14\" fill=\"#0f172a\">h_sub</text><text x=\"68\" y=\"196\" font-size=\"14\" fill=\"#0f172a\">Floating body</text><path d=\"M275,104 L275,150 A45,30 0 0,0 365,150 L365,76 L345,76 L345,146 A25,14 0 0,1 295,146 L295,104 Z\" fill=\"#bae6fd\"/><path d=\"M275,30 L275,150 A45,30 0 0,0 365,150 L365,30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><path d=\"M295,30 L295,146 A25,14 0 0,0 345,146 L345,30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"275\" y1=\"90\" x2=\"365\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"255\" y=\"104\" font-size=\"14\" fill=\"#db2777\">x</text><text x=\"372\" y=\"84\" font-size=\"14\" fill=\"#db2777\">x</text><text x=\"284\" y=\"196\" font-size=\"14\" fill=\"#0f172a\">U-tube column</text></svg>",
+     "caption": "Left: Floating block with submerged depth $h_{\\text{sub}}$. Right: U-tube liquid displaced by $x$.",
+     "alt": "Floating block in water on the left and a U-tube with displaced liquid levels on the right."
+    },
+    {
+     "type": "table",
+     "caption": "Restoring constant $k_{\\text{eff}}$ and time period $T$ for fluid, gas, and electrostatic SHM",
+     "head": [
+      "System",
+      "Restoring $k_{\\text{eff}}$",
+      "Time period $T$ or $\\omega$"
+     ],
+     "rows": [
+      [
+       "Floating body ($m, A, \\rho_L$)",
+       "$\\rho_L A g$",
+       "$T = 2\\pi\\sqrt{\\dfrac{m}{\\rho_L A g}} = 2\\pi\\sqrt{\\dfrac{h_{\\text{sub}}}{g}}$"
+      ],
+      [
+       "U-tube (vertical arms)",
+       "$2\\rho_L A g$",
+       "$T = 2\\pi\\sqrt{\\dfrac{L}{2g}}$"
+      ],
+      [
+       "U-tube (inclined $\\theta_1, \\theta_2$)",
+       "$\\rho_L A g(\\sin\\theta_1 + \\sin\\theta_2)$",
+       "$T = 2\\pi\\sqrt{\\dfrac{L}{g(\\sin\\theta_1 + \\sin\\theta_2)}}$"
+      ],
+      [
+       "Gas piston (isothermal)",
+       "$\\dfrac{P_0 A^2}{V_0}$",
+       "$T = 2\\pi\\sqrt{\\dfrac{M V_0}{P_0 A^2}}$"
+      ],
+      [
+       "Gas piston (adiabatic)",
+       "$\\dfrac{\\gamma P_0 A^2}{V_0}$",
+       "$T = 2\\pi\\sqrt{\\dfrac{M V_0}{\\gamma P_0 A^2}}$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For an **ideal gas piston** (mass $M$, area $A$, equilibrium $P_0, V_0$), a small compression $\\Delta V = -Ax$ raises pressure by $\\Delta P = \\dfrac{\\gamma P_0 A}{V_0}x$ (adiabatic, $\\gamma = C_P/C_V$) or $\\dfrac{P_0 A}{V_0}x$ (isothermal). In **electrostatic SHM**, a charge $q_0$ midway between two fixed charges $Q$ (separation $2a$) experiences a linear restoring force for small displacements ($x \\ll a$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 195\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"91\" width=\"95\" height=\"69\" fill=\"#e0f2fe\"/><path d=\"M45,35 L45,160 L140,160 L140,35\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"47\" y=\"75\" width=\"91\" height=\"16\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"82\" y=\"68\" font-size=\"14\" fill=\"#0f172a\">M, A</text><text x=\"68\" y=\"130\" font-size=\"14\" fill=\"#4f46e5\">P₀, V₀</text><text x=\"46\" y=\"182\" font-size=\"14\" fill=\"#0f172a\">Gas piston</text><line x1=\"215\" y1=\"105\" x2=\"435\" y2=\"105\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><circle cx=\"235\" cy=\"105\" r=\"9\" fill=\"#db2777\"/><circle cx=\"415\" cy=\"105\" r=\"9\" fill=\"#db2777\"/><circle cx=\"348\" cy=\"105\" r=\"6\" fill=\"#4f46e5\"/><line x1=\"325\" y1=\"92\" x2=\"325\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"228\" y=\"88\" font-size=\"14\" fill=\"#db2777\">+Q</text><text x=\"408\" y=\"88\" font-size=\"14\" fill=\"#db2777\">+Q</text><text x=\"344\" y=\"88\" font-size=\"14\" fill=\"#4f46e5\">q₀</text><text x=\"272\" y=\"130\" font-size=\"14\" fill=\"#0f172a\">a</text><text x=\"368\" y=\"130\" font-size=\"14\" fill=\"#0f172a\">a</text><text x=\"265\" y=\"182\" font-size=\"14\" fill=\"#0f172a\">Two-charge SHM</text></svg>",
+     "caption": "Left: Ideal gas cylinder-piston oscillator. Right: Test charge $q_0$ between two fixed charges $Q$.",
+     "alt": "Vertical cylinder with piston over gas on the left, and test charge q0 between two fixed charges Q on the right."
+    },
+    {
+     "type": "formula",
+     "label": "Electrostatic SHM between two equal charges Q (2a apart)",
+     "tex": "\\begin{gathered}\\omega_{\\text{axial}} = \\sqrt{\\frac{4 k_e Q q_0}{m a^3}} \\quad (Q q_0 > 0) \\\\[4pt] \\omega_{\\text{transverse}} = \\sqrt{\\frac{2 k_e |Q q_0|}{m a^3}} \\quad (Q q_0 < 0)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "k_e",
+       "meaning": "Coulomb constant $\\frac{1}{4\\pi\\varepsilon_0}$",
+       "unit": "$\\text{N m}^2\\text{ C}^{-2}$"
+      }
+     ],
+     "note": "Here $a$ is half the separation between the fixed charges."
+    },
+    {
+     "type": "example",
+     "title": "Floating cube and electrostatic SHM",
+     "question": "(a) A light hollow cube of side $10\\text{ cm}$ and mass $10\\text{ g}$ floats in water ($\\rho_L = 10^3\\text{ kg m}^{-3}$, $g = 10\\text{ m s}^{-2}$). Find its oscillation period when pushed down slightly. (b) Two electrons ($-e$) are fixed at separation $2d$. A proton ($+e$, mass $m_p$) at the midpoint is displaced slightly perpendicular to the line joining them. Find its angular frequency.",
+     "steps": [
+      "(a) $A = (0.10)^2 = 10^{-2}\\text{ m}^2$, $m = 0.010\\text{ kg}$.",
+      "$T = 2\\pi\\sqrt{\\dfrac{m}{\\rho_L A g}} = 2\\pi\\sqrt{\\dfrac{0.010}{10^3 \\times 10^{-2} \\times 10}} = 2\\pi\\sqrt{10^{-4}} = 2\\pi \\times 10^{-2}\\text{ s}$.",
+      "(b) Transverse displacement with opposite-sign charges ($Q = -e, q_0 = +e$, half-separation $d$): $\\omega = \\sqrt{\\dfrac{2 k_e e^2}{m_p d^3}} = \\sqrt{\\dfrac{e^2}{2\\pi\\varepsilon_0 m_p d^3}}$."
+     ],
+     "answer": "(a) $T = 2\\pi \\times 10^{-2}\\text{ s}$; (b) $\\omega = \\sqrt{\\dfrac{e^2}{2\\pi\\varepsilon_0 m_p d^3}}$."
+    }
+   ]
+  },
+  {
+   "id": "damped-oscillations",
+   "title": "Damped Simple Harmonic Motion",
+   "summary": "Viscous and electromagnetic damping, exponential amplitude and energy decay, half-life, average life, and quality factor.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Pre-2023 NCERT Section 14.9. Removed from the rationalised NCERT textbook and omitted from current JEE Main and NMC NEET-UG bullet lists, though tested in pre-2023 JEE/NEET PYQs and JEE Advanced."
+    },
+    {
+     "type": "text",
+     "text": "Real oscillators lose mechanical energy to friction or fluid drag. When a viscous **damping force** $F_d = -bv$ (where $b$ is the damping constant in $\\text{kg s}^{-1}$) acts alongside the restoring force $-kx$, Newton's second law gives the ==damped oscillator equation==."
+    },
+    {
+     "type": "formula",
+     "label": "Damped SHM equation and underdamped solution",
+     "tex": "\\begin{gathered}m\\frac{d^2x}{dt^2} + b\\frac{dx}{dt} + kx = 0 \\\\[4pt] x(t) = A_0 e^{-bt/(2m)}\\cos(\\omega' t + \\phi) \\\\[4pt] \\omega' = \\sqrt{\\frac{k}{m} - \\left(\\frac{b}{2m}\\right)^2} = \\sqrt{\\omega_0^2 - \\gamma^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "b",
+       "meaning": "damping constant ($b = B^2 l^2 / R$ for EM damping)",
+       "unit": "$\\text{kg s}^{-1}$"
+      },
+      {
+       "symbol": "\\gamma",
+       "meaning": "amplitude decay rate $b/(2m)$",
+       "unit": "$\\text{s}^{-1}$"
+      },
+      {
+       "symbol": "\\omega'",
+       "meaning": "damped angular frequency ($< \\omega_0$)",
+       "unit": "$\\text{rad s}^{-1}$"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"damped-oscillations-ax\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"40\" y1=\"120\" x2=\"435\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#damped-oscillations-ax)\"/><line x1=\"40\" y1=\"215\" x2=\"40\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#damped-oscillations-ax)\"/><polyline points=\"40,40 76,54 112,66 148,76 184,84 220,90 256,96 292,100 328,104 364,107 400,109\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"40,200 76,186 112,174 148,164 184,156 220,150 256,144 292,140 328,136 364,133 400,131\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><path d=\"M40,40 C52,40 54,120 58,120 C62,120 66,186 76,186 C86,186 90,120 94,120 C98,120 102,66 112,66 C122,66 126,120 130,120 C134,120 138,164 148,164 C158,164 162,120 166,120 C170,120 174,84 184,84 C194,84 198,120 202,120 C206,120 210,150 220,150 C230,150 234,120 238,120 C242,120 246,96 256,96 C266,96 270,120 274,120 C278,120 282,140 292,140 C302,140 306,120 310,120 C314,120 318,104 328,104 C338,104 342,120 346,120 C350,120 354,133 364,133 C374,133 378,120 382,120 C386,120 390,109 400,109\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><text x=\"22\" y=\"34\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"424\" y=\"138\" font-size=\"15\" fill=\"#0f172a\">t</text><text x=\"24\" y=\"136\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"230\" y=\"52\" font-size=\"14\" fill=\"#db2777\">+A₀ e^(-bt/2m)</text><text x=\"230\" y=\"196\" font-size=\"14\" fill=\"#db2777\">−A₀ e^(-bt/2m)</text></svg>",
+     "caption": "Damped oscillation $x(t)$ bounded by the exponential decay envelope $\\pm A_0 e^{-bt/(2m)}$.",
+     "alt": "Cosine wave with exponentially decaying amplitude bounded by dashed positive and negative exponential envelopes."
+    },
+    {
+     "type": "text",
+     "text": "Because mechanical energy $E \\propto A^2$ (see *Energy in Simple Harmonic Motion*), squaring $A(t) = A_0 e^{-bt/(2m)}$ shows that ==energy decays twice as fast as amplitude==."
+    },
+    {
+     "type": "formula",
+     "label": "Amplitude and energy decay",
+     "tex": "\\begin{gathered}A(t) = A_0 e^{-bt/(2m)}, \\quad t_{1/2,A} = \\frac{2m\\ln 2}{b} \\\\[4pt] E(t) = E_0 e^{-bt/m}, \\quad t_{1/2,E} = \\frac{m\\ln 2}{b} \\\\[4pt] \\tau = \\frac{2m}{b}, \\quad Q = \\frac{\\omega_0 m}{b}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\tau",
+       "meaning": "average life (time for $A$ to drop to $A_0/e$)",
+       "unit": "s"
+      },
+      {
+       "symbol": "Q",
+       "meaning": "quality factor (light damping)",
+       "unit": "dimensionless"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Three damping regimes ($\\gamma = b/(2m)$, $\\omega_0 = \\sqrt{k/m}$)",
+     "head": [
+      "Regime",
+      "Condition",
+      "Behaviour"
+     ],
+     "rows": [
+      [
+       "Underdamped",
+       "$b < 2\\sqrt{mk}$ ($\\gamma < \\omega_0$)",
+       "Oscillates with decaying amplitude $A_0 e^{-bt/(2m)}$"
+      ],
+      [
+       "Critically damped",
+       "$b = 2\\sqrt{mk}$ ($\\gamma = \\omega_0$)",
+       "Returns to equilibrium **fastest** without oscillating"
+      ],
+      [
+       "Overdamped",
+       "$b > 2\\sqrt{mk}$ ($\\gamma > \\omega_0$)",
+       "Returns slowly to equilibrium without oscillating"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Equal-time decay:** If amplitude drops by factor $\\eta$ in time $\\Delta t$, after $n\\Delta t$ it drops to $\\eta^n$ of its initial value (e.g., $0.9$ in $5\\text{ s} \\implies 0.9^3 = 0.729$ in $15\\text{ s}$). Also $2^{10} = 1024 \\approx 1000$, so dropping to $1/1000$ takes $10$ amplitude half-lives."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** confuse the amplitude decay constant $b/(2m)$ with the energy decay constant $b/m$. Energy reaches $E_0/2$ in **half** the time it takes amplitude to reach $A_0/2$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Damping definition & analogies:** If damping **retardation** is given as $a_d = -bv$ (so $b$ has units $\\text{s}^{-1}$) instead of force $F_d = -bv$, replace $b/m$ by $b$, giving $\\tau = 2/b$ and $t_{1/2,A} = (2\\ln 2)/b$. In one decay time $\\tau$, an underdamped oscillator completes $N = \\tau/T \\approx Q/\\pi$ cycles. In an underdamped $LCR$ circuit ($m \\leftrightarrow L$, $b \\leftrightarrow R$), charge decays as $Q(t) = Q_0 e^{-Rt/(2L)}$ with $t_{1/2,Q} = \\frac{2L\\ln 2}{R}$."
+    },
+    {
+     "type": "example",
+     "title": "Damping constant and energy half-life",
+     "question": "(a) A $0.5\\text{ kg}$ block oscillates with initial amplitude $10\\text{ cm}$, which drops to $5\\text{ cm}$ in $100\\text{ s}$. Find $b$ ($\\ln 2 = 0.693$). (b) If $b = 10^{-2}\\text{ kg s}^{-1}$ and $m = 0.1\\text{ kg}$, find the time for mechanical energy to drop to half its initial value.",
+     "steps": [
+      "(a) $t_{1/2, A} = \\dfrac{2m\\ln 2}{b} \\implies b = \\dfrac{2 \\times 0.5 \\times 0.693}{100} = 6.93 \\times 10^{-3}\\text{ kg s}^{-1}$.",
+      "(b) $t_{1/2, E} = \\dfrac{m\\ln 2}{b} = \\dfrac{0.1 \\times 0.693}{10^{-2}} = 6.93\\text{ s}$."
+     ],
+     "answer": "(a) $b = 6.93 \\times 10^{-3}\\text{ kg s}^{-1}$; (b) $t_{1/2, E} = 6.93\\text{ s}$."
+    }
+   ]
+  },
+  {
+   "id": "forced-oscillations-and-resonance",
+   "title": "Forced Oscillations and Resonance",
+   "summary": "Driven oscillations, transient vs steady state, steady-state amplitude, resonance curves, and Barton's pendulums.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Pre-2023 NCERT Section 14.10. Removed from rationalised NCERT and omitted from current JEE Main and NMC NEET-UG bullet lists, though tested in older PYQs and helpful background for acoustic resonance in Waves."
+    },
+    {
+     "type": "text",
+     "text": "When an external periodic driving force $F(t) = F_0\\cos(\\omega_d t)$ acts on a damped oscillator, the motion is a **forced (driven) oscillation** governed by $m\\dfrac{d^2x}{dt^2} + b\\dfrac{dx}{dt} + kx = F_0\\cos(\\omega_d t)$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Transient state",
+      "points": [
+       "Present right after the driver starts",
+       "Includes natural-frequency ($\\omega_0$) oscillations",
+       "Decays exponentially as $e^{-bt/(2m)}$"
+      ]
+     },
+     "right": {
+      "title": "Steady state",
+      "points": [
+       "After transients die out",
+       "System oscillates **strictly at driving frequency $\\omega_d$**",
+       "$x(t) = A\\cos(\\omega_d t + \\phi)$ with constant $A$"
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Steady-state amplitude",
+     "tex": "\\begin{gathered}A = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega_d^2)^2 + \\left(\\frac{b\\omega_d}{m}\\right)^2}} \\\\[4pt] A_{b\\to 0} = \\frac{F_0}{m|\\omega_0^2 - \\omega_d^2|}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\omega_0",
+       "meaning": "natural angular frequency $\\sqrt{k/m}$",
+       "unit": "$\\text{rad s}^{-1}$"
+      },
+      {
+       "symbol": "\\omega_d",
+       "meaning": "driving angular frequency",
+       "unit": "$\\text{rad s}^{-1}$"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Resonance",
+     "text": "The sharp rise in steady-state amplitude and maximum energy transfer that occurs when the ==driving frequency matches the natural frequency== ($\\omega_d = \\omega_0$, for small damping)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"forced-oscillations-and-resonance-ax\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"55\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#forced-oscillations-and-resonance-ax)\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#forced-oscillations-and-resonance-ax)\"/><line x1=\"215\" y1=\"200\" x2=\"215\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><path d=\"M55,172 C155,168 192,36 215,36 C238,36 275,168 400,194\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\"/><path d=\"M55,172 C145,165 182,96 210,96 C238,96 278,165 400,195\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><path d=\"M55,172 C130,162 168,144 198,144 C232,144 285,168 400,196\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"34\" y=\"34\" font-size=\"15\" fill=\"#0f172a\">A</text><text x=\"388\" y=\"220\" font-size=\"15\" fill=\"#0f172a\">ω_d / ω₀</text><text x=\"208\" y=\"218\" font-size=\"14\" fill=\"#64748b\">1.0</text><text x=\"38\" y=\"216\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"248\" y=\"48\" font-size=\"14\" fill=\"#4f46e5\">Small b</text><text x=\"286\" y=\"102\" font-size=\"14\" fill=\"#059669\">Medium b</text><text x=\"318\" y=\"148\" font-size=\"14\" fill=\"#d97706\">Large b</text></svg>",
+     "caption": "Resonance curve of amplitude $A$ vs $\\omega_d/\\omega_0$ for small, medium, and large damping $b$.",
+     "alt": "Three resonance curves peaking near frequency ratio 1.0, showing taller sharper peak for small damping and flatter peak for large damping."
+    },
+    {
+     "type": "text",
+     "text": "Smaller damping $b$ produces a taller, sharper resonance peak; larger $b$ flattens and broadens the peak. Classic examples include **Barton's pendulums** (only the pendulum whose length equals the driver's resonates strongly), **marching soldiers breaking step** on suspension bridges, and **radio tuning**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"3\"/><path d=\"M40,42 Q220,54 400,42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"100\" y1=\"46\" x2=\"100\" y2=\"126\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"126\" r=\"11\" fill=\"#db2777\"/><line x1=\"180\" y1=\"48\" x2=\"180\" y2=\"95\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"95\" r=\"6\" fill=\"#64748b\"/><line x1=\"250\" y1=\"48\" x2=\"250\" y2=\"128\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"128\" r=\"6\" fill=\"#4f46e5\"/><path d=\"M234,126 A22,22 0 0,0 266,126\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\"/><line x1=\"325\" y1=\"46\" x2=\"325\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"325\" cy=\"156\" r=\"6\" fill=\"#64748b\"/><text x=\"74\" y=\"154\" font-size=\"14\" fill=\"#db2777\">Driver (L)</text><text x=\"212\" y=\"154\" font-size=\"14\" fill=\"#4f46e5\">Resonates (L)</text></svg>",
+     "caption": "Barton's pendulums: the light pendulum matching the driver's length $L$ swings with maximum amplitude.",
+     "alt": "Barton's pendulums hanging from a taut string, showing the pendulum of length L matching the heavy driver resonating strongly."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Do not confuse forced resonance ($\\omega_d \\approx \\omega_0$) with a **slowly oscillating support** ($\\omega_s \\ll \\omega_0$): vertical support oscillation $y_s = A_s\\sin(\\omega_s t)$ modulates $g_{\\text{eff}}$ (see *Effective Gravity, Non-Inertial Frames, Fluids, and Pendulum Clocks*), giving a fractional shift of $\\pm\\dfrac{\\omega_s^2 A_s}{2g}$ from the mean (peak-to-peak relative change $\\dfrac{\\Delta\\omega}{\\omega} = \\dfrac{\\omega_s^2 A_s}{g}$)."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "periodic-and-oscillatory-motion",
+   "label": "Period and angular frequency",
+   "tex": "\\omega = \\frac{2\\pi}{T} = 2\\pi\\nu"
+  },
+  {
+   "section": "periodic-and-oscillatory-motion",
+   "label": "Double-angle SHM identity",
+   "tex": "\\sin^2(\\omega t) = \\frac{1 - \\cos(2\\omega t)}{2}",
+   "note": "SHM with period $T = \\pi/\\omega$"
+  },
+  {
+   "section": "shm-equation-and-phase",
+   "label": "SHM equation",
+   "tex": "x(t) = A\\sin(\\omega t + \\phi_0)"
+  },
+  {
+   "section": "shm-equation-and-phase",
+   "label": "Amplitude from initial state",
+   "tex": "A = \\sqrt{x_0^2 + (v_0/\\omega)^2}",
+   "note": "$\\tan\\phi_0 = \\omega x_0 / v_0$"
+  },
+  {
+   "section": "shm-equation-and-phase",
+   "label": "Three equal-time positions",
+   "tex": "\\cos(\\omega t_0) = \\frac{a + c}{2b}"
+  },
+  {
+   "section": "shm-and-uniform-circular-motion",
+   "label": "UCM reference projection",
+   "tex": "x = A\\cos(\\omega t + \\phi)",
+   "note": "$0 \\to A/2$ in $T/12$; $A/2 \\to A$ in $T/6$; $0 \\to A/\\sqrt{2}$ in $T/8$"
+  },
+  {
+   "section": "shm-and-uniform-circular-motion",
+   "label": "Phase coincidence",
+   "tex": "n_1 T_1 = n_2 T_2"
+  },
+  {
+   "section": "velocity-and-acceleration-in-shm",
+   "label": "Velocity in SHM",
+   "tex": "v = \\pm\\omega\\sqrt{A^2 - x^2}",
+   "note": "$v_{\\max} = \\omega A$ at $x = 0$"
+  },
+  {
+   "section": "velocity-and-acceleration-in-shm",
+   "label": "Acceleration in SHM",
+   "tex": "a = -\\omega^2 x",
+   "note": "$a_{\\max} = \\omega^2 A$ at $x = \\pm A$"
+  },
+  {
+   "section": "velocity-and-acceleration-in-shm",
+   "label": "Two-position period",
+   "tex": "T = 2\\pi\\sqrt{\\frac{x_2^2 - x_1^2}{v_1^2 - v_2^2}}"
+  },
+  {
+   "section": "velocity-and-acceleration-in-shm",
+   "label": "Amplitude from (x, v, a)",
+   "tex": "A = \\sqrt{x^2 + \\frac{v^2|x|}{|a|}}"
+  },
+  {
+   "section": "superposition-of-shms-and-lissajous",
+   "label": "Collinear superposition",
+   "tex": "A_{\\text{net}} = \\sqrt{A_1^2 + A_2^2 + 2A_1 A_2\\cos\\Delta\\phi}",
+   "note": "For $A_0 + A\\sin\\omega t + B\\cos\\omega t$, amplitude is $\\sqrt{A^2+B^2}$"
+  },
+  {
+   "section": "superposition-of-shms-and-lissajous",
+   "label": "Perpendicular SHMs (equal ω)",
+   "tex": "\\frac{x^2}{A^2} + \\frac{y^2}{B^2} - \\frac{2xy}{AB}\\cos\\delta = \\sin^2\\delta"
+  },
+  {
+   "section": "force-law-and-equilibrium-analysis",
+   "label": "SHM force law & period",
+   "tex": "F = -kx = -m\\omega^2 x, \\quad T = 2\\pi\\sqrt{\\frac{m}{k}}"
+  },
+  {
+   "section": "force-law-and-equilibrium-analysis",
+   "label": "Small-oscillation stiffness",
+   "tex": "k_{\\text{eff}} = \\left.\\frac{d^2U}{dx^2}\\right|_{x_0}, \\quad \\omega = \\sqrt{\\frac{k_{\\text{eff}}}{m}}"
+  },
+  {
+   "section": "force-law-and-equilibrium-analysis",
+   "label": "Contact loss on vertical piston",
+   "tex": "\\omega^2 A = g \\Rightarrow f_{\\max} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{A}}"
+  },
+  {
+   "section": "energy-in-shm",
+   "label": "Kinetic & potential energy in SHM",
+   "tex": "K = \\frac{1}{2}k(A^2-x^2), \\quad U = \\frac{1}{2}kx^2, \\quad E = \\frac{1}{2}kA^2"
+  },
+  {
+   "section": "energy-in-shm",
+   "label": "Time vs space averages",
+   "tex": "\\langle K\\rangle_t = \\langle U\\rangle_t = \\frac{E}{2}, \\quad \\langle U\\rangle_x = \\frac{E}{3}, \\quad \\langle K\\rangle_x = \\frac{2E}{3}"
+  },
+  {
+   "section": "spring-mass-systems-basics",
+   "label": "Vertical spring static shift & period",
+   "tex": "y_0 = \\frac{mg}{k}, \\quad T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{y_0}{g}}"
+  },
+  {
+   "section": "spring-mass-systems-basics",
+   "label": "Cutting a spring & heavy spring",
+   "tex": "k_1 = k\\frac{l_1+l_2}{l_1}, \\quad m_{\\text{eff}} = m + \\frac{m_s}{3}"
+  },
+  {
+   "section": "spring-combinations-and-reduced-mass",
+   "label": "Series & parallel springs",
+   "tex": "\\frac{1}{k_{\\text{s}}} = \\frac{1}{k_1}+\\frac{1}{k_2}, \\quad k_{\\text{p}} = k_1+k_2"
+  },
+  {
+   "section": "spring-combinations-and-reduced-mass",
+   "label": "Pulley-spring & two-body reduced mass",
+   "tex": "k_{\\text{eff}} = \\alpha^2 k, \\quad \\mu = \\frac{m_1 m_2}{m_1+m_2}, \\quad \\frac{1}{2}\\mu v_{\\text{rel}}^2 = \\frac{1}{2}k x_{\\max}^2"
+  },
+  {
+   "section": "mass-change-friction-and-variable-shm",
+   "label": "Two-block no-slip limit & rotating disc",
+   "tex": "A_{\\max} = \\frac{\\mu(M+m)g}{k}, \\quad \\omega_{\\text{eff}} = \\sqrt{\\frac{k}{m} - \\omega_{\\text{rot}}^2}"
+  },
+  {
+   "section": "mass-change-friction-and-variable-shm",
+   "label": "Gentle mass change at mean position",
+   "tex": "A_{\\text{add}} = A_1\\sqrt{\\frac{M}{M+m}}, \\quad A_{\\text{detach}} = A_1\\sqrt{\\frac{M_{\\text{rem}}}{M}}"
+  },
+  {
+   "section": "simple-pendulum-and-seconds-pendulum",
+   "label": "Simple pendulum period",
+   "tex": "T = 2\\pi\\sqrt{\\frac{L}{g}}",
+   "note": "Large-angle: $T \\approx T_0(1 + \\theta_0^2/16)$; Second's pendulum: $T = 2\\text{ s}, L \\approx 1\\text{ m}$"
+  },
+  {
+   "section": "simple-pendulum-and-seconds-pendulum",
+   "label": "Maximum tension & KE",
+   "tex": "\\begin{gathered}\\mathcal{T}_{\\max} \\approx mg(1 + \\theta_0^2) \\\\[4pt] K_{\\max} \\approx \\frac{1}{2}mgL\\theta_0^2\\end{gathered}"
+  },
+  {
+   "section": "simple-pendulum-and-seconds-pendulum",
+   "label": "Very long pendulum",
+   "tex": "T = 2\\pi\\sqrt{\\frac{1}{g\\left(\\frac{1}{L} + \\frac{1}{R_E}\\right)}}",
+   "note": "$L \\to \\infty \\implies 84.6\\text{ min}$; $L = R_E \\implies 60\\text{ min}$"
+  },
+  {
+   "section": "simple-pendulum-and-seconds-pendulum",
+   "label": "Experimental error in g",
+   "tex": "\\frac{\\Delta g}{g} = \\frac{\\Delta L}{L} + 2\\frac{\\Delta T}{T} = \\frac{\\Delta L}{L} + 2\\frac{\\Delta t}{t}"
+  },
+  {
+   "section": "pendulum-effective-g-and-clocks",
+   "label": "Effective gravity & clock error",
+   "tex": "\\begin{gathered}T = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}} \\\\[4pt] \\Delta t = \\frac{\\Delta T}{T}\\times 86400\\text{ s/day}\\end{gathered}",
+   "note": "Thermal: $\\Delta T/T = \\frac{1}{2}\\alpha\\Delta\\theta$; Fluid: $g_{\\text{eff}} = g(1 - \\rho_L/\\rho_{\\text{bob}})$"
+  },
+  {
+   "section": "physical-torsional-and-angular-shm",
+   "label": "Physical & torsional pendulum",
+   "tex": "\\begin{gathered}T_{\\text{phys}} = 2\\pi\\sqrt{\\frac{I}{mgd}} \\\\[4pt] T_{\\text{tor}} = 2\\pi\\sqrt{\\frac{I}{C}}\\end{gathered}",
+   "note": "$T_{\\min} = 2\\pi\\sqrt{2k_{\\text{gyr}}/g}$ at $d = k_{\\text{gyr}}$ ($d_1 d_2 = k_{\\text{gyr}}^2$ share equal $T$); Magnetic dipole: $C = MB$"
+  },
+  {
+   "section": "physical-torsional-and-angular-shm",
+   "label": "Rolling SHM & massive pulley",
+   "tex": "T = 2\\pi\\sqrt{\\frac{m + I/R^2}{k}}",
+   "note": "Pure rolling ($I = \\beta mR^2$) or pulley inertia $I_p$ ($T_{\\text{bowl}} = 2\\pi\\sqrt{(1+\\beta)(R_{\\text{bowl}}-r)/g}$)"
+  },
+  {
+   "section": "tunnel-fluid-and-thermodynamic-shm",
+   "label": "Earth tunnel & floating body",
+   "tex": "\\begin{gathered}T_{\\text{tunnel}} = 2\\pi\\sqrt{\\frac{R}{g}} \\\\[4pt] T_{\\text{float}} = 2\\pi\\sqrt{\\frac{m}{\\rho_L A g}}\\end{gathered}",
+   "note": "U-tube: $T = 2\\pi\\sqrt{L/(2g)}$"
+  },
+  {
+   "section": "tunnel-fluid-and-thermodynamic-shm",
+   "label": "Gas piston & electrostatic SHM",
+   "tex": "\\begin{gathered}T_{\\text{adiab}} = 2\\pi\\sqrt{\\frac{MV_0}{\\gamma P_0 A^2}} \\\\[4pt] \\omega_{\\text{axial}} = \\sqrt{\\frac{4 k_e Q q_0}{m a^3}}\\end{gathered}"
+  },
+  {
+   "section": "damped-oscillations",
+   "label": "Damped amplitude & energy",
+   "tex": "\\begin{gathered}A(t) = A_0 e^{-bt/(2m)} \\\\[4pt] E(t) = E_0 e^{-bt/m}\\end{gathered}",
+   "note": "$\\omega' = \\sqrt{\\omega_0^2 - (b/2m)^2}$; $Q = \\omega_0 m/b$"
+  },
+  {
+   "section": "damped-oscillations",
+   "label": "Damped half-lives & decay time",
+   "tex": "t_{1/2,A} = \\frac{2m\\ln 2}{b}, \\quad t_{1/2,E} = \\frac{m\\ln 2}{b}, \\quad \\tau = \\frac{2m}{b}"
+  },
+  {
+   "section": "forced-oscillations-and-resonance",
+   "label": "Forced steady-state amplitude",
+   "tex": "A = \\frac{F_0/m}{\\sqrt{(\\omega_0^2 - \\omega_d^2)^2 + (b\\omega_d/m)^2}}",
+   "note": "Resonance at $\\omega_d = \\omega_0$"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Is $x = a\\sin^2(\\omega t)$ SHM? What is its time period?",
+   "back": "**Yes**, it is SHM about mean $a/2$ with period $T = \\pi/\\omega$ (since $\\sin^2\\omega t = \\frac{1 - \\cos 2\\omega t}{2}$)."
+  },
+  {
+   "front": "Is $\\sin(\\omega t) + \\cos(\\pi\\omega t)$ periodic?",
+   "back": "**No.** The ratio of component periods is $\\pi$ (irrational), so it never repeats."
+  },
+  {
+   "front": "Time taken in SHM from $x = 0$ to $x = A/2$, and from $x = A/2$ to $x = A$?",
+   "back": "$0 \\to A/2$ takes **$T/12$**; $A/2 \\to A$ takes **$T/6$**."
+  },
+  {
+   "front": "What is the phase difference between $x$ and $a$ in SHM?",
+   "back": "**$\\pi$ rad ($180^\\circ$)** ($a = -\\omega^2 x$). $v$ leads $x$ by $\\pi/2$, and $a$ leads $v$ by $\\pi/2$."
+  },
+  {
+   "front": "If a particle in SHM has positions $a, b, c$ at $t_0, 2t_0, 3t_0$, what is $\\cos(\\omega t_0)$?",
+   "back": "$\\cos(\\omega t_0) = \\dfrac{a + c}{2b}$."
+  },
+  {
+   "front": "What is the amplitude of $y = A_0 + A\\sin\\omega t + B\\cos\\omega t$?",
+   "back": "$\\sqrt{A^2 + B^2}$ (independent of the DC offset $A_0$)."
+  },
+  {
+   "front": "Shape of Lissajous figure for $x = A\\sin(\\omega t + \\delta)$, $y = B\\sin\\omega t$ when $\\delta = \\pi/2$?",
+   "back": "An **ellipse** with axes along $x$ and $y$ (a **circle** if $A = B$)."
+  },
+  {
+   "front": "At what displacement is $K = U = E/2$ in SHM?",
+   "back": "At $x = \\pm A/\\sqrt{2}$ (and at $t = T/8$ from $x=0$ or $x=A$)."
+  },
+  {
+   "front": "If a particle executes SHM with frequency $\\nu$, what is the frequency of $K(t)$ and $U(t)$?",
+   "back": "**$2\\nu$** (time period $T/2$)."
+  },
+  {
+   "front": "What are the space averages $\\langle U\\rangle_x$ and $\\langle K\\rangle_x$ over $[-A, A]$?",
+   "back": "$\\langle U\\rangle_x = E/3 = \\frac{1}{6}kA^2$ and $\\langle K\\rangle_x = 2E/3 = \\frac{1}{3}kA^2$."
+  },
+  {
+   "front": "Does the time period of a vertical spring-mass system change on the Moon?",
+   "back": "**No.** Gravity only shifts equilibrium ($y_0 = mg/k$); $T = 2\\pi\\sqrt{m/k}$ is independent of $g$."
+  },
+  {
+   "front": "A spring of constant $k$ is cut into $n$ equal parts. What is the constant of each part?",
+   "back": "**$nk$** (since $kl = \\text{constant}$)."
+  },
+  {
+   "front": "A block sits between two walls with springs $k_1$ and $k_2$. Is this series or parallel?",
+   "back": "**Parallel**: $k_{\\text{eff}} = k_1 + k_2$."
+  },
+  {
+   "front": "Half of mass $M$ detaches gently at the mean position ($x=0$). What is the new amplitude?",
+   "back": "**$A/\\sqrt{2}$** (the remaining half keeps the same speed $v_{\\max}$, so its energy halves)."
+  },
+  {
+   "front": "What is the maximum amplitude $A_{\\max}$ of block $M$ with block $m$ on top (friction $\\mu$) without slipping?",
+   "back": "$A_{\\max} = \\dfrac{\\mu(M+m)g}{k}$."
+  },
+  {
+   "front": "What is the time period of a second's pendulum, and how long does it take to move from one extreme to the other?",
+   "back": "Time period $T = 2\\text{ s}$; it takes $1\\text{ s}$ ($T/2$) to move between extremes."
+  },
+  {
+   "front": "Does a pendulum clock run fast or slow when taken to a high mountain or heated?",
+   "back": "It runs **slow (loses time)** because $T$ increases when $g$ decreases or $L$ increases."
+  },
+  {
+   "front": "What is $g_{\\text{eff}}$ for a pendulum inside a vehicle sliding without friction down an incline of angle $\\alpha$?",
+   "back": "$g_{\\text{eff}} = g\\cos\\alpha$ (equilibrium string is perpendicular to the incline)."
+  },
+  {
+   "front": "At what pivot distance $d$ from the COM is a physical pendulum's time period minimum?",
+   "back": "At $d = k_{\\text{gyr}}$ (radius of gyration about COM), giving $T_{\\min} = 2\\pi\\sqrt{2k_{\\text{gyr}}/g}$."
+  },
+  {
+   "front": "How does the time period of a particle in a frictionless Earth chord tunnel depend on the chord distance $d$?",
+   "back": "It is **independent of $d$** (and mass $m$): $T = 2\\pi\\sqrt{R/g} \\approx 84.6\\text{ min}$."
+  },
+  {
+   "front": "In damped SHM, how does the energy decay rate compare to the amplitude decay rate?",
+   "back": "Energy decays **twice as fast** ($E \\propto e^{-bt/m}$ vs $A \\propto e^{-bt/(2m)}$)."
+  },
+  {
+   "front": "At what frequency does a forced oscillator vibrate in steady state?",
+   "back": "Strictly at the **driving frequency $\\omega_d$**, regardless of its natural frequency $\\omega_0$."
+  },
+  {
+   "front": "What is the effective mass $m_{\\text{eff}}$ for pure rolling SHM or a massive pulley attached to spring $k$?",
+   "back": "$m_{\\text{eff}} = m + I/R^2$ (giving $T = 2\\pi\\sqrt{(m + I/R^2)/k}$, e.g. $3m/2$ for a rolling solid cylinder)."
+  },
+  {
+   "front": "What is the condition for critical damping, and what distinguishes it physically?",
+   "back": "$b = 2\\sqrt{mk}$ ($\\gamma = \\omega_0$); the system returns to equilibrium **fastest without oscillating**."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Periodic & Non-Periodic Functions",
+   "section": "periodic-and-oscillatory-motion",
+   "match": [
+    "non-periodic",
+    "represents? (?:a )?shm",
+    "representing a simple harmonic",
+    "sin\\^?[23]|\\\\sin\\^?[23]",
+    "periodic with time period"
+   ]
+  },
+  {
+   "label": "SHM Equation, Phase & Distance",
+   "section": "shm-equation-and-phase",
+   "match": [
+    "initial phase",
+    "distance covered by a particle undergoing shm",
+    "total distance and displacement",
+    "located at x ?= ?a, b and c",
+    "x\\(0\\) and velocity v\\(0\\)",
+    "initial position.*initial momentum",
+    "amplitude and time period",
+    "come to rest at time.*zero acceleration",
+    "moves with simple harmonic motion.*travels"
+   ]
+  },
+  {
+   "label": "Reference Circle & Time Fractions",
+   "section": "shm-and-uniform-circular-motion",
+   "match": [
+    "projection.*diameter",
+    "time (?:required|taken).*from \\\\?\\(?x ?= ?(?:0|A)",
+    "complete 5/8 oscillations",
+    "pass each other.*opposite directions",
+    "maximum separation between them",
+    "again in phase at the mean position"
+   ]
+  },
+  {
+   "label": "Velocity, Acceleration & Phase Graphs",
+   "section": "velocity-and-acceleration-in-shm",
+   "match": [
+    "maximum acceleration.*maximum velocity",
+    "velocities.*distances x.*and x",
+    "velocity.*as a function of displacement",
+    "4 ?v\\^?2|v\\^\\{?2\\}? ?= ?50",
+    "speed (?:is|was) (?:increased to three times|tripled|trebled)",
+    "phase difference between displacement and acceleration",
+    "magnitude of its velocity.*equal to that of its acceleration",
+    "x ?- ?t graph.*acceleration"
+   ]
+  },
+  {
+   "label": "Superposition of SHMs & Lissajous Figures",
+   "section": "superposition-of-shms-and-lissajous",
+   "match": [
+    "lissajous",
+    "A_?0 ?\\+ ?A ?sin",
+    "sin ?[0-9π\\\\]* ?t ?\\+ ?√3 ?cos|sin ?ω ?t ?\\+ ?cos ?ω ?t",
+    "subjected to two simple harmonic motions",
+    "y_?1 ?= ?a ?sin.*y_?2 ?= ?b ?cos"
+   ]
+  },
+  {
+   "label": "Restoring Force & Equilibrium Potential",
+   "section": "force-law-and-equilibrium-analysis",
+   "match": [
+    "force f ?= ?- ?\\d+ ?x",
+    "force F ?= ?- ?\\d+",
+    "potential energy.*u ?= ?4\\(1 ?- ?cos",
+    "force constant of the bonds",
+    "washer.*piston",
+    "vertical circular hoop",
+    "parabolic path.*position of the particle",
+    "periodic force F ?= ?\\(-"
+   ]
+  },
+  {
+   "label": "Energy in SHM (KE, PE & Graphs)",
+   "section": "energy-in-shm",
+   "match": [
+    "potential and kinetic energies|kinetic energy.*potential energy|potential energy.*kinetic energy",
+    "frequency of its potential energy",
+    "slope of its potential energy",
+    "difference between total energy and potential energy",
+    "ratio of total energy to the kinetic energy",
+    "kinetic energy.*3E/4"
+   ]
+  },
+  {
+   "label": "Spring-Mass Systems & Cut Springs",
+   "section": "spring-mass-systems-basics",
+   "match": [
+    "spring.*stretched by|stretches by.*mm",
+    "cut to half",
+    "smooth inclined plane.*springs",
+    "maximum velocities during oscillations are equal|maximum speeds are the same",
+    "attached to a vertical spring.*y\\(t\\) ?= ?y_?0",
+    "electric field E is applied along the x-direction"
+   ]
+  },
+  {
+   "label": "Spring Combinations & Two-Block Systems",
+   "section": "spring-combinations-and-reduced-mass",
+   "match": [
+    "joined in series|series combination",
+    "spring constants? k_?1 and k_?2|spring constants k and 2 ?k",
+    "two identical springs.*rigid supports|two springs.*connected to mass",
+    "two (?:identical )?blocks.*connected (?:to|by) a spring",
+    "block B.*spring with spring constant"
+   ]
+  },
+  {
+   "label": "Mass Change, Friction & Leaking Box",
+   "section": "mass-change-friction-and-variable-shm",
+   "match": [
+    "sand leaks slowly",
+    "coefficient of friction between the two blocks",
+    "smaller mass.*placed over it|half of the mass.*breaks off",
+    "collides completely inelastically.*repeats",
+    "disc.*rotates.*angular velocity"
+   ]
+  },
+  {
+   "label": "Simple Pendulum & Second's Pendulum",
+   "section": "simple-pendulum-and-seconds-pendulum",
+   "match": [
+    "mass of the bob.*simple pendulum",
+    "second's pendulum",
+    "length \\(l\\) versus square of the time period",
+    "maximum tension in the string",
+    "different spherical bobs of radii",
+    "angular displacements θ_?1 and θ_?2",
+    "bounces back.*angle θ_?1",
+    "accuracy in.*determination of.*g|percentage error.*determination of.*g"
+   ]
+  },
+  {
+   "label": "Effective Gravity, Altitude & Pendulum Clocks",
+   "section": "pendulum-effective-g-and-clocks",
+   "match": [
+    "immersed in.*liquid",
+    "lift accelerates|lift moves upwards",
+    "down an inclined plane",
+    "between the plates of a parallel plate capacitor",
+    "mount everest|top of a mountain|height.*above.*earth|space station",
+    "loses.*a day|gains.*a day|error in time per day",
+    "young's modulus.*wire"
+   ]
+  },
+  {
+   "label": "Physical, Torsional & Magnetic Pendulums",
+   "section": "physical-torsional-and-angular-shm",
+   "match": [
+    "torsional oscillations",
+    "magnetic needle.*oscillations",
+    "circular loop.*magnetic field.*simple harmonic",
+    "uniform disc.*oscillate about the axis",
+    "pivoted at its centre.*springs",
+    "rolls without slipping.*spring|rolling.*bowl"
+   ]
+  },
+  {
+   "label": "Earth Tunnel, Floating Body, Gas Piston & Charge SHM",
+   "section": "tunnel-fluid-and-thermodynamic-shm",
+   "match": [
+    "tunnel is dug",
+    "floating in (?:a pond|water).*oscillat",
+    "freely moving piston",
+    "mid-?point.*(?:fixed charges|stationary particles|electrons)"
+   ]
+  },
+  {
+   "label": "Damped Oscillations",
+   "section": "damped-oscillations",
+   "match": [
+    "damped (?:harmonic )?oscillator",
+    "damping constant",
+    "decay constant",
+    "critically damped|overdamped",
+    "oscillating along with air friction",
+    "average life of the pendulum",
+    "u ?shaped wire.*magnetic field.*oscillation"
+   ]
+  },
+  {
+   "label": "Forced Oscillations & Resonance",
+   "section": "forced-oscillations-and-resonance",
+   "match": [
+    "forced oscillation",
+    "resonance|resonant frequency",
+    "driving frequency"
+   ]
+  }
+ ]
+}

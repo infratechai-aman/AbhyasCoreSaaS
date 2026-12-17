@@ -1,0 +1,2268 @@
+{
+ "chapterId": "integrals",
+ "name": "Integrals",
+ "subject": "Mathematics",
+ "cls": "Class12",
+ "exams": [
+  "JEE"
+ ],
+ "source": "NCERT Mathematics Class 12, Part II, Chapter 7 (Rationalised 2023 Edition)",
+ "intro": "Integrals develops both indefinite integration (antiderivatives and systematic techniques to reverse differentiation) and definite integration (evaluating signed areas, exploiting symmetry, and differentiating under integral signs). It is one of the highest-weightage calculus chapters in JEE Main and forms the direct foundation for Application of Integrals and Differential Equations.",
+ "readMinutes": 105,
+ "sections": [
+  {
+   "id": "antiderivatives-and-properties",
+   "title": "Antiderivatives, Standard Integrals & Linearity",
+   "summary": "Antiderivatives, geometric meaning of C, standard integrals, linearity, and initial-condition problems.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Antiderivative (Primitive)",
+     "text": "A function $F(x)$ is an **antiderivative** of $f(x)$ on an interval $I$ if $F'(x) = f(x)$ for all $x \\in I$. The ==indefinite integral== is the family of all antiderivatives: $\\int f(x)\\,dx = F(x) + C$."
+    },
+    {
+     "type": "text",
+     "text": "Here $f(x)$ is the **integrand**, $x$ is the **variable of integration**, and $C$ is an arbitrary **constant of integration** (any real number). Because $\\frac{d}{dx}(C) = 0$, adding any constant to $F(x)$ leaves its derivative unchanged."
+    },
+    {
+     "type": "text",
+     "text": "Geometrically, $y = F(x) + C$ represents a **family of parallel curves** obtained by shifting $y = F(x)$ vertically. At any fixed $x$, every curve in the family has the ==same tangent slope== $F'(x) = f(x)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"antiderivatives-and-properties-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker></defs><line x1=\"50\" y1=\"190\" x2=\"415\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#antiderivatives-and-properties-arrow)\" /><line x1=\"230\" y1=\"242\" x2=\"230\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#antiderivatives-and-properties-arrow)\" /><text x=\"424\" y=\"195\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"238\" y=\"28\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"214\" y=\"207\" font-size=\"14\" fill=\"#64748b\">O</text><path d=\"M 100,70 Q 230,230 360,70\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 100,110 Q 230,270 360,110\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 100,150 Q 230,310 360,150\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"295\" y1=\"115\" x2=\"295\" y2=\"225\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><line x1=\"266\" y1=\"148\" x2=\"324\" y2=\"112\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"266\" y1=\"188\" x2=\"324\" y2=\"152\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"266\" y1=\"228\" x2=\"324\" y2=\"192\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"295\" cy=\"130\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"295\" cy=\"170\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"295\" cy=\"210\" r=\"3.5\" fill=\"#db2777\" /><text x=\"92\" y=\"74\" font-size=\"14\" text-anchor=\"end\" fill=\"#4f46e5\">C = 1</text><text x=\"92\" y=\"114\" font-size=\"14\" text-anchor=\"end\" fill=\"#059669\">C = 0</text><text x=\"92\" y=\"154\" font-size=\"14\" text-anchor=\"end\" fill=\"#d97706\">C = -1</text><text x=\"295\" y=\"245\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">x = 1</text><text x=\"336\" y=\"214\" font-size=\"14\" fill=\"#db2777\">equal slopes</text></svg>",
+     "caption": "Family of parallel curves y = x^2/2 + C for C = -1, 0, 1. At x = 1, all three tangents have the same slope.",
+     "alt": "Three vertically shifted parabolas y = x^2/2 + C with parallel tangent segments at x = 1"
+    },
+    {
+     "type": "table",
+     "caption": "Standard elementary indefinite integrals (C is the constant of integration).",
+     "head": [
+      "$f(x)$",
+      "$\\int f(x)\\,dx$",
+      "$f(x)$",
+      "$\\int f(x)\\,dx$"
+     ],
+     "rows": [
+      [
+       "$x^n\\ (n\\neq -1)$",
+       "$\\dfrac{x^{n+1}}{n+1}+C$",
+       "$1$",
+       "$x+C$"
+      ],
+      [
+       "$\\dfrac{1}{x}$",
+       "$\\ln|x|+C$",
+       "$e^x$",
+       "$e^x+C$"
+      ],
+      [
+       "$a^x\\ (a>0,a\\neq 1)$",
+       "$\\dfrac{a^x}{\\ln a}+C$",
+       "$\\sin x$",
+       "$-\\cos x+C$"
+      ],
+      [
+       "$\\cos x$",
+       "$\\sin x+C$",
+       "$\\sec^2 x$",
+       "$\\tan x+C$"
+      ],
+      [
+       "$\\operatorname{cosec}^2 x$",
+       "$-\\cot x+C$",
+       "$\\sec x\\tan x$",
+       "$\\sec x+C$"
+      ],
+      [
+       "$\\operatorname{cosec} x\\cot x$",
+       "$-\\operatorname{cosec} x+C$",
+       "$\\dfrac{1}{\\sqrt{1-x^2}}$",
+       "$\\sin^{-1}x+C$"
+      ],
+      [
+       "$\\dfrac{1}{1+x^2}$",
+       "$\\tan^{-1}x+C$",
+       "$\\dfrac{1}{x\\sqrt{x^2-1}}$",
+       "$\\sec^{-1}|x|+C$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Note: In the last entry, $\\frac{d}{dx}(\\sec^{-1}x) = \\frac{1}{|x|\\sqrt{x^2-1}}$, so $\\int \\frac{dx}{x\\sqrt{x^2-1}} = \\sec^{-1}|x| + C$ (which equals $\\sec^{-1}x + C$ for $x > 1$ as written in NCERT, and $-\\sec^{-1}x + C$ for $x < -1$)."
+    },
+    {
+     "type": "formula",
+     "label": "Fundamental properties and linearity",
+     "tex": "\\begin{gathered} \\frac{d}{dx}\\!\\left(\\int f(x)\\,dx\\right) = f(x) \\\\[4pt] \\int f'(x)\\,dx = f(x) + C \\\\[4pt] \\int [af(x)+bg(x)]\\,dx \\\\ = a\\int f(x)\\,dx + b\\int g(x)\\,dx \\end{gathered}",
+     "note": "Differentiation and integration are inverse operations up to an additive constant $C$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Differentiation",
+      "points": [
+       "Gives a **unique** function $f'(x)$",
+       "Every elementary differentiable function has an elementary derivative",
+       "Defined locally at a point $x$"
+      ]
+     },
+     "right": {
+      "title": "Integration",
+      "points": [
+       "Gives a **family** $F(x)+C$, unique up to $C$",
+       "Some elementary functions (e.g. $e^{x^2}$) have no elementary antiderivative",
+       "Defined on an interval; disconnected branches can take different constants"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "**Algebraic pre-simplification** turns unfamiliar fractions into standard power terms before integrating: divide polynomials or radicals term-by-term, rationalise simple denominators like $\\frac{1}{\\sqrt{x+1}+\\sqrt{x}}$, and rewrite $e^{k\\ln(ax)} = (ax)^k$ ($ax>0$)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "When $f''(x) = g''(x)$ on $\\mathbb{R}$, integrating twice gives $f(x) - g(x) = ax + b$. Two conditions (such as $f'(1), g'(1)$ and $f(2), g(2)$) fix $a$ and $b$ immediately. If limits $\\int_a^b f(x)\\,dx$ appear, evaluate $F(b) - F(a)$ (see *Definite Integral & Fundamental Theorem of Calculus*)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Three classic traps: (1) omitting $|x|$ in $\\ln|x|$ for $\\int \\frac{1}{x}\\,dx$; (2) applying $\\frac{x^{n+1}}{n+1}$ when $n = -1$; (3) treating $C$ as identical across disconnected domain branches such as $x < 0$ and $x > 0$."
+    },
+    {
+     "type": "example",
+     "title": "Exponent simplification before integrating",
+     "question": "Evaluate $I = \\int \\frac{e^{3\\ln(2x)} + 6e^{2\\ln(2x)}}{e^{4\\ln x} + 2e^{3\\ln x} - 3e^{2\\ln x}}\\,dx$ for $x > 0$, $x \\neq 1$.",
+     "steps": [
+      "Use $e^{k\\ln u} = u^k$: $e^{3\\ln(2x)} = 8x^3$, $e^{2\\ln(2x)} = 4x^2$, and the denominator terms become $x^4$, $2x^3$, $3x^2$.",
+      "Factor numerator and denominator: $$\\begin{aligned} I &= \\int \\frac{8x^3 + 24x^2}{x^4 + 2x^3 - 3x^2}\\,dx \\\\ &= \\int \\frac{8x^2(x+3)}{x^2(x+3)(x-1)}\\,dx \\end{aligned}$$",
+      "Cancel $x^2(x+3)$ (valid for $x > 0$): $$I = \\int \\frac{8}{x-1}\\,dx = 8\\ln|x-1| + C$$"
+     ],
+     "answer": "$8\\ln|x-1| + C$"
+    },
+    {
+     "type": "example",
+     "title": "Particular antiderivative from initial conditions",
+     "question": "Let $f, g$ be twice differentiable on $\\mathbb{R}$ with $f''(x) = g''(x)$, $f'(1) = 6$, $g'(1) = 2$, $f(2) = 7$, and $g(2) = 3$. Find $f(15) - g(15)$.",
+     "steps": [
+      "Set $h(x) = f(x) - g(x)$. Then $h''(x) = 0$, so $h'(x) = c_1$.",
+      "Use $x = 1$: $c_1 = h'(1) = 6 - 2 = 4$.",
+      "Integrate again: $h(x) = 4x + c_2$.",
+      "Use $x = 2$: $h(2) = 7 - 3 = 4 \\implies 8 + c_2 = 4 \\implies c_2 = -4$.",
+      "Hence $f(15) - g(15) = 4(15) - 4 = 56$."
+     ],
+     "answer": "$56$"
+    }
+   ]
+  },
+  {
+   "id": "integration-by-substitution",
+   "title": "Integration by Substitution & Exact-Derivative Patterns",
+   "summary": "Substitution method, trig-log formulas, power-factoring tricks, and exact-derivative recognition.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When an integrand contains a composite function $f(g(x))$ alongside $g'(x)$, set $t = g(x)$ so that $dt = g'(x)\\,dx$. This turns $\\int f(g(x))g'(x)\\,dx$ into the simpler integral $\\int f(t)\\,dt$."
+    },
+    {
+     "type": "formula",
+     "label": "Linear substitution and chain-rule scaling",
+     "tex": "\\begin{gathered} \\int f(ax+b)\\,dx = \\frac{1}{a}F(ax+b) + C \\\\[4pt] \\int x^{n-1}f(x^n)\\,dx = \\frac{1}{n}\\int f(t)\\,dt \\end{gathered}",
+     "where": [
+      {
+       "symbol": "t",
+       "meaning": "$x^n$ in the second formula",
+       "unit": ""
+      }
+     ],
+     "note": "Here $F'(x) = f(x)$ and $a \\neq 0$, $n \\neq 0$."
+    },
+    {
+     "type": "formula",
+     "label": "Three standard substitution corollaries",
+     "tex": "\\begin{gathered} \\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C \\\\[4pt] \\int [f(x)]^n f'(x)\\,dx = \\frac{[f(x)]^{n+1}}{n+1} + C \\\\[4pt] \\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx = 2\\sqrt{f(x)} + C \\end{gathered}",
+     "note": "In the second formula, $n \\neq -1$."
+    },
+    {
+     "type": "table",
+     "caption": "Four fundamental trigonometric-logarithmic integrals derived by substitution.",
+     "head": [
+      "Integral",
+      "Result",
+      "Alternate form"
+     ],
+     "rows": [
+      [
+       "$\\int \\tan x\\,dx$",
+       "$\\ln|\\sec x| + C$",
+       "$-\\ln|\\cos x| + C$"
+      ],
+      [
+       "$\\int \\cot x\\,dx$",
+       "$\\ln|\\sin x| + C$",
+       "$-\\ln|\\operatorname{cosec} x| + C$"
+      ],
+      [
+       "$\\int \\sec x\\,dx$",
+       "$\\ln|\\sec x + \\tan x| + C$",
+       "$\\ln|\\tan(\\frac{\\pi}{4}+\\frac{x}{2})| + C$"
+      ],
+      [
+       "$\\int \\operatorname{cosec} x\\,dx$",
+       "$\\ln|\\operatorname{cosec} x - \\cot x| + C$",
+       "$\\ln|\\tan\\frac{x}{2}| + C$"
+      ]
+     ]
+    },
+    {
+     "type": "panels",
+     "title": "High-yield coaching substitution patterns",
+     "items": [
+      {
+       "title": "Factor out x^r",
+       "icon": "calculator",
+       "points": [
+        "For $\\int \\frac{dx}{x(x^n+1)}$, multiply num & den by $x^{n-1}$ and set $t = x^n$",
+        "For $\\int \\frac{ax^m+bx^n}{(cx^p+dx^q+e)^k}\\,dx$, pull $x^r$ out of the bracket so the remaining derivative matches the numerator"
+       ]
+      },
+      {
+       "title": "Exact derivatives",
+       "icon": "eye",
+       "points": [
+        "Spot quotient/product derivatives: $\\frac{d}{dx}(\\frac{f}{g})$ or $\\frac{d}{dx}(x\\tan x+1)^{-1} = -\\frac{x\\sec^2 x+\\tan x}{(x\\tan x+1)^2}$",
+        "Use $\\frac{d}{dx}(\\frac{x}{a})^x = (\\frac{x}{a})^x \\ln(\\frac{ex}{a})$"
+       ]
+      },
+      {
+       "title": "Radical conjugates",
+       "icon": "zap",
+       "points": [
+        "Use $(\\sqrt{1+x^2}+x)(\\sqrt{1+x^2}-x)=1$ to combine powers",
+        "Then set $t = \\sqrt{1+x^2}+x$, so $2x = t - t^{-1}$ and $dx = \\frac{1}{2}(1+t^{-2})\\,dt$"
+       ]
+      },
+      {
+       "title": "Functional reduction",
+       "icon": "flask",
+       "points": [
+        "If $f(\\frac{ax+b}{cx+d}) = g(x)$ is given, invert the Möbius map first to find $f(x)$ explicitly",
+        "Then integrate $f(x)$ using standard rules or substitution"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not forget the $\\frac{dt}{g'(x)}$ factor when changing $dx$. Also remember $\\sqrt{x^2} = |x|$ when pulling $x^2$ out of a square root: check whether $x > 0$ or $x < 0$ is specified before dropping absolute-value bars."
+    },
+    {
+     "type": "example",
+     "title": "Factoring out the highest power of x",
+     "question": "Evaluate $I = \\int \\frac{4x^7 + 6x^5}{(x^2 + 1 + 2x^6)^2}\\,dx$ for $x > 0$.",
+     "steps": [
+      "Factor $x^6$ from the bracket inside the square: $(x^2 + 1 + 2x^6)^2 = x^{12}(x^{-4} + x^{-6} + 2)^2$.",
+      "Divide numerator and denominator by $x^{12}$: $$I = \\int \\frac{4x^{-5} + 6x^{-7}}{(x^{-4} + x^{-6} + 2)^2}\\,dx$$",
+      "Set $t = x^{-4} + x^{-6} + 2$, so $dt = (-4x^{-5} - 6x^{-7})\\,dx$.",
+      "Integrate: $$I = -\\int \\frac{dt}{t^2} = \\frac{1}{t} + C = \\frac{x^6}{x^2 + 1 + 2x^6} + C$$"
+     ],
+     "answer": "$\\dfrac{x^6}{x^2 + 1 + 2x^6} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Radical conjugate substitution",
+     "question": "Evaluate $I = \\int \\frac{(\\sqrt{1+x^2}+x)^5}{(\\sqrt{1+x^2}-x)^4}\\,dx$.",
+     "steps": [
+      "Since $(\\sqrt{1+x^2}+x)(\\sqrt{1+x^2}-x) = 1$, replace $(\\sqrt{1+x^2}-x)^{-4}$ by $(\\sqrt{1+x^2}+x)^4$: $$I = \\int (\\sqrt{1+x^2}+x)^9\\,dx$$",
+      "Let $t = \\sqrt{1+x^2}+x$. Then $t^{-1} = \\sqrt{1+x^2}-x$, so $2x = t - t^{-1}$ and $dx = \\frac{1}{2}(1+t^{-2})\\,dt$.",
+      "Integrate: $$\\begin{aligned} I &= \\frac{1}{2}\\int (t^9 + t^7)\\,dt \\\\ &= \\frac{t^{10}}{20} + \\frac{t^8}{16} + C \\end{aligned}$$"
+     ],
+     "answer": "$\\dfrac{(\\sqrt{1+x^2}+x)^{10}}{20} + \\dfrac{(\\sqrt{1+x^2}+x)^8}{16} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Exponential exact-derivative recognition",
+     "question": "Evaluate $I = \\int \\left[\\left(\\frac{x}{3}\\right)^x + \\left(\\frac{3}{x}\\right)^x\\right]\\ln\\left(\\frac{ex}{3}\\right)\\,dx$ for $x > 0$.",
+     "steps": [
+      "Differentiate $u = (x/3)^x = e^{x\\ln(x/3)}$: $$u' = \\left(\\frac{x}{3}\\right)^x \\left(\\ln\\frac{x}{3} + 1\\right) = \\left(\\frac{x}{3}\\right)^x \\ln\\left(\\frac{ex}{3}\\right)$$",
+      "Differentiate $v = (3/x)^x = e^{-x\\ln(x/3)}$: $$v' = -\\left(\\frac{3}{x}\\right)^x \\ln\\left(\\frac{ex}{3}\\right)$$",
+      "Thus the integrand is $u' - v'$, so $I = u - v + C$."
+     ],
+     "answer": "$\\left(\\dfrac{x}{3}\\right)^x - \\left(\\dfrac{3}{x}\\right)^x + C$"
+    }
+   ]
+  },
+  {
+   "id": "trigonometric-integrals",
+   "title": "Trigonometric Identities & Rational Trigonometric Forms",
+   "summary": "Power reductions, sin^m cos^n rules, Weierstrass substitution, and linear/quadratic trig fractions.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Power-reduction identities for even and odd powers",
+     "tex": "\\begin{gathered} \\sin^2 x = \\frac{1 - \\cos 2x}{2} \\\\[4pt] \\cos^2 x = \\frac{1 + \\cos 2x}{2} \\\\[4pt] \\sin^3 x = \\frac{3\\sin x - \\sin 3x}{4} \\\\[4pt] \\cos^3 x = \\frac{3\\cos x + \\cos 3x}{4} \\end{gathered}",
+     "note": "For $\\sin^4 x$ and $\\cos^4 x$, square $\\sin^2 x$ or $\\cos^2 x$ and apply $\\cos^2 2x = \\frac{1+\\cos 4x}{2}$."
+    },
+    {
+     "type": "formula",
+     "label": "Product-to-sum identities",
+     "tex": "\\begin{gathered} 2\\sin A\\cos B = \\sin(A+B) + \\sin(A-B) \\\\[4pt] 2\\cos A\\sin B = \\sin(A+B) - \\sin(A-B) \\\\[4pt] 2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B) \\\\[4pt] 2\\sin A\\sin B = \\cos(A-B) - \\cos(A+B) \\end{gathered}",
+     "note": "For $\\frac{\\sin(2nx)}{\\sin x}$, expand telescopically as $2(\\cos x + \\cos 3x + \\dots + \\cos(2n-1)x)$."
+    },
+    {
+     "type": "panels",
+     "title": "Strategy for sin^m x cos^n x",
+     "items": [
+      {
+       "title": "Odd m (sin)",
+       "icon": "sun",
+       "points": [
+        "Save one $\\sin x\\,dx$",
+        "Convert remaining even power of $\\sin x$ via $\\sin^2 x = 1 - \\cos^2 x$",
+        "Substitute $t = \\cos x$"
+       ]
+      },
+      {
+       "title": "Odd n (cos)",
+       "icon": "droplet",
+       "points": [
+        "Save one $\\cos x\\,dx$",
+        "Convert remaining even power of $\\cos x$ via $\\cos^2 x = 1 - \\sin^2 x$",
+        "Substitute $t = \\sin x$"
+       ]
+      },
+      {
+       "title": "Both m, n even > 0",
+       "icon": "gauge",
+       "points": [
+        "Reduce using $\\sin^2 x$, $\\cos^2 x$, and $\\sin x\\cos x = \\frac{1}{2}\\sin 2x$",
+        "Repeat until only first-degree cosines remain"
+       ]
+      },
+      {
+       "title": "m + n even negative",
+       "icon": "magnet",
+       "points": [
+        "Applies to $\\sin^m x\\cos^n x$ when $m+n = -2k$ ($k \\in \\mathbb{N}$), e.g. $\\sec^{2/3}x\\operatorname{cosec}^{4/3}x$",
+        "Write in fraction form and divide num & den by $\\cos^{-(m+n)} x$ (equivalently $\\sin^m x\\cos^n x = \\tan^m x\\sec^{-(m+n)}x$), then set $t = \\tan x$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Argument-shifting and $\\cot/\\tan$ tricks:** for $\\int \\frac{\\sin(x-a)}{\\sin(x-b)}\\,dx$, write $x-a = (x-b)+(b-a)$ and expand. Use $\\cot A\\cot B + 1 = \\frac{\\cos(A-B)}{\\sin A\\sin B}$ to collapse products like $\\cot(x-\\frac{\\pi}{3})\\cot(x+\\frac{\\pi}{3})+1$. Also remember $\\sqrt{1 \\pm \\sin 2x} = |\\sin x \\pm \\cos x|$."
+    },
+    {
+     "type": "formula",
+     "label": "Universal Weierstrass substitution t = tan(x/2)",
+     "tex": "\\begin{gathered} \\sin x = \\frac{2t}{1+t^2}, \\quad \\cos x = \\frac{1-t^2}{1+t^2} \\\\[4pt] dx = \\frac{2\\,dt}{1+t^2} \\end{gathered}",
+     "note": "Converts any rational function of $\\sin x$ and $\\cos x$, such as $\\int \\frac{dx}{a+b\\sin x+c\\cos x}$, into a rational function of $t$."
+    },
+    {
+     "type": "text",
+     "text": "For **linear trig over linear trig**, $\\int \\frac{a\\sin x+b\\cos x+c}{p\\sin x+q\\cos x+r}\\,dx$, write $\\text{Num} = A(\\text{Den}) + B(\\text{Den}') + C$ and match coefficients of $\\sin x$, $\\cos x$, and the constant. For **quadratic trig denominators**, $\\int \\frac{dx}{a\\sin^2 x+b\\cos^2 x+c\\sin x\\cos x+d}$, divide numerator and denominator by $\\cos^2 x$ (replacing $d\\sec^2 x$ by $d(1+\\tan^2 x)$) and substitute $t = \\tan x$."
+    },
+    {
+     "type": "formula",
+     "label": "Auxiliary-angle shortcut and definite quadratic trig integral",
+     "tex": "\\begin{gathered} \\int \\frac{dx}{a\\sin x + b\\cos x} = \\frac{1}{\\sqrt{a^2+b^2}}\\ln\\left|\\tan\\!\\left(\\frac{x+\\alpha}{2}\\right)\\right| + C \\\\[4pt] \\int_0^{\\pi/2} \\frac{dx}{a^2\\cos^2 x + b^2\\sin^2 x} = \\frac{\\pi}{2ab} \\qquad (a,b > 0) \\end{gathered}",
+     "where": [
+      {
+       "symbol": "α",
+       "meaning": "auxiliary angle satisfying $\\cos\\alpha = \\frac{a}{\\sqrt{a^2+b^2}}$ and $\\sin\\alpha = \\frac{b}{\\sqrt{a^2+b^2}}$"
+      }
+     ],
+     "note": "In the second identity, substituting $t = \\tan x$ on $[0, \\pi/2)$ converts the integral to $\\int_0^\\infty \\frac{dt}{a^2 + b^2 t^2}$. By Queen's property, $\\int_0^\\pi \\frac{dx}{a^2\\cos^2 x + b^2\\sin^2 x} = \\frac{\\pi}{ab}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch two traps: (1) when simplifying $\\sqrt{1 \\pm \\sin 2x} = |\\sin x \\pm \\cos x|$, check the quadrant of $x$ to pick the correct sign; (2) in $t = \\tan(x/2)$, never forget the factor $\\frac{2}{1+t^2}$ in $dx$."
+    },
+    {
+     "type": "example",
+     "title": "Negative even degree with tan x substitution",
+     "question": "Evaluate $I = \\int \\frac{\\cos^2 x \\sin^2 x}{(\\cos^3 x + \\sin^3 x)^2}\\,dx$.",
+     "steps": [
+      "The net degree in $\\sin x, \\cos x$ is $4 - 6 = -2$ (even negative). Divide numerator and denominator by $\\cos^6 x$:",
+      "$$I = \\int \\frac{\\tan^2 x \\sec^2 x}{(1 + \\tan^3 x)^2}\\,dx$$",
+      "Set $t = 1 + \\tan^3 x$, so $dt = 3\\tan^2 x\\sec^2 x\\,dx$.",
+      "Integrate: $$I = \\frac{1}{3}\\int \\frac{dt}{t^2} = -\\frac{1}{3(1 + \\tan^3 x)} + C$$"
+     ],
+     "answer": "$-\\dfrac{1}{3(1 + \\tan^3 x)} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Linear trigonometric fraction",
+     "question": "Evaluate $I = \\int \\frac{3 - \\tan x}{2 + \\tan x}\\,dx$.",
+     "steps": [
+      "Rewrite in terms of $\\sin x$ and $\\cos x$: $I = \\int \\frac{3\\cos x - \\sin x}{2\\cos x + \\sin x}\\,dx$.",
+      "Express $3\\cos x - \\sin x = A(2\\cos x + \\sin x) + B(-2\\sin x + \\cos x)$.",
+      "Equate coefficients: $2A + B = 3$ and $A - 2B = -1$, giving $A = 1$, $B = 1$.",
+      "Integrate term by term: $$I = \\int \\left(1 + \\frac{-2\\sin x + \\cos x}{2\\cos x + \\sin x}\\right)dx$$"
+     ],
+     "answer": "$x + \\ln|2\\cos x + \\sin x| + C$"
+    },
+    {
+     "type": "example",
+     "title": "Weierstrass substitution",
+     "question": "Evaluate $I = \\int \\frac{dx}{5 + 3\\sin x + 4\\cos x}$.",
+     "steps": [
+      "Substitute $t = \\tan(x/2)$: $$I = \\int \\frac{2\\,dt}{5(1+t^2) + 3(2t) + 4(1-t^2)}$$",
+      "Simplify the denominator: $5 + 5t^2 + 6t + 4 - 4t^2 = t^2 + 6t + 9 = (t+3)^2$.",
+      "Integrate: $$I = \\int \\frac{2\\,dt}{(t+3)^2} = -\\frac{2}{t+3} + C$$"
+     ],
+     "answer": "$-\\dfrac{2}{\\tan(x/2) + 3} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Quadratic trigonometric denominator",
+     "question": "Evaluate $I = \\int_0^{\\pi/2} \\frac{dx}{4\\cos^2 x + 9\\sin^2 x}$.",
+     "steps": [
+      "Divide numerator and denominator by $\\cos^2 x$ on $[0, \\pi/2)$: $$I = \\int_0^{\\pi/2} \\frac{\\sec^2 x\\,dx}{4 + 9\\tan^2 x}$$",
+      "Put $t = \\tan x$, so $dt = \\sec^2 x\\,dx$; as $x$ goes from $0$ to $\\pi/2^-$, $t$ goes from $0$ to $\\infty$.",
+      "$$I = \\frac{1}{9}\\int_0^\\infty \\frac{dt}{t^2 + (2/3)^2} = \\frac{1}{9}\\cdot\\frac{3}{2}\\left[\\tan^{-1}\\!\\left(\\frac{3t}{2}\\right)\\right]_0^\\infty = \\frac{1}{6}\\cdot\\frac{\\pi}{2}$$"
+     ],
+     "answer": "$\\dfrac{\\pi}{12}$"
+    }
+   ]
+  },
+  {
+   "id": "standard-quadratic-integrals",
+   "title": "Six Standard Quadratic Forms & Linear-over-Quadratic",
+   "summary": "The 6 NCERT standard quadratic forms, completing the square, linear-over-quadratic, and higher radical powers.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "NCERT Section 7.4 establishes **six standard quadratic integrals**. The first two are proved by splitting $\\frac{1}{x^2-a^2} = \\frac{1}{2a}\\left(\\frac{1}{x-a} - \\frac{1}{x+a}\\right)$; the third uses $x = a\\tan\\theta$; the last three use $x = a\\sec\\theta$, $x = a\\sin\\theta$, and $x = a\\tan\\theta$ respectively."
+    },
+    {
+     "type": "table",
+     "caption": "The six standard NCERT 7.4 quadratic integrals (a > 0).",
+     "head": [
+      "Integral",
+      "Antiderivative"
+     ],
+     "rows": [
+      [
+       "$\\int \\dfrac{dx}{x^2 - a^2}$",
+       "$\\dfrac{1}{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right| + C$"
+      ],
+      [
+       "$\\int \\dfrac{dx}{a^2 - x^2}$",
+       "$\\dfrac{1}{2a}\\ln\\left|\\dfrac{a+x}{a-x}\\right| + C$"
+      ],
+      [
+       "$\\int \\dfrac{dx}{x^2 + a^2}$",
+       "$\\dfrac{1}{a}\\tan^{-1}\\left(\\dfrac{x}{a}\\right) + C$"
+      ],
+      [
+       "$\\int \\dfrac{dx}{\\sqrt{x^2 - a^2}}$",
+       "$\\ln\\left|x + \\sqrt{x^2 - a^2}\\right| + C$"
+      ],
+      [
+       "$\\int \\dfrac{dx}{\\sqrt{a^2 - x^2}}$",
+       "$\\sin^{-1}\\left(\\dfrac{x}{a}\\right) + C$"
+      ],
+      [
+       "$\\int \\dfrac{dx}{\\sqrt{x^2 + a^2}}$",
+       "$\\ln\\left|x + \\sqrt{x^2 + a^2}\\right| + C$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Completing the square** reduces $\\int \\frac{dx}{ax^2+bx+c}$ and $\\int \\frac{dx}{\\sqrt{ax^2+bx+c}}$ to one of the six forms above. For $\\int \\frac{dx}{ax^2+bx+c}$, factor out $a$ and write $x^2 + \\frac{b}{a}x + \\frac{c}{a} = \\left(x + \\frac{b}{2a}\\right)^2 \\pm k^2$. For $\\int \\frac{dx}{\\sqrt{ax^2+bx+c}}$, factor out $\\sqrt{|a|}$: if $a > 0$, you obtain $\\left(x + \\frac{b}{2a}\\right)^2 \\pm k^2$ inside the radical; if $a < 0$, keep the minus sign inside so the radical becomes $\\sqrt{k^2 - \\left(x + \\frac{b}{2a}\\right)^2}$."
+    },
+    {
+     "type": "formula",
+     "label": "Linear over quadratic decomposition",
+     "tex": "px + q = A(2ax + b) + B",
+     "where": [
+      {
+       "symbol": "A",
+       "meaning": "$\\dfrac{p}{2a}$",
+       "unit": ""
+      },
+      {
+       "symbol": "B",
+       "meaning": "$q - \\dfrac{pb}{2a}$",
+       "unit": ""
+      }
+     ],
+     "note": "Splits $\\int \\frac{px+q}{ax^2+bx+c}\\,dx$ or $\\int \\frac{px+q}{\\sqrt{ax^2+bx+c}}\\,dx$ into a direct $\\ln$/$\\sqrt{\\cdot}$ integral plus a standard quadratic form."
+    },
+    {
+     "type": "text",
+     "text": "For **linear over $\\sqrt{\\text{linear}}$**, $\\int \\frac{px+q}{\\sqrt{ax+b}}\\,dx$, substitute $t = \\sqrt{ax+b}$ ($x = \\frac{t^2-b}{a}$). For **quadratic over $\\sqrt{\\text{quadratic}}$**, write $px^2+qx+r = A(ax^2+bx+c) + B(2ax+b) + D$ (for $\\int \\sqrt{ax^2+bx+c}\\,dx$, see *e^x[f(x)+f'(x)], Cancellation Technique & Three Radical Forms*). For **trig-wrapped quadratic radicals** like $\\frac{(2x+b)\\cos\\sqrt{x^2+bx+c}}{\\sqrt{x^2+bx+c}}$, set $t = \\sqrt{x^2+bx+c}$."
+    },
+    {
+     "type": "text",
+     "text": "For **higher powers of an irreducible quadratic**, $\\int \\frac{dx}{(ax^2+bx+c)^{3/2}}$, complete the square to $(x+h)^2 + k^2$ and substitute $x + h = k\\tan\\theta$ (or $k\\sec\\theta$ / $k\\sin\\theta$ for differences of squares). To evaluate $\\int \\frac{dx}{1 - 2a\\cos x + a^2}$, use $t = \\tan(x/2)$, which reduces it to $\\int \\frac{2\\,dt}{(1-a)^2 + (1+a)^2 t^2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not swap $\\ln\\left|\\frac{x-a}{x+a}\\right|$ (for $x^2-a^2$) with $\\ln\\left|\\frac{a+x}{a-x}\\right|$ (for $a^2-x^2$). When $a < 0$ in $\\sqrt{ax^2+bx+c}$, never pull $-1$ out of the square root: factor out $\\sqrt{|a|}$ and keep $k^2 - (x+h)^2$ inside."
+    },
+    {
+     "type": "example",
+     "title": "Linear over square root of quadratic",
+     "question": "Evaluate $I = \\int \\frac{3x + 5}{\\sqrt{x^2 + 2x + 5}}\\,dx$.",
+     "steps": [
+      "Write $3x + 5 = A(2x + 2) + B$. Equating coefficients gives $A = \\frac{3}{2}$ and $B = 2$.",
+      "Split the integral: $$\\begin{aligned} I &= \\frac{3}{2}\\int \\frac{2x+2}{\\sqrt{x^2+2x+5}}\\,dx \\\\ &\\quad + 2\\int \\frac{dx}{\\sqrt{(x+1)^2 + 2^2}} \\end{aligned}$$",
+      "Apply $\\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx = 2\\sqrt{f(x)}$ and the $\\frac{1}{\\sqrt{x^2+a^2}}$ formula."
+     ],
+     "answer": "$3\\sqrt{x^2+2x+5} + 2\\ln\\left|x+1+\\sqrt{x^2+2x+5}\\right| + C$"
+    },
+    {
+     "type": "example",
+     "title": "Trig-wrapped quadratic radical",
+     "question": "Evaluate $I = \\int \\frac{(2x+3)\\sin\\sqrt{(2x+3)^2 + 4}}{\\sqrt{4x^2 + 12x + 13}}\\,dx$.",
+     "steps": [
+      "Notice $4x^2 + 12x + 13 = (2x+3)^2 + 4$.",
+      "Let $t = \\sqrt{(2x+3)^2 + 4}$, so $t^2 = (2x+3)^2 + 4$.",
+      "Differentiate: $2t\\,dt = 4(2x+3)\\,dx \\implies \\frac{2x+3}{t}\\,dx = \\frac{1}{2}\\,dt$.",
+      "Integrate: $I = \\frac{1}{2}\\int \\sin t\\,dt = -\\frac{1}{2}\\cos t + C$."
+     ],
+     "answer": "$-\\dfrac{1}{2}\\cos\\sqrt{4x^2+12x+13} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Irreducible quadratic to the power 3/2",
+     "question": "Evaluate $I = \\int \\frac{dx}{(x^2 - 2x + 5)^{3/2}}$.",
+     "steps": [
+      "Complete the square: $x^2 - 2x + 5 = (x-1)^2 + 2^2$.",
+      "Substitute $x - 1 = 2\\tan\\theta$, so $dx = 2\\sec^2\\theta\\,d\\theta$ and $((x-1)^2 + 4)^{3/2} = 8\\sec^3\\theta$.",
+      "Simplify and integrate: $$I = \\int \\frac{2\\sec^2\\theta}{8\\sec^3\\theta}\\,d\\theta = \\frac{1}{4}\\int \\cos\\theta\\,d\\theta = \\frac{1}{4}\\sin\\theta + C$$",
+      "From $\\tan\\theta = \\frac{x-1}{2}$, we get $\\sin\\theta = \\frac{x-1}{\\sqrt{x^2-2x+5}}$."
+     ],
+     "answer": "$\\dfrac{x-1}{4\\sqrt{x^2-2x+5}} + C$"
+    }
+   ]
+  },
+  {
+   "id": "irrational-and-biquadratic-forms",
+   "title": "Irrational Algebraic & Biquadratic Twin Integrals",
+   "summary": "Biquadratic twin integrals, fractional-exponent pairs with p + q = 2, and the four classical irrational substitutions.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Many algebraic integrals look formidable until a single structural substitution collapses them into a standard quadratic form (see **Six Standard Quadratic Forms & Linear-over-Quadratic**). The key is matching the numerator and denominator structure before choosing the substitution."
+    },
+    {
+     "type": "formula",
+     "label": "Biquadratic twin integrals",
+     "tex": "\\begin{gathered}\\int \\frac{x^2 \\pm a^2}{x^4 + k x^2 + a^4}\\,dx \\\\[4pt] \\text{Divide by } x^2,\\; t = x \\mp \\frac{a^2}{x}\\end{gathered}",
+     "note": "Here $dt = \\left(1 \\pm \\frac{a^2}{x^2}\\right)dx$ and $x^2 + \\frac{a^4}{x^2} = t^2 \\pm 2a^2$. Choose the **opposite sign** in $t$ to match the numerator."
+    },
+    {
+     "type": "text",
+     "text": "To integrate $\\int \\frac{dx}{x^4 + a^4}$ or $\\int \\frac{x^2\\,dx}{x^4 + a^4}$, write $2x^2$ or $2a^2$ as a linear combination of $(x^2 + a^2)$ and $(x^2 - a^2)$, then split into **twin integrals**. Similarly, for $\\int \\frac{x^4 + 1}{x^6 + 1}\\,dx$, factor $x^6 + 1 = (x^2 + 1)(x^4 - x^2 + 1)$ and rewrite $x^4 + 1 = (x^4 - x^2 + 1) + x^2$. Also use the Sophie Germain factorization $x^4 + a^2x^2 + a^4 = (x^2 + ax + a^2)(x^2 - ax + a^2)$ (especially $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$) to cancel quadratic factors under roots or in fractions."
+    },
+    {
+     "type": "example",
+     "title": "Biquadratic twin",
+     "question": "Evaluate $I = \\int \\frac{x^2 + 1}{x^4 + x^2 + 1}\\,dx$.",
+     "steps": [
+      "Divide numerator and denominator by $x^2$: $$I = \\int \\frac{1 + \\frac{1}{x^2}}{x^2 + 1 + \\frac{1}{x^2}}\\,dx$$",
+      "Put $t = x - \\frac{1}{x}$, so $dt = \\left(1 + \\frac{1}{x^2}\\right)dx$ and $x^2 + \\frac{1}{x^2} = t^2 + 2$.",
+      "$$I = \\int \\frac{dt}{t^2 + 3} = \\frac{1}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\frac{t}{\\sqrt{3}}\\right) + C$$"
+     ],
+     "answer": "$\\frac{1}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\frac{x^2 - 1}{\\sqrt{3}\\,x}\\right) + C$"
+    },
+    {
+     "type": "formula",
+     "label": "Fractional-exponent binomial pairs (p + q = 2)",
+     "tex": "\\int \\frac{dx}{(x - a)^p (x - b)^q} = \\int \\left(\\frac{x - a}{x - b}\\right)^{-p} \\frac{dx}{(x - b)^2}",
+     "note": "Valid whenever ==$p + q = 2$==. Substitute $t = \\frac{x - a}{x - b}$, giving $dt = \\frac{a - b}{(x - b)^2}\\,dx$."
+    },
+    {
+     "type": "example",
+     "title": "Binomial pair with p + q = 2",
+     "question": "Evaluate $I = \\int \\frac{dx}{(x - 2)^{3/4}(x + 2)^{5/4}}$.",
+     "steps": [
+      "Check $p + q = \\frac{3}{4} + \\frac{5}{4} = 2$. Rewrite denominator as $\\left(\\frac{x - 2}{x + 2}\\right)^{3/4}(x + 2)^2$.",
+      "Let $t = \\frac{x - 2}{x + 2}$. Then $dt = \\frac{4\\,dx}{(x + 2)^2}$, so $\\frac{dx}{(x + 2)^2} = \\frac{dt}{4}$.",
+      "$$I = \\frac{1}{4}\\int t^{-3/4}\\,dt = t^{1/4} + C$$"
+     ],
+     "answer": "$\\left(\\frac{x - 2}{x + 2}\\right)^{1/4} + C$"
+    },
+    {
+     "type": "table",
+     "caption": "Four classical irrational algebraic substitutions",
+     "head": [
+      "Form",
+      "Substitution",
+      "Result"
+     ],
+     "rows": [
+      [
+       "$\\dfrac{dx}{(ax+b)\\sqrt{cx+d}}$",
+       "$t^2 = cx + d$",
+       "Rational in $t$"
+      ],
+      [
+       "$\\dfrac{dx}{(ax^2+b)\\sqrt{cx+d}}$",
+       "$t^2 = cx + d$",
+       "Biquadratic in $t$"
+      ],
+      [
+       "$\\dfrac{dx}{(ax+b)\\sqrt{px^2+qx+r}}$",
+       "$ax + b = \\dfrac{1}{t}$",
+       "Standard quadratic"
+      ],
+      [
+       "$\\dfrac{dx}{(ax^2+b)\\sqrt{px^2+q}}$",
+       "$x = \\dfrac{1}{t}$, then $u = \\sqrt{p + qt^2}$",
+       "Pure $\\dfrac{du}{u^2 \\pm k^2}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When substituting $x = 1/t$ inside $\\sqrt{px^2 + q}$, remember $\\sqrt{x^2} = |x| = \\operatorname{sgn}(x)\\,x$. Always ==track the sign of $x$== (or split the interval at $0$ in definite integrals). Also verify $p + q = 2$ before using $t = \\frac{x - a}{x - b}$."
+    },
+    {
+     "type": "example",
+     "title": "Type 4 irrational substitution",
+     "question": "Evaluate $I = \\int \\frac{dx}{(x^2 + 1)\\sqrt{x^2 + 2}}$ for $x > 0$.",
+     "steps": [
+      "Put $x = \\frac{1}{t}$ ($t > 0$), so $dx = -\\frac{dt}{t^2}$ and $\\sqrt{x^2 + 2} = \\frac{\\sqrt{1 + 2t^2}}{t}$.",
+      "$$I = -\\int \\frac{t\\,dt}{(1 + t^2)\\sqrt{1 + 2t^2}}$$",
+      "Put $u = \\sqrt{1 + 2t^2}$, so $t\\,dt = \\frac{u\\,du}{2}$ and $1 + t^2 = \\frac{u^2 + 1}{2}$.",
+      "$$I = -\\int \\frac{du}{u^2 + 1} = -\\tan^{-1}(u) + C$$"
+     ],
+     "answer": "$-\\tan^{-1}\\!\\left(\\frac{\\sqrt{x^2 + 2}}{x}\\right) + C$ (for $x > 0$)"
+    },
+    {
+     "type": "panels",
+     "title": "Square-root rational & double-radical tricks",
+     "items": [
+      {
+       "title": "Form $\\sqrt{\\frac{x+a}{x+b}}$",
+       "points": [
+        "Multiply num. and den. by $\\sqrt{x+a}$",
+        "Reduces to $\\frac{x+a}{\\sqrt{(x+a)(x+b)}}$",
+        "Split as linear-over-$\\sqrt{\\text{quadratic}}$"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "Form $\\frac{1}{x}\\sqrt{\\frac{1-x}{1+x}}$",
+       "points": [
+        "Substitute $x = \\cos 2\\theta$",
+        "$\\sqrt{\\frac{1-\\cos 2\\theta}{1+\\cos 2\\theta}} = \\tan\\theta$",
+        "Or rationalise numerator"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "Double radicals",
+       "points": [
+        "For $\\frac{1}{\\sqrt{ax+b}+\\sqrt{ax+c}}$",
+        "Multiply by conjugate",
+        "Constant $(b-c)$ appears in den."
+       ],
+       "icon": "gauge"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "High-degree reciprocal forms like $\\int \\frac{dx}{x^2(x^4+1)^{3/4}}$ or $\\int \\frac{(x^2-1) + \\tan^{-1}(x+1/x)}{(x^4+3x^2+1)\\tan^{-1}(x+1/x)}\\,dx$ test the same idea: ==pull out the highest power of $x$== from the radical (giving $x^2|x|^3(1+x^{-4})^{3/4}$, i.e. $x^5(1+x^{-4})^{3/4}$ for $x > 0$ with $t = 1+x^{-4}$, and $-\\frac{(x^4+1)^{1/4}}{x}+C$ on both branches) or divide by $x^2$ and set $t = x + 1/x$."
+    }
+   ]
+  },
+  {
+   "id": "partial-fractions",
+   "title": "Integration by Partial Fractions",
+   "summary": "Proper vs improper rational functions, the five NCERT decompositions, cover-up shortcut, and trig/exponential reductions.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Rational function",
+     "text": "A ratio $\\frac{P(x)}{Q(x)}$ of two polynomials with $Q(x) \\neq 0$. It is **proper** if $\\deg P < \\deg Q$, and **improper** if $\\deg P \\ge \\deg Q$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Partial fraction decomposition applies **only** to ==proper rational functions==. If $\\deg P \\ge \\deg Q$, first perform polynomial long division to write $\\frac{P(x)}{Q(x)} = T(x) + \\frac{P_1(x)}{Q(x)}$ with $\\deg P_1 < \\deg Q$."
+    },
+    {
+     "type": "table",
+     "caption": "NCERT's five standard partial fraction forms",
+     "head": [
+      "Form of rational function",
+      "Partial fraction form"
+     ],
+     "rows": [
+      [
+       "$\\dfrac{px+q}{(x-a)(x-b)},\\; a \\neq b$",
+       "$\\dfrac{A}{x-a} + \\dfrac{B}{x-b}$"
+      ],
+      [
+       "$\\dfrac{px+q}{(x-a)^2}$",
+       "$\\dfrac{A}{x-a} + \\dfrac{B}{(x-a)^2}$"
+      ],
+      [
+       "$\\dfrac{px^2+qx+r}{(x-a)(x-b)(x-c)}$",
+       "$\\dfrac{A}{x-a} + \\dfrac{B}{x-b} + \\dfrac{C}{x-c}$"
+      ],
+      [
+       "$\\dfrac{px^2+qx+r}{(x-a)^2(x-b)}$",
+       "$\\dfrac{A}{x-a} + \\dfrac{B}{(x-a)^2} + \\dfrac{C}{x-b}$"
+      ],
+      [
+       "$\\dfrac{px^2+qx+r}{(x-a)(x^2+bx+c)}$",
+       "$\\dfrac{A}{x-a} + \\dfrac{Bx+C}{x^2+bx+c}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Heaviside cover-up shortcut**: for a distinct linear factor $(x - a)$ in $Q(x)$, its coefficient $A$ equals the value of $\\frac{P(x)}{Q(x)/(x-a)}$ evaluated at $x = a$. For remaining constants in repeated or quadratic factors, compare the ==leading $x^n$ coefficient== and the ==constant term== ($x = 0$)."
+    },
+    {
+     "type": "example",
+     "title": "Improper fraction + cover-up",
+     "question": "Evaluate $I = \\int \\frac{x^2 + 1}{x^2 - 5x + 6}\\,dx$.",
+     "steps": [
+      "Since $\\deg P = \\deg Q = 2$, divide first: $\\frac{x^2 + 1}{x^2 - 5x + 6} = 1 + \\frac{5x - 5}{(x - 2)(x - 3)}$.",
+      "Cover-up for $\\frac{5x - 5}{(x - 2)(x - 3)} = \\frac{A}{x - 2} + \\frac{B}{x - 3}$: $A = \\frac{5(2) - 5}{2 - 3} = -5$ and $B = \\frac{5(3) - 5}{3 - 2} = 10$.",
+      "$$I = \\int \\left(1 - \\frac{5}{x - 2} + \\frac{10}{x - 3}\\right)dx$$"
+     ],
+     "answer": "$x - 5\\ln|x - 2| + 10\\ln|x - 3| + C$"
+    },
+    {
+     "type": "text",
+     "text": "Many JEE integrals turn into rational functions only after a **substitution** or algebraic factoring:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Even-power algebra shortcut**: if only even powers of $x$ appear (e.g. $\\frac{1}{(x^2-1)(x^2-4)}$), set $x^2 = y$ **temporarily** for partial fractions, then restore $y = x^2$ before integrating.",
+      "**Odd-power in denominator**: for $\\int \\frac{dx}{x^3(x^2 + 2)^2}$, multiply numerator and denominator by $x$ to create $x\\,dx$ and substitute $t = x^2$.",
+      "**Exponential & radical**: set $t = e^x$ ($dx = \\frac{dt}{t}$) for rational functions of $e^x$, or $t = \\sqrt{x}$ ($dx = 2t\\,dt$) for $\\sqrt{x}$. For $\\int \\frac{ae^x + be^{-x}}{ce^x + de^{-x}}\\,dx$, write $\\text{Num} = A(\\text{Den}) + B(\\text{Den}')$ directly to obtain $Ax + B\\ln|ce^x + de^{-x}| + C$.",
+      "**Higher-degree factoring**: use $x^4 + x = x(x + 1)(x^2 - x + 1)$ and $x^3 \\pm 1 = (x \\pm 1)(x^2 \\mp x + 1)$."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Substitution + repeated quadratic factor",
+     "question": "Evaluate $I = \\int \\frac{dx}{x^3(x^2 + 1)^2}$.",
+     "steps": [
+      "Multiply numerator and denominator by $x$: $I = \\int \\frac{x\\,dx}{x^4(x^2 + 1)^2}$. Put $t = x^2$, $dt = 2x\\,dx$: $$I = \\frac{1}{2}\\int \\frac{dt}{t^2(t + 1)^2}$$",
+      "Write $\\frac{1}{t^2(t+1)^2} = \\frac{A}{t} + \\frac{B}{t^2} + \\frac{C}{t+1} + \\frac{D}{(t+1)^2}$. Cover-up gives $B = 1$ ($t=0$) and $D = 1$ ($t=-1$).",
+      "Clearing denominators: $1 = At(t+1)^2 + (t+1)^2 + Ct^2(t+1) + t^2$. Comparing $t$ gives $A + 2 = 0 \\implies A = -2$; comparing $t^3$ gives $A + C = 0 \\implies C = 2$.",
+      "$$I = \\frac{1}{2}\\left(-2\\ln|t| - \\frac{1}{t} + 2\\ln|t+1| - \\frac{1}{t+1}\\right) + C$$"
+     ],
+     "answer": "$\\ln\\!\\left(\\frac{x^2 + 1}{x^2}\\right) - \\frac{1}{2x^2} - \\frac{1}{2(x^2 + 1)} + C$"
+    },
+    {
+     "type": "example",
+     "title": "Trigonometric rational to partial fractions",
+     "question": "Evaluate $I = \\int \\frac{\\sin x}{\\sin^3 x + \\cos^3 x}\\,dx$.",
+     "steps": [
+      "Divide numerator and denominator by $\\cos^3 x$: $I = \\int \\frac{\\tan x \\sec^2 x}{\\tan^3 x + 1}\\,dx$.",
+      "Put $t = \\tan x$, $dt = \\sec^2 x\\,dx$: $$I = \\int \\frac{t\\,dt}{(t + 1)(t^2 - t + 1)}$$",
+      "Decompose $\\frac{t}{(t+1)(t^2-t+1)} = \\frac{A}{t+1} + \\frac{Bt + C}{t^2 - t + 1}$. Setting $t = -1$ gives $A = -\\frac{1}{3}$; comparing coefficients gives $B = \\frac{1}{3}$, $C = \\frac{1}{3}$.",
+      "Write $t + 1 = \\frac{1}{2}(2t - 1) + \\frac{3}{2}$ in the second term and integrate each part."
+     ],
+     "answer": "$-\\frac{1}{3}\\ln|1+\\tan x| + \\frac{1}{6}\\ln(1-\\tan x+\\tan^2 x) + \\frac{1}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\frac{2\\tan x - 1}{\\sqrt{3}}\\right) + C$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Four classic partial-fraction traps: (1) forgetting long division when $\\deg P \\ge \\deg Q$; (2) omitting $\\frac{A}{x-a}$ when decomposing $\\frac{1}{(x-a)^2}$; (3) writing $B$ instead of $Bx + C$ over an irreducible quadratic; (4) forgetting to undo a temporary $x^2 = y$ before integrating."
+    }
+   ]
+  },
+  {
+   "id": "integration-by-parts",
+   "title": "Integration by Parts, ILATE & Classical Forms",
+   "summary": "Product-rule derivation, ILATE priority, tabular DI method, boomerang integrals, and inverse-trig simplifications.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Differentiating a product gives $\\frac{d}{dx}[u(x)w(x)] = u'(x)w(x) + u(x)w'(x)$. Integrating both sides and setting $v(x) = w'(x)$ (so $w(x) = \\int v\\,dx$) yields **integration by parts**."
+    },
+    {
+     "type": "formula",
+     "label": "Integration by parts (NCERT 7.6)",
+     "tex": "\\int u\\,v\\,dx = u\\int v\\,dx - \\int \\left(u' \\int v\\,dx\\right)dx",
+     "note": "In words: **(first function) $\\times$ (integral of second) $-$ integral of [(derivative of first) $\\times$ (integral of second)]**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"integration-by-parts-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M 0 1 L 7 4 L 0 7 Z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 50 195 L 340 195 L 340 50 Q 130 135 50 195 Z\" fill=\"#4f46e5\" fill-opacity=\"0.12\" /><path d=\"M 50 195 L 50 50 L 340 50 Q 130 135 50 195 Z\" fill=\"#059669\" fill-opacity=\"0.12\" /><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#integration-by-parts-arr)\" /><line x1=\"35\" y1=\"195\" x2=\"410\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#integration-by-parts-arr)\" /><path d=\"M 50 195 Q 130 135 340 50\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><line x1=\"340\" y1=\"50\" x2=\"340\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><line x1=\"50\" y1=\"50\" x2=\"340\" y2=\"50\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><circle cx=\"340\" cy=\"50\" r=\"4\" fill=\"#db2777\" /><text x=\"36\" y=\"214\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"414\" y=\"200\" font-size=\"15\" fill=\"#0f172a\">u</text><text x=\"44\" y=\"16\" font-size=\"15\" fill=\"#0f172a\">v</text><text x=\"335\" y=\"214\" font-size=\"14\" fill=\"#64748b\">u₁</text><text x=\"24\" y=\"55\" font-size=\"14\" fill=\"#64748b\">v₁</text><text x=\"348\" y=\"46\" font-size=\"14\" fill=\"#db2777\">(u₁, v₁)</text><text x=\"125\" y=\"88\" font-size=\"15\" fill=\"#059669\">∫ u dv</text><text x=\"225\" y=\"158\" font-size=\"15\" fill=\"#4f46e5\">∫ v du</text></svg>",
+     "caption": "Geometric meaning of integration by parts: the rectangle area $u_1 v_1$ splits into $\\int u\\,dv + \\int v\\,du$.",
+     "alt": "Rectangle of sides u1 and v1 divided by a monotonic curve into two areas representing integral of u dv and integral of v du"
+    },
+    {
+     "type": "mnemonic",
+     "title": "Choosing the first function u",
+     "key": "I L A T E",
+     "expansion": "**I**nverse trig · **L**ogarithmic · **A**lgebraic · **T**rigonometric · **E**xponential — pick the function that comes ==earlier== in ILATE as $u$.",
+     "color": "yellow"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "When integrating a lone logarithmic or inverse-trig function such as $\\int \\ln x\\,dx$, $\\int \\tan^{-1} x\\,dx$, or $\\int \\ln(x + \\sqrt{x^2 + 1})\\,dx$, take ==$1$ as the second function $v$== and the function itself as $u$."
+    },
+    {
+     "type": "text",
+     "text": "For $P(x)e^{ax}$, $P(x)\\sin(ax)$, or $P(x)\\cos(ax)$ where $P(x)$ is a polynomial, **tabular integration (DI method)** avoids repeating by-parts line by line: list successive derivatives of $P(x)$ in column **D**, successive integrals of the second factor in column **I**, and sum diagonal products with alternating signs $+, -, +, -\\dots$"
+    },
+    {
+     "type": "example",
+     "title": "Tabular (DI) integration",
+     "question": "Evaluate $I = \\int x^3 \\sin 2x\\,dx$.",
+     "steps": [
+      "**D** column ($u$): $x^3 \\to 3x^2 \\to 6x \\to 6 \\to 0$.",
+      "**I** column ($v$): $\\sin 2x \\to -\\frac{\\cos 2x}{2} \\to -\\frac{\\sin 2x}{4} \\to \\frac{\\cos 2x}{8} \\to \\frac{\\sin 2x}{16}$.",
+      "Multiply diagonally with signs $+, -, +, -$."
+     ],
+     "answer": "$-\\frac{x^3}{2}\\cos 2x + \\frac{3x^2}{4}\\sin 2x + \\frac{3x}{4}\\cos 2x - \\frac{3}{8}\\sin 2x + C$"
+    },
+    {
+     "type": "formula",
+     "label": "Circular / boomerang by-parts results",
+     "tex": "\\begin{gathered}\\int e^{ax}\\sin bx\\,dx = \\frac{e^{ax}(a\\sin bx - b\\cos bx)}{a^2 + b^2} + C \\\\[4pt] \\int e^{ax}\\cos bx\\,dx = \\frac{e^{ax}(a\\cos bx + b\\sin bx)}{a^2 + b^2} + C \\\\[4pt] \\int \\sec^3 x\\,dx = \\frac{1}{2}\\sec x\\tan x + \\frac{1}{2}\\ln|\\sec x + \\tan x| + C\\end{gathered}",
+     "note": "To derive $\\int \\sin(\\ln x)\\,dx$ or $\\int \\cos(\\ln x)\\,dx$, substitute $t = \\ln x$ ($x = e^t$, $dx = e^t\\,dt$) to reduce directly to $e^t\\sin t$ or $e^t\\cos t$. For $\\int \\operatorname{cosec}^5 x\\,dx$, write $\\operatorname{cosec}^3 x \\cdot \\operatorname{cosec}^2 x$ and apply by-parts twice."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Before applying by-parts to inverse-trig or radical forms, check if a substitution or identity simplifies the integrand first: e.g. $x = \\tan^2\\theta$ turns $\\sin^{-1}\\!\\sqrt{\\frac{x}{1+x}}$ into $\\theta$, and $\\cot^{-1}(1+x+x^2) = \\tan^{-1}(x+1) - \\tan^{-1} x$ telescopes. For $\\int x^5 e^{-x^2}\\,dx$, put $t = x^2$ first; for $\\int \\frac{\\sqrt{1-x^2}}{x^4}\\,dx$, put $x = \\sin\\theta$ or $1/x = t$."
+    },
+    {
+     "type": "example",
+     "title": "Telescoping inverse trig + by-parts",
+     "question": "Evaluate $I = \\int_0^1 \\cot^{-1}(1 + x + x^2)\\,dx$.",
+     "steps": [
+      "Since $1 + x + x^2 > 0$, write $\\cot^{-1}(1 + x(x+1)) = \\tan^{-1}(x + 1) - \\tan^{-1} x$.",
+      "Using $\\int \\tan^{-1} t\\,dt = t\\tan^{-1} t - \\frac{1}{2}\\ln(1 + t^2)$, we have $I = \\int_1^2 \\tan^{-1} t\\,dt - \\int_0^1 \\tan^{-1} x\\,dx$.",
+      "$$I = \\left(2\\tan^{-1}2 - \\frac{1}{2}\\ln 5 - \\frac{\\pi}{4} + \\frac{1}{2}\\ln 2\\right) - \\left(\\frac{\\pi}{4} - \\frac{1}{2}\\ln 2\\right)$$",
+      "Use $2\\tan^{-1}2 - \\frac{\\pi}{2} = \\tan^{-1}2 - \\tan^{-1}\\frac{1}{2} = \\tan^{-1}\\frac{3}{4}$."
+     ],
+     "answer": "$\\tan^{-1}\\!\\left(\\frac{3}{4}\\right) + \\frac{1}{2}\\ln\\!\\left(\\frac{4}{5}\\right)$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not integrate $u$ instead of differentiating it in the second term; do not apply ILATE blindly when a substitution makes the integral immediate; and never forget $+C$ when solving a boomerang equation $I = \\text{term} - kI$."
+    }
+   ]
+  },
+  {
+   "id": "exponential-and-cancellation-forms",
+   "title": "e^x[f(x)+f'(x)], Cancellation Technique & Three Radical Forms",
+   "summary": "Product-rule exponential forms, one-part cancellation integrals, and the three NCERT radical formulas.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Exponential product-rule family",
+     "tex": "\\begin{gathered}\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C \\\\[4pt] \\int e^{kx}[k f(x) + f'(x)]\\,dx = e^{kx} f(x) + C \\\\[4pt] \\int e^{g(x)}[g'(x)f(x) + f'(x)]\\,dx = e^{g(x)}f(x) + C\\end{gathered}",
+     "note": "Proof (NCERT 7.6.1): apply by-parts to $\\int e^x f(x)\\,dx$ with $u = f(x)$, $v = e^x$; the residual $-\\int e^x f'(x)\\,dx$ cancels $+\\int e^x f'(x)\\,dx$."
+    },
+    {
+     "type": "text",
+     "text": "The algebraic partner of this identity is the direct product rule: $\\int [x f'(x) + f(x)]\\,dx = x f(x) + C$, and more generally $\\int [g(x)f'(x) + g'(x)f(x)]\\,dx = f(x)g(x) + C$."
+    },
+    {
+     "type": "example",
+     "title": "Exponential & algebraic product-rule forms",
+     "question": "Evaluate (a) $I_1 = \\int e^x x^x (2 + \\ln x)\\,dx$ ($x > 0$) and (b) $I_2 = \\int \\left(\\frac{x}{x\\sin x + \\cos x}\\right)^2 dx$.",
+     "steps": [
+      "(a) Write $e^x x^x = e^{x + x\\ln x}$. Taking $g(x) = x + x\\ln x$ gives $g'(x) = 2 + \\ln x$, so the integrand is $e^{g(x)}g'(x)$ with $f(x) = 1$. Thus $I_1 = e^x x^x + C$.",
+      "(b) Notice $\\frac{d}{dx}(x\\sin x + \\cos x) = x\\cos x$. Rewrite $I_2 = \\int (x\\sec x)\\frac{x\\cos x}{(x\\sin x + \\cos x)^2}\\,dx$.",
+      "Apply by-parts with $u = x\\sec x$ and $v = \\frac{x\\cos x}{(x\\sin x + \\cos x)^2}$ (so $\\int v\\,dx = -\\frac{1}{x\\sin x + \\cos x}$): since $u' = \\frac{x\\sin x + \\cos x}{\\cos^2 x}$, the denominator cancels leaving $\\int \\sec^2 x\\,dx = \\tan x$.",
+      "$$I_2 = -\\frac{x}{\\cos x(x\\sin x + \\cos x)} + \\tan x + C$$"
+     ],
+     "answer": "(a) $e^x x^x + C$; (b) $\\frac{\\sin x - x\\cos x}{x\\sin x + \\cos x} + C$"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Cancellation technique**: when an integral has two parts $\\int (A + B)\\,dx$ and ILATE fails on each separately, integrate **only one part** by parts and leave the other untouched—its residual integral often ==cancels the second part== (e.g. $\\int \\frac{\\sec^2 x - n}{\\sin^n x}\\,dx$ or $\\int e^{-x}(\\tan^{49}x + \\tan^{51}x)\\,dx$)."
+    },
+    {
+     "type": "example",
+     "title": "Cancellation technique",
+     "question": "Evaluate $\\dfrac{e^{-\\pi/4} + \\int_0^{\\pi/4} e^{-x}\\tan^{50}x\\,dx}{\\int_0^{\\pi/4} e^{-x}(\\tan^{49}x + \\tan^{51}x)\\,dx}$.",
+     "steps": [
+      "In the denominator $D$, factor $\\tan^{49}x(1 + \\tan^2 x) = \\tan^{49}x\\sec^2 x$.",
+      "Integrate $D = \\int_0^{\\pi/4} e^{-x}\\tan^{49}x\\sec^2 x\\,dx$ by parts with $u = e^{-x}$ and $\\int v\\,dx = \\frac{\\tan^{50}x}{50}$:",
+      "$$D = \\left[e^{-x}\\frac{\\tan^{50}x}{50}\\right]_0^{\\pi/4} + \\frac{1}{50}\\int_0^{\\pi/4} e^{-x}\\tan^{50}x\\,dx$$",
+      "Thus $50 D = e^{-\\pi/4} + \\int_0^{\\pi/4} e^{-x}\\tan^{50}x\\,dx$."
+     ],
+     "answer": "$50$"
+    },
+    {
+     "type": "text",
+     "text": "Applying integration by parts with $1$ as the second function to $\\sqrt{x^2 - a^2}$, $\\sqrt{x^2 + a^2}$, and $\\sqrt{a^2 - x^2}$ produces a boomerang equation for each, giving **NCERT's three radical formulas**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"exponential-and-cancellation-forms-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M 0 1 L 7 4 L 0 7 Z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 80 200 L 80 60 A 140 140 0 0 1 164 88 Z\" fill=\"#4f46e5\" fill-opacity=\"0.14\" /><path d=\"M 80 200 L 164 200 L 164 88 Z\" fill=\"#059669\" fill-opacity=\"0.14\" /><line x1=\"80\" y1=\"215\" x2=\"80\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#exponential-and-cancellation-forms-arr)\" /><line x1=\"60\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#exponential-and-cancellation-forms-arr)\" /><path d=\"M 80 60 A 140 140 0 0 1 220 200\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><line x1=\"80\" y1=\"200\" x2=\"164\" y2=\"88\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"164\" y1=\"88\" x2=\"164\" y2=\"200\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"64\" y=\"216\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"365\" y=\"205\" font-size=\"15\" fill=\"#0f172a\">t</text><text x=\"74\" y=\"18\" font-size=\"15\" fill=\"#0f172a\">y</text><text x=\"160\" y=\"216\" font-size=\"14\" fill=\"#059669\">x</text><text x=\"218\" y=\"216\" font-size=\"14\" fill=\"#4f46e5\">a</text><text x=\"64\" y=\"65\" font-size=\"14\" fill=\"#4f46e5\">a</text><text x=\"92\" y=\"135\" font-size=\"14\" fill=\"#db2777\">θ</text><text x=\"235\" y=\"92\" font-size=\"14\" fill=\"#4f46e5\">Sector = ½ a² sin⁻¹(x/a)</text><text x=\"235\" y=\"122\" font-size=\"14\" fill=\"#059669\">Triangle = ½ x √(a² − x²)</text></svg>",
+     "caption": "Geometric derivation of $\\int_0^x \\sqrt{a^2 - t^2}\\,dt$: area under the quarter-circle from $0$ to $x$ equals the sector plus the right triangle.",
+     "alt": "Quarter circle of radius a split into a sector of angle theta and a right triangle of base x and height sqrt(a^2 - x^2)"
+    },
+    {
+     "type": "formula",
+     "label": "Three standard radical integrals (NCERT 7.6)",
+     "tex": "\\begin{gathered}\\int \\sqrt{x^2 - a^2}\\,dx = \\frac{x}{2}\\sqrt{x^2 - a^2} - \\frac{a^2}{2}\\ln|x + \\sqrt{x^2 - a^2}| + C \\\\[4pt] \\int \\sqrt{x^2 + a^2}\\,dx = \\frac{x}{2}\\sqrt{x^2 + a^2} + \\frac{a^2}{2}\\ln|x + \\sqrt{x^2 + a^2}| + C \\\\[4pt] \\int \\sqrt{a^2 - x^2}\\,dx = \\frac{x}{2}\\sqrt{a^2 - x^2} + \\frac{a^2}{2}\\sin^{-1}\\!\\left(\\frac{x}{a}\\right) + C\\end{gathered}"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch the sign of the $\\frac{a^2}{2}$ term: it is **negative** for $\\sqrt{x^2 - a^2}$, and **positive** for both $\\sqrt{x^2 + a^2}$ and $\\sqrt{a^2 - x^2}$."
+    },
+    {
+     "type": "text",
+     "text": "For $\\int (px + q)\\sqrt{ax^2 + bx + c}\\,dx$, write ==$px + q = A(2ax + b) + B$==. The first part integrates immediately via $u = ax^2 + bx + c$, while the second reduces by completing the square to one of the three radical forms above."
+    },
+    {
+     "type": "example",
+     "title": "Linear times square-root quadratic",
+     "question": "Evaluate $I = \\int (x + 1)\\sqrt{x^2 + 4x + 5}\\,dx$.",
+     "steps": [
+      "Write $x + 1 = \\frac{1}{2}(2x + 4) - 1$.",
+      "$$I = \\frac{1}{2}\\int (2x + 4)\\sqrt{x^2 + 4x + 5}\\,dx - \\int \\sqrt{(x + 2)^2 + 1}\\,dx$$",
+      "Integrate the first term with $u = x^2 + 4x + 5$ and the second using the $\\sqrt{t^2 + a^2}$ formula with $t = x + 2$, $a = 1$."
+     ],
+     "answer": "$\\frac{1}{3}(x^2 + 4x + 5)^{3/2} - \\frac{x + 2}{2}\\sqrt{x^2 + 4x + 5} - \\frac{1}{2}\\ln|x + 2 + \\sqrt{x^2 + 4x + 5}| + C$"
+    }
+   ]
+  },
+  {
+   "id": "definite-integral-and-ftc",
+   "title": "Definite Integral & Fundamental Theorem of Calculus",
+   "summary": "Signed area interpretation, First and Second Fundamental Theorems of Calculus, radical sign-care, and the continuity trap.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Definite integral",
+     "text": "For a function $f$ continuous on $[a, b]$, the definite integral $\\int_a^b f(x)\\,dx$ is a ==unique real number== representing the **net signed area** bounded by $y = f(x)$, the $x$-axis, and $x = a$, $x = b$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"definite-integral-and-ftc-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 95 135 L 95 80 C 135 25, 205 25, 250 135 Z\" fill=\"#059669\" fill-opacity=\"0.16\" /><path d=\"M 250 135 C 285 215, 345 210, 385 160 L 385 135 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" /><line x1=\"30\" y1=\"135\" x2=\"430\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#definite-integral-and-ftc-arr)\" /><line x1=\"65\" y1=\"210\" x2=\"65\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#definite-integral-and-ftc-arr)\" /><line x1=\"95\" y1=\"80\" x2=\"95\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"385\" y1=\"135\" x2=\"385\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 80 105 C 125 25, 205 25, 250 135 C 285 215, 345 210, 405 140\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"50\" y=\"153\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"434\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"78\" y=\"28\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"95\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"258\" y=\"123\" font-size=\"14\" fill=\"#0f172a\">c</text><text x=\"385\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">b</text><text x=\"168\" y=\"92\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#059669\">+A₁</text><text x=\"320\" y=\"168\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#db2777\">−A₂</text><text x=\"205\" y=\"42\" font-size=\"14\" fill=\"#4f46e5\">y = f(x)</text><text x=\"340\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Net = A₁ − A₂</text></svg>",
+     "caption": "Signed area: regions above the x-axis count positive (+A₁) and regions below count negative (−A₂).",
+     "alt": "Graph of y = f(x) crossing the x-axis at c between a and b, with positive area A₁ above and negative area A₂ below."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Indefinite integral",
+      "points": [
+       "Written $\\int f(x)\\,dx = F(x) + C$",
+       "A **family of functions**",
+       "Depends on arbitrary constant $C$"
+      ]
+     },
+     "right": {
+      "title": "Definite integral",
+      "points": [
+       "Written $\\int_a^b f(x)\\,dx$",
+       "A **unique real number**",
+       "Independent of $C$; $a$ is lower limit, $b$ is upper limit"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "For a continuous function $f$ on $[a, b]$, define the **area function** $A(x) = \\int_a^x f(t)\\,dt$ for $x \\in [a, b]$. It gives the signed area accumulated from $a$ up to $x$."
+    },
+    {
+     "type": "formula",
+     "label": "First Fundamental Theorem of Calculus",
+     "tex": "\\frac{d}{dx}\\left(\\int_a^x f(t)\\,dt\\right) = f(x)",
+     "note": "Holds for every $x \\in [a, b]$ when $f$ is continuous on $[a, b]$. For variable limits on both ends, see Newton–Leibniz Rule."
+    },
+    {
+     "type": "formula",
+     "label": "Second Fundamental Theorem of Calculus (FTC)",
+     "tex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
+     "where": [
+      {
+       "symbol": "F(x)",
+       "meaning": "any antiderivative of $f(x)$ on $[a, b]$, so $F'(x) = f(x)$"
+      }
+     ],
+     "note": "Since $(F(b)+C)-(F(a)+C) = F(b)-F(a)$, the constant $C$ cancels out."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Continuity hypothesis trap",
+     "text": "FTC requires $f$ to be **continuous** on $[a, b]$. Blindly applying $F(b) - F(a)$ to $\\int_{-1}^1 \\frac{dx}{x^2}$ gives $\\left[-\\frac{1}{x}\\right]_{-1}^1 = -2$, which is ==impossible== since $\\frac{1}{x^2} > 0$. The integrand has an infinite discontinuity at $x = 0 \\in [-1, 1]$, so the integral diverges."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Sign-care with radicals",
+     "text": "Always replace $\\sqrt{A^2}$ by $|A|$, never $A$. Inside a definite integral, split $[a, b]$ wherever $A$ changes sign (common in $\\sqrt{1 \\pm \\sin x}$ and algebraic squares)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "JEE frequently hides a $\\sec^2 x$ factor inside high-power $\\tan x$ polynomials: factor $(1 + \\tan^2 x) = \\sec^2 x$, find the antiderivative directly, or combine First FTC ($f'(t)$) with Second FTC ($f(1)$) after a substitution."
+    },
+    {
+     "type": "example",
+     "title": "Radical sign-care",
+     "question": "Evaluate $I = \\int_0^\\pi \\sqrt{1 + 4\\sin^2\\frac{x}{2} - 4\\sin\\frac{x}{2}}\\,dx$.",
+     "steps": [
+      "Complete the square: $1 + 4\\sin^2\\frac{x}{2} - 4\\sin\\frac{x}{2} = \\left(1 - 2\\sin\\frac{x}{2}\\right)^2$, so the integrand is $\\left|1 - 2\\sin\\frac{x}{2}\\right|$.",
+      "On $[0, \\pi]$, $\\frac{x}{2} \\in [0, \\frac{\\pi}{2}]$, and $\\sin\\frac{x}{2} = \\frac{1}{2}$ at $x = \\frac{\\pi}{3}$.",
+      "Split at $\\frac{\\pi}{3}$: $$\\begin{aligned} I &= \\int_0^{\\pi/3}\\left(1 - 2\\sin\\frac{x}{2}\\right)dx \\\\ &\\quad + \\int_{\\pi/3}^{\\pi}\\left(2\\sin\\frac{x}{2} - 1\\right)dx \\end{aligned}$$",
+      "Evaluate via FTC: $$\\left[x + 4\\cos\\frac{x}{2}\\right]_0^{\\pi/3} + \\left[-4\\cos\\frac{x}{2} - x\\right]_{\\pi/3}^{\\pi}$$",
+      "$= \\left(\\frac{\\pi}{3} + 2\\sqrt{3} - 4\\right) + \\left(-\\pi + 2\\sqrt{3} + \\frac{\\pi}{3}\\right)$."
+     ],
+     "answer": "$I = 4\\sqrt{3} - 4 - \\dfrac{\\pi}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Combining First and Second FTC",
+     "question": "Let $f(t) = \\int_0^t \\frac{x^8 e^{x^3}}{(x^6 + 2x^3 + 2)^2}\\,dx$. Find $f(1) + f'(1)$.",
+     "steps": [
+      "By First FTC, $f'(t) = \\frac{t^8 e^{t^3}}{(t^6 + 2t^3 + 2)^2}$, so $f'(1) = \\frac{e}{25}$.",
+      "For $f(1)$, put $u = x^3 \\implies du = 3x^2\\,dx$ (limits $0$ to $1$): $$f(1) = \\frac{1}{3}\\int_0^1 e^u \\frac{u^2}{(u^2 + 2u + 2)^2}\\,du$$",
+      "Write $u^2 = (u^2 + 2u + 2) - 2(u + 1)$: $$\\frac{u^2}{(u^2+2u+2)^2} = \\frac{1}{u^2+2u+2} + \\frac{d}{du}\\left(\\frac{1}{u^2+2u+2}\\right)$$",
+      "By the $e^u[g(u)+g'(u)]$ form and Second FTC: $$f(1) = \\frac{1}{3}\\left[\\frac{e^u}{u^2+2u+2}\\right]_0^1 = \\frac{e}{15} - \\frac{1}{6}$$",
+      "Add: $f(1) + f'(1) = \\left(\\frac{1}{15} + \\frac{1}{25}\\right)e - \\frac{1}{6}$."
+     ],
+     "answer": "$f(1) + f'(1) = \\dfrac{8}{75}e - \\dfrac{1}{6}$"
+    }
+   ]
+  },
+  {
+   "id": "definite-substitution-and-splitting",
+   "title": "Definite Substitution & Piecewise Splitting (|f|, [x], {x})",
+   "summary": "Changing limits on substitution, basic properties P₀–P₂, and splitting |f(x)|, max/min, [f(x)], and {f(x)}.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When evaluating $\\int_a^b f(x)\\,dx$ by substituting $t = g(x)$ (with $dt = g'(x)\\,dx$), change the limits directly to $t = g(a)$ and $t = g(b)$ so you never have to back-substitute."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Non-monotonic substitution trap",
+     "text": "The substitution $t = g(x)$ must be **continuous and monotonic** on $[a, b]$. Putting $t = x^2$ in $\\int_{-1}^1 f(x^2)\\,dx$ gives both limits as $1$ and a false answer of $0$! Likewise, never substitute $t = \\tan x$ directly on $[0, \\pi]$: because $\\tan x$ has an infinite discontinuity at $x = \\pi/2$, $\\tan 0 = \\tan \\pi = 0$ falsely returns $0$. Always ==split at turning points or discontinuities== (or halve $[0,\\pi] \\to 2[0,\\pi/2)$ by symmetry) before substituting."
+    },
+    {
+     "type": "table",
+     "caption": "Fundamental properties of definite integrals (NCERT 7.10)",
+     "head": [
+      "Property",
+      "Identity",
+      "Use"
+     ],
+     "rows": [
+      [
+       "$P_0$",
+       "$\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt$",
+       "Dummy variable invariance"
+      ],
+      [
+       "$P_1$",
+       "$\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx$",
+       "Reversing limits ($\\int_a^a = 0$)"
+      ],
+      [
+       "$P_2$",
+       "$\\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx$",
+       "Splitting at jumps or roots"
+      ]
+     ]
+    },
+    {
+     "type": "panels",
+     "title": "How to split piecewise integrands on [a, b]",
+     "items": [
+      {
+       "title": "Modulus |f(x)|",
+       "points": [
+        "Solve $f(x) = 0$ inside $(a, b)$",
+        "Check sign on each subinterval; for nested $|\\cdot|$, peel from inside out"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "max(f, g) & min(f, g)",
+       "points": [
+        "Solve $f(x) = g(x)$ inside $(a, b)$",
+        "Compare values on each subinterval to pick the larger/smaller curve"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Floor [f(x)] & {f(x)}",
+       "points": [
+        "Find range of $f$ on $[a, b]$",
+        "Solve $f(x) = k$ for every integer $k$ in that range; $[m + y] = m + [y]$ for $m \\in \\mathbb{Z}$"
+       ],
+       "icon": "zap"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"definite-substitution-and-splitting-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><polygon points=\"60,210 60,168 220,168 220,210\" fill=\"#059669\" fill-opacity=\"0.14\" /><polygon points=\"220,210 220,126 286.3,126 286.3,210\" fill=\"#059669\" fill-opacity=\"0.14\" /><path d=\"M 286.3 210 L 286.3 126 Q 333.1 91.2 380 42 L 380 210 Z\" fill=\"#059669\" fill-opacity=\"0.14\" /><line x1=\"35\" y1=\"210\" x2=\"425\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#definite-substitution-and-splitting-arr)\" /><line x1=\"60\" y1=\"228\" x2=\"60\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#definite-substitution-and-splitting-arr)\" /><line x1=\"220\" y1=\"126\" x2=\"220\" y2=\"210\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"286.3\" y1=\"126\" x2=\"286.3\" y2=\"210\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 60 210 Q 220 210 380 42\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"60\" y1=\"168\" x2=\"216\" y2=\"168\" stroke=\"#d97706\" stroke-width=\"2.5\" /><circle cx=\"60\" cy=\"168\" r=\"3.5\" fill=\"#d97706\" /><circle cx=\"220\" cy=\"168\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"220\" y1=\"126\" x2=\"376\" y2=\"126\" stroke=\"#d97706\" stroke-width=\"2.5\" /><circle cx=\"220\" cy=\"126\" r=\"3.5\" fill=\"#d97706\" /><circle cx=\"380\" cy=\"126\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"380\" cy=\"84\" r=\"3.5\" fill=\"#d97706\" /><text x=\"46\" y=\"227\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"220\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">1</text><text x=\"286\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">√2</text><text x=\"380\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">2</text><text x=\"44\" y=\"173\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">1</text><text x=\"44\" y=\"131\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">2</text><text x=\"44\" y=\"47\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">4</text><text x=\"432\" y=\"214\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"74\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"138\" y=\"154\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">y = 1 + [x]</text><text x=\"320\" y=\"62\" font-size=\"14\" fill=\"#4f46e5\">y = x²</text><text x=\"253\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">max</text></svg>",
+     "caption": "Splitting max(x², 1 + [x]) on [0, 2]: the step jumps at x = 1 and intersects y = x² at x = √2.",
+     "alt": "Graphs of y = x² and step function y = 1 + [x] on [0, 2], with shaded upper envelope splitting at x = 1 and x = √2."
+    },
+    {
+     "type": "formula",
+     "label": "Infinite-series split for [1/x] on (0, 1]",
+     "tex": "\\int_0^1 g\\!\\left(\\left[\\frac{1}{x}\\right]\\right) dx = \\sum_{n=1}^{\\infty} g(n)\\left(\\frac{1}{n} - \\frac{1}{n+1}\\right)",
+     "note": "On $\\left(\\frac{1}{n+1}, \\frac{1}{n}\\right]$, $\\left[\\frac{1}{x}\\right] = n$. Similar splitting applies to decreasing functions like $\\left[e^{1-x}\\right]$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "When $[f(x)]$ has a **decreasing** argument (such as $[1/x]$ or $[e^{1-x}]$), list the integer values from the right endpoint to the left so you do not miss or double-count subintervals."
+    },
+    {
+     "type": "example",
+     "title": "Splitting max(x², 1 + [x])",
+     "question": "Evaluate $I = \\int_0^2 \\max(x^2, 1 + [x])\\,dx$.",
+     "steps": [
+      "On $[0, 1)$, $1 + [x] = 1 \\ge x^2$, so $\\max = 1$.",
+      "On $[1, 2)$, $1 + [x] = 2$. Since $x^2 = 2$ at $x = \\sqrt{2} \\in (1, 2)$, $\\max = 2$ on $[1, \\sqrt{2})$ and $\\max = x^2$ on $[\\sqrt{2}, 2]$.",
+      "Split and integrate: $$\\begin{aligned} I &= \\int_0^1 1\\,dx + \\int_1^{\\sqrt{2}} 2\\,dx + \\int_{\\sqrt{2}}^2 x^2\\,dx \\\\ &= 1 + 2(\\sqrt{2}-1) + \\frac{8 - 2\\sqrt{2}}{3} \\end{aligned}$$"
+     ],
+     "answer": "$I = \\dfrac{5 + 4\\sqrt{2}}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Integer shift inside [·]",
+     "question": "Evaluate $I = \\int_{-\\pi/2}^{\\pi/2} [[x] - \\sin x]\\,dx$.",
+     "steps": [
+      "Since $[x] \\in \\mathbb{Z}$, pull it out: $[[x] - \\sin x] = [x] + [-\\sin x]$.",
+      "Split $[x]$ at $-1, 0, 1$ (note $\\pi/2 \\approx 1.57$): $$\\begin{aligned} \\int_{-\\pi/2}^{\\pi/2} [x]\\,dx &= -2\\left(\\frac{\\pi}{2}-1\\right) - 1 + 0 + \\left(\\frac{\\pi}{2}-1\\right) \\\\ &= -\\frac{\\pi}{2} \\end{aligned}$$",
+      "For $[-\\sin x]$: on $(-\\frac{\\pi}{2}, 0)$, $0 < -\\sin x < 1 \\implies [-\\sin x] = 0$; on $(0, \\frac{\\pi}{2})$, $-1 < -\\sin x < 0 \\implies [-\\sin x] = -1$.",
+      "So $\\int_{-\\pi/2}^{\\pi/2} [-\\sin x]\\,dx = \\int_0^{\\pi/2} (-1)\\,dx = -\\frac{\\pi}{2}$."
+     ],
+     "answer": "$I = -\\pi$"
+    }
+   ]
+  },
+  {
+   "id": "kings-property-and-symmetry",
+   "title": "King's Property, Even/Odd Symmetry & 1/(1+b^{g(x)}) Forms",
+   "summary": "Properties P₃, P₄ (King), P₇ (even/odd), reciprocal substitution x = k/t, and the 1/(1+b^{g(x)}) master identity.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "King's property (NCERT P₃ and P₄)",
+     "tex": "\\begin{gathered} \\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx \\\\[4pt] \\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx \\end{gathered}",
+     "note": "Proved by substituting $t = a + b - x$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"kings-property-and-symmetry-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 95 180 L 95 120 C 130 40, 185 40, 235 95 C 280 140, 330 150, 375 145 L 375 180 Z\" fill=\"#4f46e5\" fill-opacity=\"0.12\" /><line x1=\"35\" y1=\"180\" x2=\"425\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#kings-property-and-symmetry-arr)\" /><line x1=\"55\" y1=\"198\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#kings-property-and-symmetry-arr)\" /><line x1=\"235\" y1=\"30\" x2=\"235\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"95\" y1=\"120\" x2=\"95\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"375\" y1=\"120\" x2=\"375\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 95 120 C 130 40, 185 40, 235 95 C 280 140, 330 150, 375 145\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><path d=\"M 375 120 C 340 40, 285 40, 235 95 C 190 140, 140 150, 95 145\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"6,4\" /><text x=\"43\" y=\"196\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"430\" y=\"184\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"68\" y=\"28\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"95\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"235\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">(a+b)/2</text><text x=\"375\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">b</text><text x=\"145\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">f(x)</text><text x=\"325\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">f(a + b − x)</text><text x=\"235\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Equal area</text></svg>",
+     "caption": "King's property: reflecting y = f(x) across x = (a+b)/2 gives y = f(a+b−x) with the exact same area on [a, b].",
+     "alt": "Curves y = f(x) and its reflection y = f(a+b-x) across the midpoint x = (a+b)/2 on [a, b]."
+    },
+    {
+     "type": "formula",
+     "label": "Standard King's corollaries (add I + I)",
+     "tex": "\\begin{gathered} \\int_a^b \\frac{f(x)}{f(x) + f(a+b-x)}\\,dx = \\frac{b - a}{2} \\\\[4pt] \\int_a^b x\\,g(x)\\,dx = \\frac{a+b}{2}\\int_a^b g(x)\\,dx \\end{gathered}",
+     "note": "Second identity holds whenever $g(a + b - x) = g(x)$ (for instance, $\\int_0^\\pi x\\,f(\\sin x)\\,dx = \\frac{\\pi}{2}\\int_0^\\pi f(\\sin x)\\,dx$). Also, if $f(a + b - x) = -f(x)$ on $[a, b]$, then $I = -I \\implies \\int_a^b f(x)\\,dx = 0$."
+    },
+    {
+     "type": "text",
+     "text": "The first corollary cracks forms like $\\frac{1}{1 + \\sqrt{\\tan x}}$ on $[0, \\frac{\\pi}{2}]$ and $\\frac{\\ln x^2}{\\ln x^2 + \\ln((a+b-x)^2)}$ on $[a, b]$ in one line."
+    },
+    {
+     "type": "formula",
+     "label": "Landmark King's-property log-trig integrals (NCERT & JEE)",
+     "tex": "\\begin{gathered} \\int_0^{\\pi/2} \\ln(\\sin x)\\,dx = \\int_0^{\\pi/2} \\ln(\\cos x)\\,dx = -\\frac{\\pi}{2}\\ln 2 \\\\[4pt] \\int_0^\\pi \\ln(\\sin x)\\,dx = -\\pi\\ln 2, \\qquad \\int_0^{\\pi/2} \\ln(\\tan x)\\,dx = 0 \\\\[4pt] \\int_0^{\\pi/4} \\ln(1 + \\tan x)\\,dx = \\int_0^1 \\frac{\\ln(1+x)}{1+x^2}\\,dx = \\frac{\\pi}{8}\\ln 2 \\end{gathered}",
+     "note": "Proved via $P_4$ and $I + I$: e.g., $2I = \\int_0^{\\pi/2} \\ln\\!\\left(\\frac{\\sin 2x}{2}\\right)dx$ for $\\ln(\\sin x)$, and $\\tan\\!\\left(\\frac{\\pi}{4}-x\\right) = \\frac{1-\\tan x}{1+\\tan x}$ for $\\ln(1+\\tan x)$ (putting $x=\\tan\\theta$ yields the algebraic form)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Reciprocal partner to King's property",
+     "text": "For $\\int_{1/c}^c$ or $\\int_0^\\infty$, substitute $x = \\frac{k}{t}$ (with $k = ab$ on $[a, b]$, or $k = a^2$ on $[0, \\infty)$), then add $I + I$. Useful identities: $\\tan^{-1}x + \\tan^{-1}\\frac{1}{x} = \\frac{\\pi}{2}$ ($x > 0$) and $\\ln\\frac{k}{t} = \\ln k - \\ln t$."
+    },
+    {
+     "type": "formula",
+     "label": "Even/Odd symmetry (NCERT P₇)",
+     "tex": "\\int_{-a}^a f(x)\\,dx = \\begin{cases} 2\\int_0^a f(x)\\,dx, & f(-x) = f(x) \\text{ (even)} \\\\ 0, & f(-x) = -f(x) \\text{ (odd)} \\end{cases}",
+     "note": "If $f$ is neither, split $f(x) = \\frac{f(x)+f(-x)}{2} + \\frac{f(x)-f(-x)}{2}$; the odd part integrates to $0$."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Classic disguised odd functions** (all integrate to $0$ on $[-a, a]$):",
+      "$\\ln\\left(x + \\sqrt{x^2 + 1}\\right)$ and $\\ln\\left(\\frac{a+x}{a-x}\\right)$ (test $f(x) + f(-x) = \\ln 1 = 0$)",
+      "$\\frac{e^x - 1}{e^x + 1}$ (multiply numerator and denominator by $e^{-x/2}$ to see $\\tanh(x/2)$)",
+      "$\\frac{x^3}{x^2 + 2|x| + 1}$ and $\\sin(x^{2023})$"
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Master 1/(1 + b^{g(x)}) identity",
+     "tex": "\\int_{-a}^a \\frac{f(x)}{1 + b^{g(x)}}\\,dx = \\int_0^a f(x)\\,dx",
+     "note": "Holds when $f$ is **even**, $g$ is **odd**, and $b > 0$. On $[c, d]$ with $f(c+d-x)=f(x)$ and $g(c+d-x)=-g(x)$, the result is $\\frac{1}{2}\\int_c^d f(x)\\,dx$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not confuse $e^{x|x|}$ with an odd function: $x|x|$ is odd, so $e^{x|x|}$ is ==neither even nor odd==. Always check $f(-x) = \\pm f(x)$ explicitly."
+    },
+    {
+     "type": "example",
+     "title": "Master 1/(1 + b^{g(x)}) form",
+     "question": "Evaluate $I = \\int_{-\\pi/2}^{\\pi/2} \\left(\\frac{x^2\\cos x}{1 + \\pi^x} + \\frac{1 + \\sin^2 x}{1 + e^{\\sin(x^{2123})}}\\right)dx$.",
+     "steps": [
+      "First term: $x^2\\cos x$ is even and $x$ is odd, so its integral is $\\int_0^{\\pi/2} x^2\\cos x\\,dx$.",
+      "Second term: $1 + \\sin^2 x$ is even and $\\sin(x^{2123})$ is odd, so its integral is $\\int_0^{\\pi/2} (1 + \\sin^2 x)\\,dx = \\frac{3\\pi}{4}$.",
+      "Integrate $x^2\\cos x$ by parts twice: $$\\left[x^2\\sin x + 2x\\cos x - 2\\sin x\\right]_0^{\\pi/2} = \\frac{\\pi^2}{4} - 2$$",
+      "Add the two parts: $\\frac{\\pi^2}{4} - 2 + \\frac{3\\pi}{4}$."
+     ],
+     "answer": "$I = \\dfrac{\\pi}{4}(\\pi + 3) - 2$"
+    },
+    {
+     "type": "example",
+     "title": "Reciprocal substitution on [0, ∞)",
+     "question": "Evaluate $I = \\int_0^\\infty \\frac{\\ln x}{x^2 + 4}\\,dx$.",
+     "steps": [
+      "Substitute $x = \\frac{4}{t}$, so $dx = -\\frac{4}{t^2}\\,dt$ and limits swap between $0$ and $\\infty$: $$I = \\int_0^\\infty \\frac{\\ln 4 - \\ln t}{4 + t^2}\\,dt$$",
+      "Add $I + I$: $$2I = \\ln 4 \\int_0^\\infty \\frac{dt}{t^2 + 4} = \\ln 4 \\cdot \\frac{\\pi}{4} = \\frac{\\pi \\ln 2}{2}$$"
+     ],
+     "answer": "$I = \\dfrac{\\pi \\ln 2}{4}$"
+    }
+   ]
+  },
+  {
+   "id": "queen-property-and-periodicity",
+   "title": "Queen's Property, Periodicity & Functional Relations",
+   "summary": "Properties P₅ and P₆ (Queen), periodic shift invariance, periodic antiderivatives, and functional equations in integrals.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Queen's property (NCERT P₅ and P₆)",
+     "tex": "\\begin{gathered} \\int_0^{2a} f(x)\\,dx = \\int_0^a f(x)\\,dx + \\int_0^a f(2a - x)\\,dx \\\\[4pt] \\int_0^{2a} f(x)\\,dx = \\begin{cases} 2\\int_0^a f(x)\\,dx, & f(2a-x) = f(x) \\\\ 0, & f(2a-x) = -f(x) \\end{cases} \\end{gathered}",
+     "note": "Apply $P_6$ repeatedly to halve $[0, 2\\pi] \\to [0, \\pi] \\to [0, \\frac{\\pi}{2}]$ for even powers like $\\sin^{2m}x$ and $\\cos^{2m}x$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"queen-property-and-periodicity-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 45 175 L 45 135 C 65 55, 95 55, 115 120 C 125 150, 135 155, 145 135 L 145 175 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" /><path d=\"M 180 175 L 180 73.1 C 192.5 71.3, 205 87.5, 215 120 C 225 150, 235 155, 245 135 C 255 95, 267.5 75, 280 73.1 L 280 175 Z\" fill=\"#059669\" fill-opacity=\"0.16\" /><line x1=\"25\" y1=\"175\" x2=\"435\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#queen-property-and-periodicity-arr)\" /><line x1=\"45\" y1=\"195\" x2=\"45\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#queen-property-and-periodicity-arr)\" /><line x1=\"145\" y1=\"60\" x2=\"145\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"245\" y1=\"60\" x2=\"245\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"345\" y1=\"60\" x2=\"345\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"180\" y1=\"73.1\" x2=\"180\" y2=\"175\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><line x1=\"280\" y1=\"73.1\" x2=\"280\" y2=\"175\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 45 135 C 65 55, 95 55, 115 120 C 125 150, 135 155, 145 135 C 165 55, 195 55, 215 120 C 225 150, 235 155, 245 135 C 265 55, 295 55, 315 120 C 325 150, 335 155, 345 135 C 365 55, 395 55, 415 120\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"33\" y=\"192\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"436\" y=\"192\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"58\" y=\"30\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"145\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">T</text><text x=\"245\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">2T</text><text x=\"345\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">3T</text><text x=\"180\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">a</text><text x=\"280\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">a+T</text><text x=\"95\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Area = I₀</text><text x=\"235\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Same area = I₀</text></svg>",
+     "caption": "Periodicity: any interval [a, a + T] of length T encloses the exact same area I₀ as [0, T].",
+     "alt": "Periodic wave of period T showing equal shaded areas under [0, T] and shifted interval [a, a+T]."
+    },
+    {
+     "type": "formula",
+     "label": "Periodic integral identities (period T)",
+     "tex": "\\begin{gathered} \\int_0^{nT} f(x)\\,dx = n\\int_0^T f(x)\\,dx \\\\[4pt] \\int_a^{a+T} f(x)\\,dx = \\int_0^T f(x)\\,dx \\\\[4pt] \\int_{a+nT}^{b+nT} f(x)\\,dx = \\int_a^b f(x)\\,dx \\\\[4pt] \\int_{mT}^{nT} f(x)\\,dx = (n-m)\\int_0^T f(x)\\,dx \\end{gathered}",
+     "note": "Here $m, n \\in \\mathbb{Z}$. Note that $\\int_a^{a+nT} f(x)\\,dx = n\\int_0^T f(x)\\,dx$ is **independent of $a$**."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "When is an antiderivative periodic?",
+     "text": "If $f$ is periodic with period $T$, then $g(x) = \\int_0^x f(t)\\,dt$ is periodic with period $T$ ==if and only if== $\\int_0^T f(t)\\,dt = 0$. (Because $g(x+T) - g(x) = \\int_x^{x+T} f(t)\\,dt = \\int_0^T f(t)\\,dt$.)"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "While $\\{x\\} = x - [x]$ is periodic with period $1$, $x\\{x\\}$ is **not** periodic. For mixed integrands like $\\int_0^5 \\frac{x + [x]}{e^{\\{x\\}}}\\,dx$, split into $\\sum_{k=0}^4 \\int_0^1 \\frac{t + 2k}{e^t}\\,dt$ and sum the AP."
+    },
+    {
+     "type": "table",
+     "caption": "Functional relations inside definite integrals",
+     "head": [
+      "Given relation",
+      "Key deduction"
+     ],
+     "rows": [
+      [
+       "$f(x) + f(x + k) = n$",
+       "Period is $2k$, and $\\int_a^{a+2k} f = nk$"
+      ],
+      [
+       "$f(x) + f(a+b-x) = k$",
+       "Add $I + I$ via $P_3$ (King)"
+      ],
+      [
+       "$f(x) + c f(1/x) = g(x)$",
+       "Replace $x \\to 1/x$, solve for $f(x)$ first"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Periodic integrand with [·] and {·}",
+     "question": "Evaluate $I = \\int_0^{10} \\frac{[\\sin 2\\pi x]}{e^{x - [x]}}\\,dx$.",
+     "steps": [
+      "Since $x - [x] = \\{x\\}$ and $\\sin 2\\pi x$ both have period $1$, the integrand has period $T = 1$.",
+      "So $I = 10\\int_0^1 \\frac{[\\sin 2\\pi x]}{e^x}\\,dx$ (on $[0, 1)$, $\\{x\\} = x$).",
+      "On $(0, \\frac{1}{2})$, $0 < \\sin 2\\pi x < 1$ (except at $x = \\frac{1}{4}$), so $[\\sin 2\\pi x] = 0$.",
+      "On $(\\frac{1}{2}, 1)$, $-1 \\le \\sin 2\\pi x < 0$, so $[\\sin 2\\pi x] = -1$.",
+      "Thus $I = 10\\int_{1/2}^1 (-e^{-x})\\,dx = 10\\left[e^{-x}\\right]_{1/2}^1$."
+     ],
+     "answer": "$I = 10e^{-1} - 10e^{-1/2}$"
+    },
+    {
+     "type": "example",
+     "title": "Solving a functional equation first",
+     "question": "If $f(x) + 2f(1/x) = x^2 + 5$ for $x > 0$, find $\\int_1^2 f(x)\\,dx$.",
+     "steps": [
+      "Replace $x$ by $\\frac{1}{x}$: $f(1/x) + 2f(x) = \\frac{1}{x^2} + 5$.",
+      "Multiply by $2$ and subtract the given equation: $$3f(x) = \\frac{2}{x^2} - x^2 + 5$$",
+      "Integrate on $[1, 2]$: $$\\begin{aligned} \\int_1^2 f(x)\\,dx &= \\frac{1}{3}\\left[-\\frac{2}{x} - \\frac{x^3}{3} + 5x\\right]_1^2 \\\\ &= \\frac{1}{3}\\left(\\frac{19}{3} - \\frac{8}{3}\\right) \\end{aligned}$$"
+     ],
+     "answer": "$\\int_1^2 f(x)\\,dx = \\dfrac{11}{9}$"
+    }
+   ]
+  },
+  {
+   "id": "newton-leibniz-rule",
+   "title": "Newton–Leibniz Rule & Integral Equations",
+   "summary": "Differentiating variable-limit integrals, parameter-dependent integrands, Volterra/Fredholm equations, extrema, and 0/0 limits.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When the limits of a definite integral depend on $x$, the integral defines a function of $x$. Differentiating it without evaluating the integral uses the ==Newton–Leibniz rule==."
+    },
+    {
+     "type": "formula",
+     "label": "Newton–Leibniz rule (variable limits)",
+     "tex": "\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(t)\\,dt = f(h(x))h'(x) - f(g(x))g'(x)",
+     "where": [
+      {
+       "symbol": "f",
+       "meaning": "continuous function on $[a,b]$"
+      },
+      {
+       "symbol": "g, h",
+       "meaning": "differentiable functions with values in $[a,b]$"
+      }
+     ],
+     "note": "Proof: Let $F(u)=\\int_c^u f(t)\\,dt$, so $F'(u)=f(u)$ by the FTC (see Definite Integral & Fundamental Theorem of Calculus). Writing the integral as $F(h(x))-F(g(x))$ and applying the chain rule yields $f(h(x))h'(x)-f(g(x))g'(x)$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do **not** forget the minus sign on the lower-limit term $-f(g(x))g'(x)$, and do **not** forget the chain-rule factors $h'(x)$ and $g'(x)$."
+    },
+    {
+     "type": "text",
+     "text": "If $x$ also appears **inside** the integrand, you cannot apply the basic rule directly. First move $x$ outside the integral, or use the general Leibniz rule."
+    },
+    {
+     "type": "panels",
+     "title": "Handling x inside the integrand",
+     "items": [
+      {
+       "title": "1. Pull x out directly",
+       "points": [
+        "Expand products or trig terms like $\\sin(x-t)$ or $t(\\sin x - \\sin t)$.",
+        "Move functions of $x$ outside $\\int \\dots dt$, then apply product rule + Newton–Leibniz."
+       ],
+       "icon": "calculator",
+       "color": "sky"
+      },
+      {
+       "title": "2. Substitute u = x − t",
+       "points": [
+        "For $\\int_0^x f(x-t)\\,dt$ or $\\int_0^x \\tan(t-x)\\,dt$, set $u=x-t$ (or $u=t-x$).",
+        "This shifts $x$ out of the integrand and into the limits."
+       ],
+       "icon": "zap",
+       "color": "mint"
+      },
+      {
+       "title": "3. General Leibniz rule",
+       "points": [
+        "When $x$ cannot be separated from $t$, differentiate under the integral sign.",
+        "Requires $f(x,t)$ and $\\partial f/\\partial x$ to be continuous."
+       ],
+       "icon": "gauge",
+       "color": "lilac"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "General Leibniz rule (parameter-dependent integrand)",
+     "tex": "\\begin{aligned}\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(x,t)\\,dt &= f(x,h(x))h'(x) - f(x,g(x))g'(x) \\\\ &\\quad + \\int_{g(x)}^{h(x)} \\frac{\\partial f(x,t)}{\\partial x}\\,dt\\end{aligned}",
+     "note": "Special case: $\\frac{d}{dx}\\int_0^x (x-t)f(t)\\,dt = \\int_0^x f(t)\\,dt$, so differentiating twice gives $f(x)$."
+    },
+    {
+     "type": "example",
+     "title": "Pulling x out and using substitution",
+     "question": "Let $f$ be twice differentiable on $(-\\pi/2,\\pi/2)$ such that $f(x)=\\int_0^x \\tan(t-x)\\,dt - \\int_0^x f(t)\\tan t\\,dt$. Find $f(x)$.",
+     "steps": [
+      "Substitute $u = x - t$ in the first integral ($dt = -du$): $$\\int_0^x \\tan(t-x)\\,dt = -\\int_0^x \\tan u\\,du$$",
+      "Plug $x = 0$ into the original equation to get the initial condition: $f(0) = 0$.",
+      "Differentiate both sides w.r.t. $x$: $$f'(x) = -\\tan x - f(x)\\tan x = -(1+f(x))\\tan x$$",
+      "Separate variables: $\\dfrac{f'(x)}{1+f(x)} = -\\tan x$, so $\\ln|1+f(x)| = \\ln(\\cos x) + C$.",
+      "Using $f(0) = 0$ gives $C = 0$, hence $1 + f(x) = \\cos x$."
+     ],
+     "answer": "$f(x) = \\cos x - 1$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never differentiate $f(x,t)$ with respect to $x$ by replacing $t$ with $x$ alone, and never drop the $\\int_{g(x)}^{h(x)} \\frac{\\partial f}{\\partial x}\\,dt$ term when $x$ remains inside."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Volterra integral equation",
+      "points": [
+       "Variable upper limit: $\\int_a^x K(x,t)f(t)\\,dt$",
+       "Plug $x=a$ first to get the **initial condition** $f(a)$",
+       "Differentiate once or twice to form a differential equation"
+      ]
+     },
+     "right": {
+      "title": "Fredholm integral equation",
+      "points": [
+       "Constant limits: $\\int_a^b u(x)v(y)f(y)\\,dy$",
+       "Set constant $C = \\int_a^b v(y)f(y)\\,dy$",
+       "Substitute $f(x)$ back into $C$ and solve the linear equation"
+      ]
+     }
+    },
+    {
+     "type": "example",
+     "title": "Volterra equation with composite limits",
+     "question": "Let $f:(0,\\infty)\\to\\mathbb{R}$ and $F(x)=\\int_0^x t f(t)\\,dt$. If $F(x^2)=x^4+x^5$, find $\\sum_{r=1}^{12} f(r^2)$.",
+     "steps": [
+      "By Newton–Leibniz, $F'(u) = u f(u)$ for $u > 0$.",
+      "Differentiate $F(x^2) = x^4 + x^5$ w.r.t. $x$ using the chain rule: $$F'(x^2)\\cdot 2x = 4x^3 + 5x^4$$",
+      "Substitute $F'(x^2) = x^2 f(x^2)$: $$2x^3 f(x^2) = 4x^3 + 5x^4 \\implies f(x^2) = 2 + \\frac{5}{2}x$$",
+      "Sum from $r = 1$ to $12$: $$\\sum_{r=1}^{12}\\left(2 + \\frac{5}{2}r\\right) = 24 + \\frac{5}{2}\\cdot\\frac{12\\times 13}{2} = 24 + 195$$"
+     ],
+     "answer": "$219$"
+    },
+    {
+     "type": "example",
+     "title": "Fredholm equation with separable kernel",
+     "question": "Find $f(x)$ satisfying $f(x) = x + \\int_0^{\\pi/2} \\sin x \\cos y\\, f(y)\\,dy$.",
+     "steps": [
+      "Pull $\\sin x$ outside and set $C = \\int_0^{\\pi/2} \\cos y\\,f(y)\\,dy$, so $f(x) = x + C\\sin x$.",
+      "Substitute $f(y) = y + C\\sin y$ back into $C$: $$C = \\int_0^{\\pi/2} y\\cos y\\,dy + C\\int_0^{\\pi/2} \\sin y\\cos y\\,dy$$",
+      "Evaluate $\\int_0^{\\pi/2} y\\cos y\\,dy = [y\\sin y + \\cos y]_0^{\\pi/2} = \\frac{\\pi}{2} - 1$ and $\\int_0^{\\pi/2} \\sin y\\cos y\\,dy = \\frac{1}{2}$.",
+      "Solve $C = \\frac{\\pi}{2} - 1 + \\frac{C}{2} \\implies C = \\pi - 2$."
+     ],
+     "answer": "$f(x) = x + (\\pi - 2)\\sin x$"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If an equation has a factor outside the integral, like $\\phi(x) = \\frac{1}{\\sqrt{x}}\\int_{\\pi/4}^x (4\\sqrt{2}\\sin t - 3\\phi'(t))\\,dt$, multiply both sides by $\\sqrt{x}$ **before** differentiating and plug $x=\\pi/4$ to get $\\phi(\\pi/4)=0$."
+    },
+    {
+     "type": "text",
+     "text": "For an integral function $I(x) = \\int_a^x f(t)\\,dt$, we have $I'(x) = f(x)$. Thus $I(x)$ is **increasing** where $f(x)>0$ and **decreasing** where $f(x)<0$. Local extrema occur where $f(x)=0$ changes sign ($+\\to -$ gives local maximum; $-\\to +$ gives local minimum). Similarly, over choices of $a \\le b$, if $f(x) \\ge 0$ on a single interval $[c, d]$ and $f(x) \\le 0$ outside it, $\\int_a^b f(x)\\,dx$ is **maximised** at $(a, b) = (c, d)$; symmetrically, if $f(x) \\le 0$ on a single interval $[c, d]$ and $f(x) \\ge 0$ outside it, $\\int_a^b f(x)\\,dx$ is **minimised** at $(a, b) = (c, d)$."
+    },
+    {
+     "type": "formula",
+     "label": "L'Hôpital's rule with Newton–Leibniz (0/0 form)",
+     "tex": "\\lim_{x\\to a}\\frac{\\int_{g(x)}^{h(x)} f(t)\\,dt}{p(x)} = \\lim_{x\\to a}\\frac{f(h(x))h'(x) - f(g(x))g'(x)}{p'(x)}",
+     "note": "Valid for a $0/0$ indeterminate form when $g(a)=h(a)$, $p(a)=0$, $f$ is continuous, and $p'(x)\\neq 0$ near $a$. For a constant lower limit $g(x)=c$ with $h(a)=c$, this reduces to $\\lim_{x\\to a}\\frac{f(h(x))h'(x)}{p'(x)}$."
+    }
+   ]
+  },
+  {
+   "id": "reduction-wallis-and-beta",
+   "title": "Reduction Formulas, Wallis' Formula, Beta Integrals & Binomial Sums",
+   "summary": "Recurrence relations for powers and (1−x^k)^n, Wallis' formula, Beta–Gamma values, and binomial series via integration.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A **reduction formula** expresses an integral $I_n$ depending on an integer parameter $n$ in terms of $I_{n-1}$ or $I_{n-2}$. It is derived either by **trig identities** or by **integration by parts**."
+    },
+    {
+     "type": "table",
+     "caption": "Standard reduction formulas used in JEE",
+     "head": [
+      "Integral $I_n$",
+      "Reduction relation",
+      "Method"
+     ],
+     "rows": [
+      [
+       "$\\int \\tan^n x\\,dx$",
+       "$I_n + I_{n-2} = \\frac{\\tan^{n-1} x}{n-1}$",
+       "$\\tan^{n-2}x(\\sec^2 x - 1)$"
+      ],
+      [
+       "$\\int \\cot^n x\\,dx$",
+       "$I_n + I_{n-2} = -\\frac{\\cot^{n-1} x}{n-1}$",
+       "$\\cot^{n-2}x(\\csc^2 x - 1)$"
+      ],
+      [
+       "$\\int \\sec^n x\\,dx$",
+       "$(n-1)I_n = \\sec^{n-2}x\\tan x + (n-2)I_{n-2}$",
+       "By parts ($dv=\\sec^2 x\\,dx$)"
+      ],
+      [
+       "$\\int \\operatorname{cosec}^n x\\,dx$",
+       "$(n-1)I_n = -\\operatorname{cosec}^{n-2}x\\cot x + (n-2)I_{n-2}$",
+       "By parts ($dv=\\operatorname{cosec}^2 x\\,dx$)"
+      ],
+      [
+       "$\\int_1^e x^m(\\ln x)^n\\,dx$",
+       "$(m+1)I_n = e^{m+1} - n I_{n-1}$",
+       "By parts ($u=(\\ln x)^n$)"
+      ],
+      [
+       "$\\int_0^x \\frac{dt}{(t^2+a)^n}$",
+       "$2na\\,I_{n+1}(x) = \\frac{x}{(x^2+a)^n} + (2n-1)I_n(x)$",
+       "By parts ($dv=dt$)"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Eliminating constants between consecutive recurrences",
+     "question": "Let $I_n = \\int_1^e x^{19}(\\ln|x|)^n\\,dx$ for $n\\in\\mathbb{N}$. If $20I_{10} = \\alpha I_9 + \\beta I_8$, find $\\alpha - \\beta$.",
+     "steps": [
+      "Integrate by parts with $u = (\\ln x)^n$ and $dv = x^{19}\\,dx$: $$I_n = \\left[\\frac{x^{20}}{20}(\\ln x)^n\\right]_1^e - \\frac{n}{20}\\int_1^e x^{19}(\\ln x)^{n-1}\\,dx$$",
+      "This gives $20I_n = e^{20} - n I_{n-1}$.",
+      "Write for $n=10$ and $n=9$: $20I_{10} = e^{20} - 10I_9$ and $20I_9 = e^{20} - 9I_8$.",
+      "Subtract to eliminate $e^{20}$: $$20I_{10} - 20I_9 = -10I_9 + 9I_8 \\implies 20I_{10} = 10I_9 + 9I_8$$",
+      "Comparing gives $\\alpha = 10$, $\\beta = 9$."
+     ],
+     "answer": "$\\alpha - \\beta = 1$"
+    },
+    {
+     "type": "formula",
+     "label": "Wallis' formula",
+     "tex": "\\int_0^{\\pi/2} \\sin^m x \\cos^n x\\,dx = \\frac{[(m-1)(m-3)\\cdots][(n-1)(n-3)\\cdots]}{(m+n)(m+n-2)\\cdots}\\cdot K",
+     "where": [
+      {
+       "symbol": "m, n",
+       "meaning": "non-negative integers; each product steps down by $2$ and stops at $1$ or $2$ (empty product $= 1$ when $m$ or $n$ is $0$ or $1$)"
+      },
+      {
+       "symbol": "K",
+       "meaning": "$\\frac{\\pi}{2}$ if and only if **both** $m$ and $n$ are even; otherwise $K = 1$"
+      }
+     ],
+     "note": "Special case ($n=0$): $\\int_0^{\\pi/2} \\sin^m x\\,dx = \\int_0^{\\pi/2} \\cos^m x\\,dx = \\frac{(m-1)(m-3)\\cdots}{m(m-2)\\cdots}\\cdot K$ ($K=\\pi/2$ for even $m$, $K=1$ for odd $m$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In Wallis' formula, $0$ is **even**. Never use $K = \\frac{\\pi}{2}$ when either $m$ or $n$ is odd—for example, in $\\int_0^{\\pi/2}\\sin^4 x\\cos^3 x\\,dx$, $K = 1$."
+    },
+    {
+     "type": "definition",
+     "term": "Beta integral $B(m, n)$",
+     "text": "For $m, n > 0$, the Euler Beta function is defined as $B(m, n) = \\int_0^1 x^{m-1}(1-x)^{n-1}\\,dx$. Substituting $t = 1 - x$ proves symmetry: ==$B(m, n) = B(n, m)$==."
+    },
+    {
+     "type": "formula",
+     "label": "Beta–Gamma relation and alternative forms",
+     "tex": "\\begin{gathered}B(m,n) = 2\\int_0^{\\pi/2}\\sin^{2m-1}\\theta\\cos^{2n-1}\\theta\\,d\\theta = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)} \\\\[4pt] B(m,n) = \\int_0^\\infty \\frac{x^{m-1}}{(1+x)^{m+n}}\\,dx = \\int_0^1 \\frac{x^{m-1} + x^{n-1}}{(1+x)^{m+n}}\\,dx \\\\[4pt] B(m,n) = \\frac{(m-1)!(n-1)!}{(m+n-1)!} \\quad (m,n\\in\\mathbb{N})\\end{gathered}",
+     "note": "Use $\\Gamma(z+1) = z\\Gamma(z)$ and $\\Gamma(1/2) = \\sqrt{\\pi}$ for half-integer arguments (for instance, $B(1/2, 1/2) = \\pi$)."
+    },
+    {
+     "type": "formula",
+     "label": "High-frequency JEE recurrence for Iₙ = ∫₀¹ (1 − xᵏ)ⁿ dx",
+     "tex": "\\begin{gathered}(kn+1)I_n = kn\\,I_{n-1} \\\\[4pt] \\frac{I_n}{I_{n-1}} = \\frac{kn}{kn+1}, \\qquad I_n = \\frac{1}{k}\\,B\\!\\left(\\frac{1}{k},\\, n+1\\right)\\end{gathered}",
+     "note": "Proof by parts ($u=(1-x^k)^n$, $dv=dx$): $I_n = [x(1-x^k)^n]_0^1 + kn\\int_0^1 x^k(1-x^k)^{n-1}\\,dx$. Writing $x^k = 1-(1-x^k)$ gives $I_n = kn(I_{n-1}-I_n)$, so $(kn+1)I_n = kn\\,I_{n-1}$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch the index in $(kn+1)I_n = kn\\,I_{n-1}$: the factor $kn$ pairs with the **higher** index $n$, not $n-1$. Thus $\\frac{I_{21}}{I_{20}} = \\frac{21k}{21k+1}$."
+    },
+    {
+     "type": "example",
+     "title": "Ratio recurrence and telescoping sum",
+     "question": "Let $I_k = \\int_0^1 (1-x^7)^k\\,dx$ and $r_k = \\frac{I_k}{I_{k+1}}$ for $k\\in\\mathbb{N}$. Find $\\sum_{k=1}^{10} \\frac{1}{7(r_k - 1)}$.",
+     "steps": [
+      "From $(7n+1)I_n = 7n\\,I_{n-1}$ with $n = k+1$, we get $\\frac{I_k}{I_{k+1}} = \\frac{7(k+1)+1}{7(k+1)} = 1 + \\frac{1}{7(k+1)}$.",
+      "Therefore $r_k - 1 = \\frac{1}{7(k+1)}$, so $\\frac{1}{7(r_k - 1)} = k + 1$.",
+      "Sum from $k = 1$ to $10$: $$\\sum_{k=1}^{10} (k+1) = 2 + 3 + \\dots + 11 = \\frac{10(2+11)}{2}$$"
+     ],
+     "answer": "$65$"
+    },
+    {
+     "type": "text",
+     "text": "Definite integration of $(1+x)^n = \\sum_{r=0}^n \\binom{n}{r} x^r$ and $(1-x)^n$ turns ==binomial coefficient series with $(r+1)$ in the denominator== into simple powers of $2$."
+    },
+    {
+     "type": "formula",
+     "label": "Binomial series via definite integration",
+     "tex": "\\begin{gathered}\\sum_{r=0}^n \\frac{\\binom{n}{r}}{r+1} = \\int_0^1 (1+x)^n\\,dx = \\frac{2^{n+1}-1}{n+1} \\\\[4pt] \\sum_{r=0}^n (-1)^r\\frac{\\binom{n}{r}}{r+1} = \\int_0^1 (1-x)^n\\,dx = \\frac{1}{n+1}\\end{gathered}",
+     "note": "Adding and subtracting these two gives $\\sum_{r\\text{ even}}\\frac{\\binom{n}{r}}{r+1}=\\frac{2^n}{n+1}$ and $\\sum_{r\\text{ odd}}\\frac{\\binom{n}{r}}{r+1}=\\frac{2^n-1}{n+1}$."
+    },
+    {
+     "type": "example",
+     "title": "Odd-indexed binomial sum",
+     "question": "If $\\sum_{r=0}^5 \\frac{\\binom{11}{2r+1}}{2r+2} = \\frac{m}{n}$ with $\\gcd(m,n)=1$, find $m - n$.",
+     "steps": [
+      "This is the odd-index sum $\\sum_{k\\text{ odd}} \\frac{\\binom{11}{k}}{k+1}$ for $n = 11$.",
+      "Subtract $\\int_0^1 (1-x)^{11}\\,dx$ from $\\int_0^1 (1+x)^{11}\\,dx$ and divide by $2$: $$\\frac{1}{2}\\left(\\frac{2^{12}-1}{12} - \\frac{1}{12}\\right) = \\frac{2^{11}-1}{12} = \\frac{2047}{12}$$",
+      "Check $\\gcd(2047, 12) = 1$ ($2047$ is odd and $2+0+4+7=13$ is not divisible by $3$).",
+      "Thus $m = 2047$, $n = 12$."
+     ],
+     "answer": "$m - n = 2035$"
+    }
+   ]
+  },
+  {
+   "id": "inverse-bounds-and-limit-of-sum",
+   "title": "Inverse Function Integrals, Bounds & Limit of a Sum",
+   "summary": "Rectangle-difference identity for inverse functions, integral inequalities with critical-point tightening, and Riemann limit of a sum.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When an integrand looks hard to integrate directly, check whether the second integral in a sum involves the **inverse function** of the first."
+    },
+    {
+     "type": "formula",
+     "label": "Inverse function definite integral identity",
+     "tex": "\\int_a^b f(x)\\,dx + \\int_{f(a)}^{f(b)} f^{-1}(y)\\,dy = b f(b) - a f(a)",
+     "where": [
+      {
+       "symbol": "f",
+       "meaning": "continuous and strictly monotonic on $[a,b]$"
+      }
+     ],
+     "note": "Proof: Substitute $y=f(x)$ in the second integral to get $\\int_a^b x f'(x)\\,dx$, then integrate by parts: $[x f(x)]_a^b - \\int_a^b f(x)\\,dx$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"inverse-bounds-and-limit-of-sum-area-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><rect x=\"55\" y=\"165\" width=\"80\" height=\"55\" fill=\"#cbd5e1\" fill-opacity=\"0.35\" /><path d=\"M 135 220 L 135 165 C 210 155, 290 105, 355 55 L 355 220 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" /><path d=\"M 55 165 L 135 165 C 210 155, 290 105, 355 55 L 55 55 Z\" fill=\"#059669\" fill-opacity=\"0.16\" /><line x1=\"40\" y1=\"220\" x2=\"415\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-area-arr)\" /><line x1=\"55\" y1=\"235\" x2=\"55\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-area-arr)\" /><line x1=\"135\" y1=\"165\" x2=\"135\" y2=\"220\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"355\" y1=\"55\" x2=\"355\" y2=\"220\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"55\" y1=\"165\" x2=\"135\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"55\" y1=\"55\" x2=\"355\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 135 165 C 210 155, 290 105, 355 55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" /><circle cx=\"135\" cy=\"165\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"355\" cy=\"55\" r=\"3\" fill=\"#0f172a\" /><text x=\"422\" y=\"224\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"55\" y=\"15\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">y</text><text x=\"40\" y=\"236\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"135\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"355\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">b</text><text x=\"48\" y=\"170\" font-size=\"15\" text-anchor=\"end\" fill=\"#0f172a\">f(a)</text><text x=\"48\" y=\"60\" font-size=\"15\" text-anchor=\"end\" fill=\"#0f172a\">f(b)</text><text x=\"288\" y=\"84\" font-size=\"15\" fill=\"#0f172a\">y = f(x)</text><text x=\"255\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"#4f46e5\">∫ f(x) dx</text><text x=\"165\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#059669\">∫ f⁻¹(y) dy</text><text x=\"95\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">a·f(a)</text></svg>",
+     "caption": "Geometric proof: the two shaded integrals form the L-shaped difference between the outer rectangle $b\\,f(b)$ and the inner rectangle $a\\,f(a)$.",
+     "alt": "L-shaped rectangle difference showing integral of f(x) from a to b plus integral of f inverse from f(a) to f(b) equals b f(b) minus a f(a)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Always check that the limits of the second integral **exactly** match $[f(a), f(b)]$ before applying $b f(b) - a f(a)$. If the interval is split or shifted, break it into matching pieces first."
+    },
+    {
+     "type": "example",
+     "title": "Matching limits with inverse functions",
+     "question": "Evaluate $\\alpha = \\int_0^{2\\sqrt{3}} \\log_2(x^2 + 4)\\,dx + \\int_2^4 \\sqrt{2^y - 4}\\,dy$, and find $\\alpha^2$.",
+     "steps": [
+      "Let $f(x) = \\log_2(x^2 + 4)$ on $[0, 2\\sqrt{3}]$. It is continuous and strictly increasing.",
+      "Check endpoints: $f(0) = \\log_2 4 = 2$ and $f(2\\sqrt{3}) = \\log_2(12+4) = 4$.",
+      "Invert $y = \\log_2(x^2 + 4) \\implies 2^y = x^2 + 4 \\implies x = \\sqrt{2^y - 4} = f^{-1}(y)$ for $x \\ge 0$.",
+      "The second integral's limits $[2, 4]$ match $[f(0), f(2\\sqrt{3})]$: $$\\alpha = 2\\sqrt{3}\\cdot 4 - 0\\cdot 2 = 8\\sqrt{3}$$",
+      "Square to get $\\alpha^2 = (8\\sqrt{3})^2 = 192$."
+     ],
+     "answer": "$\\alpha = 8\\sqrt{3}$, $\\alpha^2 = 192$"
+    },
+    {
+     "type": "text",
+     "text": "When an integral cannot be evaluated in closed form, we **bound** it using inequalities. Geometrically, the area under $f(x)$ on $[a,b]$ always lies between the inscribed rectangle $m(b-a)$ and the circumscribed rectangle $M(b-a)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"inverse-bounds-and-limit-of-sum-bnd-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><rect x=\"120\" y=\"57\" width=\"230\" height=\"143\" fill=\"#d97706\" fill-opacity=\"0.08\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><path d=\"M 120 200 L 120 140 Q 170 155 235 100 T 350 60 L 350 200 Z\" fill=\"#4f46e5\" fill-opacity=\"0.14\" /><rect x=\"120\" y=\"143\" width=\"230\" height=\"57\" fill=\"#059669\" fill-opacity=\"0.15\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"40\" y1=\"200\" x2=\"415\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-bnd-arr)\" /><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-bnd-arr)\" /><line x1=\"55\" y1=\"57\" x2=\"120\" y2=\"57\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"55\" y1=\"143\" x2=\"120\" y2=\"143\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 120 140 Q 170 155 235 100 T 350 60\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><text x=\"422\" y=\"204\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"55\" y=\"15\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">y</text><text x=\"40\" y=\"216\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"120\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"350\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">b</text><text x=\"47\" y=\"62\" font-size=\"15\" text-anchor=\"end\" fill=\"#d97706\">M</text><text x=\"47\" y=\"148\" font-size=\"15\" text-anchor=\"end\" fill=\"#059669\">m</text><text x=\"246\" y=\"105\" font-size=\"15\" fill=\"#4f46e5\">y = f(x)</text><text x=\"358\" y=\"75\" font-size=\"14\" fill=\"#d97706\">M(b−a)</text><text x=\"358\" y=\"175\" font-size=\"14\" fill=\"#059669\">m(b−a)</text></svg>",
+     "caption": "Min–max bound: the integral sits between the inscribed rectangle $m(b-a)$ and the circumscribed rectangle $M(b-a)$.",
+     "alt": "Curve y = f(x) on [a, b] bounded below by rectangle of height m and above by rectangle of height M."
+    },
+    {
+     "type": "formula",
+     "label": "Four integral inequalities (for a ≤ b)",
+     "tex": "\\begin{gathered}f(x)\\le g(x) \\implies \\int_a^b f(x)\\,dx \\le \\int_a^b g(x)\\,dx \\\\[4pt] m\\le f(x)\\le M \\implies m(b-a) \\le \\int_a^b f(x)\\,dx \\le M(b-a) \\\\[4pt] \\left|\\int_a^b f(x)\\,dx\\right| \\le \\int_a^b |f(x)|\\,dx \\\\[4pt] \\left(\\int_a^b f(x)g(x)\\,dx\\right)^2 \\le \\left(\\int_a^b f^2(x)\\,dx\\right)\\left(\\int_a^b g^2(x)\\,dx\\right)\\end{gathered}",
+     "note": "The fourth inequality is the **Cauchy–Schwarz inequality** for integrals; equality holds iff $f$ and $g$ are linearly dependent."
+    },
+    {
+     "type": "example",
+     "title": "Tightening bounds via monotonicity",
+     "question": "Find tight bounds for $I = \\int_1^2 \\frac{dx}{\\sqrt{2x^3 - 9x^2 + 12x + 4}}$.",
+     "steps": [
+      "Let $g(x) = 2x^3 - 9x^2 + 12x + 4$ on $[1, 2]$.",
+      "Differentiate: $g'(x) = 6x^2 - 18x + 12 = 6(x-1)(x-2) \\le 0$ on $[1, 2]$.",
+      "Thus $g(x)$ is strictly decreasing on $[1, 2]$, so $g(2) \\le g(x) \\le g(1)$.",
+      "Compute $g(2) = 16 - 36 + 24 + 4 = 8$ and $g(1) = 2 - 9 + 12 + 4 = 9$.",
+      "Inverting gives $\\frac{1}{3} \\le \\frac{1}{\\sqrt{g(x)}} \\le \\frac{1}{2\\sqrt{2}}$; since $g$ is non-constant, the integral bounds are strict."
+     ],
+     "answer": "$\\frac{1}{3} < I < \\frac{1}{2\\sqrt{2}}$"
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "NCERT 7.7.1 (**Definite Integral as the Limit of a Sum**) was removed from the rationalised 2023 NCERT textbook, and NTA also removed \"Integral as the limit of a sum\" from the JEE Main syllabus (from 2024 onwards); however, it remains important for **JEE Advanced** and pre-2024 PYQs."
+    },
+    {
+     "type": "definition",
+     "term": "Definite integral as the limit of a sum",
+     "text": "Dividing $[a, b]$ into $n$ equal subintervals of width $h = \\frac{b-a}{n}$ (so $nh = b-a$) gives ==$\\int_a^b f(x)\\,dx = \\lim_{h\\to 0} h\\sum_{r=0}^{n-1} f(a+rh)$==."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"inverse-bounds-and-limit-of-sum-rie-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#0f172a\" /></marker></defs><rect x=\"100\" y=\"159.3\" width=\"40\" height=\"40.7\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"140\" y=\"153.5\" width=\"40\" height=\"46.5\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"180\" y=\"142\" width=\"40\" height=\"58\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"220\" y=\"124.7\" width=\"40\" height=\"75.3\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"260\" y=\"101.7\" width=\"40\" height=\"98.3\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"300\" y=\"72.9\" width=\"40\" height=\"127.1\" fill=\"#0284c7\" fill-opacity=\"0.16\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"200\" x2=\"415\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-rie-arr)\" /><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#inverse-bounds-and-limit-of-sum-rie-arr)\" /><path d=\"M 100 159.3 C 180 152, 260 112, 340 38.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" /><text x=\"422\" y=\"204\" font-size=\"15\" fill=\"#0f172a\">x</text><text x=\"55\" y=\"15\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">y</text><text x=\"40\" y=\"216\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"100\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"140\" y=\"218\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">a+h</text><text x=\"220\" y=\"218\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">a+rh</text><text x=\"340\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f172a\">b</text><text x=\"240\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">h</text><text x=\"300\" y=\"48\" font-size=\"15\" fill=\"#0f172a\">y = f(x)</text></svg>",
+     "caption": "Riemann sum with $n$ rectangles of width $h = (b-a)/n$; as $n\\to\\infty$ ($h\\to 0$), the total rectangular area approaches $\\int_a^b f(x)\\,dx$.",
+     "alt": "Six left-endpoint rectangles of equal width h under an increasing curve y = f(x) from x = a to x = b."
+    },
+    {
+     "type": "formula",
+     "label": "JEE limit-of-sum conversion shortcut",
+     "tex": "\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=an}^{bn} f\\!\\left(\\frac{r}{n}\\right) = \\int_a^b f(x)\\,dx",
+     "note": "Replace $\\frac{r}{n}\\to x$, $\\frac{1}{n}\\to dx$, and $\\lim\\frac{r}{n}$ at the endpoints for the limits. Adding or dropping finitely many terms does not change the limit. For a product $\\left(\\prod f(r/n)\\right)^{1/n}$, take $\\ln$ first to convert it into $\\frac{1}{n}\\sum\\ln f(r/n)$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never convert a sum to an integral without first factoring out the $\\frac{1}{n}$ (or $dx$) multiplier outside the summation."
+    },
+    {
+     "type": "example",
+     "title": "Product limit via logarithm and definite integral",
+     "question": "Evaluate $L = \\lim_{n\\to\\infty}\\left(\\frac{(2n)!}{n!\\,n^n}\\right)^{1/n}$.",
+     "steps": [
+      "Rewrite the ratio as a product of $n$ factors: $$\\frac{(2n)!}{n!\\,n^n} = \\frac{(n+1)(n+2)\\cdots(2n)}{n^n} = \\prod_{r=1}^n \\left(1 + \\frac{r}{n}\\right)$$",
+      "Take $\\ln$ on both sides and convert to a definite integral ($\\frac{r}{n}\\to x$, $\\frac{1}{n}\\to dx$): $$\\ln L = \\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^n \\ln\\!\\left(1 + \\frac{r}{n}\\right) = \\int_0^1 \\ln(1+x)\\,dx$$",
+      "Integrate by parts ($u = \\ln(1+x)$, $v = 1$): $$\\ln L = \\left[(1+x)\\ln(1+x) - x\\right]_0^1 = 2\\ln 2 - 1 = \\ln\\!\\left(\\frac{4}{e}\\right)$$"
+     ],
+     "answer": "$L = \\dfrac{4}{e}$"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "antiderivatives-and-properties",
+   "label": "Power rule for integration",
+   "tex": "\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + C",
+   "note": "$n \\neq -1$; for $n = -1$, $\\int \\frac{1}{x}\\,dx = \\ln|x| + C$"
+  },
+  {
+   "section": "antiderivatives-and-properties",
+   "label": "Exponential integrals",
+   "tex": "\\begin{gathered} \\int e^x\\,dx = e^x + C \\\\[4pt] \\int a^x\\,dx = \\frac{a^x}{\\ln a} + C \\end{gathered}",
+   "note": "$a > 0, a \\neq 1$"
+  },
+  {
+   "section": "antiderivatives-and-properties",
+   "label": "Basic trigonometric integrals",
+   "tex": "\\begin{gathered} \\int \\sin x\\,dx = -\\cos x + C \\\\[4pt] \\int \\cos x\\,dx = \\sin x + C \\\\[4pt] \\int \\sec^2 x\\,dx = \\tan x + C \\\\[4pt] \\int \\operatorname{cosec}^2 x\\,dx = -\\cot x + C \\\\[4pt] \\int \\sec x\\tan x\\,dx = \\sec x + C \\\\[4pt] \\int \\operatorname{cosec} x\\cot x\\,dx = -\\operatorname{cosec} x + C \\end{gathered}"
+  },
+  {
+   "section": "antiderivatives-and-properties",
+   "label": "Inverse trigonometric integrals",
+   "tex": "\\begin{gathered} \\int \\frac{dx}{\\sqrt{1-x^2}} = \\sin^{-1}x + C \\\\[4pt] \\int \\frac{dx}{1+x^2} = \\tan^{-1}x + C \\\\[4pt] \\int \\frac{dx}{x\\sqrt{x^2-1}} = \\sec^{-1}|x| + C \\end{gathered}",
+   "note": "NCERT writes $\\sec^{-1}x+C$ assuming $x > 1$ (for $x < -1$, it is $-\\sec^{-1}x+C$)"
+  },
+  {
+   "section": "integration-by-substitution",
+   "label": "Substitution corollaries",
+   "tex": "\\begin{gathered} \\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + C \\\\[4pt] \\int [f(x)]^n f'(x)\\,dx = \\frac{[f(x)]^{n+1}}{n+1} + C \\\\[4pt] \\int \\frac{f'(x)}{\\sqrt{f(x)}}\\,dx = 2\\sqrt{f(x)} + C \\end{gathered}",
+   "note": "$n \\neq -1$"
+  },
+  {
+   "section": "integration-by-substitution",
+   "label": "Trig-log integrals",
+   "tex": "\\begin{gathered} \\int \\tan x\\,dx = \\ln|\\sec x| + C \\\\[4pt] \\int \\cot x\\,dx = \\ln|\\sin x| + C \\\\[4pt] \\int \\sec x\\,dx = \\ln|\\sec x + \\tan x| + C \\\\[4pt] \\int \\operatorname{cosec} x\\,dx = \\ln|\\operatorname{cosec} x - \\cot x| + C \\end{gathered}"
+  },
+  {
+   "section": "trigonometric-integrals",
+   "label": "Weierstrass substitution",
+   "tex": "\\begin{gathered} t = \\tan\\frac{x}{2}, \\quad dx = \\frac{2\\,dt}{1+t^2} \\\\[4pt] \\sin x = \\frac{2t}{1+t^2}, \\quad \\cos x = \\frac{1-t^2}{1+t^2} \\end{gathered}"
+  },
+  {
+   "section": "trigonometric-integrals",
+   "label": "Auxiliary-angle & definite trig forms",
+   "tex": "\\begin{gathered} \\int \\frac{dx}{a\\sin x+b\\cos x} = \\frac{1}{\\sqrt{a^2+b^2}}\\ln\\left|\\tan\\!\\left(\\frac{x+\\alpha}{2}\\right)\\right|+C \\\\[4pt] \\int_0^{\\pi/2}\\frac{dx}{a^2\\cos^2 x+b^2\\sin^2 x} = \\frac{\\pi}{2ab} \\end{gathered}",
+   "note": "$\\tan\\alpha = b/a$ (matching signs of $a, b$); $a, b > 0$ in the second formula"
+  },
+  {
+   "section": "standard-quadratic-integrals",
+   "label": "Six standard quadratic forms",
+   "tex": "\\begin{gathered} \\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right| + C \\\\[4pt] \\int \\frac{dx}{a^2-x^2} = \\frac{1}{2a}\\ln\\left|\\frac{a+x}{a-x}\\right| + C \\\\[4pt] \\int \\frac{dx}{x^2+a^2} = \\frac{1}{a}\\tan^{-1}\\left(\\frac{x}{a}\\right) + C \\\\[4pt] \\int \\frac{dx}{\\sqrt{x^2-a^2}} = \\ln\\left|x+\\sqrt{x^2-a^2}\\right| + C \\\\[4pt] \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\left(\\frac{x}{a}\\right) + C \\\\[4pt] \\int \\frac{dx}{\\sqrt{x^2+a^2}} = \\ln\\left|x+\\sqrt{x^2+a^2}\\right| + C \\end{gathered}"
+  },
+  {
+   "section": "irrational-and-biquadratic-forms",
+   "label": "Biquadratic twin integrals",
+   "tex": "\\int \\frac{x^2 \\pm a^2}{x^4 + kx^2 + a^4}\\,dx",
+   "note": "Divide by $x^2$; put $t = x \\mp \\frac{a^2}{x}$"
+  },
+  {
+   "section": "irrational-and-biquadratic-forms",
+   "label": "Binomial fractional pair (p + q = 2)",
+   "tex": "\\int \\frac{dx}{(x-a)^p(x-b)^q}",
+   "note": "Put $t = \\frac{x-a}{x-b}$ when $p + q = 2$"
+  },
+  {
+   "section": "partial-fractions",
+   "label": "Linear + irreducible quadratic",
+   "tex": "\\frac{px^2+qx+r}{(x-a)(x^2+bx+c)} = \\frac{A}{x-a} + \\frac{Bx+C}{x^2+bx+c}",
+   "note": "Divide first if $\\deg P \\ge \\deg Q$"
+  },
+  {
+   "section": "integration-by-parts",
+   "label": "Integration by parts",
+   "tex": "\\int u\\,v\\,dx = u\\int v\\,dx - \\int \\left(u'\\int v\\,dx\\right)dx",
+   "note": "Choose $u$ by ILATE"
+  },
+  {
+   "section": "integration-by-parts",
+   "label": "Exponential-trig boomerang",
+   "tex": "\\int e^{ax}\\sin bx\\,dx = \\frac{e^{ax}(a\\sin bx - b\\cos bx)}{a^2 + b^2} + C"
+  },
+  {
+   "section": "integration-by-parts",
+   "label": "Exponential-cos boomerang",
+   "tex": "\\int e^{ax}\\cos bx\\,dx = \\frac{e^{ax}(a\\cos bx + b\\sin bx)}{a^2 + b^2} + C"
+  },
+  {
+   "section": "integration-by-parts",
+   "label": "Integral of sec^3 x",
+   "tex": "\\int \\sec^3 x\\,dx = \\frac{1}{2}\\sec x\\tan x + \\frac{1}{2}\\ln|\\sec x + \\tan x| + C"
+  },
+  {
+   "section": "exponential-and-cancellation-forms",
+   "label": "Exponential product rule",
+   "tex": "\\int e^{g(x)}[g'(x)f(x) + f'(x)]\\,dx = e^{g(x)}f(x) + C",
+   "note": "Special case $g(x) = x$: $e^x f(x) + C$"
+  },
+  {
+   "section": "exponential-and-cancellation-forms",
+   "label": "Radical form 1",
+   "tex": "\\int \\sqrt{x^2 - a^2}\\,dx = \\frac{x}{2}\\sqrt{x^2 - a^2} - \\frac{a^2}{2}\\ln|x + \\sqrt{x^2 - a^2}| + C"
+  },
+  {
+   "section": "exponential-and-cancellation-forms",
+   "label": "Radical form 2",
+   "tex": "\\int \\sqrt{x^2 + a^2}\\,dx = \\frac{x}{2}\\sqrt{x^2 + a^2} + \\frac{a^2}{2}\\ln|x + \\sqrt{x^2 + a^2}| + C"
+  },
+  {
+   "section": "exponential-and-cancellation-forms",
+   "label": "Radical form 3",
+   "tex": "\\int \\sqrt{a^2 - x^2}\\,dx = \\frac{x}{2}\\sqrt{a^2 - x^2} + \\frac{a^2}{2}\\sin^{-1}\\!\\left(\\frac{x}{a}\\right) + C"
+  },
+  {
+   "section": "definite-integral-and-ftc",
+   "label": "First FTC",
+   "tex": "\\frac{d}{dx}\\int_a^x f(t)\\,dt = f(x)",
+   "note": "$f$ continuous on $[a, b]$"
+  },
+  {
+   "section": "definite-integral-and-ftc",
+   "label": "Second FTC",
+   "tex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
+   "note": "$F'(x) = f(x)$, $f$ continuous on $[a, b]$"
+  },
+  {
+   "section": "definite-substitution-and-splitting",
+   "label": "Properties P₀, P₁, P₂",
+   "tex": "\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt = -\\int_b^a f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx"
+  },
+  {
+   "section": "definite-substitution-and-splitting",
+   "label": "[1/x] integral on (0, 1]",
+   "tex": "\\int_0^1 g\\!\\left(\\left[\\frac{1}{x}\\right]\\right)dx = \\sum_{n=1}^{\\infty} g(n)\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right)"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "King's property (P₃, P₄)",
+   "tex": "\\int_a^b f(x)\\,dx = \\int_a^b f(a+b-x)\\,dx",
+   "note": "For $[0, a]$: $\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx$"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "King's I + I corollary",
+   "tex": "\\int_a^b \\frac{f(x)}{f(x)+f(a+b-x)}\\,dx = \\frac{b-a}{2}"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "Eliminating linear x",
+   "tex": "\\int_a^b x\\,g(x)\\,dx = \\frac{a+b}{2}\\int_a^b g(x)\\,dx",
+   "note": "When $g(a+b-x) = g(x)$"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "Even/Odd symmetry (P₇)",
+   "tex": "\\int_{-a}^a f(x)\\,dx = \\begin{cases} 2\\int_0^a f(x)\\,dx, & \\text{even} \\\\ 0, & \\text{odd} \\end{cases}"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "1/(1 + b^{g(x)}) master form",
+   "tex": "\\int_{-a}^a \\frac{f(x)}{1+b^{g(x)}}\\,dx = \\int_0^a f(x)\\,dx",
+   "note": "$f$ even, $g$ odd, $b > 0$"
+  },
+  {
+   "section": "kings-property-and-symmetry",
+   "label": "Landmark King's log-trig integrals",
+   "tex": "\\begin{gathered} \\int_0^{\\pi/2}\\ln(\\sin x)\\,dx = \\int_0^{\\pi/2}\\ln(\\cos x)\\,dx = -\\frac{\\pi}{2}\\ln 2 \\\\[4pt] \\int_0^{\\pi/4}\\ln(1+\\tan x)\\,dx = \\int_0^1\\frac{\\ln(1+x)}{1+x^2}\\,dx = \\frac{\\pi}{8}\\ln 2 \\end{gathered}"
+  },
+  {
+   "section": "queen-property-and-periodicity",
+   "label": "Queen's property (P₆)",
+   "tex": "\\int_0^{2a} f(x)\\,dx = \\begin{cases} 2\\int_0^a f(x)\\,dx, & f(2a-x)=f(x) \\\\ 0, & f(2a-x)=-f(x) \\end{cases}"
+  },
+  {
+   "section": "queen-property-and-periodicity",
+   "label": "Periodic shift invariance",
+   "tex": "\\int_a^{a+nT} f(x)\\,dx = n\\int_0^T f(x)\\,dx",
+   "note": "$f$ periodic with period $T$, $n \\in \\mathbb{Z}$"
+  },
+  {
+   "section": "newton-leibniz-rule",
+   "label": "Newton–Leibniz rule",
+   "tex": "\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(t)\\,dt = f(h(x))h'(x) - f(g(x))g'(x)"
+  },
+  {
+   "section": "newton-leibniz-rule",
+   "label": "General Leibniz rule",
+   "tex": "\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(x,t)\\,dt = f(x,h)h' - f(x,g)g' + \\int_{g(x)}^{h(x)} \\frac{\\partial f}{\\partial x}\\,dt"
+  },
+  {
+   "section": "newton-leibniz-rule",
+   "label": "L'Hôpital + Newton–Leibniz",
+   "tex": "\\lim_{x\\to a}\\frac{\\int_{g(x)}^{h(x)} f(t)\\,dt}{p(x)} = \\lim_{x\\to a}\\frac{f(h(x))h'(x) - f(g(x))g'(x)}{p'(x)}",
+   "note": "For $0/0$ form with $g(a)=h(a)$, $p(a)=0$ (or constant lower limit $c$ with $h(a)=c$)"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "tan^n x reduction",
+   "tex": "I_n + I_{n-2} = \\frac{\\tan^{n-1}x}{n-1}",
+   "note": "For $\\cot^n x$: $I_n + I_{n-2} = -\\frac{\\cot^{n-1}x}{n-1}$"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "sec^n x reduction",
+   "tex": "(n-1)I_n = \\sec^{n-2}x\\tan x + (n-2)I_{n-2}",
+   "note": "For $\\operatorname{cosec}^n x$: $(n-1)I_n = -\\operatorname{cosec}^{n-2}x\\cot x + (n-2)I_{n-2}$"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "Wallis' formula",
+   "tex": "\\int_0^{\\pi/2}\\sin^m x\\cos^n x\\,dx = \\frac{[(m-1)(m-3)\\cdots][(n-1)(n-3)\\cdots]}{(m+n)(m+n-2)\\cdots}K",
+   "note": "$K=\\pi/2$ iff both $m,n$ are even; else $K=1$ (empty product $=1$ when $m,n\\in\\{0,1\\}$)"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "Beta integral",
+   "tex": "\\begin{gathered} B(m,n) = \\int_0^1 x^{m-1}(1-x)^{n-1}\\,dx = \\int_0^\\infty \\frac{x^{m-1}}{(1+x)^{m+n}}\\,dx \\\\[4pt] B(m,n) = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)} = \\frac{(m-1)!(n-1)!}{(m+n-1)!} \\quad (m,n\\in\\mathbb{N}) \\end{gathered}",
+   "note": "$\\Gamma(z+1)=z\\Gamma(z)$, $\\Gamma(1/2)=\\sqrt{\\pi}$; also $B(m,n)=\\int_0^1\\frac{x^{m-1}+x^{n-1}}{(1+x)^{m+n}}\\,dx$"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "Recurrence for (1−x^k)^n",
+   "tex": "(kn+1)I_n = kn\\,I_{n-1}",
+   "note": "$I_n = \\int_0^1 (1-x^k)^n\\,dx = \\frac{1}{k}B\\!\\left(\\frac{1}{k},n+1\\right)$"
+  },
+  {
+   "section": "reduction-wallis-and-beta",
+   "label": "Binomial sum via integration",
+   "tex": "\\sum_{r=0}^n \\frac{\\binom{n}{r}}{r+1} = \\frac{2^{n+1}-1}{n+1}",
+   "note": "Even $r$: $\\frac{2^n}{n+1}$; odd $r$: $\\frac{2^n-1}{n+1}$"
+  },
+  {
+   "section": "inverse-bounds-and-limit-of-sum",
+   "label": "Inverse function integral identity",
+   "tex": "\\int_a^b f(x)\\,dx + \\int_{f(a)}^{f(b)} f^{-1}(y)\\,dy = b f(b) - a f(a)"
+  },
+  {
+   "section": "inverse-bounds-and-limit-of-sum",
+   "label": "Min–max integral bound",
+   "tex": "m(b-a) \\le \\int_a^b f(x)\\,dx \\le M(b-a)"
+  },
+  {
+   "section": "inverse-bounds-and-limit-of-sum",
+   "label": "Cauchy–Schwarz for integrals",
+   "tex": "\\left(\\int_a^b f(x)g(x)\\,dx\\right)^2 \\le \\left(\\int_a^b f^2(x)\\,dx\\right)\\left(\\int_a^b g^2(x)\\,dx\\right)"
+  },
+  {
+   "section": "inverse-bounds-and-limit-of-sum",
+   "label": "Limit of a sum",
+   "tex": "\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=an}^{bn} f\\!\\left(\\frac{r}{n}\\right) = \\int_a^b f(x)\\,dx"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the geometric meaning of the constant $C$ in $\\int f(x)\\,dx = F(x) + C$?",
+   "back": "It generates a family of **parallel curves** shifted vertically; at every $x$, all curves have the same tangent slope $f(x)$."
+  },
+  {
+   "front": "What is $\\int \\sec x\\,dx$?",
+   "back": "$\\ln|\\sec x + \\tan x| + C$ (or $\\ln\\left|\\tan\\left(\\frac{\\pi}{4}+\\frac{x}{2}\\right)\\right| + C$)."
+  },
+  {
+   "front": "What is $\\int \\operatorname{cosec} x\\,dx$?",
+   "back": "$\\ln|\\operatorname{cosec} x - \\cot x| + C$ (or $\\ln\\left|\\tan\\frac{x}{2}\\right| + C$)."
+  },
+  {
+   "front": "What is $\\frac{d}{dx}\\left(\\frac{x}{a}\\right)^x$?",
+   "back": "$\\left(\\frac{x}{a}\\right)^x \\ln\\left(\\frac{ex}{a}\\right)$."
+  },
+  {
+   "front": "How do you integrate $\\sin^m x\\cos^n x$ when $m+n$ is a negative even integer?",
+   "back": "Write in fraction form and divide numerator and denominator by $\\cos^{-(m+n)} x$ (equivalently $\\sin^m x\\cos^n x = \\tan^m x\\sec^{-(m+n)}x$) and substitute **$t = \\tan x$**."
+  },
+  {
+   "front": "In Weierstrass substitution $t = \\tan(x/2)$, what are $\\sin x$, $\\cos x$, and $dx$?",
+   "back": "$\\sin x = \\frac{2t}{1+t^2}$, $\\cos x = \\frac{1-t^2}{1+t^2}$, $dx = \\frac{2\\,dt}{1+t^2}$."
+  },
+  {
+   "front": "What is $\\int \\frac{dx}{x^2 - a^2}$ vs $\\int \\frac{dx}{a^2 - x^2}$?",
+   "back": "$\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right| + C$ vs $\\frac{1}{2a}\\ln\\left|\\frac{a+x}{a-x}\\right| + C$."
+  },
+  {
+   "front": "How do you split $\\int \\frac{px+q}{\\sqrt{ax^2+bx+c}}\\,dx$?",
+   "back": "Write $px + q = A(2ax + b) + B$, then integrate the $f'(x)/\\sqrt{f(x)}$ part as $2A\\sqrt{ax^2+bx+c}$ and the constant part via completing the square."
+  },
+  {
+   "front": "Which substitution solves $\\int \\frac{x^2 + a^2}{x^4 + kx^2 + a^4}\\,dx$?",
+   "back": "Divide by $x^2$ and put **$t = x - \\frac{a^2}{x}$** (opposite sign to numerator)."
+  },
+  {
+   "front": "When does $t = \\frac{x - a}{x - b}$ work for $\\int \\frac{dx}{(x-a)^p(x-b)^q}$?",
+   "back": "When **$p + q = 2$**."
+  },
+  {
+   "front": "What must you check before applying partial fractions to $\\frac{P(x)}{Q(x)}$?",
+   "back": "That it is **proper** ($\\deg P < \\deg Q$). If $\\deg P \\ge \\deg Q$, do polynomial long division first."
+  },
+  {
+   "front": "What is the partial fraction form for $\\frac{px^2+qx+r}{(x-a)^2(x-b)}$?",
+   "back": "$\\frac{A}{x-a} + \\frac{B}{(x-a)^2} + \\frac{C}{x-b}$."
+  },
+  {
+   "front": "What does ILATE stand for?",
+   "back": "**I**nverse trig, **L**ogarithmic, **A**lgebraic, **T**rigonometric, **E**xponential — priority order for choosing $u$."
+  },
+  {
+   "front": "What is $\\int \\sec^3 x\\,dx$?",
+   "back": "$\\frac{1}{2}\\sec x\\tan x + \\frac{1}{2}\\ln|\\sec x + \\tan x| + C$."
+  },
+  {
+   "front": "What is $\\int e^{kx}[kf(x) + f'(x)]\\,dx$?",
+   "back": "$e^{kx}f(x) + C$."
+  },
+  {
+   "front": "Which of the three radical formulas has a minus sign before $\\frac{a^2}{2}$?",
+   "back": "**$\\int \\sqrt{x^2 - a^2}\\,dx$** has $-\\frac{a^2}{2}\\ln|x + \\sqrt{x^2 - a^2}|$."
+  },
+  {
+   "front": "Why does $\\int_{-1}^1 \\frac{dx}{x^2} = \\left[-\\frac{1}{x}\\right]_{-1}^1 = -2$ fail?",
+   "back": "FTC requires continuity on $[-1, 1]$; $\\frac{1}{x^2}$ has an infinite discontinuity at $x = 0$."
+  },
+  {
+   "front": "What condition must $t = g(x)$ satisfy for a definite substitution on $[a, b]$?",
+   "back": "$g(x)$ must be **continuous and monotonic** on $[a, b]$ (otherwise split at turning points)."
+  },
+  {
+   "front": "How do you simplify $[[x] - \\sin x]$?",
+   "back": "$[x] + [-\\sin x]$, because $[m + y] = m + [y]$ for any integer $m$."
+  },
+  {
+   "front": "Value of $\\int_a^b \\frac{f(x)}{f(x) + f(a+b-x)}\\,dx$?",
+   "back": "$\\dfrac{b - a}{2}$ (by King's property and adding $I + I$)."
+  },
+  {
+   "front": "Value of $\\int_{-a}^a \\frac{f(x)}{1 + b^{g(x)}}\\,dx$ when $f$ is even and $g$ is odd?",
+   "back": "$\\int_0^a f(x)\\,dx$."
+  },
+  {
+   "front": "Are $\\ln(x + \\sqrt{x^2+1})$ and $\\frac{e^x - 1}{e^x + 1}$ even or odd?",
+   "back": "Both are **odd** functions, so their integral on $[-a, a]$ is $0$."
+  },
+  {
+   "front": "When is $\\int_0^x f(t)\\,dt$ periodic with period $T$ (given $f$ has period $T$)?",
+   "back": "If and only if $\\int_0^T f(t)\\,dt = 0$."
+  },
+  {
+   "front": "If $f(x) + f(x + k) = n$, what is $\\int_a^{a+2k} f(x)\\,dx$?",
+   "back": "$nk$ (and $f$ is periodic with period $2k$)."
+  },
+  {
+   "front": "What is $\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(t)\\,dt$?",
+   "back": "$f(h(x))h'(x) - f(g(x))g'(x)$."
+  },
+  {
+   "front": "What is $\\frac{d^2}{dx^2}\\int_0^x (x-t)f(t)\\,dt$?",
+   "back": "$f(x)$ (the first derivative is $\\int_0^x f(t)\\,dt$)."
+  },
+  {
+   "front": "How do you solve a Fredholm equation $f(x) = g(x) + \\int_a^b u(x)v(y)f(y)\\,dy$?",
+   "back": "Set constant $C = \\int_a^b v(y)f(y)\\,dy$, write $f(x) = g(x) + Cu(x)$, and substitute back to solve for $C$."
+  },
+  {
+   "front": "In Wallis' formula for $\\int_0^{\\pi/2}\\sin^m x\\cos^n x\\,dx$, when is $K = \\frac{\\pi}{2}$?",
+   "back": "If and only if **both** $m$ and $n$ are even (including $0$). Otherwise $K = 1$."
+  },
+  {
+   "front": "For $I_n = \\int_0^1 (1-x^k)^n\\,dx$, what is the ratio $I_n / I_{n-1}$?",
+   "back": "$\\frac{kn}{kn + 1}$."
+  },
+  {
+   "front": "What is $\\sum_{r=0}^n \\frac{\\binom{n}{r}}{r+1}$?",
+   "back": "$\\frac{2^{n+1}-1}{n+1}$ (obtained by integrating $(1+x)^n$ from $0$ to $1$)."
+  },
+  {
+   "front": "What is $\\int_a^b f(x)\\,dx + \\int_{f(a)}^{f(b)} f^{-1}(y)\\,dy$ for a strictly monotonic continuous $f$?",
+   "back": "$b f(b) - a f(a)$."
+  },
+  {
+   "front": "How do you convert $\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=an}^{bn} f(r/n)$ to a definite integral?",
+   "back": "Replace $\\frac{r}{n}\\to x$, $\\frac{1}{n}\\to dx$, and endpoint ratios $\\lim\\frac{r}{n}$ to get $\\int_a^b f(x)\\,dx$."
+  },
+  {
+   "front": "What are $\\int_0^{\\pi/2}\\ln(\\sin x)\\,dx$ and $\\int_0^1\\frac{\\ln(1+x)}{1+x^2}\\,dx$?",
+   "back": "$-\\frac{\\pi}{2}\\ln 2$ and $\\frac{\\pi}{8}\\ln 2$ respectively (both proved using King's property $P_4$ and adding $I+I$)."
+  },
+  {
+   "front": "What is $\\int_0^{\\pi/2}\\frac{dx}{a^2\\cos^2 x + b^2\\sin^2 x}$ for $a,b > 0$?",
+   "back": "$\\frac{\\pi}{2ab}$ (divide numerator and denominator by $\\cos^2 x$ and put $t = \\tan x$ on $[0, \\pi/2)$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Antiderivatives, Linearity & Initial-Value Constants",
+   "section": "antiderivatives-and-properties",
+   "match": [
+    "f''\\(x\\)\\s*=\\s*g''\\(x\\)",
+    "e³log\\s*ₑ|a\\s*\\+\\s*bx\\s*\\+\\s*cx²",
+    "P\\(x\\)\\s*=\\s*x²\\s*\\+\\s*bx\\s*\\+\\s*c",
+    "f\\(x\\)\\s*=\\s*a\\s*e\\^\\(2\\s*x\\)"
+   ]
+  },
+  {
+   "label": "Substitution & Exact-Derivative Recognition",
+   "section": "integration-by-substitution",
+   "match": [
+    "√\\(1\\+x²\\)\\s*\\+\\s*x",
+    "5x⁸\\s*\\+\\s*7x⁶|3x¹³\\s*\\+\\s*2x¹¹|2x¹²\\s*\\+\\s*5x⁹",
+    "x\\s*sec\\s*²\\s*x\\s*\\+\\s*tan\\s*x|x\\s*\\\\sec\\^?2",
+    "\\(x/2\\)\\^x|x\\^x.*\\(2\\s*\\+|x⁵f\\(x³\\)|x³\\s*√\\(3-x²\\)",
+    "f\\(\\s*\\(x\\s*-\\s*4\\)/\\(x\\s*\\+\\s*2\\)"
+   ]
+  },
+  {
+   "label": "Trigonometric Identities & Rational Trig Forms",
+   "section": "trigonometric-integrals",
+   "match": [
+    "sec\\s*\\^?\\(?2/3\\)?x|4\\s*-\\s*\\\\operatorname\\{cosec\\}\\^2\\s*x",
+    "sin\\s*³x\\s*\\+\\s*cos\\s*³x|cos\\s*³\\s*x\\+sin\\s*³\\s*x",
+    "\\\\cot\\(x\\s*-\\s*\\\\frac\\{\\\\pi\\}\\{3\\}\\)|2-tan\\s*x.*3\\+tan\\s*x",
+    "3\\+2\\s*sin\\s*x\\+cos\\s*x|2\\s*-\\s*cos\\s*2x|1\\s*\\+\\s*cos\\s*x",
+    "sin\\s*\\(6\\s*x\\)/sin\\s*x|tan\\s*⁵x\\s*\\+\\s*cot\\s*⁵x|1\\s*\\+\\s*2cot\\s*x"
+   ]
+  },
+  {
+   "label": "Standard Quadratic & Linear-over-Quadratic Forms",
+   "section": "standard-quadratic-integrals",
+   "match": [
+    "√\\(x²\\+x\\+1\\)|√\\(7\\s*-\\s*6x\\s*-\\s*x²\\)|√\\(9\\s*-\\s*4x²\\)",
+    "\\(x²\\s*-\\s*2x\\s*\\+\\s*4\\)\\^\\(3/2\\)|1-2\\s*a\\s*cos\\s*x\\+a²",
+    "√\\(2x\\s*-\\s*1\\)|√\\(4x²\\s*-\\s*4x\\s*\\+\\s*6\\)"
+   ]
+  },
+  {
+   "label": "Irrational & Biquadratic Algebraic Integrals",
+   "section": "irrational-and-biquadratic-forms",
+   "match": [
+    "x\\^4\\s*\\+\\s*x\\^2\\s*\\+\\s*1|x⁴\\+3x²\\+1|4\\s*\\+\\s*x⁴|t⁴\\s*\\+\\s*1.*t⁶\\s*\\+\\s*1",
+    "\\(x-11\\)\\^\\(11/13\\)|\\(x\\s*\\+\\s*4\\)\\^\\(8/7\\)|\\(x\\s*-\\s*1\\)³\\(x\\s*\\+\\s*2\\)⁵|\\(x-1\\)⁴\\(x\\+3\\)⁶",
+    "\\(3\\+4\\s*x²\\)\\s*√\\(4-3\\s*x²\\)|√\\(\\(x\\+7\\)/x\\)|√\\(\\(1\\s*-\\s*x\\)/\\(1\\s*\\+\\s*x\\)\\)|x²\\(\\s*x⁴\\s*\\+\\s*1\\s*\\)\\^\\(3/4\\)",
+    "√\\(3\\+x²\\)\\+√\\(1\\+x²\\)|√\\(3\\+x\\)\\+√\\(1\\+x\\)"
+   ]
+  },
+  {
+   "label": "Partial Fractions & Exponential/Algebraic Reductions",
+   "section": "partial-fractions",
+   "match": [
+    "x\\^2\\s*\\+\\s*2x\\s*-\\s*15|\\(x²\\s*-\\s*1\\)\\(x²\\s*-\\s*4\\)|\\(x²\\s*\\+\\s*1\\)\\(x²\\s*\\+\\s*3\\)|x³\\(\\s*x²\\s*\\+\\s*2\\s*\\)²",
+    "e\\^\\{?2x\\}?\\s*-\\s*e\\^\\{?-2x\\}?|e\\^\\(3\\s*x\\)\\+6\\s*e\\^\\(2\\s*x\\)|4e\\^x\\s*\\+\\s*7e\\^\\(-\\s*x\\)",
+    "\\(1\\s*\\+\\s*x\\)\\(1\\s*\\+\\s*3x\\)\\(3\\s*\\+\\s*x\\)|x⁴\\s*\\+\\s*x|5\\s*\\+\\s*7sin\\s*θ"
+   ]
+  },
+  {
+   "label": "Integration by Parts & Inverse Trigonometric Forms",
+   "section": "integration-by-parts",
+   "match": [
+    "\\\\cot\\^\\{-1\\}\\(1\\s*\\+\\s*x\\s*\\+\\s*x\\^2\\)|cot\\s*\\^\\(-\\s*1\\)\\s*\\(\\s*1\\s*-\\s*x\\s*\\+\\s*x²\\s*\\)|tan\\s*\\^\\(-\\s*1\\)\\s*\\(\\s*1\\s*-\\s*x\\s*\\+\\s*x²\\s*\\)",
+    "x³\\s*sin\\s*x|cos\\(log|sin\\s*\\^\\(-\\s*1\\)\\(\\s*√\\(x/\\(1\\s*\\+\\s*x\\)\\)",
+    "log\\s*ₑ?\\(\\s*x\\s*\\+\\s*√\\(x²\\s*\\+\\s*1\\)|log\\s*ₑ\\(\\s*√\\(1\\s*-\\s*x\\)\\s*\\+\\s*√\\(1\\s*\\+\\s*x\\)",
+    "x⁵\\s*e\\^|cosec⁵\\s*x|√\\(1\\s*-\\s*x²\\)/\\(x⁴\\)"
+   ]
+  },
+  {
+   "label": "e^x[f(x)+f'(x)] & Cancellation Technique",
+   "section": "exponential-and-cancellation-forms",
+   "match": [
+    "e\\^x\\(.*sin\\s*⁻¹\\s*x|\\(x²\\s*\\+\\s*1\\)e\\^x/\\(\\(x\\s*\\+\\s*1\\)²\\)|e\\^\\(sec\\s*x\\)",
+    "e\\^\\(\\s*e\\^x\\s*\\+\\s*e\\^\\(-\\s*x\\)\\s*\\)|e\\^x\\.x\\^x\\(\\s*2\\s*\\+|xsin\\s*x\\s*\\+\\s*cos\\s*x",
+    "tan\\s*⁵⁰x|tan\\s*⁴⁹x\\s*\\+\\s*tan\\s*⁵¹x|sec\\s*²\\s*x\\s*-\\s*2022|t⁵⁰/\\(1\\s*-\\s*t\\)"
+   ]
+  },
+  {
+   "label": "Definite Integral & Fundamental Theorem of Calculus",
+   "section": "definite-integral-and-ftc",
+   "match": [
+    "f\\(1\\)\\s*\\+\\s*f'\\(1\\)|\\(x\\s*\\+\\s*α\\)\\(\\s*x\\s*\\+\\s*α\\s*\\+\\s*1\\s*\\)|4sin\\s*²x/2\\s*-\\s*4sin\\s*x/2",
+    "7\\s*I₁\\+12\\s*I₂|\\(\\s*\\(x\\s*\\+\\s*1\\)/\\(x\\s*-\\s*1\\)\\s*\\)²"
+   ]
+  },
+  {
+   "label": "Splitting Definite Integrals (Modulus, GIF & max/min)",
+   "section": "definite-substitution-and-splitting",
+   "match": [
+    "greatest\\s*integer|largest\\s*integer",
+    "\\|x\\^2\\s*\\+\\s*2x\\s*-\\s*3\\||\\|\\s*x²\\s*-\\s*3x\\s*\\+\\s*2\\s*\\||\\|3x²\\s*-\\s*3x\\s*-\\s*6\\||\\|100\\s*x²-1\\||\\|log\\s*ₑx\\||\\|\\s*\\|\\s*x\\s*-\\s*1\\s*\\|\\s*-\\s*x\\s*\\|",
+    "max\\s*(?:x²|0,log)|min\\s*x²|e\\^\\{\\|x\\s*-\\s*t\\|\\}|e\\^\\(\\|x\\s*-\\s*t\\|\\)"
+   ]
+  },
+  {
+   "label": "King's Property, Even/Odd & 1/(1+b^{g(x)}) Symmetry",
+   "section": "kings-property-and-symmetry",
+   "match": [
+    "1\\s*\\+\\s*e\\^\\{\\\\sin\\s*x\\}|1\\s*\\+\\s*(?:π|2|3|5|e)\\^\\{?(?:sin\\s*x|cos\\s*x|x|\\(2-4\\s*x\\))\\}?|e\\^\\(x\\|x\\|\\)\\s*\\+\\s*1",
+    "a\\s*\\+\\s*b\\s*-\\s*x|sin\\s*\\^\\(3/2\\)\\s*x\\+cos\\s*\\^\\(3/2\\)\\s*x|1\\s*\\+\\s*√\\(tan\\s*x\\)|tan\\s*\\^\\(-\\s*1\\)x/x",
+    "log\\s*ₑ?x².*log\\s*ₑ?\\(x²|2\\s*\\+\\s*sin\\s*x.*2\\s*-\\s*sin\\s*x|2\\s*-\\s*xcos\\s*x.*2\\s*\\+\\s*xcos\\s*x|\\\\log_e\\(x\\)/\\(x\\^2\\s*\\+\\s*4\\)"
+   ]
+  },
+  {
+   "label": "Queen's Property, Periodicity & Functional Relations",
+   "section": "queen-property-and-periodicity",
+   "match": [
+    "\\\\sin\\^4\\s*x\\s*\\+\\s*\\\\cos\\^4\\s*x|f\\(x\\)\\+f\\(π-x\\)|f\\(x\\)\\s*\\+\\s*f\\(x\\s*\\+\\s*k\\)|f\\(a\\s*\\+\\s*b\\s*\\+\\s*1\\s*-\\s*x\\)",
+    "f\\(x\\)\\+2\\s*f\\(1/x\\)|g\\(x\\)\\s*=\\s*∫₀\\^x\\s*cos\\s*4t|\\[sin\\s*2π\\s*x\\]"
+   ]
+  },
+  {
+   "label": "Newton-Leibniz Rule & Integral Equations",
+   "section": "newton-leibniz-rule",
+   "match": [
+    "\\\\int_\\{?0\\}?\\^\\{?x\\}?.*f\\(t\\)|∫₀\\^x\\s*t\\s*f\\(t\\)|F\\(x²\\)=x⁴\\+x⁵|∫_\\(π/4\\)\\^x.*φ\\^′\\(t\\)",
+    "∫₀\\^\\(π\\s*/2\\)\\s*sin\\s*x\\.cos\\s*y\\s*f\\(y\\)|∫₀\\^x\\s*t\\(\\s*sin\\s*x\\s*-\\s*sin\\s*t\\s*\\)|I\\s*=\\s*∫ₐ\\^b\\s*\\(\\s*x⁴\\s*-\\s*2x²\\s*\\)"
+   ]
+  },
+  {
+   "label": "Reduction Formulas, Beta Integrals & Binomial Sums",
+   "section": "reduction-wallis-and-beta",
+   "match": [
+    "\\(1-x\\^?\\{?k\\}?\\)\\^?n|\\(1\\s*-\\s*x⁵⁰\\)|\\(1-x⁷\\)\\^k|\\(1-xⁿ\\)\\^\\(2\\s*n\\)|β\\(m,\\s*n\\)|I_\\(m,n\\)|α\\(m,\\s*n\\)",
+    "cot\\s*ⁿx|tan\\s*ⁿx|\\(log\\s*\\|x\\|\\)ⁿ|\\(t²\\+5\\)ⁿ",
+    "¹¹\\s*C_\\(2\\s*r\\+1\\)|ⁿ\\s*Cᵣ/\\(r\\+1\\)|1\\s*\\+\\s*x/2\\s*\\+\\s*\\(x²\\)/3"
+   ]
+  },
+  {
+   "label": "Inverse Function Integrals & Definite Bounds",
+   "section": "inverse-bounds-and-limit-of-sum",
+   "match": [
+    "\\\\log_2\\(x\\^2\\s*\\+\\s*4\\)|√2x\\s*-\\s*√\\(2x\\s*-\\s*x²\\)|2x³\\s*-\\s*9x²\\s*\\+\\s*12x\\s*\\+\\s*4"
+   ]
+  }
+ ]
+}

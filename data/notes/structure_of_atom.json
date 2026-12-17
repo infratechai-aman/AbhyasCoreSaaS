@@ -1,0 +1,2162 @@
+{
+ "chapterId": "structure_of_atom",
+ "name": "Structure of Atom",
+ "subject": "Chemistry",
+ "cls": "Class11",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Chemistry Class 11, Part I, Chapter 2 (Structure of Atom)",
+ "intro": "This chapter traces the evolution of atomic theory from sub-atomic particle discovery and Bohr's quantised model to the modern quantum mechanical picture of orbitals and electronic configurations. It is one of the highest-yield Class 11 Physical Chemistry chapters in both JEE Main and NEET, directly testing numericals on Bohr radii/energies, spectral transitions, de Broglie waves, Heisenberg's uncertainty principle, quantum numbers, nodes, radial plots, and anomalous electronic configurations.",
+ "readMinutes": 70,
+ "sections": [
+  {
+   "id": "subatomic-particles",
+   "title": "Discovery of Sub-atomic Particles",
+   "summary": "Discovery, properties, charge and mass of electrons, protons and neutrons.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "While historical discovery experiments of sub-atomic particles (NCERT Section 2.1) are sometimes omitted from brief exam syllabus outlines (such as JEE Main), the properties of electrons, protons, and neutrons ($e/m$ ratio, charge quantisation, and mass) remain foundational and are tested in JEE and NEET. Check your current exam syllabus."
+    },
+    {
+     "type": "text",
+     "text": "Dalton's atomic theory treated the atom as indivisible, but late-19th-century **cathode ray discharge tube** experiments proved that atoms contain smaller charged particles."
+    },
+    {
+     "type": "text",
+     "text": "When a glass tube containing a gas at ==very low pressure ($\\sim 10^{-4}\\text{ atm}$)== is connected to a ==high voltage ($\\sim 10,000\\text{ V}$)== across metal electrodes, a stream of particles travels from the **cathode** (negative) to the **anode** (positive). These are **cathode rays**."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Direction & visibility:** Travel from cathode to anode; invisible, but produce a bright glow when they hit a **zinc sulphide ($\\text{ZnS}$)** fluorescent screen.",
+      "**Straight-line motion:** Cast sharp shadows of opaque objects in the absence of electric or magnetic fields.",
+      "**Material independence:** Their characteristics (such as $e/m_e$) ==do not depend== on the cathode material or the residual gas in the tube, proving electrons are universal constituents of all matter.",
+      "**Field deflection:** Deflected towards the positive plate in an electric field and bent by a magnetic field just like **negatively charged** particles.",
+      "**Mechanical & heating effects:** Rotate a light paddle wheel placed in their path (carry momentum and kinetic energy) and heat thin metal foils."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"subatomic-particles-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker><marker id=\"subatomic-particles-arrow-indigo\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"subatomic-particles-arrow-emerald\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"subatomic-particles-arrow-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><rect x=\"20\" y=\"52\" width=\"424\" height=\"136\" rx=\"18\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"46\" y1=\"96\" x2=\"46\" y2=\"144\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"105\" y1=\"76\" x2=\"105\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"105\" y1=\"128\" x2=\"105\" y2=\"164\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"185\" y1=\"74\" x2=\"285\" y2=\"74\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"185\" y1=\"166\" x2=\"285\" y2=\"166\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"295\" y=\"78\" font-size=\"14\" fill=\"#4f46e5\">+</text><text x=\"295\" y=\"171\" font-size=\"14\" fill=\"#4f46e5\">−</text><circle cx=\"235\" cy=\"120\" r=\"28\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"229\" y=\"108\" font-size=\"14\" fill=\"#db2777\">×</text><text x=\"229\" y=\"138\" font-size=\"14\" fill=\"#db2777\">×</text><line x1=\"49\" y1=\"120\" x2=\"185\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#subatomic-particles-arrow)\" /><path d=\"M 185 120 Q 305 112 440 76\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#subatomic-particles-arrow-indigo)\" /><line x1=\"185\" y1=\"120\" x2=\"440\" y2=\"120\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#subatomic-particles-arrow-emerald)\" /><path d=\"M 185 120 Q 305 128 440 164\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#subatomic-particles-arrow-pink)\" /><line x1=\"444\" y1=\"64\" x2=\"444\" y2=\"176\" stroke=\"#d97706\" stroke-width=\"3\" /><text x=\"46\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cathode (−)</text><text x=\"122\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Anode (+)</text><text x=\"235\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">⊥ E &amp; B fields</text><text x=\"420\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">ZnS screen</text><text x=\"456\" y=\"80\" font-size=\"14\" fill=\"#4f46e5\">A</text><text x=\"456\" y=\"124\" font-size=\"14\" fill=\"#059669\">B</text><text x=\"456\" y=\"168\" font-size=\"14\" fill=\"#db2777\">C</text><text x=\"240\" y=\"216\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">A: E-field only | B: E &amp; B balanced | C: B-field only</text></svg>",
+     "caption": "J.J. Thomson's cathode ray tube apparatus for measuring $e/m_e$ using perpendicular electric ($E$) and magnetic ($B$) fields.",
+     "alt": "Schematic of Thomson's cathode ray discharge tube showing cathode, perforated anode, perpendicular E and B fields, and three spots A, B, C on the ZnS screen."
+    },
+    {
+     "type": "text",
+     "text": "In 1897, **J.J. Thomson** measured the **charge-to-mass ratio** ($e/m_e$) of electrons by applying mutually perpendicular electric ($E$) and magnetic ($B$) fields. When only $E$ acts, electrons hit point **A**; when only $B$ acts, they hit **C**; when both balance ($eE = evB$), they travel straight to **B**."
+    },
+    {
+     "type": "formula",
+     "label": "Specific charge of electron (Thomson)",
+     "tex": "\\frac{e}{m_e} = 1.758820 \\times 10^{11}\\ \\text{C kg}^{-1}",
+     "note": "Greater charge $e$, smaller mass $m_e$, or stronger field ($E$ or $B$) produces a larger deflection."
+    },
+    {
+     "type": "text",
+     "text": "**R.A. Millikan** (1906–1914) determined the charge on an electron using the **oil drop experiment**. By measuring the terminal velocity of charged oil droplets under gravity and a counterbalancing electric field, he found every droplet's charge is an integral multiple of a fundamental unit: ==$q = ne$== ($n = 1, 2, 3, \\dots$)."
+    },
+    {
+     "type": "formula",
+     "label": "Electron charge and deduced mass",
+     "tex": "\\begin{gathered} e = -1.602176 \\times 10^{-19}\\ \\text{C} \\\\[4pt] m_e = \\frac{e}{e/m_e} = 9.1094 \\times 10^{-31}\\ \\text{kg} \\end{gathered}"
+    },
+    {
+     "type": "text",
+     "text": "In 1886, **E. Goldstein** used a perforated cathode in a discharge tube and discovered positively charged **canal rays** (anode rays). Unlike cathode rays, anode rays are positive ions of the gas inside the tube, so ==their $e/m$ depends on the gas used==. Hydrogen gas gave the lightest positive ion (largest $e/m$), named the **proton** by Rutherford (1919)."
+    },
+    {
+     "type": "text",
+     "text": "In 1932, **James Chadwick** bombarded a thin sheet of beryllium with $\\alpha$-particles and observed electrically neutral particles with mass slightly greater than a proton, named **neutrons**:"
+    },
+    {
+     "type": "formula",
+     "label": "Chadwick's neutron reaction",
+     "tex": "{}^{9}_{4}\\text{Be} + {}^{4}_{2}\\text{He} \\rightarrow {}^{12}_{6}\\text{C} + {}^{1}_{0}\\text{n}"
+    },
+    {
+     "type": "table",
+     "caption": "Fundamental properties of sub-atomic particles.",
+     "head": [
+      "Property",
+      "Electron ($e^-$)",
+      "Proton ($p^+$)",
+      "Neutron ($n^0$)"
+     ],
+     "rows": [
+      [
+       "Absolute charge (C)",
+       "$-1.602 \\times 10^{-19}$",
+       "$+1.602 \\times 10^{-19}$",
+       "$0$"
+      ],
+      [
+       "Relative charge",
+       "$-1$",
+       "$+1$",
+       "$0$"
+      ],
+      [
+       "Mass (kg)",
+       "$9.109 \\times 10^{-31}$",
+       "$1.673 \\times 10^{-27}$",
+       "$1.675 \\times 10^{-27}$"
+      ],
+      [
+       "Mass (u)",
+       "$0.0005486$",
+       "$1.00727$",
+       "$1.00867$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Specific charge ($e/m$) ordering",
+     "text": "Comparing charge-to-mass ratios: ==$e^- > p^+ > \\alpha\\ (\\text{He}^{2+}) > n^0$==. An electron has $\\sim 1836$ times the specific charge of a proton, while $\\alpha$ has $2e/(4m_p) = \\frac{1}{2}(e/m_p)$ and a neutron has $0$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "JEE questions often combine cathode ray properties (e.g. $e/m$ independence of gas, X-ray emission on striking heavy metals, or $q=ne$) with de Broglie wavelength $\\lambda = h/(m_e v)$ of emitted electrons (see Dual Behaviour of Matter: de Broglie Waves)."
+    }
+   ]
+  },
+  {
+   "id": "early-atomic-models",
+   "title": "Thomson & Rutherford Atomic Models",
+   "summary": "Thomson's plum-pudding model, Rutherford's nuclear scattering, nuclide terms and drawbacks.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Early atomic models (NCERT Section 2.2) remain in NCERT Class 11 Chemistry, though brief exam outlines (such as JEE Main) sometimes omit Thomson and Rutherford models by name; Rutherford scattering, nuclide terms (isotopes/isobars), and drawbacks remain tested concepts in JEE/NEET (and Class 12 Physics Nuclei). Check your current exam syllabus."
+    },
+    {
+     "type": "definition",
+     "term": "Thomson's Model (1898)",
+     "text": "An atom is a uniform sphere of positive charge (radius $\\sim 10^{-10}\\text{ m}$) with electrons embedded in it like seeds in a watermelon or plums in a pudding. It explains **electrical neutrality**, but cannot explain large-angle $\\alpha$-scattering."
+    },
+    {
+     "type": "text",
+     "text": "In 1911, **Ernest Rutherford** (with Geiger and Marsden) directed a beam of high-energy **$\\alpha$-particles ($\\text{He}^{2+}$)** from a radioactive source onto a very thin **gold foil ($\\sim 100\\text{ nm}$)** surrounded by a circular $\\text{ZnS}$ fluorescent screen."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"early-atomic-models-arrow-emerald\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"early-atomic-models-arrow-indigo\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"early-atomic-models-arrow-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"36\" y1=\"42\" x2=\"444\" y2=\"42\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-emerald)\" /><line x1=\"36\" y1=\"198\" x2=\"444\" y2=\"198\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-emerald)\" /><path d=\"M 36 86 L 245 86 Q 345 86 424 32\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-indigo)\" /><path d=\"M 36 154 L 245 154 Q 345 154 424 208\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-indigo)\" /><line x1=\"36\" y1=\"116\" x2=\"294\" y2=\"116\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-pink)\" /><line x1=\"294\" y1=\"124\" x2=\"150\" y2=\"124\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#early-atomic-models-arrow-pink)\" /><line x1=\"110\" y1=\"86\" x2=\"110\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><line x1=\"296\" y1=\"136\" x2=\"344\" y2=\"136\" stroke=\"#d97706\" stroke-width=\"1.5\" /><line x1=\"296\" y1=\"131\" x2=\"296\" y2=\"141\" stroke=\"#d97706\" stroke-width=\"1.5\" /><line x1=\"344\" y1=\"131\" x2=\"344\" y2=\"141\" stroke=\"#d97706\" stroke-width=\"1.5\" /><circle cx=\"344\" cy=\"120\" r=\"8\" fill=\"#d97706\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"50\" y=\"32\" font-size=\"14\" fill=\"#059669\">Undeflected (most α)</text><text x=\"118\" y=\"106\" font-size=\"14\" fill=\"#64748b\">b</text><text x=\"320\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">r₀</text><text x=\"362\" y=\"124\" font-size=\"14\" fill=\"#0f172a\">Nucleus (+Ze)</text><text x=\"216\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">θ ≈ 180°</text><text x=\"380\" y=\"224\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Small/large deflection</text></svg>",
+     "caption": "Rutherford $\\alpha$-particle scattering near a gold nucleus, showing impact parameter $b$ and distance of closest approach $r_0$.",
+     "alt": "Diagram of alpha-particle trajectories near a positive nucleus: outer rays pass undeflected, middle rays deflect hyperbolically, and the central ray rebounds 180 degrees at closest approach r0."
+    },
+    {
+     "type": "panels",
+     "title": "Rutherford's Three Observations & Conclusions",
+     "items": [
+      {
+       "title": "Most pass undeflected",
+       "points": [
+        "Nearly all $\\alpha$-particles went straight through the foil.",
+        "Conclusion: ==Most of the atom is empty space==."
+       ],
+       "icon": "atom",
+       "color": "mint"
+      },
+      {
+       "title": "Small-angle deflection",
+       "points": [
+        "A small fraction deflected by small angles.",
+        "Conclusion: Positive charge is concentrated in a **tiny volume**."
+       ],
+       "icon": "zap",
+       "color": "sky"
+      },
+      {
+       "title": "1 in ~20,000 rebounds 180°",
+       "points": [
+        "Very few bounced straight back.",
+        "Conclusion: Mass and $+\\text{ve}$ charge sit in a dense **nucleus** ($r\\sim 10^{-15}\\text{ m}$ vs atom $r\\sim 10^{-10}\\text{ m}$)."
+       ],
+       "icon": "gauge",
+       "color": "pink"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Distance of closest approach & Impact parameter",
+     "tex": "\\begin{gathered} r_0 = \\frac{2kZe^2}{\\text{KE}} \\\\[4pt] b = \\frac{kZe^2\\cot(\\theta/2)}{\\text{KE}} \\end{gathered}",
+     "where": [
+      {
+       "symbol": "r_0",
+       "meaning": "distance of closest approach (head-on, $b=0$)",
+       "unit": "m"
+      },
+      {
+       "symbol": "b",
+       "meaning": "impact parameter",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\theta",
+       "meaning": "scattering angle",
+       "unit": "rad or deg"
+      },
+      {
+       "symbol": "k",
+       "meaning": "$1/(4\\pi\\varepsilon_0) = 9\\times 10^9$",
+       "unit": "$\\text{N m}^2\\text{ C}^{-2}$"
+      }
+     ],
+     "note": "At $r_0$, initial kinetic energy $\\text{KE}$ of the $\\alpha$-particle ($q=+2e$) converts completely into electrostatic potential energy."
+    },
+    {
+     "type": "formula",
+     "label": "Nuclear radius and density",
+     "tex": "R = R_0 A^{1/3}",
+     "where": [
+      {
+       "symbol": "R_0",
+       "meaning": "constant $\\approx 1.2\\text{--}1.3\\text{ fm}$ ($10^{-15}\\text{ m}$)",
+       "unit": "m"
+      },
+      {
+       "symbol": "A",
+       "meaning": "mass number",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "Since nuclear volume $V \\propto R^3 \\propto A$ and mass $\\propto A$, ==nuclear density is independent of $A$== ($\\sim 10^{17}\\text{ kg m}^{-3}$)."
+    },
+    {
+     "type": "text",
+     "text": "A nuclide is written as ${}^{A}_{Z}\\text{X}$, where **atomic number ($Z$)** is the number of protons (equals electrons in a neutral atom), **mass number ($A$)** is $Z + N$, and **neutron number ($N$)** is $A - Z$."
+    },
+    {
+     "type": "table",
+     "caption": "Important atomic species terms (NCERT & coaching).",
+     "head": [
+      "Term",
+      "Same quantity",
+      "Example"
+     ],
+     "rows": [
+      [
+       "**Isotopes**",
+       "Same $Z$ (protons), diff. $A$",
+       "${}^{1}_{1}\\text{H},\\ {}^{2}_{1}\\text{H}\\ (\\text{D}),\\ {}^{3}_{1}\\text{H}\\ (\\text{T})$"
+      ],
+      [
+       "**Isobars**",
+       "Same $A$ (nucleons), diff. $Z$",
+       "${}^{14}_{6}\\text{C}$ and ${}^{14}_{7}\\text{N}$"
+      ],
+      [
+       "**Isotones**",
+       "Same $N = A - Z$",
+       "${}^{14}_{6}\\text{C},\\ {}^{15}_{7}\\text{N},\\ {}^{16}_{8}\\text{O}$ ($N=8$)"
+      ],
+      [
+       "**Isodiaphers**",
+       "Same $N - Z = A - 2Z$",
+       "${}^{238}_{92}\\text{U}$ and ${}^{234}_{90}\\text{Th}$ ($54$)"
+      ],
+      [
+       "**Isoelectronic**",
+       "Same number of electrons",
+       "$\\text{N}^{3-},\\ \\text{O}^{2-},\\ \\text{F}^-,\\ \\text{Na}^+$ ($10\\,e^-$)"
+      ],
+      [
+       "**Isosters**",
+       "Same atom count & total $e^-$",
+       "$\\text{CO}_2$ and $\\text{N}_2\\text{O}$ ($3$ atoms, $22\\,e^-$)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Isotopes of an element (like protium ${}^1\\text{H}$, deuterium ${}^2\\text{H}$, tritium ${}^3\\text{H}$) have ==nearly identical chemical properties== because they have the same number of electrons, but **different physical properties** (mass, density, boiling point) because they differ in **number of neutrons**."
+    },
+    {
+     "type": "list",
+     "title": "Drawbacks of Rutherford's Model",
+     "items": [
+      "**Atomic instability:** By Maxwell's electromagnetic theory, an accelerating orbiting electron must continuously emit radiation, lose energy, and spiral into the nucleus in $\\sim 10^{-8}\\text{ s}$ — yet atoms are stable.",
+      "**Line spectrum:** A spiralling electron would emit a continuous range of frequencies, whereas atoms show discrete **line spectra** (addressed later by Bohr's model, see Bohr's Model for Hydrogen & H-like Ions).",
+      "**Electronic structure:** Gives no explanation of how electrons are distributed around the nucleus or their energies."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Counting sub-atomic particles in an ion",
+     "question": "Calculate the number of protons, neutrons and electrons in ${}^{31}_{15}\\text{P}^{3-}$.",
+     "steps": [
+      "Atomic number $Z = 15 \\Rightarrow$ protons $= 15$.",
+      "Neutrons $N = A - Z = 31 - 15 = 16$.",
+      "Charge is $-3$, so it gained $3$ electrons: $e^- = 15 + 3 = 18$."
+     ],
+     "answer": "$15$ protons, $16$ neutrons, $18$ electrons."
+    },
+    {
+     "type": "example",
+     "title": "Distance of closest approach",
+     "question": "An $\\alpha$-particle of kinetic energy $5.0\\text{ MeV}$ approaches a gold nucleus ($Z=79$) head-on. Find the distance of closest approach. ($k = 9\\times 10^9\\text{ N m}^2\\text{ C}^{-2}$, $e = 1.6\\times 10^{-19}\\text{ C}$)",
+     "steps": [
+      "Convert $\\text{KE}$ to joules: $\\text{KE} = 5.0 \\times 10^6 \\times 1.6\\times 10^{-19} = 8.0\\times 10^{-13}\\text{ J}$.",
+      "Substitute into $r_0 = \\dfrac{2kZe^2}{\\text{KE}}$: $$r_0 = \\frac{2\\times (9\\times 10^9)\\times 79\\times (1.6\\times 10^{-19})^2}{8.0\\times 10^{-13}}$$",
+      "$r_0 = \\dfrac{1.422\\times 10^{12}\\times 2.56\\times 10^{-38}}{8.0\\times 10^{-13}} \\approx 4.55\\times 10^{-14}\\text{ m}$."
+     ],
+     "answer": "$r_0 \\approx 4.55\\times 10^{-14}\\text{ m}$ ($45.5\\text{ fm}$)."
+    }
+   ]
+  },
+  {
+   "id": "electromagnetic-waves",
+   "title": "Wave Nature of Electromagnetic Radiation",
+   "summary": "Maxwell's wave model, wave parameters, unit conversions and the electromagnetic spectrum.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Electromagnetic radiation (Maxwell, 1870)",
+     "text": "Energy transmitted through space as oscillating **electric ($\\vec{E}$)** and **magnetic ($\\vec{B}$)** fields that are ==mutually perpendicular to each other and to the direction of wave propagation==. Unlike sound or water waves, EM waves require **no medium** and travel in vacuum at speed $c$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"electromagnetic-waves-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker><marker id=\"electromagnetic-waves-arrow-indigo\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"electromagnetic-waves-arrow-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"45\" y1=\"95\" x2=\"442\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#electromagnetic-waves-arrow)\" /><line x1=\"45\" y1=\"155\" x2=\"45\" y2=\"28\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#electromagnetic-waves-arrow-indigo)\" /><line x1=\"45\" y1=\"95\" x2=\"18\" y2=\"135\" stroke=\"#db2777\" stroke-width=\"1.5\" marker-end=\"url(#electromagnetic-waves-arrow-pink)\" /><path d=\"M 45 95 C 65 47 72 47 85 47 C 98 47 105 47 125 95 C 145 143 152 143 165 143 C 178 143 185 143 205 95 C 225 47 232 47 245 47 C 258 47 265 47 285 95 C 305 143 312 143 325 143 C 338 143 345 143 365 95\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 45 95 C 60 116 68 118 85 118 C 102 118 110 116 125 95 C 140 74 148 72 165 72 C 182 72 190 74 205 95 C 220 116 228 118 245 118 C 262 118 270 116 285 95 C 300 74 308 72 325 72 C 342 72 350 74 365 95\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"85\" y1=\"95\" x2=\"85\" y2=\"51\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#electromagnetic-waves-arrow-indigo)\" /><line x1=\"245\" y1=\"95\" x2=\"245\" y2=\"51\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#electromagnetic-waves-arrow-indigo)\" /><line x1=\"85\" y1=\"34\" x2=\"245\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"85\" y1=\"29\" x2=\"85\" y2=\"39\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"245\" y1=\"29\" x2=\"245\" y2=\"39\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"165\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">λ</text><text x=\"34\" y=\"100\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"55\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\">E</text><text x=\"14\" y=\"152\" font-size=\"14\" fill=\"#db2777\">B</text><text x=\"448\" y=\"99\" font-size=\"14\" fill=\"#0f172a\">x</text><rect x=\"24\" y=\"182\" width=\"54\" height=\"34\" fill=\"#7c3aed\" fill-opacity=\"0.15\" stroke=\"#7c3aed\" stroke-width=\"1.5\" /><rect x=\"78\" y=\"182\" width=\"54\" height=\"34\" fill=\"#4f46e5\" fill-opacity=\"0.15\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><rect x=\"132\" y=\"182\" width=\"54\" height=\"34\" fill=\"#0284c7\" fill-opacity=\"0.15\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><rect x=\"186\" y=\"182\" width=\"64\" height=\"34\" fill=\"#059669\" fill-opacity=\"0.15\" stroke=\"#059669\" stroke-width=\"1.5\" /><rect x=\"250\" y=\"182\" width=\"56\" height=\"34\" fill=\"#d97706\" fill-opacity=\"0.15\" stroke=\"#d97706\" stroke-width=\"1.5\" /><rect x=\"306\" y=\"182\" width=\"68\" height=\"34\" fill=\"#db2777\" fill-opacity=\"0.15\" stroke=\"#db2777\" stroke-width=\"1.5\" /><rect x=\"374\" y=\"182\" width=\"82\" height=\"34\" fill=\"#64748b\" fill-opacity=\"0.15\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"51\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">γ</text><text x=\"105\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">X-ray</text><text x=\"159\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">UV</text><text x=\"218\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Visible</text><text x=\"278\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">IR</text><text x=\"340\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Micro</text><text x=\"415\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Radio</text><text x=\"240\" y=\"240\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">λ increases → | ν &amp; energy decrease →</text></svg>",
+     "caption": "Top: mutually perpendicular $\\vec{E}$ and $\\vec{B}$ oscillations along propagation axis $x$. Bottom: electromagnetic spectrum ordered by increasing wavelength.",
+     "alt": "Diagram showing perpendicular electric and magnetic field waves along the x-axis, and below it a 7-band bar of the electromagnetic spectrum from gamma rays to radio waves."
+    },
+    {
+     "type": "table",
+     "caption": "Key wave parameters and SI / common units.",
+     "head": [
+      "Quantity",
+      "Definition",
+      "Units & conversions"
+     ],
+     "rows": [
+      [
+       "**Wavelength** ($\\lambda$)",
+       "Distance between adjacent crests",
+       "$1\\text{ \\AA}=10^{-10}\\text{ m}$, $1\\text{ nm}=10^{-9}\\text{ m}$, $1\\text{ pm}=10^{-12}\\text{ m}$"
+      ],
+      [
+       "**Frequency** ($\\nu$)",
+       "Waves passing a point per second",
+       "$\\text{Hz}$ ($\\text{s}^{-1}$); $1\\text{ kHz}=10^3\\text{ Hz}$, $1\\text{ MHz}=10^6\\text{ Hz}$"
+      ],
+      [
+       "**Wavenumber** ($\\bar{\\nu}$)",
+       "Number of waves per unit length ($1/\\lambda$)",
+       "$\\text{m}^{-1}$ or $\\text{cm}^{-1}$ ($1\\text{ cm}^{-1}=100\\text{ m}^{-1}$)"
+      ],
+      [
+       "**Time period** ($T$)",
+       "Time for one complete oscillation ($1/\\nu$)",
+       "$\\text{s}$"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Fundamental EM wave relations",
+     "tex": "\\begin{gathered} c = \\nu\\lambda \\\\[4pt] \\bar{\\nu} = \\frac{1}{\\lambda} = \\frac{\\nu}{c} \\end{gathered}",
+     "where": [
+      {
+       "symbol": "c",
+       "meaning": "speed of light in vacuum, $3.0\\times 10^8$",
+       "unit": "$\\text{m s}^{-1}$"
+      }
+     ],
+     "note": "All EM radiations travel at the same speed $c$ in vacuum, regardless of wavelength. Visible light spans $400\\text{ nm}$ (violet) to $750\\text{ nm}$ (red)."
+    },
+    {
+     "type": "mnemonic",
+     "title": "EM spectrum (increasing λ)",
+     "key": "Good X-rays Unveil Very Interesting Mini Radios",
+     "expansion": "**G**amma · **X**-rays · **U**V · **V**isible · **I**R · **M**icrowaves · **R**adio waves",
+     "color": "sky"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "Since photon energy $E = hc/\\lambda$ (see next section), comparing two radiations gives ==$E_1 / E_2 = \\lambda_2 / \\lambda_1 = \\nu_1 / \\nu_2$==. Halving the wavelength doubles the frequency and doubles the photon energy."
+    },
+    {
+     "type": "example",
+     "title": "Frequency-to-wavelength conversion",
+     "question": "A radio transmitter broadcasts at $1500\\text{ kHz}$. Calculate the wavelength of the emitted electromagnetic wave.",
+     "steps": [
+      "Convert frequency to Hz: $\\nu = 1500\\text{ kHz} = 1.5\\times 10^6\\text{ s}^{-1}$.",
+      "Use $\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3.0\\times 10^8\\text{ m s}^{-1}}{1.5\\times 10^6\\text{ s}^{-1}} = 200\\text{ m}$."
+     ],
+     "answer": "$\\lambda = 200\\text{ m}$ (radio-wave region)."
+    },
+    {
+     "type": "example",
+     "title": "Reading a wave plot & energy ratio",
+     "question": "(a) A wave plotted against time takes $2.0\\times 10^{-20}\\text{ s}$ for half a cycle (crest to trough). Find its frequency. (b) Find $E_1/E_2$ for $\\lambda_1 = 2500\\text{ \\AA}$ and $\\lambda_2 = 7500\\text{ \\AA}$.",
+     "steps": [
+      "(a) Half a cycle is $T/2 = 2.0\\times 10^{-20}\\text{ s} \\Rightarrow T = 4.0\\times 10^{-20}\\text{ s}$.",
+      "Frequency $\\nu = \\dfrac{1}{T} = \\dfrac{1}{4.0\\times 10^{-20}} = 2.5\\times 10^{19}\\text{ Hz}$.",
+      "(b) $E_1/E_2 = \\lambda_2/\\lambda_1 = 7500/2500 = 3$."
+     ],
+     "answer": "(a) $2.5\\times 10^{19}\\text{ Hz}$ &nbsp; (b) $3$."
+    }
+   ]
+  },
+  {
+   "id": "planck-and-photoelectric-effect",
+   "title": "Planck's Quantum Theory & Photoelectric Effect",
+   "summary": "Black-body radiation, Planck's quanta, photon flux and Einstein's photoelectric equation.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Classical wave theory explained diffraction and interference, but failed to explain four phenomena: **black-body radiation**, the **photoelectric effect**, variation of heat capacity of solids with temperature, and **atomic line spectra**."
+    },
+    {
+     "type": "definition",
+     "term": "Black body",
+     "text": "An ideal body that absorbs and emits radiations of all frequencies uniformly. The intensity of radiation emitted depends **only on its temperature**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"planck-and-photoelectric-effect-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"55\" y1=\"195\" x2=\"445\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#planck-and-photoelectric-effect-arrow)\" /><line x1=\"55\" y1=\"195\" x2=\"55\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#planck-and-photoelectric-effect-arrow)\" /><path d=\"M 65 195 C 95 190 120 42 155 42 C 195 42 245 150 425 186\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 75 195 C 125 192 185 112 245 112 C 295 112 345 170 425 190\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"155\" y1=\"42\" x2=\"155\" y2=\"195\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"245\" y1=\"112\" x2=\"245\" y2=\"195\" stroke=\"#4f46e5\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"42\" y=\"205\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"66\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">Intensity</text><text x=\"448\" y=\"200\" font-size=\"14\" fill=\"#0f172a\">λ</text><text x=\"184\" y=\"46\" font-size=\"14\" fill=\"#db2777\">T₂ (higher)</text><text x=\"272\" y=\"108\" font-size=\"14\" fill=\"#4f46e5\">T₁ (lower)</text><text x=\"155\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">λ₂</text><text x=\"245\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">λ₁</text></svg>",
+     "caption": "Black-body intensity vs wavelength at $T_2 > T_1$. As temperature rises, peak intensity increases and shifts to a shorter wavelength ($\\lambda_2 < \\lambda_1$).",
+     "alt": "Intensity versus wavelength curves for two temperatures T2 greater than T1, showing T2 peaking higher and further left at shorter wavelength."
+    },
+    {
+     "type": "text",
+     "text": "Wave theory predicted intensity should grow infinitely at short wavelengths (ultraviolet catastrophe). In 1900, **Max Planck** proposed that energy is emitted or absorbed only in discrete packets called **quanta**; in 1905, **Albert Einstein** extended this to light itself (packets later called **photons**), establishing the **dual (wave–particle) nature of electromagnetic radiation** (diffraction/interference show wave nature; black-body radiation and the photoelectric effect show particle nature)."
+    },
+    {
+     "type": "formula",
+     "label": "Planck's quantum energy & photon flux",
+     "tex": "\\begin{gathered} E = h\\nu = \\frac{hc}{\\lambda} \\\\[4pt] P = \\frac{n}{t}\\cdot\\frac{hc}{\\lambda} \\end{gathered}",
+     "where": [
+      {
+       "symbol": "h",
+       "meaning": "Planck's constant, $6.626\\times 10^{-34}$",
+       "unit": "$\\text{J s}$"
+      },
+      {
+       "symbol": "n/t",
+       "meaning": "number of photons emitted per second",
+       "unit": "$\\text{s}^{-1}$"
+      },
+      {
+       "symbol": "P",
+       "meaning": "power of monochromatic source",
+       "unit": "W ($\\text{J s}^{-1}$)"
+      }
+     ],
+     "note": "Total energy of $n$ photons is $E_{\\text{total}} = nh\\nu$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "Fast conversion between wavelength and photon energy in $\\text{eV}$: ==$E(\\text{eV}) \\approx \\dfrac{12400}{\\lambda(\\text{\\AA})} = \\dfrac{1240}{\\lambda(\\text{nm})}$==, using $1\\text{ eV} = 1.602\\times 10^{-19}\\text{ J}$."
+    },
+    {
+     "type": "text",
+     "text": "In the **photoelectric effect** (H. Hertz, 1887), electrons are ejected from a clean metal surface when light of frequency $\\nu \\ge \\nu_0$ (**threshold frequency**) strikes it. Ejection is **instantaneous** with no time lag. Below $\\nu_0$ (i.e. above $\\lambda_0$), ==no electrons are ejected regardless of intensity==."
+    },
+    {
+     "type": "formula",
+     "label": "Einstein's photoelectric equation (1905)",
+     "tex": "\\begin{gathered} h\\nu = W_0 + \\text{KE}_{\\max} \\\\[4pt] h\\nu = h\\nu_0 + \\frac{1}{2}m_e v_{\\max}^2 = h\\nu_0 + eV_0 \\end{gathered}",
+     "where": [
+      {
+       "symbol": "W_0",
+       "meaning": "work function ($h\\nu_0 = hc/\\lambda_0$)",
+       "unit": "J or eV"
+      },
+      {
+       "symbol": "V_0",
+       "meaning": "stopping potential",
+       "unit": "V"
+      }
+     ],
+     "note": "Each photon transfers its energy $h\\nu$ to one electron in a single collision."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Frequency ($\\nu$)",
+      "points": [
+       "Determines whether ejection occurs ($\\nu \\ge \\nu_0$)",
+       "Controls $\\text{KE}_{\\max}$ and stopping potential $V_0$",
+       "Higher $\\nu$ $\\Rightarrow$ faster photoelectrons"
+      ]
+     },
+     "right": {
+      "title": "Intensity ($I$, for $\\nu > \\nu_0$)",
+      "points": [
+       "Measures number of photons per second per unit area",
+       "Controls **photocurrent** (number of ejected $e^-$)",
+       "Does **not** change $\\text{KE}_{\\max}$ or $V_0$"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"planck-and-photoelectric-effect-arrow2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"64\" y1=\"142\" x2=\"445\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#planck-and-photoelectric-effect-arrow2)\" /><line x1=\"64\" y1=\"214\" x2=\"64\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#planck-and-photoelectric-effect-arrow2)\" /><line x1=\"64\" y1=\"178\" x2=\"136\" y2=\"142\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"4 3\" /><line x1=\"136\" y1=\"142\" x2=\"344\" y2=\"38\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"64\" y1=\"208\" x2=\"196\" y2=\"142\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"4 3\" /><line x1=\"196\" y1=\"142\" x2=\"404\" y2=\"38\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"50\" y=\"147\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"74\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">KEₘₐₓ</text><text x=\"448\" y=\"147\" font-size=\"14\" fill=\"#0f172a\">ν</text><text x=\"136\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">ν₀A</text><text x=\"196\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">ν₀B</text><text x=\"56\" y=\"182\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">−W₀A</text><text x=\"56\" y=\"212\" text-anchor=\"end\" font-size=\"14\" fill=\"#059669\">−W₀B</text><text x=\"260\" y=\"52\" font-size=\"14\" fill=\"#4f46e5\">Metal A</text><text x=\"398\" y=\"76\" font-size=\"14\" fill=\"#059669\">Metal B</text><text x=\"362\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Parallel lines: slope = h</text></svg>",
+     "caption": "$\\text{KE}_{\\max}$ vs $\\nu$ for two metals. Both lines have the same slope $h$; intercepts give $\\nu_0$ and $-W_0$.",
+     "alt": "Straight-line graphs of maximum kinetic energy versus frequency for Metal A and Metal B, parallel with slope h, intersecting the x-axis at threshold frequencies and y-axis at negative work functions."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The most common photoelectric error is ==mixing $\\text{J}$ and $\\text{eV}$==. Always convert $W_0$ and $\\text{KE}_{\\max}$ to the same unit before adding them."
+    },
+    {
+     "type": "example",
+     "title": "Mixed units in photoelectric effect",
+     "question": "A metal of work function $2.3\\text{ eV}$ is irradiated with light of wavelength $\\lambda$, ejecting electrons of $\\text{KE}_{\\max} = 2.8\\times 10^{-20}\\text{ J}$. Find $\\lambda$ in nm. ($h=6.6\\times 10^{-34}\\text{ J s}$, $c=3\\times 10^8\\text{ m s}^{-1}$, $1\\text{ eV}=1.6\\times 10^{-19}\\text{ J}$)",
+     "steps": [
+      "Convert $W_0$ to joules: $W_0 = 2.3\\times 1.6\\times 10^{-19} = 3.68\\times 10^{-19}\\text{ J}$.",
+      "Photon energy $E = W_0 + \\text{KE}_{\\max} = 3.68\\times 10^{-19} + 0.28\\times 10^{-19} = 3.96\\times 10^{-19}\\text{ J}$.",
+      "$\\lambda = \\dfrac{hc}{E} = \\dfrac{6.6\\times 10^{-34}\\times 3\\times 10^8}{3.96\\times 10^{-19}} = 5.0\\times 10^{-7}\\text{ m} = 500\\text{ nm}$."
+     ],
+     "answer": "$\\lambda = 500\\text{ nm}$ ($5.0\\times 10^2\\text{ nm}$)."
+    },
+    {
+     "type": "example",
+     "title": "Photon flux from source power",
+     "question": "A $40\\text{ W}$ monochromatic lamp emits light of wavelength $663\\text{ nm}$. How many photons are emitted in $0.1\\text{ s}$? ($h=6.63\\times 10^{-34}\\text{ J s}$)",
+     "steps": [
+      "Total energy emitted in $0.1\\text{ s}$: $E_{\\text{total}} = P\\cdot t = 40\\times 0.1 = 4.0\\text{ J}$.",
+      "Energy per photon: $E = \\dfrac{hc}{\\lambda} = \\dfrac{6.63\\times 10^{-34}\\times 3\\times 10^8}{663\\times 10^{-9}} = 3.0\\times 10^{-19}\\text{ J}$.",
+      "Number of photons $n = \\dfrac{E_{\\text{total}}}{E} = \\dfrac{4.0}{3.0\\times 10^{-19}} \\approx 1.33\\times 10^{19}$."
+     ],
+     "answer": "$1.33\\times 10^{19}$ photons."
+    }
+   ]
+  },
+  {
+   "id": "atomic-spectra-and-rydberg",
+   "title": "Atomic Spectra & Hydrogen Line Spectrum",
+   "summary": "Emission/absorption spectra, hydrogen spectral series, Rydberg formula and line counting.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When white light passes through a prism, shorter wavelengths bend more than longer ones (violet bends most, red least), forming a **continuous spectrum** where colours merge uninterruptedly. Excited gas-phase atoms, however, emit only specific wavelengths — a **line emission spectrum** that acts as an ==atomic fingerprint== for each element."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Emission Spectrum",
+      "points": [
+       "Radiation emitted by excited atoms/molecules",
+       "Bright coloured lines on a dark background",
+       "Gas-phase atoms give **line** spectra (not continuous)"
+      ]
+     },
+     "right": {
+      "title": "Absorption Spectrum",
+      "points": [
+       "White light passed through a cool gas sample",
+       "Dark lines at the **exact** wavelengths the gas emits",
+       "Acts like the **photographic negative** of emission"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "When an electric discharge passes through $\\text{H}_2$ gas, molecules dissociate into excited $\\text{H}$ atoms that emit discrete lines. **J.R. Rydberg** (1890) generalised Balmer's empirical equation for all series of hydrogen (and extended to H-like one-electron ions $\\text{He}^+$, $\\text{Li}^{2+}$):"
+    },
+    {
+     "type": "formula",
+     "label": "Rydberg formula",
+     "tex": "\\bar{\\nu} = \\frac{1}{\\lambda} = R_H Z^2 \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)",
+     "where": [
+      {
+       "symbol": "R_H",
+       "meaning": "Rydberg constant $= 109677\\text{ cm}^{-1} \\approx 1.097\\times 10^7\\text{ m}^{-1}$",
+       "unit": "$\\text{cm}^{-1}$"
+      },
+      {
+       "symbol": "Z",
+       "meaning": "atomic number ($1$ for $\\text{H}$, $2$ for $\\text{He}^+$)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "n_1, n_2",
+       "meaning": "lower and higher orbit integers ($n_2 > n_1$)",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "Useful shortcut: $1/R_H \\approx 91.2\\text{ nm} = 912\\text{ \\AA}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"atomic-spectra-and-rydberg-arrow-v\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\" /></marker><marker id=\"atomic-spectra-and-rydberg-arrow-i\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"atomic-spectra-and-rydberg-arrow-e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"atomic-spectra-and-rydberg-arrow-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\" /></marker><marker id=\"atomic-spectra-and-rydberg-arrow-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"66\" y1=\"230\" x2=\"448\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"66\" y1=\"145\" x2=\"448\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"66\" y1=\"100\" x2=\"448\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"66\" y1=\"73\" x2=\"448\" y2=\"73\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"66\" y1=\"54\" x2=\"448\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"66\" y1=\"28\" x2=\"448\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" /><text x=\"58\" y=\"234\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=1</text><text x=\"58\" y=\"149\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=2</text><text x=\"58\" y=\"104\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=3</text><text x=\"58\" y=\"77\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=4</text><text x=\"58\" y=\"58\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=5</text><text x=\"58\" y=\"32\" text-anchor=\"end\" font-size=\"14\" fill=\"#64748b\">n=∞</text><line x1=\"96\" y1=\"145\" x2=\"96\" y2=\"226\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-v)\" /><line x1=\"112\" y1=\"100\" x2=\"112\" y2=\"226\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-v)\" /><line x1=\"128\" y1=\"28\" x2=\"128\" y2=\"226\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-v)\" /><line x1=\"182\" y1=\"100\" x2=\"182\" y2=\"141\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-i)\" /><line x1=\"198\" y1=\"73\" x2=\"198\" y2=\"141\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-i)\" /><line x1=\"214\" y1=\"28\" x2=\"214\" y2=\"141\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-i)\" /><line x1=\"268\" y1=\"73\" x2=\"268\" y2=\"96\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-e)\" /><line x1=\"284\" y1=\"28\" x2=\"284\" y2=\"96\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-e)\" /><line x1=\"340\" y1=\"54\" x2=\"340\" y2=\"69\" stroke=\"#d97706\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-a)\" /><line x1=\"356\" y1=\"28\" x2=\"356\" y2=\"69\" stroke=\"#d97706\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-a)\" /><line x1=\"414\" y1=\"28\" x2=\"414\" y2=\"50\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#atomic-spectra-and-rydberg-arrow-p)\" /><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-size=\"14\" fill=\"#7c3aed\">Lyman</text><text x=\"198\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Balmer</text><text x=\"276\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Paschen</text><text x=\"348\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">Brackett</text><text x=\"414\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Pfund</text></svg>",
+     "caption": "Hydrogen spectral series showing transitions ending at $n_1 = 1, 2, 3, 4, 5$.",
+     "alt": "Horizontal energy levels n=1 to n=infinity with downward vertical arrows grouped into Lyman (to n=1), Balmer (to n=2), Paschen (to n=3), Brackett (to n=4), and Pfund (to n=5) series."
+    },
+    {
+     "type": "table",
+     "caption": "All spectral series of the hydrogen atom.",
+     "head": [
+      "Series",
+      "$n_1$",
+      "$n_2$",
+      "Region"
+     ],
+     "rows": [
+      [
+       "Lyman",
+       "$1$",
+       "$2, 3, 4, \\dots$",
+       "Ultraviolet (UV)"
+      ],
+      [
+       "Balmer",
+       "$2$",
+       "$3, 4, 5, \\dots$",
+       "Visible"
+      ],
+      [
+       "Paschen",
+       "$3$",
+       "$4, 5, 6, \\dots$",
+       "Infrared (IR)"
+      ],
+      [
+       "Brackett",
+       "$4$",
+       "$5, 6, 7, \\dots$",
+       "Infrared (IR)"
+      ],
+      [
+       "Pfund",
+       "$5$",
+       "$6, 7, 8, \\dots$",
+       "Infrared (IR)"
+      ],
+      [
+       "Humphreys",
+       "$6$",
+       "$7, 8, 9, \\dots$",
+       "Far-IR"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Series limits & convergence",
+     "text": "In any series: (1) **First line** ($\\alpha$-line, $n_2 = n_1 + 1$) has the **longest $\\lambda$** and lowest energy. (2) **Limiting line** ($n_2 = \\infty$) has the **shortest $\\lambda$** and highest energy. (3) As $\\lambda$ decreases, lines **converge** closer together. (4) Ionisation energy of $\\text{H}$ corresponds to the **Lyman** limit ($n_1=1 \\to \\infty$), not Balmer."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Series wavelength ratios & R_H units",
+     "text": "For any series ($n_2 = \\infty$), the shortest wavelength is ==$\\lambda_{\\min} = \\frac{n_1^2}{R_H Z^2} \\propto n_1^2$== (so Paschen to Lyman $\\lambda_{\\min}$ ratio in $\\text{H}$ is $3^2:1^2 = 9:1$), and within a series $\\frac{\\lambda_{\\max}}{\\lambda_{\\min}} = \\frac{(n_1+1)^2}{2n_1+1}$ ($4/3$ for Lyman, $9/5$ for Balmer). Do not mix up $R_H = 109677\\text{ cm}^{-1}$ (wavenumber) with $R_H = 2.18\\times 10^{-18}\\text{ J}$ (energy, equal to $109677\\text{ cm}^{-1}\\cdot hc$)."
+    },
+    {
+     "type": "formula",
+     "label": "Maximum emission lines from excited atoms",
+     "tex": "\\begin{gathered} N_{\\text{to ground}} = \\frac{n(n-1)}{2} \\\\[4pt] N_{n_2 \\to n_1} = \\frac{(n_2-n_1)(n_2-n_1+1)}{2} \\end{gathered}",
+     "note": "Valid for a **large sample** of atoms. For a **single atom** dropping from $n$ to $1$, at most $n - 1$ lines are emitted."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If a question gives the final orbit radius (e.g. $211.6\\text{ pm}$) instead of $n_1$, use Bohr's radius $r_n = 52.9\\,n^2\\text{ pm}$ (see Bohr's Model for Hydrogen & H-like Ions) to get $n_1^2 = 211.6/52.9 = 4 \\Rightarrow n_1 = 2$ (Balmer series)."
+    },
+    {
+     "type": "example",
+     "title": "Cross-species wavelength ratio",
+     "question": "If the shortest wavelength of the Lyman series of $\\text{H}$ ($Z=1$) is $x$, find the longest wavelength in the Balmer series of $\\text{He}^+$ ($Z=2$).",
+     "steps": [
+      "Lyman shortest $\\lambda$ ($n_1=1, n_2=\\infty, Z=1$): $\\dfrac{1}{x} = R_H (1)^2 \\left(1 - 0\\right) = R_H$.",
+      "Balmer longest $\\lambda$ of $\\text{He}^+$ ($n_1=2, n_2=3, Z=2$): $$\\frac{1}{\\lambda} = R_H (2)^2 \\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 4 R_H \\cdot \\frac{5}{36} = \\frac{5}{9} R_H$$",
+      "Substitute $R_H = 1/x$: $\\dfrac{1}{\\lambda} = \\dfrac{5}{9x} \\Rightarrow \\lambda = \\dfrac{9x}{5}$."
+     ],
+     "answer": "$\\lambda = \\dfrac{9x}{5}$."
+    },
+    {
+     "type": "example",
+     "title": "Identifying a spectral transition from λ",
+     "question": "Radiation of wavelength $900\\text{ nm}$ is used for heat treatment. Which transition in the $\\text{H}$ atom matches this wavelength? (Take $R_H = 1\\times 10^5\\text{ cm}^{-1}$)",
+     "steps": [
+      "Convert $\\lambda$ to cm: $\\lambda = 900\\text{ nm} = 9\\times 10^{-5}\\text{ cm}$.",
+      "$\\bar{\\nu} = \\dfrac{1}{\\lambda} = \\dfrac{1}{9\\times 10^{-5}} = 1.11\\times 10^4\\text{ cm}^{-1}$.",
+      "From Rydberg formula: $\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2} = \\dfrac{\\bar{\\nu}}{R_H} = \\dfrac{1.11\\times 10^4}{10^5} = 0.111 = \\dfrac{1}{9}$.",
+      "This matches $n_1 = 3$ and $n_2 = \\infty$ (series limit of Paschen series, since $\\frac{1}{3^2} - \\frac{1}{\\infty} = \\frac{1}{9}$)."
+     ],
+     "answer": "Paschen series, $n_2 = \\infty \\to n_1 = 3$."
+    }
+   ]
+  },
+  {
+   "id": "bohr-model-and-derivations",
+   "title": "Bohr's Model for Hydrogen & H-like Ions",
+   "summary": "Postulates, orbit radius, velocity, energy derivations, line spectra, and limitations.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Rutherford's nuclear model could not explain why accelerating electrons do not radiate energy and spiral into the nucleus, nor why atoms emit sharp line spectra. Niels Bohr (1913) resolved both by quantising the electron's motion in **hydrogen** and **single-electron H-like ions** ($\\text{He}^+, \\text{Li}^{2+}, \\text{Be}^{3+}$)."
+    },
+    {
+     "type": "panels",
+     "title": "Bohr's Three Postulates",
+     "items": [
+      {
+       "title": "1. Stationary Orbits",
+       "icon": "atom",
+       "color": "sky",
+       "points": [
+        "The electron revolves in fixed circular orbits of constant energy.",
+        "==No energy is radiated== while it stays in a stationary state."
+       ]
+      },
+      {
+       "title": "2. Quantised Angular Momentum",
+       "icon": "gauge",
+       "color": "mint",
+       "points": [
+        "Only orbits where $L = m_e v r$ is an integral multiple of $h/2\\pi$ are allowed.",
+        "$m_e v r = n\\frac{h}{2\\pi}$ ($n = 1, 2, 3, \\dots$)"
+       ]
+      },
+      {
+       "title": "3. Frequency Condition",
+       "icon": "zap",
+       "color": "pink",
+       "points": [
+        "Radiation is emitted or absorbed only when an electron jumps between orbits.",
+        "$\\Delta E = E_2 - E_1 = h\\nu$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For an electron (charge $-e$, mass $m_e$) orbiting a nucleus of charge $+Ze$, the Coulombic attraction provides the centripetal force: $\\frac{m_e v^2}{r} = \\frac{kZe^2}{r^2}$ (where $k = \\frac{1}{4\\pi\\varepsilon_0}$). Combining this with $m_e v r = \\frac{nh}{2\\pi}$ gives the radius, speed, and total energy of the $n$-th stationary state."
+    },
+    {
+     "type": "formula",
+     "label": "Bohr radius, velocity, and energy",
+     "tex": "\\begin{gathered}r_n = a_0\\,\\frac{n^2}{Z} \\\\[4pt] a_0 = 52.9\\text{ pm} = 0.529\\text{ \\AA} \\\\[4pt] v_n = 2.18\\times 10^6\\,\\frac{Z}{n}\\text{ m s}^{-1} \\\\[4pt] E_n = -R_H\\,\\frac{Z^2}{n^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "Z",
+       "meaning": "atomic number ($1$ for H, $2$ for $\\text{He}^+$, $3$ for $\\text{Li}^{2+}$)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "n",
+       "meaning": "principal quantum number ($1, 2, 3, \\dots$)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "R_H",
+       "meaning": "Rydberg energy constant",
+       "unit": "$2.18\\times 10^{-18}\\text{ J} = 13.6\\text{ eV}$"
+      }
+     ],
+     "note": "Per mole, $R_H = 1312\\text{ kJ mol}^{-1}$. Always check whether the question asks for $\\text{J atom}^{-1}$, $\\text{eV atom}^{-1}$, or $\\text{kJ mol}^{-1}$."
+    },
+    {
+     "type": "formula",
+     "label": "Potential, kinetic, and total energy relations",
+     "tex": "\\begin{gathered}\\text{PE} = -\\frac{kZe^2}{r_n} = 2E_n \\\\[4pt] \\begin{aligned}\\text{KE} &= \\frac{kZe^2}{2r_n} = -E_n \\\\[4pt] &= \\frac{h^2 Z^2}{8\\pi^2 m_e a_0^2 n^2}\\end{aligned}\\end{gathered}",
+     "note": "Total energy $E_n = \\text{KE} + \\text{PE} = -\\text{KE} = \\text{PE}/2$. The negative sign means the electron is **bound** to the nucleus; at $n \\to \\infty$, $E_\\infty = 0$."
+    },
+    {
+     "type": "table",
+     "caption": "Bohr model proportionality laws for single-electron species",
+     "head": [
+      "Quantity",
+      "Dependence",
+      "Key check"
+     ],
+     "rows": [
+      [
+       "Orbit radius ($r_n$)",
+       "$\\propto n^2 / Z$",
+       "Equal $r$ if $n^2/Z$ matches"
+      ],
+      [
+       "Speed ($v_n$)",
+       "$\\propto Z / n$",
+       "$v_n \\cdot n \\propto Z$ (not $Z^2$)"
+      ],
+      [
+       "Time period ($T_n$)",
+       "$\\propto n^3 / Z^2$",
+       "$T = 2\\pi r_n / v_n$"
+      ],
+      [
+       "Revolution freq. ($f_n$)",
+       "$\\propto Z^2 / n^3$",
+       "$f = 1 / T_n$"
+      ],
+      [
+       "Coulombic force ($F_n$)",
+       "$\\propto Z^3 / n^4$",
+       "$F = kZe^2 / r_n^2$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not confuse the signs of $\\text{KE}$ and $E_n$: ==$\\text{KE}$ is always positive== ($+13.6\\,Z^2/n^2\\text{ eV}$), whereas $E_n$ and $\\text{PE}$ are negative. As $n$ increases, $E_n$ becomes **less negative** (increases toward $0$), while $\\text{KE}$ decreases."
+    },
+    {
+     "type": "text",
+     "text": "**Ionisation energy (IE)** is the energy needed to remove an electron from state $n$ to $n = \\infty$: $\\text{IE} = E_\\infty - E_n = 13.6\\,\\frac{Z^2}{n^2}\\text{ eV} = 2.18\\times 10^{-18}\\,\\frac{Z^2}{n^2}\\text{ J}$. **Excitation energy** is $E_{n_2} - E_{n_1}$ for $n_1 \\to n_2$; **excitation potential** (in V) equals excitation energy **in joules** divided by $e$, i.e. $\\Delta E\\text{ (in J)}/e$, so it has the **same numerical value** in volts as excitation energy in $\\text{eV}$ (e.g. $10.2\\text{ eV} \\leftrightarrow 10.2\\text{ V}$)."
+    },
+    {
+     "type": "text",
+     "text": "When an electron jumps from $n_2$ to $n_1$ (emission if $n_2 > n_1$; absorption if $n_1 \\to n_2$), the photon energy is $\\Delta E = R_H Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$. Dividing by $hc$ reproduces the empirical Rydberg formula (see *Atomic Spectra & Hydrogen Line Spectrum*), giving the theoretical Rydberg constant $R_\\infty = \\frac{2\\pi^2 m_e e^4 k^2}{h^3 c}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 245\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"bohr-model-and-derivations-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\" /></marker><marker id=\"bohr-model-and-derivations-ax\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\" /></marker></defs><text x=\"115\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">H-atom energy levels</text><line x1=\"65\" y1=\"32\" x2=\"165\" y2=\"32\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><line x1=\"65\" y1=\"52\" x2=\"165\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"65\" y1=\"74\" x2=\"165\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"65\" y1=\"114\" x2=\"165\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"65\" y1=\"226\" x2=\"165\" y2=\"226\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"58\" y=\"36\" text-anchor=\"end\" font-size=\"14\" fill=\"#64748b\">n=∞</text><text x=\"58\" y=\"56\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=4</text><text x=\"58\" y=\"78\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=3</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">n=2</text><text x=\"58\" y=\"230\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">n=1</text><text x=\"172\" y=\"36\" text-anchor=\"start\" font-size=\"14\" fill=\"#64748b\">0 eV</text><text x=\"172\" y=\"56\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">−0.85 eV</text><text x=\"172\" y=\"78\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">−1.51 eV</text><text x=\"172\" y=\"118\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">−3.40 eV</text><text x=\"172\" y=\"230\" text-anchor=\"start\" font-size=\"14\" fill=\"#4f46e5\">−13.6 eV</text><line x1=\"115\" y1=\"74\" x2=\"115\" y2=\"110\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#bohr-model-and-derivations-arr)\" /><text x=\"124\" y=\"97\" font-size=\"14\" fill=\"#db2777\">hν</text><text x=\"385\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">E vs Z (constant n)</text><line x1=\"305\" y1=\"48\" x2=\"472\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#bohr-model-and-derivations-ax)\" /><line x1=\"305\" y1=\"48\" x2=\"305\" y2=\"228\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#bohr-model-and-derivations-ax)\" /><text x=\"292\" y=\"46\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"478\" y=\"52\" font-size=\"14\" fill=\"#0f172a\">Z</text><text x=\"290\" y=\"232\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">E</text><path d=\"M 305 48 Q 381 48 457 208\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"343\" cy=\"58\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"381\" cy=\"88\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"419\" cy=\"138\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"457\" cy=\"208\" r=\"3.5\" fill=\"#059669\" /><text x=\"380\" y=\"178\" font-size=\"14\" fill=\"#4f46e5\">E ∝ −Z²</text></svg>",
+     "caption": "Left: H-atom energy levels crowd closer as $n \\to \\infty$. Right: at fixed $n$, $E \\propto -Z^2$ is a downward parabola in the fourth quadrant.",
+     "alt": "Bohr energy levels for hydrogen and downward parabolic graph of energy versus atomic number Z at constant n."
+    },
+    {
+     "type": "example",
+     "title": "Scaling radius and energy across ions",
+     "question": "(a) If ground-state energy of $\\text{He}^+$ is $-x\\text{ J}$, find the energy of $\\text{Be}^{3+}$ in $n=2$. (b) Which species and $n$ has $r_n = 70.53\\text{ pm}$ (given $a_0 = 52.9\\text{ pm}$)?",
+     "steps": [
+      "(a) $E_n \\propto Z^2/n^2$. For $\\text{He}^+$ ($Z=2, n=1$): $Z^2/n^2 = 4/1 = 4$. For $\\text{Be}^{3+}$ ($Z=4, n=2$): $Z^2/n^2 = 16/4 = 4$. Same ratio, so $E = -x\\text{ J}$.",
+      "(b) $\\dfrac{r_n}{a_0} = \\dfrac{n^2}{Z} = \\dfrac{70.53}{52.9} = 1.333 = \\dfrac{4}{3}$.",
+      "Taking smallest integers gives $n = 2$ and $Z = 3$ ($\\text{Li}^{2+}$)."
+     ],
+     "answer": "(a) $-x\\text{ J}$; (b) $\\text{Li}^{2+}$ in $n = 2$."
+    },
+    {
+     "type": "example",
+     "title": "Ionisation energy and transition level",
+     "question": "(a) Find the energy (in $\\text{J atom}^{-1}$) for $\\text{Li}^{2+}(g) \\to \\text{Li}^{3+}(g) + e^-$. (b) An electron in the $n$-th orbit of $\\text{Li}^{2+}$ jumps to $(n+1)$ by absorbing $1.47\\times 10^{-17}\\text{ J}$. Find $n$. ($R_H = 2.18\\times 10^{-18}\\text{ J}$)",
+     "steps": [
+      "(a) Ground-state $\\text{IE} = R_H Z^2 = 2.18\\times 10^{-18}\\times 3^2 = 1.962\\times 10^{-17}\\text{ J atom}^{-1}$.",
+      "(b) $\\Delta E = R_H Z^2\\left(\\dfrac{1}{n^2} - \\dfrac{1}{(n+1)^2}\\right)$, so $$\\frac{1}{n^2} - \\frac{1}{(n+1)^2} = \\frac{1.47\\times 10^{-17}}{1.962\\times 10^{-17}} \\approx 0.749 \\approx \\frac{3}{4}$$",
+      "Testing $n = 1$: $\\dfrac{1}{1^2} - \\dfrac{1}{2^2} = \\dfrac{3}{4}$, which matches."
+     ],
+     "answer": "(a) $1.962\\times 10^{-17}\\text{ J atom}^{-1}$; (b) $n = 1$."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Multi-electron atoms:** fails even for $\\text{He}$ because electron-electron repulsion is ignored.",
+      "**Fine structure & splitting:** cannot explain closely spaced spectral doublets, **Zeeman effect** (splitting in a magnetic field), or **Stark effect** (splitting in an electric field).",
+      "**Chemical bonding:** cannot explain molecular shapes or covalent bonds.",
+      "**Quantum mechanics:** fixed circular paths with exact radius and momentum violate Heisenberg's Uncertainty Principle (see *Heisenberg's Uncertainty Principle*)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de-broglie-matter-waves",
+   "title": "Dual Behaviour of Matter: de Broglie Waves",
+   "summary": "Matter waves, kinetic-energy and accelerating-potential forms, and standing waves in Bohr orbits.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "de Broglie hypothesis",
+     "text": "Just like electromagnetic radiation, all moving matter exhibits ==wave-particle duality==. Every particle of mass $m$ moving with speed $v$ (momentum $p = mv$) has an associated wavelength $\\lambda$."
+    },
+    {
+     "type": "formula",
+     "label": "de Broglie wavelength",
+     "tex": "\\begin{aligned}\\lambda &= \\frac{h}{mv} = \\frac{h}{p} \\\\[4pt] &= \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}\\end{aligned}",
+     "where": [
+      {
+       "symbol": "K",
+       "meaning": "kinetic energy ($p^2 / 2m$)",
+       "unit": "J"
+      },
+      {
+       "symbol": "q, V",
+       "meaning": "charge and accelerating potential",
+       "unit": "C, V"
+      }
+     ],
+     "note": "For an electron accelerated from rest through $V$ volts: $\\lambda \\approx \\dfrac{12.27}{\\sqrt{V}}\\text{ \\AA}$."
+    },
+    {
+     "type": "text",
+     "text": "In the photoelectric effect (see *Planck's Quantum Theory & Photoelectric Effect*), the maximum kinetic energy of emitted photoelectrons is $K_{\\max} = h\\nu - h\\nu_0$. Substituting into the de Broglie formula gives $\\lambda = \\frac{h}{\\sqrt{2m(h\\nu - h\\nu_0)}}$, so $\\lambda \\propto (\\nu - \\nu_0)^{-1/2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Bohr–de Broglie link:** An electron stays in a stationary orbit only if its matter wave forms a ==standing wave== around the circumference: $2\\pi r_n = n\\lambda$. Substituting $\\lambda = h/(m_e v)$ immediately yields $m_e v r_n = \\frac{nh}{2\\pi}$! Thus, the **number of complete waves** in the $n$-th orbit is $n$, and $\\lambda = \\frac{2\\pi r_n}{n} = 2\\pi a_0\\,\\frac{n}{Z}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"de-broglie-matter-waves-ax\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\" /></marker></defs><text x=\"125\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Standing wave (n = 4)</text><circle cx=\"125\" cy=\"122\" r=\"65\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><path d=\"M 190 122 C 196 131 199 142 195 151 C 191 160 181 166 171 168 C 161 170 153 169 146 172 C 139 175 134 181 125 187 C 116 193 105 196 96 192 C 87 188 81 178 79 168 C 77 158 78 150 75 143 C 72 136 66 131 60 122 C 54 113 51 102 55 93 C 59 84 69 78 79 76 C 89 74 97 75 104 72 C 111 69 116 63 125 57 C 134 51 145 48 154 52 C 163 56 169 66 171 76 C 173 86 172 94 175 101 C 178 108 184 113 190 122 Z\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><circle cx=\"125\" cy=\"122\" r=\"4\" fill=\"#db2777\" /><text x=\"125\" y=\"222\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">2πr₄ = 4λ (constructive)</text><text x=\"385\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">λ vs p (hyperbola)</text><line x1=\"295\" y1=\"205\" x2=\"475\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#de-broglie-matter-waves-ax)\" /><line x1=\"295\" y1=\"205\" x2=\"295\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#de-broglie-matter-waves-ax)\" /><text x=\"284\" y=\"216\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"482\" y=\"209\" font-size=\"14\" fill=\"#0f172a\">p</text><text x=\"282\" y=\"38\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">λ</text><path d=\"M 311 55 C 316 112 332 146 355 165 C 378 184 408 187 445 189\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><text x=\"390\" y=\"105\" font-size=\"14\" fill=\"#059669\">λ = h / p</text></svg>",
+     "caption": "Left: constructive standing electron wave ($n = 4$) in a Bohr orbit. Right: $\\lambda$ vs $p$ is a rectangular hyperbola.",
+     "alt": "Standing de Broglie wave with four wavelengths around a circular Bohr orbit and a rectangular hyperbola plot of wavelength versus momentum."
+    },
+    {
+     "type": "text",
+     "text": "The graph of $\\lambda$ vs $p$ is a **rectangular hyperbola** ($\\lambda p = h$), whereas $\\lambda$ vs $1/p$ is a **straight line through the origin** with slope $h$. Because $h = 6.626\\times 10^{-34}\\text{ J s}$ is tiny, macroscopic objects have negligible wavelengths ($\\sim 10^{-34}\\text{ m}$), whereas electrons show measurable wave diffraction (Davisson–Germer experiment)."
+    },
+    {
+     "type": "example",
+     "title": "de Broglie wavelength in a Bohr orbit",
+     "question": "(a) Find $\\lambda$ of an electron in the 2nd Bohr orbit of H ($a_0 = 52.9\\text{ pm}$). (b) If $\\lambda$ in the $n$-th orbit of a H-like ion is $1.5\\pi a_0$, find $n/Z$.",
+     "steps": [
+      "(a) $\\lambda = 2\\pi a_0\\,\\dfrac{n}{Z} = 2\\pi(52.9)\\,\\dfrac{2}{1} = 211.6\\pi\\text{ pm} \\approx 664.8\\text{ pm}$.",
+      "(b) Setting $2\\pi a_0\\,\\dfrac{n}{Z} = 1.5\\pi a_0$ gives $\\dfrac{n}{Z} = \\dfrac{1.5}{2} = 0.75$."
+     ],
+     "answer": "(a) $211.6\\pi\\text{ pm}$ ($664.8\\text{ pm}$); (b) $n/Z = 0.75$."
+    },
+    {
+     "type": "example",
+     "title": "Photoelectric + de Broglie wavelength",
+     "question": "Light of wavelength $248\\text{ nm}$ falls on a metal of work function $3.0\\text{ eV}$. Find the de Broglie wavelength of the fastest emitted photoelectrons (nearest integer in $\\text{\\AA}$).",
+     "steps": [
+      "Photon energy: $E = \\dfrac{1240\\text{ eV nm}}{248\\text{ nm}} = 5.0\\text{ eV}$.",
+      "Maximum kinetic energy: $K_{\\max} = 5.0 - 3.0 = 2.0\\text{ eV}$.",
+      "Using the electron shortcut ($V = 2.0\\text{ V}$): $\\lambda \\approx \\dfrac{12.27}{\\sqrt{2}} \\approx 8.68\\text{ \\AA}$."
+     ],
+     "answer": "$9\\text{ \\AA}$ (nearest integer)."
+    }
+   ]
+  },
+  {
+   "id": "heisenberg-uncertainty-principle",
+   "title": "Heisenberg's Uncertainty Principle",
+   "summary": "Position-momentum and energy-time limits, nuclear non-existence proof, and Bohr contradiction.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Heisenberg's Uncertainty Principle (HUP)",
+     "text": "It is ==impossible to determine simultaneously== the exact position and exact momentum (or velocity) of a microscopic particle with arbitrary precision."
+    },
+    {
+     "type": "formula",
+     "label": "Uncertainty relations",
+     "tex": "\\begin{gathered}\\Delta x\\cdot \\Delta p_x \\ge \\frac{h}{4\\pi} \\\\[4pt] \\Delta x\\cdot m\\,\\Delta v_x \\ge \\frac{h}{4\\pi} \\\\[4pt] \\Delta E\\cdot \\Delta t \\ge \\frac{h}{4\\pi}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\Delta x",
+       "meaning": "uncertainty in position",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\Delta p_x, \\Delta v_x",
+       "meaning": "uncertainty in momentum, velocity",
+       "unit": "$\\text{kg m s}^{-1}$, $\\text{m s}^{-1}$"
+      },
+      {
+       "symbol": "h/4\\pi",
+       "meaning": "minimum uncertainty product",
+       "unit": "$5.27\\times 10^{-35}\\text{ J s}$"
+      }
+     ],
+     "note": "Use equality ($= h/4\\pi$) whenever a question asks for **minimum** uncertainty."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The denominator is ==$4\\pi$, not $2\\pi$==! Students often mix up $h/(2\\pi)$ from Bohr's angular momentum with $h/(4\\pi)$ in Heisenberg's relation."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Why Bohr's orbits fail & why electrons cannot sit in the nucleus:** A fixed Bohr orbit assumes both $\\Delta r = 0$ and $\\Delta v = 0$, directly violating HUP and forcing us to replace orbits with **probability orbitals**. Likewise, confining an electron inside a nucleus ($\\Delta x \\approx 10^{-15}\\text{ m}$) requires $\\Delta v \\ge 5.8\\times 10^{10}\\text{ m s}^{-1} > c$, which is impossible."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Special case ($\\Delta x = \\Delta p$, minimum uncertainty):** Setting $\\Delta x\\cdot\\Delta p = \\frac{h}{4\\pi}$ gives $\\Delta p = \\sqrt{\\frac{h}{4\\pi}}$, so $\\Delta v_{\\min} = \\frac{1}{m}\\sqrt{\\frac{h}{4\\pi}} = \\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$ (in general, $\\Delta v \\ge \\frac{1}{2m}\\sqrt{\\frac{h}{\\pi}}$). For **percentage velocity uncertainty** ($p\\%$), first compute $\\Delta v = \\frac{p}{100}v$."
+    },
+    {
+     "type": "example",
+     "title": "Electron in a 1D box vs macroscopic ball",
+     "question": "(a) Find the minimum $\\Delta v$ (in $\\text{km s}^{-1}$) of an electron confined to a 1D region of length $2a_0$ ($a_0 = 52.9\\text{ pm}$, $m_e = 9.1\\times 10^{-31}\\text{ kg}$, $h = 6.63\\times 10^{-34}\\text{ J s}$). (b) A $10\\text{ g}$ ball moves at $90\\text{ m s}^{-1}$ with $5\\%$ uncertainty in speed. Find $\\Delta x_{\\min}$.",
+     "steps": [
+      "(a) $\\Delta x = 2\\times 52.9\\times 10^{-12} = 1.058\\times 10^{-10}\\text{ m}$.",
+      "$\\Delta v_{\\min} = \\dfrac{h}{4\\pi m_e\\Delta x} = \\dfrac{6.63\\times 10^{-34}}{4\\pi(9.1\\times 10^{-31})(1.058\\times 10^{-10})} \\approx 5.48\\times 10^5\\text{ m s}^{-1}$.",
+      "(b) $m = 0.01\\text{ kg}$, $\\Delta v = 0.05\\times 90 = 4.5\\text{ m s}^{-1}$.",
+      "$\\Delta x_{\\min} = \\dfrac{6.63\\times 10^{-34}}{4\\pi(0.01)(4.5)} \\approx 1.17\\times 10^{-33}\\text{ m}$ (completely negligible!)."
+     ],
+     "answer": "(a) $548\\text{ km s}^{-1}$; (b) $1.17\\times 10^{-33}\\text{ m}$ (nearest integer: $1\\times 10^{-33}\\text{ m}$)."
+    },
+    {
+     "type": "example",
+     "title": "Finding particle mass from uncertainties",
+     "question": "A minute particle has $\\Delta v = 2.4\\times 10^{-26}\\text{ m s}^{-1}$ and $\\Delta x = 10^{-7}\\text{ m}$. Find its mass in grams ($h = 6.626\\times 10^{-34}\\text{ J s}$).",
+     "steps": [
+      "$m = \\dfrac{h}{4\\pi\\Delta x\\,\\Delta v} = \\dfrac{6.626\\times 10^{-34}}{4\\times 3.14\\times 10^{-7}\\times 2.4\\times 10^{-26}}$",
+      "$m \\approx \\dfrac{6.626\\times 10^{-34}}{3.014\\times 10^{-32}} \\approx 0.022\\text{ kg} = 22\\text{ g}$."
+     ],
+     "answer": "$22\\text{ g}$."
+    }
+   ]
+  },
+  {
+   "id": "schrodinger-and-quantum-mechanical-model",
+   "title": "Schrödinger Equation & Quantum Mechanical Model",
+   "summary": "Wavefunction vs probability density, orbit vs orbital, and hydrogen orbital degeneracy.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Classical Newtonian mechanics breaks down at the atomic scale because it ignores wave-particle duality and HUP. Erwin Schrödinger (1926) formulated **quantum mechanics**, treating the electron as a 3D standing matter wave governed by the time-independent **Schrödinger wave equation**."
+    },
+    {
+     "type": "formula",
+     "label": "Schrödinger wave equation",
+     "tex": "\\hat{H}\\psi = E\\psi",
+     "where": [
+      {
+       "symbol": "\\hat{H}",
+       "meaning": "Hamiltonian operator (total energy: KE + PE)",
+       "unit": "J"
+      },
+      {
+       "symbol": "E",
+       "meaning": "allowed quantised energy (eigenvalue)",
+       "unit": "J"
+      },
+      {
+       "symbol": "\\psi",
+       "meaning": "orbital wavefunction (eigenfunction)",
+       "unit": "$\\text{m}^{-3/2}$"
+      }
+     ],
+     "note": "$\\psi(r,\\theta,\\phi) = R(r)\\,Y(\\theta,\\phi)$ factors into a radial part $R(r)$ and an angular part $Y(\\theta,\\phi)$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Wavefunction $\\psi$",
+      "points": [
+       "Depends on electron coordinates $(r,\\theta,\\phi)$",
+       "Can be positive, negative, or zero",
+       "Has **no direct physical meaning**"
+      ]
+     },
+     "right": {
+      "title": "Probability density $|\\psi|^2$",
+      "points": [
+       "Always $\\ge 0$ (zero only at nodes and $r\\to\\infty$)",
+       "==Probability per unit volume== of finding the electron",
+       "Defines the 3D shape of an atomic orbital"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "NEET & JEE frequently test this exact distinction: the probability of finding an electron at a point is proportional to ==$|\\psi|^2$, not $\\psi$==! Also, $|\\psi|^2$ is always positive everywhere except at nodal surfaces and at infinite distance from the nucleus."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Orbit (Bohr)",
+      "points": [
+       "2D well-defined circular path",
+       "Non-directional",
+       "Max $2n^2$ electrons per orbit",
+       "Violates Heisenberg's principle"
+      ]
+     },
+     "right": {
+      "title": "Orbital (Quantum)",
+      "points": [
+       "3D region of high probability ($|\\psi|^2$)",
+       "Directional (except spherical $s$)",
+       "Max $2$ electrons per orbital",
+       "Fully obeys Heisenberg's principle"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Degeneracy in Hydrogen vs Multi-electron atoms:** In single-electron species ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$), orbital energy depends **only on $n$**, so all subshells of a shell are degenerate: ==$1s < 2s = 2p < 3s = 3p = 3d < 4s = 4p = 4d = 4f$==. (In multi-electron atoms, energy depends on both $n$ and $l$; see *Shielding Effect, $Z_{\\text{eff}}$ & Orbital Energies*.)"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two classic H-atom traps: (1) In hydrogen, $3d$ is **lower** in energy than $4s$ ($3d < 4s$), unlike multi-electron atoms. (2) A transition between degenerate orbitals (such as $2p_x \\to 2p_y$ in H) has $\\Delta E = 0$, so ==no spectral line== is observed."
+    }
+   ]
+  },
+  {
+   "id": "quantum-numbers-and-counting",
+   "title": "Quantum Numbers & Orbital Counting",
+   "summary": "Allowed values and meanings of n, l, m_l, m_s, angular momentum, and counting rules.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Solving the Schrödinger equation yields three quantum numbers ($n, l, m_l$) that define an **atomic orbital**; a fourth ($m_s$) specifies the electron's spin. Together, $(n, l, m_l, m_s)$ uniquely address every electron in an atom."
+    },
+    {
+     "type": "table",
+     "caption": "The four quantum numbers: allowed values and physical meaning",
+     "head": [
+      "Symbol & Name",
+      "Allowed values",
+      "Determines"
+     ],
+     "rows": [
+      [
+       "$n$ (Principal)",
+       "$1, 2, 3, \\dots$ (K, L, M, N)",
+       "Shell size & energy (for H); $n^2$ orbitals, $2n^2$ $e^-$"
+      ],
+      [
+       "$l$ (Azimuthal)",
+       "$0, 1, \\dots, n-1$",
+       "Subshell ($s,p,d,f$), 3D shape, orbital ang. mom."
+      ],
+      [
+       "$m_l$ (Magnetic)",
+       "$-l, \\dots, 0, \\dots, +l$",
+       "Spatial orientation; $n_m = 2l+1$ orbitals/subshell"
+      ],
+      [
+       "$m_s$ (Spin)",
+       "$+1/2$ or $-1/2$",
+       "Electron spin orientation ($\\uparrow$ or $\\downarrow$); max $2$ $e^-$/orbital"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The azimuthal quantum number $l = 0, 1, 2, 3, 4$ corresponds to **$s, p, d, f, g$** subshells. From $n_m = 2l + 1$, we also get $l = \\frac{n_m - 1}{2}$. Note that $l$ must always satisfy $l < n$ and $|m_l| \\le l$."
+    },
+    {
+     "type": "formula",
+     "label": "Orbital & spin angular momentum, magnetic moment",
+     "tex": "\\begin{gathered}S = \\sqrt{s(s+1)}\\,\\frac{h}{2\\pi} = \\frac{\\sqrt{3}}{2}\\hbar \\\\[4pt] L = \\sqrt{l(l+1)}\\,\\frac{h}{2\\pi} \\\\[4pt] \\mu = \\sqrt{n_{\\text{unp}}(n_{\\text{unp}}+2)}\\text{ BM}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "s",
+       "meaning": "spin quantum number ($1/2$)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "\\hbar",
+       "meaning": "reduced Planck constant ($h/2\\pi$)",
+       "unit": "J s"
+      },
+      {
+       "symbol": "n_{\\text{unp}}",
+       "meaning": "number of unpaired electrons",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "For $s$ ($l=0$): $L = 0$ (unlike Bohr's $n=1$ where $L = h/2\\pi$); for $p$ ($l=1$): $L = \\sqrt{2}\\hbar = \\frac{h}{\\sqrt{2}\\pi}$; for $d$ ($l=2$): $L = \\sqrt{6}\\hbar = \\sqrt{\\frac{3}{2}}\\frac{h}{\\pi}$. The $z$-component is $L_z = m_l\\hbar$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Orbital vs subshell electron limit",
+     "text": "Check whether a question specifies **an orbital** or **a subshell**: ==any single orbital holds at most $2$ electrons== regardless of $n$ and $l$ (e.g. 'electrons in *the orbital* with $n=3, l=1$' is **$2$**, whereas the $3p$ **subshell** holds $2(2l+1)=6$). Fixed $(n, l, m_l)$ defines **$1$ orbital** (max $2$ electrons)."
+    },
+    {
+     "type": "example",
+     "title": "Validating quantum number sets",
+     "question": "Which of these $(n, l, m_l)$ sets are valid? A: $(3, 3, -3)$, B: $(3, 2, -2)$, C: $(2, 1, +1)$, D: $(2, 2, +2)$.",
+     "steps": [
+      "Check $0 \\le l \\le n-1$ and $-l \\le m_l \\le +l$ for each set.",
+      "A: $l=3$ with $n=3$ violates $l \\le n-1$ (invalid). D: $l=2$ with $n=2$ violates $l \\le n-1$ (invalid).",
+      "B: $l=2 < 3$ and $|-2| \\le 2$ (valid, $3d$). C: $l=1 < 2$ and $|+1| \\le 1$ (valid, $2p$)."
+     ],
+     "answer": "Only $2$ sets (B and C) are valid."
+    },
+    {
+     "type": "example",
+     "title": "Constrained & hypothetical electron counting",
+     "question": "(a) How many electrons in an atom can have $n = 4$, $|m_l| = 1$, and $m_s = -1/2$? (b) If a hypothetical rule allows $l = 0, 1, \\dots, n+1$, how many electrons fit in the $n=1$ shell?",
+     "steps": [
+      "(a) For $n=4$, $l \\in \\{0,1,2,3\\}$. Only $l = 1, 2, 3$ ($4p, 4d, 4f$) can have $|m_l| = 1$ ($m_l = +1$ or $-1$).",
+      "That gives $3 \\times 2 = 6$ orbitals; each holds $1$ electron with $m_s = -1/2$, so $6$ electrons.",
+      "(b) For $n=1$, allowed $l = 0, 1, 2$. Number of orbitals $= (2(0)+1) + (2(1)+1) + (2(2)+1) = 1 + 3 + 5 = 9$. Max electrons $= 2 \\times 9 = 18$."
+     ],
+     "answer": "(a) $6$ electrons; (b) $18$ electrons."
+    }
+   ]
+  },
+  {
+   "id": "shapes-of-orbitals",
+   "title": "Shapes of Atomic Orbitals",
+   "summary": "Boundary surfaces of s, p, d and f orbitals, lobe orientations, and wavefunction phase signs.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "An atomic orbital has no sharp physical edge because the probability density $|\\psi|^2$ approaches zero only at infinity. To visualise an orbital, we draw a **boundary surface diagram**."
+    },
+    {
+     "type": "definition",
+     "term": "Boundary surface diagram",
+     "text": "A surface of constant probability density $|\\psi|^2$ drawn to enclose a region where the probability of finding the electron is about ==90%==."
+    },
+    {
+     "type": "text",
+     "text": "As learned in *Quantum Numbers & Orbital Counting*, the azimuthal quantum number $l$ decides the **shape** of the orbital. Near the nucleus ($r \\to 0$), a higher-$l$ electron has zero probability density ($|\\psi(0)|^2 = 0$, lower penetration than $s$) due to its centrifugal barrier, whereas for a fixed $n$ the **mean** distance $\\langle r \\rangle = \\frac{a_0}{2Z}[3n^2 - l(l+1)]$ actually decreases slightly with $l$ (overall orbital size depends mainly on $n$)."
+    },
+    {
+     "type": "panels",
+     "title": "Orbital shapes by subshell",
+     "items": [
+      {
+       "title": "s-orbitals (l = 0)",
+       "icon": "atom",
+       "color": "sky",
+       "points": [
+        "**Spherically symmetrical** and **non-directional** ($|\\psi|^2$ depends only on distance $r$, not angles).",
+        "Size and energy increase with $n$: $1s < 2s < 3s$."
+       ]
+      },
+      {
+       "title": "p-orbitals (l = 1)",
+       "icon": "magnet",
+       "color": "pink",
+       "points": [
+        "Three mutually perpendicular **dumb-bell** orbitals: $p_x, p_y, p_z$.",
+        "Each has two lobes along its respective axis, separated by a nodal plane at the nucleus."
+       ]
+      },
+      {
+       "title": "d-orbitals (l = 2)",
+       "icon": "sun",
+       "color": "lilac",
+       "points": [
+        "Five degenerate orbitals divided into a **non-axial** set ($d_{xy}, d_{yz}, d_{xz}$) and an **axial** set ($d_{x^2-y^2}, d_{z^2}$).",
+        "First four are **cloverleaf** shaped; $d_{z^2}$ has two lobes along $z$ plus a **doughnut** collar in the $xy$-plane."
+       ]
+      },
+      {
+       "title": "f-orbitals (l = 3)",
+       "icon": "atom",
+       "color": "mint",
+       "points": [
+        "Seven degenerate orbitals ($m_l = -3$ to $+3$) with complex multi-lobed 3D shapes.",
+        "Each $f$-orbital has $3$ angular nodes."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "+ and − signs are NOT electric charge",
+     "text": "The $+$ and $-$ signs shown on lobes of $p$ or $d$ boundary surface diagrams indicate the ==sign (phase) of the wavefunction $\\psi$==, **not** positive or negative charge. Since probability density is $|\\psi|^2$, it is always positive in every lobe."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 510 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"510\" height=\"330\" fill=\"#ffffff\" /><line x1=\"28\" y1=\"76\" x2=\"100\" y2=\"76\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"64\" y1=\"40\" x2=\"64\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"106\" y=\"80\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"64\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">y</text><circle cx=\"64\" cy=\"76\" r=\"24\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"64\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">1s</text><line x1=\"144\" y1=\"76\" x2=\"236\" y2=\"76\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"242\" y=\"80\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"190\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">y</text><path d=\"M 190 76 C 173 54, 149 58, 149 76 C 149 94, 173 98, 190 76 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 190 76 C 207 54, 231 58, 231 76 C 231 94, 207 98, 190 76 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"165\" y=\"81\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">−</text><text x=\"215\" y=\"81\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">+</text><text x=\"190\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">2px</text><line x1=\"278\" y1=\"76\" x2=\"354\" y2=\"76\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"316\" y1=\"32\" x2=\"316\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"360\" y=\"80\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"316\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">y</text><path d=\"M 316 76 C 296 58, 300 36, 316 36 C 332 36, 336 58, 316 76 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 316 76 C 296 94, 300 116, 316 116 C 332 116, 336 94, 316 76 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"316\" y=\"56\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">+</text><text x=\"316\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">−</text><text x=\"316\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">2py</text><line x1=\"404\" y1=\"76\" x2=\"480\" y2=\"76\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"442\" y1=\"32\" x2=\"442\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"486\" y=\"80\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"442\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">z</text><path d=\"M 442 76 C 422 58, 426 36, 442 36 C 458 36, 462 58, 442 76 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 442 76 C 422 94, 426 116, 442 116 C 458 116, 462 94, 442 76 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"442\" y=\"56\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">+</text><text x=\"442\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">−</text><text x=\"442\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">2pz</text><line x1=\"14\" y1=\"234\" x2=\"86\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"50\" y1=\"198\" x2=\"50\" y2=\"270\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"92\" y=\"238\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"50\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">y</text><path d=\"M 50 234 C 52 214, 72 202, 78 208 C 84 214, 70 232, 50 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 50 234 C 48 254, 28 266, 22 260 C 16 254, 30 236, 50 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 50 234 C 30 232, 16 214, 22 208 C 28 202, 48 214, 50 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 50 234 C 70 236, 84 254, 78 260 C 72 266, 52 254, 50 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><text x=\"50\" y=\"304\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3dxy</text><line x1=\"116\" y1=\"234\" x2=\"188\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"152\" y1=\"198\" x2=\"152\" y2=\"270\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"194\" y=\"238\" font-size=\"14\" fill=\"#64748b\">y</text><text x=\"152\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">z</text><path d=\"M 152 234 C 154 214, 174 202, 180 208 C 186 214, 172 232, 152 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 152 234 C 150 254, 130 266, 124 260 C 118 254, 132 236, 152 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 152 234 C 132 232, 118 214, 124 208 C 130 202, 150 214, 152 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 152 234 C 172 236, 186 254, 180 260 C 174 266, 154 254, 152 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><text x=\"152\" y=\"304\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3dyz</text><line x1=\"218\" y1=\"234\" x2=\"290\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"254\" y1=\"198\" x2=\"254\" y2=\"270\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"296\" y=\"238\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"254\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">z</text><path d=\"M 254 234 C 256 214, 276 202, 282 208 C 288 214, 274 232, 254 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 254 234 C 252 254, 232 266, 226 260 C 220 254, 234 236, 254 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 254 234 C 234 232, 220 214, 226 208 C 232 202, 252 214, 254 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 254 234 C 274 236, 288 254, 282 260 C 276 266, 256 254, 254 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><text x=\"254\" y=\"304\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3dxz</text><line x1=\"316\" y1=\"234\" x2=\"396\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"356\" y1=\"194\" x2=\"356\" y2=\"274\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"402\" y=\"238\" font-size=\"14\" fill=\"#64748b\">x</text><text x=\"356\" y=\"186\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">y</text><path d=\"M 356 234 C 372 218, 390 220, 390 234 C 390 248, 372 250, 356 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 356 234 C 340 218, 322 220, 322 234 C 322 248, 340 250, 356 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 356 234 C 340 218, 342 200, 356 200 C 370 200, 372 218, 356 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 356 234 C 340 250, 342 268, 356 268 C 370 268, 372 250, 356 234 Z\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><text x=\"356\" y=\"304\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3dx²−y²</text><line x1=\"420\" y1=\"234\" x2=\"490\" y2=\"234\" stroke=\"#64748b\" stroke-width=\"1.2\" /><line x1=\"458\" y1=\"194\" x2=\"458\" y2=\"274\" stroke=\"#64748b\" stroke-width=\"1.2\" /><text x=\"492\" y=\"238\" font-size=\"14\" fill=\"#64748b\">xy</text><text x=\"458\" y=\"186\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">z</text><ellipse cx=\"458\" cy=\"234\" rx=\"26\" ry=\"10\" fill=\"#db2777\" fill-opacity=\"0.16\" stroke=\"#db2777\" stroke-width=\"1.8\" /><path d=\"M 458 234 C 442 216, 446 198, 458 198 C 470 198, 474 216, 458 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><path d=\"M 458 234 C 442 252, 446 270, 458 270 C 470 270, 474 252, 458 234 Z\" fill=\"#4f46e5\" fill-opacity=\"0.16\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><text x=\"458\" y=\"304\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3dz²</text></svg>",
+     "caption": "Boundary surface diagrams of 1s, 2p (showing wavefunction phase signs + and −), and all five 3d orbitals.",
+     "alt": "Boundary surface diagrams of 1s sphere, 2px 2py 2pz dumb-bells with plus and minus phase signs, and the five 3d orbitals showing cloverleaf non-axial orbitals and axial dx2-y2 and dz2 with collar."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Axial orbitals (along axes)",
+      "points": [
+       "$p_x, p_y, p_z$ (lobes along $x, y, z$)",
+       "$d_{x^2-y^2}$ (lobes along $x$ and $y$ axes)",
+       "$d_{z^2}$ (lobes along $z$ axis; collar in $xy$-plane)",
+       "Total among $p + d$: **5 orbitals**"
+      ]
+     },
+     "right": {
+      "title": "Non-axial orbitals (between axes)",
+      "points": [
+       "$d_{xy}$ (lobes at $45^\\circ$ in $xy$-plane)",
+       "$d_{yz}$ (lobes at $45^\\circ$ in $yz$-plane)",
+       "$d_{xz}$ (lobes at $45^\\circ$ in $xz$-plane)",
+       "Zero electron density along the $x, y, z$ axes"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "JEE and NEET frequently ask you to pick the pair of $d$-orbitals with electron density along the axes (**$d_{z^2}$ and $d_{x^2-y^2}$**) or count how many orbitals from a mixed list of $p$ and $d$ orbitals lie along the axes."
+    },
+    {
+     "type": "example",
+     "title": "Counting axial orbitals",
+     "question": "How many of the following orbitals have electron density along the coordinate axes: $p_x, p_y, p_z, d_{xy}, d_{yz}, d_{xz}, d_{z^2}, d_{x^2-y^2}$?",
+     "steps": [
+      "All three $p$-orbitals ($p_x, p_y, p_z$) have lobes along their respective axes: $3$ orbitals.",
+      "$d_{xy}, d_{yz}, d_{xz}$ have lobes between the axes (the axes lie in their nodal planes): $0$ orbitals.",
+      "$d_{z^2}$ has lobes along the $z$-axis and $d_{x^2-y^2}$ has lobes along the $x$- and $y$-axes: $2$ orbitals."
+     ],
+     "answer": "$3 + 0 + 2 = 5$ orbitals."
+    }
+   ]
+  },
+  {
+   "id": "nodes-and-radial-plots",
+   "title": "Nodes, Nodal Planes & Radial Plots",
+   "summary": "Counting radial and angular nodes, identifying nodal planes, and reading radial plots.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Node",
+     "text": "A point, plane, or spherical surface where the wavefunction $\\psi = 0$, so the ==probability density $|\\psi|^2 = 0$== (zero chance of finding the electron)."
+    },
+    {
+     "type": "formula",
+     "label": "Node counting formulas",
+     "tex": "\\begin{gathered}\\text{Radial (spherical) nodes} = n - l - 1 \\\\[4pt] \\text{Angular nodes} = l \\\\[4pt] \\text{Total nodes} = n - 1\\end{gathered}",
+     "where": [
+      {
+       "symbol": "n",
+       "meaning": "principal quantum number"
+      },
+      {
+       "symbol": "l",
+       "meaning": "azimuthal quantum number"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Angular nodes and nodal planes for s, p and d orbitals",
+     "head": [
+      "Orbital",
+      "Angular nodes (l)",
+      "Nodal planes",
+      "Geometry of angular nodes"
+     ],
+     "rows": [
+      [
+       "$s$",
+       "0",
+       "0",
+       "None (spherically symmetric)"
+      ],
+      [
+       "$p_x$",
+       "1",
+       "1",
+       "$yz$-plane ($x = 0$)"
+      ],
+      [
+       "$p_y$",
+       "1",
+       "1",
+       "$xz$-plane ($y = 0$)"
+      ],
+      [
+       "$p_z$",
+       "1",
+       "1",
+       "$xy$-plane ($z = 0$)"
+      ],
+      [
+       "$d_{xy}$",
+       "2",
+       "2",
+       "$xz$ and $yz$ planes"
+      ],
+      [
+       "$d_{yz}$",
+       "2",
+       "2",
+       "$xy$ and $xz$ planes"
+      ],
+      [
+       "$d_{xz}$",
+       "2",
+       "2",
+       "$xy$ and $yz$ planes"
+      ],
+      [
+       "$d_{x^2-y^2}$",
+       "2",
+       "2",
+       "Two diagonal planes ($x = \\pm y$)"
+      ],
+      [
+       "$d_{z^2}$",
+       "2",
+       "**0**",
+       "**2 conical surfaces** (not flat planes)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "The d_z2 nodal plane trap",
+     "text": "Every $d$-orbital has $l = 2$ angular nodes, **not** necessarily 2 nodal planes. ==$d_{z^2}$ has 2 conical angular nodes and 0 nodal planes==."
+    },
+    {
+     "type": "example",
+     "title": "Finding radial node radius from wavefunction",
+     "question": "The $2s$ wavefunction is $\\psi_{2s} = \\frac{1}{4\\sqrt{2\\pi}}\\left(\\frac{1}{a_0}\\right)^{3/2}\\left(2 - \\frac{r}{a_0}\\right)e^{-r/2a_0}$. Find the radial node $r_0$ in terms of $a_0$.",
+     "steps": [
+      "At a radial node, $\\psi_{2s} = 0$ (for finite $r > 0$).",
+      "Since the prefactor and $e^{-r/2a_0}$ are non-zero, set the polynomial factor to zero: $2 - \\dfrac{r_0}{a_0} = 0$."
+     ],
+     "answer": "$r_0 = 2a_0$"
+    },
+    {
+     "type": "text",
+     "text": "Two kinds of radial graphs appear in exams. Do not confuse **probability density $|\\psi(r)|^2$** (probability per unit volume at a point at distance $r$) with the **radial probability distribution function $4\\pi r^2 |\\psi(r)|^2$** (probability of finding the electron in a thin spherical shell between $r$ and $r + dr$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "|ψ(r)|² vs r",
+      "points": [
+       "For **all $s$-orbitals**, $|\\psi(0)|^2$ is **maximum and non-zero** at the nucleus ($r = 0$).",
+       "For $p, d, f$ orbitals ($l \\ge 1$), $|\\psi(0)|^2 = 0$ at $r = 0$.",
+       "$1s$ decays exponentially; $2s$ drops to $0$ at $r = 2a_0$, then shows a small secondary peak."
+      ]
+     },
+     "right": {
+      "title": "4πr²|ψ(r)|² vs r",
+      "points": [
+       "Always **zero at $r = 0$** for **ALL** orbitals (since $r^2 = 0$ at $r = 0$).",
+       "Number of peaks $= n - l$ ($=$ radial nodes $+ 1$).",
+       "$1s$ has 1 peak (most probable radius $r_{\\text{mp}} = a_0 = 52.9\\text{ pm}$, whereas average radius $\\langle r \\rangle_{1s} = 1.5\\,a_0$); $2s$ has 2 peaks (inner penetration peak + larger outer peak); $3s$ has 3 peaks."
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"280\" fill=\"#ffffff\" /><line x1=\"32\" y1=\"160\" x2=\"156\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"32\" y1=\"36\" x2=\"32\" y2=\"210\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"24\" y=\"165\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"154\" y=\"177\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">r</text><text x=\"94\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">R(r) vs r</text><path d=\"M 32 48 C 46 104, 72 148, 150 159\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 32 76 C 46 128, 56 148, 63 160 C 70 172, 74 184, 86 184 C 102 184, 122 172, 150 163\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 32 160 C 48 106, 68 96, 86 118 C 106 142, 126 155, 150 159\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"63\" cy=\"160\" r=\"3\" fill=\"#db2777\" /><text x=\"77\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">2a₀</text><line x1=\"196\" y1=\"195\" x2=\"322\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"196\" y1=\"36\" x2=\"196\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"188\" y=\"199\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"320\" y=\"212\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">r</text><text x=\"259\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">|ψ(r)|² vs r</text><path d=\"M 196 48 C 206 125, 226 184, 316 194\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 196 86 C 210 164, 218 195, 228 195 C 238 195, 246 172, 260 176 C 276 180, 294 192, 316 194\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 196 195 C 212 130, 234 126, 254 156 C 274 184, 294 192, 316 194\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"228\" cy=\"195\" r=\"3\" fill=\"#db2777\" /><text x=\"228\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">2a₀</text><line x1=\"360\" y1=\"195\" x2=\"486\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"360\" y1=\"36\" x2=\"360\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"352\" y=\"199\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"484\" y=\"212\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">r</text><text x=\"423\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">4πr²|ψ|² vs r</text><path d=\"M 360 195 C 366 115, 372 62, 378 62 C 386 62, 404 176, 460 194\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 360 195 C 365 182, 369 176, 374 176 C 382 176, 388 195, 396 195 C 404 195, 414 104, 426 104 C 440 104, 456 180, 480 194\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 360 195 C 364 188, 368 186, 372 186 C 380 186, 386 195, 394 195 C 402 195, 408 164, 414 164 C 422 164, 426 195, 434 195 C 442 195, 448 118, 458 118 C 468 118, 476 182, 484 194\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><line x1=\"378\" y1=\"62\" x2=\"378\" y2=\"195\" stroke=\"#4f46e5\" stroke-width=\"1\" stroke-dasharray=\"3,3\" /><text x=\"378\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">a₀</text><line x1=\"70\" y1=\"250\" x2=\"95\" y2=\"250\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"102\" y=\"255\" font-size=\"14\" fill=\"#0f172a\">1s</text><line x1=\"150\" y1=\"250\" x2=\"175\" y2=\"250\" stroke=\"#db2777\" stroke-width=\"2.5\" /><text x=\"182\" y=\"255\" font-size=\"14\" fill=\"#0f172a\">2s</text><line x1=\"230\" y1=\"250\" x2=\"255\" y2=\"250\" stroke=\"#059669\" stroke-width=\"2.5\" /><text x=\"262\" y=\"255\" font-size=\"14\" fill=\"#0f172a\">2p (left/mid)</text><line x1=\"370\" y1=\"250\" x2=\"395\" y2=\"250\" stroke=\"#7c3aed\" stroke-width=\"2.5\" /><text x=\"402\" y=\"255\" font-size=\"14\" fill=\"#0f172a\">3s (right)</text></svg>",
+     "caption": "Comparison of radial wavefunction R(r), probability density |ψ(r)|², and radial probability distribution 4πr²|ψ(r)|² against distance r from the nucleus.",
+     "alt": "Three side-by-side graphs plotting R(r), |psi(r)|^2, and 4*pi*r^2*|psi(r)|^2 versus r for 1s, 2s, 2p, and 3s orbitals."
+    },
+    {
+     "type": "example",
+     "title": "Counting nodes from quantum numbers",
+     "question": "Identify the orbital with 3 angular nodes and 3 total nodes, and find the number of radial nodes in an orbital with $n = 4, m_l = -3$.",
+     "steps": [
+      "Part 1: Angular nodes $= l = 3$ ($f$-subshell). Total nodes $= n - 1 = 3 \\Rightarrow n = 4$. Thus the orbital is $4f$.",
+      "Part 2: Since $|m_l| \\le l$, $m_l = -3$ requires $l \\ge 3$; with $n = 4$, only $l = 3$ is possible. Radial nodes $= n - l - 1 = 4 - 3 - 1 = 0$."
+     ],
+     "answer": "First orbital: $4f$; radial nodes in $(n=4, m_l=-3)$: $0$."
+    }
+   ]
+  },
+  {
+   "id": "shielding-and-orbital-energies",
+   "title": "Shielding Effect, Z_eff & Orbital Energies",
+   "summary": "How shielding breaks subshell degeneracy, the Bohr-Bury (n + l) rule, and the 4s/3d inversion.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In a **hydrogen atom** (or any one-electron ion like $\\text{He}^+$), orbital energy depends only on $n$: $1s < 2s = 2p < 3s = 3p = 3d$. In **multi-electron atoms**, inter-electronic repulsion competes with nuclear attraction and ==breaks subshell degeneracy==."
+    },
+    {
+     "type": "definition",
+     "term": "Shielding (screening) effect & Z_eff",
+     "text": "Inner electrons partially screen outer electrons from the full nuclear charge $Z$, so outer electrons experience a reduced **effective nuclear charge** $Z_{\\text{eff}} = Z - \\sigma$ (where $\\sigma$ is the shielding constant)."
+    },
+    {
+     "type": "text",
+     "text": "Within the same principal shell $n$, **penetration power** toward the nucleus follows $s > p > d > f$. Because $s$-electrons penetrate closest to the nucleus, they experience the least shielding, highest $Z_{\\text{eff}}$, and lowest energy: $ns < np < nd < nf$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Effect of atomic number Z on the same subshell",
+     "text": "For a given subshell (such as $2s$), orbital energy **decreases (becomes more negative)** as atomic number $Z$ increases:\n$$E_{2s}(\\text{H}) > E_{2s}(\\text{Li}) > E_{2s}(\\text{Na}) > E_{2s}(\\text{K})$$\nOrbitals with the same $n$ and $l$ (different $m_l$, e.g. $3d_{xy}$ and $3d_{z^2}$) remain **degenerate** in the absence of external fields."
+    },
+    {
+     "type": "formula",
+     "label": "Bohr–Bury (n + l) rule",
+     "tex": "\\begin{gathered}\\text{Lower } (n + l) \\Rightarrow \\text{lower energy} \\\\[4pt] \\text{Equal } (n + l) \\Rightarrow \\text{lower } n \\text{ has lower energy}\\end{gathered}",
+     "note": "Example: $3d$ ($3+2=5$) $< 4p$ ($4+1=5$) $< 5s$ ($5+0=5$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "4s vs 3d energy inversion in transition metals",
+     "text": "When **empty** (up to Ca, $Z=20$), $4s$ ($n+l=4$) is lower in energy than $3d$ ($n+l=5$), so $4s$ fills first. Once $3d$ orbitals become **occupied** (e.g. in Ti, $Z=22$), $3d$ drops **below** $4s$ in energy ($1s < 2s < 2p < 3s < 3p < 3d < 4s$). That is why ==4s electrons are removed first on ionisation==. *(Exam note: in strict NCERT $(n+l)$-rule orbital-energy MCQs—such as Ti, $Z=22$—follow the textbook filling order $3s < 3p < 4s < 3d$; for **ionisation** of $3d$ metals, always remove $4s$ first.)*"
+    },
+    {
+     "type": "example",
+     "title": "Ranking orbitals by energy from quantum numbers",
+     "question": "Arrange the following multi-electron atom orbitals in **increasing** order of energy: A. $(3, 2, +1)$, B. $(4, 0, 0)$, C. $(6, 1, 0)$, D. $(5, 1, +1)$, E. $(2, 1, +1)$ (given as $(n, l, m_l)$).",
+     "steps": [
+      "Compute $(n + l)$ for each: E: $2+1=3$; B: $4+0=4$; A: $3+2=5$; D: $5+1=6$; C: $6+1=7$.",
+      "All five $(n + l)$ values are distinct, so order strictly by increasing $(n + l)$."
+     ],
+     "answer": "$\\text{E} < \\text{B} < \\text{A} < \\text{D} < \\text{C}$ ($2p < 4s < 3d < 5p < 6p$)."
+    }
+   ]
+  },
+  {
+   "id": "aufbau-pauli-hund-rules",
+   "title": "Aufbau Principle, Pauli Exclusion & Hund's Rule",
+   "summary": "The three rules governing how electrons fill orbitals, period-wise filling, and finding quantum numbers of specific electrons.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Electrons occupy ground-state atomic orbitals according to three foundational rules."
+    },
+    {
+     "type": "panels",
+     "title": "Three rules of orbital filling",
+     "items": [
+      {
+       "title": "1. Aufbau principle",
+       "icon": "battery",
+       "color": "yellow",
+       "points": [
+        "\"Building up\": orbitals are filled in order of **increasing energy**.",
+        "Order follows the $(n + l)$ rule: $1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s \\dots$"
+       ]
+      },
+      {
+       "title": "2. Pauli's exclusion principle",
+       "icon": "plug",
+       "color": "pink",
+       "points": [
+        "No two electrons in an atom can have **identical sets of all four quantum numbers**.",
+        "Max $2$ electrons per orbital (opposite spins); subshell capacity $= 2(2l+1)$."
+       ]
+      },
+      {
+       "title": "3. Hund's rule of max multiplicity",
+       "icon": "magnet",
+       "color": "mint",
+       "points": [
+        "In degenerate orbitals ($p, d, f$), pairing starts only after **each orbital has one electron** with **parallel spins**.",
+        "Maximises total spin $S$ and spin multiplicity $(2S + 1)$."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Aufbau filling sequence",
+     "tex": "\\begin{aligned}1s < 2s < 2p &< 3s < 3p < 4s < 3d < 4p \\\\ &< 5s < 4d < 5p < 6s < 4f < 5d \\\\ &< 6p < 7s < 5f < 6d < 7p\\end{aligned}"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aufbau-pauli-hund-rules-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker></defs><rect x=\"0\" y=\"0\" width=\"420\" height=\"280\" fill=\"#ffffff\" /><text x=\"80\" y=\"38\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">1s</text><text x=\"80\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">2s</text><text x=\"165\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">2p</text><text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">3s</text><text x=\"165\" y=\"106\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">3p</text><text x=\"250\" y=\"106\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">3d</text><text x=\"80\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">4s</text><text x=\"165\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">4p</text><text x=\"250\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">4d</text><text x=\"335\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">4f</text><text x=\"80\" y=\"174\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">5s</text><text x=\"165\" y=\"174\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">5p</text><text x=\"250\" y=\"174\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">5d</text><text x=\"335\" y=\"174\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">5f</text><text x=\"80\" y=\"208\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">6s</text><text x=\"165\" y=\"208\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">6p</text><text x=\"250\" y=\"208\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">6d</text><text x=\"80\" y=\"242\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">7s</text><text x=\"165\" y=\"242\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">7p</text><line x1=\"104\" y1=\"24\" x2=\"54\" y2=\"44\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"104\" y1=\"58\" x2=\"54\" y2=\"78\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"190\" y1=\"58\" x2=\"54\" y2=\"112\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"190\" y1=\"92\" x2=\"54\" y2=\"146\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"275\" y1=\"92\" x2=\"54\" y2=\"180\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"275\" y1=\"126\" x2=\"54\" y2=\"214\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"360\" y1=\"126\" x2=\"54\" y2=\"248\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /><line x1=\"360\" y1=\"160\" x2=\"139\" y2=\"248\" stroke=\"#4f46e5\" stroke-width=\"1.6\" stroke-opacity=\"0.7\" marker-end=\"url(#aufbau-pauli-hund-rules-arr)\" /></svg>",
+     "caption": "Diagonal Aufbau (Madelung) diagram: follow each arrow from top-right to bottom-left to get the orbital filling order.",
+     "alt": "Aufbau diagonal filling diagram showing rows 1s through 7p with diagonal arrows indicating the filling order."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Period-wise filling rule",
+     "text": "In period $n$, the orbitals filled are ==$ns \\rightarrow (n-2)f \\rightarrow (n-1)d \\rightarrow np$== (omit $(n-2)f$ for $n < 6$ and $(n-1)d$ for $n < 4$).\n- **6th period ($n=6$)**: fills $6s, 4f, 5d, 6p$.\n- **71st electron (Lu, $Z=71$)**: after $[\\text{Xe}]6s^2 4f^{14}$ ($70$ electrons), $4f$ is full, so the 71st electron enters **$5d$**."
+    },
+    {
+     "type": "example",
+     "title": "Quantum numbers of specific electrons",
+     "question": "Find the four quantum numbers of: (a) the 19th electron of Cr ($Z=24$) per Aufbau principle, and (b) the valence electrons of $\\text{Ga}^+$ ($Z_{\\text{Ga}} = 31$).",
+     "steps": [
+      "(a) Up to $3p^6$, there are $18$ electrons ($1s^2 2s^2 2p^6 3s^2 3p^6$). By Aufbau, the 19th electron enters $4s$: $n = 4, l = 0, m_l = 0, m_s = +1/2$ (or $-1/2$).",
+      "(b) Neutral $\\text{Ga}$ ($Z=31$) is $[\\text{Ar}]3d^{10}4s^2 4p^1$. Removing the outermost $4p^1$ electron gives $\\text{Ga}^+ = [\\text{Ar}]3d^{10}4s^2$. Its valence electrons are in $4s$, so $l = 0$."
+     ],
+     "answer": "(a) $(4, 0, 0, +1/2)$; (b) $l = 0$."
+    }
+   ]
+  },
+  {
+   "id": "electronic-configuration-and-exceptions",
+   "title": "Electronic Configurations, Ions & Half-Filled Stability",
+   "summary": "Writing spdf configurations for atoms and ions, counting orbital electrons, and anomalous configurations.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Ground-state electronic configurations are written either in full **$spdf$ notation** ($1s^2 2s^2 \\dots$) or with a **noble-gas core** ($[\\text{He}]=2$, $[\\text{Ne}]=10$, $[\\text{Ar}]=18$, $[\\text{Kr}]=36$, $[\\text{Xe}]=54$, $[\\text{Rn}]=86$)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Writing ion configurations",
+     "text": "- **Anions**: add electrons to the lowest-energy available orbital (e.g. $\\text{F}^- : 1s^2 2s^2 2p^6$).\n- **Cations**: ==ALWAYS remove electrons from the outermost shell (highest $n$) first==—for example, $4s$ before $3d$ and $6s$ before $4f/5d$.\n  - $\\text{Cr}^{2+} (Z=24): [\\text{Ar}]3d^4$ (not $3d^3 4s^1$)\n  - $\\text{Fe}^{3+} (Z=26): [\\text{Ar}]3d^5$ ($5$ unpaired electrons)\n  - $\\text{Gd}^{3+} (Z=64): [\\text{Xe}]4f^7$"
+    },
+    {
+     "type": "text",
+     "text": "Half-filled ($p^3, d^5, f^7$) and completely filled ($p^6, d^{10}, f^{14}$) subshells show **extra stability** due to two factors:"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Symmetrical distribution of electrons**: symmetry lowers energy. Electrons in the same subshell have equal energy and shield one another **relatively less**, giving smaller coulombic repulsion and stronger nuclear attraction.",
+      "**Larger exchange energy**: electrons with **parallel spins** in **degenerate** orbitals can exchange positions, releasing energy. For $n$ parallel-spin electrons, the number of exchange pairs is $\\dfrac{n(n-1)}{2}$."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Parallel-spin exchange pairs",
+     "tex": "\\text{Exchange pairs} = \\frac{n(n - 1)}{2}",
+     "where": [
+      {
+       "symbol": "n",
+       "meaning": "number of electrons with parallel spins in a degenerate subshell"
+      }
+     ],
+     "note": "In $d^4$, pairs $= 4(3)/2 = 6$; in $d^5$, pairs $= 5(4)/2 = 10$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"210\" fill=\"#ffffff\" /><text x=\"125\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">3d⁴ 4s² (6 exchanges)</text><rect x=\"30\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"60\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"90\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"120\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"150\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"190\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"45\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"75\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"105\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"135\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"205\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑↓</text><path d=\"M 45 96 Q 60 76 75 96\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" /><path d=\"M 45 96 Q 75 62 105 96\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" /><path d=\"M 45 96 Q 90 48 135 96\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\" /><path d=\"M 75 96 Q 90 78 105 96\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.5\" /><path d=\"M 75 96 Q 105 64 135 96\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.5\" /><path d=\"M 105 96 Q 120 80 135 96\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"105\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">3d⁴</text><text x=\"205\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">4s²</text><text x=\"125\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">3 + 2 + 1 = 6 pairs</text><text x=\"355\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">3d⁵ 4s¹ (10 exchanges)</text><rect x=\"260\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"290\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"320\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"350\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"380\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><rect x=\"420\" y=\"100\" width=\"30\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"275\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"305\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"335\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"365\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"395\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><text x=\"435\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" fill=\"#0f172a\">↑</text><path d=\"M 275 96 Q 290 78 305 96\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><path d=\"M 275 96 Q 305 64 335 96\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><path d=\"M 275 96 Q 320 50 365 96\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><path d=\"M 275 96 Q 335 36 395 96\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><path d=\"M 305 96 Q 320 78 335 96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><path d=\"M 305 96 Q 335 64 365 96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><path d=\"M 305 96 Q 350 50 395 96\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><path d=\"M 335 96 Q 350 78 365 96\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><path d=\"M 335 96 Q 365 64 395 96\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><path d=\"M 365 96 Q 380 80 395 96\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.5\" /><text x=\"335\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">3d⁵</text><text x=\"435\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">4s¹</text><text x=\"355\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">4 + 3 + 2 + 1 = 10 pairs</text></svg>",
+     "caption": "Exchange energy comparison in Cr: 3d⁵ 4s¹ has 10 parallel-spin exchange pairs versus 6 in 3d⁴ 4s², stabilising the half-filled 3d⁵ state.",
+     "alt": "Orbital box diagram comparing 3d4 4s2 with 6 exchange arcs against 3d5 4s1 with 10 exchange arcs."
+    },
+    {
+     "type": "table",
+     "caption": "Anomalous ground-state configurations tested in JEE & NEET",
+     "head": [
+      "Element (Z)",
+      "Core",
+      "Valence config",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Cr (24)",
+       "[Ar]",
+       "$3d^5 4s^1$",
+       "Half-filled $3d^5$"
+      ],
+      [
+       "Cu (29)",
+       "[Ar]",
+       "$3d^{10} 4s^1$",
+       "Full $3d^{10}$"
+      ],
+      [
+       "Nb (41)",
+       "[Kr]",
+       "$4d^4 5s^1$",
+       "$4d$ series exception"
+      ],
+      [
+       "Mo (42)",
+       "[Kr]",
+       "$4d^5 5s^1$",
+       "Half-filled $4d^5$"
+      ],
+      [
+       "Ru (44)",
+       "[Kr]",
+       "$4d^7 5s^1$",
+       "$4d$ series exception"
+      ],
+      [
+       "Rh (45)",
+       "[Kr]",
+       "$4d^8 5s^1$",
+       "$4d$ series exception"
+      ],
+      [
+       "Pd (46)",
+       "[Kr]",
+       "$4d^{10} 5s^0$",
+       "Only $5s^0$ in $4d$ series"
+      ],
+      [
+       "Ag (47)",
+       "[Kr]",
+       "$4d^{10} 5s^1$",
+       "Full $4d^{10}$"
+      ],
+      [
+       "La (57)",
+       "[Xe]",
+       "$5d^1 6s^2$",
+       "Enters $5d$ before $4f$"
+      ],
+      [
+       "Ce (58)",
+       "[Xe]",
+       "$4f^1 5d^1 6s^2$",
+       "$4f$ + $5d$ occupied"
+      ],
+      [
+       "Gd (64)",
+       "[Xe]",
+       "$4f^7 5d^1 6s^2$",
+       "Half-filled $4f^7$"
+      ],
+      [
+       "Pt (78)",
+       "[Xe]",
+       "$4f^{14} 5d^9 6s^1$",
+       "$5d$ series exception"
+      ],
+      [
+       "Au (79)",
+       "[Xe]",
+       "$4f^{14} 5d^{10} 6s^1$",
+       "Full $5d^{10}$"
+      ],
+      [
+       "Ac (89)",
+       "[Rn]",
+       "$6d^1 7s^2$",
+       "Enters $6d$ before $5f$"
+      ],
+      [
+       "Th (90)",
+       "[Rn]",
+       "$6d^2 7s^2$",
+       "No $5f$ electrons"
+      ],
+      [
+       "Np (93)",
+       "[Rn]",
+       "$5f^4 6d^1 7s^2$",
+       "$5f$ + $6d$ occupied"
+      ]
+     ]
+    },
+    {
+     "type": "mnemonic",
+     "title": "4d-series exceptions (Z = 41–47)",
+     "key": "No More Rules, Run, Play, Act",
+     "expansion": "**N**b(41) · **M**o(42) · **R**u(44) · **R**h(45) · **P**d(46, $5s^0$) · **A**g(47) — all others in $4d$ are $5s^2$ (note Tc(43) is $4d^5 5s^2$).",
+     "color": "lilac"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Watch out for **normal** heavy elements asked as distractors: Einsteinium ($Z=99$) is $[\\text{Rn}]5f^{11} 7s^2$ (no $6d^1$). Also know **spin-only magnetic moment**: $\\mu = \\sqrt{n(n+2)}\\text{ BM}$, where $n$ is the number of unpaired electrons."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Lanthanoid configuration shortcut (Z = 58–71)",
+     "text": "Only **Ce (58)**, **Gd (64)**, and **Lu (71)** have a $5d^1$ electron in the neutral ground state (plus **La 57**: $5d^1 6s^2$); all other lanthanoids fill $4f$ directly as $[\\text{Xe}]4f^{Z-56}6s^2$ (e.g. $\\text{Nd}(60): [\\text{Xe}]4f^4 6s^2$, $\\text{Eu}(63): [\\text{Xe}]4f^7 6s^2$). Every trivalent lanthanoid ion $\\text{Ln}^{3+}$ simplifies to ==$[\\text{Xe}]4f^{Z-57}$== (e.g. $\\text{Nd}^{3+}: 4f^3$, $\\text{Ho}^{3+}(67): 4f^{10}$)."
+    },
+    {
+     "type": "example",
+     "title": "Orbital counting from electronic configuration",
+     "question": "(a) How many $p$-electrons does Vanadium ($Z=23$) have? (b) How many completely filled orbitals with $m_l = 0$ exist in ground-state Ge ($Z=32$)?",
+     "steps": [
+      "(a) $\\text{V}(23): 1s^2 2s^2 2p^6 3s^2 3p^6 3d^3 4s^2$. Total $p$-electrons $= 6 (\\text{in } 2p) + 6 (\\text{in } 3p) = 12$.",
+      "(b) $\\text{Ge}(32): 1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^2 4p^2$. Each filled $s$-subshell ($1s, 2s, 3s, 4s$) has $1$ filled $m_l=0$ orbital ($4$). Each filled $p$-subshell ($2p, 3p$) has $1$ ($2$). Filled $3d$ has $1$. $4p^2$ has $2$ unpaired electrons, so its $m_l=0$ orbital is not completely filled ($0$)."
+     ],
+     "answer": "(a) $12$ $p$-electrons; (b) $4 + 2 + 1 = 7$ completely filled orbitals with $m_l = 0$."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "subatomic-particles",
+   "label": "Specific charge & charge of electron",
+   "tex": "\\frac{e}{m_e} = 1.7588\\times 10^{11}\\ \\text{C kg}^{-1}",
+   "note": "$e = -1.602\\times 10^{-19}\\text{ C}$, $m_e = 9.109\\times 10^{-31}\\text{ kg}$"
+  },
+  {
+   "section": "early-atomic-models",
+   "label": "Distance of closest approach",
+   "tex": "r_0 = \\frac{2kZe^2}{\\text{KE}}",
+   "note": "$k = 9\\times 10^9\\text{ N m}^2\\text{ C}^{-2}$"
+  },
+  {
+   "section": "early-atomic-models",
+   "label": "Impact parameter",
+   "tex": "b = \\frac{kZe^2\\cot(\\theta/2)}{\\text{KE}}"
+  },
+  {
+   "section": "early-atomic-models",
+   "label": "Nuclear radius",
+   "tex": "R = R_0 A^{1/3}",
+   "note": "$R_0 \\approx 1.2\\text{--}1.3\\text{ fm}$; density independent of $A$"
+  },
+  {
+   "section": "electromagnetic-waves",
+   "label": "Wave relation & wavenumber",
+   "tex": "\\begin{gathered} c = \\nu\\lambda \\\\[4pt] \\bar{\\nu} = \\frac{1}{\\lambda} = \\frac{\\nu}{c} \\end{gathered}",
+   "note": "$c = 3.0\\times 10^8\\text{ m s}^{-1}$"
+  },
+  {
+   "section": "planck-and-photoelectric-effect",
+   "label": "Planck's quantum energy",
+   "tex": "E = h\\nu = \\frac{hc}{\\lambda}",
+   "note": "$E(\\text{eV}) \\approx 1240/\\lambda(\\text{nm})$"
+  },
+  {
+   "section": "planck-and-photoelectric-effect",
+   "label": "Einstein's photoelectric equation",
+   "tex": "h\\nu = W_0 + \\text{KE}_{\\max} = h\\nu_0 + eV_0",
+   "note": "Slope of $\\text{KE}_{\\max}$ vs $\\nu$ is $h$"
+  },
+  {
+   "section": "atomic-spectra-and-rydberg",
+   "label": "Rydberg formula",
+   "tex": "\\bar{\\nu} = \\frac{1}{\\lambda} = R_H Z^2\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)",
+   "note": "$R_H = 109677\\text{ cm}^{-1}$; $1/R_H \\approx 91.2\\text{ nm}$"
+  },
+  {
+   "section": "atomic-spectra-and-rydberg",
+   "label": "Series shortest wavelength & ratio",
+   "tex": "\\begin{gathered}\\lambda_{\\min} = \\frac{n_1^2}{R_H Z^2} \\\\[4pt] \\frac{\\lambda_{\\max}}{\\lambda_{\\min}} = \\frac{(n_1 + 1)^2}{2n_1 + 1}\\end{gathered}",
+   "note": "Here $R_H = 109677\\text{ cm}^{-1}$ ($1.097\\times 10^7\\text{ m}^{-1}$)."
+  },
+  {
+   "section": "atomic-spectra-and-rydberg",
+   "label": "Maximum spectral lines (sample)",
+   "tex": "N = \\frac{(n_2-n_1)(n_2-n_1+1)}{2}",
+   "note": "From $n$ to $1$: $n(n-1)/2$ (single atom: $n-1$)"
+  },
+  {
+   "section": "bohr-model-and-derivations",
+   "label": "Bohr angular momentum",
+   "tex": "m_e v r = n\\frac{h}{2\\pi}"
+  },
+  {
+   "section": "bohr-model-and-derivations",
+   "label": "Bohr radius & velocity",
+   "tex": "\\begin{gathered}r_n = 52.9\\,\\frac{n^2}{Z}\\text{ pm} \\\\[4pt] v_n = 2.18\\times 10^6\\,\\frac{Z}{n}\\text{ m s}^{-1}\\end{gathered}"
+  },
+  {
+   "section": "bohr-model-and-derivations",
+   "label": "Bohr energy & IE",
+   "tex": "\\begin{gathered}E_n = -R_H\\frac{Z^2}{n^2} \\\\[4pt] \\text{IE} = 13.6\\frac{Z^2}{n^2}\\text{ eV}\\end{gathered}",
+   "note": "$R_H = 2.18\\times 10^{-18}\\text{ J} = 13.6\\text{ eV} = 1312\\text{ kJ mol}^{-1}$"
+  },
+  {
+   "section": "bohr-model-and-derivations",
+   "label": "KE, PE & Total Energy",
+   "tex": "\\text{KE} = -E_n = -\\frac{\\text{PE}}{2}"
+  },
+  {
+   "section": "de-broglie-matter-waves",
+   "label": "de Broglie wavelength",
+   "tex": "\\begin{aligned}\\lambda &= \\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}} \\\\[4pt] &= \\frac{h}{\\sqrt{2mqV}}\\end{aligned}",
+   "note": "Electron: $\\lambda \\approx 12.27/\\sqrt{V}\\text{ \\AA}$"
+  },
+  {
+   "section": "de-broglie-matter-waves",
+   "label": "Standing wave in Bohr orbit",
+   "tex": "\\begin{gathered}2\\pi r_n = n\\lambda \\\\[4pt] \\lambda = 2\\pi a_0\\frac{n}{Z}\\end{gathered}"
+  },
+  {
+   "section": "heisenberg-uncertainty-principle",
+   "label": "Heisenberg's principle",
+   "tex": "\\begin{gathered}\\Delta x\\cdot \\Delta p_x \\ge \\frac{h}{4\\pi} \\\\[4pt] \\Delta E\\cdot \\Delta t \\ge \\frac{h}{4\\pi}\\end{gathered}"
+  },
+  {
+   "section": "schrodinger-and-quantum-mechanical-model",
+   "label": "Schrödinger equation",
+   "tex": "\\hat{H}\\psi = E\\psi"
+  },
+  {
+   "section": "quantum-numbers-and-counting",
+   "label": "Orbital angular momentum",
+   "tex": "L = \\sqrt{l(l+1)}\\,\\frac{h}{2\\pi}"
+  },
+  {
+   "section": "quantum-numbers-and-counting",
+   "label": "Spin-only magnetic moment",
+   "tex": "\\mu = \\sqrt{n_{\\text{unp}}(n_{\\text{unp}}+2)}\\text{ BM}"
+  },
+  {
+   "section": "nodes-and-radial-plots",
+   "label": "Radial (spherical) nodes",
+   "tex": "\\text{Radial nodes} = n - l - 1"
+  },
+  {
+   "section": "nodes-and-radial-plots",
+   "label": "Angular nodes",
+   "tex": "\\text{Angular nodes} = l",
+   "note": "All $d_{z^2}$ angular nodes are $2$ conical surfaces ($0$ nodal planes)."
+  },
+  {
+   "section": "nodes-and-radial-plots",
+   "label": "Total nodes",
+   "tex": "\\text{Total nodes} = n - 1"
+  },
+  {
+   "section": "nodes-and-radial-plots",
+   "label": "Peaks in radial distribution",
+   "tex": "\\text{Peaks in } 4\\pi r^2 |\\psi|^2 = n - l",
+   "note": "$1s$ peak is at $r = a_0 = 52.9\\text{ pm}$."
+  },
+  {
+   "section": "shielding-and-orbital-energies",
+   "label": "Effective nuclear charge",
+   "tex": "Z_{\\text{eff}} = Z - \\sigma",
+   "note": "Penetration power in same shell: $s > p > d > f$."
+  },
+  {
+   "section": "aufbau-pauli-hund-rules",
+   "label": "Subshell electron capacity",
+   "tex": "\\text{Max } e^- = 2(2l + 1)"
+  },
+  {
+   "section": "electronic-configuration-and-exceptions",
+   "label": "Parallel-spin exchange pairs",
+   "tex": "\\text{Exchanges} = \\frac{n(n - 1)}{2}",
+   "note": "$n$ = parallel-spin electrons in degenerate subshell."
+  },
+  {
+   "section": "electronic-configuration-and-exceptions",
+   "label": "Spin-only magnetic moment",
+   "tex": "\\mu = \\sqrt{n(n + 2)}\\text{ BM}",
+   "note": "$n$ = number of unpaired electrons."
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "How do cathode rays and anode (canal) rays differ in their $e/m$ ratio?",
+   "back": "Cathode rays have a **constant $e/m$** independent of gas or electrode material; anode rays have **$e/m$ depending on the gas** in the tube."
+  },
+  {
+   "front": "Order electron ($e^-$), proton ($p^+$), $\\alpha$-particle, and neutron ($n^0$) by specific charge ($e/m$).",
+   "back": "$e^- > p^+ > \\alpha > n^0$ (neutron has $e/m = 0$)."
+  },
+  {
+   "front": "Why do isotopes like ${}^1\\text{H}$, ${}^2\\text{H}$ and ${}^3\\text{H}$ have similar chemical properties but different physical properties?",
+   "back": "Same number of **electrons** (same chemical properties), different number of **neutrons** (different mass and physical properties)."
+  },
+  {
+   "front": "What does the slope and y-intercept of a $\\text{KE}_{\\max}$ vs $\\nu$ photoelectric graph give?",
+   "back": "Slope = **Planck's constant $h$** (same for all metals); y-intercept = **$-W_0$** (negative work function)."
+  },
+  {
+   "front": "In a hydrogen spectral series, which transition gives the longest and shortest wavelength?",
+   "back": "Longest $\\lambda$ (first line): $n_2 = n_1 + 1$. Shortest $\\lambda$ (series limit): $n_2 = \\infty$."
+  },
+  {
+   "front": "How many spectral lines can a **single** H atom vs a **sample** of H atoms emit from $n=4$ to $n=1$?",
+   "back": "Single atom: at most $n-1 = \\mathbf{3}$ lines. Large sample: $n(n-1)/2 = \\mathbf{6}$ lines."
+  },
+  {
+   "front": "What is the relation between $\\text{KE}$, $\\text{PE}$, and total energy $E_n$ in a Bohr orbit?",
+   "back": "$\\text{KE} = -E_n$ (positive) and $\\text{PE} = 2E_n$ (negative)."
+  },
+  {
+   "front": "How do revolution frequency $f_n$ and Coulombic force $F_n$ scale with $Z$ and $n$ in Bohr's model?",
+   "back": "$f_n \\propto Z^2/n^3$ and $F_n \\propto Z^3/n^4$."
+  },
+  {
+   "front": "How many de Broglie waves fit in the $n$-th Bohr orbit, and what is $\\lambda$?",
+   "back": "$n$ waves; $\\lambda = 2\\pi a_0 (n/Z)$."
+  },
+  {
+   "front": "Why can an electron not exist inside the nucleus according to Heisenberg's principle?",
+   "back": "Confining it to $\\Delta x \\approx 10^{-15}\\text{ m}$ forces $\\Delta v \\ge h/(4\\pi m_e \\Delta x) \\approx 5.8\\times 10^{10}\\text{ m s}^{-1} > c$."
+  },
+  {
+   "front": "What is the physical meaning of $\\psi$ vs $|\\psi|^2$?",
+   "back": "$\\psi$ has no direct physical meaning (can be $+, -, 0$); $|\\psi|^2 \\ge 0$ is the **probability density**."
+  },
+  {
+   "front": "Does a $2p_x \\to 2p_y$ transition in a hydrogen atom produce a spectral line?",
+   "back": "**No.** $2p_x$ and $2p_y$ are degenerate ($\\Delta E = 0$)."
+  },
+  {
+   "front": "What is the orbital angular momentum of a $2s$ and a $2p$ electron?",
+   "back": "$0$ for $2s$ ($l=0$) and $\\sqrt{2}\\,\\hbar$ for $2p$ ($l=1$)."
+  },
+  {
+   "front": "How many orbitals and maximum electrons are in shell $n$?",
+   "back": "$n^2$ orbitals and $2n^2$ electrons."
+  },
+  {
+   "front": "What do the $+$ and $-$ signs on $p$ and $d$ orbital diagrams represent?",
+   "back": "The **sign (phase) of the wavefunction $\\psi$**, NOT electric charge."
+  },
+  {
+   "front": "Which $d$-orbitals have electron density along the coordinate axes?",
+   "back": "**$d_{z^2}$** and **$d_{x^2-y^2}$**. ($d_{xy}, d_{yz}, d_{xz}$ have lobes between the axes.)"
+  },
+  {
+   "front": "How many nodal planes does a $d_{z^2}$ orbital have?",
+   "back": "**Zero** nodal planes. Its $2$ angular nodes ($l = 2$) are **conical surfaces**."
+  },
+  {
+   "front": "What is the value of $4\\pi r^2 |\\psi(r)|^2$ at $r = 0$ for a $1s$ orbital?",
+   "back": "**Zero**, because of the $r^2$ factor (even though $|\\psi_{1s}(0)|^2$ itself is maximum at $r = 0$)."
+  },
+  {
+   "front": "In a multi-electron atom, how does $E_{2s}$ change as atomic number $Z$ increases?",
+   "back": "It **decreases (becomes more negative)**: $E_{2s}(\\text{H}) > E_{2s}(\\text{Li}) > E_{2s}(\\text{Na}) > E_{2s}(\\text{K})$."
+  },
+  {
+   "front": "Which orbital does the 71st electron (Lu, $Z=71$) enter?",
+   "back": "**$5d$**, because $6s^2$ and $4f^{14}$ are already completely filled at $Z = 70$."
+  },
+  {
+   "front": "What is the ground-state electronic configuration of $\\text{Pd}$ ($Z=46$) and $\\text{Gd}$ ($Z=64$)?",
+   "back": "$\\text{Pd}: [\\text{Kr}]4d^{10} 5s^0$ and $\\text{Gd}: [\\text{Xe}]4f^7 5d^1 6s^2$."
+  },
+  {
+   "front": "Why is $3d^5 4s^1$ more stable than $3d^4 4s^2$ in Chromium?",
+   "back": "**Symmetrical distribution** (lower mutual repulsion) and **larger exchange energy** ($10$ parallel-spin exchange pairs vs $6$)."
+  },
+  {
+   "front": "What is the maximum number of electrons in *an orbital* with $n = 3, l = 1$ vs the $3p$ *subshell*?",
+   "back": "Any single orbital holds at most **2 electrons**; the $3p$ **subshell** holds $2(2l+1) = \\mathbf{6}$ electrons."
+  },
+  {
+   "front": "What is the ground-state electronic configuration of $\\text{Nd}^{3+}$ ($Z=60$) and $\\text{Eu}$ ($Z=63$)?",
+   "back": "$\\text{Nd}^{3+}: [\\text{Xe}]4f^3$ ($3$ unpaired $e^-$) and $\\text{Eu}: [\\text{Xe}]4f^7 6s^2$ (half-filled $4f^7$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Sub-atomic particles & early atomic models",
+   "section": "early-atomic-models",
+   "match": [
+    "cathode ray",
+    "rutherford",
+    "gold foil",
+    "isotopes",
+    "protium",
+    "deuterium"
+   ]
+  },
+  {
+   "label": "Electromagnetic wave properties",
+   "section": "electromagnetic-waves",
+   "match": [
+    "broadcasts on a frequency",
+    "electromagnetic wave",
+    "ratio of the energies",
+    "frequency of the wave"
+   ]
+  },
+  {
+   "label": "Photoelectric effect & photon counting",
+   "section": "planck-and-photoelectric-effect",
+   "match": [
+    "photoelectric",
+    "work function",
+    "threshold (frequency|energy)",
+    "photons emitted",
+    "irradiated with radiation"
+   ]
+  },
+  {
+   "label": "Atomic spectra & hydrogen spectral series",
+   "section": "atomic-spectra-and-rydberg",
+   "match": [
+    "lyman",
+    "balmer",
+    "brackett",
+    "paschen",
+    "spectral (line|series)",
+    "emission spectra",
+    "shortest wavelength",
+    "longest wavelength"
+   ]
+  },
+  {
+   "label": "Bohr's model: radius, velocity & energy",
+   "section": "bohr-model-and-derivations",
+   "match": [
+    "bohr('s)? (orbit|radius|model|theory|atomic)",
+    "stationary state",
+    "first bohr orbit",
+    "third bohr orbit",
+    "second bohr orbit",
+    "li\\^?2\\+.*(excited|orbit|energy|radius)|li²⁺",
+    "be\\^?3\\+|be³⁺"
+   ]
+  },
+  {
+   "label": "de Broglie wavelength & matter waves",
+   "section": "de-broglie-matter-waves",
+   "match": [
+    "de[- ]?broglie",
+    "wave[- ]?particle duality"
+   ]
+  },
+  {
+   "label": "Heisenberg's uncertainty principle",
+   "section": "heisenberg-uncertainty-principle",
+   "match": [
+    "heisenberg",
+    "uncertainty in (the )?(velocity|speed|position|momentum)"
+   ]
+  },
+  {
+   "label": "Wavefunction, probability density & H degeneracy",
+   "section": "schrodinger-and-quantum-mechanical-model",
+   "match": [
+    "wave function",
+    "probability density",
+    "degenerate orbital",
+    "2\\s*pₓ.*2\\s*p_y",
+    "atomic orbitals of hydrogen atom"
+   ]
+  },
+  {
+   "label": "Quantum numbers & orbital counting",
+   "section": "quantum-numbers-and-counting",
+   "match": [
+    "quantum number",
+    "orbital angular momentum",
+    "angular momentum of (electron|a p-electron)",
+    "not allowed",
+    "associated with (the following )?quantum",
+    "azimuthal quantum"
+   ]
+  },
+  {
+   "label": "Shapes & orientation of s, p, d orbitals",
+   "section": "shapes-of-orbitals",
+   "match": [
+    "electron density along the ax",
+    "boundary surface diagram",
+    "more likely to be found"
+   ]
+  },
+  {
+   "label": "Nodes & radial probability plots",
+   "section": "nodes-and-radial-plots",
+   "match": [
+    "radial node",
+    "angular node",
+    "nodal plane",
+    "radial distribution",
+    "total (number of )?nodes",
+    "\\| ?ψ ?\\|²",
+    "ψ ²"
+   ]
+  },
+  {
+   "label": "Orbital energies, shielding & (n + l) rule",
+   "section": "shielding-and-orbital-energies",
+   "match": [
+    "increasing energy",
+    "decreasing order of energy",
+    "n \\+ l|\\(n\\s*\\+\\s*l\\)",
+    "same subshell.*atomic number",
+    "2\\s*s orbital of (hydrogen|lithium)"
+   ]
+  },
+  {
+   "label": "Aufbau, Pauli & Hund's filling rules",
+   "section": "aufbau-pauli-hund-rules",
+   "match": [
+    "aufbau",
+    "sequence for filling",
+    "sixth period.*orbitals",
+    "71\\^?\\(?st\\)? electron",
+    "19\\^?\\(?th\\)? electron",
+    "valence electron of (rubidium|potassium|ga)"
+   ]
+  },
+  {
+   "label": "Electronic configurations & half-filled stability",
+   "section": "electronic-configuration-and-exceptions",
+   "match": [
+    "half[- ]?filled",
+    "electronic configuration of (cr|gd|eu|nb|es|pt|nd|gadolinium|einsteinium|neodymium)",
+    "4f electrons",
+    "completely filled subshells",
+    "4\\s*d orbitals"
+   ]
+  }
+ ]
+}

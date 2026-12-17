@@ -1,0 +1,1704 @@
+{
+ "chapterId": "semiconductor_electronics",
+ "name": "Semiconductor Electronics",
+ "subject": "Physics",
+ "cls": "Class12",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Physics Class 12, Part II, Chapter 14",
+ "intro": "Modern electronics runs on materials whose conductivity sits between conductors and insulators and can be tuned with tiny amounts of impurities. Here you learn energy bands, p-n junctions, rectifiers, special-purpose diodes, transistors and logic gates. It is one of the highest-scoring chapters in both JEE Main and NEET, often contributing 2 to 3 direct questions per paper.",
+ "readMinutes": 45,
+ "sections": [
+  {
+   "id": "classification",
+   "title": "Classification of metals, conductors and semiconductors",
+   "summary": "Conductivity and resistivity ranges, elemental vs compound semiconductors, and opposite temperature trends.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Solid materials are grouped into **metals (conductors)**, **semiconductors**, and **insulators** by how easily electric charge moves through them. The electrical **conductivity** $\\sigma$ and **resistivity** $\\rho = 1/\\sigma$ span over twenty orders of magnitude across these three classes."
+    },
+    {
+     "type": "table",
+     "caption": "Order-of-magnitude resistivity and conductivity at room temperature (NCERT).",
+     "head": [
+      "Class",
+      "Resistivity ($\\Omega\\,\\text{m}$)",
+      "Conductivity ($\\text{S m}^{-1}$)",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Metals",
+       "$10^{-2}$ to $10^{-8}$",
+       "$10^{2}$ to $10^{8}$",
+       "Cu, Al, Ag"
+      ],
+      [
+       "Semiconductors",
+       "$10^{-5}$ to $10^{6}$",
+       "$10^{5}$ to $10^{-6}$",
+       "Si, Ge, GaAs"
+      ],
+      [
+       "Insulators",
+       "$10^{11}$ to $10^{19}$",
+       "$10^{-11}$ to $10^{-19}$",
+       "Diamond, glass, mica"
+      ]
+     ]
+    },
+    {
+     "type": "panels",
+     "title": "Types of semiconductors",
+     "items": [
+      {
+       "title": "Elemental",
+       "icon": "atom",
+       "points": [
+        "Single group-14 element",
+        "**Si** (Silicon) and **Ge** (Germanium)"
+       ]
+      },
+      {
+       "title": "Inorganic compound",
+       "icon": "flask",
+       "points": [
+        "Group 13–15 or 12–16 compounds",
+        "**GaAs**, **InP**, **CdS**, **CdSe**"
+       ]
+      },
+      {
+       "title": "Organic",
+       "icon": "leaf",
+       "points": [
+        "Polymers and doped organic solids",
+        "Anthracene, polypyrrole, polyaniline"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "What makes semiconductors unique is ==controllable conductivity== and a **negative temperature coefficient of resistivity** ($\\alpha < 0$). Heating a pure (intrinsic) semiconductor breaks more covalent bonds and raises carrier density sharply, so its resistivity **decreases** rapidly with temperature (roughly as $\\rho \\propto e^{E_g/(2k_B T)}$, exponential in $1/T$, unlike metals where $\\rho$ increases with $T$). In the relation $\\rho = m/(ne^2\\tau)$, rising $n$ outweighs falling relaxation time $\\tau$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Metals on heating",
+      "points": [
+       "Carrier density $n$ stays constant",
+       "Thermal collisions increase, so $\\tau$ drops",
+       "Resistivity $\\rho$ **increases** ($\\alpha > 0$)"
+      ]
+     },
+     "right": {
+      "title": "Semiconductors on heating",
+      "points": [
+       "Carrier density $n$ **rises exponentially** ($\\propto e^{-E_g/(2k_B T)}$)",
+       "Effect of rising $n$ outweighs drop in $\\tau$",
+       "Resistivity $\\rho$ **decreases** ($\\alpha < 0$)"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "**NCERT scope note**: The $\\rho$ and $\\sigma$ ranges above are indicative only—energy bands are the primary basis for classifying solids. Solid-state semiconductor devices replaced vacuum tubes because they are **small**, operate at **low voltage and power**, need **no warm-up time**, and offer **long life and high reliability**."
+    }
+   ]
+  },
+  {
+   "id": "energy-bands",
+   "title": "Energy bands in solids",
+   "summary": "Valence band, conduction band, forbidden gap Eg, and why diamond insulates while silicon conducts.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In an isolated atom, electrons occupy sharp discrete energy levels. When $N$ atoms are brought close to form a crystal, outer electron shells overlap and each atomic orbital splits into $N$ closely spaced levels ($2N$ states including spin), forming an **energy band**. In silicon ($3s^2 3p^2$), as the interatomic spacing $r$ drops, the discrete $3s$ ($2N$ states) and $3p$ ($6N$ states) levels broaden into bands, overlap, and then re-split at the equilibrium lattice spacing $d$ into a lower **filled band ($4N$ states)** and an upper **empty band ($4N$ states)** at $0\\text{ K}$."
+    },
+    {
+     "type": "definition",
+     "term": "Valence band, conduction band and band gap",
+     "text": "The **valence band (VB)** is the highest energy band filled with valence electrons at $0\\text{ K}$. The **conduction band (CB)** is the lowest empty or **partially filled** band just above it (in some metals, CB and VB overlap). The ==energy gap $E_g = E_c - E_v$== is the forbidden separation between the top of the VB ($E_v$) and the bottom of the CB ($E_c$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"energy-bands-arr-up\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><polygon points=\"0,0.5 6,3 0,5.5\" fill=\"#0f172a\" /></marker><marker id=\"energy-bands-arr-dn\" markerWidth=\"6\" markerHeight=\"6\" refX=\"1\" refY=\"3\" orient=\"auto\"><polygon points=\"6,0.5 0,3 6,5.5\" fill=\"#0f172a\" /></marker></defs><text x=\"80\" y=\"24\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Metal</text><rect x=\"30\" y=\"42\" width=\"100\" height=\"72\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><rect x=\"30\" y=\"90\" width=\"100\" height=\"92\" fill=\"#fde68a\" fill-opacity=\"0.75\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"80\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">CB</text><text x=\"80\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Overlap</text><text x=\"80\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">VB</text><text x=\"80\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">E<tspan baseline-shift=\"sub\">g</tspan> = 0</text><text x=\"240\" y=\"24\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Semiconductor</text><rect x=\"190\" y=\"42\" width=\"100\" height=\"50\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><rect x=\"190\" y=\"132\" width=\"100\" height=\"50\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"240\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">CB</text><text x=\"240\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">VB</text><line x1=\"224\" y1=\"129\" x2=\"224\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-start=\"url(#energy-bands-arr-dn)\" marker-end=\"url(#energy-bands-arr-up)\" /><text x=\"236\" y=\"117\" font-size=\"14\" text-anchor=\"start\" fill=\"#4f46e5\">E<tspan baseline-shift=\"sub\">g</tspan></text><text x=\"240\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">E<tspan baseline-shift=\"sub\">g</tspan> &lt; 3 eV</text><text x=\"400\" y=\"24\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Insulator</text><rect x=\"350\" y=\"38\" width=\"100\" height=\"36\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><rect x=\"350\" y=\"142\" width=\"100\" height=\"44\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"400\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">CB</text><text x=\"400\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">VB</text><line x1=\"384\" y1=\"139\" x2=\"384\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-start=\"url(#energy-bands-arr-dn)\" marker-end=\"url(#energy-bands-arr-up)\" /><text x=\"396\" y=\"113\" font-size=\"14\" text-anchor=\"start\" fill=\"#db2777\">E<tspan baseline-shift=\"sub\">g</tspan></text><text x=\"400\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">E<tspan baseline-shift=\"sub\">g</tspan> &gt; 3 eV</text></svg>",
+     "caption": "Energy band structure of metals ($E_g = 0$; overlapping bands shown, though metals can also have a partially filled CB), semiconductors ($E_g < 3\\text{ eV}$ approx.) and insulators ($E_g > 3\\text{ eV}$ approx.).",
+     "alt": "Side-by-side energy band diagrams comparing overlapping CB and VB in metals, a small gap in semiconductors, and a wide gap in insulators."
+    },
+    {
+     "type": "table",
+     "caption": "Standard band gap values at 300 K (memorise for JEE and NEET).",
+     "head": [
+      "Material",
+      "Type",
+      "Band gap $E_g$ (eV)"
+     ],
+     "rows": [
+      [
+       "Diamond (C)",
+       "Insulator",
+       "$5.4$"
+      ],
+      [
+       "Silicon (Si)",
+       "Semiconductor",
+       "$1.1$"
+      ],
+      [
+       "Germanium (Ge)",
+       "Semiconductor",
+       "$0.7$"
+      ],
+      [
+       "Gallium arsenide (GaAs)",
+       "Compound semiconductor",
+       "$1.42\\text{–}1.43$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The $3\\text{ eV}$ threshold separating semiconductors from insulators is only an approximate rule (a few wide-bandgap semiconductors such as GaN have $E_g \\approx 3.4\\text{ eV}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**C (diamond), Si and Ge** all have the same crystal lattice and 4 valence electrons per atom. Yet diamond is an insulator while Si and Ge are semiconductors because C has a ==much smaller atomic radius and tighter $n=2$ ($2s, 2p$ / $sp^3$) bonding== (vs $n=3$ in Si and $n=4$ in Ge), giving $E_g = 5.4\\text{ eV}$—far larger than thermal energy $k_B T \\approx 0.026\\text{ eV}$ at $300\\text{ K}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "The **Fermi level ($E_F$)** is the reference energy at which the Fermi–Dirac occupation probability $f(E) = 1/(e^{(E - E_F)/(k_B T)} + 1)$ would equal $1/2$ (in **metals**, it coincides with the highest occupied state at $0\\text{ K}$; in semiconductors, it sits inside the forbidden gap where no states exist). Positions: **metals**—inside CB/overlapping band; **intrinsic**—middle of band gap; **n-type**—near CB; **p-type**—near VB. Increasing doping shifts $E_F$ closer to CB (n-type) or VB (p-type), while heating moves extrinsic $E_F$ back toward the middle of the gap."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "title": "Intrinsic semiconductors",
+   "summary": "Pure Si and Ge crystals, thermal generation of electron-hole pairs, and hole conduction.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Intrinsic semiconductor",
+     "text": "A chemically ==pure semiconductor== free of impurities (such as pure Si or Ge) whose charge carriers come solely from thermal breaking of covalent bonds."
+    },
+    {
+     "type": "text",
+     "text": "Each Si or Ge atom shares its 4 valence electrons with four neighbours in tetrahedral covalent bonds. At **$T = 0\\text{ K}$**, all bonds are intact, the valence band is completely full, the conduction band is empty, and an intrinsic semiconductor behaves as a **perfect insulator**."
+    },
+    {
+     "type": "text",
+     "text": "At room temperature ($T > 0\\text{ K}$), thermal energy breaks a few covalent bonds. An electron jumps to the conduction band, leaving behind a vacancy with an effective positive charge $+e$ called a **hole**. Thus carriers are always created in ==electron–hole pairs==."
+    },
+    {
+     "type": "formula",
+     "label": "Intrinsic carrier concentration and total current",
+     "tex": "\\begin{gathered}n_e = n_h = n_i \\\\[4pt] I = I_e + I_h \\\\[4pt] \\sigma = e\\,n_i\\,(\\mu_e + \\mu_h)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "n_i",
+       "meaning": "intrinsic carrier concentration",
+       "unit": "$\\text{m}^{-3}$"
+      },
+      {
+       "symbol": "\\mu_e, \\mu_h",
+       "meaning": "mobilities of electrons and holes",
+       "unit": "$\\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$"
+      },
+      {
+       "symbol": "\\sigma",
+       "meaning": "electrical conductivity",
+       "unit": "$\\text{S m}^{-1}$"
+      }
+     ],
+     "note": "Under an applied electric field, electrons move opposite to $\\vec{E}$ and holes move along $\\vec{E}$, so **both** currents add in the same direction."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "A **hole** is not a physical positron—it is a missing valence electron. When a neighbouring bound electron fills the vacancy, the vacancy shifts the opposite way. Because bound valence electrons move more sluggishly than free conduction electrons, in Si, Ge, GaAs and all common semiconductors ==$\\mu_e > \\mu_h$==."
+    },
+    {
+     "type": "text",
+     "text": "In **dynamic equilibrium**, the rate of thermal generation of electron–hole pairs equals their rate of recombination. The intrinsic carrier density rises sharply with temperature as $n_i = A T^{3/2} e^{-E_g/(2k_B T)}$ (at $300\\text{ K}$, $n_i \\approx 1.5 \\times 10^{16}\\text{ m}^{-3}$ in Si and $\\approx 2.4 \\times 10^{19}\\text{ m}^{-3}$ in Ge). Since $v_d = \\mu E$ and $J = \\sigma E$, the ratio of electron to hole current in an intrinsic semiconductor is $I_e / I_h = \\mu_e / \\mu_h$."
+    },
+    {
+     "type": "example",
+     "title": "Intrinsic conductivity and resistivity of silicon",
+     "question": "At $300\\text{ K}$, pure Si has $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$, $\\mu_e = 0.135\\text{ m}^2\\text{V}^{-1}\\text{s}^{-1}$, and $\\mu_h = 0.048\\text{ m}^2\\text{V}^{-1}\\text{s}^{-1}$. Find its conductivity $\\sigma$ and resistivity $\\rho$.",
+     "steps": [
+      "$$\\sigma = e\\,n_i\\,(\\mu_e + \\mu_h) = (1.6 \\times 10^{-19})(1.5 \\times 10^{16})(0.135 + 0.048)$$",
+      "$\\sigma = (2.4 \\times 10^{-3})(0.183) \\approx 4.39 \\times 10^{-4}\\text{ S m}^{-1}$.",
+      "$$\\rho = \\frac{1}{\\sigma} \\approx \\frac{1}{4.39 \\times 10^{-4}} \\approx 2.28 \\times 10^{3}\\ \\Omega\\,\\text{m}$$"
+     ],
+     "answer": "$\\sigma \\approx 4.4 \\times 10^{-4}\\text{ S m}^{-1}$; $\\rho \\approx 2.3 \\times 10^{3}\\ \\Omega\\,\\text{m}$"
+    }
+   ]
+  },
+  {
+   "id": "extrinsic",
+   "title": "Extrinsic semiconductors: n-type and p-type",
+   "summary": "Doping with pentavalent or trivalent impurities, donor/acceptor levels, mass action law and neutrality.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Intrinsic semiconductors have very low conductivity at room temperature. Adding a controlled trace of impurity (about **1 part per million**, $1\\text{ ppm}$) dramatically boosts conductivity—this process is called **doping**, and the material is an **extrinsic semiconductor**."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "n-type (Pentavalent donor)",
+      "points": [
+       "Group 15 dopants: **P, As, Sb, Bi**",
+       "4 electrons bond; 5th electron is loosely bound ($\\sim 0.01\\text{ eV}$ Ge, $0.05\\text{ eV}$ Si)",
+       "Donor level $E_d$ sits **just below CB**",
+       "Majority: **electrons** ($n_e \\gg n_h$)"
+      ]
+     },
+     "right": {
+      "title": "p-type (Trivalent acceptor)",
+      "points": [
+       "Group 13 dopants: **B, Al, In, Ga**",
+       "3 electrons bond; 4th bond has a **hole**",
+       "Acceptor level $E_a$ sits **just above VB**",
+       "Majority: **holes** ($n_h \\gg n_e$)"
+      ]
+     }
+    },
+    {
+     "type": "mnemonic",
+     "title": "Pentavalent vs Trivalent dopants",
+     "key": "P-As-Sb-Bi (n) vs BAGI (p)",
+     "expansion": "Pentavalent (**n**-type): **P**, **As**, **Sb**, **Bi** (*Please Ask Sibling Billy*). Trivalent (**p**-type): **B**, **Al**, **Ga**, **In**.",
+     "color": "sky"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 255\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"105\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">n-type (300 K)</text><rect x=\"20\" y=\"36\" width=\"170\" height=\"36\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><text x=\"105\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Conduction Band</text><line x1=\"20\" y1=\"86\" x2=\"190\" y2=\"86\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"198\" y=\"91\" font-size=\"14\" text-anchor=\"start\" fill=\"#059669\">E<tspan baseline-shift=\"sub\">d</tspan></text><line x1=\"20\" y1=\"109\" x2=\"190\" y2=\"109\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"6,4\" /><text x=\"198\" y=\"114\" font-size=\"14\" text-anchor=\"start\" fill=\"#4f46e5\">E<tspan baseline-shift=\"sub\">F</tspan></text><line x1=\"20\" y1=\"124\" x2=\"190\" y2=\"124\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><text x=\"105\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">mid-gap</text><rect x=\"20\" y=\"176\" width=\"170\" height=\"36\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"105\" y=\"199\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Valence Band</text><text x=\"350\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">p-type (300 K)</text><rect x=\"265\" y=\"36\" width=\"170\" height=\"36\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><text x=\"350\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Conduction Band</text><line x1=\"265\" y1=\"124\" x2=\"435\" y2=\"124\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><text x=\"350\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">mid-gap</text><line x1=\"265\" y1=\"139\" x2=\"435\" y2=\"139\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"6,4\" /><text x=\"443\" y=\"144\" font-size=\"14\" text-anchor=\"start\" fill=\"#4f46e5\">E<tspan baseline-shift=\"sub\">F</tspan></text><line x1=\"265\" y1=\"162\" x2=\"435\" y2=\"162\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"443\" y=\"167\" font-size=\"14\" text-anchor=\"start\" fill=\"#db2777\">E<tspan baseline-shift=\"sub\">a</tspan></text><rect x=\"265\" y=\"176\" width=\"170\" height=\"36\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"350\" y=\"199\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Valence Band</text><text x=\"240\" y=\"240\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">At ~0 K: E<tspan baseline-shift=\"sub\">F</tspan> lies above E<tspan baseline-shift=\"sub\">d</tspan> (n) or below E<tspan baseline-shift=\"sub\">a</tspan> (p)</text></svg>",
+     "caption": "Energy band diagrams at $300\\text{ K}$ (moderate doping) showing donor level $E_d$ just below CB ($n$-type) and acceptor level $E_a$ just above VB ($p$-type), with $E_F$ near CB and VB respectively.",
+     "alt": "Energy band diagrams showing donor level Ed and Fermi level near the conduction band in n-type, and acceptor level Ea and Fermi level near the valence band in p-type."
+    },
+    {
+     "type": "formula",
+     "label": "Mass action law and charge neutrality",
+     "tex": "\\begin{gathered}n_e\\,n_h = n_i^2 \\\\[4pt] N_d + n_h = N_a + n_e \\\\[4pt] \\sigma \\approx e\\,n_e\\,\\mu_e \\text{ (n-type)}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "N_d, N_a",
+       "meaning": "donor and acceptor atom densities",
+       "unit": "$\\text{m}^{-3}$"
+      },
+      {
+       "symbol": "n_e, n_h",
+       "meaning": "electron and hole densities",
+       "unit": "$\\text{m}^{-3}$"
+      }
+     ],
+     "note": "Valid in **thermal equilibrium** for **non-degenerate (moderately doped)** semiconductors, assuming complete dopant ionisation ($N_d^+ = N_d$, $N_a^- = N_a$). For a p-type semiconductor, $\\sigma \\approx e\\,n_h\\,\\mu_h \\approx e\\,N_a\\,\\mu_h$. For a **compensated** semiconductor containing both $N_d$ and $N_a$, solving the quadratic gives $$n_e = \\frac{(N_d - N_a) + \\sqrt{(N_d - N_a)^2 + 4n_i^2}}{2}$$ so $n_e \\approx N_d - N_a$ when $N_d > N_a$ (n-type) and $n_h \\approx N_a - N_d$ when $N_a > N_d$ (p-type)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Dopant size & increasing doping level**: Dopant atoms must have nearly the **same atomic size** as the host Si/Ge atoms so the crystal lattice is not distorted. When doping level is increased (at fixed $T$), **conductivity increases**, **majority density rises**, **minority density falls** (since $n_e n_h = n_i^2$ stays constant), and the Fermi level shifts closer to CB (n-type) or VB (p-type)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "An n-type semiconductor is ==electrically neutral== (net charge is **zero**), NOT negatively charged! Every donated electron leaves behind a fixed positively charged donor ion ($+e$) in the crystal lattice. Similarly, a p-type semiconductor has zero net charge."
+    },
+    {
+     "type": "example",
+     "title": "Finding minority carrier density",
+     "question": "Pure silicon has $n_i = 1.5 \\times 10^{16}\\ \\text{m}^{-3}$ at $300\\text{ K}$. It is doped with phosphorus at $N_d = 4.5 \\times 10^{22}\\ \\text{m}^{-3}$. Identify the semiconductor type and find the hole concentration.",
+     "steps": [
+      "Phosphorus is pentavalent, so it forms an **n-type** semiconductor with $n_e \\approx N_d = 4.5 \\times 10^{22}\\ \\text{m}^{-3}$.",
+      "Use the mass action law: $n_e n_h = n_i^2$.",
+      "$$n_h = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}}$$",
+      "$n_h = 5.0 \\times 10^{9}\\ \\text{m}^{-3}$."
+     ],
+     "answer": "n-type; $n_h = 5.0 \\times 10^{9}\\ \\text{m}^{-3}$"
+    }
+   ]
+  },
+  {
+   "id": "pn-junction",
+   "title": "p-n junction formation",
+   "summary": "Diffusion, drift, space-charge depletion region, barrier potential V0, and asymmetric doping.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A **p-n junction** is formed by doping one side of a single crystal wafer with acceptor impurities (p-side) and the other side with donor impurities (n-side)—never by mechanically pressing two pieces together."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Diffusion**: Because of the concentration gradient (holes abundant on p-side, electrons on n-side), holes diffuse from $p \\to n$ and electrons from $n \\to p$, giving a conventional **diffusion current from $p \\to n$**.",
+      "**Space-charge (depletion) region**: As carriers diffuse across and recombine, they leave behind **immobile ionised cores**—negative acceptor ions ($-e$) on the p-side and positive donor ions ($+e$) on the n-side. This region devoid of free carriers is the **depletion layer** (thickness $\\sim 0.1\\text{–}1\\ \\mu\\text{m}$).",
+      "**Drift**: The uncovered ions create an internal electric field $\\vec{E}$ pointing from **$n$ to $p$**, which sweeps minority carriers across the junction, giving a conventional **drift current from $n \\to p$** (opposite to diffusion current).",
+      "**Dynamic equilibrium**: The barrier grows until ==diffusion current equals drift current==, making net current zero and establishing a **barrier potential $V_0$**."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"pn-junction-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#db2777\" /></marker><marker id=\"pn-junction-d-l\" markerWidth=\"6\" markerHeight=\"6\" refX=\"1\" refY=\"3\" orient=\"auto\"><polygon points=\"6,0.5 0,3 6,5.5\" fill=\"#64748b\" /></marker><marker id=\"pn-junction-d-r\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><polygon points=\"0,0.5 6,3 0,5.5\" fill=\"#64748b\" /></marker></defs><rect x=\"30\" y=\"35\" width=\"210\" height=\"95\" fill=\"#fef3c7\" stroke=\"#0f172a\" stroke-width=\"1.6\" /><rect x=\"240\" y=\"35\" width=\"210\" height=\"95\" fill=\"#e0f2fe\" stroke=\"#0f172a\" stroke-width=\"1.6\" /><rect x=\"180\" y=\"35\" width=\"120\" height=\"95\" fill=\"#f1f5f9\" fill-opacity=\"0.85\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"240\" y1=\"25\" x2=\"240\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"100\" y=\"25\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#d97706\">p-region</text><text x=\"380\" y=\"25\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0284c7\">n-region</text><text x=\"210\" y=\"62\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">− −</text><text x=\"210\" y=\"88\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">− −</text><text x=\"210\" y=\"114\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">− −</text><text x=\"270\" y=\"62\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">+ +</text><text x=\"270\" y=\"88\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">+ +</text><text x=\"270\" y=\"114\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">+ +</text><line x1=\"288\" y1=\"148\" x2=\"195\" y2=\"148\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#pn-junction-arr)\" /><text x=\"240\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Internal E-field (n to p)</text><text x=\"240\" y=\"189\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Depletion width d</text><line x1=\"182\" y1=\"197\" x2=\"298\" y2=\"197\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-start=\"url(#pn-junction-d-l)\" marker-end=\"url(#pn-junction-d-r)\" /><path d=\"M 40 252 L 180 252 Q 210 252 240 232 Q 270 212 300 212 L 440 212\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><text x=\"110\" y=\"240\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">V = 0</text><text x=\"370\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Barrier V₀</text></svg>",
+     "caption": "Unbiased p-n junction showing immobile ions in the depletion layer, internal field $E$ from $n$ to $p$, and barrier potential $V_0$.",
+     "alt": "Diagram of a p-n junction with negative acceptor ions on the p-side and positive donor ions on the n-side, internal electric field pointing from n to p, and potential profile rising across the depletion layer to V0."
+    },
+    {
+     "type": "formula",
+     "label": "Barrier field and asymmetric depletion width",
+     "tex": "\\begin{gathered}E_{\\text{avg}} = \\frac{V_0}{d} \\\\[4pt] W_p\\,N_a = W_n\\,N_d \\\\[4pt] d = W_p + W_n\\end{gathered}",
+     "where": [
+      {
+       "symbol": "V_0",
+       "meaning": "barrier potential ($\\approx 0.7\\text{ V}$ Si, $\\approx 0.3\\text{ V}$ Ge)",
+       "unit": "V"
+      },
+      {
+       "symbol": "d",
+       "meaning": "total depletion width",
+       "unit": "m"
+      },
+      {
+       "symbol": "W_p, W_n",
+       "meaning": "depletion penetration into p and n sides",
+       "unit": "m"
+      }
+     ],
+     "note": "Charge neutrality across the depletion layer requires $W_p N_a = W_n N_d$: the depletion layer ==extends deeper into the lightly doped side==. For a uniformly doped step junction, the **peak** electric field at the metallurgical junction is $E_{\\max} = 2V_0/d$, and the depletion width scales as $d \\propto \\sqrt{(V_0 \\mp V)(1/N_a + 1/N_d)}$ ($-$ for forward, $+$ for reverse bias)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**What affects barrier potential $V_0$?** (1) Semiconductor material ($\\text{Si} \\approx 0.7\\text{ V}$, $\\text{Ge} \\approx 0.3\\text{ V}$), (2) doping concentration (higher doping $\\to$ higher $V_0$ and narrower $d$), and (3) temperature (higher $T$ $\\to$ slightly lower $V_0$, about $-2\\text{ mV/K}$). **Note**: A voltmeter connected across an unbiased p-n junction reads **zero**—it cannot directly measure $V_0$, because the depletion layer has no free carriers and contact potentials cancel around the closed loop."
+    },
+    {
+     "type": "example",
+     "title": "Electron crossing the depletion barrier",
+     "question": "A p-n junction has a barrier potential $V_0 = 0.45\\text{ V}$. An electron enters the depletion region from the n-side with speed $5.0 \\times 10^5\\text{ m s}^{-1}$. Find its speed when it reaches the p-side. (Take $m_e = 9.0 \\times 10^{-31}\\text{ kg}$.)",
+     "steps": [
+      "The internal electric field points from $n \\to p$, so an electron moving from $n \\to p$ is **decelerated** and loses kinetic energy $e V_0$.",
+      "$$\\frac{1}{2} m_e v_p^2 = \\frac{1}{2} m_e v_n^2 - e V_0$$",
+      "$$v_p^2 = v_n^2 - \\frac{2 e V_0}{m_e}$$",
+      "$$\\frac{2 e V_0}{m_e} = \\frac{2 \\times 1.6\\times 10^{-19} \\times 0.45}{9.0\\times 10^{-31}} = 1.6 \\times 10^{11}\\ \\text{m}^2\\text{ s}^{-2}$$",
+      "$v_p^2 = 2.5\\times 10^{11} - 1.6\\times 10^{11} = 9.0\\times 10^{10}$, so $v_p = 3.0 \\times 10^5\\text{ m s}^{-1}$."
+     ],
+     "answer": "$v_p = 3.0 \\times 10^5\\text{ m s}^{-1}$"
+    }
+   ]
+  },
+  {
+   "id": "diode-biasing",
+   "title": "Semiconductor diode: forward and reverse bias",
+   "summary": "Circuit symbol, how forward and reverse bias alter barrier height and width, and multimeter testing.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Semiconductor diode",
+     "text": "A p-n junction provided with metallic contacts at both ends. In its circuit symbol, the ==triangle arrow points from the p-side (anode) to the n-side (cathode)==—the direction of conventional forward current."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 105\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"90\" y1=\"50\" x2=\"178\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2.2\" /><polygon points=\"178,26 178,74 232,50\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"2.2\" /><line x1=\"232\" y1=\"26\" x2=\"232\" y2=\"74\" stroke=\"#0284c7\" stroke-width=\"3\" /><line x1=\"232\" y1=\"50\" x2=\"330\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2.2\" /><text x=\"122\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">p (Anode)</text><text x=\"292\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">n (Cathode)</text><text x=\"210\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Arrow shows conventional forward current (p → n)</text></svg>",
+     "caption": "Standard circuit symbol of a p-n junction diode.",
+     "alt": "Diode circuit symbol with anode p-side triangle pointing to cathode n-side bar."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Forward Bias ($V_p > V_n$)",
+      "points": [
+       "p-side at higher potential than n-side",
+       "Applied field opposes internal field",
+       "Effective barrier drops to **$V_0 - V$** (for $V < V_0$)",
+       "Depletion width **decreases**",
+       "Diffusion $\\gg$ drift $\\to$ large current (**mA**, $p \\to n$)"
+      ]
+     },
+     "right": {
+      "title": "Reverse Bias ($V_p < V_n$)",
+      "points": [
+       "p-side at lower potential than n-side",
+       "Applied field aids internal field",
+       "Effective barrier rises to **$V_0 + V$**",
+       "Depletion width **increases**",
+       "Only minority drift flows $\\to$ tiny current (**$\\mu$A**, $n \\to p$)"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "In NEET/JEE circuit diagrams, check the **potential difference** $V_p - V_n$, not just the battery sign! For example, if $V_p = -5\\text{ V}$ and $V_n = -10\\text{ V}$, then $V_p > V_n$, so the diode is ==forward biased==. If $V_p = 0\\text{ V}$ and $V_n = +2\\text{ V}$, it is **reverse biased**."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In reverse bias, the small saturation current (measured in $\\mu\\text{A}$) is carried strictly by **minority carriers** (electrons from p-side and holes from n-side), NOT majority carriers. It depends strongly on temperature (roughly doubling every $\\sim 10^\\circ\\text{C}$ rise in Si/Ge) and hardly on reverse voltage until breakdown. Note also that a p-n junction exhibits **depletion (transition) capacitance** $C_T = \\varepsilon A/d$ (decreases under reverse bias as $d$ grows) and **diffusion capacitance** (dominates in forward bias)."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "**Multimeter diode check**: A working diode conducts heavily (low resistance) in one polarity and shows very high resistance when the leads are reversed. A component showing low resistance in both directions is shorted; high resistance in both directions is open."
+    }
+   ]
+  },
+  {
+   "id": "iv-characteristics",
+   "title": "V-I characteristics and dynamic resistance",
+   "summary": "Knee voltage, reverse breakdown, dynamic resistance rd, diode equation, and heating effects.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The V-I curve of a p-n junction diode is **non-linear** (non-ohmic). In forward bias, current remains negligible until the applied voltage crosses the **threshold (knee or cut-in) voltage $V_\\gamma$** ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.2\\text{–}0.3\\text{ V}$ for Ge), after which it rises exponentially."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"iv-characteristics-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\" /></marker></defs><line x1=\"48\" y1=\"145\" x2=\"425\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#iv-characteristics-arr)\" /><line x1=\"230\" y1=\"248\" x2=\"230\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#iv-characteristics-arr)\" /><text x=\"432\" y=\"150\" font-size=\"14\" fill=\"#0f172a\">V</text><text x=\"26\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">−V</text><text x=\"242\" y=\"32\" font-size=\"14\" fill=\"#0f172a\">I (mA)</text><text x=\"242\" y=\"250\" font-size=\"14\" fill=\"#0f172a\">−I (μA)</text><text x=\"214\" y=\"164\" font-size=\"14\" fill=\"#0f172a\">O</text><path d=\"M 230 145 Q 290 143 310 130 Q 328 112 342 38\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"305\" cy=\"145\" r=\"3.5\" fill=\"#db2777\" /><text x=\"305\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">V<tspan baseline-shift=\"sub\">γ</tspan></text><text x=\"355\" y=\"50\" font-size=\"14\" fill=\"#4f46e5\">Forward bias</text><path d=\"M 230 145 Q 224 155 210 156 L 106 157 Q 87 158 83 180 L 78 242\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.5\" /><circle cx=\"95\" cy=\"145\" r=\"3.5\" fill=\"#db2777\" /><text x=\"95\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">−V<tspan baseline-shift=\"sub\">br</tspan></text><text x=\"94\" y=\"228\" font-size=\"14\" fill=\"#db2777\">Breakdown</text></svg>",
+     "caption": "Typical V-I characteristic of a silicon diode (note mA scale in forward bias vs $\\mu$A scale in reverse bias).",
+     "alt": "Diode I-V curve showing negligible current until knee voltage V_gamma in the first quadrant and small reverse saturation current until breakdown voltage -V_br in the third quadrant."
+    },
+    {
+     "type": "formula",
+     "label": "Dynamic resistance and diode equation",
+     "tex": "\\begin{gathered}r_d = \\frac{\\Delta V}{\\Delta I} \\\\[4pt] I = I_0\\left(e^{eV / (\\eta k_B T)} - 1\\right)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "r_d",
+       "meaning": "dynamic (AC) resistance at operating point",
+       "unit": "$\\Omega$"
+      },
+      {
+       "symbol": "I_0",
+       "meaning": "reverse saturation current",
+       "unit": "A"
+      },
+      {
+       "symbol": "\\eta",
+       "meaning": "ideality factor ($1$ for Ge, $\\approx 2$ for Si at low current)",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "In forward bias ($10\\text{–}100\\ \\Omega$), $r_d$ is orders of magnitude smaller than in reverse bias ($10^5\\text{–}10^7\\ \\Omega$). Forward $r_d$ **decreases** as forward voltage/current increases. Do not confuse **dynamic (AC) resistance** $r_d = \\Delta V/\\Delta I$ with **static (DC) resistance** $R_{\\text{dc}} = V/I$. Defining thermal voltage $V_T = k_B T/e \\approx 26\\text{ mV}$ at $300\\text{ K}$, differentiating the diode equation gives $r_d = \\dfrac{\\eta V_T}{I + I_0} \\approx \\dfrac{\\eta V_T}{I}$ in forward bias."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Zener Breakdown",
+      "points": [
+       "**Heavily doped**, very narrow depletion layer",
+       "Occurs at low reverse voltage ($< 6\\text{ V}$)",
+       "Direct rupture of covalent bonds by intense $\\vec{E}$",
+       "**Negative** temp. coeff. of $V_Z$ ($V_Z$ drops as $T$ rises)"
+      ]
+     },
+     "right": {
+      "title": "Avalanche Breakdown",
+      "points": [
+       "**Lightly/moderately doped**, wide depletion layer",
+       "Occurs at higher reverse voltage ($> 6\\text{ V}$)",
+       "Impact ionisation (carrier multiplication)",
+       "**Positive** temp. coeff. of $V_{\\text{br}}$ ($V_{\\text{br}}$ rises as $T$ rises)"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Experimental setup & heating**: To measure forward $r_d$, connect a variable DC battery, a **milliammeter in series**, and a **voltmeter in parallel** across the diode (reverse bias uses a microammeter). When heated, a semiconductor generates more minority carriers: reverse saturation current rises sharply and forward knee voltage shifts slightly lower, changing ==both forward and reverse V-I curves==."
+    },
+    {
+     "type": "example",
+     "title": "Dynamic resistance and diode error propagation",
+     "question": "(a) On a forward V-I curve, $I = 12\\text{ mA}$ at $0.70\\text{ V}$ and $I = 28\\text{ mA}$ at $0.78\\text{ V}$. Find $r_d$. (b) If $I = (e^{40V} - 1)\\text{ mA}$ and $\\Delta V = \\pm 0.01\\text{ V}$ at $I = 5\\text{ mA}$, find $\\Delta I$.",
+     "steps": [
+      "(a) $r_d = \\dfrac{\\Delta V}{\\Delta I} = \\dfrac{0.78 - 0.70}{(28 - 12)\\times 10^{-3}} = \\dfrac{0.08}{0.016} = 5.0\\ \\Omega$.",
+      "(b) With $I$ in mA, $e^{40V} = I + 1 = 6$ (dimensionless). Differentiating: $\\dfrac{dI}{dV} = 40\\,e^{40V}\\text{ mA/V} = 40(I + 1)\\text{ mA/V}$.",
+      "$\\Delta I = \\pm 40(5 + 1)(0.01) = \\pm 2.4\\text{ mA}$."
+     ],
+     "answer": "(a) $5.0\\ \\Omega$; (b) $\\pm 2.4\\text{ mA}$"
+    }
+   ]
+  },
+  {
+   "id": "diode-circuits",
+   "title": "Diode circuit analysis",
+   "summary": "Solving DC diode networks, parallel branches, RC time constants, and diode clippers.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "To solve any circuit with diodes, first assume each diode's state (ON or OFF), replace it with its model, solve for currents and voltages, and verify that every ON diode has $I > 0$ from $p \\to n$ and every OFF diode has $V_p - V_n < V_\\gamma$."
+    },
+    {
+     "type": "table",
+     "caption": "Three standard diode models used in JEE and NEET.",
+     "head": [
+      "Model",
+      "Forward bias (ON)",
+      "Reverse bias (OFF)"
+     ],
+     "rows": [
+      [
+       "Ideal diode",
+       "Short circuit ($V = 0$, $r_f = 0$)",
+       "Open circuit ($I = 0$)"
+      ],
+      [
+       "Constant drop",
+       "Battery of $V_\\gamma$ ($0.7\\text{ V}$ Si, $0.3\\text{ V}$ Ge)",
+       "Open circuit ($I = 0$)"
+      ],
+      [
+       "Piecewise linear",
+       "Battery $V_\\gamma$ in series with $r_f$",
+       "Open circuit ($I = 0$)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "When two **different** diodes (say Ge $0.3\\text{ V}$ and Si $0.7\\text{ V}$) are connected in **parallel** across a resistor and battery, the diode with the ==lower threshold voltage ($0.3\\text{ V}$ Ge)== turns ON first and clamps the voltage at $0.3\\text{ V}$, preventing the $0.7\\text{ V}$ Si diode from turning ON. If the Ge diode is then **reversed**, it becomes open, Si turns ON, and the output jumps to $0.7\\text{ V}$ (a change of $0.4\\text{ V}$). For two diodes in **series**: identical diodes with the **same** polarity (both forward-biased or both reverse-biased) share the voltage drop equally, whereas opposite-polarity diodes block current so the reverse-biased diode drops almost the entire supply voltage."
+    },
+    {
+     "type": "table",
+     "caption": "Common diode clipper circuits (ideal or constant-drop model, output $v_o$ taken across the output branch).",
+     "head": [
+      "Clipper type",
+      "Diode connection",
+      "Output $v_o$ rule"
+     ],
+     "rows": [
+      [
+       "Series clipper",
+       "Diode in series with load $R_L$",
+       "Passes one half-cycle (minus $V_\\gamma$); blocks the other ($v_o = 0$)"
+      ],
+      [
+       "Shunt positive",
+       "Anode at output, cathode to GND (or $+V_B$)",
+       "Clamps $v_o$ at $V_\\gamma$ (or $V_B + V_\\gamma$) on positive swings; passes negative"
+      ],
+      [
+       "Shunt negative",
+       "Cathode at output, anode to GND (or $-V_B$)",
+       "Clamps $v_o$ at $-V_\\gamma$ (or $-V_B - V_\\gamma$) on negative swings; passes positive"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Shunt diode clipper output",
+     "question": "A sinusoidal voltage $v_{\\text{in}}(t) = 10\\sin(\\omega t)\\text{ V}$ drives a series resistor $R$ connected to an output node $v_o$. A silicon diode ($V_\\gamma = 0.7\\text{ V}$) is connected from $v_o$ (anode) to ground (cathode). Find $v_o(t)$ over one full cycle.",
+     "steps": [
+      "When $v_{\\text{in}} > 0.7\\text{ V}$, the diode forward-biases and clamps the output at $v_o = +0.7\\text{ V}$ (excess voltage drops across $R$).",
+      "When $v_{\\text{in}} \\le 0.7\\text{ V}$ (including the entire negative half-cycle), the diode is OFF (open circuit), no current flows through $R$, so $v_o = v_{\\text{in}}$."
+     ],
+     "answer": "$v_o = +0.7\\text{ V}$ for $v_{\\text{in}} > 0.7\\text{ V}$, and $v_o = v_{\\text{in}}$ (down to $-10\\text{ V}$) otherwise."
+    },
+    {
+     "type": "example",
+     "title": "Diode network with forward resistance",
+     "question": "Two identical diodes, each having forward resistance $r_f = 20\\ \\Omega$ and infinite reverse resistance ($V_\\gamma = 0$), are connected in parallel with the same polarity in series with a $90\\ \\Omega$ resistor across a $5\\text{ V}$ battery (forward-biasing both). Find the battery current and the current through each diode.",
+     "steps": [
+      "Both diodes are forward biased, so each acts as a $20\\ \\Omega$ resistor.",
+      "Their parallel combination gives $R_p = 20\\ \\Omega \\parallel 20\\ \\Omega = 10\\ \\Omega$.",
+      "Total circuit resistance: $R_{\\text{eq}} = 10 + 90 = 100\\ \\Omega$.",
+      "Battery current: $I = 5 / 100 = 0.05\\text{ A} = 50\\text{ mA}$. Each identical diode carries $25\\text{ mA}$."
+     ],
+     "answer": "Battery current $= 50\\text{ mA}$; $25\\text{ mA}$ per diode."
+    },
+    {
+     "type": "example",
+     "title": "RC circuit with diodes",
+     "question": "A $20\\ \\mu\\text{F}$ capacitor charges through a $100\\ \\Omega$ resistor in series with two parallel diodes oriented in opposite directions, each having $r_f = 10\\ \\Omega$ and $V_\\gamma = 0$. Find the time constant $\\tau$ of the circuit.",
+     "steps": [
+      "During charging, only **one** diode is forward biased (resistance $10\\ \\Omega$); the oppositely oriented diode is reverse biased (open).",
+      "Total resistance in the charging path: $R_{\\text{total}} = 100 + 10 = 110\\ \\Omega$.",
+      "$\\tau = R_{\\text{total}} C = 110 \\times 20 \\times 10^{-6} = 2.2 \\times 10^{-3}\\text{ s}$."
+     ],
+     "answer": "$\\tau = 2.2 \\times 10^{-3}\\text{ s}$ ($2.2\\text{ ms}$)"
+    }
+   ]
+  },
+  {
+   "id": "rectifiers",
+   "title": "Application of junction diode as a rectifier",
+   "summary": "Half-wave and full-wave rectifiers, DC/RMS values, output frequency, and capacitor-input ripple filters.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Rectification",
+     "text": "The process of converting alternating current (AC) into ==unidirectional pulsating direct current (DC)== using the unidirectional conduction property of a p-n junction diode."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"125\" y=\"19\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Centre-tap Full-Wave Rectifier</text><circle cx=\"36\" cy=\"102\" r=\"16\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"36\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">AC</text><polyline points=\"36,86 36,62 76,62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"36,118 36,142 76,142\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 76 62 Q 88 72 76 82 Q 88 92 76 102 Q 88 112 76 122 Q 88 132 76 142\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"96\" y1=\"52\" x2=\"96\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.8\" /><line x1=\"103\" y1=\"52\" x2=\"103\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"1.8\" /><path d=\"M 122 54 Q 110 66 122 78 Q 110 90 122 102 Q 110 114 122 126 Q 110 138 122 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"122\" y1=\"54\" x2=\"160\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polygon points=\"160,44 160,64 180,54\" fill=\"#4f46e5\" /><line x1=\"180\" y1=\"44\" x2=\"180\" y2=\"64\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><text x=\"170\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">D₁</text><line x1=\"122\" y1=\"150\" x2=\"160\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polygon points=\"160,140 160,160 180,150\" fill=\"#4f46e5\" /><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"160\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><text x=\"170\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">D₂</text><line x1=\"180\" y1=\"54\" x2=\"216\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"180\" y1=\"150\" x2=\"216\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"216\" y1=\"54\" x2=\"216\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"122\" cy=\"102\" r=\"2.8\" fill=\"#0f172a\" /><line x1=\"122\" y1=\"102\" x2=\"150\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"150\" cy=\"102\" r=\"2.6\" fill=\"#0f172a\" /><polyline points=\"150,102 150,86 158,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><rect x=\"158\" y=\"76\" width=\"36\" height=\"20\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"176\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">R<tspan baseline-shift=\"sub\">L</tspan></text><polyline points=\"194,86 202,86 202,102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"150,102 150,118 172,118\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-dasharray=\"4,2\" /><line x1=\"172\" y1=\"108\" x2=\"172\" y2=\"128\" stroke=\"#059669\" stroke-width=\"2.2\" /><line x1=\"179\" y1=\"108\" x2=\"179\" y2=\"128\" stroke=\"#059669\" stroke-width=\"2.2\" /><polyline points=\"179,118 202,118 202,102\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-dasharray=\"4,2\" /><text x=\"191\" y=\"113\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">C</text><circle cx=\"202\" cy=\"102\" r=\"2.6\" fill=\"#0f172a\" /><line x1=\"202\" y1=\"102\" x2=\"216\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"216\" cy=\"102\" r=\"2.8\" fill=\"#0f172a\" /><text x=\"365\" y=\"19\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Output Waveform</text><line x1=\"255\" y1=\"125\" x2=\"470\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"260\" y1=\"135\" x2=\"260\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 260 125 Q 284 -15 308 125 Q 332 -15 356 125 Q 380 -15 404 125 Q 428 -15 452 125\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\" /><path d=\"M 260 125 Q 272 55 284 55 Q 304 61 322.4 66.2 Q 327.2 55 332 55 Q 352 61 370.4 66.2 Q 375.2 55 380 55 Q 400 61 418.4 66.2 Q 423.2 55 428 55 Q 440 59 452 63\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.2\" /><text x=\"362\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Dashed: pulsating DC (f<tspan baseline-shift=\"sub\">out</tspan> = 2f)</text><text x=\"362\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Solid: with parallel C filter</text><text x=\"245\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Parallel capacitor C across R<tspan baseline-shift=\"sub\">L</tspan> smooths AC ripple</text></svg>",
+     "caption": "Centre-tap full-wave rectifier and output waveforms (dashed: without filter; solid: smoothed by parallel capacitor).",
+     "alt": "Centre-tap transformer full-wave rectifier circuit with diodes D1 and D2 feeding load resistor RL, alongside pulsating DC and capacitor-filtered output waveforms."
+    },
+    {
+     "type": "text",
+     "text": "In a **half-wave rectifier (HWR)**, a single diode conducts only during positive half-cycles (blocking negative half-cycles). In a **centre-tap full-wave rectifier (FWR)**, $D_1$ conducts during positive half-cycles and $D_2$ during negative half-cycles, pushing current in the **same direction** through $R_L$ every half-cycle. For an AC input of RMS voltage $V_{\\text{rms,in}}$ per half-winding, the peak is $V_0 = \\sqrt{2}\\,V_{\\text{rms,in}}$ (and $V_{\\text{dc}} = I_{\\text{dc}} R_L$, $V_{\\text{rms}} = I_{\\text{rms}} R_L$ for ideal diodes)."
+    },
+    {
+     "type": "table",
+     "caption": "Half-wave vs Full-wave rectifier parameters (for sinusoidal input of peak $I_0$, peak $V_0$ per half-winding, and frequency $f$).",
+     "head": [
+      "Quantity",
+      "Half-Wave",
+      "Full-Wave"
+     ],
+     "rows": [
+      [
+       "Diodes needed",
+       "1",
+       "2 (centre-tap) / 4 (bridge)"
+      ],
+      [
+       "Output frequency",
+       "$f$",
+       "$2f$"
+      ],
+      [
+       "DC average current $I_{\\text{dc}}$",
+       "$I_0 / \\pi$",
+       "$2I_0 / \\pi$"
+      ],
+      [
+       "RMS current $I_{\\text{rms}}$",
+       "$I_0 / 2$",
+       "$I_0 / \\sqrt{2}$"
+      ],
+      [
+       "Form factor $I_{\\text{rms}}/I_{\\text{dc}}$",
+       "$\\pi/2 \\approx 1.57$",
+       "$\\pi/(2\\sqrt{2}) \\approx 1.11$"
+      ],
+      [
+       "Max efficiency $\\eta_{\\max}$",
+       "$4/\\pi^2 \\approx 40.6\\%$",
+       "$8/\\pi^2 \\approx 81.1\\%$ ($81.2\\%$)"
+      ],
+      [
+       "Ripple factor $\\gamma$",
+       "$1.21$",
+       "$0.48$"
+      ],
+      [
+       "Peak Inverse Voltage (PIV)",
+       "$V_0$ ($2V_0$ with C filter)",
+       "$2V_0$ (centre-tap) / $V_0$ (bridge)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Efficiency, ripple & filtering**: With diode forward resistance $r_f$, $\\eta = \\eta_{\\max}\\,\\dfrac{R_L}{r_f + R_L}$ and $\\gamma = \\sqrt{(I_{\\text{rms}}/I_{\\text{dc}})^2 - 1}$. A rectified wave is DC plus unwanted AC ripple. Connect a **capacitor in parallel** with $R_L$ (requiring $X_C \\ll R_L$, i.e. $R_L C \\gg T$) OR an **inductor in series** with $R_L$ (requiring $X_L \\gg R_L$) to obtain steady DC."
+    },
+    {
+     "type": "example",
+     "title": "Full-wave rectifier frequency and instantaneous diode state",
+     "question": "A centre-tap full-wave rectifier has diodes $D_1$ (upper half) and $D_2$ (lower half) fed by $v_{\\text{in}} = 220\\sin(100\\pi t)\\text{ V}$ per half-winding. Find the output ripple frequency and state which diode conducts at $t = 15\\text{ ms}$.",
+     "steps": [
+      "Input angular frequency $\\omega = 100\\pi\\text{ rad s}^{-1} \\implies f_{\\text{in}} = \\dfrac{100\\pi}{2\\pi} = 50\\text{ Hz}$.",
+      "For a full-wave rectifier, output frequency $f_{\\text{out}} = 2 f_{\\text{in}} = 100\\text{ Hz}$.",
+      "At $t = 15\\text{ ms} = 0.015\\text{ s}$: $\\theta = 100\\pi (0.015) = 1.5\\pi$, so $\\sin(1.5\\pi) = -1$.",
+      "Since $v_{\\text{in}}$ is negative, the upper end is negative and the lower end is positive: $D_1$ is reverse biased (OFF) and $D_2$ is forward biased (ON)."
+     ],
+     "answer": "$f_{\\text{out}} = 100\\text{ Hz}$; at $t = 15\\text{ ms}$, $D_2$ conducts and $D_1$ is OFF."
+    }
+   ]
+  },
+  {
+   "id": "zener-diode",
+   "title": "Zener diode and voltage regulation",
+   "summary": "Heavily doped breakdown diode, shunt voltage regulator equations, and safe series/load resistance limits.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Special purpose diodes (Zener, photodiode, LED, solar cell) were removed from the 2023 rationalised NCERT text, but remain **explicitly in the current JEE Main/NEET syllabus** and are actively tested (including 2024–2026 papers)."
+    },
+    {
+     "type": "definition",
+     "term": "Zener diode",
+     "text": "A ==heavily doped== p-n junction diode specially designed to operate safely in the **reverse breakdown region** without getting damaged. Heavy doping makes the depletion layer extremely narrow ($< 10^{-6}\\text{ m}$), producing a very strong electric field ($\\sim 5 \\times 10^6\\text{ V m}^{-1}$) even at low reverse voltages (Zener effect dominates for $V_Z < 6\\text{ V}$ with a negative temp. coeff., vs Avalanche breakdown above $6\\text{ V}$; see previous section). In **forward bias**, a Zener diode behaves just like an ordinary p-n junction diode."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 490 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"zener-diode-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\" /></marker></defs><text x=\"125\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Zener Voltage Regulator</text><circle cx=\"40\" cy=\"118\" r=\"16\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"40\" y=\"123\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">V<tspan baseline-shift=\"sub\">in</tspan></text><text x=\"24\" y=\"96\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">+</text><text x=\"24\" y=\"144\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0284c7\">−</text><line x1=\"40\" y1=\"102\" x2=\"40\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"40\" y1=\"56\" x2=\"76\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><rect x=\"76\" y=\"46\" width=\"42\" height=\"20\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\" /><text x=\"97\" y=\"61\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">R<tspan baseline-shift=\"sub\">s</tspan></text><line x1=\"118\" y1=\"56\" x2=\"210\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"40\" y1=\"134\" x2=\"40\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"40\" y1=\"186\" x2=\"210\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"152\" y1=\"56\" x2=\"152\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polygon points=\"142,132 162,132 152,110\" fill=\"#db2777\" /><polyline points=\"140,105 144,110 160,110 164,115\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.2\" /><line x1=\"152\" y1=\"132\" x2=\"152\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"124\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">V<tspan baseline-shift=\"sub\">Z</tspan></text><line x1=\"210\" y1=\"56\" x2=\"210\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><rect x=\"198\" y=\"95\" width=\"24\" height=\"46\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.8\" /><text x=\"210\" y=\"123\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">R<tspan baseline-shift=\"sub\">L</tspan></text><line x1=\"210\" y1=\"141\" x2=\"210\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"122\" y=\"42\" font-size=\"14\" fill=\"#059669\">I<tspan baseline-shift=\"sub\">s</tspan> →</text><text x=\"162\" y=\"86\" font-size=\"14\" fill=\"#db2777\">↓I<tspan baseline-shift=\"sub\">Z</tspan></text><text x=\"218\" y=\"86\" font-size=\"14\" fill=\"#0284c7\">↓I<tspan baseline-shift=\"sub\">L</tspan></text><text x=\"378\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Zener I-V Curve</text><line x1=\"276\" y1=\"115\" x2=\"462\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#zener-diode-arr)\" /><line x1=\"388\" y1=\"226\" x2=\"388\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#zener-diode-arr)\" /><text x=\"476\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">V</text><text x=\"276\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">−V</text><text x=\"398\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#0f172a\">I (mA)</text><text x=\"398\" y=\"232\" font-size=\"14\" text-anchor=\"start\" fill=\"#0f172a\">−I</text><path d=\"M 388 115 Q 418 114 428 98 L 438 48\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><path d=\"M 388 115 Q 324 116 312 120 Q 308 124 307 215\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.4\" /><circle cx=\"312\" cy=\"115\" r=\"3\" fill=\"#db2777\" /><text x=\"312\" y=\"97\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">−V<tspan baseline-shift=\"sub\">Z</tspan></text><text x=\"348\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Const. V<tspan baseline-shift=\"sub\">Z</tspan></text></svg>",
+     "caption": "Zener shunt regulator circuit (left) and Zener I-V curve showing sharp vertical breakdown at $-V_Z$ (right).",
+     "alt": "Zener voltage regulator circuit with series resistor Rs, reverse-biased Zener diode and parallel load RL, plus I-V characteristic showing sharp vertical current drop at -Vz."
+    },
+    {
+     "type": "formula",
+     "label": "Zener voltage regulator equations",
+     "tex": "\\begin{gathered}I_s = \\frac{V_{\\text{in}} - V_Z}{R_s} \\\\[4pt] I_L = \\frac{V_Z}{R_L} \\\\[4pt] I_Z = I_s - I_L \\\\[4pt] P_Z = V_Z\\,I_Z\\end{gathered}",
+     "where": [
+      {
+       "symbol": "V_Z",
+       "meaning": "Zener breakdown voltage",
+       "unit": "V"
+      },
+      {
+       "symbol": "R_s",
+       "meaning": "series current-limiting resistor",
+       "unit": "$\\Omega$"
+      },
+      {
+       "symbol": "R_L",
+       "meaning": "load resistor",
+       "unit": "$\\Omega$"
+      }
+     ],
+     "note": "Check first if the Zener is actually in breakdown: compute open-circuit voltage $V_{\\text{oc}} = V_{\\text{in}} \\dfrac{R_L}{R_s + R_L}$. The Zener regulates **only if $V_{\\text{oc}} \\ge V_Z$**; otherwise $I_Z = 0$ and the Zener acts as an open circuit!"
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Zener design tricks in JEE**: (1) **Minimum $R_s$ for safety**: without a load ($I_L = 0$), $R_{s,\\min} = \\dfrac{V_{\\text{in},\\max} - V_Z}{I_{Z,\\max}}$ where $I_{Z,\\max} = P_{Z,\\max}/V_Z$. If a fixed load $R_L$ IS always connected, $R_{s,\\min} = \\dfrac{V_{\\text{in},\\max} - V_Z}{I_{Z,\\max} + V_Z/R_L}$. (2) **Minimum and maximum $R_L$**: $R_{L,\\min}$ occurs when $I_Z = 0$ (all $I_s$ goes to load), and $R_{L,\\max}$ occurs when $I_Z = I_{Z,\\max}$. (3) **Protective resistor $R_p$** in a characteristic-curve/potential-divider test with variable supply $0\\text{–}V_{\\max}$: $R_p = (V_{\\max} - V_Z)/I_{Z,\\max}$ (or $V_{\\text{drop}}/I_{Z,\\max}$ if max drop across $R_p$ is specified). (4) **Multiple Zeners & clippers**: two identical Zeners in **series** share breakdown voltage and power equally ($V_{Z,\\text{eq}} = 2V_Z$, $P_{\\text{each}} = P_{\\text{tot}}/2$); two Zeners in **parallel** (same polarity) clamp at the smaller $V_Z$; a **single** Zener in shunt clips AC at $+V_Z$ and $-V_\\gamma$ (or $0$ if ideal), while two Zeners **back-to-back** (oppositely oriented in series) clip at $+(V_{Z1} + V_\\gamma)$ and $-(V_{Z2} + V_\\gamma)$ (or $+V_{Z1}$ and $-V_{Z2}$ if ideal forward)."
+    },
+    {
+     "type": "example",
+     "title": "Regulator current and load resistance range",
+     "question": "An $8\\text{ V}$ Zener diode with $I_{Z,\\max} = 20\\text{ mA}$ is connected with $R_s = 100\\ \\Omega$ across a $12\\text{ V}$ supply and a variable load $R_L$. Find (a) $I_Z$ when $R_L = 400\\ \\Omega$, and (b) the ratio $R_{L,\\max}/R_{L,\\min}$ for safe regulation.",
+     "steps": [
+      "Series current: $I_s = \\dfrac{12 - 8}{100} = 0.04\\text{ A} = 40\\text{ mA}$.",
+      "(a) At $R_L = 400\\ \\Omega$: $I_L = \\dfrac{8}{400} = 20\\text{ mA}$, so $I_Z = 40 - 20 = 20\\text{ mA}$.",
+      "(b) Minimum $R_L$ (when $I_Z = 0$): $I_{L,\\max} = 40\\text{ mA} \\implies R_{L,\\min} = \\dfrac{8}{0.04} = 200\\ \\Omega$.",
+      "Maximum $R_L$ (when $I_Z = I_{Z,\\max} = 20\\text{ mA}$): $I_{L,\\min} = 40 - 20 = 20\\text{ mA} \\implies R_{L,\\max} = \\dfrac{8}{0.02} = 400\\ \\Omega$.",
+      "Ratio: $\\dfrac{R_{L,\\max}}{R_{L,\\min}} = \\dfrac{400}{200} = 2$."
+     ],
+     "answer": "(a) $I_Z = 20\\text{ mA}$; (b) $R_{L,\\max}/R_{L,\\min} = 2$"
+    }
+   ]
+  },
+  {
+   "id": "optoelectronic-diodes",
+   "title": "Optoelectronic junction devices: photodiode, LED and solar cell",
+   "summary": "Operating bias, I-V quadrants, threshold wavelength hc/Eg, and design rules for optical diodes.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Optoelectronic p-n junction devices convert light energy into electrical signals or vice versa. Photons with energy $h\\nu \\ge E_g$ create electron–hole pairs near the junction, whereas forward-injected carriers in direct-bandgap materials recombine to emit photons."
+    },
+    {
+     "type": "panels",
+     "title": "Three optoelectronic diodes",
+     "items": [
+      {
+       "title": "Photodiode",
+       "icon": "eye",
+       "points": [
+        "Operated in **reverse bias**",
+        "Measures light intensity ($I_{\\text{photo}} \\propto$ intensity)",
+        "Detects $\\lambda \\le hc/E_g$"
+       ]
+      },
+      {
+       "title": "Light Emitting Diode (LED)",
+       "icon": "bulb",
+       "points": [
+        "**Heavily doped**, operated in **forward bias**",
+        "Emits photon energy $h\\nu \\le E_g$",
+        "Needs series resistor $R_S$ for safety"
+       ]
+      },
+      {
+       "title": "Solar Cell",
+       "icon": "sun",
+       "points": [
+        "**No external bias**; large junction area",
+        "I-V curve in **4th quadrant**",
+        "Materials: Si ($1.1\\text{ eV}$), GaAs ($1.42\\text{–}1.43\\text{ eV}$)"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 235\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"optoelectronic-diodes-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\" /></marker></defs><text x=\"120\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Photodiode (3rd Quad.)</text><line x1=\"216\" y1=\"50\" x2=\"35\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#optoelectronic-diodes-arr)\" /><line x1=\"200\" y1=\"36\" x2=\"200\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#optoelectronic-diodes-arr)\" /><text x=\"22\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">−V</text><text x=\"212\" y=\"198\" font-size=\"14\" fill=\"#0f172a\">−I</text><text x=\"212\" y=\"42\" font-size=\"14\" fill=\"#0f172a\">O</text><path d=\"M 200 55 L 55 57\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><path d=\"M 200 84 L 55 86\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"84\" r=\"3\" fill=\"#0284c7\" /><path d=\"M 200 120 L 55 122\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"120\" r=\"3\" fill=\"#4f46e5\" /><path d=\"M 200 156 L 55 158\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"200\" cy=\"156\" r=\"3\" fill=\"#db2777\" /><text x=\"102\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">I₁</text><text x=\"102\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">I₂</text><text x=\"116\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">I₃ (&gt; I₂ &gt; I₁)</text><text x=\"362\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Solar Cell (4th Quad.)</text><line x1=\"280\" y1=\"55\" x2=\"458\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#optoelectronic-diodes-arr)\" /><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#optoelectronic-diodes-arr)\" /><text x=\"452\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">V</text><text x=\"258\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">−I</text><text x=\"265\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">O</text><path d=\"M 280 164 Q 396 162 414 55\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><circle cx=\"280\" cy=\"164\" r=\"3.5\" fill=\"#059669\" /><circle cx=\"414\" cy=\"55\" r=\"3.5\" fill=\"#059669\" /><text x=\"308\" y=\"184\" font-size=\"14\" fill=\"#059669\">I<tspan baseline-shift=\"sub\">sc</tspan></text><text x=\"414\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">V<tspan baseline-shift=\"sub\">oc</tspan></text></svg>",
+     "caption": "Photodiode reverse-bias curves (dashed: dark current) for increasing **light intensities** $I_1 < I_2 < I_3$ (left; curves cross the $-I$ axis below the origin) and solar cell 4th-quadrant curve (right).",
+     "alt": "Third-quadrant I-V curves of a photodiode showing larger magnitude photocurrent at higher light intensities, and fourth-quadrant I-V curve of a solar cell between I_sc and V_oc."
+    },
+    {
+     "type": "formula",
+     "label": "Optical threshold wavelength",
+     "tex": "\\lambda_{\\max} = \\frac{h\\,c}{E_g} \\approx \\frac{1240\\ \\text{eV}\\cdot\\text{nm}}{E_g\\text{ (eV)}}",
+     "note": "A photodiode only detects photons with $\\lambda \\le \\lambda_{\\max}$ ($h\\nu \\ge E_g$). For an LED, emitted photon energy is $h\\nu \\le E_g$ (usually taken as $\\approx E_g$ in numericals)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Why is a photodiode reverse-biased?** Under illumination, equal numbers of extra electrons $\\Delta n$ and holes $\\Delta p$ are created. Because minority carrier density is tiny ($n_{\\text{min}} \\ll n_{\\text{maj}}$), the ==fractional change in minority-carrier reverse current is huge== and easy to measure, whereas the fractional change in large forward current would be drowned out."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch out for three favourite JEE traps on optoelectronic devices: (1) A **solar cell** has a **much larger** junction area than a photodiode (to harvest maximum sunlight, not narrower). (2) In an **LED**, light intensity increases with forward current only up to a maximum and then **decreases** (due to heating and non-radiative recombination). (3) LED materials like **GaAs** ($1.42\\text{–}1.43\\text{ eV}$, infrared; NCERT prints $1.43\\text{ eV}$ while some JEE problems specify $1.42\\text{ eV}$) and **GaAsP** ($1.9\\text{ eV}$, red) are heavily doped, whereas Si/Ge are unsuitable for visible LEDs."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Photodiode current vs bias**: Above a small reverse voltage, photocurrent depends **only on light intensity** (virtually independent of reverse-bias voltage until breakdown).",
+      "**LED I-V curve & advantages**: Same 1st-quadrant exponential shape as an ordinary diode, but with a **higher cut-in voltage** ($\\approx 1.5\\text{–}3.5\\text{ V}$, shifting right from red to yellow to green to blue as $E_g$ grows) and low reverse breakdown ($\\sim 5\\text{ V}$). Advantages over incandescent bulbs: low voltage/power, fast on-off switching, long life, ruggedness, nearly monochromatic light ($100\\text{–}500\\text{ Å}$ bandwidth).",
+      "**Solar cell parameters & criteria**: **$I_{\\text{sc}}$** is short-circuit current ($V = 0$); **$V_{\\text{oc}}$** is open-circuit voltage ($I = 0$). Three basic processes: **generation** of e–h pairs, **separation** by the depletion field, and **collection** at the contacts. Ideal materials have $E_g \\approx 1.5\\text{ eV}$ (e.g. Si, GaAs, CdTe), high optical absorption, good conductivity, availability, and low cost."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "LED wavelength and safety series resistor",
+     "question": "(a) A GaAsP LED has $E_g = 1.9\\text{ eV}$. Find the emitted wavelength. (b) An LED rated at maximum power $2\\text{ mW}$ is used in series with a resistor $R_S$ across a $5\\text{ V}$ supply at $0.5\\text{ mA}$. Find the minimum safe $R_S$.",
+     "steps": [
+      "(a) $\\lambda = \\dfrac{hc}{E_g} = \\dfrac{6.63\\times 10^{-34} \\times 3\\times 10^8}{1.9 \\times 1.6\\times 10^{-19}} \\approx 654\\text{ nm}$ (red light).",
+      "(b) Maximum allowable voltage across LED: $V_{\\text{LED}} = \\dfrac{P_{\\max}}{I} = \\dfrac{2\\times 10^{-3}}{0.5\\times 10^{-3}} = 4\\text{ V}$.",
+      "Remaining drop across $R_S$: $V_R = 5 - 4 = 1\\text{ V}$.",
+      "$R_{S,\\min} = \\dfrac{1\\text{ V}}{0.5\\text{ mA}} = 2\\ \\text{k}\\Omega$."
+     ],
+     "answer": "(a) $654\\text{ nm}$; (b) $R_{S,\\min} = 2\\ \\text{k}\\Omega$"
+    }
+   ]
+  },
+  {
+   "id": "transistor-basics",
+   "title": "Junction transistor: structure, action and current gains",
+   "summary": "n-p-n vs p-n-p symbols, E/B/C size and doping, active-mode biasing, alpha and beta relations.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Junction transistors were dropped from NCERT since the 2019 revision (absent in the 2023 rationalised editions) and from NTA's 2024+ JEE Main/NEET syllabi, but are heavily represented in PYQs up to 2023."
+    },
+    {
+     "type": "text",
+     "text": "A **bipolar junction transistor (BJT)** is a three-terminal, two-junction semiconductor sandwich—either **n-p-n** or **p-n-p**. The three regions have strictly unequal sizes and doping levels so transistor action works."
+    },
+    {
+     "type": "table",
+     "caption": "Relative size and doping of the three transistor segments.",
+     "head": [
+      "Region",
+      "Relative Size",
+      "Doping Level",
+      "Role"
+     ],
+     "rows": [
+      [
+       "Emitter (E)",
+       "Moderate",
+       "Heavily doped",
+       "Supplies majority carriers"
+      ],
+      [
+       "Base (B)",
+       "Very thin ($\\sim 1\\ \\mu\\text{m}$ or less, far thinner than E/C)",
+       "Lightly doped",
+       "Passes $>95\\%$ carriers to C"
+      ],
+      [
+       "Collector (C)",
+       "Largest (thickest)",
+       "Moderately doped",
+       "Collects carriers, dissipates heat"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"transistor-basics-arr-npn\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#4f46e5\" /></marker><marker id=\"transistor-basics-arr-pnp\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#db2777\" /></marker></defs><text x=\"115\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">n-p-n Transistor</text><circle cx=\"115\" cy=\"100\" r=\"48\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"95\" y1=\"72\" x2=\"95\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"50\" y1=\"100\" x2=\"95\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"95\" y1=\"86\" x2=\"145\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"95\" y1=\"114\" x2=\"134\" y2=\"136\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#transistor-basics-arr-npn)\" /><line x1=\"134\" y1=\"136\" x2=\"145\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"40\" y=\"96\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">B</text><text x=\"154\" y=\"58\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"154\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">E</text><text x=\"115\" y=\"174\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Arrow out (N-P-N)</text><text x=\"345\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">p-n-p Transistor</text><circle cx=\"345\" cy=\"100\" r=\"48\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"325\" y1=\"72\" x2=\"325\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"3\" /><line x1=\"280\" y1=\"100\" x2=\"325\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"325\" y1=\"86\" x2=\"375\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"375\" y1=\"142\" x2=\"336\" y2=\"120\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#transistor-basics-arr-pnp)\" /><line x1=\"336\" y1=\"120\" x2=\"325\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"270\" y=\"96\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">B</text><text x=\"384\" y=\"58\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"384\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">E</text><text x=\"345\" y=\"174\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Arrow in (P-N-P)</text></svg>",
+     "caption": "Circuit symbols of n-p-n and p-n-p transistors. The emitter arrow always shows conventional current direction (from $p \\to n$).",
+     "alt": "Circuit symbols of n-p-n transistor with emitter arrow pointing outward and p-n-p transistor with emitter arrow pointing inward."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Operating modes & back-to-back trap**: **Active** (EB forward, CB reverse — amplifier), **Cut-off** (EB reverse, CB reverse — OFF switch), **Saturation** (EB forward, CB forward — ON switch), **Inverse active** (EB reverse, CB forward). ==Two discrete diodes connected back-to-back cannot act as a transistor== because the joined middle region is far too thick and **not lightly doped** (and separated by a metallic lead/contact), so injected carriers recombine before reaching the collector."
+    },
+    {
+     "type": "formula",
+     "label": "Transistor currents and current gains",
+     "tex": "\\begin{gathered}I_E = I_B + I_C \\\\[4pt] \\alpha = \\frac{I_C}{I_E} \\quad (\\text{CB gain, } < 1) \\\\[4pt] \\beta = \\frac{I_C}{I_B} \\quad (\\text{CE gain, } 20\\text{–}500) \\\\[4pt] \\beta = \\frac{\\alpha}{1 - \\alpha} \\\\[4pt] \\alpha = \\frac{\\beta}{1 + \\beta}\\end{gathered}",
+     "note": "Also $\\gamma = I_E/I_B = 1 + \\beta = 1/(1 - \\alpha)$ (common-collector gain) and $\\dfrac{1}{\\alpha} - \\dfrac{1}{\\beta} = 1$; the small-signal ratios $\\alpha_{ac} = \\Delta I_C/\\Delta I_E$ and $\\beta_{ac} = \\Delta I_C/\\Delta I_B$ obey the same relations. An **n-p-n** transistor is preferred over p-n-p for fast, high-current circuits because its majority carriers are **electrons**, which have higher mobility than holes ($\\mu_e > \\mu_h$)."
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "**Multimeter test for p-n-p vs n-p-n**: Treat the transistor near the base as two diodes sharing terminal B. For a **p-n-p** transistor (n-type base), low resistance occurs when the **negative** lead touches B and the **positive** lead touches E or C. For an **n-p-n** transistor (p-type base), low resistance occurs when the **positive** lead touches B and the **negative** lead touches E or C."
+    },
+    {
+     "type": "example",
+     "title": "Emitter, collector and base currents",
+     "question": "In a common-base n-p-n transistor, the collector current is $24\\text{ mA}$. If $80\\%$ of the electrons emitted by the emitter reach the collector, find the base current and $\\beta$.",
+     "steps": [
+      "$\\alpha = \\dfrac{I_C}{I_E} = 0.80 \\implies I_E = \\dfrac{24}{0.80} = 30\\text{ mA}$.",
+      "$I_B = I_E - I_C = 30 - 24 = 6\\text{ mA}$.",
+      "$\\beta = \\dfrac{I_C}{I_B} = \\dfrac{24}{6} = 4$ (or $\\dfrac{0.8}{1 - 0.8} = 4$)."
+     ],
+     "answer": "$I_B = 6\\text{ mA}$, $\\beta = 4$"
+    }
+   ]
+  },
+  {
+   "id": "transistor-characteristics",
+   "title": "Transistor characteristics in CE configuration",
+   "summary": "Input and output characteristic curves, dynamic resistances ri and ro, and operating regions.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In the **common-emitter (CE)** configuration, the emitter is common to both input (base–emitter) and output (collector–emitter) loops. It is the most widely used configuration because it provides high current, voltage, and power gain."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 245\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"transistor-characteristics-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\" /></marker></defs><text x=\"120\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">CE Output Curves</text><line x1=\"42\" y1=\"190\" x2=\"228\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#transistor-characteristics-arr)\" /><line x1=\"42\" y1=\"190\" x2=\"42\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#transistor-characteristics-arr)\" /><text x=\"214\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">V<tspan baseline-shift=\"sub\">CE</tspan></text><text x=\"14\" y=\"48\" font-size=\"14\" fill=\"#0f172a\">I<tspan baseline-shift=\"sub\">C</tspan></text><rect x=\"43\" y=\"45\" width=\"24\" height=\"144\" fill=\"#fde68a\" fill-opacity=\"0.5\" /><text x=\"55\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">Sat.</text><text x=\"140\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">I<tspan baseline-shift=\"sub\">B3</tspan> &gt; I<tspan baseline-shift=\"sub\">B2</tspan> &gt; I<tspan baseline-shift=\"sub\">B1</tspan></text><path d=\"M 42 186 L 204 184\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3,3\" /><path d=\"M 42 190 Q 62 155 75 152 L 204 144\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 42 190 Q 62 115 75 110 L 204 100\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 42 190 Q 62 75 75 68 L 204 56\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"210\" y=\"60\" font-size=\"14\" fill=\"#db2777\">I<tspan baseline-shift=\"sub\">B3</tspan></text><text x=\"210\" y=\"104\" font-size=\"14\" fill=\"#4f46e5\">I<tspan baseline-shift=\"sub\">B2</tspan></text><text x=\"210\" y=\"148\" font-size=\"14\" fill=\"#0284c7\">I<tspan baseline-shift=\"sub\">B1</tspan></text><text x=\"138\" y=\"177\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Cut-off (I<tspan baseline-shift=\"sub\">B</tspan>=0)</text><text x=\"138\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Active region</text><text x=\"365\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Transfer Curve (Switch)</text><line x1=\"272\" y1=\"190\" x2=\"455\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#transistor-characteristics-arr)\" /><line x1=\"272\" y1=\"190\" x2=\"272\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#transistor-characteristics-arr)\" /><text x=\"446\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">V<tspan baseline-shift=\"sub\">i</tspan></text><text x=\"246\" y=\"48\" font-size=\"14\" fill=\"#0f172a\">V<tspan baseline-shift=\"sub\">o</tspan></text><path d=\"M 272 62 L 322 62 L 392 178 L 445 182\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.4\" /><text x=\"298\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">Cut-off</text><text x=\"365\" y=\"114\" font-size=\"14\" fill=\"#059669\">Active</text><text x=\"420\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Sat.</text></svg>",
+     "caption": "CE output characteristics ($I_C$ vs $V_{CE}$) and transfer characteristic ($V_o$ vs $V_i$) showing the three operating regions.",
+     "alt": "CE output curves of Ic versus Vce for increasing Ib values showing saturation, active and cut-off regions, alongside transfer curve Vo versus Vi."
+    },
+    {
+     "type": "formula",
+     "label": "CE input and output dynamic resistances",
+     "tex": "\\begin{gathered}r_i = \\left(\\frac{\\Delta V_{BE}}{\\Delta I_B}\\right)_{V_{CE}} \\\\[4pt] r_o = \\left(\\frac{\\Delta V_{CE}}{\\Delta I_C}\\right)_{I_B} \\\\[4pt] \\beta_{ac} = \\left(\\frac{\\Delta I_C}{\\Delta I_B}\\right)_{V_{CE}}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "r_i",
+       "meaning": "input resistance (forward-biased EB, $\\sim 100\\text{–}1000\\ \\Omega$)",
+       "unit": "$\\Omega$"
+      },
+      {
+       "symbol": "r_o",
+       "meaning": "output resistance (reverse-biased CB, $\\sim 50\\text{–}100\\ \\text{k}\\Omega$)",
+       "unit": "$\\Omega$"
+      }
+     ],
+     "note": "The typical ratio ==$r_o / r_i$ lies in the range $10^2$ to $10^3$== (e.g. $50\\text{–}100\\text{ k}\\Omega$ over $100\\text{–}1000\\ \\Omega$). The **input curve** ($I_B$ in $\\mu\\text{A}$ vs $V_{BE}$ in V) resembles a forward-biased diode and shifts slightly right as $V_{CE}$ increases; $1/r_i = dI_B/dV_{BE}$ stays nearly zero until $V_{BE} \\approx 0.7\\text{ V}$ and then rises sharply. To find **$\\beta_{ac}$** from output curves, draw a vertical line at the given constant $V_{CE}$ and take $\\Delta I_C / \\Delta I_B$ between two adjacent curves."
+    }
+   ]
+  },
+  {
+   "id": "transistor-amplifier-switch",
+   "title": "Transistor as an amplifier, switch and integrated circuits",
+   "summary": "CE amplifier gains (Av, Ap, gm), 180-degree phase inversion, saturation switching, and monolithic ICs.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When biased in the **active region**, small changes in base-emitter voltage $\\Delta V_{BE}$ produce large proportional changes in collector current $\\Delta I_C$. Passing $\\Delta I_C$ through a collector load resistor $R_C$ yields an amplified output voltage $\\Delta V_{CE} = -\\Delta I_C R_C$."
+    },
+    {
+     "type": "formula",
+     "label": "CE amplifier gains and transconductance",
+     "tex": "\\begin{gathered}A_v = \\frac{\\Delta V_o}{\\Delta V_i} = -\\beta_{ac}\\frac{R_C}{r_i} = -g_m\\,R_C \\\\[4pt] g_m = \\frac{\\Delta I_C}{\\Delta V_{BE}} = \\frac{\\beta_{ac}}{r_i} \\\\[4pt] A_p = \\beta_{ac}\\,|A_v| = \\beta_{ac}^2\\frac{R_C}{r_i}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "A_v",
+       "meaning": "voltage gain ($-$ sign means $180^\\circ$ phase reversal)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "g_m",
+       "meaning": "transconductance",
+       "unit": "$\\Omega^{-1}$ (mho or S)"
+      },
+      {
+       "symbol": "A_p",
+       "meaning": "power gain; in decibels, $10\\log_{10} A_p$",
+       "unit": "dimensionless / dB"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Phase difference in CE amplifier**: As input $V_i$ increases, $I_B$ and $I_C$ increase, so $V_o = V_{CC} - I_C R_C$ **decreases**. Therefore, output and input AC voltages are always ==$180^\\circ$ ($\\pi$ rad) out of phase==."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**KVL loops & exam shortcuts**: Input loop: $V_{BB} = I_B R_B + V_{BE}$; output loop: $V_{CC} = I_C R_C + V_{CE}$. From the linear active slope of a **transfer curve**, $|A_v| = |\\Delta V_o/\\Delta V_i|$ directly gives $A_p = |A_v|^2\\,(r_i/R_C)$. Note voltage gain in dB is $20\\log_{10}|A_v|$ (whereas power gain is $10\\log_{10} A_p$). **Classic trap**: if a CE amplifier problem gives a current amplification factor $< 1$, that value is $\\alpha$—convert $\\beta = \\alpha/(1-\\alpha)$ first!"
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Transistor as Amplifier",
+      "points": [
+       "Operates in **active region**",
+       "EB forward biased, CB reverse biased",
+       "Linear relationship between $\\Delta V_o$ and $\\Delta V_i$"
+      ]
+     },
+     "right": {
+      "title": "Transistor as Switch",
+      "points": [
+       "Switches between **cut-off** (OFF, $I_C=0$, $V_o = V_{CC}$) and **saturation** (ON, $V_{CE} \\approx 0$, $I_C \\approx V_{CC}/R_C$)",
+       "Minimum base current for saturation: $I_{B,\\min} = \\dfrac{V_{CC}}{\\beta_{dc} R_C}$"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "Feeding a fraction $\\beta_f$ of the output back **in phase** (positive feedback) to a transistor amplifier creates a **transistor oscillator** (converting DC power into sustained AC oscillations) when the **Barkhausen criterion** holds: loop gain $|A\\beta_f| = 1$ and total phase shift around the loop is $0^\\circ$ or $360^\\circ$ (since a CE stage shifts by $180^\\circ$, the feedback network provides the other $180^\\circ$). Packing millions of transistors, diodes, resistors and capacitors onto a single silicon chip forms a **monolithic integrated circuit (IC)**—linear/analogue (e.g. op-amp) or digital (e.g. logic gates, microprocessors)—acting as a complete electronic circuit."
+    },
+    {
+     "type": "example",
+     "title": "CE amplifier gains and switch saturation",
+     "question": "(a) A CE amplifier has $r_i = 1\\text{ k}\\Omega$, $R_C = 4\\text{ k}\\Omega$, and $\\Delta I_C = 2\\text{ mA}$ for $\\Delta I_B = 20\\ \\mu\\text{A}$. Find $|A_v|$, $g_m$, and $A_p$ (in dB approx). (b) For a switch with $V_{CC} = 5\\text{ V}$, $R_C = 1\\text{ k}\\Omega$, $R_B = 100\\text{ k}\\Omega$, $\\beta_{dc} = 200$, and $V_{BE} = 1.0\\text{ V}$, find the minimum $V_i$ for saturation.",
+     "steps": [
+      "(a) $\\beta_{ac} = \\dfrac{2\\times 10^{-3}}{20\\times 10^{-6}} = 100$.",
+      "$|A_v| = \\beta_{ac}\\dfrac{R_C}{r_i} = 100 \\times \\dfrac{4}{1} = 400$; $g_m = \\dfrac{100}{1000} = 0.1\\text{ S}$.",
+      "$A_p = \\beta_{ac} |A_v| = 100 \\times 400 = 4 \\times 10^4 \\implies \\text{dB} = 10\\log_{10}(4\\times 10^4) \\approx 46\\text{ dB}$.",
+      "(b) At saturation ($V_{CE} \\approx 0$): $I_{C,\\text{sat}} = \\dfrac{5\\text{ V}}{1\\text{ k}\\Omega} = 5\\text{ mA}$, so $I_{B,\\min} = \\dfrac{5\\text{ mA}}{200} = 25\\ \\mu\\text{A}$.",
+      "$V_{i,\\min} = V_{BE} + I_{B,\\min} R_B = 1.0 + (25\\times 10^{-6})(10^5) = 1.0 + 2.5 = 3.5\\text{ V}$."
+     ],
+     "answer": "(a) $|A_v| = 400$, $g_m = 0.1\\text{ S}$, $A_p = 4\\times 10^4$ ($\\approx 46\\text{ dB}$); (b) $V_{i,\\min} = 3.5\\text{ V}$"
+    }
+   ]
+  },
+  {
+   "id": "logic-gates-basic",
+   "title": "Digital electronics and basic logic gates",
+   "summary": "Binary logic levels, symbols and truth tables for NOT, OR, AND, XOR, XNOR, and waveform analysis.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Logic gates were removed from the 2023 NCERT book, yet they remain **explicitly in the official JEE Main and NEET syllabi** and are the **most frequently tested topic** (including 2024, 2025 and 2026 papers)."
+    },
+    {
+     "type": "text",
+     "text": "Unlike **analogue signals** (which vary continuously with time), **digital signals** take only two discrete voltage levels: **HIGH (1)** (typically $+5\\text{ V}$) and **LOW (0)** (typically $0\\text{ V}$)—this is **positive logic** (negative logic reverses 0 and 1). A **logic gate** implements a Boolean relation between binary inputs and output, summarised in a **truth table**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 252\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"22\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">NOT</text><text x=\"20\" y=\"63\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><line x1=\"28\" y1=\"58\" x2=\"55\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polygon points=\"55,40 55,76 92,58\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"97\" cy=\"58\" r=\"4.5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"102\" y1=\"58\" x2=\"130\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"136\" y=\"63\" font-size=\"14\" fill=\"#64748b\">Y</text><text x=\"84\" y=\"102\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">Y =</text><text x=\"94\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><line x1=\"88\" y1=\"88\" x2=\"100\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"240\" y=\"22\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">OR</text><text x=\"172\" y=\"51\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><text x=\"172\" y=\"75\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">B</text><line x1=\"180\" y1=\"46\" x2=\"208\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"180\" y1=\"70\" x2=\"208\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 204 36 Q 218 58 204 80 Q 242 80 264 58 Q 242 36 204 36 Z\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"264\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"298\" y=\"63\" font-size=\"14\" fill=\"#64748b\">Y</text><text x=\"240\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Y = A + B</text><text x=\"395\" y=\"22\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">AND</text><text x=\"327\" y=\"51\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><text x=\"327\" y=\"75\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">B</text><line x1=\"335\" y1=\"46\" x2=\"365\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"335\" y1=\"70\" x2=\"365\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 365 36 L 395 36 A 22 22 0 0 1 395 80 L 365 80 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"417\" y1=\"58\" x2=\"445\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"451\" y=\"63\" font-size=\"14\" fill=\"#64748b\">Y</text><text x=\"395\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Y = A·B</text><text x=\"85\" y=\"134\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">NAND</text><line x1=\"25\" y1=\"158\" x2=\"55\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"25\" y1=\"182\" x2=\"55\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 55 148 L 82 148 A 22 22 0 0 1 82 192 L 55 192 Z\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"109\" cy=\"170\" r=\"4.5\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"114\" y1=\"170\" x2=\"140\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"73\" y=\"214\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">Y =</text><text x=\"91\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">A·B</text><line x1=\"77\" y1=\"200\" x2=\"105\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"240\" y=\"134\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">NOR</text><line x1=\"180\" y1=\"158\" x2=\"208\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"180\" y1=\"182\" x2=\"208\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 204 148 Q 218 170 204 192 Q 242 192 264 170 Q 242 148 204 148 Z\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><circle cx=\"269\" cy=\"170\" r=\"4.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><line x1=\"274\" y1=\"170\" x2=\"298\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"224\" y=\"214\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">Y =</text><text x=\"246\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">A+B</text><line x1=\"230\" y1=\"200\" x2=\"262\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"395\" y=\"134\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">XOR</text><line x1=\"332\" y1=\"158\" x2=\"358\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"332\" y1=\"182\" x2=\"358\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 353 148 Q 367 170 353 192\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><path d=\"M 361 148 Q 375 170 361 192 Q 399 192 421 170 Q 399 148 361 148 Z\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"421\" y1=\"170\" x2=\"448\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"395\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Y = A ⊕ B</text><text x=\"240\" y=\"240\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">Bubble at output denotes inversion (NOT)</text></svg>",
+     "caption": "Standard logic gate symbols: NOT, OR, AND, NAND, NOR, and XOR.",
+     "alt": "Standard IEEE symbols for NOT, OR, AND, NAND, NOR, and XOR logic gates."
+    },
+    {
+     "type": "table",
+     "caption": "Truth tables for 2-input gates (NOT has single input $A$: $\\bar{0}=1$, $\\bar{1}=0$).",
+     "head": [
+      "$A, B$",
+      "OR ($A+B$)",
+      "AND ($A\\cdot B$)",
+      "XOR ($A\\oplus B$)"
+     ],
+     "rows": [
+      [
+       "0, 0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0, 1",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1, 0",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1, 1",
+       "1",
+       "1",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Inverted and coincidence 2-input gates (XNOR symbol is XOR with an output bubble).",
+     "head": [
+      "$A, B$",
+      "NAND ($\\overline{A\\cdot B}$)",
+      "NOR ($\\overline{A+B}$)",
+      "XNOR ($\\overline{A\\oplus B}$)"
+     ],
+     "rows": [
+      [
+       "0, 0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "0, 1",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "1, 0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "1, 1",
+       "0",
+       "0",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**XOR and XNOR**: **XOR** ($Y = A\\bar{B} + \\bar{A}B$) outputs $1$ when the two inputs are **different** (inequality detector; for multi-input XOR, output is $1$ when the count of $1$s is **odd**). **XNOR** ($Y = AB + \\bar{A}\\bar{B} = \\overline{A\\oplus B}$) outputs $1$ when the two inputs are **equal** (coincidence gate). Among basic gates, only **NOT** is a ==reversible operation== (input can be uniquely recovered from output)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Waveforms & truth table to Boolean**: For **timing waveforms**, draw vertical slices at every edge where *any* input flips between $0$ and $1$, read $(A, B)$ inside each constant slice, and evaluate $Y$. To turn a **truth table into a Boolean expression** (SOP), take every row where $Y = 1$, write a product term using $X$ if $X=1$ and $\\bar{X}$ if $X=0$, and OR ($+$) those terms together."
+    },
+    {
+     "type": "example",
+     "title": "4-bit binary inputs and waveform logic",
+     "question": "Two 4-bit binary numbers $A = 1101$ and $B = 1010$ are fed bit-by-bit (MSB first) into an XOR gate followed by a NOT gate (an XNOR gate). Find the 4-bit output $Y$.",
+     "steps": [
+      "First compute $A \\oplus B$ bit by bit ($1$ if bits differ, $0$ if equal): $1\\oplus 1 = 0$, $1\\oplus 0 = 1$, $0\\oplus 1 = 1$, $1\\oplus 0 = 1 \\implies 0111$.",
+      "Invert each bit with the NOT gate: $\\overline{0111} = 1000$."
+     ],
+     "answer": "$Y = 1000$"
+    }
+   ]
+  },
+  {
+   "id": "universal-gates",
+   "title": "Universal gates (NAND, NOR) and Boolean simplification",
+   "summary": "De Morgan's theorems, building any gate from NAND or NOR alone, and bubble-pushing.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Universal gates",
+     "text": "**NAND** and **NOR** are called ==universal gates== because **any** basic gate (NOT, AND, OR) and therefore any digital logic circuit can be constructed using only NAND gates or only NOR gates."
+    },
+    {
+     "type": "formula",
+     "label": "De Morgan's theorems and essential Boolean identities",
+     "tex": "\\begin{gathered}\\overline{A + B} = \\bar{A}\\cdot\\bar{B} \\\\[4pt] \\overline{A\\cdot B} = \\bar{A} + \\bar{B} \\\\[4pt] A + \\bar{A}B = A + B \\\\[4pt] A\\cdot(A + B) = A\\end{gathered}",
+     "note": "**Break the bar, change the sign**: splitting an overbar flips $+$ to $\\cdot$ and $\\cdot$ to $+$. Also $\\overline{\\bar{A}} = A$, $A + 1 = 1$, $A\\cdot 0 = 0$, $A + A = A$, $A\\cdot A = A$, $A + \\bar{A} = 1$, $A\\cdot\\bar{A} = 0$, and distributive laws $A(B+C)=AB+AC$, $A+BC=(A+B)(A+C)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"240\" y=\"22\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Basic Gates Using Only NAND Gates</text><text x=\"20\" y=\"62\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">1. NOT:</text><text x=\"96\" y=\"63\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><line x1=\"104\" y1=\"58\" x2=\"128\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"128\" cy=\"58\" r=\"2.8\" fill=\"#0f172a\" /><polyline points=\"128,58 128,46 150,46\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"128,58 128,70 150,70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 150 38 L 174 38 A 20 20 0 0 1 174 78 L 150 78 Z\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"199\" cy=\"58\" r=\"4.5\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"204\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"270\" y=\"63\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">Y =</text><text x=\"280\" y=\"63\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><line x1=\"274\" y1=\"49\" x2=\"286\" y2=\"49\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"20\" y=\"122\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">2. AND:</text><text x=\"96\" y=\"111\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><text x=\"96\" y=\"135\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">B</text><line x1=\"104\" y1=\"106\" x2=\"138\" y2=\"106\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"104\" y1=\"130\" x2=\"138\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 138 98 L 162 98 A 20 20 0 0 1 162 138 L 138 138 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"187\" cy=\"118\" r=\"4.5\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"192\" y1=\"118\" x2=\"218\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"218\" cy=\"118\" r=\"2.8\" fill=\"#0f172a\" /><polyline points=\"218,118 218,106 238,106\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"218,118 218,130 238,130\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 238 98 L 262 98 A 20 20 0 0 1 262 138 L 238 138 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"287\" cy=\"118\" r=\"4.5\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"292\" y1=\"118\" x2=\"324\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"332\" y=\"123\" font-size=\"14\" fill=\"#0f172a\">Y = A·B</text><text x=\"20\" y=\"195\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">3. OR:</text><text x=\"96\" y=\"177\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">A</text><line x1=\"102\" y1=\"172\" x2=\"116\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"116\" cy=\"172\" r=\"2.6\" fill=\"#0f172a\" /><polyline points=\"116,172 116,164 132,164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"116,172 116,180 132,180\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 132 158 L 148 158 A 14 14 0 0 1 148 186 L 132 186 Z\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" /><circle cx=\"166.5\" cy=\"172\" r=\"4\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" /><text x=\"96\" y=\"217\" font-size=\"14\" text-anchor=\"end\" fill=\"#64748b\">B</text><line x1=\"102\" y1=\"212\" x2=\"116\" y2=\"212\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"116\" cy=\"212\" r=\"2.6\" fill=\"#0f172a\" /><polyline points=\"116,212 116,204 132,204\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"116,212 116,220 132,220\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 132 198 L 148 198 A 14 14 0 0 1 148 226 L 132 226 Z\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" /><circle cx=\"166.5\" cy=\"212\" r=\"4\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" /><polyline points=\"171,172 202,172 202,180 222,180\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><polyline points=\"171,212 202,212 202,204 222,204\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><path d=\"M 222 172 L 246 172 A 20 20 0 0 1 246 212 L 222 212 Z\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><circle cx=\"271\" cy=\"192\" r=\"4.5\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"276\" y1=\"192\" x2=\"312\" y2=\"192\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"320\" y=\"197\" font-size=\"14\" fill=\"#0f172a\">Y = A + B</text></svg>",
+     "caption": "Realising NOT (1 NAND), AND (2 NANDs) and OR (3 NANDs) using only NAND gates.",
+     "alt": "Gate diagrams showing 1 NAND with tied inputs as NOT, 2 NANDs in series as AND, and 2 input-inverting NANDs feeding a third NAND as OR."
+    },
+    {
+     "type": "table",
+     "caption": "Minimum number of universal gates required to build any gate.",
+     "head": [
+      "Target Gate",
+      "Using NAND only",
+      "Using NOR only"
+     ],
+     "rows": [
+      [
+       "NOT",
+       "1",
+       "1"
+      ],
+      [
+       "AND",
+       "2",
+       "3"
+      ],
+      [
+       "OR",
+       "3",
+       "2"
+      ],
+      [
+       "NOR / NAND",
+       "4 (NOR)",
+       "4 (NAND)"
+      ],
+      [
+       "XOR",
+       "4",
+       "5"
+      ],
+      [
+       "XNOR",
+       "5",
+       "4"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**NOR-only realisations & 4-gate bridge**: Using NOR alone, NOT $= \\overline{A+A}$, OR $= \\overline{\\overline{A+B}+\\overline{A+B}}$, and AND $= \\overline{\\overline{A+A}+\\overline{B+B}}$. Remember the dual bridge trap: the symmetric **4-NAND** bridge builds **XOR**, whereas the symmetric **4-NOR** bridge builds **XNOR** (invert it with a 5th NOR for XOR)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Bubble-pushing shortcut**: A **NAND** gate is identical to an **OR gate with inverted inputs** ($\\bar{A} + \\bar{B}$). A **NOR** gate is identical to an **AND gate with inverted inputs** ($\\bar{A} \\cdot \\bar{B}$). Whenever two bubbles meet along the same wire, they cancel!"
+    },
+    {
+     "type": "example",
+     "title": "Simplifying a multi-gate circuit",
+     "question": "A circuit feeds inputs $A$ and $B$ into a NOR gate to get $P$, and into a NAND gate to get $Q$. $P$ is inverted by a NOT gate to $P'$ and then $P'$ and $Q$ are fed into an AND gate to give $Y$. Identify the single equivalent gate.",
+     "steps": [
+      "$P = \\overline{A + B}$, so $P' = \\overline{P} = A + B$.",
+      "$Q = \\overline{A\\cdot B}$.",
+      "$Y = P' \\cdot Q = (A + B)\\cdot \\overline{A\\cdot B}$.",
+      "By De Morgan: $(A + B)(\\bar{A} + \\bar{B}) = A\\bar{B} + \\bar{A}B = A \\oplus B$."
+     ],
+     "answer": "Equivalent to an **XOR gate** ($Y = A \\oplus B$)."
+    }
+   ]
+  },
+  {
+   "id": "diode-switch-logic",
+   "title": "Diode, switch and transistor realisation of logic gates",
+   "summary": "Positive-logic OR/AND diode networks, transistor NOT gate, and switch-bulb logic circuits.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Exam questions frequently replace standard gate symbols with **diode-resistor networks**, **BJT switches**, or **electric switches and LEDs/bulbs**. Define positive logic first ($1 = +5\\text{ V}$ or switch closed; $0 = 0\\text{ V}$ or switch open), then test all four $(A, B)$ combinations."
+    },
+    {
+     "type": "panels",
+     "title": "Hardware logic realisations",
+     "items": [
+      {
+       "title": "Diode OR gate",
+       "icon": "plug",
+       "points": [
+        "Anodes at $A, B$; cathodes tied to $Y$ and grounded via $R$",
+        "If $A$ or $B$ is $+5\\text{ V}$, diode conducts $\\implies Y = 1$"
+       ]
+      },
+      {
+       "title": "Diode AND gate",
+       "icon": "cable",
+       "points": [
+        "Cathodes at $A, B$; anodes tied to $Y$ and pulled up to $+5\\text{ V}$ via $R$",
+        "If either $A$ or $B$ is $0\\text{ V}$, it pulls $Y = 0$; $Y = 1$ only if both are $+5\\text{ V}$"
+       ]
+      },
+      {
+       "title": "Transistor NOT gate",
+       "icon": "zap",
+       "points": [
+        "CE n-p-n stage: input at $B$, output at $C$",
+        "$A = 1 \\implies$ saturation ($V_C = 0$); $A = 0 \\implies$ cut-off ($V_C = 1$)"
+       ]
+      },
+      {
+       "title": "Switch-bulb logic",
+       "icon": "bulb",
+       "points": [
+        "Switches in **series** with bulb = **AND**",
+        "Switches in **parallel** with bulb = **OR**",
+        "1 parallel switch **shorting** bulb = **NOT**; 2 parallel = **NOR**; 2 series = **NAND**"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "For an **LED** in a logic circuit: the LED glows **only when its anode is HIGH (1) and cathode is LOW (0)** (forward biased above $V_\\gamma$). If both terminals are at $1$ or both at $0$, or if anode is $0$ and cathode is $1$, the LED remains OFF. With practical Si diodes ($V_\\gamma \\approx 0.7\\text{ V}$), logic 1 in a diode OR gate is $\\approx 4.3\\text{ V}$ and logic 0 in a diode AND gate is $\\approx 0.7\\text{ V}$. Putting a transistor **NOT** stage after a diode AND or OR gate builds a **NAND** or **NOR** gate."
+    },
+    {
+     "type": "example",
+     "title": "Diode-resistor logic gate identification",
+     "question": "In a positive-logic circuit ($1 = 5\\text{ V}$, $0 = 0\\text{ V}$), the anodes of two ideal diodes $D_1$ and $D_2$ are joined at node $Y$, which is connected through a $1\\text{ k}\\Omega$ resistor to a $+5\\text{ V}$ battery. The cathodes of $D_1$ and $D_2$ are connected to inputs $A$ and $B$. Find the truth table for $Y$.",
+     "steps": [
+      "For $(A,B) = (0,0)$, $(0,1)$, or $(1,0)$, at least one cathode is at $0\\text{ V}$, so that ideal diode forward-biases and clamps $Y$ to $0\\text{ V}$ ($0$).",
+      "Only for $(A,B) = (1,1)$ are both cathodes at $+5\\text{ V}$, so neither diode conducts and $Y = +5\\text{ V}$ ($1$)."
+     ],
+     "answer": "Truth table gives $Y = 1$ only when $A = 1$ and $B = 1$: an **AND gate**."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "intrinsic",
+   "label": "Intrinsic carrier density & conductivity",
+   "tex": "\\begin{gathered}n_e = n_h = n_i \\\\[4pt] \\sigma = e\\,n_i\\,(\\mu_e + \\mu_h)\\end{gathered}"
+  },
+  {
+   "section": "extrinsic",
+   "label": "Mass action law & neutrality",
+   "tex": "\\begin{gathered}n_e\\,n_h = n_i^2 \\\\[4pt] N_d + n_h = N_a + n_e\\end{gathered}",
+   "note": "Thermal equilibrium, non-degenerate, complete ionisation"
+  },
+  {
+   "section": "extrinsic",
+   "label": "Extrinsic conductivity",
+   "tex": "\\begin{gathered}\\sigma \\approx e\\,N_d\\,\\mu_e \\text{ (n-type)} \\\\[4pt] \\sigma \\approx e\\,N_a\\,\\mu_h \\text{ (p-type)}\\end{gathered}"
+  },
+  {
+   "section": "pn-junction",
+   "label": "Depletion electric field & width",
+   "tex": "\\begin{gathered}E_{\\text{avg}} = \\frac{V_0}{d} \\\\[4pt] W_p\\,N_a = W_n\\,N_d\\end{gathered}",
+   "note": "Peak field $E_{\\max} = 2V_0/d$ for uniform step junction"
+  },
+  {
+   "section": "pn-junction",
+   "label": "Carrier KE crossing barrier",
+   "tex": "\\frac{1}{2}m_e v_p^2 = \\frac{1}{2}m_e v_n^2 - eV_0",
+   "note": "Electron moving from n-side to p-side loses $eV_0$"
+  },
+  {
+   "section": "iv-characteristics",
+   "label": "Dynamic resistance & diode equation",
+   "tex": "\\begin{gathered}r_d = \\frac{\\Delta V}{\\Delta I} \\\\[4pt] I = I_0\\left(e^{eV/(\\eta k_B T)} - 1\\right)\\end{gathered}"
+  },
+  {
+   "section": "rectifiers",
+   "label": "Half-wave rectifier",
+   "tex": "\\begin{gathered}I_{\\text{dc}} = \\frac{I_0}{\\pi} \\\\[4pt] I_{\\text{rms}} = \\frac{I_0}{2} \\\\[4pt] f_{\\text{out}} = f_{\\text{in}}\\end{gathered}",
+   "note": "$\\eta_{\\max} = 40.6\\%$, $\\gamma = 1.21$, PIV $= V_0$ ($2V_0$ with C filter)"
+  },
+  {
+   "section": "rectifiers",
+   "label": "Full-wave rectifier",
+   "tex": "\\begin{gathered}I_{\\text{dc}} = \\frac{2I_0}{\\pi} \\\\[4pt] I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} \\\\[4pt] f_{\\text{out}} = 2 f_{\\text{in}}\\end{gathered}",
+   "note": "$\\eta_{\\max} = 81.1\\%$ ($81.2\\%$), $\\gamma = 0.48$, PIV $= 2V_0$ (CT) / $V_0$ (bridge)"
+  },
+  {
+   "section": "zener-diode",
+   "label": "Zener voltage regulator",
+   "tex": "\\begin{gathered}I_s = \\frac{V_{\\text{in}} - V_Z}{R_s} \\\\[4pt] I_Z = I_s - \\frac{V_Z}{R_L} \\\\[4pt] P_Z = V_Z\\,I_Z\\end{gathered}",
+   "note": "Regulates only if $V_{\\text{oc}} = V_{\\text{in}} R_L/(R_s+R_L) \\ge V_Z$"
+  },
+  {
+   "section": "zener-diode",
+   "label": "Zener safe series resistor",
+   "tex": "R_{s,\\min} = \\frac{V_{\\text{in},\\max} - V_Z}{I_{Z,\\max}}",
+   "note": "No-load worst case ($I_{Z,\\max} = P_{Z,\\max}/V_Z$); with fixed $R_L$, add $V_Z/R_L$ to denominator"
+  },
+  {
+   "section": "optoelectronic-diodes",
+   "label": "Photodiode / LED wavelength",
+   "tex": "\\lambda = \\frac{h\\,c}{E_g} \\approx \\frac{1240\\text{ eV}\\cdot\\text{nm}}{E_g\\text{ (eV)}}"
+  },
+  {
+   "section": "transistor-basics",
+   "label": "Transistor current & alpha-beta",
+   "tex": "\\begin{gathered}I_E = I_B + I_C \\\\[4pt] \\beta = \\frac{\\alpha}{1 - \\alpha} \\\\[4pt] \\alpha = \\frac{\\beta}{1 + \\beta}\\end{gathered}"
+  },
+  {
+   "section": "transistor-amplifier-switch",
+   "label": "CE amplifier gains & transconductance",
+   "tex": "\\begin{gathered}A_v = -\\beta_{ac}\\frac{R_C}{r_i} = -g_m R_C \\\\[4pt] A_p = \\beta_{ac}^2\\frac{R_C}{r_i} = |A_v|^2\\frac{r_i}{R_C} \\\\[4pt] g_m = \\frac{\\beta_{ac}}{r_i}\\end{gathered}",
+   "note": "Power gain in dB $= 10\\log_{10} A_p$; voltage gain in dB $= 20\\log_{10}|A_v|$"
+  },
+  {
+   "section": "transistor-amplifier-switch",
+   "label": "CE switch saturation condition",
+   "tex": "\\begin{gathered}I_{B,\\min} = \\frac{V_{CC}}{\\beta_{dc} R_C} \\\\[4pt] V_{i,\\min} = V_{BE} + I_{B,\\min} R_B\\end{gathered}"
+  },
+  {
+   "section": "universal-gates",
+   "label": "De Morgan's theorems",
+   "tex": "\\begin{gathered}\\overline{A + B} = \\bar{A}\\cdot\\bar{B} \\\\[4pt] \\overline{A\\cdot B} = \\bar{A} + \\bar{B}\\end{gathered}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What happens to the resistivity of a pure semiconductor when heated?",
+   "back": "It **decreases** rapidly ($\\alpha < 0$, roughly as $e^{E_g/(2k_B T)}$ for an intrinsic semiconductor), because thermal energy breaks covalent bonds and raises carrier density."
+  },
+  {
+   "front": "What are the energy band gaps of Si, Ge and Diamond (C) at 300 K?",
+   "back": "Si: **$1.1\\text{ eV}$**, Ge: **$0.7\\text{ eV}$**, Diamond: **$5.4\\text{ eV}$**."
+  },
+  {
+   "front": "Where does the Fermi level lie in intrinsic, n-type and p-type semiconductors?",
+   "back": "Intrinsic: middle of band gap; n-type: near conduction band; p-type: near valence band."
+  },
+  {
+   "front": "At $T = 0\\text{ K}$, how does an intrinsic semiconductor behave?",
+   "back": "As a **perfect insulator** (full VB, empty CB)."
+  },
+  {
+   "front": "Give three pentavalent (n-type) and three trivalent (p-type) dopants.",
+   "back": "Pentavalent: **P, As, Sb**. Trivalent: **B, Al, In**."
+  },
+  {
+   "front": "Is an n-type semiconductor negatively charged?",
+   "back": "**No**, it is electrically **neutral** (net charge is zero)."
+  },
+  {
+   "front": "Write the mass action law for semiconductors.",
+   "back": "$n_e\\,n_h = n_i^2$ (constant at a fixed temperature)."
+  },
+  {
+   "front": "In an asymmetrically doped p-n junction, which side has a wider depletion layer?",
+   "back": "The **lightly doped** side ($W_p N_a = W_n N_d$)."
+  },
+  {
+   "front": "Which way does the internal electric field point in an unbiased p-n junction?",
+   "back": "From the **n-side to the p-side**."
+  },
+  {
+   "front": "What are the typical barrier potentials of Si and Ge p-n junctions?",
+   "back": "Si: **$0.7\\text{ V}$**, Ge: **$0.3\\text{ V}$**."
+  },
+  {
+   "front": "Which carriers cause reverse saturation current in a p-n diode?",
+   "back": "**Minority** charge carriers (drift current, in $\\mu\\text{A}$)."
+  },
+  {
+   "front": "How do depletion width and barrier height change in forward vs reverse bias?",
+   "back": "Forward bias: both **decrease**. Reverse bias: both **increase**."
+  },
+  {
+   "front": "If a $60\\text{ Hz}$ AC input goes into (a) HWR and (b) FWR, what are the output frequencies?",
+   "back": "(a) HWR: **$60\\text{ Hz}$**; (b) FWR: **$120\\text{ Hz}$**."
+  },
+  {
+   "front": "How is a capacitor connected to filter AC ripple from a rectifier?",
+   "back": "In **parallel** with the load resistor $R_L$."
+  },
+  {
+   "front": "In which bias and region does a Zener diode work as a voltage regulator?",
+   "back": "**Reverse bias**, in the **breakdown region**."
+  },
+  {
+   "front": "Why is a photodiode operated in reverse bias?",
+   "back": "Because the **fractional change** in minority reverse current due to light is much larger and easier to detect."
+  },
+  {
+   "front": "In which quadrant does a solar cell's I-V characteristic lie?",
+   "back": "The **fourth quadrant** (no external bias applied)."
+  },
+  {
+   "front": "How is an LED biased, and what is its doping level?",
+   "back": "**Forward biased**, **heavily doped** p-n junction."
+  },
+  {
+   "front": "Which region of a transistor is (a) thinnest & lightly doped, and (b) thickest?",
+   "back": "(a) **Base**; (b) **Collector**."
+  },
+  {
+   "front": "Why does an n-p-n transistor permit more current than a p-n-p transistor?",
+   "back": "Because **electrons** (majority carriers in n-p-n) have higher mobility than holes ($\\mu_e > \\mu_h$)."
+  },
+  {
+   "front": "In active mode, how are the EB and CB junctions of a transistor biased?",
+   "back": "EB **forward biased**, CB **reverse biased**."
+  },
+  {
+   "front": "What is the phase difference between input and output AC voltages in a CE amplifier?",
+   "back": "**$180^\\circ$** ($\\pi$ radians)."
+  },
+  {
+   "front": "Which two regions does a transistor switch operate between?",
+   "back": "**Cut-off** (OFF) and **Saturation** (ON)."
+  },
+  {
+   "front": "Why are NAND and NOR called universal gates?",
+   "back": "Because **every** basic gate (NOT, AND, OR) and any Boolean function can be built from NAND alone or NOR alone."
+  },
+  {
+   "front": "How many NAND gates are needed to build (a) NOT, (b) AND, (c) OR, (d) XOR?",
+   "back": "(a) **1**, (b) **2**, (c) **3**, (d) **4**."
+  },
+  {
+   "front": "Which logic gate outputs 1 only when its two inputs are different?",
+   "back": "**XOR** gate ($Y = A \\oplus B$)."
+  },
+  {
+   "front": "Which basic logic gate performs a reversible operation?",
+   "back": "**NOT** gate."
+  },
+  {
+   "front": "How many NOR gates are needed to build (a) NOT, (b) OR, (c) AND, (d) XNOR, (e) XOR?",
+   "back": "(a) **1**, (b) **2**, (c) **3**, (d) **4**, (e) **5**."
+  },
+  {
+   "front": "State the main difference between Zener and Avalanche breakdown.",
+   "back": "**Zener**: heavily doped, narrow layer, $< 6\\text{ V}$, bond rupture by $\\vec{E}$ ($V_Z$ drops as $T$ rises). **Avalanche**: lightly doped, wide layer, $> 6\\text{ V}$, impact ionisation ($V_{\\text{br}}$ rises as $T$ rises)."
+  },
+  {
+   "front": "Give the max efficiency and ripple factor for (a) HWR and (b) FWR.",
+   "back": "(a) HWR: **$40.6\\%$**, $\\gamma = 1.21$; (b) FWR: **$81.1\\%$ ($81.2\\%$)**, $\\gamma = 0.48$."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Logic gates, truth tables & Boolean circuits",
+   "section": "logic-gates-basic",
+   "match": [
+    "logic gate",
+    "logic circuit",
+    "truth table",
+    "boolean",
+    "digital circuit",
+    "reversible operation",
+    "\\bnand\\b",
+    "\\bnor\\b",
+    "\\bxor\\b",
+    "waveform"
+   ]
+  },
+  {
+   "label": "Universal gates & De Morgan simplification",
+   "section": "universal-gates",
+   "match": [
+    "universal gate",
+    "equivalent gate",
+    "combination of gates",
+    "combination of the following gates",
+    "four nand",
+    "four nor"
+   ]
+  },
+  {
+   "label": "Zener diode & voltage regulator",
+   "section": "zener-diode",
+   "match": [
+    "zener",
+    "voltage regulator",
+    "breakdown voltage"
+   ]
+  },
+  {
+   "label": "Diode DC circuits & networks",
+   "section": "diode-circuits",
+   "match": [
+    "ideal diode",
+    "forward resistance",
+    "cut[- ]in voltage",
+    "cut[- ]off voltage",
+    "threshold voltage",
+    "time constant",
+    "current flowing through",
+    "current supplied by"
+   ]
+  },
+  {
+   "label": "CE transistor amplifier & gains",
+   "section": "transistor-amplifier-switch",
+   "match": [
+    "amplifier",
+    "power gain",
+    "voltage gain",
+    "current gain",
+    "amplification factor",
+    "transconductance",
+    "phase difference",
+    "transfer characteristic",
+    "complete electronic circuit"
+   ]
+  },
+  {
+   "label": "Transistor structure, alpha/beta & switch",
+   "section": "transistor-basics",
+   "match": [
+    "transistor",
+    "emitter",
+    "collector",
+    "saturation",
+    "\\bnpn\\b",
+    "n-p-n",
+    "p-n-p"
+   ]
+  },
+  {
+   "label": "Transistor CE characteristics",
+   "section": "transistor-characteristics",
+   "match": [
+    "output characteristics",
+    "input resistance",
+    "common[- ]emitter"
+   ]
+  },
+  {
+   "label": "Optoelectronic diodes: LED, photodiode, solar cell",
+   "section": "optoelectronic-diodes",
+   "match": [
+    "\\bled\\b",
+    "light emitting diode",
+    "photodiode",
+    "solar[- ]?cell",
+    "photovoltaic",
+    "wavelength of light emitted"
+   ]
+  },
+  {
+   "label": "Rectifiers & ripple filters",
+   "section": "rectifiers",
+   "match": [
+    "rectifier",
+    "rectification",
+    "ac ripple",
+    "pulsating voltage",
+    "half wave",
+    "full wave"
+   ]
+  },
+  {
+   "label": "Diode biasing & multimeter check",
+   "section": "diode-biasing",
+   "match": [
+    "forward bias",
+    "reverse[- ]?bias",
+    "multimeter"
+   ]
+  },
+  {
+   "label": "p-n junction, barrier potential & depletion region",
+   "section": "pn-junction",
+   "match": [
+    "barrier potential",
+    "potential barrier",
+    "depletion",
+    "diffusion current",
+    "doping concentration"
+   ]
+  },
+  {
+   "label": "Diode V-I curve & dynamic resistance",
+   "section": "iv-characteristics",
+   "match": [
+    "dynamic resistance",
+    "i-v characteristic",
+    "v-i characteristic",
+    "heating"
+   ]
+  },
+  {
+   "label": "Extrinsic semiconductors & doping",
+   "section": "extrinsic",
+   "match": [
+    "n[- ]type",
+    "p[- ]type",
+    "pentavalent",
+    "trivalent",
+    "extrinsic",
+    "doping level",
+    "doped with"
+   ]
+  },
+  {
+   "label": "Energy bands & Fermi level",
+   "section": "energy-bands",
+   "match": [
+    "fermi",
+    "band gap",
+    "lattice structure",
+    "insulator"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2637 @@
+{
+ "chapterId": "system_of_particles",
+ "name": "System of Particles and Rotational Motion",
+ "subject": "Physics",
+ "cls": "Class11",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Physics Class 11, Part I, Chapter 6 (System of Particles and Rotational Motion, rationalised edition); includes JEE/NEET syllabus topics removed in the 2023 NCERT rationalisation (Theorems of Perpendicular and Parallel Axes, Rolling Motion)",
+ "intro": "This chapter extends Newton's laws from single point masses to systems of particles and extended rigid bodies—covering centre of mass, torque, angular momentum, moment of inertia, rotational dynamics, and rolling motion. It is one of the highest-weightage and most conceptually testing chapters in Class 11 mechanics, with 291 PYQs across JEE and NEET.",
+ "readMinutes": 95,
+ "sections": [
+  {
+   "id": "rigid-body-and-com-discrete",
+   "title": "Rigid Bodies & Centre of Mass of Discrete Systems",
+   "summary": "Ideal rigid bodies, types of motion, and centre of mass for discrete particles and composite shapes.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Ideal rigid body",
+     "text": "A body with a perfectly definite and unchanging shape, in which the ==distance between any two constituent particles remains constant== under all applied forces. Real bodies deform slightly, so the rigid body is an idealised model."
+    },
+    {
+     "type": "panels",
+     "title": "Types of rigid body motion",
+     "items": [
+      {
+       "title": "Pure translation",
+       "points": [
+        "Every particle has the **same velocity** at any instant",
+        "All particles trace parallel paths"
+       ],
+       "icon": "gauge",
+       "color": "sky"
+      },
+      {
+       "title": "Pure rotation (fixed axis)",
+       "points": [
+        "Every particle moves in a **circle** centred on the axis",
+        "Particles on the axis stay stationary"
+       ],
+       "icon": "atom",
+       "color": "lilac"
+      },
+      {
+       "title": "Combined translation + rotation",
+       "points": [
+        "Rolling wheel or tossed stick",
+        "Sum of COM translation and rotation about COM"
+       ],
+       "icon": "zap",
+       "color": "mint"
+      },
+      {
+       "title": "Precession",
+       "points": [
+        "Spinning top: axis of rotation itself sweeps out a cone",
+        "One point (pivot) stays fixed while axis rotates"
+       ],
+       "icon": "sun",
+       "color": "peach"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rigid-body-and-com-discrete-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rigid-body-and-com-discrete-arr2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker></defs><rect x=\"30\" y=\"50\" width=\"120\" height=\"80\" rx=\"12\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"60\" cy=\"75\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"115\" cy=\"105\" r=\"4\" fill=\"#0f172a\" /><line x1=\"60\" y1=\"75\" x2=\"100\" y2=\"75\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rigid-body-and-com-discrete-arr)\" /><line x1=\"115\" y1=\"105\" x2=\"155\" y2=\"105\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rigid-body-and-com-discrete-arr)\" /><text x=\"80\" y=\"65\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">v</text><text x=\"135\" y=\"97\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">v</text><text x=\"90\" y=\"162\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Pure Translation</text><circle cx=\"330\" cy=\"90\" r=\"52\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"330\" cy=\"90\" r=\"4\" fill=\"#0f172a\" /><text x=\"316\" y=\"85\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">O</text><circle cx=\"330\" cy=\"55\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"372\" cy=\"90\" r=\"4\" fill=\"#0f172a\" /><line x1=\"330\" y1=\"55\" x2=\"365\" y2=\"55\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rigid-body-and-com-discrete-arr2)\" /><line x1=\"372\" y1=\"90\" x2=\"372\" y2=\"135\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rigid-body-and-com-discrete-arr2)\" /><text x=\"352\" y=\"46\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v₁</text><text x=\"392\" y=\"118\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">v₂</text><text x=\"330\" y=\"166\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Pure Rotation about O</text></svg>",
+     "caption": "In pure translation every particle shares the same velocity $\\vec{v}$; in pure rotation about fixed axis $O$, particles move in circles with speeds proportional to their distance from $O$.",
+     "alt": "Comparison of pure translation with parallel equal velocity vectors and pure rotation about a fixed axis O."
+    },
+    {
+     "type": "definition",
+     "term": "Centre of mass (COM)",
+     "text": "The unique point whose motion represents the ==average translational motion== of the entire system, as if the total mass were concentrated there and all external forces acted at it."
+    },
+    {
+     "type": "formula",
+     "label": "Centre of mass of a two-particle system",
+     "tex": "\\begin{gathered}x_{\\text{cm}}=\\frac{m_1 x_1+m_2 x_2}{m_1+m_2} \\\\[4pt] m_1 r_1=m_2 r_2\\end{gathered}",
+     "where": [
+      {
+       "symbol": "x_1, x_2",
+       "meaning": "positions from origin",
+       "unit": "m"
+      },
+      {
+       "symbol": "r_1, r_2",
+       "meaning": "distances of $m_1, m_2$ from COM",
+       "unit": "m"
+      }
+     ],
+     "note": "If $d = r_1 + r_2$ is the separation, then $r_1 = \\dfrac{m_2 d}{m_1+m_2}$ and $r_2 = \\dfrac{m_1 d}{m_1+m_2}$. The COM always lies ==closer to the heavier mass==."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 140\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rigid-body-and-com-discrete-dim\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker></defs><line x1=\"70\" y1=\"55\" x2=\"390\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"70\" cy=\"55\" r=\"10\" fill=\"#4f46e5\" /><circle cx=\"390\" cy=\"55\" r=\"16\" fill=\"#db2777\" /><circle cx=\"270\" cy=\"55\" r=\"5\" fill=\"#059669\" /><text x=\"70\" y=\"30\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"middle\">m₁</text><text x=\"390\" y=\"26\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"middle\">m₂ (&gt; m₁)</text><text x=\"270\" y=\"34\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\" text-anchor=\"middle\">COM</text><line x1=\"74\" y1=\"90\" x2=\"266\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-start=\"url(#rigid-body-and-com-discrete-dim)\" marker-end=\"url(#rigid-body-and-com-discrete-dim)\" /><line x1=\"274\" y1=\"90\" x2=\"386\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-start=\"url(#rigid-body-and-com-discrete-dim)\" marker-end=\"url(#rigid-body-and-com-discrete-dim)\" /><text x=\"170\" y=\"112\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">r₁</text><text x=\"330\" y=\"112\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">r₂</text></svg>",
+     "caption": "Inverse mass ratio rule: $m_1 r_1 = m_2 r_2$, so the COM divides the line joining $m_1$ and $m_2$ internally in the inverse ratio of their masses.",
+     "alt": "Two masses m1 and m2 connected by a line with COM closer to heavier mass m2."
+    },
+    {
+     "type": "formula",
+     "label": "Centre of mass of $n$ discrete particles",
+     "tex": "\\vec{R}_{\\text{cm}}=\\frac{\\sum_{i=1}^{n} m_i\\vec{r}_i}{M}",
+     "where": [
+      {
+       "symbol": "M",
+       "meaning": "total mass $\\sum m_i$",
+       "unit": "kg"
+      },
+      {
+       "symbol": "\\vec{r}_i",
+       "meaning": "position vector of $i$-th particle",
+       "unit": "m"
+      }
+     ],
+     "note": "In components: $x_{\\text{cm}} = \\frac{1}{M}\\sum m_i x_i$, $y_{\\text{cm}} = \\frac{1}{M}\\sum m_i y_i$, $z_{\\text{cm}} = \\frac{1}{M}\\sum m_i z_i$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Symmetry & composite-body shortcuts",
+     "text": "For identical masses at the vertices of any regular polygon (equilateral triangle, square, regular hexagon), the COM lies at the **geometric centre**. For a composite body made of uniform rods or plates, replace each segment by a point mass at its own COM and apply the discrete formula."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "The COM does ==not have to lie inside the physical material== of a body. For a ring, hollow sphere, or L-shaped rod, the COM lies in empty space."
+    },
+    {
+     "type": "example",
+     "title": "Two masses on a light rod",
+     "question": "Two blocks of masses $10\\ \\text{kg}$ and $20\\ \\text{kg}$ are attached to the ends of a light rigid rod of length $10\\ \\text{m}$. Find the distance of the COM from the $10\\ \\text{kg}$ mass.",
+     "steps": [
+      "Place the $10\\ \\text{kg}$ mass at $x_1 = 0$ and the $20\\ \\text{kg}$ mass at $x_2 = 10\\ \\text{m}$.",
+      "$$x_{\\text{cm}} = \\frac{10(0) + 20(10)}{10 + 20} = \\frac{200}{30} = \\frac{20}{3}\\ \\text{m}$$"
+     ],
+     "answer": "$\\dfrac{20}{3}\\ \\text{m} \\approx 6.67\\ \\text{m}$ from the $10\\ \\text{kg}$ mass."
+    },
+    {
+     "type": "example",
+     "title": "Three masses on a right-angled triangle",
+     "question": "Three identical spheres of mass $M$ each are placed at the corners of a right-angled triangle with mutually perpendicular sides of length $2\\ \\text{m}$ along the $+x$ and $+y$ axes. Find $\\vec{R}_{\\text{cm}}$ taking the right-angled corner as origin.",
+     "steps": [
+      "Coordinates of the three spheres: $(0,0)$, $(2,0)$, and $(0,2)$.",
+      "$x_{\\text{cm}} = \\dfrac{M(0) + M(2) + M(0)}{3M} = \\dfrac{2}{3}\\ \\text{m}$.",
+      "$y_{\\text{cm}} = \\dfrac{M(0) + M(0) + M(2)}{3M} = \\dfrac{2}{3}\\ \\text{m}$."
+     ],
+     "answer": "$\\vec{R}_{\\text{cm}} = \\frac{2}{3}(\\hat{i} + \\hat{j})\\ \\text{m}$"
+    },
+    {
+     "type": "example",
+     "title": "Composite flag-shaped lamina",
+     "question": "A uniform flag-shaped thin plate has a vertical strip from $x=0$ to $1\\ \\text{m}$, $y=0$ to $3\\ \\text{m}$, and a horizontal flag part from $x=1$ to $3\\ \\text{m}$, $y=2$ to $3\\ \\text{m}$. Find the COM coordinates.",
+     "steps": [
+      "Split into two uniform rectangles: $A_1 = 1\\times 3 = 3\\ \\text{m}^2$ with COM at $(0.5, 1.5)$, and $A_2 = 2\\times 1 = 2\\ \\text{m}^2$ with COM at $(2.0, 2.5)$.",
+      "Masses are proportional to areas ($m_1:m_2 = 3:2$).",
+      "$x_{\\text{cm}} = \\dfrac{3(0.5) + 2(2.0)}{3+2} = \\dfrac{5.5}{5} = 1.1\\ \\text{m}$.",
+      "$y_{\\text{cm}} = \\dfrac{3(1.5) + 2(2.5)}{3+2} = \\dfrac{9.5}{5} = 1.9\\ \\text{m}$."
+     ],
+     "answer": "$(1.1\\ \\text{m},\\ 1.9\\ \\text{m})$"
+    },
+    {
+     "type": "text",
+     "text": "**Suspension rule:** When a rigid body hangs freely from a string or pivot in equilibrium, its ==COM lies vertically below the point of suspension== (zero net torque about the pivot)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"180\" y1=\"18\" x2=\"260\" y2=\"18\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"220\" y1=\"18\" x2=\"220\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"220\" y1=\"45\" x2=\"220\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"220\" y1=\"45\" x2=\"252\" y2=\"140\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"252\" y1=\"140\" x2=\"157\" y2=\"172\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M 220 87 A 42 42 0 0 0 233 85\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.5\" /><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"252\" cy=\"140\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"157\" cy=\"172\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"220\" cy=\"124\" r=\"5\" fill=\"#db2777\" /><text x=\"208\" y=\"48\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"end\">A</text><text x=\"266\" y=\"145\" font-size=\"15\" fill=\"#0f172a\">B</text><text x=\"144\" y=\"176\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"end\">C</text><text x=\"208\" y=\"128\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\" text-anchor=\"end\">COM</text><text x=\"229\" y=\"103\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">θ</text></svg>",
+     "caption": "An L-shaped uniform rod $ABC$ suspended from $A$ hangs so that its COM lies directly on the vertical line through $A$.",
+     "alt": "Suspended L-shaped rod ABC hanging from A with COM aligned vertically below A at angle theta."
+    },
+    {
+     "type": "example",
+     "title": "Suspended bent L-rod angle",
+     "question": "A uniform thin wire of length $5L$ is bent at a right angle into arms $AB = 2L$ and $BC = 3L$. If suspended freely from $A$, find the angle $\\theta$ that $AB$ makes with the downward vertical.",
+     "steps": [
+      "Choose $A$ as origin, $AB$ along $+y$ and $BC$ along $+x$ in the rod's frame. Mass of $AB$ is $2m$ at $(0, L)$; mass of $BC$ is $3m$ at $(1.5L, 2L)$.",
+      "$x_{\\text{cm}} = \\dfrac{2m(0) + 3m(1.5L)}{5m} = 0.9L$.",
+      "$y_{\\text{cm}} = \\dfrac{2m(L) + 3m(2L)}{5m} = 1.6L$.",
+      "At equilibrium, the line from $A$ to COM is vertical, so $\\tan\\theta = \\dfrac{x_{\\text{cm}}}{y_{\\text{cm}}} = \\dfrac{0.9}{1.6} = \\dfrac{9}{16}$."
+     ],
+     "answer": "$\\theta = \\tan^{-1}\\!\\left(\\dfrac{9}{16}\\right)$"
+    }
+   ]
+  },
+  {
+   "id": "centre-of-mass-continuous",
+   "title": "Centre of Mass of Continuous Bodies & Cavities",
+   "summary": "Integration for variable-density bodies, standard body COMs, and the cavity negative-mass method.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Centre of mass of a continuous body",
+     "tex": "\\vec{R}_{\\text{cm}}=\\frac{1}{M}\\int \\vec{r}\\,dm",
+     "where": [
+      {
+       "symbol": "dm",
+       "meaning": "$\\lambda\\,dx$ (1D), $\\sigma\\,dA$ (2D), $\\rho\\,dV$ (3D)",
+       "unit": "kg"
+      },
+      {
+       "symbol": "M",
+       "meaning": "total mass $\\int dm$",
+       "unit": "kg"
+      }
+     ],
+     "note": "Always pick the differential element $dm$ along the axis of symmetry so you only integrate one variable."
+    },
+    {
+     "type": "example",
+     "title": "Non-uniform rod",
+     "question": "A rod $AB$ of length $L$ has linear mass density $\\lambda(x) = \\lambda_0\\left(1 - \\dfrac{x^2}{L^2}\\right)$, where $x$ is measured from end $A$. Find the distance of its COM from $A$.",
+     "steps": [
+      "$M = \\int_0^L \\lambda_0\\left(1 - \\frac{x^2}{L^2}\\right)dx = \\lambda_0\\left[x - \\frac{x^3}{3L^2}\\right]_0^L = \\frac{2}{3}\\lambda_0 L$.",
+      "$\\int_0^L x\\,dm = \\int_0^L \\lambda_0\\left(x - \\frac{x^3}{L^2}\\right)dx = \\lambda_0\\left[\\frac{x^2}{2} - \\frac{x^4}{4L^2}\\right]_0^L = \\frac{1}{4}\\lambda_0 L^2$.",
+      "$$x_{\\text{cm}} = \\frac{\\lambda_0 L^2 / 4}{2\\lambda_0 L / 3} = \\frac{3L}{8}$$"
+     ],
+     "answer": "$x_{\\text{cm}} = \\dfrac{3L}{8}$ from end $A$."
+    },
+    {
+     "type": "example",
+     "title": "Variable-density rectangular plate",
+     "question": "A thin rectangular plate has sides $a$ (along $x$) and $b$ (along $y$), with areal density $\\sigma(x) = \\dfrac{\\sigma_0 x}{ab}$. Find its COM.",
+     "steps": [
+      "Take a vertical strip of width $dx$ and height $b$, so $dA = b\\,dx$ and $dm = \\frac{\\sigma_0 x}{a}\\,dx$. By symmetry in $y$, $y_{\\text{cm}} = \\frac{b}{2}$.",
+      "$M = \\int_0^a \\frac{\\sigma_0 x}{a}\\,dx = \\frac{\\sigma_0 a}{2}$, and $\\int_0^a x\\,dm = \\int_0^a \\frac{\\sigma_0 x^2}{a}\\,dx = \\frac{\\sigma_0 a^2}{3}$.",
+      "$x_{\\text{cm}} = \\dfrac{\\sigma_0 a^2 / 3}{\\sigma_0 a / 2} = \\dfrac{2a}{3}$."
+     ],
+     "answer": "$\\left(\\dfrac{2a}{3},\\ \\dfrac{b}{2}\\right)$"
+    },
+    {
+     "type": "text",
+     "text": "**Derivation of semicircular wire ($2R/\\pi$):** Place a uniform wire of radius $R$ and linear density $\\lambda$ in the upper $xy$-plane, centred at the origin. An element at angle $\\theta$ of length $R\\,d\\theta$ has $dm = \\lambda R\\,d\\theta$ and $y = R\\sin\\theta$. By symmetry $x_{\\text{cm}}=0$, and"
+    },
+    {
+     "type": "formula",
+     "label": "Semicircular wire COM",
+     "tex": "\\begin{aligned}y_{\\text{cm}} &= \\frac{\\int_0^\\pi (R\\sin\\theta)(\\lambda R\\,d\\theta)}{\\lambda(\\pi R)} \\\\ &= \\frac{R}{\\pi}[-\\cos\\theta]_0^\\pi = \\frac{2R}{\\pi}\\end{aligned}"
+    },
+    {
+     "type": "text",
+     "text": "**Derivation of semicircular disc ($4R/3\\pi$):** Slice the uniform disc of radius $R$ into concentric semicircular rings of radius $r$ and width $dr$. Each ring has mass $dm = \\sigma(\\pi r\\,dr)$ and its own COM at $y = 2r/\\pi$. Integrating from $0$ to $R$:"
+    },
+    {
+     "type": "formula",
+     "label": "Semicircular disc COM",
+     "tex": "\\begin{aligned}y_{\\text{cm}} &= \\frac{\\int_0^R \\left(\\frac{2r}{\\pi}\\right)(\\sigma\\pi r\\,dr)}{\\frac{1}{2}\\sigma\\pi R^2} \\\\ &= \\frac{4R}{3\\pi}\\end{aligned}",
+     "note": "For a **quarter disc** in the first quadrant of radius $R$, both coordinates are equal: $(x_{\\text{cm}}, y_{\\text{cm}}) = \\left(\\dfrac{4R}{3\\pi},\\ \\dfrac{4R}{3\\pi}\\right)$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 205\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 30 95 A 55 55 0 0 1 140 95\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"3\" /><line x1=\"30\" y1=\"95\" x2=\"140\" y2=\"95\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" /><circle cx=\"85\" cy=\"60\" r=\"4\" fill=\"#db2777\" /><text x=\"85\" y=\"48\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">2R/π</text><text x=\"85\" y=\"135\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Wire</text><path d=\"M 175 95 A 55 55 0 0 1 285 95 Z\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"230\" cy=\"71\" r=\"4\" fill=\"#db2777\" /><text x=\"230\" y=\"60\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">4R/3π</text><text x=\"230\" y=\"135\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Disc</text><path d=\"M 320 95 A 55 55 0 0 1 430 95 Z\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"375\" cy=\"74\" r=\"4\" fill=\"#db2777\" /><text x=\"375\" y=\"63\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">3R/8</text><text x=\"375\" y=\"135\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Solid Hemi.</text><text x=\"230\" y=\"168\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">Hollow hemisphere: R/2 from base</text><text x=\"230\" y=\"190\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">Solid cone: h/4 from base · Hollow cone: h/3 from base</text></svg>",
+     "caption": "Standard continuous-body COM positions measured from the centre of the flat base.",
+     "alt": "COM heights for semicircular wire 2R/pi, semicircular disc 4R/3pi, and solid hemisphere 3R/8."
+    },
+    {
+     "type": "table",
+     "caption": "COM of uniform continuous bodies (memorise for JEE & NEET)",
+     "head": [
+      "Body",
+      "COM position",
+      "Reference point"
+     ],
+     "rows": [
+      [
+       "Uniform rod (length $L$)",
+       "$L/2$",
+       "Either end"
+      ],
+      [
+       "Circular arc (angle $2\\alpha$)",
+       "$\\dfrac{R\\sin\\alpha}{\\alpha}$",
+       "Centre, on bisector"
+      ],
+      [
+       "Semicircular wire ($\\alpha=\\pi/2$)",
+       "$\\dfrac{2R}{\\pi}$",
+       "Centre"
+      ],
+      [
+       "Semicircular disc",
+       "$\\dfrac{4R}{3\\pi}$",
+       "Centre"
+      ],
+      [
+       "Quarter disc",
+       "$\\left(\\dfrac{4R}{3\\pi},\\ \\dfrac{4R}{3\\pi}\\right)$",
+       "Corner centre"
+      ],
+      [
+       "Hollow hemisphere",
+       "$\\dfrac{R}{2}$",
+       "Centre of flat rim"
+      ],
+      [
+       "Solid hemisphere",
+       "$\\dfrac{3R}{8}$",
+       "Centre of flat face"
+      ],
+      [
+       "Triangular plate",
+       "$\\dfrac{h}{3}$",
+       "Base (centroid)"
+      ],
+      [
+       "Hollow cone",
+       "$\\dfrac{h}{3}$ ($\\dfrac{2h}{3}$ from vertex)",
+       "Base centre"
+      ],
+      [
+       "Solid cone",
+       "$\\dfrac{h}{4}$ ($\\dfrac{3h}{4}$ from vertex)",
+       "Base centre"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch two classic traps: (1) hollow vs solid — hemisphere is $R/2$ vs $3R/8$, cone is $h/3$ vs $h/4$; (2) **from vertex vs from base** — a solid cone's COM is $h/4$ from the base, which is ==$3h/4$ from the vertex==."
+    },
+    {
+     "type": "text",
+     "text": "**Cavity (negative-mass) method:** When a part of mass $M_2$ is removed from a uniform body of original mass $M_1$, treat the cavity as a ==negative mass $-M_2$== superposed on the intact body $+M_1$."
+    },
+    {
+     "type": "formula",
+     "label": "COM with a cavity",
+     "tex": "\\vec{R}_{\\text{cm}}=\\frac{M_1\\vec{r}_1-M_2\\vec{r}_2}{M_1-M_2}",
+     "where": [
+      {
+       "symbol": "M_1, \\vec{r}_1",
+       "meaning": "mass and COM of intact body",
+       "unit": "kg, m"
+      },
+      {
+       "symbol": "M_2, \\vec{r}_2",
+       "meaning": "mass and COM of removed part",
+       "unit": "kg, m"
+      }
+     ],
+     "note": "For uniform 2D plates, replace $M_1, M_2$ with areas $A_1, A_2$; for uniform 3D solids, replace with volumes $V_1, V_2$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 170\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"145\" cy=\"85\" r=\"60\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"175\" cy=\"85\" r=\"24\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5,3\" /><circle cx=\"145\" cy=\"85\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"175\" cy=\"85\" r=\"4\" fill=\"#db2777\" /><circle cx=\"136\" cy=\"85\" r=\"4\" fill=\"#059669\" /><text x=\"145\" y=\"72\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">O</text><text x=\"175\" y=\"72\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">O'</text><text x=\"124\" y=\"105\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\" text-anchor=\"end\">COM</text><text x=\"330\" y=\"65\" font-size=\"15\" fill=\"#0f172a\" text-anchor=\"middle\">Intact disc: +A₁ at O</text><text x=\"330\" y=\"90\" font-size=\"15\" fill=\"#db2777\" text-anchor=\"middle\">Cavity: −A₂ at O'</text><text x=\"330\" y=\"118\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">COM shifts opposite to O'</text></svg>",
+     "caption": "Removing a cavity shifts the COM away from the hole, along the line opposite to $O'$.",
+     "alt": "Disc centred at O with circular cavity at O prime showing COM shifted opposite to the hole."
+    },
+    {
+     "type": "example",
+     "title": "Circular disc with eccentric hole",
+     "question": "From a uniform circular disc of radius $R = 20\\ \\text{cm}$ centred at the origin, a circular hole of radius $r = 5\\ \\text{cm}$ is cut so that its edge touches the disc's outer edge along $+x$. Find the distance of the remaining disc's COM from the origin.",
+     "steps": [
+      "The centre of the hole is at $x_2 = R - r = 20 - 5 = 15\\ \\text{cm}$, while $x_1 = 0$.",
+      "Area ratio: $\\dfrac{A_2}{A_1} = \\dfrac{r^2}{R^2} = \\dfrac{25}{400} = \\dfrac{1}{16}$.",
+      "$$x_{\\text{cm}} = \\frac{A_1(0) - A_2 x_2}{A_1 - A_2} = \\frac{-15}{16 - 1} = -1\\ \\text{cm}$$"
+     ],
+     "answer": "$1\\ \\text{cm}$ from the origin (on the side opposite to the hole)."
+    }
+   ]
+  },
+  {
+   "id": "motion-of-com-momentum",
+   "title": "Motion of Centre of Mass & Linear Momentum of a System",
+   "summary": "Velocity and acceleration of COM, F_ext = Ma_cm, momentum conservation, zero-shift problems, and reduced mass.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Velocity and acceleration of COM",
+     "tex": "\\begin{gathered}\\vec{v}_{\\text{cm}}=\\frac{\\sum m_i\\vec{v}_i}{M} \\\\[4pt] \\vec{a}_{\\text{cm}}=\\frac{\\sum m_i\\vec{a}_i}{M}\\end{gathered}",
+     "note": "Differentiating $M\\vec{R}_{\\text{cm}} = \\sum m_i\\vec{r}_i$ once gives $\\vec{v}_{\\text{cm}}$, and twice gives $\\vec{a}_{\\text{cm}}$."
+    },
+    {
+     "type": "formula",
+     "label": "Newton's second law for a system of particles",
+     "tex": "\\vec{F}_{\\text{ext}}=M\\vec{a}_{\\text{cm}}=\\frac{d\\vec{P}}{dt}",
+     "where": [
+      {
+       "symbol": "\\vec{F}_{\\text{ext}}",
+       "meaning": "vector sum of external forces",
+       "unit": "N"
+      },
+      {
+       "symbol": "\\vec{P}",
+       "meaning": "total linear momentum $M\\vec{v}_{\\text{cm}}$",
+       "unit": "$\\text{kg m s}^{-1}$"
+      }
+     ],
+     "note": "Internal forces occur in equal and opposite action-reaction pairs, so their vector sum is always zero."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Conservation of linear momentum & zero-shift rule",
+     "text": "If $\\vec{F}_{\\text{ext}} = 0$, then $\\vec{a}_{\\text{cm}} = 0$, so $\\vec{v}_{\\text{cm}}$ and total momentum $\\vec{P}$ stay **constant**. If the system starts from rest ($\\vec{v}_{\\text{cm},0} = 0$) with $\\vec{F}_{\\text{ext}} = 0$, the COM ==never moves==: $\\sum m_i \\Delta\\vec{r}_i = 0$."
+    },
+    {
+     "type": "text",
+     "text": "**Mid-air explosion:** When a projectile or firecracker explodes in flight, the explosion forces are purely internal. Gravity is the only external force, so the ==COM continues along the exact same parabolic trajectory== as if no explosion occurred (until a fragment hits the ground)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"motion-of-com-momentum-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"30\" y1=\"160\" x2=\"430\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 50 160 Q 230 15 410 160\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"6,4\" /><path d=\"M 50 160 Q 140 88 230 88\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"230\" cy=\"88\" r=\"6\" fill=\"#d97706\" /><line x1=\"230\" y1=\"88\" x2=\"175\" y2=\"55\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-arr)\" /><line x1=\"230\" y1=\"88\" x2=\"295\" y2=\"58\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-arr)\" /><line x1=\"230\" y1=\"88\" x2=\"260\" y2=\"130\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-arr)\" /><text x=\"230\" y=\"34\" font-size=\"14\" fill=\"#d97706\" text-anchor=\"middle\">Explosion (internal forces)</text><text x=\"372\" y=\"100\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">COM path</text><text x=\"50\" y=\"178\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">O</text></svg>",
+     "caption": "Internal explosion forces scatter fragments, but the COM keeps following the original parabola.",
+     "alt": "Parabolic trajectory of a projectile exploding mid-air with fragments scattering while COM continues on the parabola."
+    },
+    {
+     "type": "formula",
+     "label": "Atwood machine COM acceleration",
+     "tex": "a_{\\text{cm}}=\\left(\\frac{m_1-m_2}{m_1+m_2}\\right)^2 g",
+     "note": "Always directed **downward**, because the heavier mass accelerates down with $a = \\frac{m_1-m_2}{m_1+m_2}g$ and $a_{\\text{cm}} = \\frac{m_1 a - m_2 a}{m_1+m_2}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 185\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"motion-of-com-momentum-atw\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker></defs><circle cx=\"140\" cy=\"42\" r=\"20\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"120\" y1=\"42\" x2=\"120\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"160\" y1=\"42\" x2=\"160\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"105\" y=\"110\" width=\"30\" height=\"28\" fill=\"#4f46e5\" /><rect x=\"145\" y=\"110\" width=\"30\" height=\"24\" fill=\"#db2777\" /><text x=\"120\" y=\"156\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">m₁</text><text x=\"160\" y=\"156\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">m₂</text><line x1=\"215\" y1=\"90\" x2=\"215\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-atw)\" /><text x=\"230\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">a_cm (down)</text><text x=\"335\" y=\"85\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">If m₁ = 2 kg, m₂ = 1 kg:</text><text x=\"335\" y=\"110\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">a_cm = (1/3)² g = g/9</text></svg>",
+     "caption": "In an Atwood machine released from rest, the COM accelerates straight down with $a_{\\text{cm}} = [(m_1-m_2)/(m_1+m_2)]^2 g$.",
+     "alt": "Atwood machine with m1 and m2 showing downward COM acceleration."
+    },
+    {
+     "type": "formula",
+     "label": "COM-frame kinetic energy & reduced mass",
+     "tex": "\\begin{gathered}K=K_{\\text{rel}}+\\frac{1}{2}M v_{\\text{cm}}^2 \\\\[4pt] \\mu=\\frac{m_1 m_2}{m_1+m_2}\\end{gathered}",
+     "note": "For two particles, $K_{\\text{rel}} = \\frac{1}{2}\\mu v_{\\text{rel}}^2$. Useful in spring-block and collision problems."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Binary star & mutual circular orbits",
+     "text": "Two masses $m_1, m_2$ orbiting their common COM at separation $d = r_1 + r_2$ under mutual attraction obey $m_1 r_1 = m_2 r_2$, so **both share the same angular speed $\\omega$ and time period ($T_1 = T_2$)** with $\\dfrac{Gm_1 m_2}{d^2} = m_1\\omega^2 r_1 = \\mu\\omega^2 d$ (for equal masses $m$, each orbits a circle of radius $r = d/2$ at speed $v = \\sqrt{\\frac{Gm}{4r}}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In man-on-boat problems, if the man (mass $m$) walks a distance $l$ **relative to the boat** (mass $M$) and the boat shifts by $x$ backward, the man's displacement relative to the ==ground== is $l - x$, not $l$; zero COM shift gives $m(l - x) = Mx \\implies x = \\dfrac{ml}{m+M}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 155\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"motion-of-com-momentum-bt\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\" /></marker></defs><line x1=\"30\" y1=\"115\" x2=\"430\" y2=\"115\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><polygon points=\"90,95 310,95 290,115 110,115\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\" /><circle cx=\"115\" cy=\"75\" r=\"8\" fill=\"#4f46e5\" /><line x1=\"115\" y1=\"83\" x2=\"115\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"130\" y1=\"60\" x2=\"260\" y2=\"60\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-bt)\" /><text x=\"195\" y=\"50\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">Man moves (L − x)</text><line x1=\"110\" y1=\"135\" x2=\"75\" y2=\"135\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#motion-of-com-momentum-bt)\" /><text x=\"155\" y=\"140\" font-size=\"14\" fill=\"#db2777\">Boat shifts x</text><text x=\"355\" y=\"75\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">F_ext = 0 ⇒ Δx_cm = 0</text></svg>",
+     "caption": "With no horizontal water friction, walking right pushes the boat left by $x$ so that the system's COM stays fixed.",
+     "alt": "Man walking right on a boat of length L while the boat shifts left by x."
+    },
+    {
+     "type": "example",
+     "title": "Two particles under mutual attraction",
+     "question": "Two particles $A$ and $B$, initially at rest, move towards each other under mutual attraction. At an instant when $A$ has speed $v$ and $B$ has speed $3v$, what is the speed of their COM?",
+     "steps": [
+      "The mutual attraction is purely an internal force, so $\\vec{F}_{\\text{ext}} = 0$.",
+      "Since the system started from rest ($v_{\\text{cm},0} = 0$) and $\\vec{a}_{\\text{cm}} = 0$, the COM remains at rest."
+     ],
+     "answer": "$0$"
+    },
+    {
+     "type": "example",
+     "title": "Keeping COM fixed & man on boat",
+     "question": "(a) Masses $m_1 = 3\\ \\text{kg}$ and $m_2 = 2\\ \\text{kg}$ are separated. If $m_1$ moves $2\\ \\text{cm}$ towards the COM, how far must $m_2$ move to keep the COM fixed? (b) A $55\\ \\text{kg}$ man and $65\\ \\text{kg}$ man sit at opposite ends of a $3.0\\ \\text{m}$, $100\\ \\text{kg}$ boat in still water. The $55\\ \\text{kg}$ man walks to the $65\\ \\text{kg}$ man. How much does the COM shift?",
+     "steps": [
+      "(a) To keep $\\Delta x_{\\text{cm}} = 0$, $m_1\\Delta x_1 + m_2\\Delta x_2 = 0$. Moving $m_1$ by $+2\\ \\text{cm}$ requires $3(2) + 2\\Delta x_2 = 0 \\implies \\Delta x_2 = -3\\ \\text{cm}$ ($3\\ \\text{cm}$ towards the COM).",
+      "(b) With still water (no horizontal external force) and initial rest, $F_{\\text{ext}} = 0 \\implies \\Delta x_{\\text{cm}} = 0$."
+     ],
+     "answer": "(a) $3\\ \\text{cm}$ towards the COM; (b) $0\\ \\text{m}$ (the boat shifts, not the COM)."
+    },
+    {
+     "type": "example",
+     "title": "Throwing a stone in gravity-free space",
+     "question": "A $50\\ \\text{kg}$ man stands $10\\ \\text{m}$ above the floor in gravity-free space and throws a $0.5\\ \\text{kg}$ stone downward at $2\\ \\text{m s}^{-1}$. Find the man's height above the floor when the stone hits the floor.",
+     "steps": [
+      "Time for stone to reach the floor: $t = \\dfrac{10\\ \\text{m}}{2\\ \\text{m s}^{-1}} = 5\\ \\text{s}$.",
+      "By momentum conservation, $m_{\\text{man}} v_{\\text{man}} = m_{\\text{stone}} v_{\\text{stone}} \\implies 50 v_{\\text{man}} = 0.5(2) \\implies v_{\\text{man}} = 0.02\\ \\text{m s}^{-1}$ upward.",
+      "Upward displacement of man in $5\\ \\text{s}$: $h = 0.02 \\times 5 = 0.1\\ \\text{m}$."
+     ],
+     "answer": "$10 + 0.1 = 10.1\\ \\text{m}$"
+    },
+    {
+     "type": "example",
+     "title": "Ballistic pendulum",
+     "question": "A bullet of mass $m = 10\\ \\text{g}$ embeds into a hanging wooden block of mass $M = 5.99\\ \\text{kg}$. The system's COM rises vertically by $h = 9.8\\ \\text{cm}$. Find the bullet's initial speed ($g = 10\\ \\text{m s}^{-2}$).",
+     "steps": [
+      "Speed just after impact from energy conservation: $V = \\sqrt{2gh} = \\sqrt{2\\times 10\\times 0.098} = \\sqrt{1.96} = 1.4\\ \\text{m s}^{-1}$.",
+      "Momentum conservation during impact: $m v = (M + m)V$.",
+      "$0.01\\,v = (5.99 + 0.01)(1.4) = 6\\times 1.4 = 8.4 \\implies v = 840\\ \\text{m s}^{-1}$."
+     ],
+     "answer": "$840\\ \\text{m s}^{-1}$"
+    }
+   ]
+  },
+  {
+   "id": "vector-product-rotational-kinematics",
+   "title": "Vector Product & Kinematics of Rotational Motion",
+   "summary": "Cross product rules, angular quantities, linear-angular relations, constant-alpha equations, and variable-time calculus.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Vector (cross) product",
+     "tex": "\\vec{A}\\times\\vec{B}=AB\\sin\\theta\\,\\hat{n}",
+     "where": [
+      {
+       "symbol": "\\theta",
+       "meaning": "smaller angle between $\\vec{A}$ and $\\vec{B}$",
+       "unit": "rad"
+      },
+      {
+       "symbol": "\\hat{n}",
+       "meaning": "unit vector $\\perp$ to plane of $\\vec{A},\\vec{B}$ (right-hand rule)"
+      }
+     ],
+     "note": "Magnitude $|\\vec{A}\\times\\vec{B}|$ equals the **area of the parallelogram** formed by $\\vec{A}$ and $\\vec{B}$; half of it is the **area of the triangle**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 175\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vector-product-rotational-kinematics-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"vector-product-rotational-kinematics-arr2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><polygon points=\"90,135 230,135 280,95 140,95\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#vector-product-rotational-kinematics-arr)\" /><line x1=\"90\" y1=\"135\" x2=\"140\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#vector-product-rotational-kinematics-arr)\" /><line x1=\"90\" y1=\"135\" x2=\"90\" y2=\"35\" stroke=\"#db2777\" stroke-width=\"2.5\" marker-end=\"url(#vector-product-rotational-kinematics-arr2)\" /><text x=\"160\" y=\"156\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"middle\">A</text><text x=\"102\" y=\"108\" font-size=\"15\" fill=\"#4f46e5\" text-anchor=\"end\">B</text><text x=\"134\" y=\"128\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"105\" y=\"48\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">A × B</text><text x=\"352\" y=\"72\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">i×j = k, j×k = i, k×i = j</text><text x=\"352\" y=\"98\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">A × B = −(B × A)</text><text x=\"352\" y=\"124\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">Area = |A × B|</text></svg>",
+     "caption": "Right-hand rule for $\\vec{A}\\times\\vec{B}$: curl fingers from $\\vec{A}$ to $\\vec{B}$; thumb points along $\\vec{A}\\times\\vec{B}$.",
+     "alt": "Parallelogram spanned by vectors A and B with cross product A cross B pointing perpendicular upward."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Non-commutative:** $\\vec{A}\\times\\vec{B} = -\\vec{B}\\times\\vec{A}$; **Distributive:** $\\vec{A}\\times(\\vec{B}+\\vec{C}) = \\vec{A}\\times\\vec{B} + \\vec{A}\\times\\vec{C}$.",
+      "**Parallel vectors:** $\\vec{A}\\times\\vec{A} = 0$, so $\\hat{i}\\times\\hat{i} = \\hat{j}\\times\\hat{j} = \\hat{k}\\times\\hat{k} = 0$.",
+      "**Determinant form:** $\\vec{A}\\times\\vec{B} = (A_y B_z - A_z B_y)\\hat{i} - (A_x B_z - A_z B_x)\\hat{j} + (A_x B_y - A_y B_x)\\hat{k}$."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Angular kinematics:** Infinitesimal angular displacement $d\\vec{\\theta}$ behaves as an axial pseudo-vector, whereas finite angular displacement is **not** a vector (rotations do not commute). Angular velocity $\\vec{\\omega} = \\dfrac{d\\vec{\\theta}}{dt}$ and angular acceleration $\\vec{\\alpha} = \\dfrac{d\\vec{\\omega}}{dt}$ lie along the rotation axis."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Always convert revolutions or rpm to radians before plugging into kinematics: $1\\ \\text{rev} = 2\\pi\\ \\text{rad}$, and $\\omega = \\dfrac{2\\pi N}{60}\\ \\text{rad s}^{-1}$ for $N$ rpm."
+    },
+    {
+     "type": "formula",
+     "label": "Linear-angular relations",
+     "tex": "\\begin{gathered}\\vec{v}=\\vec{\\omega}\\times\\vec{r} \\\\[4pt] a_t=\\alpha r \\\\[4pt] a_c=\\omega^2 r \\\\[4pt] a=\\sqrt{a_t^2+a_c^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "a_t",
+       "meaning": "tangential acceleration (changes speed)",
+       "unit": "$\\text{m s}^{-2}$"
+      },
+      {
+       "symbol": "a_c",
+       "meaning": "centripetal acceleration (changes direction)",
+       "unit": "$\\text{m s}^{-2}$"
+      }
+     ],
+     "note": "Here $r$ is the perpendicular distance from the rotation axis (circle radius), whereas $\\vec{r}$ is from a fixed point on the axis. In uniform circular motion ($a_t = 0$), $\\vec{a} = -\\omega^2\\vec{r}$ points radially inward."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 185\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vector-product-rotational-kinematics-acc\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"vector-product-rotational-kinematics-ac\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><circle cx=\"150\" cy=\"95\" r=\"62\" fill=\"#f8fafc\" stroke=\"#4f46e5\" stroke-width=\"2\" /><circle cx=\"150\" cy=\"95\" r=\"4\" fill=\"#0f172a\" /><circle cx=\"212\" cy=\"95\" r=\"4\" fill=\"#0f172a\" /><line x1=\"212\" y1=\"95\" x2=\"212\" y2=\"35\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-product-rotational-kinematics-acc)\" /><line x1=\"212\" y1=\"95\" x2=\"165\" y2=\"95\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#vector-product-rotational-kinematics-ac)\" /><line x1=\"212\" y1=\"95\" x2=\"165\" y2=\"35\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"4,3\" /><text x=\"226\" y=\"52\" font-size=\"14\" fill=\"#059669\">a_t = αr</text><text x=\"188\" y=\"114\" font-size=\"14\" fill=\"#db2777\" text-anchor=\"middle\">a_c = ω²r</text><text x=\"162\" y=\"32\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\" text-anchor=\"end\">a_net</text><text x=\"138\" y=\"99\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">O</text><text x=\"355\" y=\"85\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">a_t ⊥ a_c always</text><text x=\"355\" y=\"110\" font-size=\"14\" fill=\"#4f46e5\" text-anchor=\"middle\">a_net = √(a_t² + a_c²)</text></svg>",
+     "caption": "On a speeding rotating disc, a rim particle has tangential acceleration $a_t = \\alpha r$ and centripetal acceleration $a_c = \\omega^2 r$.",
+     "alt": "Rotating disc showing perpendicular tangential acceleration at and centripetal acceleration ac combining into net acceleration."
+    },
+    {
+     "type": "formula",
+     "label": "Constant-$\\alpha$ rotational kinematics",
+     "tex": "\\begin{gathered}\\omega=\\omega_0+\\alpha t \\\\[4pt] \\theta=\\omega_0 t+\\frac{1}{2}\\alpha t^2 \\\\[4pt] \\omega^2=\\omega_0^2+2\\alpha\\theta \\\\[4pt] \\theta_n=\\omega_0+\\frac{\\alpha}{2}(2n-1)\\end{gathered}",
+     "note": "Exact analogue of 1D kinematics ($x\\leftrightarrow\\theta$, $v\\leftrightarrow\\omega$, $a\\leftrightarrow\\alpha$); $\\theta_n$ is the angular displacement in the $n$-th second. For variable $\\alpha$, use $\\alpha = \\omega\\dfrac{d\\omega}{d\\theta}$."
+    },
+    {
+     "type": "example",
+     "title": "Net acceleration on a rotating disc",
+     "question": "A disc of radius $0.5\\ \\text{m}$ starts from rest with constant $\\alpha = 2.0\\ \\text{rad s}^{-2}$. Find the net linear acceleration of a rim point at $t = 2.0\\ \\text{s}$.",
+     "steps": [
+      "At $t = 2.0\\ \\text{s}$: $\\omega = 0 + 2.0(2.0) = 4.0\\ \\text{rad s}^{-1}$.",
+      "$a_t = \\alpha r = 2.0 \\times 0.5 = 1.0\\ \\text{m s}^{-2}$; $a_c = \\omega^2 r = 4.0^2 \\times 0.5 = 8.0\\ \\text{m s}^{-2}$.",
+      "$a_{\\text{net}} = \\sqrt{1.0^2 + 8.0^2} = \\sqrt{65} \\approx 8.06\\ \\text{m s}^{-2}$."
+     ],
+     "answer": "$\\sqrt{65}\\ \\text{m s}^{-2} \\approx 8.06\\ \\text{m s}^{-2}$"
+    },
+    {
+     "type": "example",
+     "title": "RPM stopping rotations & equal-time ratio",
+     "question": "(a) A wheel spinning at $1200\\ \\text{rpm}$ is brought to rest uniformly in $10\\ \\text{s}$. Find the number of rotations before stopping. (b) A wheel starting from rest with constant $\\alpha$ turns through $\\theta_1$ in the first $2\\ \\text{s}$ and $\\theta_2$ in the next $2\\ \\text{s}$. Find $\\theta_2/\\theta_1$.",
+     "steps": [
+      "(a) $\\omega_0 = \\dfrac{2\\pi(1200)}{60} = 40\\pi\\ \\text{rad s}^{-1}$. Average angular speed $\\omega_{\\text{avg}} = \\dfrac{40\\pi + 0}{2} = 20\\pi\\ \\text{rad s}^{-1}$. Total angle $\\theta = 20\\pi \\times 10 = 200\\pi\\ \\text{rad}$, so rotations $= \\dfrac{200\\pi}{2\\pi} = 100$.",
+      "(b) From rest, $\\theta \\propto t^2$. In $2\\ \\text{s}$, $\\theta_1 = k(2)^2 = 4k$; in $4\\ \\text{s}$, $\\theta_1 + \\theta_2 = k(4)^2 = 16k \\implies \\theta_2 = 12k$. Ratio $\\theta_2/\\theta_1 = 3$."
+     ],
+     "answer": "(a) $100$ rotations; (b) $\\theta_2/\\theta_1 = 3$"
+    },
+    {
+     "type": "example",
+     "title": "Polynomial $\\theta(t)$ & direction reversal",
+     "question": "(a) If $\\theta(t) = 2t^3 - 6t^2$, when does $\\alpha$ (and hence net torque) become zero? (b) A pulley ($R = 1.5\\ \\text{m}$, $I = 4.5\\ \\text{kg m}^2$) initially at rest is pulled tangentially by $F = (12t - 3t^2)\\ \\text{N}$. How many rotations does it make before reversing direction?",
+     "steps": [
+      "(a) $\\omega = \\frac{d\\theta}{dt} = 6t^2 - 12t$; $\\alpha = \\frac{d\\omega}{dt} = 12t - 12 = 0 \\implies t = 1\\ \\text{s}$.",
+      "(b) $\\alpha(t) = \\dfrac{FR}{I} = \\dfrac{(12t - 3t^2)(1.5)}{4.5} = 4t - t^2$.",
+      "Integrating from $0$: $\\omega(t) = \\int_0^t (4t - t^2)dt = 2t^2 - \\frac{t^3}{3}$. Direction reverses when $\\omega = 0$ ($t > 0$): $2t^2 = t^3/3 \\implies t = 6\\ \\text{s}$.",
+      "Angle turned: $\\theta = \\int_0^6 \\left(2t^2 - \\frac{t^3}{3}\\right)dt = \\left[\\frac{2t^3}{3} - \\frac{t^4}{12}\\right]_0^6 = 144 - 108 = 36\\ \\text{rad} \\implies N = \\dfrac{36}{2\\pi} = \\dfrac{18}{\\pi}$."
+     ],
+     "answer": "(a) $t = 1\\ \\text{s}$; (b) $\\dfrac{18}{\\pi}$ rotations"
+    }
+   ]
+  },
+  {
+   "id": "torque-and-couple",
+   "title": "Torque (Moment of Force) & Couple",
+   "summary": "Turning effect of a force, lever arm, 3D computation, and pure rotation by a couple.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A force alone shifts a particle; to ==turn a rigid body==, where the force acts matters as much as how strong it is. The rotational analogue of force is **torque** (or **moment of force**)."
+    },
+    {
+     "type": "definition",
+     "term": "Torque (Moment of force)",
+     "text": "If a force $\\vec{F}$ acts on a particle at position $\\vec{r}$ relative to a reference point $O$, the torque about $O$ is the vector product $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ (see *Vector Product & Kinematics of Rotational Motion*)."
+    },
+    {
+     "type": "formula",
+     "label": "Torque about a point",
+     "tex": "\\begin{gathered}\\vec{\\tau} = \\vec{r} \\times \\vec{F} \\\\[4pt] \\tau = r F \\sin\\theta = r_{\\perp} F = r F_{\\perp}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\vec{r}",
+       "meaning": "position vector from reference point $O$ to point of application $P$",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\theta",
+       "meaning": "angle between $\\vec{r}$ and $\\vec{F}$",
+       "unit": "rad"
+      },
+      {
+       "symbol": "r_{\\perp}",
+       "meaning": "lever arm: perpendicular distance from $O$ to the line of action of $\\vec{F}$",
+       "unit": "m"
+      }
+     ],
+     "note": "SI unit: $\\text{N}\\cdot\\text{m}$. Dimensions: $[\\text{M}\\text{L}^2\\text{T}^{-2}]$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"torque-and-couple-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\" /></marker><marker id=\"torque-and-couple-f\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\" /></marker><marker id=\"torque-and-couple-r\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker></defs><circle cx=\"90\" cy=\"175\" r=\"4\" fill=\"#0f172a\" /><text x=\"72\" y=\"192\" font-size=\"15\" fill=\"#0f172a\">O</text><line x1=\"90\" y1=\"175\" x2=\"260\" y2=\"105\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#torque-and-couple-r)\" /><text x=\"165\" y=\"128\" font-size=\"15\" fill=\"#4f46e5\">r</text><circle cx=\"265\" cy=\"103\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"268\" y=\"92\" font-size=\"15\" fill=\"#0f172a\">P</text><line x1=\"130\" y1=\"238\" x2=\"355\" y2=\"13\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"265\" y1=\"103\" x2=\"345\" y2=\"23\" stroke=\"#db2777\" stroke-width=\"2.2\" marker-end=\"url(#torque-and-couple-f)\" /><text x=\"354\" y=\"32\" font-size=\"15\" fill=\"#db2777\">F</text><line x1=\"265\" y1=\"103\" x2=\"318\" y2=\"81\" stroke=\"#4f46e5\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><path d=\"M 294 91 A 32 32 0 0 0 288 80\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"308\" y=\"74\" font-size=\"14\" fill=\"#0f172a\">θ</text><line x1=\"90\" y1=\"175\" x2=\"141.5\" y2=\"226.5\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"108\" y=\"218\" font-size=\"14\" fill=\"#059669\" text-anchor=\"end\">r⊥ = r sinθ</text><text x=\"200\" y=\"196\" font-size=\"14\" fill=\"#64748b\">line of action</text></svg>",
+     "caption": "Geometry of torque about $O$: lever arm $r_{\\perp} = r\\sin\\theta$ is the perpendicular distance from $O$ to the line of action of $\\vec{F}$.",
+     "alt": "Position vector r from O to P, force F along its line of action at angle theta, and perpendicular lever arm r_perp from O to the line of action."
+    },
+    {
+     "type": "text",
+     "text": "When computing torque about an **arbitrary reference point** $O'$ with position $\\vec{r}_0$, replace $\\vec{r}$ by the relative position $\\vec{r}_{P/O'} = \\vec{r} - \\vec{r}_0$:"
+    },
+    {
+     "type": "formula",
+     "label": "Torque about an arbitrary point O' and 3D determinant",
+     "tex": "\\begin{gathered}\\vec{\\tau}_{O'} = (\\vec{r} - \\vec{r}_0) \\times \\vec{F} \\\\[4pt] \\vec{\\tau} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ x & y & z \\\\ F_x & F_y & F_z \\end{vmatrix}\\end{gathered}",
+     "note": "Here $(x, y, z)$ are components of $\\vec{r} - \\vec{r}_0$. For a **fixed axis**, only the force component perpendicular to and non-intersecting with the axis produces torque along that axis."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Valid expressions for torque",
+     "text": "All four are valid: $\\vec{\\tau} = \\vec{r}\\times\\vec{F}$, $\\vec{\\tau} = \\vec{r}\\times\\dfrac{d\\vec{p}}{dt}$, $\\vec{\\tau} = \\dfrac{d}{dt}(\\vec{r}\\times\\vec{p})$, and $\\vec{\\tau} = I\\vec{\\alpha}$ (for a fixed symmetric axis). ==$\\vec{r}\\times\\vec{L}$ is wrong==."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Three common traps: (1) writing $\\vec{F}\\times\\vec{r}$ instead of $\\vec{r}\\times\\vec{F}$ reverses the sign; (2) using $\\vec{r}_P$ instead of $\\vec{r}_P - \\vec{r}_{O'}$ when finding torque about $O'$; (3) calling torque 'joules'—torque is an axial vector, whereas work ($\\vec{F}\\cdot\\vec{s}$) is a scalar, even though both have dimensions $[\\text{M}\\text{L}^2\\text{T}^{-2}]$."
+    },
+    {
+     "type": "example",
+     "title": "Torque about an arbitrary point in 3D",
+     "question": "A force $\\vec{F} = (\\hat{i} + 2\\hat{j} + 3\\hat{k})\\text{ N}$ acts at $P(4, 3, -1)\\text{ m}$. Find the magnitude of torque about $O'(1, 2, 1)\\text{ m}$.",
+     "steps": [
+      "Relative position: $\\vec{r}_{P/O'} = (4-1)\\hat{i} + (3-2)\\hat{j} + (-1-1)\\hat{k} = 3\\hat{i} + \\hat{j} - 2\\hat{k}\\text{ m}$.",
+      "Cross product: $$\\vec{\\tau}_{O'} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 1 & -2 \\\\ 1 & 2 & 3 \\end{vmatrix} = 7\\hat{i} - 11\\hat{j} + 5\\hat{k}\\text{ N}\\cdot\\text{m}$$",
+      "Magnitude: $|\\vec{\\tau}_{O'}| = \\sqrt{7^2 + (-11)^2 + 5^2} = \\sqrt{49 + 121 + 25} = \\sqrt{195}\\text{ N}\\cdot\\text{m}$."
+     ],
+     "answer": "$\\sqrt{195}\\text{ N}\\cdot\\text{m}$"
+    },
+    {
+     "type": "example",
+     "title": "Finding angle from torque magnitude",
+     "question": "A force of $4\\text{ N}$ acts on a particle $3\\text{ m}$ from the origin, producing a torque of $6\\text{ N}\\cdot\\text{m}$. Find the acute angle between $\\vec{r}$ and $\\vec{F}$.",
+     "steps": [
+      "Use $\\tau = rF\\sin\\theta$: $6 = 3 \\times 4 \\times \\sin\\theta$.",
+      "$\\sin\\theta = \\dfrac{6}{12} = \\dfrac{1}{2}$, so acute $\\theta = \\dfrac{\\pi}{6}\\text{ rad}$."
+     ],
+     "answer": "$\\dfrac{\\pi}{6}\\text{ rad}$ ($30^\\circ$)"
+    },
+    {
+     "type": "definition",
+     "term": "Couple",
+     "text": "A pair of **equal and opposite forces** with ==different lines of action==. Net force $\\sum\\vec{F} = \\vec{0}$, so a couple produces **pure rotation** with no translation of the centre of mass."
+    },
+    {
+     "type": "formula",
+     "label": "Moment of a couple",
+     "tex": "\\begin{gathered}\\vec{\\tau} = (\\vec{r}_2 - \\vec{r}_1) \\times \\vec{F} \\\\[4pt] \\tau = F \\cdot d_{\\perp}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "d_{\\perp}",
+       "meaning": "perpendicular distance between the two parallel lines of action",
+       "unit": "m"
+      }
+     ],
+     "note": "Since $\\vec{r}_2 - \\vec{r}_1$ does not depend on the origin $O$, the moment of a couple is **independent of the reference point**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"torque-and-couple-c1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\" /></marker><marker id=\"torque-and-couple-c2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker></defs><circle cx=\"70\" cy=\"150\" r=\"4\" fill=\"#0f172a\" /><text x=\"52\" y=\"166\" font-size=\"15\" fill=\"#0f172a\">O</text><line x1=\"70\" y1=\"150\" x2=\"195\" y2=\"110\" stroke=\"#4f46e5\" stroke-width=\"1.8\" marker-end=\"url(#torque-and-couple-c2)\" /><text x=\"125\" y=\"148\" font-size=\"14\" fill=\"#4f46e5\">r₁</text><line x1=\"70\" y1=\"150\" x2=\"295\" y2=\"60\" stroke=\"#4f46e5\" stroke-width=\"1.8\" marker-end=\"url(#torque-and-couple-c2)\" /><text x=\"185\" y=\"90\" font-size=\"14\" fill=\"#4f46e5\">r₂</text><line x1=\"200\" y1=\"108\" x2=\"200\" y2=\"172\" stroke=\"#db2777\" stroke-width=\"2.2\" marker-end=\"url(#torque-and-couple-c1)\" /><text x=\"210\" y=\"165\" font-size=\"15\" fill=\"#db2777\">-F</text><line x1=\"300\" y1=\"58\" x2=\"300\" y2=\"14\" stroke=\"#db2777\" stroke-width=\"2.2\" marker-end=\"url(#torque-and-couple-c1)\" /><text x=\"310\" y=\"32\" font-size=\"15\" fill=\"#db2777\">F</text><line x1=\"200\" y1=\"108\" x2=\"300\" y2=\"108\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\" /><line x1=\"300\" y1=\"58\" x2=\"300\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\" /><text x=\"244\" y=\"126\" font-size=\"14\" fill=\"#059669\">d⊥</text></svg>",
+     "caption": "Couple: $\\vec{\\tau} = \\vec{r}_1\\times(-\\vec{F}) + \\vec{r}_2\\times\\vec{F} = (\\vec{r}_2 - \\vec{r}_1)\\times\\vec{F}$, independent of $O$.",
+     "alt": "Two equal and opposite forces F and -F separated by perpendicular distance d_perp, with position vectors r1 and r2 from origin O."
+    }
+   ]
+  },
+  {
+   "id": "angular-momentum-particle",
+   "title": "Angular Momentum of a Particle & Central Forces",
+   "summary": "Definition of L, rotational Newton's second law, projectile and conical pendulum cases, and Kepler's second law.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Angular momentum of a particle",
+     "text": "The moment of linear momentum $\\vec{p} = m\\vec{v}$ about a reference point $O$: $\\vec{L} = \\vec{r} \\times \\vec{p}$. Its direction is perpendicular to the plane of $\\vec{r}$ and $\\vec{p}$ by the right-hand rule."
+    },
+    {
+     "type": "formula",
+     "label": "Angular momentum of a particle",
+     "tex": "\\begin{gathered}\\vec{L} = \\vec{r} \\times \\vec{p} = m(\\vec{r} \\times \\vec{v}) \\\\[4pt] L = m v r \\sin\\theta = m v r_{\\perp}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\vec{L}",
+       "meaning": "angular momentum about $O$",
+       "unit": "$\\text{kg}\\,\\text{m}^2\\,\\text{s}^{-1}$"
+      },
+      {
+       "symbol": "r_{\\perp}",
+       "meaning": "perpendicular distance from $O$ to the line of motion",
+       "unit": "m"
+      }
+     ],
+     "note": "Like torque, $\\vec{L}$ depends on the **choice of origin** $O$."
+    },
+    {
+     "type": "text",
+     "text": "Differentiating $\\vec{L} = \\vec{r}\\times\\vec{p}$ with respect to time gives $\\dfrac{d\\vec{L}}{dt} = \\vec{v}\\times\\vec{p} + \\vec{r}\\times\\dfrac{d\\vec{p}}{dt}$. Since $\\vec{v} \\parallel \\vec{p}$, $\\vec{v}\\times\\vec{p} = \\vec{0}$, yielding **rotational Newton's second law**. For a system of particles, internal central-force torques cancel in action–reaction pairs, so only external torque remains:"
+    },
+    {
+     "type": "formula",
+     "label": "Rotational Newton's second law",
+     "tex": "\\begin{gathered}\\vec{\\tau} = \\frac{d\\vec{L}}{dt} \\\\[4pt] \\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}_{\\text{total}}}{dt}\\end{gathered}",
+     "note": "If $\\vec{\\tau}_{\\text{ext}} = \\vec{0}$ (for example, when $\\vec{F} \\parallel \\vec{r}$), $\\vec{L}$ is **conserved** in both magnitude and direction."
+    },
+    {
+     "type": "panels",
+     "title": "Three classic cases of particle angular momentum",
+     "items": [
+      {
+       "title": "Straight-line motion",
+       "icon": "cable",
+       "color": "sky",
+       "points": [
+        "$L = m v d_{\\perp}$ stays **constant** if $v$ is constant",
+        "Non-zero even with zero force"
+       ]
+      },
+      {
+       "title": "Uniform circular motion",
+       "icon": "gauge",
+       "color": "mint",
+       "points": [
+        "$\\vec{L}$ is **constant** in magnitude and direction",
+        "Points along the fixed rotation axis"
+       ]
+      },
+      {
+       "title": "Conical pendulum (about pivot)",
+       "icon": "atom",
+       "color": "pink",
+       "points": [
+        "$|\\vec{L}|$ is constant, but $\\vec{L}$ **precesses** on a cone",
+        "$\\vec{\\tau}_{\\text{ext}} \\neq \\vec{0}$ (gravity); only $L_z$ is constant"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"angular-momentum-particle-a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#0f172a\" /></marker><marker id=\"angular-momentum-particle-v\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\" /></marker><marker id=\"angular-momentum-particle-l\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker></defs><circle cx=\"50\" cy=\"165\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"34\" y=\"182\" font-size=\"14\" fill=\"#0f172a\">O</text><line x1=\"30\" y1=\"55\" x2=\"215\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><circle cx=\"145\" cy=\"55\" r=\"4\" fill=\"#db2777\" /><line x1=\"145\" y1=\"55\" x2=\"195\" y2=\"55\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#angular-momentum-particle-v)\" /><text x=\"170\" y=\"44\" font-size=\"14\" fill=\"#db2777\">v</text><line x1=\"50\" y1=\"165\" x2=\"142\" y2=\"58\" stroke=\"#4f46e5\" stroke-width=\"1.8\" marker-end=\"url(#angular-momentum-particle-l)\" /><text x=\"82\" y=\"108\" font-size=\"14\" fill=\"#4f46e5\">r</text><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"55\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"58\" y=\"114\" font-size=\"14\" fill=\"#059669\">d⊥</text><text x=\"120\" y=\"196\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">Straight line: L = mvd⊥</text><line x1=\"350\" y1=\"25\" x2=\"350\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><circle cx=\"350\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\" /><text x=\"358\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">O</text><ellipse cx=\"350\" cy=\"145\" rx=\"58\" ry=\"16\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"350\" y1=\"30\" x2=\"408\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><circle cx=\"408\" cy=\"145\" r=\"5\" fill=\"#db2777\" /><line x1=\"350\" y1=\"30\" x2=\"292\" y2=\"59\" stroke=\"#4f46e5\" stroke-width=\"2.2\" marker-end=\"url(#angular-momentum-particle-l)\" /><text x=\"274\" y=\"64\" font-size=\"14\" fill=\"#4f46e5\">L</text><ellipse cx=\"350\" cy=\"59\" rx=\"58\" ry=\"12\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><text x=\"355\" y=\"196\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">Conical pendulum: L precesses</text></svg>",
+     "caption": "Left: straight-line motion has constant $r_{\\perp} = d_{\\perp}$. Right: in a conical pendulum, $\\vec{L}$ is perpendicular to the string and precesses around the vertical.",
+     "alt": "Left diagram shows straight-line motion with constant perpendicular distance d_perp from O. Right diagram shows a conical pendulum with angular momentum vector L perpendicular to the string precessing in a cone."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "In a conical pendulum, students often think $\\vec{L}$ about the suspension point is conserved because speed is constant. False: $\\vec{L}$ rotates in space, so $\\dfrac{d\\vec{L}}{dt} \\neq \\vec{0}$. Only the **vertical component** $L_z$ is conserved."
+    },
+    {
+     "type": "example",
+     "title": "Particle moving along a straight line",
+     "question": "A $2\\text{ kg}$ particle moves with speed $4\\sqrt{2}\\text{ m s}^{-1}$ in the $xy$-plane along the line $y = x + 6$ (in metres). Find its angular momentum about the origin.",
+     "steps": [
+      "Write the line as $x - y + 6 = 0$. Perpendicular distance from $(0, 0)$ is $r_{\\perp} = \\dfrac{|0 - 0 + 6|}{\\sqrt{1^2 + (-1)^2}} = \\dfrac{6}{\\sqrt{2}} = 3\\sqrt{2}\\text{ m}$.",
+      "$L = m v r_{\\perp} = 2 \\times 4\\sqrt{2} \\times 3\\sqrt{2} = 48\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$."
+     ],
+     "answer": "$48\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$"
+    },
+    {
+     "type": "text",
+     "text": "For a **projectile** launched from the origin with speed $u$ at angle $\\theta$ to the horizontal, gravity exerts a torque $\\vec{\\tau}(t) = (u\\cos\\theta\\,t)\\hat{i} \\times (-mg\\hat{j}) = -mg u\\cos\\theta\\,t\\,\\hat{k}$. Integrating $\\vec{\\tau} = d\\vec{L}/dt$ from $0$ to $t$ gives $\\vec{L}(t)$:"
+    },
+    {
+     "type": "formula",
+     "label": "Projectile angular momentum about launch point",
+     "tex": "\\begin{gathered}\\vec{L}(t) = -\\frac{1}{2} m g u \\cos\\theta\\, t^2\\,\\hat{k} \\\\[4pt] L_{\\text{peak}} = \\frac{m u^3 \\sin^2\\theta \\cos\\theta}{2g}\\end{gathered}",
+     "note": "At the highest point, $t = \\dfrac{u\\sin\\theta}{g}$ and $v_{\\text{peak}} = u\\cos\\theta$, $r_{\\perp} = H_{\\max} = \\dfrac{u^2\\sin^2\\theta}{2g}$."
+    },
+    {
+     "type": "example",
+     "title": "Projectile angular momentum at time t and at peak",
+     "question": "A $0.2\\text{ kg}$ ball is projected from the origin at $u = 20\\text{ m s}^{-1}$ and $\\theta = 45^\\circ$ ($g = 10\\text{ m s}^{-2}$). Find $L$ about the origin at (a) $t = 1\\text{ s}$, and (b) the highest point.",
+     "steps": [
+      "(a) $L(1) = \\dfrac{1}{2}(0.2)(10)(20\\cos 45^\\circ)(1)^2 = 1 \\times \\dfrac{20}{\\sqrt{2}} = 10\\sqrt{2}\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$.",
+      "(b) At peak, $t = \\dfrac{20\\sin 45^\\circ}{10} = \\sqrt{2}\\text{ s}$, so $L_{\\text{peak}} = 10\\sqrt{2} \\times (\\sqrt{2})^2 = 20\\sqrt{2}\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$."
+     ],
+     "answer": "(a) $10\\sqrt{2}\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$, (b) $20\\sqrt{2}\\text{ kg}\\,\\text{m}^2\\,\\text{s}^{-1}$"
+    },
+    {
+     "type": "text",
+     "text": "Under a **central force** $\\vec{F} = f(r)\\hat{r}$, the line of action always passes through the force centre, so $\\vec{\\tau} = \\vec{r}\\times\\vec{F} = \\vec{0}$ and ==angular momentum $\\vec{L}$ is conserved==. In time $dt$, the radius vector sweeps an area $dA = \\frac{1}{2}|\\vec{r}\\times\\vec{v}\\,dt|$, which gives **Kepler's second law**:"
+    },
+    {
+     "type": "formula",
+     "label": "Areal velocity and planetary orbits",
+     "tex": "\\begin{gathered}\\frac{dA}{dt} = \\frac{L}{2m} = \\text{constant} \\\\[4pt] v_1 r_1 = v_2 r_2 \\quad (\\text{aphelion/perihelion}) \\\\[4pt] L_{\\text{circ}} = m\\sqrt{G M r}\\end{gathered}",
+     "note": "In an elliptical orbit, speed is maximum at closest approach ($r_{\\min}$) and minimum at farthest distance ($r_{\\max}$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"angular-momentum-particle-p\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker></defs><ellipse cx=\"210\" cy=\"90\" rx=\"165\" ry=\"72\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" /><line x1=\"45\" y1=\"90\" x2=\"108\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><line x1=\"122\" y1=\"90\" x2=\"375\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" /><circle cx=\"115\" cy=\"90\" r=\"7\" fill=\"#d97706\" /><text x=\"102\" y=\"114\" font-size=\"14\" fill=\"#d97706\">Sun</text><polygon points=\"115,90 295,28 330,42\" fill=\"#0284c7\" fill-opacity=\"0.2\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"115\" y1=\"90\" x2=\"295\" y2=\"28\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#angular-momentum-particle-p)\" /><text x=\"205\" y=\"46\" font-size=\"14\" fill=\"#4f46e5\">r</text><text x=\"336\" y=\"42\" font-size=\"14\" fill=\"#0284c7\">v dt</text><text x=\"238\" y=\"76\" font-size=\"14\" fill=\"#0284c7\">dA</text><text x=\"76\" y=\"82\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">r₁</text><text x=\"248\" y=\"108\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">r₂</text></svg>",
+     "caption": "Kepler's second law: the shaded sector has area $dA = \\frac{1}{2}|\\vec{r}\\times\\vec{v}\\,dt| = \\frac{L}{2m}dt$, so equal areas are swept in equal times.",
+     "alt": "Elliptical orbit with the Sun at one focus, showing a shaded triangular sector dA swept by radius vector r and displacement v dt."
+    },
+    {
+     "type": "example",
+     "title": "Speed ratio in an elliptical orbit",
+     "question": "A planet's minimum and maximum distances from the Sun are $2\\times 10^{11}\\text{ m}$ and $6\\times 10^{11}\\text{ m}$. If its minimum speed is $20\\text{ km s}^{-1}$, find its maximum speed.",
+     "steps": [
+      "Minimum speed occurs at maximum distance ($r_2 = 6\\times 10^{11}\\text{ m}$).",
+      "By $L$ conservation, $v_1 r_1 = v_2 r_2 \\implies v_{\\max} = 20 \\times \\dfrac{6\\times 10^{11}}{2\\times 10^{11}} = 60\\text{ km s}^{-1}$."
+     ],
+     "answer": "$60\\text{ km s}^{-1}$"
+    }
+   ]
+  },
+  {
+   "id": "equilibrium-rigid-body",
+   "title": "Equilibrium of a Rigid Body, Principle of Moments & Centre of Gravity",
+   "summary": "Conditions for mechanical equilibrium, levers, centre of gravity vs COM, ladders, hinged rods, and toppling.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Mechanical equilibrium",
+     "text": "A rigid body is in **mechanical equilibrium** when both its linear momentum and angular momentum are constant in time—requiring zero net external force (**translational equilibrium**) and zero net external torque (**rotational equilibrium**)."
+    },
+    {
+     "type": "formula",
+     "label": "Conditions for mechanical equilibrium",
+     "tex": "\\begin{gathered}\\sum \\vec{F}_{\\text{ext}} = \\vec{0} \\\\[4pt] \\sum \\vec{\\tau}_{\\text{ext}} = \\vec{0}\\end{gathered}",
+     "note": "**Equilibrium theorem:** If $\\sum\\vec{F} = \\vec{0}$ and $\\sum\\vec{\\tau}_O = \\vec{0}$ about one point $O$, the net torque is zero about **every** point. A body can be in **partial equilibrium** (e.g. a couple has $\\sum\\vec{F}=\\vec{0}$ but $\\sum\\vec{\\tau}\\neq\\vec{0}$)."
+    },
+    {
+     "type": "text",
+     "text": "A **lever** is a rigid rod pivoted at a fulcrum. Balancing clockwise and anticlockwise torques about the fulcrum gives the **principle of moments**:"
+    },
+    {
+     "type": "formula",
+     "label": "Principle of moments",
+     "tex": "\\begin{gathered}F_1 d_1 = F_2 d_2 \\\\[4pt] \\text{MA} = \\frac{F_{\\text{load}}}{F_{\\text{effort}}} = \\frac{d_{\\text{effort}}}{d_{\\text{load}}}\\end{gathered}",
+     "note": "MA is mechanical advantage: a longer effort arm lifts a heavier load with a smaller effort."
+    },
+    {
+     "type": "definition",
+     "term": "Centre of gravity (CG)",
+     "text": "The point where the ==total gravitational torque== on a body vanishes. For an irregular flat lamina, hang it freely from two points with a **plumb line**; the intersection of the two vertical lines marks the CG."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Centre of Mass (COM)",
+      "points": [
+       "Purely geometric mass-weighted average: $\\vec{r}_{\\text{cm}} = \\frac{\\sum m_i \\vec{r}_i}{M}$",
+       "Does not depend on gravity"
+      ]
+     },
+     "right": {
+      "title": "Centre of Gravity (CG)",
+      "points": [
+       "Point where total gravitational torque $\\sum \\vec{r}_i \\times (m_i \\vec{g}_i) = \\vec{0}$",
+       "Coincides with COM in **uniform** $\\vec{g}$, but differs in **non-uniform** $\\vec{g}$ (very tall buildings/mountains)"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Choosing the best torque pivot",
+     "text": "Always take torque about the point where the ==most unknown forces act== (such as a hinge or rough contact). Those forces pass through the pivot and drop out of the equation immediately."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"equilibrium-rigid-body-a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#0f172a\" /></marker><marker id=\"equilibrium-rigid-body-f\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#db2777\" /></marker><marker id=\"equilibrium-rigid-body-n\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,1 L6,3.5 L0,6 Z\" fill=\"#059669\" /></marker></defs><line x1=\"35\" y1=\"25\" x2=\"35\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"25\" y1=\"175\" x2=\"165\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"35\" y1=\"50\" x2=\"135\" y2=\"175\" stroke=\"#4f46e5\" stroke-width=\"3\" /><line x1=\"35\" y1=\"50\" x2=\"75\" y2=\"50\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-n)\" /><text x=\"78\" y=\"54\" font-size=\"14\" fill=\"#059669\">Nw</text><line x1=\"85\" y1=\"112\" x2=\"85\" y2=\"156\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-f)\" /><text x=\"91\" y=\"146\" font-size=\"14\" fill=\"#db2777\">mg</text><line x1=\"135\" y1=\"175\" x2=\"135\" y2=\"135\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-n)\" /><text x=\"140\" y=\"142\" font-size=\"14\" fill=\"#059669\">Nf</text><line x1=\"135\" y1=\"175\" x2=\"98\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-f)\" /><text x=\"102\" y=\"192\" font-size=\"14\" fill=\"#db2777\">fs</text><text x=\"44\" y=\"88\" font-size=\"14\" fill=\"#0f172a\">θ</text><line x1=\"200\" y1=\"35\" x2=\"200\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"200\" y1=\"125\" x2=\"310\" y2=\"125\" stroke=\"#4f46e5\" stroke-width=\"3\" /><line x1=\"200\" y1=\"70\" x2=\"310\" y2=\"125\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"258\" y=\"92\" font-size=\"14\" fill=\"#d97706\">T</text><line x1=\"255\" y1=\"125\" x2=\"255\" y2=\"162\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-f)\" /><text x=\"244\" y=\"178\" font-size=\"14\" fill=\"#db2777\">mg</text><line x1=\"310\" y1=\"125\" x2=\"310\" y2=\"165\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-f)\" /><text x=\"314\" y=\"162\" font-size=\"14\" fill=\"#db2777\">Mg</text><rect x=\"375\" y=\"85\" width=\"75\" height=\"75\" fill=\"#0284c7\" fill-opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"355\" y1=\"160\" x2=\"475\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"2\" /><line x1=\"345\" y1=\"105\" x2=\"373\" y2=\"105\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-f)\" /><text x=\"348\" y=\"98\" font-size=\"14\" fill=\"#db2777\">F</text><line x1=\"450\" y1=\"160\" x2=\"450\" y2=\"125\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#equilibrium-rigid-body-n)\" /><text x=\"456\" y=\"132\" font-size=\"14\" fill=\"#059669\">N</text><text x=\"402\" y=\"178\" font-size=\"14\" fill=\"#0f172a\">a</text></svg>",
+     "caption": "Three standard FBDs: (left) ladder against smooth wall, (middle) hinged rod with cable, (right) block on verge of toppling where $N$ shifts to the front edge.",
+     "alt": "Three free-body diagrams side by side: a ladder leaning against a smooth wall, a hinged horizontal rod supported by an angled cable, and a square block pushed at height h with normal force shifted to the front edge."
+    },
+    {
+     "type": "text",
+     "text": "Key results for standard equilibrium problems:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Ladder against smooth wall** (angle $\\theta$ with vertical): $N_f = mg$, $f_s = N_w = \\frac{mg}{2}\\tan\\theta$, total floor reaction $F_f = \\sqrt{N_f^2 + f_s^2}$, and $\\mu_{\\min} = \\frac{1}{2}\\tan\\theta$ (or $\\frac{1}{2}\\cot\\alpha$ if $\\alpha$ is angle with floor).",
+      "**Rod on two knife edges** separated by $d$, COM at $x$ from $A$: $N_A = W\\left(1 - \\frac{x}{d}\\right)$ and $N_B = W\\frac{x}{d}$.",
+      "**Three forces along sides of an equilateral triangle** ($AB$, $BC$, $AC$): perpendicular distances from centre $O$ are equal, so $\\tau_O = 0 \\implies F_{AB} + F_{BC} = F_{AC}$ (matching senses add, opposite sense subtracts).",
+      "**Toppling vs sliding** of a uniform cube of side $a$ pushed at height $h$ above floor: it slides when $F = \\mu mg$, and topples about the front edge when $Fh = mg(a/2)$. To slide **without toppling**, $h \\le \\dfrac{a}{2\\mu}$ (physically $h \\le a$, so if $\\mu < 0.5$ it always slides before toppling). On a rough incline of angle $\\theta$, a cuboid of base $b$ and height $h$ slides if $\\tan\\theta > \\mu_s$ and topples if $\\tan\\theta > b/h$."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ladder leaning against a smooth wall",
+     "question": "A uniform ladder of mass $12\\text{ kg}$ and length $4\\text{ m}$ leans against a smooth vertical wall at $53^\\circ$ to the vertical, resting on a rough floor ($g = 10\\text{ m s}^{-2}$, $\\tan 53^\\circ = 4/3$). Find the friction force from the floor.",
+     "steps": [
+      "Horizontal balance: $f_s = N_w$. Vertical balance: $N_f = mg = 120\\text{ N}$.",
+      "Take torque about the floor contact point to eliminate $N_f$ and $f_s$: $$N_w (L\\cos 53^\\circ) = mg \\left(\\frac{L}{2}\\sin 53^\\circ\\right)$$",
+      "$f_s = N_w = \\dfrac{mg}{2}\\tan 53^\\circ = \\dfrac{120}{2}\\times\\dfrac{4}{3} = 80\\text{ N}$."
+     ],
+     "answer": "$80\\text{ N}$"
+    },
+    {
+     "type": "example",
+     "title": "Toppling vs sliding of a cubical box",
+     "question": "A uniform cube of side $a = 0.6\\text{ m}$ rests on a rough floor ($\\mu = 0.6$). A horizontal force $F$ acts at height $h$ above the floor. Find the maximum $h$ for the cube to slide before toppling.",
+     "steps": [
+      "Force to start sliding: $F = \\mu mg$.",
+      "Just before toppling, the normal force $N$ shifts to the front edge. Taking torque about the front edge: $F h \\le mg\\dfrac{a}{2}$.",
+      "Substitute $F = \\mu mg$: $h_{\\max} = \\dfrac{a}{2\\mu} = \\dfrac{0.6}{2 \\times 0.6} = 0.5\\text{ m}$ (which is $0.2\\text{ m}$ above the COM)."
+     ],
+     "answer": "$h_{\\max} = 0.5\\text{ m}$"
+    }
+   ]
+  },
+  {
+   "id": "moment-of-inertia-basics",
+   "title": "Moment of Inertia, Radius of Gyration & Standard Bodies",
+   "summary": "Rotational inertia, radius of gyration, integration derivations, standard MI table, and reshaped wires.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Moment of inertia (I)",
+     "text": "The rotational analogue of mass: it measures a body's ==resistance to angular acceleration== about a specific axis. Unlike mass, $I$ depends on **both** the mass distribution and the **choice of axis**."
+    },
+    {
+     "type": "formula",
+     "label": "Moment of inertia and radius of gyration",
+     "tex": "\\begin{gathered}I = \\sum_i m_i r_i^2 = \\int r^2\\,dm \\\\[4pt] I = M k^2 \\implies k = \\sqrt{\\frac{I}{M}}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "r_i",
+       "meaning": "perpendicular distance of mass $m_i$ from the axis",
+       "unit": "m"
+      },
+      {
+       "symbol": "k",
+       "meaning": "radius of gyration",
+       "unit": "m"
+      }
+     ],
+     "note": "The **radius of gyration** $k$ is the distance from the axis where the entire mass $M$ could be placed to give the same $I$. Comparing $k^2/R^2$ directly ranks rotational inertia."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Two-particle system about its COM",
+     "text": "For two point masses $m_1, m_2$ separated by $d$, their distances from the COM are $r_1 = \\frac{m_2 d}{m_1 + m_2}$ and $r_2 = \\frac{m_1 d}{m_1 + m_2}$, giving the high-yield result $I_{\\text{cm}} = m_1 r_1^2 + m_2 r_2^2 = \\mu d^2 = \\dfrac{m_1 m_2}{m_1 + m_2}d^2$."
+    },
+    {
+     "type": "text",
+     "text": "To find $I$ for a continuous body by integration, slice it into symmetric elements of mass $dm$ at distance $r$ from the axis:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Thin uniform rod** (mass $M$, length $L$, $\\lambda = M/L$): $dm = \\lambda\\,dx$. About perpendicular axis through centre: $I = \\int_{-L/2}^{L/2} x^2\\lambda\\,dx = \\dfrac{ML^2}{12}$. About one end: $I = \\int_0^L x^2\\lambda\\,dx = \\dfrac{ML^2}{3}$.",
+      "**Thin circular ring** ($M$, $R$): every element is at distance $R$, so $I = \\int R^2\\,dm = MR^2$ (same for any **circular arc** of mass $M$ and radius $R$ about its central perpendicular axis!).",
+      "**Uniform solid disc** ($M$, $R$, $\\sigma = M/(\\pi R^2)$): take annular rings of radius $r$ and thickness $dr$, $dm = \\sigma(2\\pi r\\,dr)$. Then $I = \\int_0^R r^2 \\sigma(2\\pi r\\,dr) = \\dfrac{2\\pi\\sigma R^4}{4} = \\dfrac{MR^2}{2}$.",
+      "**Hollow cone** ($M$, base radius $R$, slant height $l$): slice into rings of radius $r = R(x/l)$ and slant width $dx$, $dm = M\\dfrac{2\\pi r\\,dx}{\\pi R l} = \\dfrac{2Mx\\,dx}{l^2}$. Then $I = \\int_0^l r^2\\,dm = \\dfrac{MR^2}{2}$."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 190\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"95\" cy=\"95\" r=\"65\" fill=\"#0284c7\" fill-opacity=\"0.1\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"95\" cy=\"95\" r=\"40\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"7\" stroke-opacity=\"0.45\" /><circle cx=\"95\" cy=\"95\" r=\"3\" fill=\"#0f172a\" /><line x1=\"95\" y1=\"95\" x2=\"135\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"1.8\" /><text x=\"112\" y=\"88\" font-size=\"14\" fill=\"#4f46e5\">r</text><line x1=\"95\" y1=\"95\" x2=\"55\" y2=\"145\" stroke=\"#059669\" stroke-width=\"1.6\" /><text x=\"60\" y=\"122\" font-size=\"14\" fill=\"#059669\">R</text><text x=\"95\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">dm = σ(2πr dr)</text><line x1=\"232\" y1=\"25\" x2=\"232\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><rect x=\"197\" y=\"88\" width=\"70\" height=\"8\" fill=\"#4f46e5\" fill-opacity=\"0.25\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><text x=\"232\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Rod: ML²/12</text><line x1=\"330\" y1=\"25\" x2=\"330\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><ellipse cx=\"330\" cy=\"60\" rx=\"26\" ry=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><ellipse cx=\"330\" cy=\"135\" rx=\"26\" ry=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"304\" y1=\"60\" x2=\"304\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><line x1=\"356\" y1=\"60\" x2=\"356\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"330\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cyl: MR²/2</text><line x1=\"438\" y1=\"25\" x2=\"438\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><circle cx=\"438\" cy=\"95\" r=\"30\" fill=\"#0284c7\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.8\" /><text x=\"438\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Sphere: 2MR²/5</text></svg>",
+     "caption": "Left: annular ring element $dm = \\sigma(2\\pi r\\,dr)$ for integrating a disc. Right: standard symmetry axes for rod, solid cylinder, and solid sphere.",
+     "alt": "Annular ring integration element of radius r and thickness dr inside a disc of radius R, alongside symmetry axes for a thin rod, solid cylinder, and solid sphere."
+    },
+    {
+     "type": "table",
+     "caption": "Standard moments of inertia and squared radii of gyration (all bodies uniform, mass M).",
+     "head": [
+      "Body",
+      "Axis",
+      "$I$",
+      "$k^2$"
+     ],
+     "rows": [
+      [
+       "Thin rod ($L$)",
+       "Perp, centre",
+       "$ML^2/12$",
+       "$L^2/12$"
+      ],
+      [
+       "Thin rod ($L$)",
+       "Perp, end",
+       "$ML^2/3$",
+       "$L^2/3$"
+      ],
+      [
+       "Circular ring ($R$)",
+       "Perp, centre",
+       "$MR^2$",
+       "$R^2$"
+      ],
+      [
+       "Circular ring ($R$)",
+       "Diameter",
+       "$MR^2/2$",
+       "$R^2/2$"
+      ],
+      [
+       "Solid disc ($R$)",
+       "Perp, centre",
+       "$MR^2/2$",
+       "$R^2/2$"
+      ],
+      [
+       "Solid disc ($R$)",
+       "Diameter",
+       "$MR^2/4$",
+       "$R^2/4$"
+      ],
+      [
+       "Hollow cylinder",
+       "Symmetry axis",
+       "$MR^2$",
+       "$R^2$"
+      ],
+      [
+       "Hollow cylinder",
+       "Perp, centre",
+       "$M(\\frac{R^2}{2}+\\frac{L^2}{12})$",
+       "$\\frac{R^2}{2}+\\frac{L^2}{12}$"
+      ],
+      [
+       "Solid cylinder",
+       "Symmetry axis",
+       "$MR^2/2$",
+       "$R^2/2$"
+      ],
+      [
+       "Solid cylinder",
+       "Perp, centre",
+       "$M(\\frac{R^2}{4}+\\frac{L^2}{12})$",
+       "$\\frac{R^2}{4}+\\frac{L^2}{12}$"
+      ],
+      [
+       "Annular disc / thick cyl. ($R_1, R_2$)",
+       "Symmetry axis",
+       "$\\frac{1}{2}M(R_1^2+R_2^2)$",
+       "$\\frac{R_1^2+R_2^2}{2}$"
+      ],
+      [
+       "Hollow sphere",
+       "Diameter",
+       "$2MR^2/3$",
+       "$2R^2/3$"
+      ],
+      [
+       "Solid sphere",
+       "Diameter",
+       "$2MR^2/5$",
+       "$2R^2/5$"
+      ],
+      [
+       "Rect. plate ($a\\times b$)",
+       "Perp, centre",
+       "$M(a^2+b^2)/12$",
+       "$(a^2+b^2)/12$"
+      ],
+      [
+       "Square plate ($a$)",
+       "Perp, centre",
+       "$Ma^2/6$",
+       "$a^2/6$"
+      ],
+      [
+       "Square plate ($a$)",
+       "Any in-plane, COM",
+       "$Ma^2/12$",
+       "$a^2/12$"
+      ],
+      [
+       "Cube ($a$)",
+       "Edge-parallel, COM",
+       "$Ma^2/6$",
+       "$a^2/6$"
+      ],
+      [
+       "Equilat. triangle plate ($a$)",
+       "Perp, centroid",
+       "$Ma^2/12$",
+       "$a^2/12$"
+      ],
+      [
+       "Hollow cone ($R$)",
+       "Symmetry axis",
+       "$MR^2/2$",
+       "$R^2/2$"
+      ],
+      [
+       "Solid cone ($R$)",
+       "Symmetry axis",
+       "$3MR^2/10$",
+       "$3R^2/10$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Two high-yield shortcuts",
+     "text": "(1) For a solid cylinder of **fixed volume** $V = \\pi R^2 L$, its transverse $I = M(R^2/4 + L^2/12)$ is **minimum** when $L/R = \\sqrt{3/2}$. (2) If a sphere or cylinder is **melted and recast** into a disc of thickness $t$, equate volumes first ($\\pi R_d^2 t = \\text{Vol}$) to find the new radius before comparing $I$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not confuse $2/3$ (hollow sphere) with $2/5$ (solid sphere), or $1/2$ (solid disc) with $1/4$ (disc about diameter). Also remember: bending a wire of length $L$ into a semicircle gives radius $R = L/\\pi$, and its MI about the central perpendicular axis is still $MR^2 = ML^2/\\pi^2$."
+    },
+    {
+     "type": "example",
+     "title": "Non-uniform disc integration",
+     "question": "A thin disc of mass $M$ and radius $R$ has areal mass density $\\sigma(r) = k r^2$. Find its moment of inertia about the central perpendicular axis.",
+     "steps": [
+      "Total mass: $M = \\int_0^R (kr^2)(2\\pi r\\,dr) = \\dfrac{\\pi k R^4}{2} \\implies k = \\dfrac{2M}{\\pi R^4}$.",
+      "Moment of inertia: $I = \\int_0^R r^2 (kr^2)(2\\pi r\\,dr) = \\dfrac{\\pi k R^6}{3}$.",
+      "Substitute $k$: $I = \\dfrac{\\pi R^6}{3}\\cdot\\dfrac{2M}{\\pi R^4} = \\dfrac{2}{3}MR^2$."
+     ],
+     "answer": "$\\dfrac{2}{3}MR^2$"
+    },
+    {
+     "type": "example",
+     "title": "Wire bent into a regular hexagon",
+     "question": "A uniform wire of mass $6\\text{ kg}$ and length $3.0\\text{ m}$ is bent into a regular hexagon. Find its moment of inertia about an axis through its centre perpendicular to its plane.",
+     "steps": [
+      "Each of the $6$ sides has mass $m = 1\\text{ kg}$ and length $a = 3.0/6 = 0.5\\text{ m}$.",
+      "Distance of each side's midpoint from the centre is $d = \\dfrac{\\sqrt{3}}{2}a$.",
+      "By parallel axis (or rod formula $+ md^2$): $I_{\\text{side}} = \\dfrac{ma^2}{12} + m\\left(\\dfrac{\\sqrt{3}}{2}a\\right)^2 = \\dfrac{5}{6}ma^2$.",
+      "Total $I = 6 \\times \\dfrac{5}{6} m a^2 = 5 m a^2 = 5(1)(0.5)^2 = 1.25\\text{ kg}\\,\\text{m}^2$."
+     ],
+     "answer": "$1.25\\text{ kg}\\,\\text{m}^2$"
+    }
+   ]
+  },
+  {
+   "id": "axes-theorems-composite-cavities",
+   "title": "Theorems of Perpendicular & Parallel Axes, Composite Bodies & Cavities",
+   "summary": "Perpendicular and parallel axes theorems, I(x) parabola, scaling, composite bodies, and cavity subtraction.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "The theorems of perpendicular and parallel axes were **removed from NCERT** in the 2023 rationalisation, but ==both remain in the JEE and NEET syllabi== and are among the most-tested topics in this chapter."
+    },
+    {
+     "type": "definition",
+     "term": "Theorem of Perpendicular Axes",
+     "text": "For a **planar (2D) lamina** lying in the $x$–$y$ plane, the moment of inertia about the $z$-axis (perpendicular to the lamina) equals the sum of its moments of inertia about two mutually perpendicular axes $x$ and $y$ in the plane, intersecting on the $z$-axis."
+    },
+    {
+     "type": "formula",
+     "label": "Perpendicular axes theorem (2D lamina only)",
+     "tex": "I_z = I_x + I_y",
+     "where": [
+      {
+       "symbol": "I_z",
+       "meaning": "MI about axis perpendicular to the lamina",
+       "unit": "$\\text{kg m}^2$"
+      },
+      {
+       "symbol": "I_x, I_y",
+       "meaning": "MI about two perpendicular in-plane axes",
+       "unit": "$\\text{kg m}^2$"
+      }
+     ],
+     "note": "Proof: for a particle $(x, y)$ in the $x$–$y$ plane, $r^2 = x^2 + y^2$, so $\\sum m_i r_i^2 = \\sum m_i y_i^2 + \\sum m_i x_i^2 = I_x + I_y$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never apply $I_z = I_x + I_y$ to a **3D body** such as a sphere or cylinder. For a 3D solid, $r^2 \\neq x^2 + y^2$ for particles off the $x$–$y$ plane; instead $I_x + I_y + I_z = 2\\sum m_i r_i^2$."
+    },
+    {
+     "type": "table",
+     "caption": "Standard results from the perpendicular axes theorem",
+     "head": [
+      "Planar lamina",
+      "Axis ($I_z$)",
+      "In-plane axis ($I_x=I_y$)"
+     ],
+     "rows": [
+      [
+       "Circular ring ($M, R$)",
+       "$MR^2$",
+       "Diameter: $\\frac{1}{2}MR^2$"
+      ],
+      [
+       "Circular disc ($M, R$)",
+       "$\\frac{1}{2}MR^2$",
+       "Diameter: $\\frac{1}{4}MR^2$"
+      ],
+      [
+       "Square plate (side $l$)",
+       "$\\frac{1}{6}Ml^2$",
+       "Any COM line: $\\frac{1}{12}Ml^2$"
+      ],
+      [
+       "Equilateral triangle",
+       "$I_0$",
+       "Centroidal line: $I_0/2$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "By symmetry, a square plate has identical MI about its two perpendicular medians ($Ml^2/12$) and about its two perpendicular diagonals. Hence ==every in-plane axis through the centre== of a uniform square plate has $I = Ml^2/12$."
+    },
+    {
+     "type": "definition",
+     "term": "Theorem of Parallel Axes",
+     "text": "For **any rigid body (2D or 3D)**, the moment of inertia $I$ about any axis equals the moment of inertia $I_{\\text{cm}}$ about a parallel axis through its centre of mass, plus $Md^2$."
+    },
+    {
+     "type": "formula",
+     "label": "Parallel axes theorem",
+     "tex": "I = I_{\\text{cm}} + M d^2",
+     "where": [
+      {
+       "symbol": "I_{\\text{cm}}",
+       "meaning": "MI about parallel axis through COM",
+       "unit": "$\\text{kg m}^2$"
+      },
+      {
+       "symbol": "M",
+       "meaning": "total mass of the body",
+       "unit": "kg"
+      },
+      {
+       "symbol": "d",
+       "meaning": "perpendicular distance between the two axes",
+       "unit": "m"
+      }
+     ],
+     "note": "Proof: $I = \\sum m_i(r_i' + d)^2 = \\sum m_i r_i'^2 + 2d\\sum m_i r_i' + Md^2$; the middle term vanishes because $\\sum m_i r_i' = 0$ about COM."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"axes-theorems-composite-cavities-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker><marker id=\"axes-theorems-composite-cavities-ind\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\"/></marker></defs><text x=\"115\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Perpendicular (2D only)</text><path d=\"M45,140 C40,105 80,90 135,95 C185,100 195,135 170,158 C140,180 65,175 45,140 Z\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><line x1=\"45\" y1=\"130\" x2=\"195\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#axes-theorems-composite-cavities-arr)\"/><line x1=\"80\" y1=\"172\" x2=\"155\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#axes-theorems-composite-cavities-arr)\"/><line x1=\"115\" y1=\"130\" x2=\"115\" y2=\"42\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#axes-theorems-composite-cavities-arr)\"/><circle cx=\"115\" cy=\"130\" r=\"3\" fill=\"#0f172a\"/><text x=\"202\" y=\"135\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"162\" y=\"84\" font-size=\"14\" fill=\"#0f172a\">y</text><text x=\"123\" y=\"48\" font-size=\"14\" fill=\"#db2777\">z</text><text x=\"100\" y=\"146\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"115\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" fill=\"#4f46e5\">I<tspan baseline-shift=\"sub\" font-size=\"14\">z</tspan> = I<tspan baseline-shift=\"sub\" font-size=\"14\">x</tspan> + I<tspan baseline-shift=\"sub\" font-size=\"14\">y</tspan></text><line x1=\"240\" y1=\"20\" x2=\"240\" y2=\"215\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"360\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Parallel (2D &amp; 3D)</text><path d=\"M275,130 C268,85 315,65 360,80 C405,95 405,155 360,170 C310,185 280,165 275,130 Z\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"335\" y1=\"45\" x2=\"335\" y2=\"192\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"405\" y1=\"45\" x2=\"405\" y2=\"192\" stroke=\"#4f46e5\" stroke-width=\"2\"/><line x1=\"335\" y1=\"125\" x2=\"400\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\" marker-end=\"url(#axes-theorems-composite-cavities-arr)\"/><circle cx=\"335\" cy=\"125\" r=\"3.5\" fill=\"#059669\"/><text x=\"320\" y=\"132\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"370\" y=\"117\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">d</text><text x=\"298\" y=\"56\" font-size=\"16\" fill=\"#059669\">I<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan></text><text x=\"414\" y=\"56\" font-size=\"14\" fill=\"#4f46e5\">I</text><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#059669\">I = I<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan> + Md²</text></svg>",
+     "caption": "Left: perpendicular axes theorem (planar lamina only). Right: parallel axes theorem (valid for all bodies).",
+     "alt": "Diagrams comparing the perpendicular axes theorem on a 2D lamina and the parallel axes theorem on a 3D body."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "You **cannot** jump directly between two non-COM axes using $I_2 = I_1 + Md^2$. Always pass through the COM: $I_2 = I_1 + M(d_2^2 - d_1^2)$, where $d_1, d_2$ are distances from the COM."
+    },
+    {
+     "type": "text",
+     "text": "Varying the parallel axis distance $x$ from the COM gives $I(x) = I_{\\text{cm}} + Mx^2$. This is an **upward parabola** whose ==minimum value $I_{\\text{cm}}$ occurs at $x = 0$== (the COM)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 225\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"axes-theorems-composite-cavities-p\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"45\" y1=\"190\" x2=\"415\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#axes-theorems-composite-cavities-p)\"/><line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#axes-theorems-composite-cavities-p)\"/><path d=\"M90,40 Q230,240 370,40\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\"/><circle cx=\"230\" cy=\"140\" r=\"4\" fill=\"#db2777\"/><text x=\"230\" y=\"210\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"424\" y=\"195\" font-size=\"14\" fill=\"#0f172a\">x</text><text x=\"240\" y=\"32\" font-size=\"14\" fill=\"#0f172a\">I(x)</text><text x=\"242\" y=\"152\" font-size=\"16\" fill=\"#db2777\">I<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan> (min)</text><text x=\"322\" y=\"120\" font-size=\"16\" fill=\"#4f46e5\">I = I<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan> + Mx²</text></svg>",
+     "caption": "Parabolic variation of moment of inertia $I(x)$ with distance $x$ from the centre of mass.",
+     "alt": "Graph of I(x) versus x showing an upward parabola with minimum I_cm at x = 0."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Scaling shortcut:** for geometrically similar uniform laminas or solids of the same material, $M \\propto L^2$ (2D) or $L^3$ (3D), and $I \\propto ML^2$. Thus a half-scale 2D triangle (each side $L/2$) has mass $M/4$, so its MI about its own centroid is $(1/4)(1/2)^2 I_0 = I_0/16$. If a **corner** quarter-triangle (such as $ADE$ using side midpoints) is removed from equilateral triangle $ABC$ instead of the central triangle $DEF$, 3-fold symmetry gives each of the three corner triangles MI $\\frac{1}{3}(I_0 - I_0/16) = \\frac{5}{16}I_0$ about the main centroid $G$ (leaving $\\frac{11}{16}I_0$)."
+    },
+    {
+     "type": "text",
+     "text": "**Composite bodies** add moments of inertia scalarly about the same axis: $I_{\\text{total}} = \\sum (I_{\\text{cm},i} + M_i d_i^2)$. For **cavities**, treat the missing part as negative mass and ==subtract its MI about the target axis== after applying the parallel axes theorem to the cut-out."
+    },
+    {
+     "type": "formula",
+     "label": "Cavity / cut-out MI",
+     "tex": "I_{\\text{rem}} = I_{\\text{whole}} - (I_{\\text{cut, cm}} + M_{\\text{cut}} d^2)",
+     "note": "Always compute $I_{\\text{whole}}$ and $I_{\\text{cut}}$ about the **same** target axis."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"82\" cy=\"95\" r=\"60\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"95\" r=\"3\" fill=\"#0f172a\"/><text x=\"72\" y=\"110\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"82\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Whole (M, R)</text><text x=\"165\" y=\"102\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#0f172a\">−</text><circle cx=\"235\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><circle cx=\"265\" cy=\"95\" r=\"30\" fill=\"#fee2e2\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"95\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"265\" cy=\"95\" r=\"3\" fill=\"#db2777\"/><text x=\"222\" y=\"100\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"265\" y=\"112\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">C</text><text x=\"250\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Cut (M/4, d=R/2)</text><text x=\"325\" y=\"102\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#0f172a\">=</text><circle cx=\"398\" cy=\"95\" r=\"60\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"428\" cy=\"95\" r=\"30\" fill=\"#ffffff\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"398\" cy=\"95\" r=\"3\" fill=\"#0f172a\"/><text x=\"385\" y=\"100\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"398\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Remaining</text></svg>",
+     "caption": "Eccentric cavity subtraction: subtract the cut disc's MI about O (not C!) from the whole disc's MI about O.",
+     "alt": "Diagram showing a whole disc minus an eccentric circular cut-out equals the remaining disc with a hole."
+    },
+    {
+     "type": "example",
+     "title": "Square plate about a corner & touching shells",
+     "question": "(a) Find the MI of a square plate ($M, l$) about a perpendicular axis through one corner. (b) Three identical spherical shells ($m, r$) touch such that an axis $XX'$ touches two shells and passes through the diameter of the third. Find $I_{XX'}$.",
+     "steps": [
+      "(a) $I_{\\text{cm}} = \\dfrac{Ml^2}{6}$. Distance from centre to corner is $d = \\dfrac{l}{\\sqrt{2}}$.",
+      "By parallel axes: $I_{\\text{corner}} = \\dfrac{Ml^2}{6} + M\\left(\\dfrac{l}{\\sqrt{2}}\\right)^2 = \\dfrac{2}{3}Ml^2$.",
+      "(b) Shell on axis: $I_1 = \\dfrac{2}{3}mr^2$. Each tangent shell has $d = r$, so $I_2 = I_3 = \\dfrac{2}{3}mr^2 + mr^2 = \\dfrac{5}{3}mr^2$.",
+      "Total: $I_{XX'} = \\dfrac{2}{3}mr^2 + 2\\left(\\dfrac{5}{3}mr^2\\right) = 4mr^2$."
+     ],
+     "answer": "(a) $\\frac{2}{3}Ml^2$; (b) $4mr^2$"
+    },
+    {
+     "type": "example",
+     "title": "Eccentric hole in disc & sphere cut from sphere",
+     "question": "(a) From a disc ($M, R$), a circular hole of diameter $R$ is cut with its rim passing through the centre $O$. Find $I_{\\text{rem}}$ about $O$. (b) A sphere of radius $R$ is cut from a solid sphere of radius $2R$ (mass $M$) such that it touches the outer surface. Find $I_{\\text{cut}} / I_{\\text{rem}}$ about the centre of the larger sphere.",
+     "steps": [
+      "(a) Cut radius $= R/2$, so $m = M/4$ and $d = R/2$. $I_{\\text{whole}} = \\dfrac{1}{2}MR^2$.",
+      "$I_{\\text{cut}} = \\dfrac{1}{2}m(R/2)^2 + m(R/2)^2 = \\dfrac{3}{8}mR^2 = \\dfrac{3}{32}MR^2$.",
+      "$I_{\\text{rem}} = \\left(\\dfrac{1}{2} - \\dfrac{3}{32}\\right)MR^2 = \\dfrac{13}{32}MR^2$.",
+      "(b) Volume ratio $(R/2R)^3 = 1/8$, so $m = M/8$, $d = R$. $I_{\\text{whole}} = \\dfrac{2}{5}M(2R)^2 = \\dfrac{8}{5}MR^2$.",
+      "$I_{\\text{cut}} = \\dfrac{2}{5}mR^2 + mR^2 = \\dfrac{7}{5}mR^2 = \\dfrac{7}{40}MR^2$.",
+      "$I_{\\text{rem}} = \\left(\\dfrac{8}{5} - \\dfrac{7}{40}\\right)MR^2 = \\dfrac{57}{40}MR^2 \\implies \\dfrac{I_{\\text{cut}}}{I_{\\text{rem}}} = \\dfrac{7}{57}$."
+     ],
+     "answer": "(a) $\\frac{13}{32}MR^2$; (b) $\\frac{7}{57}$"
+    },
+    {
+     "type": "example",
+     "title": "Ring sector, medial triangle & composite racket",
+     "question": "(a) A $90^\\circ$ sector is removed from a ring ($M, R$). Find $I_{\\text{rem}}$ about its centre. (b) An equilateral triangle $ABC$ has MI $I_0$ about its centroid $O$; a medial triangle $DEF$ (joining side midpoints) is cut out. Find $I_{\\text{rem}}$ about $O$. (c) A cube of maximum volume is cut from a solid sphere of radius $R$ and density $\\rho$. Find its MI about its centre.",
+     "steps": [
+      "(a) Remaining mass is $\\frac{3}{4}M$, all at distance $R$: $I_{\\text{rem}} = \\frac{3}{4}MR^2$.",
+      "(b) $DEF$ shares centroid $O$ with $ABC$ ($d = 0$) and has half the side length, so $I_{DEF} = I_0/16$. Thus $I_{\\text{rem}} = I_0 - I_0/16 = \\frac{15}{16}I_0$.",
+      "(c) Max cube diagonal equals $2R$, so side $a = \\dfrac{2R}{\\sqrt{3}}$, mass $m = \\rho a^3$. Thus $I = \\dfrac{1}{6}ma^2 = \\dfrac{1}{6}\\rho a^5 = \\dfrac{16\\rho R^5}{27\\sqrt{3}}$."
+     ],
+     "answer": "(a) $\\frac{3}{4}MR^2$; (b) $\\frac{15}{16}I_0$; (c) $\\frac{16\\rho R^5}{27\\sqrt{3}}$"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "For a **badminton racket** or welded rod-plus-ring system, compute $I_{\\text{rod}}$ and $I_{\\text{ring}}$ separately using parallel axes from each part's own COM to the target axis, then add. Remember a ring's in-plane diameter MI is $\\frac{1}{2}mr^2$, whereas its perpendicular-to-plane MI is $mr^2$."
+    }
+   ]
+  },
+  {
+   "id": "rotational-dynamics-fixed-axis",
+   "title": "Dynamics of Rotational Motion about a Fixed Axis",
+   "summary": "Torque-acceleration equation, rotational work-energy, minimum-work axis, Atwood pulleys, hinged rods, and pendulums.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a rigid body rotates about a **fixed axis**, every particle moves in a circle perpendicular to the axis. Only the component of external torque along the axis ($\\tau_z$, written simply as $\\tau$) changes the angular speed."
+    },
+    {
+     "type": "formula",
+     "label": "Equation of rotational motion (NCERT 6.11)",
+     "tex": "\\tau = I\\alpha",
+     "where": [
+      {
+       "symbol": "\\tau",
+       "meaning": "net external torque about the fixed axis",
+       "unit": "N m"
+      },
+      {
+       "symbol": "I",
+       "meaning": "moment of inertia about that axis",
+       "unit": "$\\text{kg m}^2$"
+      },
+      {
+       "symbol": "\\alpha",
+       "meaning": "angular acceleration",
+       "unit": "$\\text{rad s}^{-2}$"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Rotational work, kinetic energy and power",
+     "tex": "\\begin{gathered} W = \\int \\tau\\,d\\theta = \\Delta K_{\\text{rot}} \\\\[4pt] K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{L^2}{2I} \\\\[4pt] P = \\tau\\omega \\\\[4pt] \\tau = \\frac{dK_{\\text{rot}}}{d\\theta} \\end{gathered}"
+    },
+    {
+     "type": "table",
+     "caption": "Translation–rotation analogy (fixed axis)",
+     "head": [
+      "Translation",
+      "Rotation",
+      "Relation"
+     ],
+     "rows": [
+      [
+       "Position $x$",
+       "Angle $\\theta$",
+       "$s = r\\theta$"
+      ],
+      [
+       "Velocity $v$",
+       "Angular speed $\\omega$",
+       "$v = r\\omega$"
+      ],
+      [
+       "Acceleration $a$",
+       "Angular accel. $\\alpha$",
+       "$a_t = r\\alpha$"
+      ],
+      [
+       "Mass $m$",
+       "MI $I$",
+       "$I = \\sum m_i r_i^2$"
+      ],
+      [
+       "Force $F = ma$",
+       "Torque $\\tau = I\\alpha$",
+       "$\\tau = rF_\\perp$"
+      ],
+      [
+       "Momentum $p = mv$",
+       "Ang. mom. $L = I\\omega$",
+       "$L = rp_\\perp$"
+      ],
+      [
+       "KE $\\frac{1}{2}mv^2$",
+       "KE $\\frac{1}{2}I\\omega^2$",
+       "$v_i = r_i\\omega$"
+      ],
+      [
+       "Power $P = Fv$",
+       "Power $P = \\tau\\omega$",
+       "$\\tau = rF_\\perp$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Minimum work axis:** the work needed to spin a rigid body from rest to $\\omega$ is $W = \\frac{1}{2}I\\omega^2$. Since $I = I_{\\text{cm}} + Md^2$ is smallest at $d = 0$, the ==COM axis always requires the least work==. For two point masses $m_1, m_2$ on a massless rod of length $L$, this point lies at distance $\\frac{m_2 L}{m_1 + m_2}$ from $m_1$."
+    },
+    {
+     "type": "text",
+     "text": "In a **massive-pulley Atwood machine**, the string does not slip on the pulley ($a = \\alpha R$). Because the pulley has inertia $I$, the tensions on its two sides are **unequal** ($T_1 \\neq T_2$); their difference provides the accelerating torque $(T_1 - T_2)R = I\\alpha$."
+    },
+    {
+     "type": "formula",
+     "label": "Massive pulley Atwood acceleration",
+     "tex": "a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + I/R^2}",
+     "note": "Here $I/R^2$ acts as the effective inertial mass of the pulley."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rotational-dynamics-fixed-axis-a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker><marker id=\"rotational-dynamics-fixed-axis-b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\"/></marker><marker id=\"rotational-dynamics-fixed-axis-g\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker></defs><line x1=\"185\" y1=\"16\" x2=\"275\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"230\" y1=\"16\" x2=\"230\" y2=\"70\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"70\" r=\"38\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"70\" r=\"3\" fill=\"#0f172a\"/><text x=\"230\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">I, R</text><path d=\"M205,70 A25,25 0 0,0 230,95\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-a)\"/><text x=\"202\" y=\"95\" font-size=\"14\" fill=\"#db2777\">α</text><line x1=\"192\" y1=\"70\" x2=\"192\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"172\" y=\"145\" width=\"40\" height=\"34\" rx=\"3\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"192\" y=\"167\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">m₁</text><line x1=\"192\" y1=\"145\" x2=\"192\" y2=\"114\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-b)\"/><text x=\"176\" y=\"128\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">T₁</text><line x1=\"192\" y1=\"179\" x2=\"192\" y2=\"212\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-a)\"/><text x=\"192\" y=\"228\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">m₁g</text><line x1=\"154\" y1=\"148\" x2=\"154\" y2=\"178\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-g)\"/><text x=\"142\" y=\"168\" text-anchor=\"end\" font-size=\"14\" fill=\"#059669\">a</text><line x1=\"268\" y1=\"70\" x2=\"268\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"248\" y=\"125\" width=\"40\" height=\"34\" rx=\"3\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"268\" y=\"147\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">m₂</text><line x1=\"268\" y1=\"125\" x2=\"268\" y2=\"96\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-b)\"/><text x=\"282\" y=\"110\" font-size=\"14\" fill=\"#4f46e5\">T₂</text><line x1=\"268\" y1=\"159\" x2=\"268\" y2=\"192\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-a)\"/><text x=\"268\" y=\"208\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">m₂g</text><line x1=\"306\" y1=\"158\" x2=\"306\" y2=\"128\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-g)\"/><text x=\"316\" y=\"148\" font-size=\"14\" fill=\"#059669\">a</text><text x=\"315\" y=\"75\" font-size=\"14\" fill=\"#db2777\">T₁ &gt; T₂ (m₁ &gt; m₂)</text></svg>",
+     "caption": "Massive pulley Atwood machine: unequal tensions T₁ and T₂ provide the net torque (T₁ − T₂)R = Iα.",
+     "alt": "Free-body diagram of a massive pulley Atwood machine with unequal tensions T1 and T2."
+    },
+    {
+     "type": "text",
+     "text": "Consider a uniform **hinged rod** ($M, L$) pivoted at one end and swinging in a vertical plane. At angle $\\theta$ below the horizontal, gravity exerts torque $\\tau = Mg(L/2)\\cos\\theta$ about the hinge ($I = ML^2/3$)."
+    },
+    {
+     "type": "formula",
+     "label": "Hinged falling rod (at angle θ below horizontal)",
+     "tex": "\\begin{gathered} \\alpha = \\frac{3g}{2L}\\cos\\theta \\\\[4pt] \\omega = \\sqrt{\\frac{3g}{L}\\sin\\theta} \\end{gathered}",
+     "note": "Released from rest at horizontal ($\\theta=0$): initial $\\alpha = \\frac{3g}{2L}$. Tip acceleration $a_t = \\alpha L = \\frac{3}{2}g > g$! If $\\theta$ is measured from the **vertical** instead of the horizontal, replace $\\cos\\theta$ with $\\sin\\theta$: $\\alpha = \\frac{3g}{2L}\\sin\\theta$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rotational-dynamics-fixed-axis-r1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker><marker id=\"rotational-dynamics-fixed-axis-r2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#db2777\"/></marker></defs><line x1=\"90\" y1=\"60\" x2=\"345\" y2=\"60\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"90\" y1=\"60\" x2=\"310\" y2=\"140\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"60\" r=\"5\" fill=\"#0f172a\"/><text x=\"74\" y=\"54\" font-size=\"14\" fill=\"#0f172a\">O</text><path d=\"M145,60 A55,55 0 0,1 141,79\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"156\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">θ</text><circle cx=\"200\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-r1)\"/><text x=\"210\" y=\"170\" font-size=\"14\" fill=\"#0f172a\">Mg</text><line x1=\"90\" y1=\"60\" x2=\"107\" y2=\"13\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-r2)\"/><text x=\"116\" y=\"25\" font-size=\"16\" fill=\"#db2777\">N<tspan baseline-shift=\"sub\" font-size=\"14\">t</tspan></text><line x1=\"90\" y1=\"60\" x2=\"45\" y2=\"44\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-r2)\"/><text x=\"38\" y=\"34\" text-anchor=\"end\" font-size=\"16\" fill=\"#db2777\">N<tspan baseline-shift=\"sub\" font-size=\"14\">r</tspan></text><text x=\"318\" y=\"145\" font-size=\"14\" fill=\"#4f46e5\">L</text></svg>",
+     "caption": "Hinged rod falling from horizontal: hinge reactions N_r and N_t are found from COM radial and tangential equations.",
+     "alt": "Free-body diagram of a hinged rod at angle theta below horizontal showing gravity Mg and hinge reactions."
+    },
+    {
+     "type": "text",
+     "text": "Hinge reactions follow from the COM equations: $N_r - Mg\\sin\\theta = M\\omega^2(L/2)$ along the rod, and $Mg\\cos\\theta - N_t = M\\alpha(L/2)$ perpendicular to it. At release ($\\theta=0, \\omega=0$), $N_t = \\frac{1}{4}Mg$."
+    },
+    {
+     "type": "panels",
+     "title": "Rotational oscillations",
+     "items": [
+      {
+       "title": "Physical pendulum",
+       "icon": "gauge",
+       "points": [
+        "Restoring torque $\\tau = -mgd\\sin\\theta \\approx -mgd\\theta$",
+        "Time period $T = 2\\pi\\sqrt{\\dfrac{I}{mgd}}$",
+        "$I$ is about the **pivot**, $d$ is pivot-to-COM distance"
+       ]
+      },
+      {
+       "title": "Torsional pendulum",
+       "icon": "zap",
+       "points": [
+        "Restoring torque $\\tau = -\\kappa\\theta$ ($\\kappa$ = torsional constant)",
+        "Time period $T = 2\\pi\\sqrt{\\dfrac{I}{\\kappa}}$",
+        "Independent of $g$ and amplitude (exact SHM)"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rotational-dynamics-fixed-axis-p1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><path d=\"M205,30 C245,25 310,95 295,150 C280,195 220,195 195,155 C170,115 175,35 205,30 Z\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><line x1=\"210\" y1=\"36\" x2=\"210\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"210\" y1=\"42\" x2=\"252\" y2=\"135\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"42\" r=\"4\" fill=\"#0f172a\"/><text x=\"195\" y=\"42\" font-size=\"14\" fill=\"#0f172a\">O</text><circle cx=\"252\" cy=\"135\" r=\"3.5\" fill=\"#059669\"/><text x=\"262\" y=\"138\" font-size=\"14\" fill=\"#059669\">C</text><path d=\"M210,82 A40,40 0 0,0 227,78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"96\" font-size=\"14\" fill=\"#0f172a\">θ</text><text x=\"236\" y=\"88\" font-size=\"14\" fill=\"#059669\">d</text><line x1=\"252\" y1=\"135\" x2=\"252\" y2=\"192\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#rotational-dynamics-fixed-axis-p1)\"/><text x=\"262\" y=\"190\" font-size=\"14\" fill=\"#0f172a\">mg</text></svg>",
+     "caption": "Physical pendulum: rigid body pivoted at O with COM at C at distance d.",
+     "alt": "Diagram of a physical pendulum pivoted at O with centre of mass C at distance d and weight mg acting downward."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Common errors: (1) taking $T_1 = T_2$ on a massive pulley; (2) using $I_{\\text{cm}}$ instead of $I_{\\text{hinge}}$ for a pivoted rod; (3) forgetting $\\frac{1}{2}I\\omega^2$ of the pulley in energy conservation."
+    },
+    {
+     "type": "example",
+     "title": "Torque, rope pull, KE ratio & minimum work",
+     "question": "(a) A wheel ($I = 300\\text{ kg m}^2$) starts from rest under $\\tau = 100\\text{ N m}$; find $\\omega$ at $t = 3\\text{ s}$. (b) A rope on a hollow cylinder ($3\\text{ kg}$, $R = 40\\text{ cm}$) is pulled with $30\\text{ N}$; find $\\alpha$. (c) A solid sphere rotates at $\\omega$ and a solid cylinder (same $m, R$) at $2\\omega$; find $E_{\\text{sphere}}/E_{\\text{cyl}}$. (d) Find the minimum-work axis position from $m_1$ on a massless rod ($L$) carrying $m_1, m_2$.",
+     "steps": [
+      "(a) $\\alpha = \\dfrac{\\tau}{I} = \\dfrac{100}{300} = \\dfrac{1}{3}\\text{ rad s}^{-2} \\implies \\omega = \\alpha t = 1\\text{ rad s}^{-1}$.",
+      "(b) $I = MR^2$, $\\tau = FR \\implies \\alpha = \\dfrac{FR}{MR^2} = \\dfrac{F}{MR} = \\dfrac{30}{3\\times 0.4} = 25\\text{ rad s}^{-2}$.",
+      "(c) $\\dfrac{E_{\\text{sphere}}}{E_{\\text{cyl}}} = \\dfrac{\\frac{1}{2}(\\frac{2}{5}mR^2)\\omega^2}{\\frac{1}{2}(\\frac{1}{2}mR^2)(2\\omega)^2} = \\dfrac{2/5}{2} = \\dfrac{1}{5}$.",
+      "(d) Minimum work requires minimum $I$, which is at the COM: $x = \\dfrac{m_2 L}{m_1 + m_2}$ from $m_1$."
+     ],
+     "answer": "(a) $1\\text{ rad s}^{-1}$; (b) $25\\text{ rad s}^{-2}$; (c) $1:5$; (d) $\\frac{m_2 L}{m_1+m_2}$ from $m_1$"
+    },
+    {
+     "type": "example",
+     "title": "K(θ) = kθ², Atwood speed & ring oscillation",
+     "question": "(a) A disc ($I$) starts from rest with $K(\\theta) = k\\theta^2$; find $\\alpha$. (b) In a massive-pulley Atwood ($m_1 > m_2$, pulley $I, R$), find $\\omega$ after $m_1$ falls by $h$. (c) A ring ($R$) hangs on a nail and oscillates in-plane ($T_1$) and perpendicular to its plane ($T_2$); find $T_1/T_2$.",
+     "steps": [
+      "(a) $\\tau = \\dfrac{dK}{d\\theta} = 2k\\theta \\implies \\alpha = \\dfrac{\\tau}{I} = \\dfrac{2k\\theta}{I}$.",
+      "(b) Energy conservation: $(m_1 - m_2)gh = \\dfrac{1}{2}(m_1 + m_2)(\\omega R)^2 + \\dfrac{1}{2}I\\omega^2 \\implies \\omega = \\sqrt{\\dfrac{2(m_1 - m_2)gh}{(m_1 + m_2)R^2 + I}}$.",
+      "(c) $d = R$. In-plane: $I_1 = MR^2 + MR^2 = 2MR^2$. Out-of-plane: $I_2 = \\dfrac{1}{2}MR^2 + MR^2 = \\dfrac{3}{2}MR^2$.",
+      "$\\dfrac{T_1}{T_2} = \\sqrt{\\dfrac{I_1}{I_2}} = \\sqrt{\\dfrac{2}{3/2}} = \\dfrac{2}{\\sqrt{3}}$."
+     ],
+     "answer": "(a) $\\frac{2k\\theta}{I}$; (b) $\\sqrt{\\frac{2(m_1-m_2)gh}{(m_1+m_2)R^2+I}}$; (c) $\\frac{2}{\\sqrt{3}}$"
+    }
+   ]
+  },
+  {
+   "id": "angular-momentum-conservation",
+   "title": "Angular Momentum in Fixed-Axis Rotation & Conservation",
+   "summary": "Fixed-axis angular momentum, asymmetric shaft torque, angular impulse, conservation of L, and KE changes.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "For a rigid body rotating about a fixed $z$-axis (symmetric about that axis), the axial angular momentum is $L_z = I\\omega$. Newton's second law for rotation (NCERT 6.12) states that ==the rate of change of angular momentum equals the net external torque==."
+    },
+    {
+     "type": "formula",
+     "label": "Angular momentum & angular impulse",
+     "tex": "\\begin{gathered} L_z = I\\omega \\\\[4pt] \\tau_{\\text{ext}} = \\frac{dL}{dt} \\\\[4pt] J_{\\text{ang}} = \\int \\tau_{\\text{ext}}\\,dt = \\Delta L \\end{gathered}"
+    },
+    {
+     "type": "text",
+     "text": "When the body is **asymmetric** about the rotation axis (e.g., a rod tilted at angle $\\theta$ to a vertical shaft rotating at $\\vec{\\omega}$), $\\vec{L}$ is **not parallel** to $\\vec{\\omega}$. As the body spins, $\\vec{L}$ sweeps out a cone at rate $\\omega$, requiring a continuous perpendicular torque from the bearings:"
+    },
+    {
+     "type": "formula",
+     "label": "Precessing angular momentum vector",
+     "tex": "\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt} = \\vec{\\omega} \\times \\vec{L}",
+     "note": "For a rod ($m, l$) pivoted at one end and tilted by $\\theta$ to a shaft: $|\\vec{L}| = \\frac{ml^2}{3}\\omega\\sin\\theta$ (perpendicular to the rod), its horizontal component perpendicular to the shaft is $L_{\\text{horiz}} = |\\vec{L}|\\cos\\theta = \\frac{ml^2}{3}\\omega\\sin\\theta\\cos\\theta$, and $\\tau_{\\text{ext}} = \\frac{ml^2}{3}\\omega^2\\sin\\theta\\cos\\theta$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"angular-momentum-conservation-t1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker><marker id=\"angular-momentum-conservation-t2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#db2777\"/></marker></defs><line x1=\"190\" y1=\"25\" x2=\"190\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M168,42 A24,10 0 1,0 212,42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" marker-end=\"url(#angular-momentum-conservation-t1)\"/><text x=\"222\" y=\"46\" font-size=\"14\" fill=\"#0f172a\">ω</text><line x1=\"190\" y1=\"170\" x2=\"295\" y2=\"65\" stroke=\"#4f46e5\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"170\" r=\"4\" fill=\"#0f172a\"/><text x=\"198\" y=\"186\" font-size=\"14\" fill=\"#0f172a\">O</text><path d=\"M190,122 A48,48 0 0,1 224,136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"216\" y=\"120\" font-size=\"14\" fill=\"#0f172a\">θ</text><line x1=\"190\" y1=\"170\" x2=\"118\" y2=\"98\" stroke=\"#db2777\" stroke-width=\"2.5\" marker-end=\"url(#angular-momentum-conservation-t2)\"/><text x=\"102\" y=\"96\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">L</text><line x1=\"118\" y1=\"98\" x2=\"190\" y2=\"98\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"3,3\"/><text x=\"154\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" fill=\"#db2777\">L<tspan baseline-shift=\"sub\" font-size=\"14\">horiz</tspan></text><text x=\"315\" y=\"115\" font-size=\"14\" fill=\"#4f46e5\">τ = ω × L</text><text x=\"315\" y=\"136\" font-size=\"14\" fill=\"#64748b\">(out of page)</text></svg>",
+     "caption": "Tilted rod on a vertical shaft: L is perpendicular to the rod, so it is not parallel to ω and requires external torque τ = ω × L.",
+     "alt": "Diagram of a rod tilted at angle theta on a rotating vertical shaft showing angular momentum vector L not parallel to angular velocity omega."
+    },
+    {
+     "type": "definition",
+     "term": "Conservation of Angular Momentum (NCERT 6.12.1)",
+     "text": "If the net external torque about an axis is zero ($\\tau_{\\text{ext}} = 0$), the total angular momentum about that axis remains **constant**: $I_1\\omega_1 = I_2\\omega_2$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "When $I$ changes internally while $L$ stays constant, ==kinetic energy is NOT conserved==: $K = \\frac{L^2}{2I}$. Decreasing $I$ (a skater pulling arms in, or pulling a string through a table hole) increases $K$ because internal forces do **positive work**."
+    },
+    {
+     "type": "panels",
+     "title": "Classic conservation scenarios",
+     "items": [
+      {
+       "title": "Expanding / shrinking sphere",
+       "icon": "sun",
+       "points": [
+        "Constant mass $M$: $I \\propto R^2 \\implies \\omega \\propto 1/R^2$",
+        "Time period $T = \\frac{2\\pi}{\\omega} \\propto R^2$",
+        "If mass is **shed** uniformly carrying its own $L$, $\\omega$ of the core stays unchanged!"
+       ]
+      },
+      {
+       "title": "Table hole string pull",
+       "icon": "atom",
+       "points": [
+        "Central tension gives zero torque about hole: $L = mvr = \\text{const}$",
+        "$v \\propto 1/r$, so $K = \\frac{L^2}{2mr^2} \\propto \\frac{1}{r^2}$",
+        "Halving $r$ quadruples $K$"
+       ]
+      },
+      {
+       "title": "Man on rotating platform",
+       "icon": "eye",
+       "points": [
+        "Initial $L = 0 \\implies m v_{\\text{ground}} R = I_p \\omega_p$ (opposite sense)",
+        "Relative speed: $v_{\\text{rel}} = v_{\\text{ground}} + \\omega_p R$",
+        "If $v_{\\text{rel}}$ is given, write $v_{\\text{ground}} = v_{\\text{rel}} - \\omega_p R$",
+        "Walking along a diameter across a spinning disc (rim $\\to$ centre $\\to$ opposite rim): $I$ first decreases then increases, so $\\omega$ **first increases then decreases**"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When two coaxial discs ($I_1, \\omega_1$ and $I_2, \\omega_2$) are pressed together, internal friction equalises their angular speeds while conserving total angular momentum. Friction dissipates kinetic energy as heat."
+    },
+    {
+     "type": "formula",
+     "label": "Coaxial disc coupling",
+     "tex": "\\begin{gathered} \\omega_f = \\frac{I_1\\omega_1 + I_2\\omega_2}{I_1 + I_2} \\\\[4pt] \\Delta K_{\\text{loss}} = \\frac{1}{2}\\frac{I_1 I_2}{I_1 + I_2}(\\omega_1 - \\omega_2)^2 \\end{gathered}",
+     "note": "Use algebraic signs for $\\omega_1, \\omega_2$ if they spin in opposite directions."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"angular-momentum-conservation-c1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"115\" y1=\"20\" x2=\"115\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><ellipse cx=\"115\" cy=\"62\" rx=\"52\" ry=\"14\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><text x=\"176\" y=\"66\" font-size=\"14\" fill=\"#4f46e5\">I₂, ω₂</text><ellipse cx=\"115\" cy=\"125\" rx=\"52\" ry=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"176\" y=\"129\" font-size=\"14\" fill=\"#059669\">I₁, ω₁</text><text x=\"115\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Before</text><line x1=\"225\" y1=\"95\" x2=\"260\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#angular-momentum-conservation-c1)\"/><line x1=\"345\" y1=\"20\" x2=\"345\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><ellipse cx=\"345\" cy=\"88\" rx=\"52\" ry=\"14\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2\"/><ellipse cx=\"345\" cy=\"102\" rx=\"52\" ry=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"345\" y=\"148\" text-anchor=\"middle\" font-size=\"16\" fill=\"#db2777\">ω<tspan baseline-shift=\"sub\" font-size=\"14\">f</tspan> (I₁ + I₂)</text><text x=\"345\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">After (coupled)</text></svg>",
+     "caption": "Coaxial coupling of two rotating discs: L is conserved, while friction dissipates kinetic energy.",
+     "alt": "Diagram showing two coaxial discs before and after coupling to a common final angular speed."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"angular-momentum-conservation-b1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><line x1=\"115\" y1=\"25\" x2=\"115\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"40\" y1=\"95\" x2=\"190\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"4\"/><circle cx=\"106\" cy=\"95\" r=\"7\" fill=\"#db2777\"/><circle cx=\"124\" cy=\"95\" r=\"7\" fill=\"#db2777\"/><path d=\"M95,42 A22,8 0 1,0 135,42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" marker-end=\"url(#angular-momentum-conservation-b1)\"/><text x=\"142\" y=\"46\" font-size=\"14\" fill=\"#0f172a\">ω₀</text><text x=\"115\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Initial (beads at centre)</text><line x1=\"215\" y1=\"95\" x2=\"248\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#angular-momentum-conservation-b1)\"/><line x1=\"345\" y1=\"25\" x2=\"345\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"270\" y1=\"95\" x2=\"420\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"4\"/><circle cx=\"276\" cy=\"95\" r=\"7\" fill=\"#db2777\"/><circle cx=\"414\" cy=\"95\" r=\"7\" fill=\"#db2777\"/><path d=\"M325,42 A22,8 0 1,0 365,42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" marker-end=\"url(#angular-momentum-conservation-b1)\"/><text x=\"372\" y=\"46\" font-size=\"16\" fill=\"#0f172a\">ω<tspan baseline-shift=\"sub\" font-size=\"14\">f</tspan></text><text x=\"345\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Final (beads at ends)</text></svg>",
+     "caption": "Beads sliding outward along a rotating smooth rod increase I and decrease ω.",
+     "alt": "Diagram showing two beads initially at the centre of a rotating rod and finally at its ends."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Watch out for three traps: (1) assuming KE is conserved in disc coupling or bead sliding; (2) mixing up a person's ground speed with platform-relative speed; (3) applying $I_1\\omega_1 = I_2\\omega_2$ when shed mass carries away angular momentum."
+    },
+    {
+     "type": "example",
+     "title": "Sun expansion, disc coupling & beads on rod",
+     "question": "(a) The Sun rotates in $27\\text{ days}$. What is its period if it expands to $2R$ without external torque? (b) Two identical discs ($I$) spinning at $\\omega_1, \\omega_2$ are coupled coaxially; find $\\Delta K_{\\text{loss}}$. (c) A smooth rod ($M, L$) rotates at $\\omega_0$ with two beads ($m$) at its centre. Find $\\omega_f$ when the beads reach the ends.",
+     "steps": [
+      "(a) $T \\propto R^2 \\implies T_2 = 27 \\times 2^2 = 108\\text{ days}$.",
+      "(b) Put $I_1 = I_2 = I$ in $\\Delta K = \\dfrac{1}{2}\\dfrac{I_1 I_2}{I_1 + I_2}(\\omega_1 - \\omega_2)^2 = \\dfrac{1}{4}I(\\omega_1 - \\omega_2)^2$.",
+      "(c) $I_1 = \\dfrac{ML^2}{12}$, $I_2 = \\dfrac{ML^2}{12} + 2m\\left(\\dfrac{L}{2}\\right)^2 = \\dfrac{(M+6m)L^2}{12}$.",
+      "$I_1\\omega_0 = I_2\\omega_f \\implies \\omega_f = \\dfrac{M}{M+6m}\\omega_0$."
+     ],
+     "answer": "(a) $108\\text{ days}$; (b) $\\frac{1}{4}I(\\omega_1-\\omega_2)^2$; (c) $\\frac{M}{M+6m}\\omega_0$"
+    },
+    {
+     "type": "example",
+     "title": "Man on platform & person standing on swing",
+     "question": "(a) A platform ($R = 2\\text{ m}, I = 200\\text{ kg m}^2$) is at rest. A $50\\text{ kg}$ man walks along its edge at $1\\text{ m s}^{-1}$ relative to the ground. Find the time for one revolution relative to the platform. (b) A person ($M$) swings on length $L$ with small amplitude $\\theta_0$ and stands up at the lowest point, raising his COM by $\\ell \\ll L$. Estimate his work done.",
+     "steps": [
+      "(a) $L_i = 0 \\implies m v_g R = I\\omega_p \\implies \\omega_p = \\dfrac{50\\times 1\\times 2}{200} = 0.5\\text{ rad s}^{-1}$.",
+      "Relative speed $v_{\\text{rel}} = v_g + \\omega_p R = 1 + 0.5\\times 2 = 2\\text{ m s}^{-1}$, so $t = \\dfrac{2\\pi R}{v_{\\text{rel}}} = 2\\pi\\text{ s}$.",
+      "(b) At lowest point, $v_1^2 \\approx gL\\theta_0^2$. Conserving $L$: $Mv_1 L = Mv_2(L - \\ell) \\implies v_2 = v_1\\dfrac{L}{L-\\ell}$.",
+      "$\\Delta K = \\dfrac{1}{2}Mv_1^2\\left[\\dfrac{L^2}{(L-\\ell)^2} - 1\\right] \\approx \\dfrac{1}{2}M(gL\\theta_0^2)\\left(\\dfrac{2\\ell}{L}\\right) = Mg\\ell\\theta_0^2$.",
+      "Total work $W = \\Delta U + \\Delta K \\approx Mg\\ell(1 + \\theta_0^2)$."
+     ],
+     "answer": "(a) $2\\pi\\text{ s}$; (b) $Mg\\ell(1 + \\theta_0^2)$"
+    }
+   ]
+  },
+  {
+   "id": "rotational-collisions",
+   "title": "Rotational Collisions & Angular Impulse",
+   "summary": "Impulsive torques, choosing a zero-torque pivot, and collisions with pivoted rods, free rods, and bumps.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When two bodies collide over a tiny interval $\\Delta t$, contact and hinge forces become **impulsive** (very large). Finite forces like gravity $mg$ produce negligible impulse ($\\int mg\\,dt \\to 0$) and can be ignored during the impact."
+    },
+    {
+     "type": "formula",
+     "label": "Linear and angular impulse",
+     "tex": "\\begin{gathered}\\vec{J} = \\int \\vec{F}\\,dt = \\Delta\\vec{P} \\\\[4pt] \\vec{J}_{\\theta,O} = \\int \\vec{\\tau}_O\\,dt = \\vec{r} \\times \\vec{J} = \\Delta\\vec{L}_O\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\vec{J}",
+       "meaning": "linear impulse",
+       "unit": "$\\text{N s}$"
+      },
+      {
+       "symbol": "\\vec{r}",
+       "meaning": "position of impact from $O$",
+       "unit": "m"
+      },
+      {
+       "symbol": "\\Delta\\vec{L}_O",
+       "meaning": "change in angular momentum about $O$",
+       "unit": "$\\text{kg m}^2\\text{ s}^{-1}$"
+      }
+     ],
+     "note": "Here $\\vec{r}$ stays constant during the instantaneous impact."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "The axis selection rule",
+     "text": "Pick a reference point $O$ through which ==all unknown external impulsive reactions pass== (such as a hinge or a bump edge). Their torque about $O$ is zero, so $\\vec{L}_O$ of the system is conserved across the collision."
+    },
+    {
+     "type": "panels",
+     "title": "Three standard impact setups",
+     "items": [
+      {
+       "title": "1. Hinged or pivoted rod",
+       "icon": "plug",
+       "points": [
+        "Hinge supplies external impulse: $\\vec{P}$ is **not** conserved.",
+        "Conserve $\\vec{L}_{\\text{hinge}}$ during impact: $mvd\\sin\\theta = (I_{\\text{hinge}} + md^2)\\omega$ (when the particle sticks).",
+        "After impact, conserve mechanical energy to find maximum swing angle."
+       ]
+      },
+      {
+       "title": "2. Free rod on smooth table",
+       "icon": "gauge",
+       "points": [
+        "No external horizontal impulse: **both** $\\vec{P}$ and $\\vec{L}$ are conserved.",
+        "Conserve $\\vec{L}$ about the **system COM** (or the fixed inertial point occupied by the rod's centre at impact).",
+        "For elastic hit ($e = 1$), also apply $e = v_{\\text{sep}}/v_{\\text{app}} = 1$ at the contact point."
+       ]
+      },
+      {
+       "title": "3. Sliding block hitting a bump",
+       "icon": "zap",
+       "points": [
+        "Bump at edge $O$ exerts an unknown impulse at $O$.",
+        "Conserve $\\vec{L}_O$ about the bump edge $O$: $mv(a/2) = I_O\\omega$.",
+        "For a cube of side $a$, $I_O = \\frac{2}{3}ma^2$, giving $\\omega = \\frac{3v}{4a}$."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rotational-collisions-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rotational-collisions-red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><circle cx=\"110\" cy=\"36\" r=\"6\" fill=\"#0f172a\" /><text x=\"92\" y=\"30\" font-size=\"15\" fill=\"#0f172a\">O</text><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"110\" y1=\"36\" x2=\"156\" y2=\"36\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-red)\" /><text x=\"164\" y=\"40\" font-size=\"16\" fill=\"#db2777\">J<tspan baseline-shift=\"sub\" font-size=\"14\">hinge</tspan></text><circle cx=\"56\" cy=\"166\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"62\" y1=\"166\" x2=\"100\" y2=\"166\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-arr)\" /><text x=\"36\" y=\"152\" font-size=\"14\" fill=\"#4f46e5\">m, v</text><text x=\"122\" y=\"120\" font-size=\"14\" fill=\"#64748b\">M, L</text><line x1=\"110\" y1=\"166\" x2=\"220\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><path d=\"M 110 36 L 185 166\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"5 3\" /><text x=\"142\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" fill=\"#059669\">φ<tspan baseline-shift=\"sub\" font-size=\"14\">max</tspan></text><rect x=\"300\" y=\"85\" width=\"90\" height=\"90\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"260\" y1=\"175\" x2=\"440\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" /><rect x=\"388\" y=\"165\" width=\"12\" height=\"10\" fill=\"#db2777\" /><circle cx=\"390\" cy=\"175\" r=\"4\" fill=\"#db2777\" /><text x=\"398\" y=\"196\" font-size=\"14\" fill=\"#db2777\">O (bump)</text><circle cx=\"345\" cy=\"130\" r=\"3.5\" fill=\"#4f46e5\" /><line x1=\"345\" y1=\"130\" x2=\"385\" y2=\"130\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-arr)\" /><text x=\"320\" y=\"118\" font-size=\"14\" fill=\"#4f46e5\">v</text><line x1=\"345\" y1=\"130\" x2=\"390\" y2=\"175\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"344\" y=\"164\" font-size=\"14\" fill=\"#059669\">a/√2</text><text x=\"276\" y=\"135\" font-size=\"14\" fill=\"#0f172a\">a</text><path d=\"M 412 135 A 24 24 0 0 1 416 158\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" /><text x=\"422\" y=\"148\" font-size=\"14\" fill=\"#7c3aed\">ω</text></svg>",
+     "caption": "Left: pivoted rod hit by particle $m$ (conserve $L_O$ about hinge, then energy for $\\phi_{\\max}$). Right: sliding cube hitting bump $O$ (conserve $L_O$ about $O$).",
+     "alt": "Diagrams of a pivoted rod impact and a sliding cube hitting a bump at edge O."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rotational-collisions-free\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rotational-collisions-vcm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"rotational-collisions-rot\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\" /></marker></defs><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\" /><circle cx=\"110\" cy=\"95\" r=\"4\" fill=\"#0f172a\" /><text x=\"120\" y=\"99\" font-size=\"14\" fill=\"#0f172a\">C</text><circle cx=\"52\" cy=\"156\" r=\"6\" fill=\"#4f46e5\" /><line x1=\"60\" y1=\"156\" x2=\"100\" y2=\"156\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-free)\" /><text x=\"46\" y=\"140\" font-size=\"14\" fill=\"#4f46e5\">m, u</text><text x=\"122\" y=\"158\" font-size=\"14\" fill=\"#64748b\">L/2</text><text x=\"210\" y=\"100\" font-size=\"18\" fill=\"#64748b\">→</text><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\" /><circle cx=\"320\" cy=\"95\" r=\"4\" fill=\"#059669\" /><line x1=\"320\" y1=\"95\" x2=\"375\" y2=\"95\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-vcm)\" /><text x=\"342\" y=\"84\" font-size=\"16\" fill=\"#059669\">v<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan></text><path d=\"M 332 52 A 24 24 0 0 0 302 44\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#rotational-collisions-rot)\" /><text x=\"336\" y=\"52\" font-size=\"14\" fill=\"#7c3aed\">ω</text><circle cx=\"275\" cy=\"156\" r=\"6\" fill=\"#4f46e5\" /><text x=\"264\" y=\"140\" font-size=\"14\" fill=\"#4f46e5\">v</text></svg>",
+     "caption": "Free rod on a smooth table hit at one end: both $\\vec{P}$ and $\\vec{L}_C$ are conserved.",
+     "alt": "Free rod before and after impact by a particle at one end, showing v_cm and omega."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two classic traps: (1) conserving linear momentum for a **pivoted** rod (the hinge supplies an external impulse), and (2) conserving angular momentum about the **cube's centre** instead of the bump edge $O$."
+    },
+    {
+     "type": "example",
+     "title": "Particle hitting an angled pivoted rod",
+     "question": "A uniform rod of mass $M = 4m$ and length $\\ell$ is pivoted at its centre. A particle of mass $m$ moving at speed $v$ at angle $\\theta = \\pi/4$ to the rod's axis hits one end and sticks. Find $\\omega$ just after impact.",
+     "steps": [
+      "Conserve angular momentum about the pivot ($r = \\ell/2$): $$L_i = mv\\left(\\frac{\\ell}{2}\\right)\\sin\\frac{\\pi}{4} = \\frac{mv\\ell}{2\\sqrt{2}}$$",
+      "Combined moment of inertia about the centre: $$I = \\frac{M\\ell^2}{12} + m\\left(\\frac{\\ell}{2}\\right)^2 = \\frac{4m\\ell^2}{12} + \\frac{m\\ell^2}{4} = \\frac{7}{12}m\\ell^2$$",
+      "Set $L_i = I\\omega$: $$\\omega = \\frac{mv\\ell}{2\\sqrt{2}} \\cdot \\frac{12}{7m\\ell^2} = \\frac{6v}{7\\sqrt{2}\\ell}$$"
+     ],
+     "answer": "$\\omega = \\dfrac{6v}{7\\sqrt{2}\\ell}$"
+    },
+    {
+     "type": "example",
+     "title": "Elastic collision with a free rod",
+     "question": "A particle of mass $m$ moves with speed $u$ perpendicular to a free uniform rod of mass $M$ and length $L$ on a smooth table, hitting one end elastically ($e = 1$). If the particle comes to rest after impact, find $m/M$.",
+     "steps": [
+      "Linear momentum ($v = 0$): $mu = Mv_{\\text{cm}} \\implies v_{\\text{cm}} = \\dfrac{m}{M}u$.",
+      "Angular momentum about rod's initial centre: $$mu\\frac{L}{2} = \\frac{ML^2}{12}\\omega \\implies \\frac{\\omega L}{2} = \\frac{3m}{M}u$$",
+      "Elasticity ($e = 1$) at the impact end: $$v_{\\text{cm}} + \\frac{\\omega L}{2} = u \\implies \\left(\\frac{m}{M} + \\frac{3m}{M}\\right)u = u$$"
+     ],
+     "answer": "$\\dfrac{m}{M} = \\dfrac{1}{4}$"
+    },
+    {
+     "type": "example",
+     "title": "Swinging rod & sliding cube",
+     "question": "(a) A rod ($M = 0.9\\text{ kg}$, $L = 1\\text{ m}$) hangs from one end. A $0.1\\text{ kg}$ particle at $80\\text{ m/s}$ hits the bottom and sticks. Find $\\omega$. (b) A cube of side $30\\text{ cm}$ slides at $2\\text{ m/s}$ and hits a bump $O$. Find $\\omega$.",
+     "steps": [
+      "(a) $L_i = (0.1)(80)(1) = 8$; $I = \\frac{1}{3}(0.9)(1^2) + 0.1(1^2) = 0.4\\text{ kg m}^2$; $\\omega = 8/0.4 = 20\\text{ rad/s}$.",
+      "(If asked for max swing angle $\\phi$, equate $\\frac{1}{2}I\\omega^2$ to $Mg\\frac{L}{2}(1-\\cos\\phi) + mgL(1-\\cos\\phi)$.)",
+      "(b) Cube about bump $O$: $\\omega = \\dfrac{3v}{4a} = \\dfrac{3(2)}{4(0.30)} = 5\\text{ rad/s}$."
+     ],
+     "answer": "(a) $20\\text{ rad/s}$; (b) $5\\text{ rad/s}$"
+    }
+   ]
+  },
+  {
+   "id": "rolling-kinematics-energy",
+   "title": "Pure Rolling: Kinematics, Instantaneous Axis & Kinetic Energy",
+   "summary": "No-slip condition, rim point velocities, IAOR, kinetic energy fractions, and angular momentum about ground.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Rolling motion was removed from NCERT in the 2023 rationalisation, but it remains a **high-weightage JEE and NEET topic**."
+    },
+    {
+     "type": "text",
+     "text": "**Pure rolling** (rolling without slipping) is the superposition of ==pure translation of the COM== (every point moves at $\\vec{v}_{\\text{cm}}$) and ==pure rotation about the COM== (rim points have tangential speed $\\omega R$)."
+    },
+    {
+     "type": "formula",
+     "label": "Pure rolling conditions",
+     "tex": "\\begin{gathered}v_{\\text{cm}} = \\omega R \\\\[4pt] a_{\\text{cm}} = \\alpha R \\\\[4pt] v_{\\text{cm}} - \\omega R = v_{\\text{surface}}\\end{gathered}",
+     "note": "At the contact point $C$, the body and the surface have **zero relative velocity**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rolling-kinematics-energy-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rolling-kinematics-energy-grn\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker></defs><line x1=\"20\" y1=\"175\" x2=\"230\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"110\" cy=\"110\" r=\"65\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"110\" cy=\"110\" r=\"3\" fill=\"#0f172a\" /><circle cx=\"110\" cy=\"175\" r=\"3.5\" fill=\"#db2777\" /><text x=\"104\" y=\"195\" font-size=\"14\" fill=\"#db2777\">C (v=0)</text><line x1=\"110\" y1=\"45\" x2=\"195\" y2=\"45\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#rolling-kinematics-energy-arr)\" /><text x=\"135\" y=\"34\" font-size=\"16\" fill=\"#4f46e5\">2v<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan></text><line x1=\"110\" y1=\"110\" x2=\"155\" y2=\"110\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rolling-kinematics-energy-arr)\" /><text x=\"132\" y=\"100\" text-anchor=\"middle\" font-size=\"16\" fill=\"#4f46e5\">v<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan></text><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"150\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><line x1=\"175\" y1=\"110\" x2=\"212\" y2=\"147\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rolling-kinematics-energy-arr)\" /><text x=\"205\" y=\"164\" font-size=\"16\" fill=\"#4f46e5\">√2 v<tspan baseline-shift=\"sub\" font-size=\"14\">cm</tspan></text><circle cx=\"360\" cy=\"110\" r=\"65\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"270\" y1=\"175\" x2=\"455\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"360\" cy=\"175\" r=\"4\" fill=\"#db2777\" /><text x=\"352\" y=\"196\" font-size=\"14\" fill=\"#db2777\">C (IAOR)</text><circle cx=\"406\" cy=\"64\" r=\"4\" fill=\"#059669\" /><text x=\"414\" y=\"62\" font-size=\"14\" fill=\"#059669\">P</text><line x1=\"360\" y1=\"175\" x2=\"406\" y2=\"64\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"392\" y=\"128\" font-size=\"16\" fill=\"#059669\">r<tspan baseline-shift=\"sub\" font-size=\"14\">CP</tspan></text><line x1=\"406\" y1=\"64\" x2=\"444\" y2=\"80\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#rolling-kinematics-energy-grn)\" /><text x=\"418\" y=\"96\" font-size=\"16\" fill=\"#059669\">ωr<tspan baseline-shift=\"sub\" font-size=\"14\">CP</tspan></text></svg>",
+     "caption": "Left: resultant speeds on the rim ($2v_{\\text{cm}}$ at top, $\\sqrt{2}v_{\\text{cm}}$ at horizontal ends, $0$ at bottom). Right: Instantaneous Axis of Rotation (IAOR) at $C$.",
+     "alt": "Rim velocities of a rolling wheel and the IAOR triangle from contact point C to point P."
+    },
+    {
+     "type": "text",
+     "text": "Since the contact point $C$ has zero velocity, the whole body is momentarily in **pure rotation about $C$**, called the **Instantaneous Axis of Rotation (IAOR)**. Any point $P$ at distance $r_{CP} = 2R\\sin(\\phi/2)$ from $C$ has speed $v_P = \\omega r_{CP} = 2v_{\\text{cm}}\\sin(\\phi/2)$ perpendicular to $CP$, where $\\phi$ is measured from $C$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 170\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rolling-kinematics-energy-disp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"25\" y1=\"140\" x2=\"435\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"95\" cy=\"85\" r=\"55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\" /><circle cx=\"95\" cy=\"30\" r=\"4\" fill=\"#4f46e5\" /><text x=\"80\" y=\"20\" font-size=\"14\" fill=\"#4f46e5\">A (t=0)</text><circle cx=\"268\" cy=\"85\" r=\"55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"268\" cy=\"140\" r=\"4\" fill=\"#db2777\" /><text x=\"258\" y=\"158\" font-size=\"14\" fill=\"#db2777\">A' (half turn)</text><line x1=\"95\" y1=\"30\" x2=\"268\" y2=\"140\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rolling-kinematics-energy-disp)\" /><line x1=\"95\" y1=\"140\" x2=\"268\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"168\" y=\"158\" font-size=\"14\" fill=\"#059669\">πR</text><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"140\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><text x=\"64\" y=\"90\" font-size=\"14\" fill=\"#059669\">2R</text><text x=\"188\" y=\"78\" font-size=\"14\" fill=\"#db2777\">R√(π²+4)</text></svg>",
+     "caption": "In half a rotation, the topmost point $A$ travels $\\pi R$ horizontally and $2R$ vertically, so its displacement is $R\\sqrt{\\pi^2 + 4}$.",
+     "alt": "Displacement of the topmost point of a rolling disc after half a rotation."
+    },
+    {
+     "type": "formula",
+     "label": "Total kinetic energy & IAOR",
+     "tex": "\\begin{aligned}K_{\\text{total}} &= \\frac{1}{2}Mv_{\\text{cm}}^2 + \\frac{1}{2}I_{\\text{cm}}\\omega^2 \\\\ &= \\frac{1}{2}Mv_{\\text{cm}}^2\\left(1 + \\frac{k^2}{R^2}\\right) \\\\ &= \\frac{1}{2}I_{\\text{IAOR}}\\omega^2\\end{aligned}",
+     "where": [
+      {
+       "symbol": "k",
+       "meaning": "radius of gyration ($I_{\\text{cm}} = Mk^2$)",
+       "unit": "m"
+      },
+      {
+       "symbol": "I_{\\text{IAOR}}",
+       "meaning": "$I_{\\text{cm}} + MR^2$",
+       "unit": "$\\text{kg m}^2$"
+      }
+     ],
+     "note": "Work needed to stop a rolling body equals $-K_{\\text{total}}$ (both translational and rotational)."
+    },
+    {
+     "type": "table",
+     "caption": "Kinetic energy split for standard rolling bodies ($k^2/R^2$ is the shape factor).",
+     "head": [
+      "Body",
+      "$k^2/R^2$",
+      "$K_{\\text{rot}}/K_{\\text{total}}$",
+      "$K_{\\text{trans}} : K_{\\text{rot}}$"
+     ],
+     "rows": [
+      [
+       "Ring / hollow cylinder",
+       "$1$",
+       "$1/2$",
+       "$1 : 1$"
+      ],
+      [
+       "Disc / solid cylinder",
+       "$1/2$",
+       "$1/3$",
+       "$2 : 1$"
+      ],
+      [
+       "Hollow sphere",
+       "$2/3$",
+       "$2/5$",
+       "$3 : 2$"
+      ],
+      [
+       "Solid sphere",
+       "$2/5$",
+       "$2/7$",
+       "$5 : 2$"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Angular momentum about a ground point O",
+     "tex": "\\vec{L}_O = \\vec{L}_{\\text{cm}} + \\vec{r}_{\\text{cm}} \\times M\\vec{v}_{\\text{cm}}",
+     "note": "For pure rolling in one sense, both terms add: $L_O = (I_{\\text{cm}} + MR^2)\\omega = I_{\\text{IAOR}}\\omega$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "When finding $L_O$ about a point on the ground, students often write only $I_{\\text{cm}}\\omega$ and ==forget the orbital term $Mv_{\\text{cm}}R$==. Similarly, never forget $\\frac{1}{2}I_{\\text{cm}}\\omega^2$ in work-to-stop problems."
+    },
+    {
+     "type": "example",
+     "title": "Work to stop a disc & angular momentum of a shell",
+     "question": "(a) A solid disc ($50\\text{ kg}$) rolls at $v_{\\text{cm}} = 0.4\\text{ m/s}$. Find the work needed to stop it. (b) Find $L_O$ about a ground point $O$ for a rolling spherical shell ($1\\text{ kg}$, radius $R$, angular speed $\\omega$).",
+     "steps": [
+      "(a) For a disc, $k^2/R^2 = 1/2$, so $K_{\\text{total}} = \\frac{1}{2}(50)(0.4)^2\\left(1 + \\frac{1}{2}\\right) = 4 \\times 1.5 = 6\\text{ J}$. Magnitude of work $= 6\\text{ J}$.",
+      "(b) For a spherical shell, $I_{\\text{cm}} = \\frac{2}{3}MR^2$. About ground $O$: $L_O = \\left(\\frac{2}{3} + 1\\right)MR^2\\omega = \\frac{5}{3}R^2\\omega$."
+     ],
+     "answer": "(a) $6\\text{ J}$; (b) $\\dfrac{5}{3}R^2\\omega$"
+    }
+   ]
+  },
+  {
+   "id": "rolling-dynamics-inclines",
+   "title": "Dynamics of Rolling: Inclined Planes & Driven Rolling",
+   "summary": "Acceleration, static friction, rolling race, smooth vs rough inclines, driven rolling, and unwinding cylinders.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Rolling on inclines was removed from NCERT in 2023, but remains a core JEE/NEET topic."
+    },
+    {
+     "type": "text",
+     "text": "On a rough incline of angle $\\theta$, static friction $f_s$ acts at the contact point ($v_C = 0$) and does **zero work**. Mechanical energy is therefore conserved: $mgh = \\frac{1}{2}mv^2(1 + k^2/R^2)$."
+    },
+    {
+     "type": "formula",
+     "label": "Rolling down a rough incline",
+     "tex": "\\begin{gathered}v = \\sqrt{\\frac{2gh}{1 + k^2/R^2}} \\\\[4pt] a = \\frac{g\\sin\\theta}{1 + k^2/R^2} \\\\[4pt] f_s = \\frac{mg\\sin\\theta}{1 + R^2/k^2} \\\\[4pt] \\mu_{\\min} = \\frac{\\tan\\theta}{1 + R^2/k^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\theta",
+       "meaning": "angle of incline",
+       "unit": "rad"
+      },
+      {
+       "symbol": "\\mu_{\\min}",
+       "meaning": "minimum $\\mu_s$ to prevent slipping",
+       "unit": "—"
+      }
+     ],
+     "note": "Here $mg\\sin\\theta - f_s = ma$ and $f_s R = I_{\\text{cm}}\\alpha = mk^2(a/R)$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Direction of static friction on an incline",
+     "text": "Static friction $f_s$ acts ==UP the incline both when rolling down and when rolling up==. Going down, $f_s$ spins the body up; going up, $f_s$ slows the spin down so $\\omega = v/R$ holds. Never assume $f_s = \\mu N$; it is self-adjusting ($f_s \\le \\mu_s mg\\cos\\theta$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rolling-dynamics-inclines-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rolling-dynamics-inclines-red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><polygon points=\"30,190 220,190 220,80\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"65\" y=\"182\" font-size=\"14\" fill=\"#0f172a\">θ</text><circle cx=\"138\" cy=\"100\" r=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"138\" y1=\"100\" x2=\"120\" y2=\"69\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rolling-dynamics-inclines-arr)\" /><text x=\"102\" y=\"66\" font-size=\"14\" fill=\"#4f46e5\">N</text><line x1=\"138\" y1=\"100\" x2=\"138\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"2\" marker-end=\"url(#rolling-dynamics-inclines-arr)\" /><text x=\"142\" y=\"152\" font-size=\"14\" fill=\"#64748b\">mg</text><line x1=\"150\" y1=\"121\" x2=\"184\" y2=\"101\" stroke=\"#db2777\" stroke-width=\"2.5\" marker-end=\"url(#rolling-dynamics-inclines-red)\" /><text x=\"188\" y=\"98\" font-size=\"16\" fill=\"#db2777\">f<tspan baseline-shift=\"sub\" font-size=\"14\">s</tspan></text><line x1=\"260\" y1=\"175\" x2=\"455\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"355\" cy=\"125\" r=\"50\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"355\" cy=\"125\" r=\"3\" fill=\"#0f172a\" /><line x1=\"355\" y1=\"88\" x2=\"415\" y2=\"88\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#rolling-dynamics-inclines-arr)\" /><text x=\"422\" y=\"92\" font-size=\"14\" fill=\"#4f46e5\">F</text><line x1=\"330\" y1=\"125\" x2=\"330\" y2=\"88\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" /><text x=\"312\" y=\"110\" font-size=\"14\" fill=\"#059669\">h</text><line x1=\"355\" y1=\"175\" x2=\"398\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#rolling-dynamics-inclines-red)\" /><text x=\"375\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" fill=\"#db2777\">f<tspan baseline-shift=\"sub\" font-size=\"14\">s</tspan> (h &gt; k²/R)</text></svg>",
+     "caption": "Left: $f_s$ acts up the incline whether rolling up or down. Right: horizontal force $F$ at height $h$ above the centre.",
+     "alt": "Free-body diagrams of rolling on an incline and horizontal driven rolling with force at height h."
+    },
+    {
+     "type": "table",
+     "caption": "Rolling race on an incline (independent of $M$ and $R$).",
+     "head": [
+      "Body",
+      "$a / (g\\sin\\theta)$",
+      "$\\mu_{\\min} / \\tan\\theta$",
+      "$h_{\\max} / (v_0^2/2g)$"
+     ],
+     "rows": [
+      [
+       "Solid sphere (1st)",
+       "$5/7$",
+       "$2/7$",
+       "$7/5$"
+      ],
+      [
+       "Disc / solid cylinder (2nd)",
+       "$2/3$",
+       "$1/3$",
+       "$3/2$"
+      ],
+      [
+       "Hollow sphere (3rd)",
+       "$3/5$",
+       "$2/5$",
+       "$5/3$"
+      ],
+      [
+       "Ring / hollow cylinder (4th)",
+       "$1/2$",
+       "$1/2$",
+       "$2$"
+      ]
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Rolling up a ROUGH incline",
+      "points": [
+       "Static friction slows both $v$ and $\\omega$ together.",
+       "Both $K_{\\text{trans}}$ and $K_{\\text{rot}}$ convert to $mgh$.",
+       "$h_{\\max} = \\dfrac{v_0^2}{2g}\\left(1 + \\dfrac{k^2}{R^2}\\right)$."
+      ]
+     },
+     "right": {
+      "title": "Rolling up a SMOOTH incline",
+      "points": [
+       "$f_s = 0 \\implies \\tau = 0$, so $\\omega$ stays **constant**.",
+       "Only $K_{\\text{trans}}$ converts to $mgh$ (spin is locked).",
+       "$h_{\\max} = \\dfrac{v_0^2}{2g}$ (lower than on a rough incline!)."
+      ]
+     }
+    },
+    {
+     "type": "formula",
+     "label": "Driven rolling & unwinding cylinder",
+     "tex": "\\begin{gathered}a_{\\text{driven}} = \\frac{F(1 + h/R)}{m(1 + k^2/R^2)} \\\\[4pt] f_s = F\\frac{h/R - k^2/R^2}{1 + k^2/R^2} \\\\[4pt] a_{\\text{unwind}} = \\frac{g}{1 + k^2/R^2}\\end{gathered}",
+     "note": "For driven rolling: $f_s = 0$ at $h = k^2/R$; $f_s$ is forward for $h > k^2/R$ and backward for $h < k^2/R$. Pulling at the top ($h = R$) gives $a = \\frac{2F}{m(1 + k^2/R^2)}$."
+    },
+    {
+     "type": "example",
+     "title": "Identifying an object & top-point pull",
+     "question": "(a) An object rolls up a rough curve with speed $v_0$ and reaches $h_{\\max} = \\frac{7v_0^2}{10g}$. Identify the object. (b) A solid sphere ($5m$) and spherical shell ($m$) of equal radius are pulled at their top points by equal forces $F$. Find $a_A/a_B$.",
+     "steps": [
+      "(a) $h_{\\max} = \\frac{v_0^2}{2g}(1 + k^2/R^2) = \\frac{7v_0^2}{10g} \\implies 1 + \\frac{k^2}{R^2} = \\frac{7}{5} \\implies \\frac{k^2}{R^2} = \\frac{2}{5}$ (solid sphere).",
+      "(b) Top-point pull ($h = R$): $a = \\frac{2F}{m(1 + k^2/R^2)}$. For sphere $A$: $a_A = \\frac{2F}{5m(7/5)} = \\frac{2F}{7m}$. For shell $B$: $a_B = \\frac{2F}{m(5/3)} = \\frac{6F}{5m}$.",
+      "Ratio: $a_A/a_B = \\frac{2/7}{6/5} = \\frac{5}{21}$."
+     ],
+     "answer": "(a) Solid sphere; (b) $a_A/a_B = \\dfrac{5}{21}$"
+    },
+    {
+     "type": "example",
+     "title": "Unwinding cylinder & string on incline",
+     "question": "(a) A solid cylinder hangs from two vertical strings wound around it. How far does it fall from rest to reach $4\\text{ m/s}$ ($g = 10\\text{ m/s}^2$)? (b) A solid cylinder wrapped with a light string (held parallel to the incline from its top) rests on a rough incline of angle $\\theta$. Find $f_s$.",
+     "steps": [
+      "(a) $a = \\frac{g}{1 + 1/2} = \\frac{2}{3}g = \\frac{20}{3}\\text{ m/s}^2$. Using $v^2 = 2as$: $s = \\frac{16}{2(20/3)} = 1.2\\text{ m} = 120\\text{ cm}$.",
+      "(b) In equilibrium, $T + f_s = mg\\sin\\theta$ and torque about COM gives $TR - f_s R = 0 \\implies f_s = T = \\frac{1}{2}mg\\sin\\theta$ (provided $f_s \\le \\mu_s mg\\cos\\theta$)."
+     ],
+     "answer": "(a) $120\\text{ cm}$; (b) $\\dfrac{1}{2}mg\\sin\\theta$"
+    }
+   ]
+  },
+  {
+   "id": "rolling-with-slipping",
+   "title": "Rolling with Slipping & Transition to Pure Rolling",
+   "summary": "Forward vs backward slipping, time to pure rolling, ground angular momentum shortcut, and energy loss.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Rolling with slipping was removed from NCERT in 2023, but remains in the JEE/NEET syllabus."
+    },
+    {
+     "type": "text",
+     "text": "When $v_{\\text{cm}} \\ne \\omega R$ on a rough floor, the contact point slips and kinetic friction $f_k = \\mu_k mg$ acts until pure rolling ($v = \\omega R$) is achieved."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Forward slipping ($v_{\\text{cm}} > \\omega R$)",
+      "points": [
+       "Contact point moves forward relative to ground.",
+       "$f_k = \\mu_k mg$ acts **backward**.",
+       "$a_{\\text{cm}} = -\\mu_k g$ (slows $v$), $\\alpha = +\\dfrac{\\mu_k g R}{k^2}$ (spins up $\\omega$)."
+      ]
+     },
+     "right": {
+      "title": "Backward slipping ($v_{\\text{cm}} < \\omega R$)",
+      "points": [
+       "Contact point moves backward relative to ground.",
+       "$f_k = \\mu_k mg$ acts **forward**.",
+       "$a_{\\text{cm}} = +\\mu_k g$ (speeds up $v$), $\\alpha = -\\dfrac{\\mu_k g R}{k^2}$ (slows $\\omega$)."
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"rolling-with-slipping-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"rolling-with-slipping-red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"15\" y1=\"165\" x2=\"215\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" /><circle cx=\"115\" cy=\"115\" r=\"50\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"115\" y1=\"115\" x2=\"168\" y2=\"115\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#rolling-with-slipping-arr)\" /><text x=\"142\" y=\"104\" font-size=\"16\" fill=\"#4f46e5\">v<tspan baseline-shift=\"sub\" font-size=\"14\">0</tspan></text><line x1=\"115\" y1=\"165\" x2=\"62\" y2=\"165\" stroke=\"#db2777\" stroke-width=\"2.5\" marker-end=\"url(#rolling-with-slipping-red)\" /><text x=\"55\" y=\"185\" font-size=\"16\" fill=\"#db2777\">f<tspan baseline-shift=\"sub\" font-size=\"14\">k</tspan> (v &gt; ωR)</text><line x1=\"260\" y1=\"170\" x2=\"460\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#rolling-with-slipping-arr)\" /><line x1=\"260\" y1=\"170\" x2=\"260\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#rolling-with-slipping-arr)\" /><text x=\"452\" y=\"188\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"246\" y=\"184\" font-size=\"14\" fill=\"#0f172a\">O</text><line x1=\"260\" y1=\"50\" x2=\"375\" y2=\"95\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"268\" y=\"44\" font-size=\"14\" fill=\"#4f46e5\">v(t)</text><line x1=\"260\" y1=\"140\" x2=\"375\" y2=\"95\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"268\" y=\"154\" font-size=\"14\" fill=\"#059669\">ω(t)R</text><line x1=\"375\" y1=\"95\" x2=\"445\" y2=\"95\" stroke=\"#7c3aed\" stroke-width=\"2.5\" /><text x=\"398\" y=\"84\" font-size=\"16\" fill=\"#7c3aed\">v<tspan baseline-shift=\"sub\" font-size=\"14\">f</tspan></text><line x1=\"375\" y1=\"95\" x2=\"375\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"370\" y=\"188\" font-size=\"14\" fill=\"#64748b\">t*</text></svg>",
+     "caption": "Left: forward slipping ($v > \\omega R$). Right: $v(t)$ decreases and $\\omega(t)R$ increases linearly until they meet at $v_f$ at time $t^*$.",
+     "alt": "Forward slipping FBD and velocity-time convergence graph showing v(t) and omega(t)R meeting at t*."
+    },
+    {
+     "type": "formula",
+     "label": "Time to pure rolling & final velocity",
+     "tex": "\\begin{gathered}t = \\frac{|v_0 - \\omega_0 R|}{\\mu_k g\\,(1 + R^2/k^2)} \\\\[4pt] v_f = \\frac{v_0}{1 + k^2/R^2} \\text{ (if } \\omega_0 = 0\\text{)} \\\\[4pt] v_f = \\frac{\\omega_0 R}{1 + R^2/k^2} \\text{ (if } v_0 = 0\\text{)}\\end{gathered}",
+     "note": "Assumes initial spin $\\omega_0$ is in the forward rolling sense (same sense as $v_0$). For **backspin** ($\\omega_0$ opposite to $v_0$), relative slip speed at contact is $v_0 + \\omega_0 R$, and $L_O$ conservation takes a minus sign."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Ground-point angular momentum shortcut",
+     "text": "During slipping on a flat floor, $f_k$ passes through any ground point $O$ and $N = mg$ balances gravity, so $\\tau_O = 0$ and ==$L_O$ is conserved==: $mv_0 R \\pm I_{\\text{cm}}\\omega_0 = (mR^2 + I_{\\text{cm}})\\omega_f$ ($+$ if initial spin is in the rolling sense, $-$ if backspin). This gives $v_f = \\omega_f R$ in one line without needing $\\mu_k$ or $t$!"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never apply mechanical energy conservation during slipping! Kinetic friction dissipates energy as heat: $\\Delta E_{\\text{loss}} = K_i - K_f$."
+    },
+    {
+     "type": "example",
+     "title": "Spinning hoop & slipping cylinder",
+     "question": "(a) A hoop rotating at $\\omega_0$ is placed gently ($v_0 = 0$) on a rough floor. Find its speed when slipping stops. (b) A solid cylinder ($R$) slips with $v_0 = 49\\text{ m/s}$ and $\\omega_0 = v_0/(4R)$ on a floor with $\\mu_k = 0.25$ ($g = 9.8\\text{ m/s}^2$). Find the time to start pure rolling.",
+     "steps": [
+      "(a) For a hoop, $k^2/R^2 = 1$: $v_f = \\dfrac{\\omega_0 R}{1 + 1} = \\dfrac{\\omega_0 R}{2}$.",
+      "(b) For a solid cylinder, $R^2/k^2 = 2$. Using the general formula: $$t = \\frac{|49 - 49/4|}{0.25 \\times 9.8 \\times (1 + 2)} = \\frac{36.75}{7.35} = 5\\text{ s}$$"
+     ],
+     "answer": "(a) $\\dfrac{\\omega_0 R}{2}$; (b) $5\\text{ s}$"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "rigid-body-and-com-discrete",
+   "label": "COM of two particles",
+   "tex": "x_{\\text{cm}}=\\frac{m_1 x_1+m_2 x_2}{m_1+m_2}",
+   "note": "$m_1 r_1 = m_2 r_2$ (closer to heavier mass)"
+  },
+  {
+   "section": "rigid-body-and-com-discrete",
+   "label": "COM of $n$ discrete particles",
+   "tex": "\\vec{R}_{\\text{cm}}=\\frac{\\sum m_i\\vec{r}_i}{M}"
+  },
+  {
+   "section": "centre-of-mass-continuous",
+   "label": "COM of continuous body",
+   "tex": "\\vec{R}_{\\text{cm}}=\\frac{1}{M}\\int \\vec{r}\\,dm"
+  },
+  {
+   "section": "centre-of-mass-continuous",
+   "label": "Standard continuous COMs",
+   "tex": "\\begin{gathered}\\text{Semicircular wire: }\\frac{2R}{\\pi} \\\\[4pt] \\text{Semicircular disc: }\\frac{4R}{3\\pi} \\\\[4pt] \\text{Hollow hemisphere: }\\frac{R}{2} \\\\[4pt] \\text{Solid hemisphere: }\\frac{3R}{8} \\\\[4pt] \\text{Hollow cone: }\\frac{h}{3}\\text{ (base)} \\\\[4pt] \\text{Solid cone: }\\frac{h}{4}\\text{ (base)}\\end{gathered}"
+  },
+  {
+   "section": "centre-of-mass-continuous",
+   "label": "Cavity negative-mass formula",
+   "tex": "\\vec{R}_{\\text{cm}}=\\frac{M_1\\vec{r}_1-M_2\\vec{r}_2}{M_1-M_2}"
+  },
+  {
+   "section": "motion-of-com-momentum",
+   "label": "Newton's second law for a system",
+   "tex": "\\vec{F}_{\\text{ext}}=M\\vec{a}_{\\text{cm}}=\\frac{d\\vec{P}}{dt}"
+  },
+  {
+   "section": "motion-of-com-momentum",
+   "label": "Atwood machine COM acceleration",
+   "tex": "a_{\\text{cm}}=\\left(\\frac{m_1-m_2}{m_1+m_2}\\right)^2 g\\ (\\text{down})"
+  },
+  {
+   "section": "motion-of-com-momentum",
+   "label": "COM-frame KE & reduced mass",
+   "tex": "\\begin{gathered}K=\\frac{1}{2}\\mu v_{\\text{rel}}^2+\\frac{1}{2}M v_{\\text{cm}}^2 \\\\[4pt] \\mu=\\frac{m_1 m_2}{m_1+m_2}\\end{gathered}"
+  },
+  {
+   "section": "vector-product-rotational-kinematics",
+   "label": "Vector cross product",
+   "tex": "\\vec{A}\\times\\vec{B}=AB\\sin\\theta\\,\\hat{n}"
+  },
+  {
+   "section": "vector-product-rotational-kinematics",
+   "label": "Linear-angular relations",
+   "tex": "\\begin{gathered}\\vec{v}=\\vec{\\omega}\\times\\vec{r} \\\\[4pt] a=\\sqrt{(\\alpha r)^2+(\\omega^2 r)^2}\\end{gathered}"
+  },
+  {
+   "section": "vector-product-rotational-kinematics",
+   "label": "Constant-$\\alpha$ kinematics",
+   "tex": "\\begin{gathered}\\omega=\\omega_0+\\alpha t \\\\[4pt] \\theta=\\omega_0 t+\\frac{1}{2}\\alpha t^2 \\\\[4pt] \\omega^2=\\omega_0^2+2\\alpha\\theta\\end{gathered}"
+  },
+  {
+   "section": "torque-and-couple",
+   "label": "Torque about a point",
+   "tex": "\\begin{gathered}\\vec{\\tau} = \\vec{r}\\times\\vec{F} \\\\[4pt] \\tau = rF\\sin\\theta = r_{\\perp}F\\end{gathered}",
+   "note": "About $O'$: $\\vec{\\tau}_{O'} = (\\vec{r}-\\vec{r}_0)\\times\\vec{F}$"
+  },
+  {
+   "section": "torque-and-couple",
+   "label": "Moment of a couple",
+   "tex": "\\tau = F d_{\\perp}",
+   "note": "Independent of reference point; $\\sum\\vec{F}=\\vec{0}$"
+  },
+  {
+   "section": "angular-momentum-particle",
+   "label": "Angular momentum of a particle",
+   "tex": "\\begin{gathered}\\vec{L} = \\vec{r}\\times\\vec{p} \\\\[4pt] L = mvr\\sin\\theta = mvr_{\\perp}\\end{gathered}"
+  },
+  {
+   "section": "angular-momentum-particle",
+   "label": "Rotational Newton's second law",
+   "tex": "\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}"
+  },
+  {
+   "section": "angular-momentum-particle",
+   "label": "Projectile L about launch point",
+   "tex": "\\vec{L}(t) = -\\frac{1}{2}mgu\\cos\\theta\\,t^2\\hat{k}",
+   "note": "At peak: $L = \\frac{mu^3\\sin^2\\theta\\cos\\theta}{2g}$"
+  },
+  {
+   "section": "angular-momentum-particle",
+   "label": "Areal velocity (central force)",
+   "tex": "\\frac{dA}{dt} = \\frac{L}{2m}",
+   "note": "Elliptical orbit: $v_1 r_1 = v_2 r_2$"
+  },
+  {
+   "section": "equilibrium-rigid-body",
+   "label": "Mechanical equilibrium",
+   "tex": "\\begin{gathered}\\sum\\vec{F}_{\\text{ext}} = \\vec{0} \\\\[4pt] \\sum\\vec{\\tau}_{\\text{ext}} = \\vec{0}\\end{gathered}"
+  },
+  {
+   "section": "equilibrium-rigid-body",
+   "label": "Ladder & toppling limits",
+   "tex": "\\begin{gathered}\\mu_{\\min} = \\frac{1}{2}\\tan\\theta_{\\text{vert}} \\\\[4pt] h_{\\max} = \\frac{a}{2\\mu}\\end{gathered}",
+   "note": "Ladder against smooth wall; cube sliding before toppling"
+  },
+  {
+   "section": "moment-of-inertia-basics",
+   "label": "Moment of inertia & gyration",
+   "tex": "I = \\int r^2\\,dm = Mk^2"
+  },
+  {
+   "section": "moment-of-inertia-basics",
+   "label": "Standard MI (symmetry axes)",
+   "tex": "\\begin{gathered}I_{\\text{rod}} = \\frac{ML^2}{12},\\; I_{\\text{ring}} = MR^2 \\\\[4pt] I_{\\text{disc}} = \\frac{MR^2}{2},\\; I_{\\text{sphere}} = \\frac{2}{5}MR^2\\end{gathered}"
+  },
+  {
+   "section": "moment-of-inertia-basics",
+   "label": "Two-particle MI about COM",
+   "tex": "I_{\\text{cm}} = \\mu d^2 = \\frac{m_1 m_2}{m_1 + m_2}d^2"
+  },
+  {
+   "section": "moment-of-inertia-basics",
+   "label": "Thick hollow cylinder / annular disc",
+   "tex": "I = \\frac{1}{2}M(R_1^2 + R_2^2)"
+  },
+  {
+   "section": "axes-theorems-composite-cavities",
+   "label": "Perpendicular axes theorem (2D only)",
+   "tex": "I_z = I_x + I_y"
+  },
+  {
+   "section": "axes-theorems-composite-cavities",
+   "label": "Parallel axes theorem",
+   "tex": "I = I_{\\text{cm}} + Md^2"
+  },
+  {
+   "section": "axes-theorems-composite-cavities",
+   "label": "Cavity subtraction",
+   "tex": "I_{\\text{rem}} = I_{\\text{whole}} - (I_{\\text{cut,cm}} + M_{\\text{cut}}d^2)"
+  },
+  {
+   "section": "rotational-dynamics-fixed-axis",
+   "label": "Rotational equation of motion",
+   "tex": "\\tau = I\\alpha"
+  },
+  {
+   "section": "rotational-dynamics-fixed-axis",
+   "label": "Rotational KE & power",
+   "tex": "\\begin{gathered} K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{L^2}{2I} \\\\[4pt] P = \\tau\\omega \\end{gathered}"
+  },
+  {
+   "section": "rotational-dynamics-fixed-axis",
+   "label": "Massive pulley Atwood acceleration",
+   "tex": "a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + I/R^2}"
+  },
+  {
+   "section": "rotational-dynamics-fixed-axis",
+   "label": "Physical & torsional pendulum",
+   "tex": "\\begin{gathered} T = 2\\pi\\sqrt{\\frac{I}{mgd}} \\\\[4pt] T = 2\\pi\\sqrt{\\frac{I}{\\kappa}} \\end{gathered}"
+  },
+  {
+   "section": "angular-momentum-conservation",
+   "label": "Fixed-axis angular momentum",
+   "tex": "\\begin{gathered} L_z = I\\omega \\\\[4pt] \\tau_{\\text{ext}} = \\frac{dL}{dt} \\end{gathered}"
+  },
+  {
+   "section": "angular-momentum-conservation",
+   "label": "Angular momentum conservation",
+   "tex": "I_1\\omega_1 = I_2\\omega_2\\quad (\\tau_{\\text{ext}} = 0)"
+  },
+  {
+   "section": "angular-momentum-conservation",
+   "label": "Coaxial disc coupling",
+   "tex": "\\begin{gathered} \\omega_f = \\frac{I_1\\omega_1 + I_2\\omega_2}{I_1 + I_2} \\\\[4pt] \\Delta K_{\\text{loss}} = \\frac{1}{2}\\frac{I_1 I_2}{I_1+I_2}(\\omega_1-\\omega_2)^2 \\end{gathered}"
+  },
+  {
+   "section": "rotational-collisions",
+   "label": "Angular impulse",
+   "tex": "\\vec{J}_{\\theta,O} = \\vec{r} \\times \\vec{J} = \\Delta\\vec{L}_O",
+   "note": "Choose $O$ where unknown impulsive reactions exert zero torque."
+  },
+  {
+   "section": "rotational-collisions",
+   "label": "Cube hitting a bump",
+   "tex": "\\omega = \\frac{3v}{4a}",
+   "note": "From $mv(a/2) = I_O\\omega$ with $I_O = \\frac{2}{3}ma^2$."
+  },
+  {
+   "section": "rolling-kinematics-energy",
+   "label": "Pure rolling rim speed",
+   "tex": "v_P = 2v_{\\text{cm}}\\sin\\left(\\frac{\\phi}{2}\\right)",
+   "note": "$\\phi$ measured from contact point $C$ ($v_{\\text{top}} = 2v_{\\text{cm}}$)."
+  },
+  {
+   "section": "rolling-kinematics-energy",
+   "label": "Total rolling KE",
+   "tex": "K_{\\text{total}} = \\frac{1}{2}Mv_{\\text{cm}}^2\\left(1 + \\frac{k^2}{R^2}\\right) = \\frac{1}{2}I_{\\text{IAOR}}\\omega^2"
+  },
+  {
+   "section": "rolling-kinematics-energy",
+   "label": "Angular momentum on ground",
+   "tex": "\\vec{L}_O = \\vec{L}_{\\text{cm}} + \\vec{r}_{\\text{cm}} \\times M\\vec{v}_{\\text{cm}}",
+   "note": "Magnitude for rolling: $(I_{\\text{cm}} + MR^2)\\omega$."
+  },
+  {
+   "section": "rolling-dynamics-inclines",
+   "label": "Rolling on rough incline",
+   "tex": "\\begin{gathered}a = \\frac{g\\sin\\theta}{1 + k^2/R^2} \\\\[4pt] \\mu_{\\min} = \\frac{\\tan\\theta}{1 + R^2/k^2}\\end{gathered}",
+   "note": "Static friction $f_s = \\frac{mg\\sin\\theta}{1 + R^2/k^2}$ acts up the incline."
+  },
+  {
+   "section": "rolling-dynamics-inclines",
+   "label": "Driven rolling at height h",
+   "tex": "\\begin{gathered}a = \\frac{F(1 + h/R)}{m(1 + k^2/R^2)} \\\\[4pt] f_s = F\\frac{h/R - k^2/R^2}{1 + k^2/R^2}\\end{gathered}",
+   "note": "Zero friction at $h = k^2/R$."
+  },
+  {
+   "section": "rolling-dynamics-inclines",
+   "label": "Unwinding vertical cylinder",
+   "tex": "a = \\frac{g}{1 + k^2/R^2}"
+  },
+  {
+   "section": "rolling-with-slipping",
+   "label": "Time to pure rolling",
+   "tex": "t = \\frac{|v_0 - \\omega_0 R|}{\\mu_k g\\,(1 + R^2/k^2)}",
+   "note": "Ground $L_O$ conserved: $mv_0R \\pm I_{\\text{cm}}\\omega_0 = (mR^2 + I_{\\text{cm}})\\omega_f$."
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "For two masses $m_1$ and $m_2$ separated by $d$, what is the distance of the COM from $m_1$?",
+   "back": "$r_1 = \\dfrac{m_2 d}{m_1 + m_2}$ (closer to the heavier mass)."
+  },
+  {
+   "front": "Where is the COM of a hollow vs solid hemisphere of radius $R$ from its flat face centre?",
+   "back": "Hollow: $R/2$; Solid: $3R/8$."
+  },
+  {
+   "front": "What is the distance of the COM of a solid cone of height $h$ from its vertex?",
+   "back": "$\\dfrac{3h}{4}$ ($\\dfrac{h}{4}$ from the base)."
+  },
+  {
+   "front": "A projectile explodes in mid-air. How does its COM move before fragments hit the ground?",
+   "back": "It continues along the **same parabolic trajectory** because explosion forces are internal."
+  },
+  {
+   "front": "What is the downward acceleration of the COM of an Atwood machine with masses $m_1, m_2$?",
+   "back": "$a_{\\text{cm}} = \\left(\\dfrac{m_1 - m_2}{m_1 + m_2}\\right)^2 g$."
+  },
+  {
+   "front": "Convert $N$ rpm to $\\text{rad s}^{-1}$.",
+   "back": "$\\omega = \\dfrac{2\\pi N}{60}\\ \\text{rad s}^{-1}$."
+  },
+  {
+   "front": "What is the net linear acceleration of a rim point at radius $r$ on a disc with $\\omega$ and $\\alpha$?",
+   "back": "$a = \\sqrt{(\\alpha r)^2 + (\\omega^2 r)^2}$."
+  },
+  {
+   "front": "Why is a finite angular displacement $\\theta$ not a vector, while $d\\vec{\\theta}$ is?",
+   "back": "Finite 3D rotations do not commute ($\\theta_1 + \\theta_2 \\neq \\theta_2 + \\theta_1$), whereas infinitesimal rotations commute."
+  },
+  {
+   "front": "Why is torque not measured in joules despite having dimensions $[\\text{M}\\text{L}^2\\text{T}^{-2}]$?",
+   "back": "Torque is an axial vector ($\\vec{r}\\times\\vec{F}$) representing turning effect, whereas work ($\\vec{F}\\cdot\\vec{s}$) is a scalar representing energy transfer."
+  },
+  {
+   "front": "Does the moment of a couple depend on the choice of reference point?",
+   "back": "**No.** $\\vec{\\tau} = (\\vec{r}_2 - \\vec{r}_1)\\times\\vec{F}$ depends only on the separation vector between the two forces."
+  },
+  {
+   "front": "Is angular momentum $\\vec{L}$ of a conical pendulum constant about its suspension point?",
+   "back": "**No.** $|\\vec{L}|$ is constant, but its direction precesses around the vertical because gravity exerts a non-zero torque. Only $L_z$ is constant."
+  },
+  {
+   "front": "What is the areal velocity of a planet of mass $m$ with angular momentum $L$?",
+   "back": "$\\dfrac{dA}{dt} = \\dfrac{L}{2m}$, which is constant under any central force (Kepler's second law)."
+  },
+  {
+   "front": "When do the centre of mass and centre of gravity NOT coincide?",
+   "back": "When the gravitational field $\\vec{g}$ is **non-uniform** over the body (e.g. a very tall structure)."
+  },
+  {
+   "front": "A uniform cube of side $a$ on a rough floor ($\\mu$) is pushed horizontally at height $h$. What is $h_{\\max}$ to slide without toppling?",
+   "back": "$h_{\\max} = \\dfrac{a}{2\\mu}$."
+  },
+  {
+   "front": "What is the moment of inertia of a uniform wire of mass $M$ and length $L$ bent into a semicircle, about its central perpendicular axis?",
+   "back": "$MR^2 = \\dfrac{ML^2}{\\pi^2}$ (since $R = L/\\pi$ and every element is at distance $R$)."
+  },
+  {
+   "front": "For a solid cylinder of fixed volume, at what $L/R$ ratio is its transverse MI through the centre minimum?",
+   "back": "$\\dfrac{L}{R} = \\sqrt{\\dfrac{3}{2}}$."
+  },
+  {
+   "front": "Can the perpendicular axes theorem be applied to a solid sphere or cylinder?",
+   "back": "**No.** $I_z = I_x + I_y$ holds strictly for **2D planar laminas** only."
+  },
+  {
+   "front": "Where is the moment of inertia of a body minimum among all parallel axes?",
+   "back": "Along the axis passing through the **centre of mass** ($I = I_{\\text{cm}} + Md^2$)."
+  },
+  {
+   "front": "What is the initial angular acceleration of a hinged horizontal rod ($M, L$) just after release?",
+   "back": "$\\alpha = \\dfrac{3g}{2L}$ (tip acceleration is $\\frac{3}{2}g > g$)."
+  },
+  {
+   "front": "What is the time period of a physical pendulum of MI $I$ about a pivot at distance $d$ from COM?",
+   "back": "$T = 2\\pi\\sqrt{\\dfrac{I}{mgd}}$"
+  },
+  {
+   "front": "If a rotating star of constant mass shrinks to half its radius, what happens to its time period?",
+   "back": "It becomes **$1/4$th** ($T \\propto R^2$ from $I\\omega = \\text{const}$)."
+  },
+  {
+   "front": "Is kinetic energy conserved when two spinning coaxial discs are coupled together?",
+   "back": "**No.** Angular momentum is conserved, but friction dissipates $\\Delta K = \\frac{1}{2}\\frac{I_1 I_2}{I_1+I_2}(\\omega_1-\\omega_2)^2$."
+  },
+  {
+   "front": "Which point do you choose for angular momentum conservation during a collision?",
+   "back": "A point $O$ where **all unknown external impulsive reactions pass through $O$** (so they exert zero torque)."
+  },
+  {
+   "front": "What is the displacement of the topmost point of a rolling disc of radius $R$ in half a rotation?",
+   "back": "$R\\sqrt{\\pi^2 + 4}$ (horizontal $\\pi R$, vertical $2R$)."
+  },
+  {
+   "front": "What is the ratio $K_{\\text{rot}} / K_{\\text{total}}$ for a rolling solid sphere and a rolling hollow sphere?",
+   "back": "**$2/7$** for a solid sphere ($k^2/R^2 = 2/5$) and **$2/5$** for a hollow sphere ($k^2/R^2 = 2/3$)."
+  },
+  {
+   "front": "Which way does static friction act when a sphere rolls UP a rough incline?",
+   "back": "**Up the incline** (same as when rolling down), to reduce $\\omega$ in step with $v$."
+  },
+  {
+   "front": "A disc rolls up a smooth incline with speed $v_0$. What maximum height does it reach?",
+   "back": "$\\dfrac{v_0^2}{2g}$. On a smooth incline $\\tau = 0$, so $\\omega$ stays constant and rotational KE cannot convert to $mgh$."
+  },
+  {
+   "front": "At what height $h$ above the centre must a horizontal force $F$ pull a rolling body so that static friction is zero?",
+   "back": "$h = \\dfrac{k^2}{R}$ (for a solid sphere, $\\frac{2}{5}R$; for a disc, $\\frac{1}{2}R$; for a ring, $R$)."
+  },
+  {
+   "front": "A hoop spinning at $\\omega_0$ is placed gently on a rough floor. What is its final rolling speed?",
+   "back": "$v_f = \\dfrac{\\omega_0 R}{2}$ (from $v_f = \\dfrac{\\omega_0 R}{1 + R^2/k^2}$ with $k^2 = R^2$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Centre of Mass of Discrete & Composite Systems",
+   "section": "rigid-body-and-com-discrete",
+   "match": [
+    "position.*cent(re|er) of mass",
+    "distance of (the )?cent(re|er) of mass",
+    "coordinates of (the )?cent(re|er) of mass",
+    "cent(re|er) of mass of (this|the) system"
+   ]
+  },
+  {
+   "label": "Centre of Mass of Continuous Bodies & Cavities",
+   "section": "centre-of-mass-continuous",
+   "match": [
+    "semi-?circular wire",
+    "quarter disc",
+    "solid hemisphere",
+    "solid uniform cone",
+    "centroid of the remaining",
+    "remaining (portion|disc).*cent(re|er) of mass",
+    "cent(re|er) of mass.*remaining (portion|disc)",
+    "(linear|non-uniform).*mass density.*cent(re|er) of mass",
+    "cent(re|er) of mass.*mass per unit area"
+   ]
+  },
+  {
+   "label": "Motion of COM & Linear Momentum Conservation",
+   "section": "motion-of-com-momentum",
+   "match": [
+    "speed of cent(re|er) of mass",
+    "acceleration of (the )?cent(re|er) of mass",
+    "distance traversed by the cent(re|er) of mass",
+    "cent(re|er) of mass of the system shifts",
+    "keep the (position of )?cent(re|er) of mass",
+    "fire cracker.*explodes",
+    "bullet.*embedded",
+    "gravity free space.*stone"
+   ]
+  },
+  {
+   "label": "Rotational Kinematics & Angular Acceleration",
+   "section": "vector-product-rotational-kinematics",
+   "match": [
+    "(theta|θ)\\(t\\)",
+    "uniform angular acceleration",
+    "angular acceleration of.*rad\\s*s",
+    "net acceleration.*angular acceleration",
+    "number of rotations.*before",
+    "direction of motion is reversed",
+    "rpm.*rest"
+   ]
+  },
+  {
+   "label": "Torque (Moment of Force)",
+   "section": "torque-and-couple",
+   "match": [
+    "torque.*about (the )?origin",
+    "torque about (the )?point",
+    "magnitude of torque",
+    "torque of a force",
+    "torque on a particle",
+    "expression for torque"
+   ]
+  },
+  {
+   "label": "Angular Momentum of a Particle & Orbital Motion",
+   "section": "angular-momentum-particle",
+   "match": [
+    "angular momentum of (the |a )?(particle|body|planet|satellite|square)",
+    "angular momentum.*about (the )?(origin|starting point|point of projection|sun|center)",
+    "areal velocity",
+    "elliptical orbit",
+    "nearest point.*farthest",
+    "minimum and maximum distances.*planet"
+   ]
+  },
+  {
+   "label": "Equilibrium of Rigid Bodies, Moments & Toppling",
+   "section": "equilibrium-rigid-body",
+   "match": [
+    "(leans|leaning) against a (smooth|frictionless).*wall",
+    "(balanced|equilibrium).*knife edge",
+    "metre scale.*balanced",
+    "(rod|system) is in equilibrium",
+    "centre of gravity",
+    "total torque about O is zero",
+    "topple before moving"
+   ]
+  },
+  {
+   "label": "Moment of Inertia & Radius of Gyration",
+   "section": "moment-of-inertia-basics",
+   "match": [
+    "radius of gyration",
+    "moment of inertia.*(thin rod|thin uniform rod|semicircular ring|hollow icecream cone|equilateral hexagon|cross shape|cube of maximum)",
+    "(mass per unit area|linear mass density|density varying).*moment of inertia",
+    "ratio of (their )?moments of inertia"
+   ]
+  },
+  {
+   "label": "Axes Theorems, Composite Bodies & Cavities (MI)",
+   "section": "axes-theorems-composite-cavities",
+   "match": [
+    "about (any |its )?tangent",
+    "parallel to.*axis",
+    "passing through (one of its ends|one of the corner|its edge)",
+    "moment of inertia of the remaining",
+    "cut out from the lamina",
+    "(hole|part).*removed.*moment of inertia",
+    "spherical shells.*XX",
+    "badminton racket",
+    "welded symmetrically",
+    "I_x.*I_y.*I_z"
+   ]
+  },
+  {
+   "label": "Rotational Dynamics: Torque, Pulleys & Falling Rods",
+   "section": "rotational-dynamics-fixed-axis",
+   "match": [
+    "constant torque.*turns",
+    "string.*wrapped.*pulley|cord is wound|rope is wound",
+    "pivoted.*(horizontal|end).*released|hinged at end",
+    "rotational kinetic energy.*\\d+",
+    "power is delivered by the applied torque",
+    "torsional constant",
+    "oscillate.*time period"
+   ]
+  },
+  {
+   "label": "Conservation of Angular Momentum & Disc Coupling",
+   "section": "angular-momentum-conservation",
+   "match": [
+    "brought (in|into) contact face to face",
+    "(kept|dropped|droped|placed) gently.*(disc|co-?axially)",
+    "attached gently to the opposite ends",
+    "suddenly coupled to the same shaft",
+    "(stretches|stretching) out his hands",
+    "shrinks to.*original volume|twice its present radius|duration of the day",
+    "beads.*free to slide",
+    "(moves|walks) along.*(platform|diameter|rim)"
+   ]
+  },
+  {
+   "label": "Rotational Collisions & Angular Impulse",
+   "section": "rotational-collisions",
+   "match": [
+    "hits at one end of the rod",
+    "collides with one end of the rod",
+    "hits the rod at its bottom",
+    "collides with a uniform vertical rod",
+    "stick to the bar after collision",
+    "hits the bump"
+   ]
+  },
+  {
+   "label": "Pure Rolling Kinematics & Kinetic Energy",
+   "section": "rolling-kinematics-energy",
+   "match": [
+    "ratio of.*(rotational|linear) kinetic energy.*(total|rotational) kinetic energy",
+    "rolls along a horizontal floor.*work done",
+    "completes half of its rotation.*displacement",
+    "rolling.*ratio of angular momentum.*total energy",
+    "rolling with angular speed.*origin"
+   ]
+  },
+  {
+   "label": "Rolling on Inclines & Driven Rolling Dynamics",
+   "section": "rolling-dynamics-inclines",
+   "match": [
+    "rolls (up|along|down) an inclined",
+    "roll up.*inclined plane",
+    "approach an incline.*roll",
+    "rolls up the curved path.*maximum height",
+    "inclined smooth surface.*maximum height",
+    "tangentially at the highest point.*rolling without slipping",
+    "pulled.*rolling without slipping",
+    "frictional force acting between the cylinder and the inclined plane"
+   ]
+  },
+  {
+   "label": "Rolling with Slipping",
+   "section": "rolling-with-slipping",
+   "match": [
+    "slipping on a rough horizontal",
+    "time taken.*to start rolling",
+    "when it c(ea|a)ses to slip"
+   ]
+  }
+ ]
+}

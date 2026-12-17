@@ -1,0 +1,2364 @@
+{
+ "chapterId": "haloalkanes_and_haloarenes",
+ "name": "Haloalkanes and Haloarenes",
+ "subject": "Chemistry",
+ "cls": "Class12",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Chemistry Class 12, Part II, Chapter 6 (Unit 10 in pre-2023 editions)",
+ "intro": "Haloalkanes and haloarenes form the foundation of functional-group organic chemistry, connecting aliphatic and aromatic hydrocarbons to alcohols, amines, ethers, and organometallic reagents. Because the C–X bond undergoes competing nucleophilic substitution (SN1/SN2) and beta-elimination (E1/E2) pathways alongside stereochemical inversion or racemisation, this chapter is one of the highest-yield topics for multi-step conversions and mechanism-based questions in both JEE Main and NEET.",
+ "readMinutes": 60,
+ "sections": [
+  {
+   "id": "classification-and-nomenclature",
+   "title": "Classification and Nomenclature of Halogen Derivatives",
+   "summary": "Classifying haloalkanes and haloarenes by halogen count, carbon hybridisation, and IUPAC naming.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Replacing one or more hydrogen atoms in an aliphatic or aromatic hydrocarbon with halogen atoms ($\\text{F, Cl, Br, I}$) gives **haloalkanes** (alkyl halides) or **haloarenes** (aryl halides). In haloalkanes, the halogen is bonded to an ==$sp^3$-hybridised carbon==; in haloarenes, it is bonded directly to an ==$sp^2$-hybridised carbon== of an aromatic ring."
+    },
+    {
+     "type": "panels",
+     "title": "Classification by number of halogen atoms",
+     "items": [
+      {
+       "title": "Monohalogen",
+       "points": [
+        "One halogen atom: $\\text{C}_2\\text{H}_5\\text{Cl}$, $\\text{C}_6\\text{H}_5\\text{Br}$",
+        "Further split by carbon hybridisation and degree"
+       ],
+       "icon": "atom",
+       "color": "sky"
+      },
+      {
+       "title": "Dihalogen",
+       "points": [
+        "Two halogen atoms: $\\text{CH}_2\\text{Cl}_2$, $\\text{BrCH}_2\\text{CH}_2\\text{Br}$",
+        "Includes geminal, vicinal, and $\\alpha,\\omega$-dihalides"
+       ],
+       "icon": "flask",
+       "color": "mint"
+      },
+      {
+       "title": "Polyhalogen",
+       "points": [
+        "Three or more halogens: $\\text{CHCl}_3$, $\\text{CHI}_3$, $\\text{CCl}_4$",
+        "Used as solvents, antiseptics, and refrigerants"
+       ],
+       "icon": "droplet",
+       "color": "lilac"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Geminal dihalides (Alkylidene)",
+      "points": [
+       "Both halogen atoms on the **same carbon**",
+       "Example: $\\text{CH}_3\\text{CHCl}_2$ (ethylidene chloride, 1,1-dichloroethane)",
+       "Formed by adding $2\\text{ HX}$ to a terminal alkyne"
+      ]
+     },
+     "right": {
+      "title": "Vicinal dihalides (Alkylene)",
+      "points": [
+       "Halogen atoms on **adjacent carbons**",
+       "Example: $\\text{ClCH}_2\\text{CH}_2\\text{Cl}$ (ethylene dichloride, 1,2-dichloroethane)",
+       "Formed by adding $\\text{X}_2$ to an alkene"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "When the two halogens sit on the two terminal carbons of a chain (separated by one or more $-\\text{CH}_2-$ groups), the compound is an **$\\alpha,\\omega$-dihalide**, such as $\\text{Br(CH}_2)_3\\text{Br}$ (1,3-dibromopropane)."
+    },
+    {
+     "type": "table",
+     "caption": "Classification by hybridisation of the carbon bonded to halogen (X)",
+     "head": [
+      "Class",
+      "Hybridisation of C–X",
+      "General feature",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Alkyl halide ($1^\\circ, 2^\\circ, 3^\\circ$)",
+       "$sp^3$",
+       "$\\text{X}$ on saturated carbon ($\\text{R–X}$)",
+       "$\\text{CH}_3\\text{CH}_2\\text{Cl}$ ($1^\\circ$), $(\\text{CH}_3)_3\\text{CBr}$ ($3^\\circ$)"
+      ],
+      [
+       "Allylic halide",
+       "$sp^3$",
+       "$\\text{X}$ on $sp^3$ C next to $\\text{C=C}$",
+       "$\\text{CH}_2\\text{=CH–CH}_2\\text{Cl}$ (allyl chloride), 3-bromocyclohexene"
+      ],
+      [
+       "Benzylic halide",
+       "$sp^3$",
+       "$\\text{X}$ on $sp^3$ C attached to aryl ring",
+       "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$ ($1^\\circ$), $\\text{C}_6\\text{H}_5\\text{CH(Br)CH}_3$ ($2^\\circ$), $\\text{C}_6\\text{H}_5\\text{C(Cl)(CH}_3)_2$ ($3^\\circ$)"
+      ],
+      [
+       "Propargylic halide",
+       "$sp^3$",
+       "$\\text{X}$ on $sp^3$ C next to $\\text{C}\\equiv\\text{C}$",
+       "$\\text{HC}\\equiv\\text{C–CH}_2\\text{Br}$"
+      ],
+      [
+       "Vinylic halide",
+       "$sp^2$",
+       "$\\text{X}$ directly on $\\text{C=C}$ carbon",
+       "$\\text{CH}_2\\text{=CH–Cl}$ (vinyl chloride), 1-bromocyclohexene"
+      ],
+      [
+       "Aryl halide",
+       "$sp^2$",
+       "$\\text{X}$ directly on aromatic ring carbon",
+       "$\\text{C}_6\\text{H}_5\\text{Br}$ (bromobenzene)"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"232\" height=\"142\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#4f46e5\" stroke-width=\"1.5\"/><text x=\"128\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">sp³ C–X Classes</text><text x=\"24\" y=\"58\" font-size=\"14\" fill=\"#0f172a\">Alkyl: CH₃–CH₂–X</text><text x=\"24\" y=\"84\" font-size=\"14\" fill=\"#0f172a\">Allylic: CH₂=CH–CH₂–X</text><text x=\"24\" y=\"110\" font-size=\"14\" fill=\"#0f172a\">Benzylic: Ph–CH₂–X</text><text x=\"24\" y=\"136\" font-size=\"14\" fill=\"#64748b\">Propargylic: HC≡C–CH₂–X</text><rect x=\"256\" y=\"12\" width=\"232\" height=\"142\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1.5\"/><text x=\"372\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">sp² C–X Classes</text><text x=\"268\" y=\"68\" font-size=\"14\" fill=\"#0f172a\">Vinylic: CH₂=CH–X</text><text x=\"268\" y=\"96\" font-size=\"14\" fill=\"#64748b\">(X directly on C=C)</text><text x=\"268\" y=\"126\" font-size=\"14\" fill=\"#0f172a\">Aryl: Ph–X (on ring)</text><rect x=\"12\" y=\"168\" width=\"476\" height=\"68\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"250\" y=\"190\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Dihalides: Geminal vs Vicinal</text><text x=\"24\" y=\"218\" font-size=\"14\" fill=\"#0f172a\">Geminal (same C): CH₃–CHCl₂</text><text x=\"258\" y=\"218\" font-size=\"14\" fill=\"#0f172a\">Vicinal (adj. C): ClCH₂–CH₂Cl</text></svg>",
+     "caption": "Structural comparison of sp³ vs sp² C–X classes and geminal vs vicinal dihalides.",
+     "alt": "Diagram comparing sp3 C-X halides (alkyl, allylic, benzylic, propargylic), sp2 C-X halides (vinylic, aryl), and geminal versus vicinal dihalides."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Allyl vs Vinyl hybridisation trap",
+     "text": "Students often think allyl chloride ($\\text{CH}_2\\text{=CH–CH}_2\\text{Cl}$) has an $sp^2$ $\\text{C–Cl}$ bond because the molecule contains a double bond. In fact, chlorine sits on the terminal $sp^3$ carbon **next to** the double bond. Only **vinyl chloride** ($\\text{CH}_2\\text{=CH–Cl}$) has an $sp^2$ $\\text{C–Cl}$ bond."
+    },
+    {
+     "type": "text",
+     "text": "**Common names** use *n-*, *iso-*, *sec-*, *tert-*, and *neo-* prefixes for alkyl groups, and *ortho-* (*o-*), *meta-* (*m-*), *para-* (*p-*) for disubstituted arenes. Polyhalomethanes have special names: $\\text{CH}_2\\text{Cl}_2$ (methylene chloride), $\\text{CHCl}_3$ (chloroform), $\\text{CHBr}_3$ (bromoform), and $\\text{CCl}_4$ (carbon tetrachloride); side-chain toluene chlorides are **benzyl chloride** ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$), **benzal chloride** ($\\text{C}_6\\text{H}_5\\text{CHCl}_2$), and **benzotrichloride** ($\\text{C}_6\\text{H}_5\\text{CCl}_3$)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "IUPAC numbering priority",
+     "text": "Halogen substituents are always written as **prefixes** (fluoro-, chloro-, bromo-, iodo-) with the same priority as alkyl groups. However, ==a double or triple bond always gets priority== over a halogen when numbering the parent chain. When substituents give the same locant set from both ends, the substituent cited first **alphabetically** gets the lower number (e.g. $\\text{CH}_3\\text{CH(Cl)CH(Br)CH}_3$ is **2-bromo-3-chlorobutane**, not 3-bromo-2-chlorobutane)."
+    },
+    {
+     "type": "table",
+     "caption": "Representative NCERT Table 6.1 common and IUPAC names",
+     "head": [
+      "Structure",
+      "Common name",
+      "IUPAC name"
+     ],
+     "rows": [
+      [
+       "$\\text{CH}_3\\text{CH(Cl)CH}_2\\text{CH}_3$",
+       "*sec*-Butyl chloride",
+       "2-Chlorobutane"
+      ],
+      [
+       "$(\\text{CH}_3)_3\\text{CCH}_2\\text{Br}$",
+       "*neo*-Pentyl bromide",
+       "1-Bromo-2,2-dimethylpropane"
+      ],
+      [
+       "$\\text{CH}_3\\text{CH(Br)CH(CH}_3)_2$",
+       "—",
+       "2-Bromo-3-methylbutane"
+      ],
+      [
+       "$\\text{CH}_3\\text{CH=CHCH(Br)CH}_3$",
+       "—",
+       "4-Bromopent-2-ene"
+      ],
+      [
+       "$p\\text{-ClC}_6\\text{H}_4\\text{CH}_3$",
+       "*p*-Chlorotoluene",
+       "1-Chloro-4-methylbenzene"
+      ],
+      [
+       "$\\text{CH}_2\\text{=CH–CH}_2\\text{Br}$",
+       "Allyl bromide",
+       "3-Bromoprop-1-ene"
+      ],
+      [
+       "$1,3,5\\text{-Br}_3\\text{C}_6\\text{H}_3$",
+       "*sym*-Tribromobenzene",
+       "1,3,5-Tribromobenzene"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Classification and IUPAC naming",
+     "question": "Classify $\\text{CH}_3\\text{CH=CH–CH(Br)CH}_3$ by C–X hybridisation and write its IUPAC name.",
+     "steps": [
+      "The $\\text{C–Br}$ carbon is bonded to four single-bonded groups ($-\\text{CH=}$, $-\\text{CH}_3$, $-\\text{H}$, $-\\text{Br}$), so it is $sp^3$ hybridised and sits adjacent to a $\\text{C=C}$ double bond: it is a $2^\\circ$ **allylic halide**.",
+      "Number the 5-carbon chain to give the double bond the lowest locant: $\\text{C}1$ is at the left $\\text{CH}_3$, giving $\\text{C=C}$ at C2–C3 and $-\\text{Br}$ at C4 (numbering from the right gives $\\text{C=C}$ at C3–C4, which is higher)."
+     ],
+     "answer": "Secondary ($2^\\circ$) **allylic halide**; IUPAC name: **4-bromopent-2-ene**."
+    }
+   ]
+  },
+  {
+   "id": "nature-of-cx-bond",
+   "title": "Nature of the C–X Bond",
+   "summary": "Polarity, bond length, bond enthalpy, the CH₃Cl vs CH₃F dipole anomaly, and sp² vs sp³ C–X.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Halogens are more electronegative than carbon ($\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$), so the $\\text{C–X}$ bond is **polarised**: carbon carries a partial positive charge ($\\delta+$) and halogen carries a partial negative charge ($\\delta-$). This polarity makes the carbon susceptible to nucleophilic attack."
+    },
+    {
+     "type": "text",
+     "text": "Descending Group 17 from $\\text{F}$ to $\\text{I}$, atomic size increases steeply. Consequently, the ==$\\text{C–X}$ bond length increases== and the ==bond dissociation enthalpy decreases== ($\\text{C–F} > \\text{C–Cl} > \\text{C–Br} > \\text{C–I}$)."
+    },
+    {
+     "type": "table",
+     "caption": "NCERT Table 6.2: C–X bond lengths, bond enthalpies, and dipole moments of CH₃X",
+     "head": [
+      "Bond / Molecule",
+      "Bond length (pm)",
+      "Bond enthalpy (kJ/mol)",
+      "Dipole moment (D)"
+     ],
+     "rows": [
+      [
+       "$\\text{CH}_3\\text{–F}$",
+       "139",
+       "452",
+       "1.847"
+      ],
+      [
+       "$\\text{CH}_3\\text{–Cl}$",
+       "178",
+       "351",
+       "1.860"
+      ],
+      [
+       "$\\text{CH}_3\\text{–Br}$",
+       "193",
+       "293",
+       "1.830"
+      ],
+      [
+       "$\\text{CH}_3\\text{–I}$",
+       "214",
+       "234",
+       "1.636"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Dipole moment anomaly: CH₃Cl > CH₃F",
+     "text": "Even though fluorine is more electronegative than chlorine, $\\text{CH}_3\\text{Cl}$ ($1.860\\text{ D}$) has a slightly **higher** dipole moment than $\\text{CH}_3\\text{F}$ ($1.847\\text{ D}$). Since $\\mu = q \\times d$, the much shorter $\\text{C–F}$ bond length ($139\\text{ pm}$ vs $178\\text{ pm}$) outweighs fluorine's higher electronegativity. Order: ==$\\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{F} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I}$==."
+    },
+    {
+     "type": "formula",
+     "label": "Polyhalomethane dipole moment order",
+     "tex": "\\text{CH}_3\\text{Cl}\\ (1.86\\text{ D}) > \\text{CH}_2\\text{Cl}_2\\ (1.60\\text{ D}) > \\text{CHCl}_3\\ (1.04\\text{ D}) > \\text{CCl}_4\\ (0\\text{ D})",
+     "note": "In symmetrical tetrahedral $\\text{CCl}_4$, the four $\\text{C–Cl}$ bond dipoles cancel out completely ($\\mu = 0$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Haloalkane ($sp^3$ C–Cl)",
+      "points": [
+       "Pure single $\\text{C–Cl}$ bond; length $\\approx 177\\text{ pm}$",
+       "Higher dipole moment (cyclohexyl chloride $\\approx 2.1\\text{ D}$)",
+       "Readily undergoes nucleophilic substitution"
+      ]
+     },
+     "right": {
+      "title": "Haloarene ($sp^2$ C–Cl)",
+      "points": [
+       "Resonance gives partial $\\text{C=Cl}^+$ double-bond character; length $\\approx 169\\text{ pm}$",
+       "Lower dipole moment (chlorobenzene $= 1.69\\text{ D}$): $sp^2$ $\\text{C}$ is more electronegative (reducing $\\text{C}\\rightarrow\\text{Cl}$ polarity) and $+R$ resonance opposes the $\\text{C–Cl}$ dipole while shortening the bond",
+       "Very unreactive toward nucleophiles (see Haloarenes: Low Reactivity and Nucleophilic Aromatic Substitution)"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 510 235\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"128\" y=\"24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">CH₃X Trends (F → I)</text><line x1=\"36\" y1=\"168\" x2=\"220\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"42\" x2=\"36\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"1.5\"/><polyline points=\"56,142 104,116 152,96 200,74\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\"/><polyline points=\"56,64 104,96 152,122 200,148\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"56\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">F</text><text x=\"104\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cl</text><text x=\"152\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Br</text><text x=\"200\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">I</text><text x=\"20\" y=\"218\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">Length ↑</text><text x=\"104\" y=\"218\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">Bond enthalpy ↓</text><rect x=\"254\" y=\"16\" width=\"244\" height=\"96\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"376\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#d97706\">Dipole Anomaly (μ = q × d)</text><text x=\"266\" y=\"66\" font-size=\"14\" fill=\"#0f172a\">CH₃Cl (1.86 D) &gt; CH₃F (1.85 D)</text><text x=\"266\" y=\"94\" font-size=\"14\" fill=\"#64748b\">Short C–F (139 pm) lowers q × d</text><rect x=\"254\" y=\"126\" width=\"244\" height=\"96\" rx=\"8\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"376\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0284c7\">sp² vs sp³ C–Cl</text><text x=\"266\" y=\"176\" font-size=\"14\" fill=\"#0f172a\">Ph–Cl: 169 pm, μ = 1.69 D</text><text x=\"266\" y=\"204\" font-size=\"14\" fill=\"#0f172a\">R–Cl: 177 pm, μ ≈ 2.1 D</text></svg>",
+     "caption": "C–X bond length and enthalpy trends, the CH₃Cl vs CH₃F dipole anomaly, and sp² vs sp³ C–Cl comparison.",
+     "alt": "Chart showing C-X bond length increasing and bond enthalpy decreasing from F to I, alongside the CH3Cl > CH3F dipole moment anomaly and chlorobenzene versus chloroalkane C-Cl bond parameters."
+    },
+    {
+     "type": "example",
+     "title": "Ranking bond polarity and dipole moment",
+     "question": "Arrange $\\text{CH}_3\\text{F}, \\text{CH}_3\\text{Cl}, \\text{CH}_2\\text{Cl}_2, \\text{CCl}_4$ in increasing order of dipole moment.",
+     "steps": [
+      "$\\text{CCl}_4$ is symmetric tetrahedral, so its bond dipoles cancel ($\\mu = 0\\text{ D}$).",
+      "In $\\text{CH}_2\\text{Cl}_2$, two $\\text{C–Cl}$ dipoles add at a tetrahedral angle ($1.60\\text{ D}$), less than a single $\\text{C–Cl}$ dipole in $\\text{CH}_3\\text{Cl}$ ($1.86\\text{ D}$).",
+      "Between $\\text{CH}_3\\text{F}$ ($1.847\\text{ D}$) and $\\text{CH}_3\\text{Cl}$ ($1.860\\text{ D}$), $\\text{CH}_3\\text{Cl}$ is slightly higher due to longer bond length."
+     ],
+     "answer": "$\\text{CCl}_4 < \\text{CH}_2\\text{Cl}_2 < \\text{CH}_3\\text{F} < \\text{CH}_3\\text{Cl}$"
+    }
+   ]
+  },
+  {
+   "id": "prep-haloalkanes-alcohols",
+   "title": "Preparation of Haloalkanes from Alcohols",
+   "summary": "Converting ROH to R–X using HX (Lucas/Groove), phosphorus halides, and SOCl₂ (Darzen's SNi vs SN2).",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Alcohols are the most versatile starting materials for haloalkanes because the poor leaving group $-\\text{OH}$ is converted into a good leaving group ($-\\text{OH}_2^+$, $-\\text{OPX}_2$, or $-\\text{OSOCl}$) before substitution."
+    },
+    {
+     "type": "formula",
+     "label": "Groove's process (ROH + HCl)",
+     "tex": "\\text{R–OH} + \\text{HCl} \\xrightarrow{\\text{anhyd. ZnCl}_2} \\text{R–Cl} + \\text{H}_2\\text{O}",
+     "note": "$1^\\circ$ and $2^\\circ$ alcohols require anhydrous $\\text{ZnCl}_2$ (Lewis acid); $3^\\circ$ alcohols react immediately with conc. $\\text{HCl}$ at room temperature without $\\text{ZnCl}_2$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Lucas test and carbocation rearrangement",
+     "text": "**Lucas reagent** is $\\text{conc. HCl} + \\text{anhyd. ZnCl}_2$. Alcohol reactivity follows $3^\\circ > 2^\\circ > 1^\\circ$ (instant turbidity for $3^\\circ$, ~5 min for $2^\\circ$, none at room temp for $1^\\circ$), while halogen acid reactivity is $\\text{HI} > \\text{HBr} > \\text{HCl}$. Because $2^\\circ$ and $3^\\circ$ alcohols react via **carbocations**, ==1,2-hydride or 1,2-methyl shifts== occur whenever a more stable carbocation can form (e.g. neopentyl alcohol + $\\text{HBr}$ gives 2-bromo-2-methylbutane)."
+    },
+    {
+     "type": "text",
+     "text": "For alkyl bromides, $\\text{HBr}$ is generated *in situ* by refluxing $\\text{ROH}$ with $\\text{NaBr} + \\text{H}_2\\text{SO}_4$. For alkyl iodides, $\\text{KI}$ is warmed with **$95\\%\\ \\text{H}_3\\text{PO}_4$**—never conc. $\\text{H}_2\\text{SO}_4$, because $\\text{H}_2\\text{SO}_4$ oxidises $\\text{HI}$ to $\\text{I}_2$."
+    },
+    {
+     "type": "table",
+     "caption": "Reagents converting alcohols (ROH) to haloalkanes (R–X)",
+     "head": [
+      "Reagent",
+      "Main product",
+      "Byproducts",
+      "Key note"
+     ],
+     "rows": [
+      [
+       "$\\text{PCl}_3$ ($3\\text{ROH}$)",
+       "$3\\text{RCl}$",
+       "$\\text{H}_3\\text{PO}_3$ (phosphorous acid)",
+       "Clean for $1^\\circ/2^\\circ$ alcohols"
+      ],
+      [
+       "$\\text{PCl}_5$ ($\\text{ROH}$)",
+       "$\\text{RCl}$",
+       "$\\text{POCl}_3 + \\text{HCl}$",
+       "Fumes of $\\text{HCl}$ evolve"
+      ],
+      [
+       "Red $\\text{P} + \\text{Br}_2$ or $\\text{I}_2$",
+       "$\\text{RBr}$ or $\\text{RI}$",
+       "$\\text{H}_3\\text{PO}_3$",
+       "$\\text{PBr}_3/\\text{PI}_3$ formed *in situ*"
+      ],
+      [
+       "$\\text{SOCl}_2$ (Darzen's)",
+       "$\\text{RCl}$",
+       "$\\text{SO}_2(\\text{g}) + \\text{HCl}(\\text{g})$",
+       "Best method; gases escape"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Darzen's stereochemistry: SNi vs SN2",
+     "text": "Reaction of a chiral alcohol with $\\text{SOCl}_2$ **neat or in ether** proceeds via an **$\\text{S}_\\text{N}\\text{i}$** mechanism (internal return of $\\text{Cl}$ from the chlorosulphite ester), giving ==retention of configuration==. Adding **pyridine** traps $\\text{HCl}$ to release free $\\text{Cl}^-$, switching the path to **$\\text{S}_\\text{N}2$** with ==inversion of configuration==."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"232\" height=\"196\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"128\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Darzen's Neat / Ether (SNi)</text><text x=\"24\" y=\"64\" font-size=\"14\" fill=\"#0f172a\">R*–OH + SOCl₂</text><line x1=\"128\" y1=\"74\" x2=\"128\" y2=\"100\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"123,98 133,98 128,106\" fill=\"#059669\"/><text x=\"24\" y=\"126\" font-size=\"14\" fill=\"#0f172a\">R*–O–S(=O)Cl (front-side Cl)</text><text x=\"24\" y=\"158\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">→ R*–Cl (Retention)</text><text x=\"24\" y=\"186\" font-size=\"14\" fill=\"#64748b\">+ SO₂↑ + HCl↑</text><rect x=\"256\" y=\"12\" width=\"232\" height=\"196\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"372\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#7c3aed\">With Pyridine (SN2)</text><text x=\"268\" y=\"64\" font-size=\"14\" fill=\"#0f172a\">R*–OH + SOCl₂ + Py</text><line x1=\"372\" y1=\"74\" x2=\"372\" y2=\"100\" stroke=\"#7c3aed\" stroke-width=\"2\"/><polygon points=\"367,98 377,98 372,106\" fill=\"#7c3aed\"/><text x=\"268\" y=\"126\" font-size=\"14\" fill=\"#0f172a\">R*–O–S(=O)Cl + Cl⁻ (backside)</text><text x=\"268\" y=\"158\" font-size=\"14\" font-weight=\"bold\" fill=\"#7c3aed\">→ Cl–R* (Inversion)</text><text x=\"268\" y=\"186\" font-size=\"14\" fill=\"#64748b\">+ SO₂↑ + Py·H⁺Cl⁻</text></svg>",
+     "caption": "Darzen's process stereochemistry: SNi retention (neat/ether) versus SN2 inversion (with pyridine).",
+     "alt": "Comparison of Darzen's process with thionyl chloride: neat or in ether gives SNi retention via chlorosulphite ester, while adding pyridine gives SN2 inversion via backside attack by chloride."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "**Phenols cannot** be converted into aryl halides using $\\text{HX}$, $\\text{PCl}_3$, $\\text{PCl}_5$, or $\\text{SOCl}_2$ because the $\\text{C–O}$ bond in phenol has **partial double-bond character** due to resonance and is too strong to cleave."
+    },
+    {
+     "type": "example",
+     "title": "Grignard addition followed by Lucas reaction",
+     "question": "A ketone $\\text{C}_8\\text{H}_8\\text{O}$ reacts with $\\text{C}_2\\text{H}_5\\text{MgBr}$ followed by hydrolysis to give alcohol **A**, which gives instant turbidity with Lucas reagent to form **B** ($\\text{C}_{10}\\text{H}_{13}\\text{Cl}$). Identify **B**.",
+     "steps": [
+      "$\\text{C}_8\\text{H}_8\\text{O}$ with a benzene ring and carbonyl is acetophenone, $\\text{C}_6\\text{H}_5\\text{COCH}_3$.",
+      "Addition of $\\text{C}_2\\text{H}_5\\text{MgBr}$ and $\\text{H}_3\\text{O}^+$ yields a $3^\\circ$ alcohol **A**: 2-phenylbutan-2-ol, $\\text{C}_6\\text{H}_5\\text{C(OH)(CH}_3)\\text{C}_2\\text{H}_5$.",
+      "Instant Lucas reaction replaces $-\\text{OH}$ with $-\\text{Cl}$ via the stable $3^\\circ$ benzylic carbocation."
+     ],
+     "answer": "**B** is **2-chloro-2-phenylbutane**, $\\text{C}_6\\text{H}_5\\text{C(Cl)(CH}_3)\\text{C}_2\\text{H}_5$."
+    }
+   ]
+  },
+  {
+   "id": "prep-haloalkanes-hydrocarbons-exchange",
+   "title": "Preparation from Hydrocarbons and Halogen Exchange",
+   "summary": "Free-radical halogenation, HX and X₂/HOX addition to alkenes, Finkelstein, Swarts, and Hunsdiecker.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Free-radical halogenation** of alkanes with $\\text{Cl}_2$ or $\\text{Br}_2$ under UV light ($h\\nu$) or heat proceeds via initiation, propagation, and termination, giving a mixture of mono- and polyhaloalkanes (hence unsuitable for preparing a single pure haloalkane in the lab). Reactivity order is $\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$; direct iodination is reversible and needs an oxidant ($\\text{HIO}_3$ or $\\text{HNO}_3$) to destroy $\\text{HI}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Reactivity vs Selectivity (Br₂ vs Cl₂)",
+     "text": "$\\text{Br}_2$ is far less reactive than $\\text{Cl}_2$ and therefore ==highly selective==: relative abstraction rates at $3^\\circ : 2^\\circ : 1^\\circ$ $\\text{C–H}$ are roughly **$1600 : 82 : 1$** for $\\text{Br}_2$ (e.g. isobutane $+\\ \\text{Br}_2/125^\\circ\\text{C} \\rightarrow$ *tert*-butyl bromide as major product) versus **$5 : 3.8 : 1$** for $\\text{Cl}_2$. For allylic or benzylic radical bromination, use **NBS** (*N*-bromosuccinimide, Wohl–Ziegler reaction); for allylic chlorination, use $\\text{Cl}_2$ at $773\\text{ K}$ or $\\text{SO}_2\\text{Cl}_2$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Counting monohalogenation isomers (structural vs stereoisomers)",
+     "text": "On monochlorination of $2$-methylbutane ($(\\text{CH}_3)_2\\text{CHCH}_2\\text{CH}_3$, NCERT Example 6.3), replacing the four distinct types of $\\text{H}$ gives **4 structural isomers**: $1$-chloro-$2$-methylbutane (chiral, $d/l$ pair), $2$-chloro-$2$-methylbutane (achiral), $2$-chloro-$3$-methylbutane (chiral, $d/l$ pair), and $1$-chloro-$3$-methylbutane (achiral) $\\rightarrow$ **6 total isomers** including enantiomers, and **4 fractions** on fractional distillation (enantiomers have identical b.p.)."
+    },
+    {
+     "type": "text",
+     "text": "**Electrophilic addition of $\\text{HX}$ to alkenes** follows **Markovnikov's rule** (the proton adds to form the more stable carbocation). Always check for ==1,2-hydride/methyl shifts or ring expansion== before the halide ion attacks."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Ionic HX addition (no peroxide)",
+      "points": [
+       "Works for $\\text{HCl, HBr, HI}$",
+       "Carbocation intermediate $\\rightarrow$ **Markovnikov** product",
+       "Rearrangements (1,2-shifts) occur"
+      ]
+     },
+     "right": {
+      "title": "Peroxide / Kharasch effect (ROOR)",
+      "points": [
+       "Works **only for $\\text{HBr}$** (both propagation steps exothermic; $\\text{HCl}$ fails at endothermic H-abstraction and $\\text{HI}$ fails at endothermic radical addition)",
+       "Free-radical chain $\\rightarrow$ **anti-Markovnikov** product",
+       "No carbocation, so no rearrangement"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "Adding $\\text{Br}_2$ in $\\text{CCl}_4$ to an alkene discharges the reddish-brown colour (test for unsaturation) via **anti-addition** through a **cyclic bromonium ion**, giving *trans*/*racemic* or *meso* vicinal dibromides. With $\\text{X}_2 + \\text{H}_2\\text{O}$ (or $\\text{HOX}$), the same cyclic halonium ion opens by water attacking the **more substituted carbon** (Markovnikov $-\\text{OH}$ regioselectivity) to give a **halohydrin**."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 540 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"252\" height=\"136\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#4f46e5\" stroke-width=\"1.5\"/><text x=\"138\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Cyclic Halonium Ion</text><text x=\"110\" y=\"64\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">R–CH</text><line x1=\"114\" y1=\"59\" x2=\"158\" y2=\"59\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"162\" y=\"64\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">CH₂</text><line x1=\"112\" y1=\"68\" x2=\"128\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"2\"/><line x1=\"160\" y1=\"68\" x2=\"144\" y2=\"86\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"136\" y=\"98\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">X⁺</text><text x=\"24\" y=\"120\" font-size=\"14\" fill=\"#0f172a\">H₂O attacks more subst. C</text><text x=\"24\" y=\"140\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">→ R–CH(OH)–CH₂X</text><rect x=\"276\" y=\"12\" width=\"252\" height=\"136\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"402\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#d97706\">Peroxide Effect (ROOR)</text><text x=\"292\" y=\"66\" font-size=\"14\" fill=\"#0f172a\">R–CH=CH₂ + HBr</text><text x=\"292\" y=\"94\" font-size=\"14\" font-weight=\"bold\" fill=\"#d97706\">→ R–CH₂–CH₂Br</text><text x=\"292\" y=\"126\" font-size=\"14\" fill=\"#64748b\">Only HBr! (HCl, HI fail)</text><rect x=\"12\" y=\"162\" width=\"516\" height=\"84\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"270\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Halogen Exchange &amp; Step-Down</text><text x=\"24\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">Finkelstein: R–X + NaI/acetone → R–I</text><text x=\"320\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">Swarts: R–X + AgF → R–F</text><text x=\"24\" y=\"234\" font-size=\"14\" fill=\"#0f172a\">Hunsdiecker (step-down, −1 C): RCOOAg + Br₂/CCl₄ → R–Br + CO₂↑</text></svg>",
+     "caption": "Cyclic halonium ion halohydrin regioselectivity, peroxide effect, and halogen exchange summary.",
+     "alt": "Diagram showing cyclic halonium ion opening by water at the more substituted carbon to give a halohydrin, anti-Markovnikov HBr peroxide addition, and Finkelstein and Swarts halogen exchange."
+    },
+    {
+     "type": "table",
+     "caption": "Named halogen-exchange and decarboxylative halogenation reactions",
+     "head": [
+      "Reaction",
+      "Reagents",
+      "Product",
+      "Driving force / feature"
+     ],
+     "rows": [
+      [
+       "**Finkelstein**",
+       "$\\text{R–Cl/Br} + \\text{NaI}$ in dry acetone",
+       "$\\text{R–I} + \\text{NaX}\\downarrow$",
+       "$\\text{NaCl}/\\text{NaBr}$ precipitates in acetone (Le Chatelier)"
+      ],
+      [
+       "**Swarts**",
+       "$\\text{R–Cl/Br} + \\text{AgF, Hg}_2\\text{F}_2, \\text{CoF}_2,\\text{ or SbF}_3$",
+       "$\\text{R–F}$",
+       "Best clean synthesis of alkyl fluorides"
+      ],
+      [
+       "**Hunsdiecker**",
+       "$\\text{RCOOAg} + \\text{Br}_2$ in $\\text{CCl}_4,\\ \\Delta$",
+       "$\\text{R–Br} + \\text{CO}_2\\uparrow + \\text{AgBr}\\downarrow$",
+       "Step-down by 1 carbon; radical mechanism"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Carbocation rearrangement vs halohydrin regioselectivity",
+     "question": "Predict the major product of: (a) $\\text{CH}_3\\text{CH=CHCH(CH}_3)_2 + \\text{HBr}$, (b) $\\text{CH}_3\\text{CH=CH}_2 + \\text{Cl}_2/\\text{H}_2\\text{O}$, and (c) $3$-phenylpropene $+\\ \\text{HBr}$.",
+     "steps": [
+      "(a) Protonation gives $2^\\circ$ carbocation $\\text{CH}_3\\text{CH}_2\\overset{+}{\\text{C}}\\text{HCH(CH}_3)_2$, which undergoes a 1,2-hydride shift to the more stable $3^\\circ$ carbocation $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\overset{+}{\\text{C}}(\\text{CH}_3)_2$; $\\text{Br}^-$ attacks to give 2-bromo-2-methylpentane.",
+      "(b) $\\text{Cl}_2 + \\text{H}_2\\text{O}$ forms $\\text{HOCl}$ and a cyclic chloronium ion on propene; $\\text{H}_2\\text{O}$ attacks the more substituted C2 carbon to give 1-chloropropan-2-ol.",
+      "(c) Protonation of $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH=CH}_2$ gives $\\text{C}_6\\text{H}_5\\text{CH}_2\\overset{+}{\\text{C}}\\text{HCH}_3$, which undergoes a 1,2-hydride shift to the resonance-stabilised $2^\\circ$ benzylic carbocation $\\text{C}_6\\text{H}_5\\overset{+}{\\text{C}}\\text{HCH}_2\\text{CH}_3$, yielding **1-bromo-1-phenylpropane** (a $2^\\circ$ chiral bromide)."
+     ],
+     "answer": "(a) **2-bromo-2-methylpentane**; (b) **1-chloropropan-2-ol** ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{Cl}$); (c) **1-bromo-1-phenylpropane**."
+    }
+   ]
+  },
+  {
+   "id": "preparation-of-haloarenes",
+   "title": "Preparation of Haloarenes",
+   "summary": "Electrophilic halogenation of arenes (ring vs side-chain) and diazonium salt routes (Sandmeyer, Gattermann, Balz–Schiemann).",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Electrophilic aromatic substitution (EAS)** of arenes with $\\text{Cl}_2$ or $\\text{Br}_2$ in the **dark** at room temperature in presence of a Lewis acid catalyst ($\\text{Fe}$, $\\text{FeX}_3$, or $\\text{AlCl}_3$) gives aryl chlorides or bromides. Toluene gives *o*- and *p*-chlorotoluene, easily separated by their large melting-point difference."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Limitations of F₂ and I₂ in direct EAS",
+     "text": "Direct **fluorination** is uncontrollably violent. Direct **iodination** is reversible, so an oxidising agent ($\\text{HNO}_3$ or $\\text{HIO}_4/\\text{HIO}_3$) must be added to oxidise $\\text{HI}$ back to $\\text{I}_2$ and drive the equilibrium forward."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Nuclear (ring) halogenation",
+      "points": [
+       "$\\text{Cl}_2/\\text{FeCl}_3$ in the **dark** (ionic EAS)",
+       "Substitutes on the aromatic ring (*o*/*p* to $-\\text{CH}_3$)",
+       "If a stronger *o*/*p*-director (e.g. $-\\text{OH}$) is *para* to $-\\text{CH}_3$, halogen enters *meta* to $-\\text{CH}_3$"
+      ]
+     },
+     "right": {
+      "title": "Side-chain halogenation",
+      "points": [
+       "$\\text{Cl}_2/h\\nu$ or $383\\text{ K}$ (free-radical)",
+       "Substitutes at the **benzylic** carbon ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$)",
+       "Excess $\\text{Cl}_2$ gives benzal chloride ($\\text{C}_6\\text{H}_5\\text{CHCl}_2$) and benzotrichloride ($\\text{C}_6\\text{H}_5\\text{CCl}_3$)"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "Pure haloarenes are best prepared from primary aromatic amines via **diazotisation**: treating $\\text{ArNH}_2$ with $\\text{NaNO}_2 + \\text{HX}$ at ==$273\\text{–}278\\text{ K}$ ($0\\text{–}5^\\circ\\text{C}$)== yields a benzene diazonium halide ($\\text{ArN}_2^+\\text{X}^-$)."
+    },
+    {
+     "type": "table",
+     "caption": "Haloarenes and aryl cyanides from benzene diazonium salts (ArN₂⁺X⁻)",
+     "head": [
+      "Reaction",
+      "Reagent",
+      "Product",
+      "Key exam point"
+     ],
+     "rows": [
+      [
+       "**Sandmeyer**",
+       "$\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$, $\\text{Cu}_2\\text{Br}_2/\\text{HBr}$, or $\\text{CuCN}/\\text{KCN}$",
+       "$\\text{ArCl}, \\text{ArBr}, \\text{ArCN} + \\text{N}_2\\uparrow$",
+       "Cannot make $\\text{ArF}$ or $\\text{ArI}$ directly"
+      ],
+      [
+       "**Gattermann**",
+       "$\\text{Cu}$ powder + $\\text{HCl}$ or $\\text{HBr}$",
+       "$\\text{ArCl}, \\text{ArBr} + \\text{N}_2\\uparrow$",
+       "Lower yield than Sandmeyer; cannot prepare $\\text{ArCN}$"
+      ],
+      [
+       "Iodination",
+       "Warm with aq. $\\text{KI}$",
+       "$\\text{ArI} + \\text{N}_2\\uparrow + \\text{KCl}$",
+       "No $\\text{Cu}$ catalyst required"
+      ],
+      [
+       "**Balz–Schiemann**",
+       "$\\text{HBF}_4$, then heat ($\\Delta$)",
+       "$\\text{ArF} + \\text{BF}_3 + \\text{N}_2\\uparrow$",
+       "Standard route to aryl fluorides"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 560 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"189\" y=\"14\" width=\"182\" height=\"44\" rx=\"8\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"280\" y=\"41\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0284c7\">ArN₂⁺X⁻ (273–278 K)</text><line x1=\"215\" y1=\"58\" x2=\"75\" y2=\"106\" stroke=\"#4f46e5\" stroke-width=\"2\"/><polygon points=\"70,108 80,109 75,100\" fill=\"#4f46e5\"/><line x1=\"250\" y1=\"58\" x2=\"211\" y2=\"106\" stroke=\"#7c3aed\" stroke-width=\"2\"/><polygon points=\"207,108 217,108 211,99\" fill=\"#7c3aed\"/><line x1=\"310\" y1=\"58\" x2=\"347\" y2=\"106\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"347,99 341,108 351,108\" fill=\"#059669\"/><line x1=\"345\" y1=\"58\" x2=\"483\" y2=\"106\" stroke=\"#d97706\" stroke-width=\"2\"/><polygon points=\"483,100 478,109 488,108\" fill=\"#d97706\"/><rect x=\"12\" y=\"110\" width=\"126\" height=\"64\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#4f46e5\" stroke-width=\"1.5\"/><text x=\"75\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">Sandmeyer</text><text x=\"75\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cu₂X₂ → Cl/Br/CN</text><rect x=\"148\" y=\"110\" width=\"126\" height=\"64\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"211\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#7c3aed\">Gattermann</text><text x=\"211\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cu/HX → ArCl/Br</text><rect x=\"284\" y=\"110\" width=\"126\" height=\"64\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"347\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">Aq. KI (Δ)</text><text x=\"347\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">No Cu → ArI</text><rect x=\"420\" y=\"110\" width=\"126\" height=\"64\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"483\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#d97706\">Balz–Schiemann</text><text x=\"483\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">HBF₄, Δ → ArF</text><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">All routes evolve N₂(g); EAS ring vs side-chain: FeCl₃/dark vs hν.</text></svg>",
+     "caption": "Diazonium salt reaction hub for preparing aryl halides.",
+     "alt": "Hub diagram from benzene diazonium halide showing Sandmeyer (Cu2X2 to ArCl/ArBr), Gattermann (Cu/HX to ArCl/ArBr), aqueous KI (to ArI), and Balz-Schiemann (HBF4 then heat to ArF)."
+    },
+    {
+     "type": "example",
+     "title": "Directing effect in ring halogenation",
+     "question": "Chlorination of *p*-cresol (4-methylphenol) with $\\text{Cl}_2/\\text{FeCl}_3$ in the dark gives which major product relative to the methyl group?",
+     "steps": [
+      "$-\\text{OH}$ is a much stronger *o*/*p*-directing activating group than $-\\text{CH}_3$.",
+      "The *para* position to $-\\text{OH}$ is blocked by $-\\text{CH}_3$, so $\\text{Cl}^+$ enters *ortho* to $-\\text{OH}$, which is **meta** to $-\\text{CH}_3$."
+     ],
+     "answer": "**2-chloro-4-methylphenol** (*meta*-substituted with respect to the methyl group)."
+    }
+   ]
+  },
+  {
+   "id": "physical-properties",
+   "title": "Physical Properties of Haloalkanes and Haloarenes",
+   "summary": "Boiling point trends, branching effects, p-dichlorobenzene melting point, density, and water insolubility.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Pure alkyl halides are **colourless**, though bromides and iodides develop colour on exposure to light. Many volatile halogen compounds have a sweet smell."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Higher b.p. than alkanes**: haloalkanes have higher boiling points than hydrocarbons of comparable molecular mass due to stronger dipole–dipole and van der Waals forces.",
+      "**Halogen trend (fixed R)**: $\\text{R–I} > \\text{R–Br} > \\text{R–Cl} > \\text{R–F}$ because atomic mass and van der Waals dispersion forces increase down the group.",
+      "**Chain-length trend**: b.p. increases with carbon chain length ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{I} > \\text{CH}_3\\text{CH}_2\\text{I} > \\text{CH}_3\\text{I}$).",
+      "**Branching lowers b.p.**: for isomeric haloalkanes, branching makes the molecule more spherical, reducing surface area and van der Waals forces ($1^\\circ > 2^\\circ > 3^\\circ$: 1-bromobutane $375\\text{ K} >$ 2-bromobutane $364\\text{ K} >$ 2-bromo-2-methylpropane $346\\text{ K}$)."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Boiling and melting points of isomeric dichlorobenzenes",
+     "head": [
+      "Isomer",
+      "Boiling point (K)",
+      "Melting point (K)",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "*o*-Dichlorobenzene",
+       "453",
+       "256",
+       "Polar ($\\mu \\neq 0$), asymmetric packing"
+      ],
+      [
+       "*m*-Dichlorobenzene",
+       "446",
+       "249",
+       "Asymmetric packing"
+      ],
+      [
+       "*p*-Dichlorobenzene",
+       "448",
+       "**323**",
+       "==High symmetry== packs tightly in crystal lattice"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "p-Dichlorobenzene: high m.p., close b.p.",
+     "text": "In isomeric dihalobenzenes, boiling points are nearly the same ($o > p > m$ slightly; *p*-dichlorobenzene has a slightly **lower** b.p. than *o*-dichlorobenzene). However, ==*p*-dichlorobenzene has a much higher melting point== ($323\\text{ K}$) because its symmetric structure fits closely into the crystal lattice, requiring more thermal energy to break."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"222\" height=\"196\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"123\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">p-Isomer: Tight Packing</text><rect x=\"48\" y=\"52\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"52\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"52\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><rect x=\"48\" y=\"80\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><rect x=\"94\" y=\"80\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"80\" width=\"42\" height=\"24\" rx=\"4\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"123\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Symmetric → m.p. = 323 K</text><text x=\"123\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">o-/m-isomers pack loosely</text><text x=\"123\" y=\"190\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">(m.p. 256 K / 249 K)</text><rect x=\"246\" y=\"12\" width=\"222\" height=\"196\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#4f46e5\" stroke-width=\"1.5\"/><text x=\"357\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Isomeric C₄H₉Br B.P. (K)</text><rect x=\"278\" y=\"68\" width=\"34\" height=\"106\" fill=\"#4f46e5\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">375</text><text x=\"295\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">1°</text><rect x=\"340\" y=\"82\" width=\"34\" height=\"92\" fill=\"#7c3aed\"/><text x=\"357\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">364</text><text x=\"357\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">2°</text><rect x=\"402\" y=\"104\" width=\"34\" height=\"70\" fill=\"#db2777\"/><text x=\"419\" y=\"97\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">346</text><text x=\"419\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">3°</text></svg>",
+     "caption": "Close crystal packing in p-dichlorobenzene and boiling point decrease with branching in C₄H₉Br isomers.",
+     "alt": "Left panel shows tight rectangular crystal packing of symmetric p-dichlorobenzene (m.p. 323 K); right panel shows a bar chart of boiling points dropping with branching from 1° (375 K) to 2° (364 K) to 3° (346 K) bromobutane."
+    },
+    {
+     "type": "text",
+     "text": "**Density**: Fluoro- and monochloroalkanes (e.g. $1$-chloropropane, $0.89\\text{ g cm}^{-3}$) are lighter than water, whereas bromo, iodo, and polychloro derivatives of hydrocarbons are heavier than water ($> 1\\text{ g cm}^{-3}$). Density increases with the number of carbon atoms, number of halogen atoms, and atomic mass of the halogen ($\\text{RI} > \\text{RBr} > \\text{RCl}$)."
+    },
+    {
+     "type": "text",
+     "text": "**Solubility**: Haloalkanes are ==very slightly soluble in water== despite being polar, because the energy required to break intermolecular hydrogen bonds in water is greater than the energy released when new haloalkane–water attractions form. They dissolve readily in organic solvents."
+    }
+   ]
+  },
+  {
+   "id": "nucleophilic-substitution-overview",
+   "title": "Nucleophilic Substitution Reactions and Ambident Nucleophiles",
+   "summary": "Substrate, nucleophile, leaving group order, NCERT Table 6.2 reactions, ambident nucleophiles, and the AgNO₃ test.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In a haloalkane $\\text{R}-\\text{X}$, the carbon attached to the halogen carries a partial positive charge ($\\text{C}^{\\delta+}-\\text{X}^{\\delta-}$). An electron-rich **nucleophile** ($\\text{Nu}^-$ or $\\text{Nu}:$) attacks this electrophilic carbon and displaces the halide ion ($\\text{X}^-$), called the **leaving group**."
+    },
+    {
+     "type": "formula",
+     "label": "General nucleophilic substitution",
+     "tex": "\\text{Nu}^- + \\text{R}-\\text{X} \\rightarrow \\text{R}-\\text{Nu} + \\text{X}^-",
+     "note": "Here $\\text{R}-\\text{X}$ is the **substrate** and $\\text{X}^-$ is the leaving group."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Leaving group ability",
+     "text": "==Weaker bases are better leaving groups== because they hold negative charge more stably after bond cleavage. The leaving group order is:\n$$\\text{OTs}^- > \\text{I}^- > \\text{Br}^- > \\text{Cl}^- \\gg \\text{F}^-$$\nHere $\\text{OTs}^-$ (tosylate, $p$-toluenesulphonate) is an excellent leaving group, whereas $\\text{F}^-$ (conjugate base of weak acid $\\text{HF}$) is a very poor leaving group."
+    },
+    {
+     "type": "table",
+     "caption": "NCERT Table 6.3: Key nucleophilic substitution reactions of haloalkanes (R–X)",
+     "head": [
+      "Reagent",
+      "Nucleophile",
+      "Major Product",
+      "Class / Reaction"
+     ],
+     "rows": [
+      [
+       "aq. $\\text{KOH}$ or moist $\\text{Ag}_2\\text{O}$",
+       "$\\text{OH}^-$",
+       "$\\text{R}-\\text{OH}$",
+       "Alcohol"
+      ],
+      [
+       "$\\text{NaOR}'$",
+       "$\\text{R}'\\text{O}^-$",
+       "$\\text{R}-\\text{O}-\\text{R}'$",
+       "Ether (Williamson, $1^\\circ$ $\\text{RX}$ best)"
+      ],
+      [
+       "$\\text{R}'\\text{COOAg}$",
+       "$\\text{R}'\\text{COO}^-$",
+       "$\\text{R}'\\text{COOR}$",
+       "Ester"
+      ],
+      [
+       "$\\text{NH}_3$ ($373\\text{ K}$, sealed tube)",
+       "$\\text{NH}_3$",
+       "$1^\\circ, 2^\\circ, 3^\\circ$ amine + $4^\\circ$ salt",
+       "Hofmann ammonolysis"
+      ],
+      [
+       "$\\text{LiAlH}_4$",
+       "$\\text{H}^-$",
+       "$\\text{R}-\\text{H}$",
+       "Alkane (reduction)"
+      ],
+      [
+       "$\\text{R}'\\text{C}\\equiv\\text{CNa}$",
+       "$\\text{R}'\\text{C}\\equiv\\text{C}^-$",
+       "$\\text{R}'\\text{C}\\equiv\\text{C}-\\text{R}$",
+       "Higher alkyne"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Hofmann ammonolysis control",
+     "text": "Heating $\\text{R}-\\text{X}$ with alcoholic $\\text{NH}_3$ in a sealed tube at $373\\text{ K}$ gives a mixture of $1^\\circ, 2^\\circ, 3^\\circ$ amines and quaternary ammonium salt ($\\text{R}_4\\text{N}^+\\text{X}^-$). Using ==excess $\\text{NH}_3$== makes the **$1^\\circ$ amine** ($\\text{R}-\\text{NH}_2$) the major product."
+    },
+    {
+     "type": "definition",
+     "term": "Ambident nucleophile",
+     "text": "A nucleophile that possesses ==two different nucleophilic centres== and can attack the substrate through either atom depending on reaction conditions. The two classic NCERT pairs are $\\text{CN}^-$ (C or N) and $\\text{NO}_2^-$ (O or N)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Ionic reagents: KCN / NaCN and KNO₂",
+      "points": [
+       "**KCN / NaCN**: predominantly ionic, so both C and N are free; C–C bond is stronger than C–N, giving **alkyl cyanide** ($\\text{R}-\\text{CN}$).",
+       "**KNO₂ / NaNO₂**: ionic, negative charge sits on oxygen; O-attack gives **alkyl nitrite** ($\\text{R}-\\text{O}-\\text{N}=\\text{O}$)."
+      ]
+     },
+     "right": {
+      "title": "Covalent reagents: AgCN and AgNO₂",
+      "points": [
+       "**AgCN**: predominantly covalent ($\\text{Ag}-\\text{C}$); carbon is blocked, so nitrogen lone pair attacks to give **alkyl isocyanide** ($\\text{R}-\\text{NC}$).",
+       "**AgNO₂**: covalent $\\text{Ag}-\\text{O}$ bond blocks oxygen; N lone pair attacks to give **nitroalkane** ($\\text{R}-\\text{NO}_2$)."
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"nucleophilic-substitution-overview-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><rect x=\"102\" y=\"132\" width=\"76\" height=\"36\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"140\" y=\"155\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">R–X</text><line x1=\"140\" y1=\"132\" x2=\"140\" y2=\"58\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"140\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">aq. KOH → R–OH</text><line x1=\"140\" y1=\"168\" x2=\"140\" y2=\"244\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"140\" y=\"272\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">LiAlH₄ → R–H</text><line x1=\"112\" y1=\"134\" x2=\"76\" y2=\"98\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"16\" y=\"84\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">NaOR' → R–OR'</text><line x1=\"112\" y1=\"166\" x2=\"76\" y2=\"202\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"16\" y=\"224\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">NH₃ → R–NH₂</text><line x1=\"168\" y1=\"134\" x2=\"204\" y2=\"98\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"264\" y=\"84\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">R'COOAg → Ester</text><line x1=\"168\" y1=\"166\" x2=\"204\" y2=\"202\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#nucleophilic-substitution-overview-arr)\" /><text x=\"264\" y=\"224\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">R'C≡CNa → Alkyne</text><line x1=\"275\" y1=\"20\" x2=\"275\" y2=\"280\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"396\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Ambident Attack</text><rect x=\"290\" y=\"48\" width=\"214\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"397\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">KCN (ionic): C-attack</text><text x=\"397\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">R–X → R–C≡N (Cyanide)</text><text x=\"397\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">AgCN (cov.): N-attack</text><text x=\"397\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">R–X → R–NC (Isocyanide)</text><rect x=\"290\" y=\"168\" width=\"214\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.5\" /><text x=\"397\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">KNO₂ (ionic): O-attack</text><text x=\"397\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">R–X → R–O–N=O (Nitrite)</text><text x=\"397\" y=\"240\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">AgNO₂ (cov.): N-attack</text><text x=\"397\" y=\"260\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">R–X → R–NO₂ (Nitroalkane)</text></svg>",
+     "caption": "Left: nucleophilic substitution wheel for R–X (NCERT Table 6.2). Right: ionic vs covalent control of ambident nucleophiles.",
+     "alt": "Reaction wheel showing six nucleophilic substitutions of R-X and ambident attack outcomes for KCN vs AgCN and KNO2 vs AgNO2."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "NaI-catalysed hydrolysis of alkyl chlorides",
+     "text": "Alkyl chlorides ($\\text{R}-\\text{Cl}$) hydrolyse slowly in water, but adding catalytic **NaI** speeds up hydrolysis sharply. First, Finkelstein exchange (see *Preparation from Hydrocarbons and Halogen Exchange*) converts $\\text{R}-\\text{Cl}$ into $\\text{R}-\\text{I}$. Because ==$\\text{I}^-$ is both a stronger nucleophile and a much better leaving group== than $\\text{Cl}^-$, $\\text{R}-\\text{I}$ is rapidly hydrolysed to $\\text{R}-\\text{OH}$, regenerating $\\text{I}^-$."
+    },
+    {
+     "type": "text",
+     "text": "Warming a halide with **alcoholic $\\text{AgNO}_3$** tests the ease of $\\text{C}-\\text{X}$ bond cleavage (carbocation formation). The halide precipitates as $\\text{AgX}$: **white** $\\text{AgCl}$, **pale yellow** $\\text{AgBr}$, and **yellow** $\\text{AgI}$."
+    },
+    {
+     "type": "panels",
+     "title": "Alcoholic AgNO₃ test: who precipitates?",
+     "items": [
+      {
+       "title": "Instant precipitate",
+       "icon": "zap",
+       "color": "mint",
+       "points": [
+        "$3^\\circ$ alkyl halides, allylic, benzylic, $\\alpha$-haloethers, and aromatic-cation halides (tropylium)",
+        "Form stable carbocations immediately at room temperature"
+       ]
+      },
+      {
+       "title": "Slow / on heating",
+       "icon": "thermometer",
+       "color": "yellow",
+       "points": [
+        "$2^\\circ$ and $1^\\circ$ alkyl halides",
+        "Rate follows $\\text{R}-\\text{I} > \\text{R}-\\text{Br} > \\text{R}-\\text{Cl}$"
+       ]
+      },
+      {
+       "title": "No precipitate",
+       "icon": "atom",
+       "color": "pink",
+       "points": [
+        "Vinyl halides ($\\text{CH}_2=\\text{CH}-\\text{Cl}$), aryl halides ($\\text{C}_6\\text{H}_5\\text{Cl}$)",
+        "Bridgehead halides (cannot flatten to planar carbocation)"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ambident nucleophile & AgNO₃ test",
+     "question": "How is benzyl isocyanide prepared from benzyl chloride, and which of benzyl chloride vs chlorobenzene gives a white precipitate with alcoholic $\\text{AgNO}_3$?",
+     "steps": [
+      "Benzyl chloride ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$) reacts with covalent **$\\text{AgCN}$** (not $\\text{KCN}$) in aqueous ethanol: nitrogen's lone pair attacks to form **benzyl isocyanide** ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{NC}$).",
+      "With alcoholic $\\text{AgNO}_3$, benzyl chloride rapidly forms resonance-stabilised benzyl carbocation ($\\text{C}_6\\text{H}_5\\text{CH}_2^+$) and gives an **instant white $\\text{AgCl}$ precipitate**.",
+      "Chlorobenzene has partial $\\text{C}-\\text{Cl}$ double-bond character and an unstable phenyl cation, so it gives **no precipitate**."
+     ],
+     "answer": "Use $\\text{AgCN}$ for benzyl isocyanide; only benzyl chloride gives white $\\text{AgCl}$ ppt."
+    }
+   ]
+  },
+  {
+   "id": "sn2-and-sn1-mechanisms",
+   "title": "SN2 and SN1 Mechanisms, Kinetics, and Reactivity",
+   "summary": "Concerted SN2 vs carbocation SN1 pathways, kinetics, reactivity traps, solvent/nucleophile effects, and NGP.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Nucleophilic substitution proceeds mainly by two limiting mechanisms: **$\\text{S}_\\text{N}2$** (substitution nucleophilic bimolecular) and **$\\text{S}_\\text{N}1$** (substitution nucleophilic unimolecular)."
+    },
+    {
+     "type": "definition",
+     "term": "SN2 mechanism",
+     "text": "A ==concerted, single-step bimolecular== reaction with no intermediate. The nucleophile attacks carbon from the **$180^\\circ$ backside** opposite the leaving group, passing through a **pentacoordinate trigonal-bipyramidal transition state** ($sp^2$ carbon with partial $\\text{C}-\\text{Nu}$ and $\\text{C}-\\text{X}$ bonds) and giving **$100\\%$ Walden inversion**."
+    },
+    {
+     "type": "formula",
+     "label": "SN2 rate law",
+     "tex": "\\text{Rate} = k[\\text{R}-\\text{X}][\\text{Nu}^-]",
+     "note": "Second-order kinetics (first order in substrate, first order in nucleophile)."
+    },
+    {
+     "type": "text",
+     "text": "Because the nucleophile must squeeze past substituents on carbon, **steric hindrance** controls $\\text{S}_\\text{N}2$ rate:\n$$\\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ \\gg 3^\\circ$$\n**Traps**: (1) **Neopentyl halide** ($(\\text{CH}_3)_3\\text{CCH}_2\\text{X}$) is $1^\\circ$, yet it is ==almost inert to $\\text{S}_\\text{N}2$== because the bulky *tert*-butyl group blocks backside attack. (2) **Allylic and benzylic halides** react faster than simple $1^\\circ$ halides in $\\text{S}_\\text{N}2$ because the adjacent $\\pi$-system overlaps with the $p$-orbital in the transition state."
+    },
+    {
+     "type": "definition",
+     "term": "SN1 mechanism",
+     "text": "A ==two-step unimolecular== pathway proceeding through a **planar $sp^2$ carbocation intermediate**. Step 1 (slow $\\text{C}-\\text{X}$ bond cleavage) is the **rate-determining step (RDS)**; Step 2 is fast nucleophilic capture. Carbocation rearrangements ($1,2$-H, $1,2$-$\\text{CH}_3$, or ring expansion) occur whenever a more stable carbocation can form."
+    },
+    {
+     "type": "formula",
+     "label": "SN1 rate law",
+     "tex": "\\text{Rate} = k[\\text{R}-\\text{X}]",
+     "note": "First-order kinetics; rate is independent of $[\\text{Nu}^-]$."
+    },
+    {
+     "type": "text",
+     "text": "$\\text{S}_\\text{N}1$ rate depends on **carbocation stability**:\n$$\\text{Benzylic} / \\text{Allylic} \\approx 3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3\\text{X}$$\nFor example, **benzyl chloride** reacts much faster than ethyl chloride in $\\text{S}_\\text{N}1$ because the benzyl carbocation is stabilised by **resonance**, which is far stronger than **hyperconjugation** in the ethyl carbocation. Within benzylic halides, substitution rate increases with more phenyl or alkyl stabilisation ($\\text{PhC(CH}_3)(\\text{Ph)Br} > \\text{PhCH(Ph)Br} > \\text{PhCH(CH}_3)\\text{Br} > \\text{PhCH}_2\\text{Br}$, NCERT Example 6.7; $3^\\circ$ alkyl halides also outpace simple $1^\\circ$ benzyl halides in solvolysis)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"sn2-and-sn1-mechanisms-ax\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\" /></marker></defs><line x1=\"50\" y1=\"220\" x2=\"50\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#sn2-and-sn1-mechanisms-ax)\" /><line x1=\"50\" y1=\"220\" x2=\"230\" y2=\"220\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#sn2-and-sn1-mechanisms-ax)\" /><text x=\"34\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">E</text><text x=\"140\" y=\"245\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Reaction coordinate</text><path d=\"M 55 160 C 90 160, 110 85, 140 85 C 170 85, 190 195, 225 195\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"140\" cy=\"85\" r=\"4\" fill=\"#db2777\" /><text x=\"140\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">TS‡</text><text x=\"78\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">RX+Nu⁻</text><text x=\"198\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">RNu+X⁻</text><text x=\"140\" y=\"268\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">Sₙ2: 1 step, no intermediate</text><line x1=\"285\" y1=\"220\" x2=\"285\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#sn2-and-sn1-mechanisms-ax)\" /><line x1=\"285\" y1=\"220\" x2=\"480\" y2=\"220\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#sn2-and-sn1-mechanisms-ax)\" /><text x=\"269\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">E</text><text x=\"382\" y=\"245\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Reaction coordinate</text><path d=\"M 290 165 C 315 165, 325 65, 345 65 C 365 65, 370 135, 388 135 C 406 135, 412 95, 428 95 C 445 95, 455 195, 475 195\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" /><circle cx=\"345\" cy=\"65\" r=\"4\" fill=\"#db2777\" /><circle cx=\"388\" cy=\"135\" r=\"4\" fill=\"#d97706\" /><circle cx=\"428\" cy=\"95\" r=\"4\" fill=\"#db2777\" /><text x=\"345\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">TS₁ (RDS)</text><text x=\"388\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#d97706\">R⁺</text><text x=\"434\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">TS₂</text><text x=\"382\" y=\"268\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">Sₙ1: 2 steps, R⁺ intermediate</text></svg>",
+     "caption": "Potential energy profiles: SN2 has one transition state; SN1 has two transition states with a carbocation (R⁺) valley.",
+     "alt": "Potential energy diagrams comparing single-step SN2 and two-step SN1 with carbocation intermediate."
+    },
+    {
+     "type": "table",
+     "caption": "Special SN1 and SN2 reactivity traps",
+     "head": [
+      "Halide",
+      "SN1",
+      "SN2",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "$\\text{CH}_3\\text{OCH}_2\\text{Cl}$ ($\\alpha$-haloether)",
+       "Very fast",
+       "Fast",
+       "O lone-pair resonance stabilises oxocarbenium ion"
+      ],
+      [
+       "Neopentyl ($(\\text{CH}_3)_3\\text{CCH}_2\\text{X}$)",
+       "Slow (rearranges)",
+       "Inert",
+       "$t$-Bu group blocks $180^\\circ$ backside"
+      ],
+      [
+       "Bridgehead ($1$-bromonorbornane)",
+       "Inert",
+       "Inert",
+       "Bredt's rule (non-planar) & blocked backside"
+      ],
+      [
+       "Vinyl / Aryl ($\\text{RCH}=\\text{CHX}$)",
+       "Inert",
+       "Inert",
+       "Partial double bond; unstable $sp^2$ cation (see *Haloarenes: Low Reactivity and Nucleophilic Aromatic Substitution*)"
+      ],
+      [
+       "$\\alpha$-Haloketone ($\\text{RCOCH}_2\\text{Cl}$)",
+       "Inert",
+       "Very fast",
+       "$-\\text{C=O}$ destabilises $R^+$ ($\\text{S}_\\text{N}1$), stabilises $\\text{S}_\\text{N}2$ TS via $\\pi^*$ overlap"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For a given alkyl group $\\text{R}$, the leaving-group ability sets the halide reactivity order in **both** $\\text{S}_\\text{N}1$ and $\\text{S}_\\text{N}2$:\n$$\\text{R}-\\text{I} > \\text{R}-\\text{Br} > \\text{R}-\\text{Cl} \\gg \\text{R}-\\text{F}$$"
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Polar protic solvents (H₂O, ROH, HCOOH)",
+      "points": [
+       "Favour **$\\text{S}_\\text{N}1$** by solvating both carbocation and leaving anion.",
+       "Nucleophilicity order: ==$\\text{I}^- > \\text{Br}^- > \\text{Cl}^- > \\text{F}^-$== (small $\\text{F}^-$ is heavily caged by H-bonding)."
+      ]
+     },
+     "right": {
+      "title": "Polar aprotic solvents (DMSO, DMF, acetone)",
+      "points": [
+       "Favour **$\\text{S}_\\text{N}2$** because they solvate cations but leave anions **naked** and reactive.",
+       "Nucleophilicity order: ==$\\text{F}^- > \\text{Cl}^- > \\text{Br}^- > \\text{I}^-$== (tracks basicity)."
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Neighbouring Group Participation (NGP / anchimeric assistance)",
+     "text": "A $\\beta$-heteroatom with a lone pair (e.g. $\\text{R}-\\text{S}-\\text{CH}_2\\text{CH}_2-\\text{Cl}$ or $\\beta$-haloethyl amines) attacks internally via $\\text{S}_\\text{N}2$ to form a cyclic sulphonium/aziridinium ion, which is then opened by $\\text{Nu}^-$ in a second $\\text{S}_\\text{N}2$ step. Result: ==anomalously high rate and net retention== of configuration (two inversions)."
+    },
+    {
+     "type": "example",
+     "title": "Comparing SN1 and SN2 reactivity",
+     "question": "Arrange $\\text{CH}_3\\text{Cl}$, $\\text{CH}_3\\text{CH}_2\\text{Cl}$, $(\\text{CH}_3)_2\\text{CHCl}$, and $(\\text{CH}_3)_3\\text{CCl}$ in decreasing order of $\\text{S}_\\text{N}2$ reactivity, and identify which of $\\text{CH}_2=\\text{CH}-\\text{CH}_2\\text{Cl}$ vs $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{Cl}$ will NOT undergo $\\text{S}_\\text{N}1$.",
+     "steps": [
+      "$\\text{S}_\\text{N}2$ rate decreases as $\\alpha$-carbon crowding increases: $\\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{CH}_2\\text{Cl} > (\\text{CH}_3)_2\\text{CHCl} > (\\text{CH}_3)_3\\text{CCl}$.",
+      "$\\text{CH}_2=\\text{CH}-\\text{CH}_2\\text{Cl}$ is allylic and forms a resonance-stabilised allyl cation, so it undergoes rapid $\\text{S}_\\text{N}1$.",
+      "$\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{Cl}$ has $\\text{Cl}$ directly on an $sp^2$ vinylic carbon; its $\\text{C}-\\text{Cl}$ bond has partial double-bond character and the vinyl cation is unstable, so it does **not** undergo $\\text{S}_\\text{N}1$."
+     ],
+     "answer": "$\\text{S}_\\text{N}2$: $\\text{CH}_3\\text{Cl} > 1^\\circ > 2^\\circ > 3^\\circ$; $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{Cl}$ will not show $\\text{S}_\\text{N}1$."
+    }
+   ]
+  },
+  {
+   "id": "stereochemical-aspects",
+   "title": "Stereochemical Aspects of Nucleophilic Substitution",
+   "summary": "Optical activity, chirality, enantiomers vs diastereomers vs meso, racemisation, inversion, and CIP R/S traps.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When ordinary light passes through a **Nicol prism**, its oscillations are restricted to a single plane, producing **plane-polarised light**. Solutions of **optically active** compounds rotate this plane when placed in a **polarimeter**."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Dextrorotatory ($+$ or $d$)**: rotates plane-polarised light to the **right** (clockwise).",
+      "**Laevorotatory ($-$ or $l$)**: rotates plane-polarised light to the **left** (anticlockwise)."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Specific rotation",
+     "tex": "[\\alpha]_\\lambda^T = \\frac{\\theta}{l \\times c}",
+     "where": [
+      {
+       "symbol": "\\theta",
+       "meaning": "observed rotation",
+       "unit": "degrees"
+      },
+      {
+       "symbol": "l",
+       "meaning": "path length of tube",
+       "unit": "dm"
+      },
+      {
+       "symbol": "c",
+       "meaning": "concentration",
+       "unit": "$\\text{g mL}^{-1}$"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Chirality and asymmetric carbon",
+     "text": "An object or molecule that is ==non-superimposable on its mirror image== is **chiral** (optically active). A molecule is **achiral** if it possesses a **plane of symmetry** ($\\sigma$) or **centre of symmetry** ($i$) (more strictly, any alternating axis of symmetry $S_n$). An $sp^3$ carbon bonded to four different groups is a **chiral (asymmetric) carbon**, though molecules without a chiral carbon—such as unsymmetrical allenes ($\\text{abC=C=Cab}$)—can also be chiral."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Enantiomers",
+      "points": [
+       "Non-superimposable **mirror images**.",
+       "Identical m.p., b.p., solubility, and refractive index.",
+       "Equal and opposite optical rotation; different rates only with chiral reagents."
+      ]
+     },
+     "right": {
+      "title": "Diastereomers & Meso",
+      "points": [
+       "**Diastereomers**: stereoisomers that are **not** mirror images; have different m.p., b.p., and solubility.",
+       "**Meso compound**: has chiral centres yet is optically inactive due to an **internal plane or centre of symmetry** (internal compensation)."
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "An equimolar ($50:50$) mixture of two enantiomers is called a **racemic mixture** ($dl$ or $\\pm$). It is optically inactive because the rotation of one enantiomer cancels the other (**external compensation**). Converting a single enantiomer into a racemic mixture is **racemisation**, whereas separating a racemic mixture into pure enantiomers is **resolution**."
+    },
+    {
+     "type": "panels",
+     "title": "Stereochemical outcomes at a chiral centre",
+     "items": [
+      {
+       "title": "Inversion (SN2)",
+       "icon": "magnet",
+       "color": "sky",
+       "points": [
+        "Backside attack gives **$100\\%$ inversion** (Walden inversion)",
+        "Optically pure reactant gives optically pure inverted product"
+       ]
+      },
+      {
+       "title": "Racemisation (SN1)",
+       "icon": "atom",
+       "color": "lilac",
+       "points": [
+        "Planar $sp^2$ carbocation attacked from both faces",
+        "Gives **racemic mixture** (often slight excess inversion from intimate ion-pair shielding)"
+       ]
+      },
+      {
+       "title": "Retention",
+       "icon": "eye",
+       "color": "mint",
+       "points": [
+        "Spatial arrangement around chiral centre stays intact",
+        "Occurs when bonds to chiral C are untouched, or via NGP (double inversion)",
+        "NCERT example: $(-)$-$2$-methylbutan-$1$-ol $+\\ \\text{HCl} \\rightarrow (+)$-$1$-chloro-$2$-methylbutane (retention despite sign flip $-$ to $+$)"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 272\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"stereochemical-aspects-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><text x=\"250\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Sₙ2: Backside Attack (100% Umbrella Inversion)</text><text x=\"38\" y=\"86\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">Nu⁻</text><line x1=\"60\" y1=\"81\" x2=\"114\" y2=\"81\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#stereochemical-aspects-arr)\" /><text x=\"148\" y=\"87\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">C</text><line x1=\"142\" y1=\"71\" x2=\"126\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"120\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">H</text><polygon points=\"142,91 114,112 121,118\" fill=\"#0f172a\" /><text x=\"106\" y=\"124\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">Me</text><line x1=\"144\" y1=\"92\" x2=\"136\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"3,3\" /><text x=\"144\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Et</text><line x1=\"160\" y1=\"81\" x2=\"194\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"202\" y=\"86\" text-anchor=\"start\" font-size=\"15\" fill=\"#0f172a\">X</text><line x1=\"226\" y1=\"81\" x2=\"268\" y2=\"81\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#stereochemical-aspects-arr)\" /><text x=\"300\" y=\"86\" text-anchor=\"end\" font-size=\"15\" fill=\"#db2777\">Nu</text><line x1=\"306\" y1=\"81\" x2=\"344\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"358\" y=\"87\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">C</text><line x1=\"364\" y1=\"71\" x2=\"380\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"386\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">H</text><polygon points=\"364,91 392,112 385,118\" fill=\"#0f172a\" /><text x=\"398\" y=\"124\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">Me</text><line x1=\"362\" y1=\"92\" x2=\"370\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"3,3\" /><text x=\"362\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Et</text><text x=\"442\" y=\"86\" text-anchor=\"start\" font-size=\"15\" fill=\"#64748b\">+ X⁻</text><line x1=\"24\" y1=\"144\" x2=\"476\" y2=\"144\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"250\" y=\"166\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Sₙ1: Planar sp² Carbocation (Racemisation)</text><text x=\"92\" y=\"220\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Back attack</text><line x1=\"146\" y1=\"215\" x2=\"212\" y2=\"215\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#stereochemical-aspects-arr)\" /><text x=\"250\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">C⁺</text><line x1=\"250\" y1=\"204\" x2=\"250\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"250\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">H</text><line x1=\"242\" y1=\"226\" x2=\"226\" y2=\"248\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"216\" y=\"256\" text-anchor=\"end\" font-size=\"14\" fill=\"#0f172a\">Me</text><line x1=\"258\" y1=\"226\" x2=\"274\" y2=\"248\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"284\" y=\"256\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">Et</text><line x1=\"354\" y1=\"215\" x2=\"288\" y2=\"215\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#stereochemical-aspects-arr)\" /><text x=\"408\" y=\"220\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Front attack</text></svg>",
+     "caption": "SN2 gives 100% umbrella inversion; SN1 proceeds via a planar carbocation giving both enantiomers (racemisation).",
+     "alt": "Comparison of SN2 backside inversion and SN1 front and back attack on a planar carbocation."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "CIP R/S and optical sign traps",
+     "text": "By **Cahn–Ingold–Prelog (CIP)** rules, groups are ranked by atomic number at the point of first difference (lowest priority #4 at back: $1 \\rightarrow 2 \\rightarrow 3$ clockwise = **$R$**, anticlockwise = **$S$**). Two classic traps:\n1. Sign of rotation ($+$/$-$) has **no fixed relation** to $R/S$ or $D/L$.\n2. ==$\\text{S}_\\text{N}2$ inversion does NOT always change $R$ to $S$==—if the incoming nucleophile has a different CIP priority than the leaving group, $(R)$ can give $(R)$ despite physical inversion."
+    },
+    {
+     "type": "example",
+     "title": "Inversion vs Racemisation in a chiral halide",
+     "question": "Optically active $(R)$-2-bromobutane reacts with (a) $\\text{NaOH}$ in acetone ($\\text{S}_\\text{N}2$) and (b) $\\text{H}_2\\text{O}$/ethanol ($\\text{S}_\\text{N}1$). Predict the stereochemistry of the butan-2-ol product in each case.",
+     "steps": [
+      "In (a) $\\text{S}_\\text{N}2$, $\\text{OH}^-$ attacks $180^\\circ$ opposite to $\\text{Br}$, giving **$100\\%$ inversion**.",
+      "Checking CIP priority: $-\\text{Br}$ (1), $-\\text{C}_2\\text{H}_5$ (2), $-\\text{CH}_3$ (3), $-\\text{H}$ (4) becomes $-\\text{OH}$ (1), $-\\text{C}_2\\text{H}_5$ (2), $-\\text{CH}_3$ (3), $-\\text{H}$ (4). Since priority order stays the same, physical inversion gives **$(S)$-butan-2-ol**.",
+      "In (b) $\\text{S}_\\text{N}1$, planar $sec$-butyl carbocation is attacked from both faces, giving **$(±)$-butan-2-ol (racemic mixture)**."
+     ],
+     "answer": "(a) $(S)$-butan-2-ol (inversion); (b) $(±)$-butan-2-ol (racemisation)."
+    }
+   ]
+  },
+  {
+   "id": "elimination-reactions",
+   "title": "Elimination Reactions and SN vs E Competition",
+   "summary": "Dehydrohalogenation, Zaitsev vs Hofmann rules, E2 anti-periplanar vs E1 vs E1cb, and SN vs E competition.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a haloalkane having a **$\\beta$-hydrogen** is heated with **alcoholic $\\text{KOH}$** (or $\\text{NaOEt}/\\text{EtOH}$), a hydrogen atom from the $\\beta$-carbon and the halogen from the $\\alpha$-carbon are eliminated to form an **alkene**. This is **$\\beta$-elimination (dehydrohalogenation)**."
+    },
+    {
+     "type": "definition",
+     "term": "Zaitsev (Saytzeff) rule",
+     "text": "In dehydrohalogenation, the preferred product is the alkene that has the ==greater number of alkyl groups attached to the doubly bonded carbon atoms== (more substituted, more stable alkene). Between geometric isomers, the ***trans*-alkene** is favoured over *cis*."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "E2 (Bimolecular Elimination)",
+      "points": [
+       "**1-step concerted**; $\\text{Rate} = k[\\text{RX}][\\text{Base}]$.",
+       "Shows primary kinetic isotope effect ($k_\\text{H}/k_\\text{D} > 1$).",
+       "Strict **$180^\\circ$ *anti*-periplanar** geometry between $\\text{H}$ and $\\text{X}$ (*trans*-diaxial in cyclohexane)."
+      ]
+     },
+     "right": {
+      "title": "E1 (Unimolecular Elimination)",
+      "points": [
+       "**2-step** via carbocation; $\\text{Rate} = k[\\text{RX}]$.",
+       "Reactivity: $3^\\circ > 2^\\circ > 1^\\circ$; rearrangements possible.",
+       "Non-stereospecific; gives Zaitsev alkene as major product."
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "**E1cb mechanism**: occurs when a substrate has a **poor leaving group** (e.g. $-\\text{F}, -\\text{OH}$) and an electron-withdrawing group ($-\\text{C}=\\text{O}, -\\text{NO}_2$) at the $\\beta$-position that stabilises a **carbanion intermediate**."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "When Hofmann (less substituted) alkene wins",
+     "text": "The less substituted **Hofmann alkene** becomes the major E2 product in two cases:\n1. **Sterically hindered bulky base**: e.g. $t\\text{-BuO}^-\\text{K}^+$ or LDA abstracts the more accessible $1^\\circ$ $\\beta$-H.\n2. **Poor leaving group**: e.g. $\\text{R}-\\text{F}$, $-\\text{NR}_3^+$, or $-\\text{SR}_2^+$ (carbanion-like transition state)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Trans-diaxial cyclohexane & erythro/threo E2 stereochemistry",
+     "text": "In cyclohexane rings, E2 requires $\\text{H}$ and $\\text{X}$ to be ***trans*-diaxial**: *cis*-$1$-bromo-$2$-methylcyclohexane places $\\text{Br}$ axial and a $\\text{C}2$-$\\text{H}$ axial, giving Zaitsev $1$-methylcyclohexene; whereas *trans*-$1$-bromo-$2$-methylcyclohexane places $\\text{Br}$ and $-\\text{CH}_3$ diaxial (no axial $\\text{H}$ at $\\text{C}2$), forcing Hofmann elimination to $3$-methylcyclohexene. Similarly, anti-elimination of diastereomers is stereospecific (e.g. *meso*-$2,3$-dibromobutane $+\\ \\text{NaI/acetone}$ gives *trans*-but-$2$-ene; $(\\pm)$ gives *cis*-but-$2$-ene)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"elimination-reactions-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><text x=\"135\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">E2 Anti-Periplanar (180°)</text><text x=\"60\" y=\"56\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">B⁻</text><path d=\"M 74 52 Q 94 52 104 68\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#elimination-reactions-arr)\" /><text x=\"115\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">H</text><line x1=\"115\" y1=\"88\" x2=\"115\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"4,3\" /><text x=\"115\" y=\"144\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">Cβ</text><line x1=\"130\" y1=\"138\" x2=\"174\" y2=\"138\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"190\" y=\"144\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">Cα</text><line x1=\"190\" y1=\"150\" x2=\"190\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"4,3\" /><text x=\"190\" y=\"206\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#64748b\">X⁻</text><text x=\"152\" y=\"240\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">H and X at 180° dihedral</text><rect x=\"276\" y=\"34\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"381\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Zaitsev Major</text><text x=\"381\" y=\"82\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Small base (alc. KOH / EtO⁻)</text><text x=\"381\" y=\"106\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">More substituted alkene</text><rect x=\"276\" y=\"146\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"381\" y=\"170\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#d97706\">Hofmann Major</text><text x=\"381\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Bulky base (t-BuO⁻) or R–F</text><text x=\"381\" y=\"218\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Less substituted alkene</text></svg>",
+     "caption": "E2 requires a 180° anti-periplanar H–C–C–X arrangement; base size and leaving group decide Zaitsev vs Hofmann.",
+     "alt": "E2 anti-periplanar transition state and comparison of Zaitsev vs Hofmann conditions."
+    },
+    {
+     "type": "table",
+     "caption": "SN1 / SN2 vs E1 / E2 decision matrix",
+     "head": [
+      "Substrate",
+      "Weak base / Good Nu⁻",
+      "Strong unhindered base",
+      "Bulky base (t-BuO⁻)"
+     ],
+     "rows": [
+      [
+       "$1^\\circ$ $\\text{R}-\\text{X}$",
+       "$\\text{S}_\\text{N}2$",
+       "$\\text{S}_\\text{N}2$ (minor E2)",
+       "**E2** (Hofmann)"
+      ],
+      [
+       "$2^\\circ$ $\\text{R}-\\text{X}$",
+       "$\\text{S}_\\text{N}2$ (aprotic) / $\\text{S}_\\text{N}1$ (protic)",
+       "**E2** (Zaitsev)",
+       "**E2** (Hofmann)"
+      ],
+      [
+       "$3^\\circ$ $\\text{R}-\\text{X}$",
+       "$\\text{S}_\\text{N}1$ + E1 (solvolysis)",
+       "**E2** (Zaitsev)",
+       "**E2** (Hofmann)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Aqueous vs alcoholic KOH & temperature",
+     "text": "**Alcoholic $\\text{KOH}$** favours **elimination** because ethanol is less polar than water and alkoxide ion ($\\text{RO}^-$) is a stronger base than $\\text{OH}^-$. **Aqueous $\\text{KOH}$** favours **substitution**. **Higher temperature** always favours elimination (since $1 \\rightarrow 2$ molecules gives $\\Delta S > 0$, making $-T\\Delta S$ more negative). Weakly basic good nucleophiles like **$\\text{NaI}$** or $\\text{CH}_3\\text{COO}^-$ do **not** cause elimination."
+    },
+    {
+     "type": "example",
+     "title": "Elimination + Markovnikov addition sequence",
+     "question": "Predict the major product $C$ in: $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br} \\xrightarrow{\\text{alc. KOH},\\,\\Delta} A \\xrightarrow{\\text{HBr}} B \\xrightarrow{\\text{aq. KOH},\\,\\Delta} C$.",
+     "steps": [
+      "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}$ undergoes $\\beta$-elimination with alcoholic $\\text{KOH}/\\Delta$ to give **propene** ($A$: $\\text{CH}_3\\text{CH}=\\text{CH}_2$).",
+      "Addition of $\\text{HBr}$ to propene follows Markovnikov's rule to give **2-bromopropane** ($B$: $\\text{CH}_3\\text{CH}(\\text{Br})\\text{CH}_3$).",
+      "Aqueous $\\text{KOH}$ performs nucleophilic substitution on $B$ to give **propan-2-ol** ($C$: $\\text{CH}_3\\text{CH}(\\text{OH})\\text{CH}_3$)."
+     ],
+     "answer": "$C$ is **propan-2-ol** ($\\text{CH}_3\\text{CH}(\\text{OH})\\text{CH}_3$)."
+    }
+   ]
+  },
+  {
+   "id": "reactions-with-metals",
+   "title": "Reactions of Haloalkanes with Metals (Grignard and Wurtz)",
+   "summary": "Grignard reagent polarity, active-H trap, carbonyl/CO₂ syntheses, Wurtz coupling, and intramolecular ring closure.",
+   "color": "yellow",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Heating an alkyl halide with **magnesium turnings in dry diethyl ether** forms an organometallic **Grignard reagent** ($\\text{R}-\\text{Mg}-\\text{X}$). Reactivity of halides follows $\\text{R}-\\text{I} > \\text{R}-\\text{Br} > \\text{R}-\\text{Cl}$."
+    },
+    {
+     "type": "formula",
+     "label": "Grignard reagent formation and polarity",
+     "tex": "\\text{R}-\\text{X} + \\text{Mg} \\xrightarrow{\\text{dry ether}} \\text{R}^{\\delta-}-\\text{Mg}^{\\delta+}\\text{X}",
+     "note": "The $\\text{C}-\\text{Mg}$ bond is strongly polar covalent, making the $\\text{R}$ group both a **powerful base** and a **strong nucleophile**."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Strict anhydrous condition (Active-H trap)",
+     "text": "Grignard reagents react rapidly with **any** proton donor ($\\text{H}_2\\text{O}, \\text{ROH}, \\text{RNH}_2, \\text{NH}_3, \\text{RCOOH}, \\text{RC}\\equiv\\text{CH}$) to form an alkane:\n$$\\text{RMgX} + \\text{H}_2\\text{O} \\rightarrow \\text{R}-\\text{H} + \\text{Mg}(\\text{OH})\\text{X}$$\nHence dry ether is mandatory, and a haloalkane containing $-\\text{OH}, -\\text{NH}_2, -\\text{SH},$ or $-\\text{COOH}$ cannot form a Grignard reagent. Measuring $\\text{CH}_4$ evolved with $\\text{CH}_3\\text{MgBr}$ is the **Zerewitinoff estimation** of active hydrogens."
+    },
+    {
+     "type": "table",
+     "caption": "Key synthetic reactions of Grignard reagents (RMgX, followed by H₃O⁺)",
+     "head": [
+      "Electrophile",
+      "Adduct (in dry ether)",
+      "Final Product (after H₃O⁺)"
+     ],
+     "rows": [
+      [
+       "$\\text{CO}_2$ (dry ice)",
+       "$\\text{R}-\\text{COOMgX}$",
+       "Carboxylic acid ($\\text{RCOOH}$)"
+      ],
+      [
+       "$\\text{HCHO}$ (methanal)",
+       "$\\text{RCH}_2\\text{OMgX}$",
+       "$1^\\circ$ alcohol ($\\text{RCH}_2\\text{OH}$)"
+      ],
+      [
+       "$\\text{R}'\\text{CHO}$ (aldehyde)",
+       "$\\text{RR}'\\text{CHOMgX}$",
+       "$2^\\circ$ alcohol ($\\text{RR}'\\text{CHOH}$)"
+      ],
+      [
+       "$\\text{R}'_2\\text{CO}$ (ketone)",
+       "$\\text{RR}'_2\\text{COMgX}$",
+       "$3^\\circ$ alcohol ($\\text{RR}'_2\\text{COH}$)"
+      ],
+      [
+       "Epoxide (oxirane)",
+       "$\\text{RCH}_2\\text{CH}_2\\text{OMgX}$",
+       "$1^\\circ$ alcohol ($+2$ carbons)"
+      ],
+      [
+       "Nitrile ($\\text{R}'\\text{CN}$)",
+       "Imine Mg salt",
+       "Ketone ($\\text{RR}'\\text{C}=\\text{O}$)"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "With **esters** ($\\text{R}'\\text{COOR}''$), $1$ equiv of $\\text{RMgX}$ gives a ketone, which reacts faster with a $2$nd equiv of $\\text{RMgX}$ to give a **$3^\\circ$ alcohol** (except **formate esters**, $\\text{HCOOR}''$, which give **$2^\\circ$ alcohols**)."
+    },
+    {
+     "type": "formula",
+     "label": "Wurtz reaction",
+     "tex": "2\\text{R}-\\text{X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{R}-\\text{R} + 2\\text{NaX}",
+     "note": "Best for **symmetrical alkanes** with an even number of carbons."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Mixed halide limitation**: two different halides $\\text{R}-\\text{X}$ and $\\text{R}'-\\text{X}$ give an inseparable mixture of three alkanes ($\\text{R}-\\text{R}$, $\\text{R}'-\\text{R}'$, $\\text{R}-\\text{R}'$).",
+      "**$3^\\circ$ halide trap**: $3^\\circ$ alkyl halides fail in Wurtz and undergo disproportionation/elimination to form alkenes.",
+      "**Intramolecular Wurtz**: $\\alpha,\\omega$-dihalides react with $\\text{Na}$ in dry ether to close $3$-, $4$-, $5$-, and $6$-membered rings.",
+      "**Extensions**: **Frankland reaction** uses $\\text{Zn}$ instead of $\\text{Na}$; **Corey–House synthesis** ($\\text{R}_2\\text{CuLi} + \\text{R}'\\text{X} \\rightarrow \\text{R}-\\text{R}'$) cleanly makes unsymmetrical alkanes when $\\text{R}'\\text{X}$ is $1^\\circ$ or $\\text{CH}_3\\text{X}$ ($3^\\circ$ $\\text{R}'\\text{X}$ undergoes elimination)."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 540 290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"reactions-with-metals-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker></defs><rect x=\"28\" y=\"127\" width=\"82\" height=\"36\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"69\" y=\"150\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">R–MgX</text><line x1=\"69\" y1=\"127\" x2=\"69\" y2=\"54\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"12\" y=\"34\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">Active H (H₂O) → R–H</text><line x1=\"69\" y1=\"163\" x2=\"69\" y2=\"238\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"12\" y=\"266\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">CO₂, H₃O⁺ → RCOOH</text><line x1=\"110\" y1=\"134\" x2=\"176\" y2=\"86\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"184\" y=\"90\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">HCHO → 1° alc.</text><line x1=\"110\" y1=\"145\" x2=\"176\" y2=\"145\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"184\" y=\"150\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">R'CHO → 2° alc.</text><line x1=\"110\" y1=\"156\" x2=\"176\" y2=\"204\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"184\" y=\"208\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f172a\">R'₂CO → 3° alc.</text><line x1=\"318\" y1=\"20\" x2=\"318\" y2=\"270\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><text x=\"428\" y=\"34\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Intramolecular Wurtz</text><text x=\"428\" y=\"76\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Br–(CH₂)₅–Br</text><line x1=\"428\" y1=\"88\" x2=\"428\" y2=\"134\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#reactions-with-metals-arr)\" /><text x=\"438\" y=\"116\" text-anchor=\"start\" font-size=\"14\" fill=\"#64748b\">2Na/ether</text><polygon points=\"428,150 460,174 448,212 408,212 396,174\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"428\" y=\"240\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Cyclopentane + 2NaBr</text><text x=\"428\" y=\"264\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Forms 3–6 membered rings</text></svg>",
+     "caption": "Left: synthetic map of Grignard reagent (RMgX). Right: intramolecular Wurtz ring closure.",
+     "alt": "Grignard reaction map showing alkane, carboxylic acid, and 1°, 2°, 3° alcohol syntheses alongside intramolecular Wurtz cyclisation."
+    },
+    {
+     "type": "example",
+     "title": "Multistep Grignard synthesis",
+     "question": "Compound $X$ ($\\text{C}_3\\text{H}_6\\text{O}$) resists oxidation. Reduction of $X$ gives $Y$ ($\\text{C}_3\\text{H}_8\\text{O}$), which reacts with $\\text{HBr}$ to form bromide $Z$. The Grignard reagent of $Z$ reacts with $X$ followed by hydrolysis to give $2,3$-dimethylbutan-$2$-ol. Identify $X$, $Y$, and $Z$.",
+     "steps": [
+      "Since $X$ ($\\text{C}_3\\text{H}_6\\text{O}$) is not readily oxidised, $X$ is a ketone: **propanone** ($\\text{CH}_3\\text{COCH}_3$).",
+      "Reduction of propanone gives $2^\\circ$ alcohol $Y$: **propan-2-ol** ($\\text{CH}_3\\text{CH}(\\text{OH})\\text{CH}_3$).",
+      "$Y + \\text{HBr}$ gives $Z$: **2-bromopropane** ($(\\text{CH}_3)_2\\text{CHBr}$).",
+      "Grignard reagent $(\\text{CH}_3)_2\\text{CHMgBr}$ attacks propanone, giving $(\\text{CH}_3)_2\\text{C}(\\text{OH})\\text{CH}(\\text{CH}_3)_2$ = $2,3$-dimethylbutan-$2$-ol."
+     ],
+     "answer": "$X$ = propanone, $Y$ = propan-2-ol, $Z$ = 2-bromopropane."
+    }
+   ]
+  },
+  {
+   "id": "haloarenes-nucleophilic-substitution",
+   "title": "Haloarenes: Low Reactivity and Nucleophilic Aromatic Substitution",
+   "summary": "Why aryl halides resist SN1/SN2, Dow's process, SNAr activation by -NO2, and the benzyne pathway.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Unlike haloalkanes, aryl halides (haloarenes) are ==extremely unreactive towards nucleophilic substitution== ($\\text{S}_\\text{N}1$ and $\\text{S}_\\text{N}2$). Replacing the halogen on a benzene ring requires either drastic temperature and pressure, strong electron-withdrawing groups, or a very strong base."
+    },
+    {
+     "type": "panels",
+     "title": "Four NCERT reasons for low reactivity of haloarenes",
+     "items": [
+      {
+       "title": "1. Resonance effect",
+       "icon": "atom",
+       "color": "pink",
+       "points": [
+        "Lone pair on $\\text{X}$ conjugates with benzene $\\pi$-electrons",
+        "$\\text{C–X}$ gains **partial double-bond character**",
+        "$\\text{C–Cl}$ length: $169\\ \\text{pm}$ vs $177\\ \\text{pm}$ in haloalkane"
+       ]
+      },
+      {
+       "title": "2. Hybridisation of carbon",
+       "icon": "gauge",
+       "color": "sky",
+       "points": [
+        "Haloarene $\\text{C}$ is $sp^2$ ($33.3\\%$ $s$-character)",
+        "Haloalkane $\\text{C}$ is $sp^3$ ($25\\%$ $s$-character)",
+        "More electronegative $sp^2$ $\\text{C}$ holds bond pair tightly"
+       ]
+      },
+      {
+       "title": "3. Instability of phenyl cation",
+       "icon": "zap",
+       "color": "yellow",
+       "points": [
+        "Self-ionisation gives an $sp^2$ **phenyl cation**",
+        "Empty orbital is $\\perp$ to $\\pi$-ring (no resonance)",
+        "Rules out the $\\text{S}_\\text{N}1$ pathway completely"
+       ]
+      },
+      {
+       "title": "4. Electronic repulsion",
+       "icon": "magnet",
+       "color": "lilac",
+       "points": [
+        "Electron-rich nucleophile is repelled by $\\pi$-cloud",
+        "Aromatic ring also blocks $\\text{S}_\\text{N}2$ backside attack",
+        "Normal $\\text{S}_\\text{N}2$ inversion cannot occur"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 205\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"haloarenes-nucleophilic-substitution-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto-start-reverse\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"250\" y=\"20\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Resonance in Chlorobenzene (Partial C=Cl Double Bond)</text><polygon points=\"65,65 89,79 89,107 65,121 41,107 41,79\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"65\" y1=\"71\" x2=\"84\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"84\" y1=\"104\" x2=\"65\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"46\" y1=\"82\" x2=\"46\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"65\" y1=\"65\" x2=\"65\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"65\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl</text><line x1=\"104\" y1=\"93\" x2=\"130\" y2=\"93\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-start=\"url(#haloarenes-nucleophilic-substitution-arr)\" marker-end=\"url(#haloarenes-nucleophilic-substitution-arr)\" /><polygon points=\"185,65 209,79 209,107 185,121 161,107 161,79\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"204\" y1=\"104\" x2=\"185\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"166\" y1=\"82\" x2=\"166\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"183\" y1=\"65\" x2=\"183\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"187\" y1=\"65\" x2=\"187\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"185\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Cl⁺</text><text x=\"218\" y=\"83\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">⁻</text><line x1=\"228\" y1=\"93\" x2=\"254\" y2=\"93\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-start=\"url(#haloarenes-nucleophilic-substitution-arr)\" marker-end=\"url(#haloarenes-nucleophilic-substitution-arr)\" /><polygon points=\"305,65 329,79 329,107 305,121 281,107 281,79\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"324\" y1=\"82\" x2=\"324\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"286\" y1=\"82\" x2=\"286\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"303\" y1=\"65\" x2=\"303\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"307\" y1=\"65\" x2=\"307\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"305\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Cl⁺</text><text x=\"305\" y=\"138\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#db2777\">⁻</text><line x1=\"346\" y1=\"93\" x2=\"372\" y2=\"93\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-start=\"url(#haloarenes-nucleophilic-substitution-arr)\" marker-end=\"url(#haloarenes-nucleophilic-substitution-arr)\" /><polygon points=\"425,65 449,79 449,107 425,121 401,107 401,79\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"444\" y1=\"82\" x2=\"444\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"425\" y1=\"115\" x2=\"406\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"423\" y1=\"65\" x2=\"423\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><line x1=\"427\" y1=\"65\" x2=\"427\" y2=\"47\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"425\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Cl⁺</text><text x=\"392\" y=\"83\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">⁻</text><rect x=\"30\" y=\"154\" width=\"440\" height=\"36\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1\" /><text x=\"250\" y=\"177\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">C–Cl bond length: 169 pm (chlorobenzene) vs 177 pm (chloroethane)</text></svg>",
+     "caption": "Resonance structures of chlorobenzene showing partial double-bond character and negative charge at ortho/para positions.",
+     "alt": "Four resonance structures of chlorobenzene with double-bonded Cl+ and negative charge at ortho and para carbons."
+    },
+    {
+     "type": "definition",
+     "term": "Dow's process",
+     "text": "Industrial conversion of chlorobenzene to **phenol** by heating with aqueous $\\text{NaOH}$ at ==$623\\ \\text{K}$ and $300\\ \\text{atm}$==, followed by acidification ($\\text{H}_3\\text{O}^+$) of the intermediate sodium phenoxide."
+    },
+    {
+     "type": "formula",
+     "label": "Dow's process",
+     "tex": "\\text{C}_6\\text{H}_5\\text{Cl} \\xrightarrow[(2)\\ \\text{H}_3\\text{O}^+]{(1)\\ \\text{aq. NaOH},\\ 623\\ \\text{K},\\ 300\\ \\text{atm}} \\text{C}_6\\text{H}_5\\text{OH}"
+    },
+    {
+     "type": "text",
+     "text": "Introducing electron-withdrawing nitro ($-\\text{NO}_2$) groups at the **ortho** and **para** positions dramatically lowers the temperature and pressure needed for nucleophilic aromatic substitution ($\\text{S}_\\text{N}\\text{Ar}$, addition–elimination)."
+    },
+    {
+     "type": "table",
+     "caption": "Effect of ortho/para -NO2 groups on SNAr hydrolysis conditions (NCERT)",
+     "head": [
+      "Substrate",
+      "Reagents & Conditions",
+      "Product"
+     ],
+     "rows": [
+      [
+       "Chlorobenzene",
+       "$\\text{aq. NaOH},\\ 623\\ \\text{K},\\ 300\\ \\text{atm}$; then $\\text{H}_3\\text{O}^+$",
+       "Phenol"
+      ],
+      [
+       "4-Nitrochlorobenzene",
+       "$\\text{aq. NaOH},\\ 443\\ \\text{K}$; then $\\text{H}_3\\text{O}^+$",
+       "4-Nitrophenol"
+      ],
+      [
+       "2,4-Dinitrochlorobenzene",
+       "$\\text{aq. NaOH},\\ 368\\ \\text{K}$; then $\\text{H}_3\\text{O}^+$",
+       "2,4-Dinitrophenol"
+      ],
+      [
+       "2,4,6-Trinitrochlorobenzene (picryl chloride)",
+       "Warm $\\text{H}_2\\text{O}$",
+       "2,4,6-Trinitrophenol (picric acid)"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Why ortho/para $-\\text{NO}_2$ activates, but meta $-\\text{NO}_2$ hardly helps:** In the rate-determining step (nucleophilic addition), an anionic **Meisenheimer complex** forms. Its negative charge is delocalised onto the *ortho* and *para* carbons only. An $-\\text{NO}_2$ group at *ortho* or *para* directly accepts this charge by resonance ($-R$), stabilising the carbanion. A *meta* $-\\text{NO}_2$ cannot participate in resonance with the charge and acts only via its weaker $-I$ effect."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "SNAr halogen reactivity trap",
+     "text": "In $\\text{S}_\\text{N}\\text{Ar}$, the leaving-group reactivity order is ==$\\text{Ar–F} \\gg \\text{Ar–Cl} > \\text{Ar–Br} > \\text{Ar–I}$==—the exact **opposite** of $\\text{S}_\\text{N}1/\\text{S}_\\text{N}2$! Because nucleophilic addition (forming the Meisenheimer carbanion) is the rate-determining step, fluorine's strong $-I$ effect stabilises the carbanion best; $\\text{C–X}$ cleavage occurs in the fast second step."
+    },
+    {
+     "type": "text",
+     "text": "**Benzyne (Elimination–Addition) mechanism:** Unactivated aryl halides react with very strong bases such as $\\text{NaNH}_2$ in liquid $\\text{NH}_3$ at $196\\ \\text{K}$ (or $\\text{NaOH}$ at very high $T$). Base abstracts an *ortho*-$\\text{H}$ and eliminates $\\text{X}^-$ to form a strained **benzyne** intermediate, which then adds $\\text{NH}_2^-$ at either triple-bond carbon."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "Benzyne formation requires **at least one ortho-hydrogen** (2,6-disubstituted aryl halides do not react). It gives ==cine-substitution==: $^{14}\\text{C}$-1 labelled chlorobenzene yields an almost $50:50$ mixture of *ipso* (C-1) and *ortho* (C-2) aniline."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"haloarenes-nucleophilic-substitution-arr2\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"120\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Meisenheimer Complex (p-NO₂)</text><polygon points=\"70,65 96,80 96,110 70,125 44,110 44,80\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"91\" y1=\"83\" x2=\"91\" y2=\"107\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"49\" y1=\"83\" x2=\"49\" y2=\"107\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"65\" x2=\"52\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"42\" y=\"43\" font-size=\"14\" fill=\"#059669\">Cl</text><line x1=\"70\" y1=\"65\" x2=\"88\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"92\" y=\"43\" font-size=\"14\" fill=\"#4f46e5\">OH</text><line x1=\"70\" y1=\"125\" x2=\"70\" y2=\"143\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"70\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">⁻NO₂ (delocalised)</text><text x=\"145\" y=\"98\" font-size=\"14\" fill=\"#64748b\">Charge hits</text><text x=\"145\" y=\"116\" font-size=\"14\" fill=\"#64748b\">C-para directly</text><text x=\"120\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">m-NO₂: no direct resonance</text><line x1=\"248\" y1=\"16\" x2=\"248\" y2=\"204\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><text x=\"375\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Benzyne Cine-Substitution</text><polygon points=\"300,65 322,78 322,104 300,117 278,104 278,78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"304\" y1=\"63\" x2=\"322\" y2=\"73\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"300\" y1=\"70\" x2=\"318\" y2=\"81\" stroke=\"#db2777\" stroke-width=\"1.5\" /><line x1=\"318\" y1=\"101\" x2=\"300\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"283\" y1=\"81\" x2=\"283\" y2=\"101\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"294\" y=\"56\" font-size=\"14\" text-anchor=\"end\" fill=\"#d97706\">*C-1</text><line x1=\"336\" y1=\"91\" x2=\"386\" y2=\"91\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-nucleophilic-substitution-arr2)\" /><text x=\"361\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">NH₂⁻/NH₃</text><text x=\"396\" y=\"78\" font-size=\"14\" text-anchor=\"start\" fill=\"#059669\">50% *C1–NH₂</text><text x=\"396\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#059669\">50% C2–NH₂</text><text x=\"375\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">(NaNH₂ / liq. NH₃, 196 K)</text><text x=\"375\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Needs ≥ 1 ortho-H</text></svg>",
+     "caption": "Left: Meisenheimer complex with para -NO2 delocalising the negative charge. Right: Benzyne pathway giving 50:50 ipso/ortho cine-substitution.",
+     "alt": "Diagram showing Meisenheimer complex resonance stabilisation by para-nitro group on the left and benzyne 50:50 cine-substitution on the right."
+    },
+    {
+     "type": "example",
+     "title": "Ranking haloarenes towards aq. NaOH",
+     "question": "Arrange in decreasing order of reactivity towards aqueous $\\text{NaOH}$ ($\\text{S}_\\text{N}\\text{Ar}$): 2,4-dinitrofluorobenzene (I), 2,4-dinitrochlorobenzene (II), 4-nitrochlorobenzene (III), 3-nitrochlorobenzene (IV), chlorobenzene (V).",
+     "steps": [
+      "More *ortho/para* $-\\text{NO}_2$ groups stabilise the Meisenheimer complex more strongly, so two $-\\text{NO}_2$ groups (I, II) > one *para* $-\\text{NO}_2$ (III) > one *meta* $-\\text{NO}_2$ (IV) > unsubstituted (V).",
+      "Between I and II (same $-\\text{NO}_2$ pattern), $\\text{Ar–F}$ reacts faster than $\\text{Ar–Cl}$ in $\\text{S}_\\text{N}\\text{Ar}$ due to fluorine's stronger $-I$ effect in the addition RDS."
+     ],
+     "answer": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV} > \\text{V}$"
+    }
+   ]
+  },
+  {
+   "id": "haloarenes-electrophilic-substitution",
+   "title": "Electrophilic Aromatic Substitution of Haloarenes",
+   "summary": "Why halogens are ortho/para-directing yet ring-deactivating, the four EAS reactions of chlorobenzene, and reactivity trends.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Halogens present a classic paradox in **electrophilic aromatic substitution (EAS)**: they are ==ortho/para-directing yet ring-deactivating==. Their inductive ($-I$) and resonance ($+R$) effects pull in opposite directions."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Reactivity ($-I$ dominates)",
+      "points": [
+       "Strong $-I$ withdraws $\\pi$-electron density from the ring",
+       "Destabilises all arenium ($\\sigma$-complex) intermediates vs benzene",
+       "Order: $\\text{C}_6\\text{H}_6 > \\text{C}_6\\text{H}_5\\text{F} > \\text{C}_6\\text{H}_5\\text{Cl} > \\text{C}_6\\text{H}_5\\text{Br} > \\text{C}_6\\text{H}_5\\text{I}$",
+       "$\\text{C}_6\\text{H}_5\\text{F}$ is fastest among halobenzenes due to best $2p\\text{–}2p$ $+R$ overlap"
+      ]
+     },
+     "right": {
+      "title": "Orientation ($+R$ dominates)",
+      "points": [
+       "Lone-pair donation ($+R$) delocalises positive charge onto $\\text{X}$",
+       "Creates an extra **octet-complete** $\\text{C=X}^+$ resonance form",
+       "This extra form occurs **only** for *ortho* and *para* attack",
+       "Hence *ortho*/*para* arenium ions are more stable than *meta*"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 540 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"haloarenes-electrophilic-substitution-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"122\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Extra +R Form (Para Attack Only)</text><polygon points=\"70,60 94,74 94,102 70,116 46,102 46,74\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"89\" y1=\"77\" x2=\"89\" y2=\"99\" stroke=\"#059669\" stroke-width=\"1.5\" /><line x1=\"51\" y1=\"77\" x2=\"51\" y2=\"99\" stroke=\"#059669\" stroke-width=\"1.5\" /><line x1=\"68\" y1=\"60\" x2=\"68\" y2=\"42\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"72\" y1=\"60\" x2=\"72\" y2=\"42\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"70\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl⁺</text><line x1=\"70\" y1=\"116\" x2=\"54\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"46\" y=\"146\" font-size=\"14\" fill=\"#0f172a\">H</text><line x1=\"70\" y1=\"116\" x2=\"86\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"90\" y=\"146\" font-size=\"14\" fill=\"#4f46e5\">E</text><text x=\"120\" y=\"174\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Para/Ortho: 4 forms (extra C=Cl⁺)</text><text x=\"120\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Meta: 3 forms (no C=Cl⁺)</text><line x1=\"242\" y1=\"14\" x2=\"242\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><text x=\"392\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">4 EAS Reactions of PhCl</text><polygon points=\"392,88 412,100 412,124 392,136 372,124 372,100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"392\" cy=\"112\" r=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"392\" y1=\"88\" x2=\"392\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"392\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Cl</text><line x1=\"392\" y1=\"136\" x2=\"392\" y2=\"166\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-electrophilic-substitution-arr)\" /><text x=\"392\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">conc. H₂SO₄, Δ → p-SO₃H</text><line x1=\"412\" y1=\"112\" x2=\"438\" y2=\"112\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-electrophilic-substitution-arr)\" /><text x=\"444\" y=\"104\" font-size=\"14\" fill=\"#0f172a\">HNO₃/H₂SO₄</text><text x=\"444\" y=\"122\" font-size=\"14\" fill=\"#0f172a\">→ p-NO₂</text><line x1=\"372\" y1=\"112\" x2=\"348\" y2=\"112\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-electrophilic-substitution-arr)\" /><text x=\"342\" y=\"104\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">RCl / RCOCl,</text><text x=\"342\" y=\"122\" font-size=\"14\" text-anchor=\"end\" fill=\"#0f172a\">AlCl₃ → p-R/COR</text><line x1=\"410\" y1=\"92\" x2=\"436\" y2=\"66\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-electrophilic-substitution-arr)\" /><text x=\"442\" y=\"56\" font-size=\"14\" fill=\"#0f172a\">Cl₂/FeCl₃</text><text x=\"442\" y=\"74\" font-size=\"14\" fill=\"#0f172a\">→ p-Cl</text></svg>",
+     "caption": "Left: extra C=Cl+ resonance form in para attack. Right: four standard EAS reactions of chlorobenzene.",
+     "alt": "Arenium ion resonance structure for para attack on chlorobenzene with C=Cl+ double bond on left, and four EAS reactions around chlorobenzene on right."
+    },
+    {
+     "type": "table",
+     "caption": "Four standard EAS reactions of chlorobenzene (para-isomer is major due to steric hindrance at ortho)",
+     "head": [
+      "Reaction",
+      "Reagents & Conditions",
+      "Major Product (para)"
+     ],
+     "rows": [
+      [
+       "Halogenation",
+       "$\\text{Cl}_2$, anhyd. $\\text{FeCl}_3$",
+       "1,4-Dichlorobenzene (+ 1,2-isomer)"
+      ],
+      [
+       "Nitration",
+       "conc. $\\text{HNO}_3$ + conc. $\\text{H}_2\\text{SO}_4$, $\\Delta$",
+       "1-Chloro-4-nitrobenzene (+ 2-isomer)"
+      ],
+      [
+       "Sulphonation",
+       "conc. $\\text{H}_2\\text{SO}_4$, $\\Delta$",
+       "4-Chlorobenzenesulphonic acid (+ 2-isomer)"
+      ],
+      [
+       "Friedel–Crafts alkylation / acylation",
+       "$\\text{CH}_3\\text{Cl}$ or $\\text{CH}_3\\text{COCl}$, anhyd. $\\text{AlCl}_3$",
+       "4-Chlorotoluene / 4-chloroacetophenone"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In JEE and NEET, EAS questions frequently mix haloarenes with strongly activating and strongly deactivating groups. Remember the full reactivity and directing hierarchy:"
+    },
+    {
+     "type": "table",
+     "caption": "EAS reactivity and directing effect across common functional groups",
+     "head": [
+      "Effect on Ring",
+      "Directing",
+      "Groups (Decreasing Reactivity)"
+     ],
+     "rows": [
+      [
+       "Strongly activating",
+       "*ortho/para*",
+       "$-\\text{O}^- > -\\text{NH}_2 > -\\text{NR}_2 > -\\text{OH} > -\\text{OR}$"
+      ],
+      [
+       "Moderately / weakly activating",
+       "*ortho/para*",
+       "$-\\text{NHCOCH}_3 > -\\text{C}_6\\text{H}_5 > -\\text{R}$ (alkyl)"
+      ],
+      [
+       "Weakly deactivating",
+       "*ortho/para*",
+       "$-\\text{F} > -\\text{Cl} > -\\text{Br} > -\\text{I}$"
+      ],
+      [
+       "Strongly deactivating",
+       "*meta*",
+       "$-\\text{COOR} > -\\text{COR} > -\\text{CHO} > -\\text{SO}_3\\text{H} > -\\text{CN} > -\\text{NO}_2 > -\\text{NR}_3^+$"
+      ]
+     ]
+    },
+    {
+     "type": "mnemonic",
+     "title": "Deactivating meta-directors (increasing deactivation)",
+     "key": "Cold Can Soda Never Numb",
+     "expansion": "**C**arboxyl/ester ($-\\text{COOR}$) · **C**arbonyl ($-\\text{COR}/-\\text{CHO}$) · **S**ulphonic ($-\\text{SO}_3\\text{H}$) · **N**itrile ($-\\text{CN}$) · **N**itro ($-\\text{NO}_2$, and $-\\text{NR}_3^+$ strongest)",
+     "color": "sky"
+    },
+    {
+     "type": "example",
+     "title": "EAS reactivity order and counting deactivators",
+     "question": "(a) Arrange in increasing order of EAS reactivity: nitrobenzene (I), chlorobenzene (II), benzene (III), toluene (IV), phenol (V). (b) How many of $-\\text{NO}_2$, $-\\text{Cl}$, $-\\text{OCH}_3$, $-\\text{CN}$, $-\\text{CH}_3$, $-\\text{CHO}$ are ring-deactivating?",
+     "steps": [
+      "(a) $-\\text{OH}$ is strongly activating ($+R$), $-\\text{CH}_3$ is weakly activating ($+I$/hyperconjugation), $-\\text{Cl}$ is weakly deactivating ($-I > +R$), and $-\\text{NO}_2$ is strongly deactivating ($-R, -I$).",
+      "(b) Deactivating groups: $-\\text{NO}_2$, $-\\text{Cl}$ (even though *o/p*-directing!), $-\\text{CN}$, and $-\\text{CHO}$ $\\rightarrow$ **4** groups. ($-\\text{OCH}_3$ and $-\\text{CH}_3$ are activating.)"
+     ],
+     "answer": "(a) $\\text{I} < \\text{II} < \\text{III} < \\text{IV} < \\text{V}$; (b) **4** deactivating groups."
+    }
+   ]
+  },
+  {
+   "id": "haloarenes-with-metals",
+   "title": "Reactions of Haloarenes with Metals",
+   "summary": "Wurtz-Fittig, Fittig, and Ullmann coupling reactions, plus aryl Grignard formation in ether vs THF.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Haloarenes couple with alkyl halides or with another aryl halide in the presence of sodium or copper, and form aryl Grignard reagents with magnesium."
+    },
+    {
+     "type": "formula",
+     "label": "Wurtz–Fittig reaction",
+     "tex": "\\text{Ar–X} + \\text{R–X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{Ar–R} + 2\\text{NaX}",
+     "note": "Gives an **alkylarene** as major product, along with minor $\\text{Ar–Ar}$ and $\\text{R–R}$ self-coupling byproducts."
+    },
+    {
+     "type": "formula",
+     "label": "Fittig reaction",
+     "tex": "2\\text{Ar–X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{Ar–Ar} + 2\\text{NaX}",
+     "note": "Couples two aryl halides to give **diphenyl (biphenyl)**."
+    },
+    {
+     "type": "formula",
+     "label": "Ullmann reaction",
+     "tex": "2\\text{Ar–I} + 2\\text{Cu} \\xrightarrow{\\Delta} \\text{Ar–Ar} + 2\\text{CuI}",
+     "note": "Works best with **aryl iodides**; accelerated by an *ortho* $-\\text{NO}_2$ group."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"haloarenes-with-metals-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"240\" y=\"20\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Coupling Reactions of Halides with Metals</text><text x=\"16\" y=\"56\" font-size=\"14\" font-weight=\"bold\" fill=\"#64748b\">Wurtz (ref):</text><text x=\"130\" y=\"56\" font-size=\"14\" fill=\"#0f172a\">2 R–X</text><line x1=\"185\" y1=\"51\" x2=\"285\" y2=\"51\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-with-metals-arr)\" /><text x=\"235\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Na / ether</text><text x=\"300\" y=\"56\" font-size=\"14\" fill=\"#059669\">R–R + 2NaX</text><text x=\"16\" y=\"102\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Wurtz–Fittig:</text><text x=\"130\" y=\"102\" font-size=\"14\" fill=\"#0f172a\">Ar–X + R–X</text><line x1=\"218\" y1=\"97\" x2=\"285\" y2=\"97\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-with-metals-arr)\" /><text x=\"251\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Na / ether</text><text x=\"300\" y=\"102\" font-size=\"14\" fill=\"#059669\">Ar–R (major)</text><text x=\"16\" y=\"148\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Fittig:</text><text x=\"130\" y=\"148\" font-size=\"14\" fill=\"#0f172a\">2 Ar–X</text><line x1=\"185\" y1=\"143\" x2=\"285\" y2=\"143\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-with-metals-arr)\" /><text x=\"235\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">Na / ether</text><text x=\"300\" y=\"148\" font-size=\"14\" fill=\"#059669\">Ar–Ar + 2NaX</text><text x=\"16\" y=\"194\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Ullmann:</text><text x=\"130\" y=\"194\" font-size=\"14\" fill=\"#0f172a\">2 Ar–I</text><line x1=\"185\" y1=\"189\" x2=\"285\" y2=\"189\" stroke=\"#d97706\" stroke-width=\"1.5\" marker-end=\"url(#haloarenes-with-metals-arr)\" /><text x=\"235\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">Cu, Δ</text><text x=\"300\" y=\"194\" font-size=\"14\" fill=\"#059669\">Ar–Ar + 2CuI</text></svg>",
+     "caption": "Side-by-side comparison of Wurtz, Wurtz–Fittig, Fittig, and Ullmann coupling reactions.",
+     "alt": "Comparison chart of Wurtz, Wurtz-Fittig, Fittig, and Ullmann coupling reactions with reagents and products."
+    },
+    {
+     "type": "text",
+     "text": "**Aryl Grignard reagents:** Aryl bromides and iodides react with $\\text{Mg}$ in **dry ether** to form $\\text{ArMgBr}$ or $\\text{ArMgI}$. Because the aromatic $\\text{C–Cl}$ bond is much stronger, chlorobenzene requires ==dry THF (tetrahydrofuran)== instead of diethyl ether: THF has a higher boiling point ($339\\ \\text{K}$) and coordinates better to $\\text{Mg}^{2+}$. For general reactions of Grignard reagents, see *Reactions of Haloalkanes with Metals (Grignard and Wurtz)*."
+    },
+    {
+     "type": "example",
+     "title": "Identifying coupling and exchange reactions",
+     "question": "Match each reaction with its name: (A) $2\\text{C}_6\\text{H}_5\\text{Cl} + 2\\text{Na} \\xrightarrow{\\text{ether}} \\text{C}_6\\text{H}_5\\text{–C}_6\\text{H}_5$; (B) $\\text{C}_6\\text{H}_5\\text{Br} + \\text{CH}_3\\text{Br} + 2\\text{Na} \\xrightarrow{\\text{ether}} \\text{C}_6\\text{H}_5\\text{CH}_3$; (C) $\\text{C}_2\\text{H}_5\\text{Cl} + \\text{NaI} \\xrightarrow{\\text{acetone}} \\text{C}_2\\text{H}_5\\text{I}$; (D) $\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^- \\xrightarrow{\\text{CuCl}/\\text{HCl}} \\text{C}_6\\text{H}_5\\text{Cl}$.",
+     "steps": [
+      "(A) Couples two aryl halides with $\\text{Na}$ $\\rightarrow$ **Fittig reaction**.",
+      "(B) Couples one aryl halide and one alkyl halide with $\\text{Na}$ $\\rightarrow$ **Wurtz–Fittig reaction**.",
+      "(C) Halogen exchange with $\\text{NaI}$ in dry acetone $\\rightarrow$ **Finkelstein reaction**.",
+      "(D) Diazonium salt with $\\text{CuCl}/\\text{HCl}$ $\\rightarrow$ **Sandmeyer reaction**."
+     ],
+     "answer": "A–Fittig, B–Wurtz–Fittig, C–Finkelstein, D–Sandmeyer"
+    }
+   ]
+  },
+  {
+   "id": "polyhalogen-compounds",
+   "title": "Polyhalogen Compounds: Properties, Reactions, and Environmental Impact",
+   "summary": "Uses, toxicity, key reactions (phosgene, carbylamine, Reimer-Tiemann, iodoform), Freons/ozone depletion, DDT, and BHC.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Carbon compounds containing more than one halogen atom have wide industrial and agricultural applications, but many carry serious health and environmental hazards."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Dichloromethane ($\\text{CH}_2\\text{Cl}_2$, methylene chloride):** Used as a solvent, paint remover, aerosol propellant, process solvent in drug manufacture, and metal-cleaning solvent. Harms the **central nervous system** (impairs hearing/vision at low levels; causes dizziness, nausea, and numbness in fingers/toes at higher levels; burns skin and cornea on direct contact).",
+      "**Tetrachloromethane ($\\text{CCl}_4$, carbon tetrachloride):** Symmetrical tetrahedral molecule ($\\mu = 0$, non-polar solvent for fats/oils). Used in fire extinguishers as **Pyrene** (caution: reacts with superheated steam to form poisonous phosgene, $\\text{COCl}_2$). Causes **liver cancer**, nerve damage, and ozone depletion."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Trichloromethane ($\\text{CHCl}_3$, chloroform):** Prepared via the haloform reaction. In air and sunlight, chloroform slowly oxidises to ==extremely poisonous phosgene gas== ($\\text{COCl}_2$):"
+    },
+    {
+     "type": "formula",
+     "label": "Photo-oxidation and storage of chloroform",
+     "tex": "\\begin{gathered}2\\text{CHCl}_3 + \\text{O}_2 \\xrightarrow{\\text{light}} 2\\text{COCl}_2 + 2\\text{HCl} \\\\[4pt] \\text{COCl}_2 + 2\\text{C}_2\\text{H}_5\\text{OH} \\rightarrow (\\text{C}_2\\text{H}_5\\text{O})_2\\text{CO} + 2\\text{HCl}\\end{gathered}",
+     "note": "Stored in **dark-coloured bottles** (blocks light) **filled to the brim** (excludes air) with **$1\\%$ ethanol** to convert any $\\text{COCl}_2$ into harmless diethyl carbonate."
+    },
+    {
+     "type": "panels",
+     "title": "Important chemical reactions of chloroform (CHCl3)",
+     "items": [
+      {
+       "title": "Carbylamine test",
+       "icon": "flask",
+       "color": "pink",
+       "points": [
+        "$1^\\circ$ amine ($\\text{RNH}_2$ or $\\text{ArNH}_2$) + $\\text{CHCl}_3$ + $3\\text{alc. KOH}$, $\\Delta$",
+        "Gives foul-smelling toxic isocyanide ($\\text{R–NC}$); decomposed by hydrolysis with **dil. $\\text{HCl}$** ($\\rightarrow \\text{R–NH}_3^+\\text{Cl}^- + \\text{HCOOH}$), not alkalis",
+        "$2^\\circ$ and $3^\\circ$ amines do **not** give this test"
+       ]
+      },
+      {
+       "title": "Reimer–Tiemann reaction",
+       "icon": "atom",
+       "color": "mint",
+       "points": [
+        "Phenol + $\\text{CHCl}_3$ + $\\text{aq. NaOH}$, then $\\text{H}_3\\text{O}^+$",
+        "Introduces **$-\\text{CHO}$** at *ortho* $\\rightarrow$ **salicylaldehyde**",
+        "Electrophile is neutral **dichlorocarbene ($:\\text{CCl}_2$)**"
+       ]
+      },
+      {
+       "title": "Reduction",
+       "icon": "droplet",
+       "color": "sky",
+       "points": [
+        "$\\text{CHCl}_3 \\xrightarrow{\\text{Zn}/\\text{HCl}} \\text{CH}_2\\text{Cl}_2$ (partial)",
+        "$\\text{CHCl}_3 \\xrightarrow{\\text{Zn}/\\text{H}_2\\text{O}} \\text{CH}_4$ (complete)"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Triiodomethane ($\\text{CHI}_3$, iodoform):** A pale yellow crystalline solid formed in the **iodoform test** (compounds containing $\\text{CH}_3\\text{CO–}$ or $\\text{CH}_3\\text{CH(OH)–}$ heated with $\\text{I}_2 + \\text{NaOH}$ give a yellow $\\text{CHI}_3$ precipitate). Its earlier use as an antiseptic was due to ==liberated free $\\text{I}_2$==, not iodoform itself."
+    },
+    {
+     "type": "text",
+     "text": "**Freons (chlorofluorocarbons, CFCs):** **Freon-12** ($\\text{CCl}_2\\text{F}_2$) is manufactured from $\\text{CCl}_4$ by Swarts-type fluorination ($\\text{HF}/\\text{SbCl}_5$; see *Preparation from Hydrocarbons and Halogen Exchange*). For any saturated CFC, the **Freon-$xyz$ rule** gives $x = \\text{C}-1$, $y = \\text{H}+1$, $z = \\text{F}$ (for $\\text{CCl}_2\\text{F}_2$: $x=0$, $y=1$, $z=2 \\rightarrow$ Freon-12). In the stratosphere, UV light cleaves $\\text{C–Cl}$ to release $\\text{Cl}^\\bullet$ radicals that destroy ozone:"
+    },
+    {
+     "type": "formula",
+     "label": "Stratospheric ozone depletion by Freon-12",
+     "tex": "\\begin{gathered}\\text{CF}_2\\text{Cl}_2 \\xrightarrow{h\\nu} \\text{Cl}^\\bullet + {}^\\bullet\\text{CF}_2\\text{Cl} \\\\[4pt] \\text{Cl}^\\bullet + \\text{O}_3 \\rightarrow \\text{ClO}^\\bullet + \\text{O}_2\\end{gathered}",
+     "note": "In the atmosphere, $\\text{Cl}^\\bullet$ also abstracts $\\text{H}$ from methane: $\\text{Cl}^\\bullet + \\text{CH}_4 \\rightarrow \\text{HCl} + {}^\\bullet\\text{CH}_3$."
+    },
+    {
+     "type": "text",
+     "text": "**DDT** (*p,p'*-dichlorodiphenyltrichloroethane; IUPAC: **2,2-bis(4-chlorophenyl)-1,1,1-trichloroethane**) is synthesised by heating chlorobenzene ($2\\text{ mol}$) with chloral ($\\text{CCl}_3\\text{CHO}$) in conc. $\\text{H}_2\\text{SO}_4$. Though effective against malaria mosquitoes and lice, DDT is **non-biodegradable** and **fat-soluble**, causing bioaccumulation in fatty tissues and eggshell thinning in birds."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Pesticide note: BHC / Gammexane / Lindane",
+     "text": "**BHC** (benzene hexachloride, $\\text{C}_6\\text{H}_6\\text{Cl}_6$, IUPAC: $1,2,3,4,5,6$-hexachlorocyclohexane) is made by adding $3\\text{Cl}_2$ to benzene under UV light ($h\\nu$). Its $\\gamma$-isomer is **Gammexane (Lindane)**, a chlorinated pesticide like DDT, Aldrin, and Dieldrin (do not confuse with hexachlorobenzene, $\\text{C}_6\\text{Cl}_6$, or non-pesticide CFCs)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"polyhalogen-compounds-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"105\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">DDT</text><polygon points=\"55,77 73,88 73,109 55,120 37,109 37,88\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"55\" cy=\"98\" r=\"9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"37\" y1=\"109\" x2=\"28\" y2=\"117\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"22\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl</text><polygon points=\"155,77 173,88 173,109 155,120 137,109 137,88\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><circle cx=\"155\" cy=\"98\" r=\"9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"173\" y1=\"109\" x2=\"182\" y2=\"117\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"186\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl</text><line x1=\"73\" y1=\"88\" x2=\"96\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"137\" y1=\"88\" x2=\"114\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"105\" y1=\"60\" x2=\"105\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"105\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">CCl₃</text><text x=\"105\" y=\"74\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">CH</text><line x1=\"208\" y1=\"16\" x2=\"208\" y2=\"204\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><text x=\"285\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Freon-12 &amp; BHC</text><text x=\"285\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">CCl₂F₂ (Freon-12)</text><polygon points=\"285,90 307,103 307,129 285,142 263,129 263,103\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"285\" y1=\"90\" x2=\"285\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"285\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl</text><line x1=\"307\" y1=\"103\" x2=\"317\" y2=\"97\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"320\" y=\"99\" font-size=\"14\" fill=\"#059669\">Cl</text><line x1=\"307\" y1=\"129\" x2=\"317\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"320\" y=\"142\" font-size=\"14\" fill=\"#059669\">Cl</text><line x1=\"285\" y1=\"142\" x2=\"285\" y2=\"154\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"285\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Cl</text><line x1=\"263\" y1=\"129\" x2=\"253\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"250\" y=\"142\" font-size=\"14\" text-anchor=\"end\" fill=\"#059669\">Cl</text><line x1=\"263\" y1=\"103\" x2=\"253\" y2=\"97\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"250\" y=\"99\" font-size=\"14\" text-anchor=\"end\" fill=\"#059669\">Cl</text><text x=\"285\" y=\"194\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">BHC (no ring π-bonds)</text><line x1=\"360\" y1=\"16\" x2=\"360\" y2=\"204\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><text x=\"430\" y=\"20\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">CHCl₃ Reactions</text><text x=\"430\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">O₂/hν → COCl₂</text><text x=\"430\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4f46e5\">1° RNH₂/KOH → RNC</text><text x=\"430\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">PhOH/NaOH →</text><text x=\"430\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">Salicylaldehyde</text><text x=\"430\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">(via :CCl₂)</text></svg>",
+     "caption": "Structures of DDT, Freon-12, and BHC (Gammexane), plus key reactions of chloroform.",
+     "alt": "Structural diagrams of DDT and BHC alongside Freon-12 formula and chloroform reaction summary."
+    },
+    {
+     "type": "example",
+     "title": "Chloroform oxidation & Freon-114 formula",
+     "question": "(a) Compound A oxidises in sunlight and air to form a toxic gas B, which is decomposed by adding 1% of C during storage. Identify A, B, and C. (b) Find the formula of Freon-114.",
+     "steps": [
+      "(a) Chloroform ($\\text{CHCl}_3$, A) undergoes photo-oxidation to toxic phosgene ($\\text{COCl}_2$, B). $1\\%$ ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$, C) converts $\\text{COCl}_2$ to harmless diethyl carbonate.",
+      "(b) For Freon-114 ($xyz = 114$): $\\text{C} = x+1 = 2$, $\\text{H} = y-1 = 0$, $\\text{F} = z = 4$. Remaining valencies of $\\text{C}_2$ ($2(2)+2 - 4 = 2$) are $\\text{Cl}$."
+     ],
+     "answer": "(a) A = $\\text{CHCl}_3$, B = $\\text{COCl}_2$, C = $\\text{C}_2\\text{H}_5\\text{OH}$; (b) $\\text{C}_2\\text{Cl}_2\\text{F}_4$"
+    }
+   ]
+  },
+  {
+   "id": "organic-conversions-and-problem-solving",
+   "title": "Multistep Synthesis, Organic Conversions, and Exam Traps",
+   "summary": "Chain-length strategies, name-reaction matcher, reactivity comparison, and high-yield JEE/NEET exam traps.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Multistep conversion questions in JEE and NEET test how fluently you connect haloalkanes and haloarenes with alcohols, alkenes, nitriles, amines, and Grignard reagents."
+    },
+    {
+     "type": "panels",
+     "title": "Master interconversion strategies",
+     "items": [
+      {
+       "title": "Chain ascending (+C)",
+       "icon": "zap",
+       "color": "mint",
+       "points": [
+        "$\\text{R–X} \\xrightarrow{\\text{KCN}} \\text{R–CN} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{R–COOH}$",
+        "$\\text{R–CN} \\xrightarrow{\\text{LiAlH}_4} \\text{R–CH}_2\\text{NH}_2$",
+        "$\\text{RMgX} + \\text{HCHO} \\rightarrow \\text{R–CH}_2\\text{OH}$; $+\\ \\text{CO}_2 \\rightarrow \\text{R–COOH}$",
+        "Wurtz reaction doubles carbon chain"
+       ]
+      },
+      {
+       "title": "Chain descending (-1 C)",
+       "icon": "calculator",
+       "color": "peach",
+       "points": [
+        "**Hunsdiecker:** $\\text{RCOOAg} + \\text{Br}_2 \\xrightarrow{\\text{CCl}_4} \\text{R–Br} + \\text{CO}_2$",
+        "Soda-lime decarboxylation: $\\text{RCOONa} \\rightarrow \\text{R–H}$",
+        "Hoffmann bromamide: $\\text{RCONH}_2 \\rightarrow \\text{R–NH}_2$"
+       ]
+      },
+      {
+       "title": "Shifting halogen position",
+       "icon": "cable",
+       "color": "sky",
+       "points": [
+        "$1^\\circ \\rightarrow 2^\\circ$: $\\text{alc. KOH} \\rightarrow$ alkene $\\xrightarrow{\\text{HBr}} 2^\\circ$ bromide",
+        "$2^\\circ \\rightarrow 1^\\circ$: $\\text{alc. KOH} \\rightarrow$ alkene $\\xrightarrow{\\text{HBr/peroxide}} 1^\\circ$ bromide"
+       ]
+      },
+      {
+       "title": "Aliphatic → Aromatic",
+       "icon": "atom",
+       "color": "lilac",
+       "points": [
+        "$3\\text{C}_2\\text{H}_2 \\xrightarrow{\\text{red hot Fe},\\ 873\\ \\text{K}} \\text{C}_6\\text{H}_6$",
+        "$\\text{C}_6\\text{H}_6 \\rightarrow \\text{PhNO}_2 \\rightarrow \\text{PhNH}_2 \\rightarrow \\text{PhN}_2^+\\text{Cl}^-$",
+        "Diazonium gives $\\text{ArCl/Br/I/F/CN}$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Name-reaction and reagent matcher across the chapter",
+     "head": [
+      "Reaction",
+      "Substrate",
+      "Reagent / Condition",
+      "Product"
+     ],
+     "rows": [
+      [
+       "Darzen",
+       "$\\text{R–OH}$",
+       "$\\text{SOCl}_2$ (pyridine)",
+       "$\\text{R–Cl} + \\text{SO}_2\\uparrow + \\text{HCl}\\uparrow$"
+      ],
+      [
+       "Lucas test",
+       "$\\text{R–OH}$",
+       "conc. $\\text{HCl} + \\text{anhyd. ZnCl}_2$",
+       "$\\text{R–Cl}$ turbidity ($3^\\circ > 2^\\circ > 1^\\circ$)"
+      ],
+      [
+       "Finkelstein",
+       "$\\text{R–Cl/Br}$",
+       "$\\text{NaI}$ in dry acetone",
+       "$\\text{R–I}$"
+      ],
+      [
+       "Swarts",
+       "$\\text{R–Cl/Br}$",
+       "$\\text{AgF} / \\text{Hg}_2\\text{F}_2 / \\text{SbF}_3$",
+       "$\\text{R–F}$"
+      ],
+      [
+       "Sandmeyer",
+       "$\\text{ArN}_2^+\\text{X}^-$",
+       "$\\text{CuCl}/\\text{HCl}$, $\\text{CuBr}/\\text{HBr}$, $\\text{CuCN}/\\text{KCN}$",
+       "$\\text{Ar–Cl/Br/CN}$"
+      ],
+      [
+       "Gattermann",
+       "$\\text{ArN}_2^+\\text{X}^-$",
+       "$\\text{Cu powder} + \\text{HCl/HBr}$",
+       "$\\text{Ar–Cl/Br}$"
+      ],
+      [
+       "Balz–Schiemann",
+       "$\\text{ArN}_2^+\\text{Cl}^-$",
+       "$\\text{HBF}_4$, then $\\Delta$",
+       "$\\text{Ar–F}$"
+      ],
+      [
+       "Wurtz",
+       "$2\\text{R–X}$",
+       "$\\text{Na}$ in dry ether",
+       "$\\text{R–R}$"
+      ],
+      [
+       "Wurtz–Fittig",
+       "$\\text{Ar–X} + \\text{R–X}$",
+       "$\\text{Na}$ in dry ether",
+       "$\\text{Ar–R}$"
+      ],
+      [
+       "Fittig",
+       "$2\\text{Ar–X}$",
+       "$\\text{Na}$ in dry ether",
+       "$\\text{Ar–Ar}$"
+      ],
+      [
+       "Ullmann",
+       "$2\\text{Ar–I}$",
+       "$\\text{Cu},\\ \\Delta$",
+       "$\\text{Ar–Ar}$"
+      ],
+      [
+       "Dow's",
+       "$\\text{C}_6\\text{H}_5\\text{Cl}$",
+       "$\\text{aq. NaOH},\\ 623\\ \\text{K},\\ 300\\ \\text{atm}$; $\\text{H}_3\\text{O}^+$",
+       "$\\text{C}_6\\text{H}_5\\text{OH}$"
+      ],
+      [
+       "Carbylamine",
+       "$1^\\circ\\ \\text{RNH}_2$",
+       "$\\text{CHCl}_3 + \\text{alc. KOH},\\ \\Delta$",
+       "$\\text{R–NC}$ (foul smell)"
+      ],
+      [
+       "Reimer–Tiemann",
+       "$\\text{C}_6\\text{H}_5\\text{OH}$",
+       "$\\text{CHCl}_3 + \\text{aq. NaOH}$; $\\text{H}_3\\text{O}^+$",
+       "Salicylaldehyde"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Reactivity order comparison across substitution and elimination mechanisms",
+     "head": [
+      "Mechanism",
+      "Substrate Order",
+      "Halogen Order"
+     ],
+     "rows": [
+      [
+       "$\\text{S}_\\text{N}1$",
+       "$3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3\\text{X}$ (allylic/benzylic fast)",
+       "$\\text{R–I} > \\text{R–Br} > \\text{R–Cl} > \\text{R–F}$"
+      ],
+      [
+       "$\\text{S}_\\text{N}2$",
+       "$\\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ > 3^\\circ$",
+       "$\\text{R–I} > \\text{R–Br} > \\text{R–Cl} > \\text{R–F}$"
+      ],
+      [
+       "$\\text{E}2$",
+       "$3^\\circ > 2^\\circ > 1^\\circ$ (alkene stability)",
+       "$\\text{R–I} > \\text{R–Br} > \\text{R–Cl} > \\text{R–F}$"
+      ],
+      [
+       "$\\text{S}_\\text{N}\\text{Ar}$",
+       "More *o/p*-$\\text{NO}_2$ $\\rightarrow$ faster",
+       "$\\text{Ar–F} \\gg \\text{Ar–Cl} > \\text{Ar–Br} > \\text{Ar–I}$"
+      ],
+      [
+       "$\\text{EAS}$ (halobenzenes)",
+       "$\\text{C}_6\\text{H}_6 > \\text{Ar–X}$ (deactivated)",
+       "$\\text{Ar–F} > \\text{Ar–Cl} > \\text{Ar–Br} > \\text{Ar–I}$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Six high-frequency JEE / NEET exam traps",
+     "text": "1. **Allylic ($sp^3$) vs vinylic ($sp^2$):** Allylic halides undergo rapid $\\text{S}_\\text{N}1$/$\\text{S}_\\text{N}2$, whereas vinylic halides resist both.\\n2. **Ambident nucleophiles & isocyanides:** $\\text{KCN}$ gives nitrile ($\\text{R–CN}$), $\\text{AgCN}$ gives isocyanide ($\\text{R–NC}$); $\\text{KNO}_2$ gives nitrite ($\\text{R–ONO}$), $\\text{AgNO}_2$ gives nitro ($\\text{R–NO}_2$). Isocyanides ($\\text{R–NC}$) also form from $1^\\circ$ amines via the carbylamine reaction ($\\text{CHCl}_3/\\text{alc. KOH}$).\\n3. **Dipole moment:** $\\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{F} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I}$ (shorter $\\text{C–F}$ distance reduces $\\mu = qd$).\\n4. **Dichlorobenzene m.p.:** *p*-Dichlorobenzene has a much higher m.p. ($323\\ \\text{K}$) than *o*- and *m*-isomers due to crystal symmetry, though b.p. are similar.\\n5. **Fluoroarene speed:** $\\text{Ar–F}$ is fastest among halobenzenes in **both** $\\text{S}_\\text{N}\\text{Ar}$ (strong $-I$) and $\\text{EAS}$ ($2p\\text{–}2p$ $+R$ overlap).\\n6. **E2 geometry:** $\\text{E}2$ requires **anti-periplanar** $\\text{H}$ and $\\text{X}$ (see *Elimination Reactions and SN vs E Competition*)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 520 256\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"organic-conversions-and-problem-solving-arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#4f46e5\" /></marker></defs><text x=\"260\" y=\"20\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Master Organic Conversion Map</text><rect x=\"18\" y=\"38\" width=\"82\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"59\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Alkane</text><rect x=\"18\" y=\"122\" width=\"82\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"59\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">Alkene</text><rect x=\"180\" y=\"80\" width=\"84\" height=\"34\" rx=\"6\" fill=\"#eef2ff\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"222\" y=\"102\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#4f46e5\">R–X</text><rect x=\"180\" y=\"166\" width=\"84\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"222\" y=\"187\" font-size=\"14\" text-anchor=\"middle\" fill=\"#059669\">R–OH</text><rect x=\"350\" y=\"38\" width=\"86\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#d97706\" stroke-width=\"1.5\" /><text x=\"393\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">RMgX</text><rect x=\"350\" y=\"92\" width=\"86\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"1.5\" /><text x=\"393\" y=\"113\" font-size=\"14\" text-anchor=\"middle\" fill=\"#7c3aed\">R–CN</text><rect x=\"350\" y=\"148\" width=\"114\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"407\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">R–CH₂NH₂</text><rect x=\"18\" y=\"204\" width=\"82\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"59\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">Ar–X</text><rect x=\"180\" y=\"210\" width=\"116\" height=\"32\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><text x=\"238\" y=\"231\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">Ar–R / Ar–Ar</text><line x1=\"100\" y1=\"54\" x2=\"180\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"138\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">X₂/hν</text><line x1=\"100\" y1=\"138\" x2=\"180\" y2=\"104\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"138\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#64748b\">HX</text><line x1=\"212\" y1=\"114\" x2=\"212\" y2=\"166\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"204\" y=\"146\" font-size=\"14\" text-anchor=\"end\" fill=\"#059669\">aq. KOH</text><line x1=\"232\" y1=\"166\" x2=\"232\" y2=\"114\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"240\" y=\"146\" font-size=\"14\" text-anchor=\"start\" fill=\"#059669\">SOCl₂</text><line x1=\"264\" y1=\"90\" x2=\"350\" y2=\"54\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"304\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d97706\">Mg</text><line x1=\"264\" y1=\"102\" x2=\"350\" y2=\"108\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"307\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#7c3aed\">KCN</text><line x1=\"393\" y1=\"124\" x2=\"393\" y2=\"148\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"402\" y=\"141\" font-size=\"14\" fill=\"#db2777\">LiAlH₄</text><line x1=\"100\" y1=\"222\" x2=\"180\" y2=\"226\" stroke=\"#4f46e5\" stroke-width=\"1.5\" marker-end=\"url(#organic-conversions-and-problem-solving-arr)\" /><text x=\"140\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0284c7\">Na/ether</text></svg>",
+     "caption": "Master organic conversion map connecting alkanes, alkenes, alcohols, haloalkanes, Grignard reagents, nitriles, amines, and haloarenes.",
+     "alt": "Flowchart of organic conversions centered on haloalkanes (R-X) linking to alkanes, alkenes, alcohols, Grignard reagents, nitriles, amines, and haloarenes."
+    },
+    {
+     "type": "example",
+     "title": "Pattern 1: Elimination, HBr addition, and aq. KOH",
+     "question": "1-Bromobutane is treated with $\\text{alc. KOH}$ to give A, which reacts with $\\text{HBr}$ (no peroxide) to give major product B. Treating B with $\\text{aq. KOH}$ gives C. Identify A, B, and C.",
+     "steps": [
+      "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{Br} \\xrightarrow{\\text{alc. KOH}} \\text{CH}_3\\text{CH}_2\\text{CH=CH}_2$ (but-1-ene, A; $\\text{E}2$ dehydrohalogenation).",
+      "But-1-ene + $\\text{HBr}$ (Markovnikov) $\\rightarrow$ $\\text{CH}_3\\text{CH}_2\\text{CH(Br)CH}_3$ (2-bromobutane, B).",
+      "B + $\\text{aq. KOH}$ (nucleophilic substitution) $\\rightarrow$ $\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$ (butan-2-ol, C)."
+     ],
+     "answer": "A = but-1-ene, B = 2-bromobutane, C = butan-2-ol"
+    },
+    {
+     "type": "example",
+     "title": "Pattern 2: Structure deduction (Lucas + Grignard)",
+     "question": "An alcohol A ($\\text{C}_4\\text{H}_{10}\\text{O}$) gives turbidity with Lucas reagent in $5\\ \\text{min}$. With $\\text{SOCl}_2$ it gives B, which reacts with $\\text{Mg}$/ether and then $\\text{CO}_2$/$\\text{H}_3\\text{O}^+$ to give 2-methylbutanoic acid. Identify A and B.",
+     "steps": [
+      "Turbidity in $5\\ \\text{min}$ with Lucas reagent means A is a **$2^\\circ$ alcohol** of formula $\\text{C}_4\\text{H}_{10}\\text{O}$, so A must be **butan-2-ol** ($\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$).",
+      "A + $\\text{SOCl}_2$ $\\rightarrow$ **2-chlorobutane** (B).",
+      "B + $\\text{Mg/ether}$ $\\rightarrow$ $\\text{CH}_3\\text{CH}_2\\text{CH(MgCl)CH}_3$, which with $\\text{CO}_2$/$\\text{H}_3\\text{O}^+$ gives 2-methylbutanoic acid."
+     ],
+     "answer": "A = butan-2-ol, B = 2-chlorobutane"
+    },
+    {
+     "type": "example",
+     "title": "Pattern 3: Aromatic multistep sequence",
+     "question": "Toluene is treated with $\\text{Cl}_2/\\text{FeCl}_3$ in the dark to give major isomer A, which is oxidised with $\\text{KMnO}_4/\\text{KOH}$ followed by $\\text{H}_3\\text{O}^+$ to give B. Identify A and B.",
+     "steps": [
+      "$-\\text{CH}_3$ is *o/p*-directing, so $\\text{Cl}_2/\\text{FeCl}_3$ in the dark gives **4-chlorotoluene** (A) as the major *para* isomer.",
+      "Side-chain oxidation with $\\text{KMnO}_4/\\text{KOH}$ converts $-\\text{CH}_3$ to $-\\text{COO}^-$, and acidification gives **4-chlorobenzoic acid** (B)."
+     ],
+     "answer": "A = 4-chlorotoluene, B = 4-chlorobenzoic acid"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "nature-of-cx-bond",
+   "label": "C–X bond length & enthalpy trends",
+   "tex": "\\text{Length: }\\text{C–F} < \\text{C–Cl} < \\text{C–Br} < \\text{C–I}",
+   "note": "Enthalpy follows the reverse order: $\\text{C–F} > \\text{C–Cl} > \\text{C–Br} > \\text{C–I}$"
+  },
+  {
+   "section": "nature-of-cx-bond",
+   "label": "Methyl halide dipole moment order",
+   "tex": "\\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{F} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I}",
+   "note": "$\\mu = q\\times d$; shorter $\\text{C–F}$ ($139\\text{ pm}$) lowers $\\text{CH}_3\\text{F}$ ($1.847\\text{ D}$) below $\\text{CH}_3\\text{Cl}$ ($1.860\\text{ D}$)"
+  },
+  {
+   "section": "prep-haloalkanes-alcohols",
+   "label": "Alcohols with phosphorus halides",
+   "tex": "\\begin{gathered}3\\text{ROH} + \\text{PCl}_3 \\rightarrow 3\\text{RCl} + \\text{H}_3\\text{PO}_3 \\\\[4pt] \\text{ROH} + \\text{PCl}_5 \\rightarrow \\text{RCl} + \\text{POCl}_3 + \\text{HCl}\\end{gathered}"
+  },
+  {
+   "section": "prep-haloalkanes-alcohols",
+   "label": "Darzen's process",
+   "tex": "\\text{ROH} + \\text{SOCl}_2 \\rightarrow \\text{RCl} + \\text{SO}_2\\uparrow + \\text{HCl}\\uparrow",
+   "note": "Neat/ether: $\\text{S}_\\text{N}\\text{i}$ (retention); with pyridine: $\\text{S}_\\text{N}2$ (inversion)"
+  },
+  {
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "label": "Finkelstein reaction",
+   "tex": "\\text{R–X} + \\text{NaI} \\xrightarrow{\\text{dry acetone}} \\text{R–I} + \\text{NaX}\\downarrow",
+   "note": "$\\text{X} = \\text{Cl, Br}$; driven by precipitation of $\\text{NaX}$"
+  },
+  {
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "label": "Swarts reaction",
+   "tex": "\\text{R–X} + \\text{AgF} \\rightarrow \\text{R–F} + \\text{AgX}\\downarrow",
+   "note": "Also uses $\\text{Hg}_2\\text{F}_2, \\text{CoF}_2,\\text{ or SbF}_3$ to prepare alkyl fluorides"
+  },
+  {
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "label": "Hunsdiecker reaction",
+   "tex": "\\text{RCOOAg} + \\text{Br}_2 \\xrightarrow{\\text{CCl}_4,\\ \\Delta} \\text{R–Br} + \\text{CO}_2\\uparrow + \\text{AgBr}\\downarrow",
+   "note": "Step-down by 1 carbon"
+  },
+  {
+   "section": "preparation-of-haloarenes",
+   "label": "Sandmeyer and Balz–Schiemann reactions",
+   "tex": "\\begin{gathered}\\text{ArN}_2^+\\text{X}^- \\xrightarrow{\\text{Cu}_2\\text{X}_2/\\text{HX}} \\text{ArX} + \\text{N}_2\\uparrow \\\\[4pt] \\text{ArN}_2^+\\text{Cl}^- \\xrightarrow{\\text{HBF}_4,\\ \\Delta} \\text{ArF} + \\text{BF}_3 + \\text{N}_2\\uparrow\\end{gathered}",
+   "note": "Warming $\\text{ArN}_2^+\\text{Cl}^-$ with aq. $\\text{KI}$ gives $\\text{ArI}$ without copper catalyst"
+  },
+  {
+   "section": "physical-properties",
+   "label": "Haloalkane boiling point trends",
+   "tex": "\\text{R–I} > \\text{R–Br} > \\text{R–Cl} > \\text{R–F}",
+   "note": "For isomers, branching lowers b.p. ($1^\\circ > 2^\\circ > 3^\\circ$)"
+  },
+  {
+   "label": "Leaving group ability order",
+   "tex": "\\text{OTs}^- > \\text{I}^- > \\text{Br}^- > \\text{Cl}^- \\gg \\text{F}^-",
+   "note": "Weak bases are better leaving groups.",
+   "section": "nucleophilic-substitution-overview"
+  },
+  {
+   "label": "Ambident cyanide & nitrite reactions",
+   "tex": "\\begin{gathered} \\text{R}-\\text{X} + \\text{KCN} \\rightarrow \\text{R}-\\text{CN} \\\\[4pt] \\text{R}-\\text{X} + \\text{AgCN} \\rightarrow \\text{R}-\\text{NC} \\\\[4pt] \\text{R}-\\text{X} + \\text{KNO}_2 \\rightarrow \\text{R}-\\text{O}-\\text{N}=\\text{O} \\\\[4pt] \\text{R}-\\text{X} + \\text{AgNO}_2 \\rightarrow \\text{R}-\\text{NO}_2 \\end{gathered}",
+   "section": "nucleophilic-substitution-overview"
+  },
+  {
+   "label": "SN2 rate law & reactivity",
+   "tex": "\\begin{gathered} \\text{Rate} = k[\\text{RX}][\\text{Nu}^-] \\\\[4pt] \\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ \\gg 3^\\circ \\end{gathered}",
+   "note": "100% Walden inversion; polar aprotic solvents accelerate.",
+   "section": "sn2-and-sn1-mechanisms"
+  },
+  {
+   "label": "SN1 rate law & reactivity",
+   "tex": "\\begin{gathered} \\text{Rate} = k[\\text{RX}] \\\\[4pt] \\text{Benzylic}/\\text{Allylic} \\approx 3^\\circ > 2^\\circ > 1^\\circ \\end{gathered}",
+   "note": "Planar carbocation intermediate; polar protic solvents accelerate.",
+   "section": "sn2-and-sn1-mechanisms"
+  },
+  {
+   "label": "Specific rotation",
+   "tex": "[\\alpha]_\\lambda^T = \\frac{\\theta}{l \\times c}",
+   "note": "l in dm, c in g/mL.",
+   "section": "stereochemical-aspects"
+  },
+  {
+   "label": "E2 & E1 rate laws",
+   "tex": "\\begin{gathered} \\text{Rate}_{\\text{E2}} = k[\\text{RX}][\\text{Base}] \\\\[4pt] \\text{Rate}_{\\text{E1}} = k[\\text{RX}] \\end{gathered}",
+   "note": "E2 requires 180° anti-periplanar geometry.",
+   "section": "elimination-reactions"
+  },
+  {
+   "label": "Grignard reagent syntheses",
+   "tex": "\\begin{gathered} \\text{RMgX} + \\text{H}_2\\text{O} \\rightarrow \\text{R}-\\text{H} \\\\[4pt] \\text{RMgX} + \\text{CO}_2 \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{RCOOH} \\\\[4pt] \\text{RMgX} + \\text{HCHO} \\xrightarrow{\\text{H}_3\\text{O}^+} 1^\\circ\\text{ alcohol} \\end{gathered}",
+   "section": "reactions-with-metals"
+  },
+  {
+   "label": "Wurtz reaction",
+   "tex": "2\\text{R}-\\text{X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{R}-\\text{R} + 2\\text{NaX}",
+   "note": "Fails for 3° halides (elimination); forms 3–6 membered rings intramolecularly.",
+   "section": "reactions-with-metals"
+  },
+  {
+   "section": "haloarenes-nucleophilic-substitution",
+   "label": "Dow's process",
+   "tex": "\\text{C}_6\\text{H}_5\\text{Cl} \\xrightarrow[(2)\\ \\text{H}_3\\text{O}^+]{(1)\\ \\text{aq. NaOH},\\ 623\\ \\text{K},\\ 300\\ \\text{atm}} \\text{C}_6\\text{H}_5\\text{OH}"
+  },
+  {
+   "section": "haloarenes-nucleophilic-substitution",
+   "label": "SNAr halogen reactivity",
+   "tex": "\\text{Ar–F} \\gg \\text{Ar–Cl} > \\text{Ar–Br} > \\text{Ar–I}",
+   "note": "Opposite to SN1/SN2; addition is RDS"
+  },
+  {
+   "section": "haloarenes-electrophilic-substitution",
+   "label": "EAS reactivity of halobenzenes",
+   "tex": "\\text{C}_6\\text{H}_6 > \\text{C}_6\\text{H}_5\\text{F} > \\text{C}_6\\text{H}_5\\text{Cl} > \\text{C}_6\\text{H}_5\\text{Br} > \\text{C}_6\\text{H}_5\\text{I}",
+   "note": "All halogens are o/p-directing yet deactivating"
+  },
+  {
+   "section": "haloarenes-with-metals",
+   "label": "Wurtz–Fittig reaction",
+   "tex": "\\text{Ar–X} + \\text{R–X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{Ar–R} + 2\\text{NaX}"
+  },
+  {
+   "section": "haloarenes-with-metals",
+   "label": "Fittig and Ullmann reactions",
+   "tex": "\\begin{gathered}2\\text{Ar–X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{Ar–Ar} + 2\\text{NaX} \\\\[4pt] 2\\text{Ar–I} + 2\\text{Cu} \\xrightarrow{\\Delta} \\text{Ar–Ar} + 2\\text{CuI}\\end{gathered}"
+  },
+  {
+   "section": "polyhalogen-compounds",
+   "label": "Photo-oxidation of chloroform",
+   "tex": "2\\text{CHCl}_3 + \\text{O}_2 \\xrightarrow{\\text{light}} 2\\text{COCl}_2 + 2\\text{HCl}",
+   "note": "1% ethanol converts phosgene to diethyl carbonate"
+  },
+  {
+   "section": "polyhalogen-compounds",
+   "label": "Ozone depletion by Freon-12",
+   "tex": "\\text{CF}_2\\text{Cl}_2 \\xrightarrow{h\\nu} \\text{Cl}^\\bullet + {}^\\bullet\\text{CF}_2\\text{Cl},\\quad \\text{Cl}^\\bullet + \\text{O}_3 \\rightarrow \\text{ClO}^\\bullet + \\text{O}_2"
+  },
+  {
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "label": "Peroxide (Kharasch) effect",
+   "tex": "\\text{R–CH=CH}_2 + \\text{HBr} \\xrightarrow{\\text{ROOR}} \\text{R–CH}_2\\text{CH}_2\\text{Br}",
+   "note": "Anti-Markovnikov radical addition; works only with HBr"
+  },
+  {
+   "section": "polyhalogen-compounds",
+   "label": "Carbylamine & Reimer–Tiemann (CHCl₃)",
+   "tex": "\\begin{gathered}1^\\circ\\text{ RNH}_2 + \\text{CHCl}_3 + 3\\text{KOH} \\xrightarrow{\\Delta} \\text{R–NC} + 3\\text{KCl} + 3\\text{H}_2\\text{O} \\\\[4pt] \\text{C}_6\\text{H}_5\\text{OH} + \\text{CHCl}_3 + \\text{aq. NaOH} \\xrightarrow{\\text{H}_3\\text{O}^+} o\\text{-HOC}_6\\text{H}_4\\text{CHO}\\end{gathered}",
+   "note": "Toxic R–NC decomposes in dil. HCl; Reimer–Tiemann electrophile is :CCl₂"
+  },
+  {
+   "section": "polyhalogen-compounds",
+   "label": "Freon-xyz nomenclature rule",
+   "tex": "\\text{Freon-}xyz:\\quad x = \\text{C}-1,\\quad y = \\text{H}+1,\\quad z = \\text{F}",
+   "note": "Example: Freon-12 is CCl₂F₂; Freon-114 is C₂Cl₂F₄"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the hybridisation of the C–Cl carbon in allyl chloride vs vinyl chloride?",
+   "back": "Allyl chloride ($\\text{CH}_2\\text{=CH–CH}_2\\text{Cl}$) has **$sp^3$** $\\text{C–Cl}$; vinyl chloride ($\\text{CH}_2\\text{=CH–Cl}$) has **$sp^2$** $\\text{C–Cl}$."
+  },
+  {
+   "front": "Why is the dipole moment of $\\text{CH}_3\\text{Cl}$ greater than $\\text{CH}_3\\text{F}$?",
+   "back": "Because $\\mu = q \\times d$, and the much shorter $\\text{C–F}$ bond ($139\\text{ pm}$ vs $178\\text{ pm}$) outweighs fluorine's higher electronegativity."
+  },
+  {
+   "front": "Name the phosphorus byproducts when $\\text{ROH}$ reacts with $\\text{PCl}_3$ vs $\\text{PCl}_5$.",
+   "back": "$\\text{PCl}_3$ gives **$\\text{H}_3\\text{PO}_3$** (phosphorous acid); $\\text{PCl}_5$ gives **$\\text{POCl}_3$** ($+\\ \\text{HCl}$)."
+  },
+  {
+   "front": "What is the stereochemical outcome of Darzen's process ($\\text{ROH} + \\text{SOCl}_2$) with and without pyridine?",
+   "back": "Without pyridine (neat/ether): **retention** ($\\text{S}_\\text{N}\\text{i}$). With pyridine: **inversion** ($\\text{S}_\\text{N}2$)."
+  },
+  {
+   "front": "Why does the peroxide (Kharasch) anti-Markovnikov effect work only with $\\text{HBr}$?",
+   "back": "Only $\\text{HBr}$ has **both** free-radical propagation steps exothermic; $\\text{HCl}$ and $\\text{HI}$ each have one endothermic step."
+  },
+  {
+   "front": "Which reagents are used in Finkelstein and Swarts reactions?",
+   "back": "**Finkelstein**: $\\text{NaI}$ in dry acetone (makes $\\text{R–I}$). **Swarts**: $\\text{AgF}, \\text{Hg}_2\\text{F}_2, \\text{CoF}_2,$ or $\\text{SbF}_3$ (makes $\\text{R–F}$)."
+  },
+  {
+   "front": "Which halobenzenes can be prepared by Sandmeyer's reaction?",
+   "back": "**Chlorobenzene** and **bromobenzene** (plus aryl cyanides); **not** fluorobenzene or iodobenzene."
+  },
+  {
+   "front": "Why does *p*-dichlorobenzene have a much higher melting point ($323\\text{ K}$) than *o*- and *m*-dichlorobenzene?",
+   "back": "Its **high molecular symmetry** allows closer packing in the crystal lattice."
+  },
+  {
+   "front": "What is the product when R–X reacts with AgCN vs KCN?",
+   "back": "AgCN gives alkyl isocyanide (R–NC); KCN gives alkyl cyanide (R–CN)."
+  },
+  {
+   "front": "Why does NaI catalyse the hydrolysis of alkyl chlorides?",
+   "back": "Finkelstein exchange forms R–I; I⁻ is both a better nucleophile and a better leaving group than Cl⁻."
+  },
+  {
+   "front": "Why is neopentyl chloride almost inert to SN2 despite being 1°?",
+   "back": "The bulky tert-butyl group sterically blocks 180° backside attack."
+  },
+  {
+   "front": "Why does CH₃–O–CH₂–Cl undergo rapid SN1 despite being 1°?",
+   "back": "Oxygen lone-pair resonance stabilises the oxocarbenium carbocation intermediate."
+  },
+  {
+   "front": "Why are bridgehead halides inert in both SN1 and SN2?",
+   "back": "Bredt's rule prevents planar sp² carbocation formation (SN1), and the cage blocks backside attack (SN2)."
+  },
+  {
+   "front": "What is the stereochemical outcome of SN2 vs SN1 at a chiral centre?",
+   "back": "SN2 gives 100% Walden inversion; SN1 gives racemisation (often with slight excess inversion)."
+  },
+  {
+   "front": "What geometry is required for E2 elimination?",
+   "back": "Strict 180° anti-periplanar arrangement of H and X (trans-diaxial in cyclohexane)."
+  },
+  {
+   "front": "When does E2 give the Hofmann (less substituted) alkene as major product?",
+   "back": "With a bulky base (t-BuO⁻K⁺, LDA) or a poor leaving group (R–F, –NR₃⁺, –SR₂⁺)."
+  },
+  {
+   "front": "What is the intermediate Y in RMgX + CO₂ (dry ether) → Y → RCOOH?",
+   "back": "RCOOMgX (magnesium carboxylate salt)."
+  },
+  {
+   "front": "Why must Grignard reactions be strictly anhydrous?",
+   "back": "RMgX acts as a strong base and reacts with water or any active-H donor to form alkane R–H."
+  },
+  {
+   "front": "What is the C–Cl bond length in chlorobenzene vs chloroethane?",
+   "back": "**169 pm** in chlorobenzene vs **177 pm** in chloroethane (partial double-bond character from resonance)."
+  },
+  {
+   "front": "Which halobenzene reacts fastest in SNAr (aq. NaOH)?",
+   "back": "**Ar–F** ($\\text{Ar–F} \\gg \\text{Ar–Cl} > \\text{Ar–Br} > \\text{Ar–I}$) because fluorine's strong $-I$ stabilises the Meisenheimer carbanion in the RDS."
+  },
+  {
+   "front": "What does 14C-1 labelled chlorobenzene give with NaNH2 / liq. NH3?",
+   "back": "A **50:50 mixture** of *ipso* (C-1) and *ortho* (C-2) aniline via the **benzyne** intermediate (cine-substitution)."
+  },
+  {
+   "front": "Which halobenzene is fastest in electrophilic aromatic substitution (EAS)?",
+   "back": "**Fluorobenzene** ($\\text{C}_6\\text{H}_5\\text{F}$), due to effective $2p\\text{–}2p$ $+R$ overlap, though all halobenzenes are slower than benzene."
+  },
+  {
+   "front": "Why is dry THF used instead of diethyl ether for ArMgCl from chlorobenzene?",
+   "back": "THF has a higher boiling point ($339\\ \\text{K}$) and coordinates more strongly to $\\text{Mg}^{2+}$, overcoming the low reactivity of the $\\text{Ar–Cl}$ bond."
+  },
+  {
+   "front": "Why is 1% ethanol added to chloroform bottles?",
+   "back": "To convert any toxic **phosgene ($\\text{COCl}_2$)** formed by photo-oxidation into harmless **diethyl carbonate**."
+  },
+  {
+   "front": "What is responsible for the antiseptic action of iodoform (CHI3)?",
+   "back": "**Liberated free $\\text{I}_2$** when iodoform contacts skin, not iodoform itself."
+  },
+  {
+   "front": "How is DDT synthesised, and what is its IUPAC name?",
+   "back": "Chlorobenzene ($2\\text{ mol}$) + chloral ($\\text{CCl}_3\\text{CHO}$) in conc. $\\text{H}_2\\text{SO}_4$; **2,2-bis(4-chlorophenyl)-1,1,1-trichloroethane**."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Classification & Nomenclature",
+   "section": "classification-and-nomenclature",
+   "match": [
+    "allyl(ic)? halide",
+    "vinyl(ic)? halide",
+    "benzylic",
+    "is an example of"
+   ]
+  },
+  {
+   "label": "Physical Properties (BP, MP, Density)",
+   "section": "physical-properties",
+   "match": [
+    "boiling point",
+    "melting point",
+    "van der waals",
+    "dichlorobenzene"
+   ]
+  },
+  {
+   "label": "Preparation from Alcohols (PX3, PCl5, SOCl2, Lucas)",
+   "section": "prep-haloalkanes-alcohols",
+   "match": [
+    "\\bpcl_?[35]\\b",
+    "socl_?2",
+    "lucas",
+    "3roh\\+pcl"
+   ]
+  },
+  {
+   "label": "Addition to Alkenes & Free-Radical Halogenation",
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "match": [
+    "hbr",
+    "hocl",
+    "cl₂\\s*\\+\\s*h₂o|cl₂/\\(h₂o\\)",
+    "isobutane",
+    "3-phenylpropene",
+    "ch₃ch\\s*=\\s*ch"
+   ]
+  },
+  {
+   "label": "Halogen Exchange (Finkelstein & Swarts)",
+   "section": "prep-haloalkanes-hydrocarbons-exchange",
+   "match": [
+    "finkelstein",
+    "swarts",
+    "alkyl fluorides",
+    "sbf_?3",
+    "nai.*acetone|acetone.*nai"
+   ]
+  },
+  {
+   "label": "Preparation of Haloarenes (Sandmeyer & Gattermann)",
+   "section": "preparation-of-haloarenes",
+   "match": [
+    "sandmeyer",
+    "gattermann",
+    "halobenzenes",
+    "arn₂⁺",
+    "cu₂cl₂"
+   ]
+  },
+  {
+   "label": "Ambident Nucleophiles, Ammonolysis & AgNO3 Test",
+   "section": "nucleophilic-substitution-overview",
+   "match": [
+    "isocyanide",
+    "isonitrile",
+    "\\bagcn\\b",
+    "\\bkcn\\b",
+    "ammonolysis",
+    "agno₃",
+    "hydrolysis.*nai|nai.*hydrolysis"
+   ]
+  },
+  {
+   "label": "SN1 and SN2 Mechanisms & Reactivity",
+   "section": "sn2-and-sn1-mechanisms",
+   "match": [
+    "s_?n\\^?\\s*[12]",
+    "benzyl chloride",
+    "carbocation",
+    "hyperconjugation",
+    "ch₃-o-ch₂-cl",
+    "nucleophilic substitution reaction"
+   ]
+  },
+  {
+   "label": "Stereochemistry (Chirality, Inversion, Racemisation)",
+   "section": "stereochemical-aspects",
+   "match": [
+    "chiral",
+    "chirality",
+    "enantiomer",
+    "racem",
+    "inversion",
+    "optically active"
+   ]
+  },
+  {
+   "label": "Elimination Reactions (Zaitsev vs Hofmann, Alc. KOH)",
+   "section": "elimination-reactions",
+   "match": [
+    "alc\\.? koh|alcoholic koh",
+    "saytzeff",
+    "elimination reaction",
+    "etok/etoh",
+    "aq\\.? koh"
+   ]
+  },
+  {
+   "label": "Grignard Reagents & Reactions with Metals",
+   "section": "reactions-with-metals",
+   "match": [
+    "grignard",
+    "rmgx",
+    "mgbr",
+    "mgcl"
+   ]
+  },
+  {
+   "label": "Haloarenes: SNAr, Dow's Process & Nitro Activation",
+   "section": "haloarenes-nucleophilic-substitution",
+   "match": [
+    "haloarenes",
+    "623\\s*k",
+    "443\\s*k",
+    "368\\s*k",
+    "300 atm"
+   ]
+  },
+  {
+   "label": "Electrophilic Substitution of Haloarenes",
+   "section": "haloarenes-electrophilic-substitution",
+   "match": [
+    "electrophilic substitution",
+    "electrophilic reagent",
+    "deactivating",
+    "m-substituted"
+   ]
+  },
+  {
+   "label": "Wurtz-Fittig & Fittig Reactions",
+   "section": "haloarenes-with-metals",
+   "match": [
+    "fittig",
+    "wurtz.?fittig"
+   ]
+  },
+  {
+   "label": "Polyhalogen Compounds (Chloroform, Freons, DDT/BHC)",
+   "section": "polyhalogen-compounds",
+   "match": [
+    "chloroform",
+    "chcl₃",
+    "pesticide",
+    "bulletcl\\+ch₄"
+   ]
+  },
+  {
+   "label": "Multistep Sequences & Organic Conversions",
+   "section": "organic-conversions-and-problem-solving",
+   "match": [
+    "reaction sequence",
+    "multistep",
+    "set of reagents"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2110 @@
+{
+ "chapterId": "vector_algebra",
+ "name": "Vector Algebra",
+ "subject": "Mathematics",
+ "cls": "Class12",
+ "exams": [
+  "JEE"
+ ],
+ "source": "NCERT Mathematics Class 12, Part II, Chapter 10 (Vector Algebra, rationalised edition, Sections 10.1–10.6; Supplementary Section 10.7 Scalar Triple Product removed in 2023); JEE Main (revised 2024+ & pre-2024) & JEE Advanced PYQs",
+ "intro": "Vector Algebra bridges geometry and algebra by representing quantities with both magnitude and direction in 2D and 3D space. It forms the computational backbone for Three-Dimensional Geometry and Mechanics, and is one of the highest-yield, most formula-predictable chapters in JEE Main—regularly contributing 1–2 questions per shift across dot/cross products, triple products, and vector equations.",
+ "readMinutes": 75,
+ "sections": [
+  {
+   "id": "scalars-vectors-and-types",
+   "title": "Scalars, Vectors & Types of Vectors",
+   "summary": "Physical distinction between scalars and vectors, directed line segments, position vectors, and standard vector types.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Quantities in mathematics and physics split into two families depending on whether direction matters alongside size."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Scalar",
+      "points": [
+       "Has **magnitude only** (a real number with units)",
+       "Obeys ordinary algebra",
+       "Examples: mass, distance, temperature, speed, work"
+      ]
+     },
+     "right": {
+      "title": "Vector",
+      "points": [
+       "Has **magnitude and direction**",
+       "Obeys ==triangle law of addition==",
+       "Examples: displacement, velocity, acceleration, force"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "NCERT dropped Supplementary Section 10.7 (Scalar Triple Product) in 2023, and NTA also omitted Scalar and Vector Triple Products from the official JEE Main syllabus from 2024 onwards. However, vector equations, nested cross products, pre-2024 JEE Main PYQs, and JEE Advanced still rely on triple-product tools (see Scalar Triple Product (Box Product) & Volumes)."
+    },
+    {
+     "type": "definition",
+     "term": "Directed line segment",
+     "text": "A segment of a straight line $l$ (the **support**) with a chosen **initial point** $A$ and **terminal point** $B$, written $\\overrightarrow{AB}$. Its **magnitude** $|\\overrightarrow{AB}|$ is the length $AB$, and its **sense** is the arrow from $A$ to $B$."
+    },
+    {
+     "type": "text",
+     "text": "In Vector Algebra we work with **free vectors**: a vector may be translated parallel to itself without changing its magnitude or direction. By contrast, a **localised** (or sliding) vector is tied to a fixed point or line of action—for example, a force acting at a specific point on a rigid body."
+    },
+    {
+     "type": "formula",
+     "label": "Position vector of P(x, y, z)",
+     "tex": "\\begin{gathered}\\overrightarrow{OP} = \\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k} \\\\[4pt] |\\vec{r}| = \\sqrt{x^2 + y^2 + z^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "O",
+       "meaning": "origin $(0, 0, 0)$"
+      },
+      {
+       "symbol": "\\hat{i},\\hat{j},\\hat{k}",
+       "meaning": "unit vectors along $+x, +y, +z$ axes"
+      }
+     ],
+     "note": "Here $x, y, z$ are the coordinates of $P$ and $|\\vec{r}|$ is its distance from $O$."
+    },
+    {
+     "type": "panels",
+     "title": "Six core types of vectors",
+     "items": [
+      {
+       "title": "Zero (Null) vector",
+       "points": [
+        "Initial and terminal points coincide: $\\overrightarrow{AA} = \\vec{0}$",
+        "Magnitude $0$; **arbitrary direction**"
+       ],
+       "icon": "atom"
+      },
+      {
+       "title": "Unit vector",
+       "points": [
+        "Magnitude equals $1$",
+        "Along $\\vec{a} \\ne \\vec{0}$: $\\hat{a} = \\dfrac{\\vec{a}}{|\\vec{a}|}$"
+       ],
+       "icon": "gauge"
+      },
+      {
+       "title": "Coinitial vectors",
+       "points": [
+        "Two or more vectors sharing the **same initial point**",
+        "Example: $\\overrightarrow{OA}, \\overrightarrow{OB}$"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "Collinear (Parallel) vectors",
+       "points": [
+        "Parallel to the **same support line**, regardless of magnitude or sense",
+        "Algebraically: $\\vec{b} = \\lambda\\vec{a}$"
+       ],
+       "icon": "cable"
+      },
+      {
+       "title": "Equal vectors",
+       "points": [
+        "Same **magnitude** and same **direction**",
+        "Written $\\vec{a} = \\vec{b}$ regardless of initial points"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "Negative of a vector",
+       "points": [
+        "Same magnitude as $\\overrightarrow{AB}$, **opposite direction**",
+        "$-\\overrightarrow{AB} = \\overrightarrow{BA}$"
+       ],
+       "icon": "magnet"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"scalars-vectors-and-types-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\"/></marker><marker id=\"scalars-vectors-and-types-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker><marker id=\"scalars-vectors-and-types-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\"/></marker><marker id=\"scalars-vectors-and-types-em\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><line x1=\"25\" y1=\"190\" x2=\"215\" y2=\"40\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"55\" y1=\"166\" x2=\"185\" y2=\"64\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#scalars-vectors-and-types-ind)\"/><circle cx=\"55\" cy=\"166\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"42\" y=\"186\" font-size=\"14\" fill=\"#0f172a\">A</text><text x=\"190\" y=\"60\" font-size=\"14\" fill=\"#0f172a\">B</text><text x=\"214\" y=\"36\" font-size=\"14\" font-style=\"italic\" fill=\"#64748b\">l</text><text x=\"102\" y=\"100\" font-size=\"15\" fill=\"#4f46e5\">a⃗</text><text x=\"50\" y=\"215\" font-size=\"14\" fill=\"#64748b\">Directed segment</text><line x1=\"260\" y1=\"45\" x2=\"340\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-arr)\"/><line x1=\"260\" y1=\"72\" x2=\"340\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-arr)\"/><text x=\"352\" y=\"63\" font-size=\"14\" fill=\"#0f172a\">Equal (u⃗ = v⃗)</text><line x1=\"340\" y1=\"105\" x2=\"260\" y2=\"105\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-pink)\"/><text x=\"352\" y=\"110\" font-size=\"14\" fill=\"#db2777\">Negative (−u⃗)</text><line x1=\"265\" y1=\"162\" x2=\"335\" y2=\"135\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-em)\"/><line x1=\"265\" y1=\"162\" x2=\"335\" y2=\"172\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-em)\"/><circle cx=\"265\" cy=\"162\" r=\"3\" fill=\"#0f172a\"/><text x=\"352\" y=\"158\" font-size=\"14\" fill=\"#059669\">Coinitial</text><line x1=\"260\" y1=\"200\" x2=\"315\" y2=\"200\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-ind)\"/><line x1=\"345\" y1=\"215\" x2=\"260\" y2=\"215\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#scalars-vectors-and-types-ind)\"/><text x=\"352\" y=\"212\" font-size=\"14\" fill=\"#4f46e5\">Collinear</text></svg>",
+     "caption": "Directed line segment AB along support l, and geometric comparison of equal, negative, coinitial, and collinear vectors.",
+     "alt": "Diagram showing directed line segment AB on support line l on the left, and equal, negative, coinitial, and collinear vectors on the right."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not confuse **collinear** vectors with **equal** vectors: collinear vectors can have different magnitudes and opposite senses. Also, never write $\\hat{a} = \\vec{a}/|\\vec{a}|$ without ensuring $\\vec{a} \\ne \\vec{0}$, as division by $|\\vec{0}| = 0$ is undefined."
+    },
+    {
+     "type": "example",
+     "title": "Collinear vectors & unit vector",
+     "question": "If $\\vec{a}_1 = x\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{a}_2 = \\hat{i} + y\\hat{j} + z\\hat{k}$ are collinear, find a possible unit vector parallel to $\\vec{v} = x\\hat{i} + y\\hat{j} + z\\hat{k}$.",
+     "steps": [
+      "Since $\\vec{a}_1$ and $\\vec{a}_2$ are collinear, $\\vec{a}_1 = \\lambda\\vec{a}_2$ for some non-zero scalar $\\lambda$.",
+      "Comparing components: $x = \\lambda$, $-1 = \\lambda y$, and $1 = \\lambda z$, so $y = -\\frac{1}{\\lambda}$ and $z = \\frac{1}{\\lambda}$.",
+      "Taking $\\lambda = 1$ gives $\\vec{v} = \\hat{i} - \\hat{j} + \\hat{k}$, whose magnitude is $|\\vec{v}| = \\sqrt{1^2 + (-1)^2 + 1^2} = \\sqrt{3}$."
+     ],
+     "answer": "A possible unit vector is $\\dfrac{1}{\\sqrt{3}}(\\hat{i} - \\hat{j} + \\hat{k})$ (or its negative)."
+    }
+   ]
+  },
+  {
+   "id": "direction-cosines-ratios-and-components",
+   "title": "Direction Cosines, Direction Ratios & Vector Components",
+   "summary": "Direction angles, direction cosines and ratios, 3D components, vector joining two points, and component magnitude bounds.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Direction angles and direction cosines",
+     "text": "The **direction angles** $\\alpha, \\beta, \\gamma \\in [0, \\pi]$ are the angles made by $\\overrightarrow{OP}$ with the positive $x, y, z$ axes respectively. Their cosines $l = \\cos\\alpha$, $m = \\cos\\beta$, $n = \\cos\\gamma$ are the ==direction cosines (DCs)== of $\\overrightarrow{OP}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 265\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"direction-cosines-ratios-and-components-ax\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#64748b\"/></marker><marker id=\"direction-cosines-ratios-and-components-vec\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker></defs><line x1=\"150\" y1=\"165\" x2=\"75\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#direction-cosines-ratios-and-components-ax)\"/><line x1=\"150\" y1=\"165\" x2=\"420\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#direction-cosines-ratios-and-components-ax)\"/><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#direction-cosines-ratios-and-components-ax)\"/><text x=\"58\" y=\"256\" font-size=\"15\" fill=\"#64748b\">x</text><text x=\"428\" y=\"169\" font-size=\"15\" fill=\"#64748b\">y</text><text x=\"156\" y=\"24\" font-size=\"15\" fill=\"#64748b\">z</text><text x=\"132\" y=\"160\" font-size=\"14\" fill=\"#0f172a\">O</text><polygon points=\"90,233 240,233 300,165 150,165\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"90,113 240,113 300,45 150,45\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"90\" y1=\"233\" x2=\"90\" y2=\"113\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"240\" y1=\"233\" x2=\"240\" y2=\"113\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"300\" y1=\"165\" x2=\"300\" y2=\"45\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"150\" y1=\"165\" x2=\"240\" y2=\"113\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#direction-cosines-ratios-and-components-vec)\"/><circle cx=\"240\" cy=\"113\" r=\"3.5\" fill=\"#4f46e5\"/><text x=\"248\" y=\"110\" font-size=\"14\" fill=\"#0f172a\">P(x, y, z)</text><text x=\"284\" y=\"210\" font-size=\"14\" fill=\"#059669\">x</text><text x=\"165\" y=\"250\" font-size=\"14\" fill=\"#059669\">y</text><text x=\"134\" y=\"105\" font-size=\"14\" fill=\"#059669\">z</text><path d=\"M 133 184 A 26 26 0 0 0 173 152\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.5\"/><text x=\"148\" y=\"206\" font-size=\"14\" fill=\"#db2777\">α</text><path d=\"M 202 165 A 52 52 0 0 0 195 139\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"206\" y=\"152\" font-size=\"14\" fill=\"#d97706\">β</text><path d=\"M 150 127 A 38 38 0 0 1 183 146\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"162\" y=\"124\" font-size=\"14\" fill=\"#0284c7\">γ</text></svg>",
+     "caption": "Position vector OP in 3D Cartesian space with direction angles alpha, beta, gamma and rectangular box projections x, y, z.",
+     "alt": "3D axes with origin O, vector OP, rectangular box of sides x, y, z, and direction angles alpha, beta, gamma."
+    },
+    {
+     "type": "formula",
+     "label": "Direction cosine identities",
+     "tex": "\\begin{gathered}l^2 + m^2 + n^2 = 1 \\\\[4pt] \\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 2 \\\\[4pt] \\hat{r} = l\\hat{i} + m\\hat{j} + n\\hat{k}\\end{gathered}",
+     "note": "Since $x = r\\cos\\alpha = lr$, $y = mr$, $z = nr$, dividing $\\vec{r}$ by $r = |\\vec{r}|$ gives $\\hat{r}$."
+    },
+    {
+     "type": "text",
+     "text": "Any three numbers $a, b, c$ proportional to $l, m, n$ are **direction ratios (DRs)** of the vector: $l = ka$, $m = kb$, $n = kc$. Substituting into $l^2 + m^2 + n^2 = 1$ gives $k = \\pm\\frac{1}{\\sqrt{a^2+b^2+c^2}}$."
+    },
+    {
+     "type": "formula",
+     "label": "DCs from direction ratios a, b, c",
+     "tex": "l = \\pm\\frac{a}{\\sqrt{a^2+b^2+c^2}}",
+     "note": "Similarly $m = \\pm\\frac{b}{\\sqrt{a^2+b^2+c^2}}$ and $n = \\pm\\frac{c}{\\sqrt{a^2+b^2+c^2}}$ (all three take the same sign)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Direction Cosines (l, m, n)",
+      "points": [
+       "**Unique** for a given directed line (opposite sense flips all signs)",
+       "Always satisfy $l^2 + m^2 + n^2 = 1$"
+      ]
+     },
+     "right": {
+      "title": "Direction Ratios (a, b, c)",
+      "points": [
+       "**Infinitely many** sets exist: $(ka, kb, kc)$ for any $k \\ne 0$",
+       "The components $(x, y, z)$ of $\\vec{r}$ are one set of DRs"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Vectors equally inclined to coordinate axes",
+     "text": "If a vector makes equal angles with the coordinate **axis lines** (ignoring octant/sense), $|l| = |m| = |n| = \\frac{1}{\\sqrt{3}}$, giving **8 unit vectors**: $\\frac{1}{\\sqrt{3}}(\\pm\\hat{i} \\pm \\hat{j} \\pm \\hat{k})$ (one in each octant). If it makes equal angles with the **positive** coordinate axes $OX, OY, OZ$ ($\\alpha=\\beta=\\gamma$), there are only **2 unit vectors**: $\\pm\\frac{1}{\\sqrt{3}}(\\hat{i}+\\hat{j}+\\hat{k})$, and fixing an **acute** angle gives $\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$. Likewise, if $\\vec{a}, \\vec{b}, \\vec{c}$ are mutually perpendicular with equal magnitude, $\\vec{a}+\\vec{b}+\\vec{c}$ makes angle $\\cos^{-1}\\!\\left(\\frac{1}{\\sqrt{3}}\\right)$ with each."
+    },
+    {
+     "type": "text",
+     "text": "For $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$, the numbers $a_1, a_2, a_3$ are its **scalar components**, while $a_1\\hat{i}, a_2\\hat{j}, a_3\\hat{k}$ are its **vector components**. Two vectors are equal iff their corresponding scalar components are equal; addition, subtraction, and scalar multiplication act component-wise."
+    },
+    {
+     "type": "formula",
+     "label": "Vector joining P₁(x₁, y₁, z₁) to P₂(x₂, y₂, z₂)",
+     "tex": "\\begin{aligned}\\overrightarrow{P_1P_2} &= \\overrightarrow{OP_2} - \\overrightarrow{OP_1} \\\\ &= (x_2-x_1)\\hat{i} + (y_2-y_1)\\hat{j} + (z_2-z_1)\\hat{k}\\end{aligned}",
+     "note": "Distance $P_1P_2 = |\\overrightarrow{P_1P_2}| = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$."
+    },
+    {
+     "type": "formula",
+     "label": "Component magnitude bounds",
+     "tex": "\\max\\{|a_i|\\} \\le |\\vec{a}| \\le \\sqrt{3}\\max\\{|a_i|\\}",
+     "note": "Also $|\\vec{a}| \\le |a_1| + |a_2| + |a_3|$ by the triangle inequality; note $\\sqrt{3} < 3$, so $|\\vec{a}| \\le 3\\max\\{|a_i|\\}$ is also always true."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "JEE frequently combines component norms with trigonometry: for $\\vec{a}_k = (\\tan\\theta_k)\\hat{i} + \\hat{j}$, $|\\vec{a}_k|^2 = \\sec^2\\theta_k$, and for cyclic vectors $a\\hat{i}+b\\hat{j}+c\\hat{k}$ and $b\\hat{i}+c\\hat{j}+a\\hat{k}$, use $a^2+b^2+c^2=1$ and $\\cos\\theta + \\cos\\!\\left(\\theta+\\frac{2\\pi}{3}\\right) + \\cos\\!\\left(\\theta+\\frac{4\\pi}{3}\\right) = 0$."
+    },
+    {
+     "type": "example",
+     "title": "Finding missing direction angle",
+     "question": "A unit vector $\\hat{a}$ makes angles $\\pi/3$ with $\\hat{i}$, $\\pi/4$ with $\\hat{j}$, and $\\theta \\in (0, \\pi)$ with $\\hat{k}$. Find $\\theta$.",
+     "steps": [
+      "Here $l = \\cos(\\pi/3) = \\frac{1}{2}$, $m = \\cos(\\pi/4) = \\frac{1}{\\sqrt{2}}$, and $n = \\cos\\theta$.",
+      "Using $l^2 + m^2 + n^2 = 1$: $\\frac{1}{4} + \\frac{1}{2} + \\cos^2\\theta = 1 \\Rightarrow \\cos^2\\theta = \\frac{1}{4}$.",
+      "So $\\cos\\theta = \\pm\\frac{1}{2}$. For $\\theta \\in (0, \\pi)$, $\\theta = \\frac{\\pi}{3}$ or $\\frac{2\\pi}{3}$."
+     ],
+     "answer": "$\\theta = \\dfrac{\\pi}{3}$ or $\\dfrac{2\\pi}{3}$"
+    },
+    {
+     "type": "example",
+     "title": "Equally inclined resultant",
+     "question": "Three mutually perpendicular vectors $\\vec{a}, \\vec{b}, \\vec{c}$ have the same magnitude $k$. Find the angle $\\theta$ between $\\vec{a}$ and $\\vec{a} + \\vec{b} + \\vec{c}$.",
+     "steps": [
+      "Align the coordinate axes with $\\vec{a}, \\vec{b}, \\vec{c}$ so $\\vec{a} = k\\hat{i}$, $\\vec{b} = k\\hat{j}$, $\\vec{c} = k\\hat{k}$.",
+      "Then $\\vec{r} = \\vec{a} + \\vec{b} + \\vec{c} = k(\\hat{i} + \\hat{j} + \\hat{k})$ has magnitude $|\\vec{r}| = \\sqrt{3}k$.",
+      "The direction cosine of $\\vec{r}$ along $\\hat{i}$ (i.e. along $\\vec{a}$) is $\\cos\\theta = \\frac{k}{\\sqrt{3}k} = \\frac{1}{\\sqrt{3}}$."
+     ],
+     "answer": "$\\cos\\theta = \\dfrac{1}{\\sqrt{3}}$ (so $\\theta = \\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{3}}\\right)$)"
+    }
+   ]
+  },
+  {
+   "id": "vector-addition-and-scalar-multiplication",
+   "title": "Vector Addition, Subtraction, Scalar Multiplication & Rotation",
+   "summary": "Triangle, parallelogram and polygon laws, subtraction, scalar scaling, quadrilateral identities, and 2D/3D vector rotation.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Vectors add geometrically by placing them head-to-tail or tail-to-tail, giving three equivalent laws."
+    },
+    {
+     "type": "panels",
+     "title": "Three laws of vector addition",
+     "items": [
+      {
+       "title": "Triangle law",
+       "points": [
+        "Place tail of $\\vec{b}$ at head of $\\vec{a}$",
+        "$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "Parallelogram law",
+       "points": [
+        "Adjacent sides $\\overrightarrow{OA} = \\vec{a}$, $\\overrightarrow{OB} = \\vec{b}$",
+        "Common diagonal $\\overrightarrow{OC} = \\vec{a} + \\vec{b}$; other diagonal $\\overrightarrow{BA} = \\vec{a} - \\vec{b}$"
+       ],
+       "icon": "calculator"
+      },
+      {
+       "title": "Polygon law",
+       "points": [
+        "$\\overrightarrow{A_1A_2} + \\dots + \\overrightarrow{A_{n-1}A_n} = \\overrightarrow{A_1A_n}$",
+        "Closed polygon: sum $= \\vec{0}$ (triangle: $\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0}$)"
+       ],
+       "icon": "atom"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vector-addition-and-scalar-multiplication-ink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\"/></marker><marker id=\"vector-addition-and-scalar-multiplication-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker><marker id=\"vector-addition-and-scalar-multiplication-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\"/></marker><marker id=\"vector-addition-and-scalar-multiplication-em\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><line x1=\"45\" y1=\"175\" x2=\"175\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ink)\"/><line x1=\"45\" y1=\"175\" x2=\"95\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ink)\"/><line x1=\"95\" y1=\"70\" x2=\"225\" y2=\"70\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"175\" y1=\"175\" x2=\"225\" y2=\"70\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"45\" y1=\"175\" x2=\"225\" y2=\"70\" stroke=\"#4f46e5\" stroke-width=\"2.2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ind)\"/><line x1=\"95\" y1=\"70\" x2=\"175\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-pink)\"/><text x=\"32\" y=\"188\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"182\" y=\"188\" font-size=\"14\" fill=\"#0f172a\">A</text><text x=\"82\" y=\"64\" font-size=\"14\" fill=\"#0f172a\">B</text><text x=\"230\" y=\"68\" font-size=\"14\" fill=\"#0f172a\">C</text><text x=\"102\" y=\"193\" font-size=\"14\" fill=\"#0f172a\">a⃗</text><text x=\"55\" y=\"120\" font-size=\"14\" fill=\"#0f172a\">b⃗</text><text x=\"152\" y=\"100\" font-size=\"14\" fill=\"#4f46e5\">a⃗ + b⃗</text><text x=\"102\" y=\"148\" font-size=\"14\" fill=\"#db2777\">a⃗ − b⃗</text><line x1=\"285\" y1=\"175\" x2=\"360\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ink)\"/><line x1=\"360\" y1=\"190\" x2=\"440\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ink)\"/><line x1=\"440\" y1=\"145\" x2=\"460\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-ink)\"/><line x1=\"285\" y1=\"175\" x2=\"460\" y2=\"65\" stroke=\"#059669\" stroke-width=\"2.2\" marker-end=\"url(#vector-addition-and-scalar-multiplication-em)\"/><text x=\"272\" y=\"174\" font-size=\"14\" fill=\"#0f172a\">A₁</text><text x=\"355\" y=\"208\" font-size=\"14\" fill=\"#0f172a\">A₂</text><text x=\"448\" y=\"152\" font-size=\"14\" fill=\"#0f172a\">A₃</text><text x=\"465\" y=\"62\" font-size=\"14\" fill=\"#0f172a\">A₄</text><text x=\"340\" y=\"112\" font-size=\"14\" fill=\"#059669\">A₁A₄</text></svg>",
+     "caption": "Left: Parallelogram law showing diagonals a + b and a − b. Right: Polygon law summing consecutive sides into A₁A₄.",
+     "alt": "Parallelogram OACB showing sum and difference diagonals on the left, and polygon law on the right."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Commutative**: $\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}$",
+      "**Associative**: $(\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c})$",
+      "**Additive identity & inverse**: $\\vec{a} + \\vec{0} = \\vec{a}$ and $\\vec{a} + (-\\vec{a}) = \\vec{0}$",
+      "**Scalar multiplication** $\\lambda\\vec{a}$: magnitude is $|\\lambda||\\vec{a}|$; direction is the same if $\\lambda > 0$ and opposite if $\\lambda < 0$. Obeys $k(\\vec{a}+\\vec{b}) = k\\vec{a} + k\\vec{b}$ and $(k+m)\\vec{a} = k\\vec{a} + m\\vec{a}$."
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Collinearity test in components",
+     "tex": "\\frac{b_1}{a_1} = \\frac{b_2}{a_2} = \\frac{b_3}{a_3} = \\lambda",
+     "note": "Caution: if any $a_i = 0$, the corresponding $b_i$ must also be $0$ (do not divide by zero)."
+    },
+    {
+     "type": "formula",
+     "label": "Quadrilateral midpoint identity",
+     "tex": "\\begin{gathered}\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{CB}+\\overrightarrow{CD} = 4\\overrightarrow{EF} \\\\[4pt] (\\overrightarrow{AB}-\\overrightarrow{BC})+(\\overrightarrow{AD}-\\overrightarrow{DC}) = 4\\overrightarrow{EF}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "E, F",
+       "meaning": "midpoints of diagonals $AC$ and $BD$ of quadrilateral $ABCD$"
+      }
+     ],
+     "note": "To reconstruct vertices $B, D$ of a parallelogram from opposite vertices $A, C$ and diagonal $\\overrightarrow{BD}$: $E = \\frac{A+C}{2}$, $B = E - \\frac{1}{2}\\overrightarrow{BD}$, $D = E + \\frac{1}{2}\\overrightarrow{BD}$."
+    },
+    {
+     "type": "formula",
+     "label": "2D counterclockwise rotation by θ",
+     "tex": "\\begin{gathered}x' = x\\cos\\theta - y\\sin\\theta \\\\[4pt] y' = x\\sin\\theta + y\\cos\\theta\\end{gathered}",
+     "note": "Rotating the coordinate axes or rotating a vector preserves magnitude: $x'^2 + y'^2 = x^2 + y^2$. In 3D, a vector $\\vec{a}$ rotated in the plane of $\\vec{a}$ and $\\vec{n}$ has the form $\\vec{b} = \\lambda\\vec{a} + \\mu\\vec{n}$ with $|\\vec{b}| = |\\vec{a}|$."
+    },
+    {
+     "type": "example",
+     "title": "Quadrilateral diagonal-midpoint identity",
+     "question": "In quadrilateral $ABCD$, $E$ and $F$ are midpoints of diagonals $AC$ and $BD$. If $(\\overrightarrow{AB} - \\overrightarrow{BC}) + (\\overrightarrow{AD} - \\overrightarrow{DC}) = k\\overrightarrow{FE}$, find $k$.",
+     "steps": [
+      "Replace $-\\overrightarrow{BC} = \\overrightarrow{CB}$ and $-\\overrightarrow{DC} = \\overrightarrow{CD}$.",
+      "The LHS becomes $\\overrightarrow{AB} + \\overrightarrow{CB} + \\overrightarrow{AD} + \\overrightarrow{CD} = 4\\overrightarrow{EF}$.",
+      "Since $\\overrightarrow{EF} = -\\overrightarrow{FE}$, the LHS equals $-4\\overrightarrow{FE}$."
+     ],
+     "answer": "$k = -4$"
+    },
+    {
+     "type": "example",
+     "title": "2D rotation & magnitude invariance",
+     "question": "Vector $\\sqrt{3}\\hat{i} + \\hat{j}$ is rotated by $45^\\circ$ counterclockwise about the origin to get $\\alpha\\hat{i} + \\beta\\hat{j}$. Find $\\alpha$ and $\\beta$.",
+     "steps": [
+      "Apply the rotation formula with $x = \\sqrt{3}, y = 1, \\theta = 45^\\circ$:",
+      "$\\alpha = \\sqrt{3}\\cos 45^\\circ - \\sin 45^\\circ = \\dfrac{\\sqrt{3}-1}{\\sqrt{2}}$.",
+      "$\\beta = \\sqrt{3}\\sin 45^\\circ + \\cos 45^\\circ = \\dfrac{\\sqrt{3}+1}{\\sqrt{2}}$."
+     ],
+     "answer": "$\\alpha = \\dfrac{\\sqrt{3}-1}{\\sqrt{2}}$, $\\beta = \\dfrac{\\sqrt{3}+1}{\\sqrt{2}}$"
+    },
+    {
+     "type": "example",
+     "title": "3D rotation passing through an axis",
+     "question": "The vector $\\vec{a} = -\\hat{i} + 2\\hat{j} + \\hat{k}$ is rotated through $90^\\circ$, passing through the $+y$-axis on its way, to give $\\vec{b}$. Find $\\vec{b}$.",
+     "steps": [
+      "Since the rotation sweeps through $\\hat{j}$, $\\vec{b}$ lies in the plane of $\\vec{a}$ and $\\hat{j}$: $\\vec{b} = \\lambda\\vec{a} + \\mu\\hat{j} = -\\lambda\\hat{i} + (2\\lambda+\\mu)\\hat{j} + \\lambda\\hat{k}$.",
+      "Because $\\vec{b} \\perp \\vec{a}$, their dot product is $0$: $\\lambda + 2(2\\lambda+\\mu) + \\lambda = 0 \\Rightarrow \\mu = -3\\lambda$, so $\\vec{b} = \\lambda(-\\hat{i} - \\hat{j} + \\hat{k})$.",
+      "Magnitude invariance $|\\vec{b}| = |\\vec{a}| = \\sqrt{6}$ gives $|\\lambda|\\sqrt{3} = \\sqrt{6} \\Rightarrow \\lambda = \\pm\\sqrt{2}$.",
+      "Since $+\\hat{j}$ lies between $\\vec{a}$ and $\\vec{b}$ ($\\vec{a} + \\frac{1}{\\sqrt{2}}\\vec{b} = 3\\hat{j}$ with positive coefficients), choose $\\lambda = -\\sqrt{2}$."
+     ],
+     "answer": "$\\vec{b} = \\sqrt{2}(\\hat{i} + \\hat{j} - \\hat{k})$"
+    }
+   ]
+  },
+  {
+   "id": "section-formula-and-triangle-centres",
+   "title": "Section Formula, Triangle Centres & Angle Bisectors",
+   "summary": "Internal and external division, triangle centres, Euler line relation, angle bisector vectors, and median lengths.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Let $P$ and $Q$ have position vectors $\\vec{a}$ and $\\vec{b}$ relative to origin $O$, and let $R$ divide $PQ$ internally in the ratio $m : n$. Then $n\\overrightarrow{PR} = m\\overrightarrow{RQ}$, so $n(\\vec{r} - \\vec{a}) = m(\\vec{b} - \\vec{r})$, giving $(m+n)\\vec{r} = m\\vec{b} + n\\vec{a}$."
+    },
+    {
+     "type": "formula",
+     "label": "Section formula",
+     "tex": "\\begin{gathered}\\vec{r}_{\\text{int}} = \\frac{m\\vec{b} + n\\vec{a}}{m + n} \\\\[4pt] \\vec{r}_{\\text{ext}} = \\frac{m\\vec{b} - n\\vec{a}}{m - n} \\\\[4pt] \\vec{r}_{\\text{mid}} = \\frac{\\vec{a} + \\vec{b}}{2}\\end{gathered}",
+     "note": "For external division ($m \\ne n$), replace $n$ by $-n$ in the internal formula."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"section-formula-and-triangle-centres-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\"/></marker><marker id=\"section-formula-and-triangle-centres-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker><marker id=\"section-formula-and-triangle-centres-pink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\"/></marker></defs><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-arr)\"/><line x1=\"90\" y1=\"160\" x2=\"330\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-arr)\"/><line x1=\"90\" y1=\"160\" x2=\"277\" y2=\"70\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-ind)\"/><line x1=\"90\" y1=\"160\" x2=\"410\" y2=\"95\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-pink)\"/><line x1=\"170\" y1=\"50\" x2=\"410\" y2=\"95\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"50\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"277\" cy=\"70\" r=\"3.5\" fill=\"#4f46e5\"/><circle cx=\"330\" cy=\"80\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"410\" cy=\"95\" r=\"3.5\" fill=\"#db2777\"/><text x=\"74\" y=\"174\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"164\" y=\"38\" font-size=\"14\" fill=\"#0f172a\">P(a⃗)</text><text x=\"272\" y=\"56\" font-size=\"14\" fill=\"#4f46e5\">R</text><text x=\"326\" y=\"68\" font-size=\"14\" fill=\"#0f172a\">Q(b⃗)</text><text x=\"414\" y=\"88\" font-size=\"14\" fill=\"#db2777\">R′</text><text x=\"218\" y=\"54\" font-size=\"14\" fill=\"#059669\">m</text><text x=\"300\" y=\"69\" font-size=\"14\" fill=\"#059669\">n</text><text x=\"110\" y=\"100\" font-size=\"14\" fill=\"#0f172a\">a⃗</text><text x=\"258\" y=\"98\" font-size=\"14\" fill=\"#0f172a\">b⃗</text><text x=\"175\" y=\"105\" font-size=\"14\" fill=\"#4f46e5\">r⃗</text><text x=\"315\" y=\"130\" font-size=\"14\" fill=\"#db2777\">r⃗′</text></svg>",
+     "caption": "Internal division R (ratio m : n) and external division R' of segment PQ.",
+     "alt": "Origin O with position vectors to P, Q, internal division point R, and external division point R prime."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Students often swap $m$ and $n$ in $\\frac{m\\vec{b} + n\\vec{a}}{m+n}$. Always multiply **far weight $\\times$ far position vector**: $m$ sits next to $P$, so it multiplies $\\vec{b}$ (at $Q$)."
+    },
+    {
+     "type": "table",
+     "caption": "Triangle centres for vertices A(a⃗), B(b⃗), C(c⃗) with side lengths a = |BC|, b = |CA|, c = |AB|",
+     "head": [
+      "Centre",
+      "Position vector",
+      "Key property"
+     ],
+     "rows": [
+      [
+       "Centroid $G$",
+       "$\\dfrac{\\vec{a}+\\vec{b}+\\vec{c}}{3}$",
+       "Divides each median in $2:1$"
+      ],
+      [
+       "Incentre $I$",
+       "$\\dfrac{a\\vec{a}+b\\vec{b}+c\\vec{c}}{a+b+c}$",
+       "Angle bisector $AD$ cuts $BC$ in $c:b$"
+      ],
+      [
+       "Excentre $I_1$ (opposite $A$)",
+       "$\\dfrac{-a\\vec{a}+b\\vec{b}+c\\vec{c}}{-a+b+c}$",
+       "Similarly $I_2$ ($-b$) and $I_3$ ($-c$)"
+      ],
+      [
+       "Circumcentre $O$",
+       "$\\dfrac{\\vec{a}\\sin 2A+\\vec{b}\\sin 2B+\\vec{c}\\sin 2C}{\\sin 2A+\\sin 2B+\\sin 2C}$",
+       "Equidistant from $A, B, C$"
+      ],
+      [
+       "Orthocentre $H$",
+       "$\\dfrac{\\vec{a}\\tan A+\\vec{b}\\tan B+\\vec{c}\\tan C}{\\tan A+\\tan B+\\tan C}$",
+       "Meet of the three altitudes"
+      ],
+      [
+       "Euler line ($O, G, H$)",
+       "$H = 3G - 2O$",
+       "$G$ divides $OH$ internally in $1:2$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "When the circumcentre $O$ is taken as the **origin** ($\\vec{O} = \\vec{0}$), the Euler line relation simplifies to ==$H = 3G = \\vec{a} + \\vec{b} + \\vec{c}$==. Also, the median through $A$ has length $\\frac{1}{2}|\\overrightarrow{AB} + \\overrightarrow{AC}|$, and $3(|\\overrightarrow{AG}|^2 + |\\overrightarrow{BG}|^2 + |\\overrightarrow{CG}|^2) = |\\overrightarrow{AB}|^2 + |\\overrightarrow{BC}|^2 + |\\overrightarrow{CA}|^2$. For a tetrahedron $ABCD$, centroid $G = \\frac{\\vec{a}+\\vec{b}+\\vec{c}+\\vec{d}}{4}$ divides each segment from a vertex to the opposite face's centroid in $3:1$."
+    },
+    {
+     "type": "text",
+     "text": "Consider the rhombus formed by unit vectors $\\hat{a}$ and $\\hat{b}$ along $\\vec{a}$ and $\\vec{b}$. Because a rhombus's diagonals bisect its vertex angles and meet at $90^\\circ$, the **internal angle bisector** of $\\vec{a}$ and $\\vec{b}$ lies along $\\lambda(\\hat{a} + \\hat{b})$, and the **external angle bisector** lies along $\\mu(\\hat{a} - \\hat{b})$. The perpendicular distance from any point $P(\\vec{p})$ to a bisector line $\\vec{r}=t\\hat{u}$ through $O$ is $d = |\\vec{p}\\times\\hat{u}|$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"section-formula-and-triangle-centres-u\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\"/></marker><marker id=\"section-formula-and-triangle-centres-bi\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker><marker id=\"section-formula-and-triangle-centres-be\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\"/></marker></defs><line x1=\"130\" y1=\"160\" x2=\"260\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-u)\"/><line x1=\"130\" y1=\"160\" x2=\"210\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-u)\"/><line x1=\"210\" y1=\"55\" x2=\"340\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"260\" y1=\"160\" x2=\"340\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"130\" y1=\"160\" x2=\"340\" y2=\"55\" stroke=\"#4f46e5\" stroke-width=\"2.2\" marker-end=\"url(#section-formula-and-triangle-centres-bi)\"/><line x1=\"210\" y1=\"55\" x2=\"260\" y2=\"160\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#section-formula-and-triangle-centres-be)\"/><text x=\"114\" y=\"174\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"190\" y=\"178\" font-size=\"14\" fill=\"#0f172a\">â</text><text x=\"155\" y=\"100\" font-size=\"14\" fill=\"#0f172a\">b̂</text><text x=\"342\" y=\"46\" font-size=\"14\" fill=\"#4f46e5\">â + b̂ (internal)</text><text x=\"268\" y=\"178\" font-size=\"14\" fill=\"#db2777\">â − b̂ (external)</text></svg>",
+     "caption": "Rhombus of unit vectors a_hat and b_hat: diagonals give internal (a_hat + b_hat) and external (a_hat − b_hat) angle bisectors.",
+     "alt": "Rhombus formed by unit vectors a_hat and b_hat showing perpendicular diagonals for internal and external angle bisectors."
+    },
+    {
+     "type": "example",
+     "title": "Section ratio from a geometric condition",
+     "question": "Point $A$ divides $P(-1, -1, 2)$ and $Q(5, 5, 10)$ internally in ratio $r : 1$ ($r > 0$). If $\\overrightarrow{OQ}\\cdot\\overrightarrow{OA} - \\frac{1}{5}|\\overrightarrow{OP}\\times\\overrightarrow{OA}|^2 = 10$, find $r$.",
+     "steps": [
+      "$\\overrightarrow{OA} = \\dfrac{r\\vec{q} + \\vec{p}}{r+1}$, where $|\\vec{q}|^2 = 150$, $\\vec{p}\\cdot\\vec{q} = 10$, and $\\vec{p}\\times\\vec{q} = -20\\hat{i}+20\\hat{j}$ so $|\\vec{p}\\times\\vec{q}|^2 = 800$.",
+      "$\\overrightarrow{OQ}\\cdot\\overrightarrow{OA} = \\dfrac{150r+10}{r+1}$ and $|\\overrightarrow{OP}\\times\\overrightarrow{OA}|^2 = \\dfrac{800r^2}{(r+1)^2}$.",
+      "Substituting: $\\dfrac{150r+10}{r+1} - \\dfrac{160r^2}{(r+1)^2} = 10 \\Rightarrow (150r+10)(r+1) - 160r^2 = 10(r+1)^2$.",
+      "Simplifying gives $20r^2 - 140r = 0 \\Rightarrow r = 7$ (as $r > 0$)."
+     ],
+     "answer": "$r = 7$"
+    },
+    {
+     "type": "example",
+     "title": "Euler line relation",
+     "question": "A triangle's vertices have position vectors $4\\vec{p}+\\vec{q}-3\\vec{r}$, $-5\\vec{p}+\\vec{q}+2\\vec{r}$, and $2\\vec{p}-\\vec{q}+2\\vec{r}$. If orthocentre $H = \\frac{\\vec{p}+\\vec{q}+\\vec{r}}{4}$, find circumcentre $O$.",
+     "steps": [
+      "Centroid $G = \\dfrac{(4-5+2)\\vec{p}+(1+1-1)\\vec{q}+(-3+2+2)\\vec{r}}{3} = \\dfrac{\\vec{p}+\\vec{q}+\\vec{r}}{3}$.",
+      "Using $H = 3G - 2O$: $2O = 3G - H = (\\vec{p}+\\vec{q}+\\vec{r}) - \\dfrac{\\vec{p}+\\vec{q}+\\vec{r}}{4} = \\dfrac{3}{4}(\\vec{p}+\\vec{q}+\\vec{r})$."
+     ],
+     "answer": "$O = \\dfrac{3}{8}(\\vec{p}+\\vec{q}+\\vec{r})$"
+    },
+    {
+     "type": "example",
+     "title": "Length of an angle bisector",
+     "question": "Vertices $A, B, C$ have position vectors $2\\hat{i}-3\\hat{j}+3\\hat{k}$, $2\\hat{i}+2\\hat{j}+3\\hat{k}$, and $-\\hat{i}+\\hat{j}+3\\hat{k}$. Find the length of angle bisector $AD$ ($D$ on $BC$).",
+     "steps": [
+      "$\\overrightarrow{AB} = 5\\hat{j} \\Rightarrow |\\overrightarrow{AB}| = 5$, and $\\overrightarrow{AC} = -3\\hat{i}+4\\hat{j} \\Rightarrow |\\overrightarrow{AC}| = 5$.",
+      "By the angle bisector theorem, $BD:DC = AB:AC = 1:1$, so $D$ is the midpoint of $BC$.",
+      "$\\overrightarrow{OD} = \\frac{1}{2}\\hat{i} + \\frac{3}{2}\\hat{j} + 3\\hat{k}$, so $\\overrightarrow{AD} = -\\frac{3}{2}\\hat{i} + \\frac{9}{2}\\hat{j}$.",
+      "$|AD| = \\sqrt{\\frac{9}{4} + \\frac{81}{4}} = \\sqrt{\\frac{90}{4}} = \\frac{3\\sqrt{10}}{2}$."
+     ],
+     "answer": "$\\dfrac{3\\sqrt{10}}{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Distance from a point to an angle bisector",
+     "question": "Points $A, B, C$ in the $xy$-plane have position vectors $\\sqrt{3}\\hat{i}+\\hat{j}$, $\\hat{i}+\\sqrt{3}\\hat{j}$, and $a\\hat{i}+(1-a)\\hat{j}$. If the distance of $C$ from the internal angle bisector of $\\angle AOB$ is $\\frac{3}{\\sqrt{2}}$, find all possible values of $a$.",
+     "steps": [
+      "Note $|\\overrightarrow{OA}| = |\\overrightarrow{OB}| = 2$, so unit vectors are $\\hat{a} = \\frac{\\sqrt{3}}{2}\\hat{i}+\\frac{1}{2}\\hat{j}$ and $\\hat{b} = \\frac{1}{2}\\hat{i}+\\frac{\\sqrt{3}}{2}\\hat{j}$.",
+      "The internal angle bisector lies along $\\hat{a}+\\hat{b} = \\frac{\\sqrt{3}+1}{2}(\\hat{i}+\\hat{j})$, so its unit direction vector is $\\hat{u} = \\frac{1}{\\sqrt{2}}(\\hat{i}+\\hat{j})$.",
+      "Distance of $C$ from this line is $d = |\\overrightarrow{OC}\\times\\hat{u}| = \\left|\\frac{a-(1-a)}{\\sqrt{2}}\\right| = \\frac{|2a-1|}{\\sqrt{2}}$.",
+      "Setting $\\frac{|2a-1|}{\\sqrt{2}} = \\frac{3}{\\sqrt{2}}$ gives $|2a-1| = 3 \\implies a = 2$ or $a = -1$."
+     ],
+     "answer": "$a = 2$ or $a = -1$"
+    }
+   ]
+  },
+  {
+   "id": "linear-combination-and-independence",
+   "title": "Linear Combination, Independence & Collinearity of Points",
+   "summary": "Linear combinations, linear independence, 2D and 3D fundamental theorems, collinearity and coplanarity via scalars, and JEE arc/cevian problems.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Linear combination & linear independence",
+     "text": "A vector $\\vec{r} = x_1\\vec{a}_1 + x_2\\vec{a}_2 + \\dots + x_n\\vec{a}_n$ (for scalars $x_i$) is a **linear combination** of $\\vec{a}_1, \\dots, \\vec{a}_n$. The vectors are **linearly independent** if $x_1\\vec{a}_1 + \\dots + x_n\\vec{a}_n = \\vec{0} \\implies x_1 = \\dots = x_n = 0$; otherwise they are **linearly dependent**."
+    },
+    {
+     "type": "panels",
+     "title": "Fundamental theorems of vector representation",
+     "items": [
+      {
+       "title": "In 2D (Plane)",
+       "points": [
+        "If $\\vec{a}, \\vec{b}$ are **non-collinear**, any coplanar $\\vec{r}$ has a **unique** form $\\vec{r} = x\\vec{a} + y\\vec{b}$",
+        "$x\\vec{a} + y\\vec{b} = \\vec{0} \\implies x = y = 0$"
+       ],
+       "icon": "zap"
+      },
+      {
+       "title": "In 3D (Space)",
+       "points": [
+        "If $\\vec{a}, \\vec{b}, \\vec{c}$ are **non-coplanar**, any vector $\\vec{r}$ has a **unique** form $\\vec{r} = x\\vec{a} + y\\vec{b} + z\\vec{c}$",
+        "$x\\vec{a} + y\\vec{b} + z\\vec{c} = \\vec{0} \\implies x = y = z = 0$"
+       ],
+       "icon": "atom"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"linear-combination-and-independence-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\"/></marker><marker id=\"linear-combination-and-independence-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\"/></marker></defs><line x1=\"40\" y1=\"155\" x2=\"125\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#linear-combination-and-independence-arr)\"/><line x1=\"40\" y1=\"155\" x2=\"75\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#linear-combination-and-independence-arr)\"/><line x1=\"125\" y1=\"155\" x2=\"175\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"175\" y1=\"155\" x2=\"220\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"40\" y1=\"155\" x2=\"220\" y2=\"65\" stroke=\"#4f46e5\" stroke-width=\"2.2\" marker-end=\"url(#linear-combination-and-independence-ind)\"/><text x=\"26\" y=\"168\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"80\" y=\"174\" font-size=\"14\" fill=\"#0f172a\">a⃗</text><text x=\"44\" y=\"115\" font-size=\"14\" fill=\"#0f172a\">b⃗</text><text x=\"122\" y=\"98\" font-size=\"14\" fill=\"#4f46e5\">r⃗ = xa⃗ + yb⃗</text><line x1=\"275\" y1=\"155\" x2=\"425\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"138\" r=\"3.5\" fill=\"#059669\"/><circle cx=\"350\" cy=\"105\" r=\"3.5\" fill=\"#059669\"/><circle cx=\"405\" cy=\"68\" r=\"3.5\" fill=\"#059669\"/><text x=\"285\" y=\"128\" font-size=\"14\" fill=\"#059669\">A</text><text x=\"336\" y=\"95\" font-size=\"14\" fill=\"#059669\">B</text><text x=\"390\" y=\"58\" font-size=\"14\" fill=\"#059669\">C</text><text x=\"355\" y=\"175\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Collinear: xa⃗ + yb⃗ + zc⃗ = 0⃗</text></svg>",
+     "caption": "Left: Unique 2D decomposition r = xa + yb. Right: Three collinear points A, B, C satisfying xa + yb + zc = 0 with x + y + z = 0.",
+     "alt": "Unique 2D linear combination on the left and three collinear points A, B, C on a line on the right."
+    },
+    {
+     "type": "formula",
+     "label": "Collinearity of 3 points & coplanarity of 4 points",
+     "tex": "\\begin{gathered}x\\vec{a} + y\\vec{b} + z\\vec{c} = \\vec{0}, \\quad x+y+z = 0 \\\\[4pt] x\\vec{a} + y\\vec{b} + z\\vec{c} + w\\vec{d} = \\vec{0}, \\quad x+y+z+w = 0\\end{gathered}",
+     "note": "With not all scalars zero! Equivalently, three points are collinear iff $\\overrightarrow{AB} = \\lambda\\overrightarrow{BC}$ (see Areas of Triangles, Parallelograms & Quadrilaterals for the cross-product test, and Coplanarity & Vectors in a Given Plane for the box-product test)."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Circular arc & cevian shortcuts",
+     "text": "1) When $B$ divides a circular arc $AC$ (centre $O$) and $\\overrightarrow{OC} = \\alpha\\overrightarrow{OA} + \\beta\\overrightarrow{OB}$, place $O$ at the origin with unit radius and $\\overrightarrow{OA}$ along $+x$: equate coordinates $(\\cos\\theta_C, \\sin\\theta_C)$ directly! 2) If $D, E, F$ lie on sides $BC, CA, AB$ of $\\triangle ABC$, the maximum area of an inscribed parallelogram $AFDE$ is always ==$\\frac{1}{2}\\text{Area}(\\triangle ABC)$== (when $D, E, F$ are midpoints)."
+    },
+    {
+     "type": "example",
+     "title": "Pairwise non-collinear vector chain",
+     "question": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be non-zero vectors with $\\vec{b}, \\vec{c}$ non-collinear. If $\\vec{a} + 5\\vec{b}$ is collinear with $\\vec{c}$, $\\vec{b} + 6\\vec{c}$ is collinear with $\\vec{a}$, and $\\vec{a} + \\alpha\\vec{b} + \\beta\\vec{c} = \\vec{0}$, find $\\alpha + \\beta$.",
+     "steps": [
+      "$\\vec{a} + 5\\vec{b} = \\lambda\\vec{c} \\Rightarrow \\vec{a} = -5\\vec{b} + \\lambda\\vec{c}$.",
+      "$\\vec{b} + 6\\vec{c} = \\mu\\vec{a} = -5\\mu\\vec{b} + \\lambda\\mu\\vec{c} \\Rightarrow (1+5\\mu)\\vec{b} + (6-\\lambda\\mu)\\vec{c} = \\vec{0}$.",
+      "By linear independence of $\\vec{b}, \\vec{c}$: $1+5\\mu = 0 \\Rightarrow \\mu = -\\frac{1}{5}$ and $6 - \\lambda\\mu = 0 \\Rightarrow \\lambda = -30$.",
+      "Thus $\\vec{a} + 5\\vec{b} + 30\\vec{c} = \\vec{0}$, giving $\\alpha = 5, \\beta = 30$."
+     ],
+     "answer": "$\\alpha + \\beta = 35$"
+    },
+    {
+     "type": "example",
+     "title": "Collinearity of three points",
+     "question": "If points $\\alpha\\hat{i}+10\\hat{j}+13\\hat{k}$, $6\\hat{i}+11\\hat{j}+11\\hat{k}$, and $\\frac{9}{2}\\hat{i}+\\beta\\hat{j}-8\\hat{k}$ are collinear, find $(19\\alpha - 6\\beta)^2$.",
+     "steps": [
+      "$\\overrightarrow{AB} = (6-\\alpha)\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\overrightarrow{BC} = -\\frac{3}{2}\\hat{i} + (\\beta-11)\\hat{j} - 19\\hat{k}$.",
+      "Collinearity gives $\\dfrac{6-\\alpha}{-3/2} = \\dfrac{1}{\\beta-11} = \\dfrac{-2}{-19} = \\dfrac{2}{19}$.",
+      "Hence $6-\\alpha = -\\frac{3}{19} \\Rightarrow 19\\alpha = 117$, and $\\beta-11 = \\frac{19}{2} \\Rightarrow 6\\beta = 123$."
+     ],
+     "answer": "$(19\\alpha - 6\\beta)^2 = (117 - 123)^2 = 36$"
+    },
+    {
+     "type": "example",
+     "title": "Circular arc division",
+     "question": "Arc $AC$ of a circle subtends $90^\\circ$ at centre $O$. Point $B$ on arc $AC$ divides it in ratio $\\text{arc }AB : \\text{arc }BC = 1 : 5$. If $\\overrightarrow{OC} = \\alpha\\overrightarrow{OA} + \\beta\\overrightarrow{OB}$, find $\\alpha$ and $\\beta$.",
+     "steps": [
+      "Place $O$ at origin with radius $1$: $\\overrightarrow{OA} = (1, 0)$ and $\\overrightarrow{OC} = (0, 1)$.",
+      "$\\angle AOB = \\frac{1}{6}\\times 90^\\circ = 15^\\circ$, so $\\overrightarrow{OB} = (\\cos 15^\\circ, \\sin 15^\\circ)$.",
+      "From $\\alpha(1,0) + \\beta(\\cos 15^\\circ, \\sin 15^\\circ) = (0, 1)$: $\\beta\\sin 15^\\circ = 1 \\Rightarrow \\beta = \\csc 15^\\circ = \\sqrt{6}+\\sqrt{2}$.",
+      "And $\\alpha = -\\beta\\cos 15^\\circ = -\\cot 15^\\circ = -(2+\\sqrt{3})$."
+     ],
+     "answer": "$\\alpha = -(2+\\sqrt{3})$, $\\beta = \\sqrt{6}+\\sqrt{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Cevian triangle area ratio",
+     "question": "In $\\triangle PQR$, points $A, B, C$ lie on $QR, RP, PQ$ such that $\\frac{QA}{AR} = \\frac{RB}{BP} = \\frac{PC}{CQ} = \\frac{1}{2}$. Find $\\frac{\\text{Area}(\\triangle PQR)}{\\text{Area}(\\triangle ABC)}$.",
+     "steps": [
+      "For corner triangle $\\triangle QAC$, $\\dfrac{\\text{Area}(\\triangle QAC)}{\\text{Area}(\\triangle PQR)} = \\dfrac{QA}{QR}\\cdot\\dfrac{QC}{QP} = \\dfrac{1}{3}\\cdot\\dfrac{2}{3} = \\dfrac{2}{9}$.",
+      "By symmetry, $\\triangle RBA$ and $\\triangle PCB$ each have area $\\frac{2}{9}\\text{Area}(\\triangle PQR)$.",
+      "Subtracting all three corners: $\\text{Area}(\\triangle ABC) = \\left(1 - 3\\cdot\\frac{2}{9}\\right)\\text{Area}(\\triangle PQR) = \\frac{1}{3}\\text{Area}(\\triangle PQR)$."
+     ],
+     "answer": "$3$"
+    }
+   ]
+  },
+  {
+   "id": "scalar-product-and-angles",
+   "title": "Scalar (Dot) Product & Angle Conditions",
+   "summary": "Definition, algebraic laws, angle sign tests, quadratic parameter conditions, Cauchy-Schwarz inequality, and angle traps.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Scalar (Dot) Product",
+     "text": "For two non-zero vectors $\\vec{a}$ and $\\vec{b}$ inclined at an angle $\\theta \\in [0, \\pi]$, their **scalar product** is $\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$. If either $\\vec{a}=\\vec{0}$ or $\\vec{b}=\\vec{0}$, then $\\theta$ is not defined and $\\vec{a}\\cdot\\vec{b} = 0$."
+    },
+    {
+     "type": "formula",
+     "label": "Scalar product and angle between vectors",
+     "tex": "\\begin{gathered}\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta \\\\[4pt] \\cos\\theta = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}||\\vec{b}|}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\theta",
+       "meaning": "angle between $\\vec{a}$ and $\\vec{b}$ ($\\vec{a},\\vec{b}\\neq\\vec{0}$)",
+       "unit": "rad ($[0,\\pi]$)"
+      }
+     ],
+     "note": "The dot product is always a **real number (scalar)**, never a vector."
+    },
+    {
+     "type": "text",
+     "text": "For the orthonormal basis $\\hat{i}, \\hat{j}, \\hat{k}$, self-dots equal $1$ ($\\hat{i}\\cdot\\hat{i}=\\hat{j}\\cdot\\hat{j}=\\hat{k}\\cdot\\hat{k}=1$) and mutually perpendicular dots equal $0$ ($\\hat{i}\\cdot\\hat{j}=\\hat{j}\\cdot\\hat{k}=\\hat{k}\\cdot\\hat{i}=0$). Expanding $\\vec{a}=a_1\\hat{i}+a_2\\hat{j}+a_3\\hat{k}$ and $\\vec{b}=b_1\\hat{i}+b_2\\hat{j}+b_3\\hat{k}$ gives the ==component formula==:"
+    },
+    {
+     "type": "formula",
+     "label": "Component form and self-dot",
+     "tex": "\\begin{gathered}\\vec{a}\\cdot\\vec{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 \\\\[4pt] \\vec{a}\\cdot\\vec{a} = |\\vec{a}|^2\\end{gathered}"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Commutative:** $\\vec{a}\\cdot\\vec{b} = \\vec{b}\\cdot\\vec{a}$.",
+      "**Distributive over addition:** $\\vec{a}\\cdot(\\vec{b}+\\vec{c}) = \\vec{a}\\cdot\\vec{b}+\\vec{a}\\cdot\\vec{c}$.",
+      "**Scalar associative:** $(\\lambda\\vec{a})\\cdot\\vec{b} = \\lambda(\\vec{a}\\cdot\\vec{b}) = \\vec{a}\\cdot(\\lambda\\vec{b})$ for any $\\lambda\\in\\mathbb{R}$."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Sign of dot product and angle type (for non-zero vectors a and b)",
+     "head": [
+      "Condition",
+      "Angle $\\theta$",
+      "Geometry"
+     ],
+     "rows": [
+      [
+       "$\\vec{a}\\cdot\\vec{b} > 0$",
+       "$0 < \\theta < \\pi/2$",
+       "Acute (also $>0$ when $\\theta=0$, parallel)"
+      ],
+      [
+       "$\\vec{a}\\cdot\\vec{b} = 0$",
+       "$\\theta = \\pi/2$",
+       "Perpendicular (orthogonal)"
+      ],
+      [
+       "$\\vec{a}\\cdot\\vec{b} < 0$",
+       "$\\pi/2 < \\theta < \\pi$",
+       "Obtuse (also $<0$ when $\\theta=\\pi$, antiparallel)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Quadratic & identity parameter conditions:** When $\\vec{a}\\cdot\\vec{b}<0$ is required $\\forall\\,t\\in\\mathbb{R}$ and yields $At^2+Bt+C<0$, enforce $A<0$ and $D=B^2-4AC<0$—**plus** check $A=B=0, C<0$ separately! If $t=\\log_e b$ with $b>1$, then $t>0$ only, so check the vertex and $t=0$ boundary instead of $D<0$ over all $\\mathbb{R}$. Similarly, if a homogeneous dot-product identity $Ax^2+Bxy+Cy^2=0$ holds for all $(x,y)\\neq(0,0)$, equate $A=B=C=0$."
+    },
+    {
+     "type": "formula",
+     "label": "Cauchy-Schwarz and Triangle inequalities",
+     "tex": "\\begin{gathered}|\\vec{a}\\cdot\\vec{b}| \\le |\\vec{a}||\\vec{b}| \\\\[4pt] ||\\vec{a}| - |\\vec{b}|| \\le |\\vec{a}\\pm\\vec{b}| \\le |\\vec{a}|+|\\vec{b}|\\end{gathered}",
+     "note": "Equality in Cauchy-Schwarz holds iff $\\vec{a},\\vec{b}$ are collinear. For the triangle inequality, $|\\vec{a}+\\vec{b}|=|\\vec{a}|+|\\vec{b}|$ at $\\theta=0$ (like vectors) and $|\\vec{a}+\\vec{b}|=||\\vec{a}|-|\\vec{b}||$ at $\\theta=\\pi$ (unlike vectors); the cases swap for $|\\vec{a}-\\vec{b}|$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"scalar-product-and-angles-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"scalar-product-and-angles-arr-em\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\" /></marker></defs><line x1=\"70\" y1=\"190\" x2=\"246\" y2=\"190\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#scalar-product-and-angles-arr)\" /><line x1=\"250\" y1=\"190\" x2=\"396\" y2=\"190\" stroke=\"#4f46e5\" stroke-width=\"2\" stroke-dasharray=\"6,4\" marker-end=\"url(#scalar-product-and-angles-arr)\" /><line x1=\"250\" y1=\"190\" x2=\"192\" y2=\"64\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#scalar-product-and-angles-arr-em)\" /><line x1=\"70\" y1=\"190\" x2=\"190\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1.5\" /><path d=\"M 218,190 A 32,32 0 0,1 237,161\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><path d=\"M 290,190 A 40,40 0 0,0 233,154\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><text x=\"52\" y=\"196\" font-size=\"15\" fill=\"#0f172a\">A</text><text x=\"245\" y=\"212\" font-size=\"15\" fill=\"#0f172a\">B</text><text x=\"186\" y=\"46\" font-size=\"15\" fill=\"#0f172a\">C</text><text x=\"148\" y=\"212\" font-size=\"14\" fill=\"#4f46e5\">AB</text><text x=\"316\" y=\"212\" font-size=\"14\" fill=\"#4f46e5\">AB (shifted)</text><text x=\"226\" y=\"108\" font-size=\"14\" fill=\"#059669\">BC</text><text x=\"196\" y=\"174\" font-size=\"15\" fill=\"#059669\">B</text><text x=\"282\" y=\"144\" font-size=\"15\" fill=\"#db2777\">π − B</text></svg>",
+     "caption": "In triangle ABC, shifting AB tail-to-tail with BC at vertex B shows the angle between AB and BC is π − B, not the interior angle B.",
+     "alt": "Triangle ABC with vector AB extended past B so AB and BC share tail B, showing interior angle B and exterior angle pi minus B."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Three classic dot-product traps",
+     "text": "1. **Triangle angle:** Angle between $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ is $\\pi - B$, not $B$ (draw them tail-to-tail).\n2. **No cancellation:** $\\vec{a}\\cdot\\vec{b}=\\vec{a}\\cdot\\vec{c}$ does **not** mean $\\vec{b}=\\vec{c}$; it means $\\vec{a}\\perp(\\vec{b}-\\vec{c})$ (or $\\vec{a}=\\vec{0}$).\n3. **Zero check:** $\\vec{a}\\cdot\\vec{b}=0$ implies perpendicularity only if $\\vec{a}\\neq\\vec{0}$ and $\\vec{b}\\neq\\vec{0}$."
+    },
+    {
+     "type": "text",
+     "text": "To find a unit vector $\\hat{u}=x\\hat{i}+y\\hat{j}+z\\hat{k}$ inclined at given angles to two vectors $\\vec{v}_1,\\vec{v}_2$, write the two linear dot-product equations $\\hat{u}\\cdot\\vec{v}_1 = |\\vec{v}_1|\\cos\\alpha$ and $\\hat{u}\\cdot\\vec{v}_2 = |\\vec{v}_2|\\cos\\beta$, express two coordinates in terms of the third, and solve with $x^2+y^2+z^2=1$."
+    },
+    {
+     "type": "example",
+     "title": "Obtuse angle for all real t",
+     "question": "Find all $\\alpha\\in\\mathbb{R}$ for which $\\vec{a}=\\alpha t\\hat{i}+4\\hat{j}-2\\hat{k}$ and $\\vec{b}=t\\hat{i}-2\\hat{j}-4\\alpha t\\hat{k}$ are inclined at an obtuse angle for all $t\\in\\mathbb{R}$.",
+     "steps": [
+      "Neither vector is $\\vec{0}$ (since $\\hat{j}$-components are $4$ and $-2$). Obtuse angle requires $\\vec{a}\\cdot\\vec{b} < 0$ for all $t\\in\\mathbb{R}$ (and $\\theta\\neq\\pi$):",
+      "$$\\alpha t^2 + 8\\alpha t - 8 < 0 \\quad \\forall\\, t\\in\\mathbb{R}$$",
+      "**Case 1 ($\\alpha=0$):** $-8 < 0$, true for all $t\\in\\mathbb{R}$. So $\\alpha=0$ works.",
+      "**Case 2 ($\\alpha\\neq 0$):** Need $\\alpha < 0$ and $D = (8\\alpha)^2 - 4(\\alpha)(-8) < 0 \\implies 32\\alpha(2\\alpha+1) < 0 \\implies -\\frac{1}{2} < \\alpha < 0$.",
+      "**Antiparallel check:** $\\vec{b}=k\\vec{a}$ ($k<0$) requires $k=-\\frac{1}{2}$ from $\\hat{j}$ and thus $\\alpha=-2$, which lies outside $(-\\frac{1}{2},0]$. So $\\theta\\in(\\pi/2,\\pi)$ strictly."
+     ],
+     "answer": "$\\alpha \\in \\left(-\\frac{1}{2}, 0\\right]$"
+    },
+    {
+     "type": "example",
+     "title": "Angle between space diagonals of a hall",
+     "question": "A hall has a $6\\text{ m}\\times 6\\text{ m}$ square floor and height $h$. If the acute angle between the two space diagonals joining $(0,0,0)$ to $(6,6,h)$ and $(6,0,0)$ to $(0,6,h)$ is $\\cos^{-1}(1/5)$, find $h$.",
+     "steps": [
+      "The two space diagonals are $\\vec{d}_1 = 6\\hat{i}+6\\hat{j}+h\\hat{k}$ and $\\vec{d}_2 = -6\\hat{i}+6\\hat{j}+h\\hat{k}$.",
+      "$|\\vec{d}_1|=|\\vec{d}_2|=\\sqrt{72+h^2}$ and $\\vec{d}_1\\cdot\\vec{d}_2 = -36+36+h^2 = h^2$.",
+      "$$\\cos\\theta = \\frac{h^2}{72+h^2} = \\frac{1}{5} \\implies 5h^2 = 72+h^2$$",
+      "(Note: opposite-corner diagonals $\\vec{d}_1$ and $-6\\hat{i}-6\\hat{j}+h\\hat{k}$ would yield $\\frac{|h^2-72|}{72+h^2}=\\frac{1}{5}$ instead.)"
+     ],
+     "answer": "$4h^2 = 72 \\implies h = 3\\sqrt{2}\\text{ m}$"
+    },
+    {
+     "type": "example",
+     "title": "Unit vector at specified angles",
+     "question": "Find a unit vector $\\hat{u}=x\\hat{i}+y\\hat{j}+z\\hat{k}$ making $60^\\circ$ with $\\vec{a}=2\\hat{i}+2\\hat{j}-\\hat{k}$ and $45^\\circ$ with $\\vec{b}=\\hat{i}-\\hat{k}$.",
+     "steps": [
+      "$|\\vec{a}|=3$, $|\\vec{b}|=\\sqrt{2}$. From $\\hat{u}\\cdot\\vec{a}=3\\cos 60^\\circ$ and $\\hat{u}\\cdot\\vec{b}=\\sqrt{2}\\cos 45^\\circ$:",
+      "$$2x+2y-z = \\frac{3}{2}$$ $$x-z = 1$$",
+      "Thus $z = x-1$ and $y = \\dfrac{1-2x}{4}$. Put into $x^2+y^2+z^2=1$:",
+      "$$16x^2 + (1-2x)^2 + 16(x-1)^2 = 16 \\implies 36x^2 - 36x + 1 = 0$$",
+      "Solving gives $x = \\dfrac{1}{2} \\pm \\dfrac{\\sqrt{2}}{3}$, $y = \\mp\\dfrac{\\sqrt{2}}{6}$, $z = -\\dfrac{1}{2} \\pm \\dfrac{\\sqrt{2}}{3}$."
+     ],
+     "answer": "$\\hat{u} = \\left(\\frac{1}{2}\\pm\\frac{\\sqrt{2}}{3}\\right)\\hat{i} \\mp \\frac{\\sqrt{2}}{6}\\hat{j} + \\left(-\\frac{1}{2}\\pm\\frac{\\sqrt{2}}{3}\\right)\\hat{k}$"
+    }
+   ]
+  },
+  {
+   "id": "dot-product-magnitudes-and-extrema",
+   "title": "Magnitude Identities, Unit-Vector Tricks & Extrema",
+   "summary": "Squared-norm identities, parallelogram law, pairwise dot bounds, half-angle unit-vector shortcuts, and norm minimization.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Because $|\\vec{v}|^2 = \\vec{v}\\cdot\\vec{v}$, squaring vector sums turns magnitude problems into ==dot-product algebra==."
+    },
+    {
+     "type": "formula",
+     "label": "Squared-norm expansions",
+     "tex": "\\begin{gathered}|\\vec{a}\\pm\\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 \\pm 2(\\vec{a}\\cdot\\vec{b}) \\\\[4pt] \\begin{aligned}|\\vec{a}+\\vec{b}+\\vec{c}|^2 &= |\\vec{a}|^2+|\\vec{b}|^2+|\\vec{c}|^2 \\\\ &\\quad + 2(\\vec{a}\\cdot\\vec{b}+\\vec{b}\\cdot\\vec{c}+\\vec{c}\\cdot\\vec{a})\\end{aligned}\\end{gathered}"
+    },
+    {
+     "type": "formula",
+     "label": "Parallelogram law and Polarization identity",
+     "tex": "\\begin{gathered}|\\vec{a}+\\vec{b}|^2 + |\\vec{a}-\\vec{b}|^2 = 2(|\\vec{a}|^2 + |\\vec{b}|^2) \\\\[4pt] |\\vec{a}+\\vec{b}|^2 - |\\vec{a}-\\vec{b}|^2 = 4(\\vec{a}\\cdot\\vec{b})\\end{gathered}",
+     "note": "Geometrically, the sum of squares of the two diagonals of a parallelogram equals the sum of squares of all four sides."
+    },
+    {
+     "type": "text",
+     "text": "Since $|\\vec{a}+\\vec{b}+\\vec{c}|^2 \\ge 0$ always, the sum of pairwise dot products has a universal lower bound:"
+    },
+    {
+     "type": "formula",
+     "label": "Pairwise dot-product lower bound",
+     "tex": "\\vec{a}\\cdot\\vec{b}+\\vec{b}\\cdot\\vec{c}+\\vec{c}\\cdot\\vec{a} \\ge -\\frac{1}{2}\\left(|\\vec{a}|^2+|\\vec{b}|^2+|\\vec{c}|^2\\right)",
+     "note": "Equality holds iff $\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0}$. For three unit vectors, $\\hat{a}\\cdot\\hat{b}+\\hat{b}\\cdot\\hat{c}+\\hat{c}\\cdot\\hat{a} \\ge -\\frac{3}{2}$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Half-angle shortcuts for equal-magnitude vectors",
+     "text": "If $|\\vec{a}|=|\\vec{b}|=r$ and the angle between them is $\\theta\\in[0,\\pi]$, then:\n$$\\begin{gathered}|\\vec{a}+\\vec{b}| = 2r\\cos\\frac{\\theta}{2} \\\\[4pt] |\\vec{a}-\\vec{b}| = 2r\\sin\\frac{\\theta}{2}\\end{gathered}$$\nFor unit vectors ($r=1$), $|\\hat{a}+\\hat{b}|=2\\cos(\\theta/2)$ and $|\\hat{a}-\\hat{b}|=2\\sin(\\theta/2)$. Even if $|\\vec{a}|\\neq|\\vec{b}|$, expressions like $|p\\vec{a}\\pm q\\vec{b}|$ often have $|p\\vec{a}|=|q\\vec{b}|$!"
+    },
+    {
+     "type": "formula",
+     "label": "Extrema of linear combination of sum and difference",
+     "tex": "p|\\hat{a}+\\hat{b}| + q|\\hat{a}-\\hat{b}| \\le 2\\sqrt{p^2+q^2}",
+     "note": "Proof: $2p\\cos\\frac{\\theta}{2}+2q\\sin\\frac{\\theta}{2} \\le 2\\sqrt{p^2+q^2}$. For general $\\vec{u},\\vec{v}$, Cauchy-Schwarz + parallelogram law gives $(p|\\vec{u}+\\vec{v}|+q|\\vec{u}-\\vec{v}|)^2 \\le 2(p^2+q^2)(|\\vec{u}|^2+|\\vec{v}|^2)$."
+    },
+    {
+     "type": "text",
+     "text": "To minimize $|\\vec{a}+\\lambda\\vec{c}|$ as $\\lambda\\in\\mathbb{R}$ varies ($\\vec{c}\\neq\\vec{0}$), expand $|\\vec{a}+\\lambda\\vec{c}|^2 = |\\vec{c}|^2\\lambda^2+2(\\vec{a}\\cdot\\vec{c})\\lambda+|\\vec{a}|^2$. This quadratic is minimized at $\\lambda = -\\frac{\\vec{a}\\cdot\\vec{c}}{|\\vec{c}|^2}$, where $(\\vec{a}+\\lambda\\vec{c})\\perp\\vec{c}$. In particular, ==$|\\vec{a}+\\lambda\\vec{c}|\\ge|\\vec{a}|\\;\\forall\\lambda\\in\\mathbb{R}$ iff $\\vec{a}\\cdot\\vec{c}=0$==."
+    },
+    {
+     "type": "example",
+     "title": "Maximum of p|u + v| + q|u - v|",
+     "question": "If $|\\vec{a}|=2$ and $|\\vec{b}|=3$, find the maximum value of $3|3\\vec{a}+2\\vec{b}|+4|3\\vec{a}-2\\vec{b}|$.",
+     "steps": [
+      "Let $\\vec{u}=3\\vec{a}$ and $\\vec{v}=2\\vec{b}$. Then $|\\vec{u}|=6$ and $|\\vec{v}|=6$ (equal magnitudes!).",
+      "Let $\\theta\\in[0,\\pi]$ be the angle between $\\vec{u}$ and $\\vec{v}$. Then $|\\vec{u}+\\vec{v}|=12\\cos(\\theta/2)$ and $|\\vec{u}-\\vec{v}|=12\\sin(\\theta/2)$.",
+      "$$3(12\\cos\\tfrac{\\theta}{2})+4(12\\sin\\tfrac{\\theta}{2}) = 12(3\\cos\\tfrac{\\theta}{2}+4\\sin\\tfrac{\\theta}{2})$$",
+      "Maximum is $12\\sqrt{3^2+4^2}=60$, attained at $\\tan(\\theta/2)=4/3$ ($\\theta/2\\in(0,\\pi/2)$)."
+     ],
+     "answer": "$60$"
+    },
+    {
+     "type": "example",
+     "title": "Half-angle ratio problem",
+     "question": "Let $|\\vec{a}|=|\\vec{b}|>0$ satisfy $\\dfrac{|\\vec{a}+\\vec{b}|+|\\vec{a}-\\vec{b}|}{|\\vec{a}+\\vec{b}|-|\\vec{a}-\\vec{b}|} = \\sqrt{2}+1$. Find $\\dfrac{|\\vec{a}+\\vec{b}|^2}{|\\vec{a}|^2}$.",
+     "steps": [
+      "By componendo and dividendo: $\\dfrac{|\\vec{a}+\\vec{b}|}{|\\vec{a}-\\vec{b}|} = \\dfrac{\\sqrt{2}+2}{\\sqrt{2}} = \\sqrt{2}+1$.",
+      "Using half-angle formulas, $\\cot(\\theta/2) = \\sqrt{2}+1 \\implies \\tan(\\theta/2) = \\sqrt{2}-1 \\implies \\theta/2 = \\pi/8$.",
+      "$$\\frac{|\\vec{a}+\\vec{b}|^2}{|\\vec{a}|^2} = 4\\cos^2\\frac{\\pi}{8} = 2\\left(1+\\cos\\frac{\\pi}{4}\\right)$$"
+     ],
+     "answer": "$2+\\sqrt{2}$"
+    },
+    {
+     "type": "example",
+     "title": "Bounding dot products of unit vectors",
+     "question": "If $\\hat{a},\\hat{b},\\hat{c}$ are unit vectors such that $|\\hat{a}-\\hat{b}|^2+|\\hat{a}-\\hat{c}|^2 = 8$, find $|\\hat{a}+2\\hat{b}|^2+|\\hat{a}+2\\hat{c}|^2$.",
+     "steps": [
+      "Expand: $(2-2\\hat{a}\\cdot\\hat{b}) + (2-2\\hat{a}\\cdot\\hat{c}) = 8 \\implies \\hat{a}\\cdot\\hat{b}+\\hat{a}\\cdot\\hat{c} = -2$.",
+      "Since $|\\hat{a}\\cdot\\hat{b}|\\le 1$ and $|\\hat{a}\\cdot\\hat{c}|\\le 1$, both must equal $-1$, forcing $\\hat{b}=\\hat{c}=-\\hat{a}$.",
+      "$$|\\hat{a}+2\\hat{b}|^2+|\\hat{a}+2\\hat{c}|^2 = |-\\hat{a}|^2+|-\\hat{a}|^2 = 1+1$$"
+     ],
+     "answer": "$2$"
+    }
+   ]
+  },
+  {
+   "id": "projection-and-orthogonal-decomposition",
+   "title": "Projection of a Vector & Orthogonal Resolution",
+   "summary": "Scalar and vector projections, orthogonal decomposition into parallel and perpendicular parts, and altitude vectors.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Scalar and Vector Projections",
+     "text": "For $\\vec{b}\\neq\\vec{0}$, the **scalar projection** of $\\vec{a}$ on $\\vec{b}$ is $\\vec{a}\\cdot\\hat{b} = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$. Multiplying by $\\hat{b}$ gives the **vector projection** of $\\vec{a}$ on $\\vec{b}$."
+    },
+    {
+     "type": "formula",
+     "label": "Scalar and vector projection of a on b",
+     "tex": "\\begin{gathered}\\text{Scalar proj} = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|} = \\vec{a}\\cdot\\hat{b} \\\\[4pt] \\vec{a}_{\\parallel} = \\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b} = (\\vec{a}\\cdot\\hat{b})\\hat{b}\\end{gathered}",
+     "note": "Scalar projection is **signed**: positive if $\\theta$ is acute, zero if $\\theta=\\pi/2$, negative if $\\theta$ is obtuse."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Scalar projection vs Length",
+      "points": [
+       "**Scalar projection** $\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$ can be negative",
+       "**Length of projection** $\\left|\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}\\right|$ is always $\\ge 0$"
+      ]
+     },
+     "right": {
+      "title": "Projection of a on b vs b on a",
+      "points": [
+       "Of $\\vec{a}$ on $\\vec{b}$: $\\vec{a}\\cdot\\hat{b}$ (divide by $|\\vec{b}|$)",
+       "Of $\\vec{b}$ on $\\vec{a}$: $\\vec{b}\\cdot\\hat{a}$ (divide by $|\\vec{a}|$)"
+      ]
+     }
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"projection-and-orthogonal-decomposition-arr-in\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"projection-and-orthogonal-decomposition-arr-gr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#64748b\" /></marker><marker id=\"projection-and-orthogonal-decomposition-arr-em\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"projection-and-orthogonal-decomposition-arr-pk\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#db2777\" /></marker></defs><line x1=\"80\" y1=\"185\" x2=\"410\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#projection-and-orthogonal-decomposition-arr-gr)\" /><line x1=\"80\" y1=\"185\" x2=\"266\" y2=\"185\" stroke=\"#059669\" stroke-width=\"3\" marker-end=\"url(#projection-and-orthogonal-decomposition-arr-em)\" /><line x1=\"80\" y1=\"185\" x2=\"266\" y2=\"58\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#projection-and-orthogonal-decomposition-arr-in)\" /><line x1=\"270\" y1=\"185\" x2=\"270\" y2=\"60\" stroke=\"#db2777\" stroke-width=\"2\" stroke-dasharray=\"5,4\" marker-end=\"url(#projection-and-orthogonal-decomposition-arr-pk)\" /><path d=\"M 258,185 L 258,173 L 270,173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 116,185 A 36,36 0 0,0 110,165\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><line x1=\"80\" y1=\"204\" x2=\"270\" y2=\"204\" stroke=\"#059669\" stroke-width=\"1.5\" /><line x1=\"80\" y1=\"199\" x2=\"80\" y2=\"209\" stroke=\"#059669\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"199\" x2=\"270\" y2=\"209\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"60\" y=\"192\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"162\" y=\"108\" font-size=\"15\" fill=\"#4f46e5\">a</text><text x=\"166\" y=\"174\" font-size=\"15\" fill=\"#059669\">a∥</text><text x=\"282\" y=\"124\" font-size=\"15\" fill=\"#db2777\">a⊥ = a − a∥</text><text x=\"372\" y=\"174\" font-size=\"15\" fill=\"#64748b\">b</text><text x=\"274\" y=\"202\" font-size=\"14\" fill=\"#0f172a\">M</text><text x=\"124\" y=\"168\" font-size=\"14\" fill=\"#d97706\">θ</text><text x=\"138\" y=\"224\" font-size=\"14\" fill=\"#059669\">scalar proj = a · b̂</text></svg>",
+     "caption": "Orthogonal decomposition of a into a∥ (vector projection on b) and a⊥ = a − a∥.",
+     "alt": "Vector a from O decomposed along b into parallel vector a_parallel ending at M and perpendicular vector a_perp from M to tip of a."
+    },
+    {
+     "type": "formula",
+     "label": "Orthogonal decomposition of v along u",
+     "tex": "\\begin{gathered}\\vec{v} = \\vec{v}_{\\parallel} + \\vec{v}_{\\perp} \\\\[4pt] \\vec{v}_{\\parallel} = \\left(\\frac{\\vec{v}\\cdot\\vec{u}}{|\\vec{u}|^2}\\right)\\vec{u} \\\\[4pt] \\vec{v}_{\\perp} = \\vec{v} - \\vec{v}_{\\parallel} \\\\[4pt] |\\vec{v}|^2 = |\\vec{v}_{\\parallel}|^2 + |\\vec{v}_{\\perp}|^2\\end{gathered}",
+     "note": "For $\\vec{u}\\neq\\vec{0}$, the perpendicular distance from a point $P(\\vec{p})$ to a line $\\vec{r}=\\vec{a}+\\lambda\\vec{u}$ is $|(\\vec{p}-\\vec{a})_{\\perp}| = \\frac{|(\\vec{p}-\\vec{a})\\times\\vec{u}|}{|\\vec{u}|}$."
+    },
+    {
+     "type": "text",
+     "text": "**Altitudes and triangle projections:** In a parallelogram $ABCD$ with $\\overrightarrow{AB}=\\vec{q}$, $\\overrightarrow{AD}=\\vec{p}$ ($\\angle BAD$ acute), the altitude vector $\\overrightarrow{BM}$ from $B$ to $AD$ is $\\overrightarrow{AM}-\\overrightarrow{AB} = \\left(\\frac{\\vec{p}\\cdot\\vec{q}}{|\\vec{p}|^2}\\right)\\vec{p}-\\vec{q}$. In a tetrahedron $ABCD$, the foot $M$ of the altitude from $D$ to face $ABC$ satisfies $\\overrightarrow{DM}\\cdot\\overrightarrow{AB}=0$ and $\\overrightarrow{DM}\\cdot\\overrightarrow{AC}=0$. When only the side lengths $a=|\\overrightarrow{BC}|, b=|\\overrightarrow{CA}|, c=|\\overrightarrow{BA}|$ of $\\triangle ABC$ are known, find $\\cos B$ by the cosine rule: the projection of $\\overrightarrow{BA}$ on $\\overrightarrow{BC}$ is $c\\cos B = \\frac{a^2+c^2-b^2}{2a}$."
+    },
+    {
+     "type": "example",
+     "title": "Equal projections on three vectors",
+     "question": "A non-zero vector $\\vec{a}$ has equal scalar projections on $\\vec{u}_1=2\\hat{i}-\\hat{j}+2\\hat{k}$, $\\vec{u}_2=\\hat{i}+2\\hat{j}-2\\hat{k}$, and $\\vec{u}_3=\\hat{k}$. Find a unit vector along $\\vec{a}$.",
+     "steps": [
+      "Note $|\\vec{u}_1|=3$, $|\\vec{u}_2|=3$, $|\\vec{u}_3|=1$. Let $\\vec{a}=x\\hat{i}+y\\hat{j}+z\\hat{k}$.",
+      "$$\\frac{2x-y+2z}{3} = \\frac{x+2y-2z}{3} = z$$",
+      "Thus $2x-y=z$ and $x+2y=5z$. Solving gives $x=\\frac{7}{5}z$, $y=\\frac{9}{5}z$.",
+      "So $\\vec{a}$ is parallel to $7\\hat{i}+9\\hat{j}+5\\hat{k}$, which has magnitude $\\sqrt{49+81+25}=\\sqrt{155}$."
+     ],
+     "answer": "$\\pm\\dfrac{7\\hat{i}+9\\hat{j}+5\\hat{k}}{\\sqrt{155}}$"
+    },
+    {
+     "type": "example",
+     "title": "Reconstructing a vector from its orthogonal parts",
+     "question": "The components of $\\vec{a}$ along and perpendicular to $\\vec{b}=3\\hat{i}+\\hat{j}-\\hat{k}$ are $\\frac{16}{11}(3\\hat{i}+\\hat{j}-\\hat{k})$ and $\\frac{1}{11}(-4\\hat{i}-5\\hat{j}-17\\hat{k})$. Find $|\\vec{a}|^2$.",
+     "steps": [
+      "By Pythagoras, $|\\vec{a}|^2 = |\\vec{a}_{\\parallel}|^2 + |\\vec{a}_{\\perp}|^2$.",
+      "$|\\vec{a}_{\\parallel}|^2 = \\dfrac{256}{121}(9+1+1) = \\dfrac{256}{11}$.",
+      "$|\\vec{a}_{\\perp}|^2 = \\dfrac{16+25+289}{121} = \\dfrac{330}{121} = \\dfrac{30}{11}$."
+     ],
+     "answer": "$|\\vec{a}|^2 = \\dfrac{256+30}{11} = \\dfrac{286}{11} = 26$"
+    },
+    {
+     "type": "example",
+     "title": "Projection in a triangle from side lengths",
+     "question": "In $\\triangle ABC$, $|\\overrightarrow{BC}|=3$, $|\\overrightarrow{CA}|=5$, and $|\\overrightarrow{BA}|=7$. Find the projection of $\\overrightarrow{BA}$ on $\\overrightarrow{BC}$.",
+     "steps": [
+      "By the cosine rule at $B$: $\\cos B = \\dfrac{3^2+7^2-5^2}{2(3)(7)} = \\dfrac{33}{42} = \\dfrac{11}{14}$.",
+      "Projection of $\\overrightarrow{BA}$ on $\\overrightarrow{BC}$ is $|\\overrightarrow{BA}|\\cos B = 7\\cdot\\dfrac{11}{14}$."
+     ],
+     "answer": "$\\dfrac{11}{2}$"
+    }
+   ]
+  },
+  {
+   "id": "vector-product-and-properties",
+   "title": "Vector (Cross) Product & Lagrange's Identity",
+   "summary": "Right-hand rule, determinant formula, collinearity, Lagrange's identity, and expanding in the {a, b, a x b} triad.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Vector (Cross) Product",
+     "text": "For non-zero vectors $\\vec{a}, \\vec{b}$ at angle $\\theta\\in[0,\\pi]$, their **vector product** is $\\vec{a}\\times\\vec{b} = |\\vec{a}||\\vec{b}|\\sin\\theta\\,\\hat{n}$, where $\\hat{n}$ is the unit vector perpendicular to both $\\vec{a}$ and $\\vec{b}$ such that $\\vec{a},\\vec{b},\\hat{n}$ form a ==right-handed system==. If $\\vec{a}=\\vec{0}$ or $\\vec{b}=\\vec{0}$, then $\\vec{a}\\times\\vec{b}=\\vec{0}$."
+    },
+    {
+     "type": "formula",
+     "label": "Cross product and determinant form",
+     "tex": "\\begin{gathered}\\vec{a}\\times\\vec{b} = |\\vec{a}||\\vec{b}|\\sin\\theta\\,\\hat{n} \\\\[4pt] \\sin\\theta = \\frac{|\\vec{a}\\times\\vec{b}|}{|\\vec{a}||\\vec{b}|} \\\\[4pt] \\vec{a}\\times\\vec{b} = \\begin{vmatrix}\\hat{i} & \\hat{j} & \\hat{k} \\\\ a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3\\end{vmatrix}\\end{gathered}",
+     "note": "Basis rules: $\\hat{i}\\times\\hat{i}=\\hat{j}\\times\\hat{j}=\\hat{k}\\times\\hat{k}=\\vec{0}$; cyclically $\\hat{i}\\times\\hat{j}=\\hat{k}$, $\\hat{j}\\times\\hat{k}=\\hat{i}$, $\\hat{k}\\times\\hat{i}=\\hat{j}$ (reversing order negates). Caution: $\\sin\\theta$ alone cannot distinguish $\\theta$ from $\\pi-\\theta$, so check the sign of $\\vec{a}\\cdot\\vec{b}$ for acute vs obtuse angles."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vector-product-and-properties-arr-in\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"vector-product-and-properties-arr-em\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"vector-product-and-properties-arr-pk\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#db2777\" /></marker><marker id=\"vector-product-and-properties-arr-am\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#d97706\" /></marker></defs><line x1=\"75\" y1=\"175\" x2=\"195\" y2=\"175\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-in)\" /><line x1=\"75\" y1=\"175\" x2=\"125\" y2=\"130\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-em)\" /><line x1=\"199\" y1=\"175\" x2=\"247\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"127\" y1=\"130\" x2=\"247\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><line x1=\"75\" y1=\"175\" x2=\"75\" y2=\"46\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-pk)\" /><path d=\"M 122,175 A 45,30 0 0,0 106,154\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-am)\" /><text x=\"58\" y=\"182\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"190\" y=\"196\" font-size=\"15\" fill=\"#4f46e5\">a</text><text x=\"114\" y=\"122\" font-size=\"15\" fill=\"#059669\">b</text><text x=\"86\" y=\"58\" font-size=\"15\" fill=\"#db2777\">a × b</text><text x=\"124\" y=\"164\" font-size=\"14\" fill=\"#d97706\">θ</text><circle cx=\"370\" cy=\"52\" r=\"15\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"370\" y=\"57\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">î</text><circle cx=\"430\" cy=\"162\" r=\"15\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"430\" y=\"167\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">ĵ</text><circle cx=\"310\" cy=\"162\" r=\"15\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"310\" y=\"167\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">k̂</text><path d=\"M 387,58 A 65,65 0 0,1 432,143\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-em)\" /><path d=\"M 413,170 A 65,65 0 0,1 329,170\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-em)\" /><path d=\"M 308,143 A 65,65 0 0,1 353,58\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-product-and-properties-arr-em)\" /><text x=\"370\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">+ve</text><text x=\"370\" y=\"210\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Cyclic: î × ĵ = k̂</text></svg>",
+     "caption": "Left: right-hand rule turning a toward b gives a × b upward. Right: cyclic wheel for orthonormal unit vectors.",
+     "alt": "Right-hand rule showing a x b perpendicular to plane of a and b, beside a clockwise cyclic circle of i, j, k."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Anticommutative:** $\\vec{a}\\times\\vec{b} = -(\\vec{b}\\times\\vec{a})$.",
+      "**Distributive & scalar associative:** $\\vec{a}\\times(\\vec{b}+\\vec{c})=\\vec{a}\\times\\vec{b}+\\vec{a}\\times\\vec{c}$ and $(\\lambda\\vec{a})\\times\\vec{b} = \\lambda(\\vec{a}\\times\\vec{b})$.",
+      "**NOT associative:** $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) \\neq (\\vec{a}\\times\\vec{b})\\times\\vec{c}$ in general.",
+      "**Collinearity test:** Two non-zero vectors $\\vec{a},\\vec{b}$ are parallel/collinear iff $\\vec{a}\\times\\vec{b}=\\vec{0}$."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "**Non-cancellation:** $\\vec{a}\\times\\vec{b}=\\vec{a}\\times\\vec{c}$ does **not** imply $\\vec{b}=\\vec{c}$. It gives $\\vec{a}\\times(\\vec{b}-\\vec{c})=\\vec{0}$, so $\\vec{b}-\\vec{c}=\\lambda\\vec{a}$ for some $\\lambda\\in\\mathbb{R}$ (when $\\vec{a}\\neq\\vec{0}$)."
+    },
+    {
+     "type": "formula",
+     "label": "Unit vectors perpendicular to both a and b",
+     "tex": "\\hat{n} = \\pm\\frac{\\vec{a}\\times\\vec{b}}{|\\vec{a}\\times\\vec{b}|}",
+     "note": "Always check both signs unless an extra dot-product condition fixes the orientation."
+    },
+    {
+     "type": "formula",
+     "label": "Lagrange's identity",
+     "tex": "|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2",
+     "note": "Follows immediately from $\\sin^2\\theta+\\cos^2\\theta=1$; converts between $|\\vec{a}\\times\\vec{b}|$ and $\\vec{a}\\cdot\\vec{b}$ without finding $\\theta$."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Working in the {a, b, a × b} triad",
+     "text": "If $\\vec{a},\\vec{b}$ are non-collinear, $\\{\\vec{a},\\vec{b},\\vec{a}\\times\\vec{b}\\}$ spans $\\mathbb{R}^3$. Given $\\vec{c} = \\alpha\\vec{a}+\\beta\\vec{b}+\\gamma(\\vec{a}\\times\\vec{b})$, take dot products with $\\vec{a}$ and $\\vec{b}$ (since $(\\vec{a}\\times\\vec{b})\\cdot\\vec{a}=0$ and $(\\vec{a}\\times\\vec{b})\\cdot\\vec{b}=0$), or square $|\\vec{c}|^2$ using orthogonality of $\\vec{a}\\times\\vec{b}$ to the plane of $\\vec{a},\\vec{b}$."
+    },
+    {
+     "type": "example",
+     "title": "Lagrange's identity shortcut",
+     "question": "If $|\\vec{a}|=4$ and $|\\vec{b}|=3$, evaluate $|(\\vec{a}-\\vec{b})\\times(\\vec{a}+\\vec{b})|^2 + 4(\\vec{a}\\cdot\\vec{b})^2$.",
+     "steps": [
+      "Expand $(\\vec{a}-\\vec{b})\\times(\\vec{a}+\\vec{b}) = \\vec{a}\\times\\vec{b} - \\vec{b}\\times\\vec{a} = 2(\\vec{a}\\times\\vec{b})$.",
+      "Expression $= 4|\\vec{a}\\times\\vec{b}|^2 + 4(\\vec{a}\\cdot\\vec{b})^2 = 4|\\vec{a}|^2|\\vec{b}|^2$ (Lagrange's identity)."
+     ],
+     "answer": "$4(16)(9) = 576$"
+    },
+    {
+     "type": "example",
+     "title": "Vector perpendicular to a + b and a − b",
+     "question": "Let $\\vec{a}=3\\hat{i}+2\\hat{j}+2\\hat{k}$ and $\\vec{b}=\\hat{i}+2\\hat{j}-2\\hat{k}$. Find a vector of magnitude $12$ perpendicular to both $\\vec{a}+\\vec{b}$ and $\\vec{a}-\\vec{b}$.",
+     "steps": [
+      "$\\vec{a}+\\vec{b} = 4(\\hat{i}+\\hat{j})$ and $\\vec{a}-\\vec{b} = 2(\\hat{i}+2\\hat{k})$.",
+      "Cross product: $(\\hat{i}+\\hat{j})\\times(\\hat{i}+2\\hat{k}) = 2\\hat{i}-2\\hat{j}-\\hat{k}$, which has magnitude $\\sqrt{4+4+1}=3$.",
+      "Required vector: $\\pm 12\\cdot\\dfrac{2\\hat{i}-2\\hat{j}-\\hat{k}}{3}$."
+     ],
+     "answer": "$\\pm(8\\hat{i}-8\\hat{j}-4\\hat{k})$"
+    },
+    {
+     "type": "example",
+     "title": "Dot products in the {a, b, a × b} triad",
+     "question": "Let $|\\vec{a}|=1$, $|\\vec{b}|=4$, $\\vec{a}\\cdot\\vec{b}=2$, and $\\vec{c}=2(\\vec{a}\\times\\vec{b})-3\\vec{b}$. If $\\alpha$ is the angle between $\\vec{b}$ and $\\vec{c}$, find $192\\sin^2\\alpha$.",
+     "steps": [
+      "By Lagrange's identity, $|\\vec{a}\\times\\vec{b}|^2 = (1)(16) - 2^2 = 12$.",
+      "Since $(\\vec{a}\\times\\vec{b})\\perp\\vec{b}$, $|\\vec{c}|^2 = 4|\\vec{a}\\times\\vec{b}|^2 + 9|\\vec{b}|^2 = 48+144 = 192$.",
+      "Also $\\vec{b}\\cdot\\vec{c} = 0 - 3|\\vec{b}|^2 = -48$, so $\\cos^2\\alpha = \\dfrac{(-48)^2}{16\\cdot 192} = \\dfrac{3}{4}$."
+     ],
+     "answer": "$\\sin^2\\alpha = \\frac{1}{4} \\implies 192\\sin^2\\alpha = 48$"
+    }
+   ]
+  },
+  {
+   "id": "geometric-applications-of-cross-product",
+   "title": "Areas of Triangles, Parallelograms & Quadrilaterals",
+   "summary": "Vector and scalar areas of triangles, parallelograms (sides or diagonals), quadrilaterals, and transformed-side scaling.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The magnitude $|\\vec{a}\\times\\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$ equals base $|\\vec{a}|$ times height $|\\vec{b}|\\sin\\theta$, which is the ==area of the parallelogram== with adjacent sides $\\vec{a}$ and $\\vec{b}$."
+    },
+    {
+     "type": "table",
+     "caption": "Area formulas via cross product",
+     "head": [
+      "Figure",
+      "Given",
+      "Area"
+     ],
+     "rows": [
+      [
+       "Parallelogram",
+       "Adjacent sides $\\vec{a},\\vec{b}$",
+       "$|\\vec{a}\\times\\vec{b}|$"
+      ],
+      [
+       "Triangle",
+       "Adjacent sides $\\vec{a},\\vec{b}$",
+       "$\\frac{1}{2}|\\vec{a}\\times\\vec{b}|$"
+      ],
+      [
+       "Parallelogram",
+       "Diagonals $\\vec{d}_1,\\vec{d}_2$",
+       "$\\frac{1}{2}|\\vec{d}_1\\times\\vec{d}_2|$"
+      ],
+      [
+       "Plane quadrilateral $ABCD$",
+       "Diagonals $\\overrightarrow{AC},\\overrightarrow{BD}$",
+       "$\\frac{1}{2}|\\overrightarrow{AC}\\times\\overrightarrow{BD}|$"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Triangle area and collinearity from position vectors",
+     "tex": "\\begin{gathered}\\text{Area}(\\triangle ABC) = \\frac{1}{2}|\\vec{a}\\times\\vec{b}+\\vec{b}\\times\\vec{c}+\\vec{c}\\times\\vec{a}| \\\\[4pt] A,B,C\\text{ collinear} \\iff \\vec{a}\\times\\vec{b}+\\vec{b}\\times\\vec{c}+\\vec{c}\\times\\vec{a} = \\vec{0}\\end{gathered}",
+     "note": "Here $\\vec{a},\\vec{b},\\vec{c}$ are the position vectors of vertices $A,B,C$. The vector $\\frac{1}{2}(\\vec{a}\\times\\vec{b})$ is the **vector area** of a triangle with sides $\\vec{a},\\vec{b}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 230\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"geometric-applications-of-cross-product-arr-in\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#4f46e5\" /></marker><marker id=\"geometric-applications-of-cross-product-arr-em\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\" /></marker><marker id=\"geometric-applications-of-cross-product-arr-pk\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#db2777\" /></marker><marker id=\"geometric-applications-of-cross-product-arr-am\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#d97706\" /></marker></defs><line x1=\"80\" y1=\"185\" x2=\"286\" y2=\"185\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#geometric-applications-of-cross-product-arr-in)\" /><line x1=\"80\" y1=\"185\" x2=\"168\" y2=\"68\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#geometric-applications-of-cross-product-arr-em)\" /><line x1=\"170\" y1=\"65\" x2=\"380\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"290\" y1=\"185\" x2=\"380\" y2=\"65\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\" /><line x1=\"80\" y1=\"185\" x2=\"376\" y2=\"67\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#geometric-applications-of-cross-product-arr-pk)\" /><line x1=\"170\" y1=\"65\" x2=\"287\" y2=\"182\" stroke=\"#d97706\" stroke-width=\"2\" marker-end=\"url(#geometric-applications-of-cross-product-arr-am)\" /><text x=\"62\" y=\"195\" font-size=\"15\" fill=\"#0f172a\">O</text><text x=\"296\" y=\"198\" font-size=\"15\" fill=\"#0f172a\">A</text><text x=\"388\" y=\"62\" font-size=\"15\" fill=\"#0f172a\">B</text><text x=\"154\" y=\"60\" font-size=\"15\" fill=\"#0f172a\">C</text><text x=\"182\" y=\"206\" font-size=\"15\" fill=\"#4f46e5\">a</text><text x=\"110\" y=\"122\" font-size=\"15\" fill=\"#059669\">b</text><text x=\"232\" y=\"86\" font-size=\"14\" fill=\"#db2777\">d₁ = a + b</text><text x=\"145\" y=\"174\" font-size=\"14\" fill=\"#d97706\">d₂ = a − b</text></svg>",
+     "caption": "Parallelogram OABC with adjacent sides a, b and diagonals d₁ = a + b, d₂ = a − b, giving |a × b| = ½|d₁ × d₂|.",
+     "alt": "Parallelogram OABC showing adjacent side vectors a and b and diagonal vectors d1 = a + b and d2 = a - b."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Coplanar vs 3D skew quadrilaterals",
+     "text": "For a **coplanar** quadrilateral $ABCD$ (such as a parallelogram or four points in one plane), splitting along $AC$ gives $\\frac{1}{2}(\\overrightarrow{AB}\\times\\overrightarrow{AC})+\\frac{1}{2}(\\overrightarrow{AC}\\times\\overrightarrow{AD}) = \\frac{1}{2}(\\overrightarrow{AC}\\times\\overrightarrow{BD})$, so $\\text{Area}=\\frac{1}{2}|\\overrightarrow{AC}\\times\\overrightarrow{BD}|$. If $A,B,C,D$ are **non-coplanar (skew)**, sum the two triangle areas $\\frac{1}{2}|\\overrightarrow{AB}\\times\\overrightarrow{AC}|+\\frac{1}{2}|\\overrightarrow{AC}\\times\\overrightarrow{AD}|$ instead."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Transformed-sides area shortcut",
+     "text": "For a triangle or parallelogram with sides $p\\vec{a}+q\\vec{b}$ and $r\\vec{a}+s\\vec{b}$,\n$$(p\\vec{a}+q\\vec{b})\\times(r\\vec{a}+s\\vec{b}) = (ps-qr)(\\vec{a}\\times\\vec{b})$$\nSo the new area is simply ==$|ps-qr|$ times the original area==."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Triangle cyclic sides & Sine Rule",
+     "text": "If side vectors $\\overrightarrow{BC}=\\vec{a}$, $\\overrightarrow{CA}=\\vec{b}$, $\\overrightarrow{AB}=\\vec{c}$ of $\\triangle ABC$ satisfy $\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0}$, crossing with $\\vec{a}$ and $\\vec{b}$ yields ==$\\vec{a}\\times\\vec{b} = \\vec{b}\\times\\vec{c} = \\vec{c}\\times\\vec{a}$== (twice the vector area). Taking magnitudes gives the **Sine Rule**: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$."
+    },
+    {
+     "type": "text",
+     "text": "**Physics link:** The moment of force (torque) about $O$ is $\\vec{\\tau}=\\vec{r}\\times\\vec{F}$, and angular momentum about $O$ is $\\vec{L}=\\vec{r}\\times\\vec{p}$, where $\\vec{r}$ is the position vector from $O$ to the point of application."
+    },
+    {
+     "type": "example",
+     "title": "Transformed-sides triangle area",
+     "question": "Let $\\vec{a}=2\\hat{i}+3\\hat{j}+3\\hat{k}$ and $\\vec{b}=6\\hat{i}+3\\hat{j}+3\\hat{k}$. Find the square of the area of the triangle with adjacent sides $2\\vec{a}+3\\vec{b}$ and $\\vec{a}-\\vec{b}$.",
+     "steps": [
+      "Determinant factor: $|ps-qr| = |2(-1)-3(1)| = 5$.",
+      "$\\vec{a}\\times\\vec{b} = \\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\2&3&3\\\\6&3&3\\end{vmatrix} = 12\\hat{j}-12\\hat{k}$, so $|\\vec{a}\\times\\vec{b}| = 12\\sqrt{2}$.",
+      "Triangle area $= \\frac{1}{2}\\times 5\\times 12\\sqrt{2} = 30\\sqrt{2}$."
+     ],
+     "answer": "$(30\\sqrt{2})^2 = 1800$"
+    },
+    {
+     "type": "example",
+     "title": "Area of a quadrilateral from vertices",
+     "question": "Find the area of the quadrilateral $ABCD$ with vertices $A(1,-1,2)$, $B(5,7,-6)$, $C(3,4,-10)$, and $D(-1,-4,-2)$.",
+     "steps": [
+      "Note $\\overrightarrow{AB}=(4,8,-8)=\\overrightarrow{DC}$, so $ABCD$ is coplanar (a parallelogram).",
+      "$\\overrightarrow{AC}=(2,5,-12)$ and $\\overrightarrow{BD}=(-6,-11,4)$.",
+      "$\\overrightarrow{AC}\\times\\overrightarrow{BD} = -112\\hat{i}+64\\hat{j}+8\\hat{k} = 8(-14\\hat{i}+8\\hat{j}+\\hat{k})$.",
+      "Area $= \\frac{1}{2}\\cdot 8\\sqrt{196+64+1} = 4\\sqrt{261} = 12\\sqrt{29}$."
+     ],
+     "answer": "$12\\sqrt{29}$ sq. units"
+    },
+    {
+     "type": "example",
+     "title": "Ratio of quadrilateral area to parallelogram",
+     "question": "Let $\\overrightarrow{OA}=\\vec{a}$, $\\overrightarrow{OB}=12\\vec{a}+4\\vec{b}$, and $\\overrightarrow{OC}=\\vec{b}$. If $S$ is the parallelogram with sides $OA$ and $OC$, find $\\dfrac{\\text{Area}(OABC)}{\\text{Area}(S)}$.",
+     "steps": [
+      "All four points lie in the plane of $\\vec{a},\\vec{b}$ with $B$ in the positive quadrant, so $\\text{Area}(OABC) = \\frac{1}{2}|\\overrightarrow{OB}\\times\\overrightarrow{AC}|$.",
+      "$$\\overrightarrow{OB}\\times\\overrightarrow{AC} = (12\\vec{a}+4\\vec{b})\\times(\\vec{b}-\\vec{a}) = 16(\\vec{a}\\times\\vec{b})$$",
+      "Thus $\\text{Area}(OABC) = 8|\\vec{a}\\times\\vec{b}|$, while $\\text{Area}(S) = |\\vec{a}\\times\\vec{b}|$."
+     ],
+     "answer": "$8$"
+    }
+   ]
+  },
+  {
+   "id": "scalar-triple-product-and-volumes",
+   "title": "Scalar Triple Product (Box Product) & Volumes",
+   "summary": "Definition, determinant form, cyclic properties, and volumes of parallelepiped, prism, and tetrahedron.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "NCERT removed Supplementary Section 10.7 (Scalar Triple Product) in 2023, and NTA omitted Scalar and Vector Triple Products from the official JEE Main syllabus from 2024 onwards. This section primarily covers **pre-2024 JEE Main PYQs** and **JEE Advanced**."
+    },
+    {
+     "type": "definition",
+     "term": "Scalar Triple Product (Box Product)",
+     "text": "For three vectors $\\vec{a}, \\vec{b}, \\vec{c}$, their **scalar triple product** is the scalar $\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})$, written $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$. It equals $(\\vec{a}\\times\\vec{b})\\cdot\\vec{c}$."
+    },
+    {
+     "type": "formula",
+     "label": "Determinant form in components",
+     "tex": "\\begin{bmatrix}\\vec{a} & \\vec{b} & \\vec{c}\\end{bmatrix} = \\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}",
+     "where": [
+      {
+       "symbol": "a_1, a_2, a_3",
+       "meaning": "components of $\\vec{a}$ along $\\hat{i}, \\hat{j}, \\hat{k}$"
+      }
+     ],
+     "note": "In the standard orthonormal triad, $[\\hat{i}\\ \\hat{j}\\ \\hat{k}] = 1$."
+    },
+    {
+     "type": "text",
+     "text": "Because the box product is a $3\\times 3$ determinant, ==cyclic shifts keep the sign== while swapping any two vectors flips it:"
+    },
+    {
+     "type": "formula",
+     "label": "Cyclic, anticyclic and linearity identities",
+     "tex": "\\begin{gathered}[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = [\\vec{b}\\ \\vec{c}\\ \\vec{a}] = [\\vec{c}\\ \\vec{a}\\ \\vec{b}] \\\\[4pt] [\\vec{a}\\ \\vec{b}\\ \\vec{c}] = -[\\vec{b}\\ \\vec{a}\\ \\vec{c}] = -[\\vec{a}\\ \\vec{c}\\ \\vec{b}] \\\\[4pt] [\\vec{a}+\\vec{b}\\ \\vec{b}+\\vec{c}\\ \\vec{c}+\\vec{a}] = 2[\\vec{a}\\ \\vec{b}\\ \\vec{c}] \\\\[4pt] [\\vec{a}-\\vec{b}\\ \\vec{b}-\\vec{c}\\ \\vec{c}-\\vec{a}] = 0\\end{gathered}"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Scalar factor**: $[k\\vec{a}\\ \\vec{b}\\ \\vec{c}] = k[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$.",
+      "**Vanishing**: $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0$ if any vector is $\\vec{0}$, any two are parallel or equal, or the three are coplanar.",
+      "**Linear transform**: if $\\vec{u}, \\vec{v}, \\vec{w}$ are linear combinations of $\\vec{a}, \\vec{b}, \\vec{c}$ with coefficient matrix $M$, then $[\\vec{u}\\ \\vec{v}\\ \\vec{w}] = \\det(M)[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 520 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"scalar-triple-product-and-volumes-ink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker><marker id=\"scalar-triple-product-and-volumes-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"scalar-triple-product-and-volumes-sky\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\" /></marker></defs><polygon points=\"115,200 245,200 300,155 170,155\" fill=\"#e0e7ff\" opacity=\"0.55\" /><line x1=\"245\" y1=\"200\" x2=\"290\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"300\" y1=\"155\" x2=\"345\" y2=\"40\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"170\" y1=\"155\" x2=\"215\" y2=\"40\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"160\" y1=\"85\" x2=\"290\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"85\" x2=\"345\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"345\" y1=\"40\" x2=\"215\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"215\" y1=\"40\" x2=\"160\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"245\" y1=\"200\" x2=\"300\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"300\" y1=\"155\" x2=\"170\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"115\" y1=\"200\" x2=\"241\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#scalar-triple-product-and-volumes-ink)\" /><line x1=\"115\" y1=\"200\" x2=\"167\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#scalar-triple-product-and-volumes-ink)\" /><line x1=\"115\" y1=\"200\" x2=\"158\" y2=\"89\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#scalar-triple-product-and-volumes-sky)\" /><line x1=\"115\" y1=\"200\" x2=\"115\" y2=\"52\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#scalar-triple-product-and-volumes-ind)\" /><line x1=\"115\" y1=\"85\" x2=\"160\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><path d=\"M 115 146 A 54 54 0 0 1 135 150\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" /><text x=\"100\" y=\"212\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"180\" y=\"218\" font-size=\"15\" fill=\"#0f172a\">b</text><text x=\"146\" y=\"166\" font-size=\"15\" fill=\"#0f172a\">c</text><text x=\"150\" y=\"130\" font-size=\"15\" fill=\"#0284c7\">a</text><text x=\"72\" y=\"46\" font-size=\"14\" fill=\"#4f46e5\">b × c</text><text x=\"124\" y=\"138\" font-size=\"14\" fill=\"#d97706\">φ</text><text x=\"14\" y=\"118\" font-size=\"14\" fill=\"#64748b\">h = |a|cosφ</text><text x=\"187\" y=\"240\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">V = |[a b c]|</text><polygon points=\"390,200 490,200 445,155\" fill=\"#d1fae5\" opacity=\"0.6\" /><line x1=\"390\" y1=\"200\" x2=\"490\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"390\" y1=\"200\" x2=\"445\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><line x1=\"490\" y1=\"200\" x2=\"445\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"390\" y1=\"200\" x2=\"420\" y2=\"95\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"490\" y1=\"200\" x2=\"420\" y2=\"95\" stroke=\"#059669\" stroke-width=\"2\" /><line x1=\"445\" y1=\"155\" x2=\"420\" y2=\"95\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"375\" y=\"212\" font-size=\"14\" fill=\"#0f172a\">O′</text><text x=\"440\" y=\"240\" font-size=\"14\" fill=\"#059669\" text-anchor=\"middle\">V = (1/6)|[a b c]|</text></svg>",
+     "caption": "Left: parallelepiped with base area $|\\vec{b}\\times\\vec{c}|$ and height $h = |\\vec{a}|\\cos\\phi$. Right: tetrahedron on the same edges has $\\frac{1}{6}$ of the volume.",
+     "alt": "Parallelepiped and tetrahedron formed by coterminous vectors a, b, c"
+    },
+    {
+     "type": "panels",
+     "title": "Volumes from coterminous edges a, b, c",
+     "items": [
+      {
+       "title": "Parallelepiped",
+       "icon": "calculator",
+       "color": "sky",
+       "points": [
+        "$V = |[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+        "Right-handed triad if $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] > 0$; left-handed if $< 0$"
+       ]
+      },
+      {
+       "title": "Triangular Prism",
+       "icon": "gauge",
+       "color": "lilac",
+       "points": [
+        "$V = \\frac{1}{2}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+        "Half of the parallelepiped"
+       ]
+      },
+      {
+       "title": "Tetrahedron",
+       "icon": "atom",
+       "color": "mint",
+       "points": [
+        "$V = \\frac{1}{6}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+        "For vertices $\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}$: $\\frac{1}{6}|[\\vec{b}-\\vec{a}\\ \\vec{c}-\\vec{a}\\ \\vec{d}-\\vec{a}]|$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Product of two STPs and box of cross products",
+     "tex": "\\begin{gathered}[\\vec{a}\\ \\vec{b}\\ \\vec{c}][\\vec{p}\\ \\vec{q}\\ \\vec{r}] = \\begin{vmatrix} \\vec{a}\\cdot\\vec{p} & \\vec{a}\\cdot\\vec{q} & \\vec{a}\\cdot\\vec{r} \\\\ \\vec{b}\\cdot\\vec{p} & \\vec{b}\\cdot\\vec{q} & \\vec{b}\\cdot\\vec{r} \\\\ \\vec{c}\\cdot\\vec{p} & \\vec{c}\\cdot\\vec{q} & \\vec{c}\\cdot\\vec{r} \\end{vmatrix} \\\\[6pt] [\\vec{a}\\times\\vec{b}\\ \\vec{b}\\times\\vec{c}\\ \\vec{c}\\times\\vec{a}] = [\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2\\end{gathered}",
+     "note": "Setting $(\\vec{p},\\vec{q},\\vec{r}) = (\\vec{a},\\vec{b},\\vec{c})$ gives $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2$ in terms of dot products alone."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Always take the **absolute value** for volume. When a problem gives volume $= V_0$, set ==$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\pm V_0$== so you do not miss the negative root."
+    },
+    {
+     "type": "example",
+     "title": "Transformed edges of a parallelepiped",
+     "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ form a parallelepiped of volume $5$, find the volume of the parallelepiped with edges $\\vec{u}=\\vec{a}+\\vec{b}$, $\\vec{v}=\\vec{b}+2\\vec{c}$, and $\\vec{w}=\\vec{a}+3\\vec{c}$.",
+     "steps": [
+      "Write the coefficient matrix $M$ of $\\vec{u}, \\vec{v}, \\vec{w}$ in terms of $\\vec{a}, \\vec{b}, \\vec{c}$:",
+      "$$\\det(M) = \\begin{vmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 2 \\\\ 1 & 0 & 3 \\end{vmatrix} = 1(3-0) - 1(0-2) = 5$$",
+      "Multiply by $|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]| = 5$: $V' = |5| \\times 5 = 25$."
+     ],
+     "answer": "$25$ cubic units"
+    },
+    {
+     "type": "example",
+     "title": "Minimum of [u v w] for fixed |u|",
+     "question": "Let $\\vec{v} = \\hat{i}+2\\hat{j}-\\hat{k}$, $\\vec{w} = 2\\hat{i}-\\hat{j}+\\hat{k}$, and $|\\vec{u}| = 3$. Find the minimum value of $[\\vec{u}\\ \\vec{v}\\ \\vec{w}]$.",
+     "steps": [
+      "Write $[\\vec{u}\\ \\vec{v}\\ \\vec{w}] = \\vec{u}\\cdot(\\vec{v}\\times\\vec{w}) = |\\vec{u}||\\vec{v}\\times\\vec{w}|\\cos\\theta$.",
+      "Compute $\\vec{v}\\times\\vec{w} = (2-1)\\hat{i} - (1+2)\\hat{j} + (-1-4)\\hat{k} = \\hat{i}-3\\hat{j}-5\\hat{k}$.",
+      "Its magnitude is $|\\vec{v}\\times\\vec{w}| = \\sqrt{1+9+25} = \\sqrt{35}$.",
+      "The minimum occurs at $\\cos\\theta = -1$ ($\\vec{u}$ opposite to $\\vec{v}\\times\\vec{w}$): $-3\\sqrt{35}$."
+     ],
+     "answer": "$-3\\sqrt{35}$"
+    },
+    {
+     "type": "example",
+     "title": "Finding |a × c|² from STP and dot products",
+     "question": "Let $\\vec{a}=\\hat{i}+\\hat{j}+\\hat{k}$ and $\\vec{b}=\\hat{i}-\\hat{j}$. If $\\vec{a}\\cdot\\vec{c}=3$, $\\vec{b}\\cdot\\vec{c}=2$, and $\\vec{b}\\cdot(\\vec{a}\\times\\vec{c})=6$, find $|\\vec{a}\\times\\vec{c}|^2$.",
+     "steps": [
+      "Here $|\\vec{a}|^2 = 3$, $|\\vec{b}|^2 = 2$, $\\vec{a}\\cdot\\vec{b} = 0$, and $[\\vec{b}\\ \\vec{a}\\ \\vec{c}] = 6$.",
+      "Use $[\\vec{b}\\ \\vec{a}\\ \\vec{c}]^2 = \\det$ of dot products:",
+      "$$36 = \\begin{vmatrix} 2 & 0 & 2 \\\\ 0 & 3 & 3 \\\\ 2 & 3 & |\\vec{c}|^2 \\end{vmatrix} = 2(3|\\vec{c}|^2 - 9) + 2(-6) = 6|\\vec{c}|^2 - 30$$",
+      "So $6|\\vec{c}|^2 = 66 \\implies |\\vec{c}|^2 = 11$.",
+      "By Lagrange's identity, $|\\vec{a}\\times\\vec{c}|^2 = |\\vec{a}|^2|\\vec{c}|^2 - (\\vec{a}\\cdot\\vec{c})^2 = 3(11) - 3^2 = 24$."
+     ],
+     "answer": "$24$"
+    }
+   ]
+  },
+  {
+   "id": "coplanarity-and-vector-in-plane",
+   "title": "Coplanarity & Vectors in a Given Plane",
+   "summary": "Determinant tests for coplanar vectors and four points, symmetric tricks, and finding vectors in a plane.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "NCERT removed Supplementary Section 10.7.1 (Coplanarity of Three Vectors) in 2023, and STP-based coplanarity was omitted from the official JEE Main syllabus from 2024 onwards. However, in-plane vector problems ($\\vec{r}=\\lambda\\vec{a}+\\mu\\vec{b}$) remain tested in JEE Main, while coplanarity determinants remain essential for pre-2024 PYQs and JEE Advanced."
+    },
+    {
+     "type": "definition",
+     "term": "Coplanarity Condition",
+     "text": "Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ are **coplanar** if and only if ==$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0$== (equivalently, they are linearly dependent; see *Linear Combination, Independence & Collinearity of Points*)."
+    },
+    {
+     "type": "formula",
+     "label": "Coplanarity of four points A(a), B(b), C(c), D(d)",
+     "tex": "\\begin{gathered}[\\vec{b}-\\vec{a}\\ \\vec{c}-\\vec{a}\\ \\vec{d}-\\vec{a}] = 0 \\\\[4pt] \\iff [\\vec{a}\\ \\vec{b}\\ \\vec{c}] = [\\vec{d}\\ \\vec{b}\\ \\vec{c}] + [\\vec{d}\\ \\vec{c}\\ \\vec{a}] + [\\vec{d}\\ \\vec{a}\\ \\vec{b}]\\end{gathered}",
+     "note": "Shift to one point ($A$) to form three coterminous vectors $\\vec{AB}, \\vec{AC}, \\vec{AD}$. If the points are given in an abstract non-coplanar basis $\\{\\vec{p},\\vec{q},\\vec{r}\\}$, they are coplanar iff the $3\\times 3$ determinant of the scalar coefficients of $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD}$ equals $0$."
+    },
+    {
+     "type": "table",
+     "caption": "High-frequency JEE coplanarity determinant results",
+     "head": [
+      "Coplanar Vectors",
+      "Condition",
+      "Standard Result"
+     ],
+     "rows": [
+      [
+       "$(a,1,1), (1,b,1), (1,1,c)$",
+       "$a,b,c \\neq 1$",
+       "$\\frac{1}{1-a}+\\frac{1}{1-b}+\\frac{1}{1-c}=1$"
+      ],
+      [
+       "$(a,a,c), (1,0,1), (c,c,b)$",
+       "$c \\neq 0$",
+       "$c^2 = ab$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "To find a vector $\\vec{r}$ lying in the plane of two non-collinear vectors $\\vec{a}$ and $\\vec{b}$, write ==$\\vec{r} = \\lambda\\vec{a} + \\mu\\vec{b}$== and use the given dot-product, projection, or magnitude conditions to solve for $\\lambda$ and $\\mu$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "If $\\vec{r}$ is **coplanar** with $\\vec{b}, \\vec{c}$ and **perpendicular** to $\\vec{a}$, set $\\vec{r} = \\lambda\\big(\\vec{a}\\times(\\vec{b}\\times\\vec{c})\\big)$ directly (expanded in *Vector Triple Product (VTP) & Line of Intersection*)."
+    },
+    {
+     "type": "example",
+     "title": "Coplanarity of four points",
+     "question": "Find the sum of all values of $\\alpha$ for which the points $A(1,0,1)$, $B(2,2,0)$, $C(\\alpha,2,1)$, and $D(4,\\alpha,2)$ are coplanar.",
+     "steps": [
+      "Form three vectors from $A$: $\\vec{AB}=(1,2,-1)$, $\\vec{AC}=(\\alpha-1,2,0)$, $\\vec{AD}=(3,\\alpha,1)$.",
+      "Set $[\\vec{AB}\\ \\vec{AC}\\ \\vec{AD}] = 0$:",
+      "$$\\begin{vmatrix} 1 & 2 & -1 \\\\ \\alpha-1 & 2 & 0 \\\\ 3 & \\alpha & 1 \\end{vmatrix} = 2 - 2(\\alpha-1) - (\\alpha^2-\\alpha-6) = 0$$",
+      "Simplify: $-\\alpha^2 - \\alpha + 10 = 0 \\implies \\alpha^2 + \\alpha - 10 = 0$ (discriminant $41 > 0$, two real roots).",
+      "Sum of roots $= -1$."
+     ],
+     "answer": "$-1$"
+    },
+    {
+     "type": "example",
+     "title": "Finding a vector in a given plane",
+     "question": "Let $\\vec{a}=\\hat{i}+\\hat{j}+\\hat{k}$, $\\vec{b}=2\\hat{i}-\\hat{j}+\\hat{k}$, and $\\vec{c}=\\hat{i}-2\\hat{j}+2\\hat{k}$. A vector $\\vec{v}$ in the plane of $\\vec{a}$ and $\\vec{b}$ has $\\vec{v}\\cdot\\hat{j}=1$ and projection $\\frac{8}{3}$ on $\\vec{c}$. Find $\\vec{v}$.",
+     "steps": [
+      "Write $\\vec{v} = \\lambda\\vec{a}+\\mu\\vec{b} = (\\lambda+2\\mu)\\hat{i} + (\\lambda-\\mu)\\hat{j} + (\\lambda+\\mu)\\hat{k}$.",
+      "From $\\vec{v}\\cdot\\hat{j}=1$: $\\lambda - \\mu = 1 \\implies \\lambda = \\mu + 1$.",
+      "Since $|\\vec{c}| = \\sqrt{1+4+4} = 3$, projection $\\frac{\\vec{v}\\cdot\\vec{c}}{3} = \\frac{8}{3} \\implies \\vec{v}\\cdot\\vec{c} = 8$.",
+      "Compute $\\vec{v}\\cdot\\vec{c} = (\\lambda+2\\mu) - 2(\\lambda-\\mu) + 2(\\lambda+\\mu) = \\lambda + 6\\mu = 8$.",
+      "Substitute $\\lambda = \\mu + 1$: $7\\mu + 1 = 8 \\implies \\mu = 1$, $\\lambda = 2$.",
+      "Thus $\\vec{v} = 2\\vec{a} + \\vec{b} = 4\\hat{i}+\\hat{j}+3\\hat{k}$."
+     ],
+     "answer": "$\\vec{v} = 4\\hat{i}+\\hat{j}+3\\hat{k}$"
+    },
+    {
+     "type": "example",
+     "title": "Vector in plane of a, b and perpendicular to b",
+     "question": "Let $\\vec{a}=\\hat{i}+\\hat{j}+2\\hat{k}$ and $\\vec{b}=2\\hat{i}-\\hat{j}+\\hat{k}$. If $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, $\\vec{c}\\perp\\vec{b}$, and $\\vec{a}\\cdot\\vec{c}=6$, find $|\\vec{c}|$.",
+     "steps": [
+      "Set $\\vec{c} = \\lambda\\vec{a} + \\mu\\vec{b}$. Here $\\vec{a}\\cdot\\vec{b} = 3$ and $|\\vec{b}|^2 = 6$.",
+      "From $\\vec{c}\\cdot\\vec{b} = 0$: $3\\lambda + 6\\mu = 0 \\implies \\lambda = -2\\mu$.",
+      "So $\\vec{c} = \\mu(-2\\vec{a}+\\vec{b}) = -3\\mu(\\hat{j}+\\hat{k})$.",
+      "From $\\vec{a}\\cdot\\vec{c} = 6$: $-3\\mu(1+2) = 6 \\implies \\mu = -\\frac{2}{3}$, giving $\\vec{c} = 2(\\hat{j}+\\hat{k})$."
+     ],
+     "answer": "$|\\vec{c}| = 2\\sqrt{2}$"
+    }
+   ]
+  },
+  {
+   "id": "vector-triple-product",
+   "title": "Vector Triple Product (VTP) & Line of Intersection",
+   "summary": "BAC-CAB expansion, geometric meaning, nested orthonormal shortcuts, and line of intersection of two planes.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Vector Triple Product is **beyond NCERT** and was omitted from the official JEE Main syllabus list from 2024 onwards, though it remains essential for JEE Advanced, pre-2024 PYQs, and fast simplification of nested cross-product problems."
+    },
+    {
+     "type": "formula",
+     "label": "BAC-CAB expansion formulas",
+     "tex": "\\begin{gathered}\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c} \\\\[4pt] (\\vec{a}\\times\\vec{b})\\times\\vec{c} = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{b}\\cdot\\vec{c})\\vec{a}\\end{gathered}",
+     "note": "Always a linear combination of the two vectors inside the brackets, so $\\vec{a}\\times(\\vec{b}\\times\\vec{c})$ lies in the **plane of $\\vec{b}$ and $\\vec{c}$** and is perpendicular to $\\vec{a}$."
+    },
+    {
+     "type": "mnemonic",
+     "title": "Vector triple product expansion",
+     "key": "Far Dot Near, Near Dot Far",
+     "expansion": "Dot the outside vector with the **F**ar vector $\\times$ **N**ear vector, minus dot with the **N**ear vector $\\times$ **F**ar vector.",
+     "color": "lilac"
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"vector-triple-product-ink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker><marker id=\"vector-triple-product-ind\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"vector-triple-product-em\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\" /></marker><marker id=\"vector-triple-product-sky\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\" /></marker></defs><polygon points=\"60,195 360,195 430,130 130,130\" fill=\"#e0e7ff\" opacity=\"0.5\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"210\" y1=\"165\" x2=\"210\" y2=\"38\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#vector-triple-product-ind)\" /><line x1=\"210\" y1=\"165\" x2=\"325\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-triple-product-ink)\" /><line x1=\"210\" y1=\"165\" x2=\"260\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#vector-triple-product-ink)\" /><line x1=\"210\" y1=\"165\" x2=\"260\" y2=\"78\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#vector-triple-product-sky)\" /><line x1=\"210\" y1=\"165\" x2=\"112\" y2=\"189\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#vector-triple-product-em)\" /><polyline points=\"210,153 222,153 222,165\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><text x=\"216\" y=\"180\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"334\" y=\"170\" font-size=\"15\" fill=\"#0f172a\">b</text><text x=\"268\" y=\"142\" font-size=\"15\" fill=\"#0f172a\">c</text><text x=\"220\" y=\"46\" font-size=\"15\" fill=\"#4f46e5\">b × c (normal)</text><text x=\"268\" y=\"78\" font-size=\"15\" fill=\"#0284c7\">a</text><text x=\"24\" y=\"218\" font-size=\"15\" fill=\"#059669\">a × (b × c) in plane(b, c)</text></svg>",
+     "caption": "$\\vec{b}\\times\\vec{c}$ is normal to the plane of $\\vec{b},\\vec{c}$, so crossing with $\\vec{a}$ pulls $\\vec{a}\\times(\\vec{b}\\times\\vec{c})$ back into $\\text{plane}(\\vec{b},\\vec{c})$ and $\\perp\\vec{a}$.",
+     "alt": "Geometric view of vector triple product a x (b x c) lying in the plane of b and c"
+    },
+    {
+     "type": "text",
+     "text": "The cross product is ==not associative==: $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = (\\vec{a}\\times\\vec{b})\\times\\vec{c}$ holds only when $(\\vec{a}\\times\\vec{c})\\times\\vec{b} = \\vec{0}$. Cyclic VTPs satisfy the **Jacobi identity**:"
+    },
+    {
+     "type": "formula",
+     "label": "Jacobi identity",
+     "tex": "\\vec{a}\\times(\\vec{b}\\times\\vec{c}) + \\vec{b}\\times(\\vec{c}\\times\\vec{a}) + \\vec{c}\\times(\\vec{a}\\times\\vec{b}) = \\vec{0}"
+    },
+    {
+     "type": "panels",
+     "title": "Orthonormal & repeated-cross shortcuts",
+     "items": [
+      {
+       "title": "Transverse projection",
+       "icon": "zap",
+       "color": "pink",
+       "points": [
+        "$(\\vec{v}\\times\\hat{i})\\times\\hat{i} = -(v_2\\hat{j}+v_3\\hat{k})$",
+        "$((\\vec{v}\\times\\hat{i})\\times\\hat{i})\\times\\hat{i} = \\hat{i}\\times\\vec{v}$"
+       ]
+      },
+      {
+       "title": "Sum over i, j, k",
+       "icon": "calculator",
+       "color": "sky",
+       "points": [
+        "$\\hat{i}\\times(\\vec{a}\\times\\hat{i})+\\hat{j}\\times(\\vec{a}\\times\\hat{j})+\\hat{k}\\times(\\vec{a}\\times\\hat{k})=2\\vec{a}$",
+        "$|\\hat{i}\\times(\\vec{a}\\times\\hat{i})|^2 + \\dots = 2|\\vec{a}|^2$ (also holds for any orthonormal triad)"
+       ]
+      },
+      {
+       "title": "Orthogonal a ⊥ b",
+       "icon": "magnet",
+       "color": "mint",
+       "points": [
+        "$\\vec{a}\\times(\\vec{a}\\times\\vec{b}) = -|\\vec{a}|^2\\vec{b}$",
+        "Four crosses: $+|\\vec{a}|^4\\vec{b}$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Direction of line of intersection of two planes",
+     "tex": "\\vec{d} = \\vec{n}_1 \\times \\vec{n}_2 = (\\vec{u}_1\\times\\vec{v}_1)\\times(\\vec{u}_2\\times\\vec{v}_2)",
+     "where": [
+      {
+       "symbol": "\\vec{n}_1, \\vec{n}_2",
+       "meaning": "normals to Plane 1 (spanned by $\\vec{u}_1,\\vec{v}_1$) and Plane 2 (spanned by $\\vec{u}_2,\\vec{v}_2$)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Nested VTP with unit vector i",
+     "question": "If $\\vec{u} = 2\\hat{i}-3\\hat{j}+4\\hat{k}$, find $(((\\vec{u}\\times\\hat{i})\\times\\hat{i})\\times\\hat{i})\\cdot(\\hat{i}+\\hat{j}+\\hat{k})$.",
+     "steps": [
+      "Use $(\\vec{u}\\times\\hat{i})\\times\\hat{i} = -(-3\\hat{j}+4\\hat{k}) = 3\\hat{j}-4\\hat{k}$.",
+      "Cross with $\\hat{i}$ once more: $(3\\hat{j}-4\\hat{k})\\times\\hat{i} = -4\\hat{j}-3\\hat{k}$.",
+      "Dot with $(\\hat{i}+\\hat{j}+\\hat{k})$: $0 - 4 - 3 = -7$."
+     ],
+     "answer": "$-7$"
+    },
+    {
+     "type": "example",
+     "title": "Solving a × (b × c) = b + λc",
+     "question": "Let $\\vec{a}=2\\hat{i}+\\hat{j}$ and $\\vec{b}=\\hat{i}+\\hat{j}+\\hat{k}$. If $\\vec{c}$ is non-parallel to $\\vec{b}$ and $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = \\vec{b}+\\lambda\\vec{c}$, find $\\lambda$.",
+     "steps": [
+      "Expand using BAC-CAB: $(\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c} = \\vec{b} + \\lambda\\vec{c}$.",
+      "Since $\\vec{b}$ and $\\vec{c}$ are non-parallel, equate coefficients of $\\vec{c}$: $\\lambda = -(\\vec{a}\\cdot\\vec{b})$.",
+      "Compute $\\vec{a}\\cdot\\vec{b} = 2(1)+1(1)+0(1) = 3$, so $\\lambda = -3$."
+     ],
+     "answer": "$\\lambda = -3$"
+    },
+    {
+     "type": "example",
+     "title": "Line of intersection of two planes",
+     "question": "Find the acute angle between $\\vec{d}=\\hat{i}+\\hat{j}$ and the line of intersection of Plane 1 (spanned by $\\hat{i}+\\hat{j}$, $\\hat{j}+\\hat{k}$) and Plane 2 (spanned by $\\hat{i}+\\hat{k}$, $\\hat{i}-\\hat{j}$).",
+     "steps": [
+      "Find normals: $\\vec{n}_1 = (1,1,0)\\times(0,1,1) = \\hat{i}-\\hat{j}+\\hat{k}$, and $\\vec{n}_2 = (1,0,1)\\times(1,-1,0) = \\hat{i}+\\hat{j}-\\hat{k}$.",
+      "Line direction: $\\vec{n}_1\\times\\vec{n}_2 = (1,-1,1)\\times(1,1,-1) = 2\\hat{j}+2\\hat{k}$, parallel to $\\vec{v} = \\hat{j}+\\hat{k}$.",
+      "Angle with $\\vec{d}=\\hat{i}+\\hat{j}$: $\\cos\\theta = \\frac{|\\vec{v}\\cdot\\vec{d}|}{|\\vec{v}||\\vec{d}|} = \\frac{1}{\\sqrt{2}\\cdot\\sqrt{2}} = \\frac{1}{2}$."
+     ],
+     "answer": "$\\theta = \\frac{\\pi}{3}$"
+    }
+   ]
+  },
+  {
+   "id": "four-vector-products-and-reciprocal-system",
+   "title": "Products of Four Vectors & Reciprocal System",
+   "summary": "Lagrange's 4-vector dot and cross identities, non-coplanar basis expansion, reciprocal triad, and cyclic cross systems.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Four-vector products and reciprocal systems are **beyond NCERT** and omitted from the revised JEE Main 2024+ syllabus, appearing mainly in JEE Advanced and pre-2024 JEE Main PYQs."
+    },
+    {
+     "type": "formula",
+     "label": "Scalar product of four vectors",
+     "tex": "(\\vec{a}\\times\\vec{b})\\cdot(\\vec{c}\\times\\vec{d}) = \\begin{vmatrix} \\vec{a}\\cdot\\vec{c} & \\vec{a}\\cdot\\vec{d} \\\\ \\vec{b}\\cdot\\vec{c} & \\vec{b}\\cdot\\vec{d} \\end{vmatrix}",
+     "note": "Proved by cyclic shift $(\\vec{a}\\times\\vec{b})\\cdot\\vec{u} = \\vec{a}\\cdot(\\vec{b}\\times\\vec{u})$ with $\\vec{u}=\\vec{c}\\times\\vec{d}$, then BAC-CAB."
+    },
+    {
+     "type": "formula",
+     "label": "Vector product of four vectors",
+     "tex": "\\begin{aligned}(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) &= [\\vec{a}\\ \\vec{b}\\ \\vec{d}]\\vec{c} - [\\vec{a}\\ \\vec{b}\\ \\vec{c}]\\vec{d} \\\\ &= [\\vec{a}\\ \\vec{c}\\ \\vec{d}]\\vec{b} - [\\vec{b}\\ \\vec{c}\\ \\vec{d}]\\vec{a}\\end{aligned}",
+     "note": "Geometrically, this vector lies along the **line of intersection** of $\\text{plane}(\\vec{a},\\vec{b})$ and $\\text{plane}(\\vec{c},\\vec{d})$."
+    },
+    {
+     "type": "text",
+     "text": "When $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] \\neq 0$, any vector $\\vec{r}$ can be expressed explicitly in either the basis $\\{\\vec{a},\\vec{b},\\vec{c}\\}$ or the cross-product basis $\\{\\vec{b}\\times\\vec{c}, \\vec{c}\\times\\vec{a}, \\vec{a}\\times\\vec{b}\\}$:"
+    },
+    {
+     "type": "formula",
+     "label": "Explicit non-coplanar basis expansions",
+     "tex": "\\begin{gathered}\\vec{r} = \\frac{[\\vec{r}\\ \\vec{b}\\ \\vec{c}]\\vec{a} + [\\vec{r}\\ \\vec{c}\\ \\vec{a}]\\vec{b} + [\\vec{r}\\ \\vec{a}\\ \\vec{b}]\\vec{c}}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]} \\\\[6pt] \\vec{r} = \\frac{(\\vec{r}\\cdot\\vec{a})(\\vec{b}\\times\\vec{c}) + (\\vec{r}\\cdot\\vec{b})(\\vec{c}\\times\\vec{a}) + (\\vec{r}\\cdot\\vec{c})(\\vec{a}\\times\\vec{b})}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]}\\end{gathered}"
+    },
+    {
+     "type": "definition",
+     "term": "Reciprocal System of Vectors",
+     "text": "For three non-coplanar vectors $\\vec{a}, \\vec{b}, \\vec{c}$ ($[\\vec{a}\\ \\vec{b}\\ \\vec{c}]\\neq 0$), the **reciprocal triad** $\\{\\vec{a}', \\vec{b}', \\vec{c}'\\}$ normalises the cross-product basis by $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$."
+    },
+    {
+     "type": "formula",
+     "label": "Reciprocal triad",
+     "tex": "\\begin{gathered}\\vec{a}' = \\frac{\\vec{b}\\times\\vec{c}}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]} \\\\[4pt] \\vec{b}' = \\frac{\\vec{c}\\times\\vec{a}}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]} \\\\[4pt] \\vec{c}' = \\frac{\\vec{a}\\times\\vec{b}}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]}\\end{gathered}"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Biorthogonality**: $\\vec{a}\\cdot\\vec{a}' = \\vec{b}\\cdot\\vec{b}' = \\vec{c}\\cdot\\vec{c}' = 1$, while all mixed dots vanish ($\\vec{a}\\cdot\\vec{b}' = 0$, etc.).",
+      "**Volume inversion**: $[\\vec{a}'\\ \\vec{b}'\\ \\vec{c}'] = \\frac{1}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]}$.",
+      "**Basis expansion**: $\\vec{r} = (\\vec{r}\\cdot\\vec{a})\\vec{a}' + (\\vec{r}\\cdot\\vec{b})\\vec{b}' + (\\vec{r}\\cdot\\vec{c})\\vec{c}'$.",
+      "**Self-reciprocal**: for $\\{\\hat{i},\\hat{j},\\hat{k}\\}$, $\\hat{i}'=\\hat{i},\\ \\hat{j}'=\\hat{j},\\ \\hat{k}'=\\hat{k}$."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Cyclic cross-product systems**: If $\\vec{a}\\times\\vec{b} = \\vec{c}$ and $\\vec{b}\\times\\vec{c} = \\vec{a}$ for non-zero vectors, then $\\vec{a}, \\vec{b}, \\vec{c}$ are ==mutually perpendicular==, $|\\vec{b}| = 1$, and $|\\vec{a}| = |\\vec{c}|$."
+    },
+    {
+     "type": "example",
+     "title": "STP of three VTPs via Jacobi identity",
+     "question": "If $\\vec{a}\\cdot\\vec{b}=1$, $\\vec{b}\\cdot\\vec{c}=2$, and $\\vec{c}\\cdot\\vec{a}=3$, find $[\\vec{a}\\times(\\vec{b}\\times\\vec{c}),\\ \\vec{b}\\times(\\vec{c}\\times\\vec{a}),\\ \\vec{c}\\times(\\vec{b}\\times\\vec{a})]$.",
+     "steps": [
+      "Let $\\vec{p}=\\vec{a}\\times(\\vec{b}\\times\\vec{c})$, $\\vec{q}=\\vec{b}\\times(\\vec{c}\\times\\vec{a})$, $\\vec{r}=\\vec{c}\\times(\\vec{b}\\times\\vec{a}) = -\\vec{c}\\times(\\vec{a}\\times\\vec{b})$.",
+      "By the Jacobi identity, $\\vec{p} + \\vec{q} - \\vec{r} = \\vec{0} \\implies \\vec{r} = \\vec{p} + \\vec{q}$.",
+      "Since $\\vec{p}, \\vec{q}, \\vec{r}$ are linearly dependent (coplanar), their box product is $0$ regardless of the dot products."
+     ],
+     "answer": "$0$"
+    },
+    {
+     "type": "example",
+     "title": "4-vector dot product from VTP",
+     "question": "Let $\\vec{b}\\cdot\\vec{c}=0$ ($\\vec{b},\\vec{c}$ non-parallel) and $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = \\frac{\\vec{b}-\\vec{c}}{2}$. If $\\vec{d}$ satisfies $\\vec{b}\\cdot\\vec{d} = \\vec{a}\\cdot\\vec{b}$ and $\\vec{c}\\cdot\\vec{d} = 1$, find $(\\vec{a}\\times\\vec{b})\\cdot(\\vec{c}\\times\\vec{d})$.",
+     "steps": [
+      "Expand $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c} = \\frac{1}{2}\\vec{b} - \\frac{1}{2}\\vec{c}$.",
+      "Comparing coefficients gives $\\vec{a}\\cdot\\vec{c} = \\frac{1}{2}$ and $\\vec{a}\\cdot\\vec{b} = \\frac{1}{2}$, so $\\vec{b}\\cdot\\vec{d} = \\frac{1}{2}$.",
+      "Use $(\\vec{a}\\times\\vec{b})\\cdot(\\vec{c}\\times\\vec{d}) = (\\vec{a}\\cdot\\vec{c})(\\vec{b}\\cdot\\vec{d}) - (\\vec{a}\\cdot\\vec{d})(\\vec{b}\\cdot\\vec{c})$.",
+      "Since $\\vec{b}\\cdot\\vec{c} = 0$, this equals $\\frac{1}{2}\\cdot\\frac{1}{2} - 0 = \\frac{1}{4}$."
+     ],
+     "answer": "$\\frac{1}{4}$"
+    },
+    {
+     "type": "example",
+     "title": "Cyclic cross-product system",
+     "question": "Non-zero vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a}\\times\\vec{b}=\\vec{c}$ and $\\vec{b}\\times\\vec{c}=\\vec{a}$ with $|\\vec{a}|=3$. Find $|\\vec{a}+\\vec{b}+\\vec{c}|^2$.",
+     "steps": [
+      "From $\\vec{a}\\times\\vec{b}=\\vec{c}$, $\\vec{c}\\perp\\vec{a}$ and $\\vec{c}\\perp\\vec{b}$. From $\\vec{b}\\times\\vec{c}=\\vec{a}$, $\\vec{a}\\perp\\vec{b}$. So $\\vec{a}, \\vec{b}, \\vec{c}$ are mutually orthogonal.",
+      "Taking magnitudes: $|\\vec{a}||\\vec{b}| = |\\vec{c}|$ and $|\\vec{b}||\\vec{c}| = |\\vec{a}|$. Multiplying gives $|\\vec{b}|^2 = 1 \\implies |\\vec{b}| = 1$, and $|\\vec{c}| = |\\vec{a}| = 3$.",
+      "Since all pairwise dots are $0$, $|\\vec{a}+\\vec{b}+\\vec{c}|^2 = |\\vec{a}|^2+|\\vec{b}|^2+|\\vec{c}|^2 = 9+1+9 = 19$."
+     ],
+     "answer": "$19$"
+    }
+   ]
+  },
+  {
+   "id": "solving-vector-equations",
+   "title": "Solving Vector Equations (All JEE Archetypes)",
+   "summary": "Systematic solution templates for all four JEE Main vector equation archetypes and consistency checks.",
+   "blocks": [
+    {
+     "type": "callout",
+     "kind": "syllabus",
+     "text": "Vector equations are **beyond NCERT** and form one of the highest-frequency question families in JEE Main."
+    },
+    {
+     "type": "panels",
+     "title": "The four JEE vector equation archetypes",
+     "items": [
+      {
+       "title": "1. r × a = b × a",
+       "icon": "zap",
+       "color": "sky",
+       "points": [
+        "$(\\vec{r}-\\vec{b})\\times\\vec{a}=\\vec{0} \\implies \\vec{r}=\\vec{b}+\\lambda\\vec{a}$",
+        "Find $\\lambda$ from $\\vec{r}\\cdot\\vec{c}=k$ or norm extremum",
+        "Variants: $\\vec{r}\\times\\vec{a}=\\vec{b}\\times\\vec{r} \\implies \\vec{r}=\\lambda(\\vec{a}+\\vec{b})$ (if $\\vec{a}+\\vec{b}\\neq\\vec{0}$); $\\vec{a}\\times\\vec{r}=\\vec{b}\\times\\vec{r} \\implies \\vec{r}=\\lambda(\\vec{a}-\\vec{b})$ (if $\\vec{a}\\neq\\vec{b}$)"
+       ]
+      },
+      {
+       "title": "2. a × r = b, a · r = k",
+       "icon": "calculator",
+       "color": "mint",
+       "points": [
+        "Check consistency: $\\vec{a}\\cdot\\vec{b}=0$ must hold",
+        "Cross left with $\\vec{a}$ to isolate $\\vec{r}$",
+        "Unique $\\vec{r}$ once $k$ is fixed"
+       ]
+      },
+      {
+       "title": "3. αr + (r × a) = b",
+       "icon": "atom",
+       "color": "lilac",
+       "points": [
+        "Dot with $\\vec{a}$ to get $\\vec{r}\\cdot\\vec{a} = (\\vec{b}\\cdot\\vec{a})/\\alpha$",
+        "Cross with $\\vec{a}$ and use VTP to eliminate $\\vec{r}\\times\\vec{a}$",
+        "Valid for $\\alpha \\neq 0$"
+       ]
+      },
+      {
+       "title": "4. Dot + STP system",
+       "icon": "gauge",
+       "color": "peach",
+       "points": [
+        "Given $\\vec{r}\\cdot\\vec{a}=p,\\ \\vec{r}\\cdot\\vec{b}=q,\\ [\\vec{r}\\ \\vec{a}\\ \\vec{b}]=s$",
+        "Assume $\\vec{r} = x\\vec{a}+y\\vec{b}+z(\\vec{a}\\times\\vec{b})$",
+        "Solve $2\\times 2$ for $(x,y)$ and $z = s/|\\vec{a}\\times\\vec{b}|^2$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Archetype 2: Cross and dot system",
+     "tex": "\\begin{gathered}\\vec{r} = \\frac{\\vec{b}\\times\\vec{a}}{|\\vec{a}|^2} + \\frac{k}{|\\vec{a}|^2}\\vec{a} \\\\[6pt] |\\vec{r}|^2 = \\frac{|\\vec{b}|^2}{|\\vec{a}|^2} + \\frac{k^2}{|\\vec{a}|^2} \\ge \\frac{|\\vec{b}|^2}{|\\vec{a}|^2}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\vec{a}\\cdot\\vec{b}=0",
+       "meaning": "required consistency condition for $\\vec{a}\\times\\vec{r}=\\vec{b}$"
+      },
+      {
+       "symbol": "k",
+       "meaning": "given value of $\\vec{a}\\cdot\\vec{r}$"
+      }
+     ],
+     "note": "For a fixed $|\\vec{r}| > |\\vec{b}|/|\\vec{a}|$, there are **two** solutions ($k=\\pm\\sqrt{|\\vec{a}|^2|\\vec{r}|^2-|\\vec{b}|^2}$); for $|\\vec{r}| = |\\vec{b}|/|\\vec{a}|$, there is **one** ($k=0$)."
+    },
+    {
+     "type": "formula",
+     "label": "Archetype 3: Mixed linear + cross equation",
+     "tex": "\\vec{r} = \\frac{\\alpha^2\\vec{b} + \\alpha(\\vec{a}\\times\\vec{b}) + (\\vec{a}\\cdot\\vec{b})\\vec{a}}{\\alpha(\\alpha^2 + |\\vec{a}|^2)}",
+     "note": "Solves $\\alpha\\vec{r} + (\\vec{r}\\times\\vec{a}) = \\vec{b}$ for $\\alpha \\neq 0$. Norm shortcut for $\\vec{b}=\\vec{c}+k(\\vec{c}\\times\\vec{a})$: since $\\vec{c}\\perp(\\vec{c}\\times\\vec{a})$, squaring directly gives $|\\vec{b}|^2 = |\\vec{c}|^2 + k^2|\\vec{c}\\times\\vec{a}|^2$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never assume $\\vec{r}\\times\\vec{a} = \\vec{b}$ has a unique solution without a dot or norm condition—it has ==infinitely many solutions== $\\vec{r}_0 + \\lambda\\vec{a}$. Always check $\\vec{a}\\cdot\\vec{b} = 0$ first."
+    },
+    {
+     "type": "example",
+     "title": "Archetype 1: Difference of cross products",
+     "question": "Let $\\vec{a}=\\hat{i}+2\\hat{j}-\\hat{k}$, $\\vec{b}=2\\hat{i}-\\hat{j}+3\\hat{k}$, and $\\vec{c}=\\hat{i}+\\hat{j}+\\hat{k}$. If $\\vec{r}\\times\\vec{a}=\\vec{b}\\times\\vec{a}$ and $\\vec{r}\\cdot\\vec{c}=0$, find $\\vec{r}$.",
+     "steps": [
+      "Rewrite $(\\vec{r}-\\vec{b})\\times\\vec{a}=\\vec{0} \\implies \\vec{r} = \\vec{b} + \\lambda\\vec{a}$.",
+      "Dot with $\\vec{c}$: $\\vec{b}\\cdot\\vec{c} + \\lambda(\\vec{a}\\cdot\\vec{c}) = 0 \\implies (2-1+3) + \\lambda(1+2-1) = 0$.",
+      "Thus $4 + 2\\lambda = 0 \\implies \\lambda = -2$.",
+      "Substitute back: $\\vec{r} = (2,-1,3) - 2(1,2,-1) = -5\\hat{j}+5\\hat{k}$."
+     ],
+     "answer": "$\\vec{r} = -5\\hat{j}+5\\hat{k}$"
+    },
+    {
+     "type": "example",
+     "title": "Archetype 2: Cross and dot system",
+     "question": "Let $\\vec{a}=\\hat{i}+\\hat{j}+\\hat{k}$ and $\\vec{b}=\\hat{i}-\\hat{j}$. Solve $\\vec{a}\\times\\vec{r}=\\vec{b}$ given $\\vec{a}\\cdot\\vec{r}=3$.",
+     "steps": [
+      "Consistency check: $\\vec{a}\\cdot\\vec{b} = 1 - 1 + 0 = 0$ (valid).",
+      "Compute $|\\vec{a}|^2 = 3$ and $\\vec{b}\\times\\vec{a} = (1,-1,0)\\times(1,1,1) = -\\hat{i}-\\hat{j}+2\\hat{k}$.",
+      "Apply $\\vec{r} = \\frac{\\vec{b}\\times\\vec{a}}{|\\vec{a}|^2} + \\frac{k}{|\\vec{a}|^2}\\vec{a} = \\frac{1}{3}(-1,-1,2) + \\frac{3}{3}(1,1,1)$."
+     ],
+     "answer": "$\\vec{r} = \\frac{2}{3}\\hat{i}+\\frac{2}{3}\\hat{j}+\\frac{5}{3}\\hat{k}$"
+    },
+    {
+     "type": "example",
+     "title": "Archetype 2: Counting solutions with norm constraint",
+     "question": "Let $\\vec{a}=2\\hat{i}+2\\hat{j}+\\hat{k}$ and $\\vec{b}=\\hat{i}-2\\hat{j}+2\\hat{k}$. Find the number of vectors $\\vec{r}$ satisfying $\\vec{r}\\times\\vec{a}=\\vec{b}$ and $|\\vec{r}|\\in\\{1,2,3,4,5\\}$.",
+     "steps": [
+      "Here $|\\vec{a}|=3$, $|\\vec{b}|=3$, and $\\vec{a}\\cdot\\vec{b}=0$.",
+      "Minimum possible $|\\vec{r}|$ is $\\frac{|\\vec{b}|}{|\\vec{a}|} = 1$ (achieved when $\\vec{a}\\cdot\\vec{r}=0$, giving $1$ vector).",
+      "For each $|\\vec{r}|\\in\\{2,3,4,5\\}$, $\\vec{a}\\cdot\\vec{r} = \\pm\\sqrt{9|\\vec{r}|^2-9}$ gives $2$ distinct vectors.",
+      "Total count $= 1 + 4\\times 2 = 9$."
+     ],
+     "answer": "$9$ vectors"
+    },
+    {
+     "type": "example",
+     "title": "Archetype 4: Dot and STP system",
+     "question": "Let $\\vec{a}=\\hat{i}+\\hat{j}$ and $\\vec{b}=\\hat{i}-\\hat{j}+2\\hat{k}$. Find $\\vec{r}$ if $\\vec{r}\\cdot\\vec{a}=4$, $\\vec{r}\\cdot\\vec{b}=6$, and $\\vec{r}\\cdot(\\vec{a}\\times\\vec{b})=12$.",
+     "steps": [
+      "Note $\\vec{a}\\cdot\\vec{b}=0$, $|\\vec{a}|^2=2$, $|\\vec{b}|^2=6$, and $\\vec{a}\\times\\vec{b}=2\\hat{i}-2\\hat{j}-2\\hat{k}$ ($|\\vec{a}\\times\\vec{b}|^2=12$).",
+      "Write $\\vec{r} = x\\vec{a} + y\\vec{b} + z(\\vec{a}\\times\\vec{b})$.",
+      "Because $\\vec{a}\\perp\\vec{b}$, dotting with $\\vec{a},\\ \\vec{b},\\ \\vec{a}\\times\\vec{b}$ gives $2x=4 \\implies x=2$, $6y=6 \\implies y=1$, $12z=12 \\implies z=1$.",
+      "Thus $\\vec{r} = 2(1,1,0) + (1,-1,2) + (2,-2,-2) = 5\\hat{i}-\\hat{j}$."
+     ],
+     "answer": "$\\vec{r} = 5\\hat{i}-\\hat{j}$"
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "scalars-vectors-and-types",
+   "label": "Position vector & unit vector",
+   "tex": "\\vec{r}=x\\hat{i}+y\\hat{j}+z\\hat{k}, \\quad \\hat{a}=\\frac{\\vec{a}}{|\\vec{a}|}",
+   "note": "$|\\vec{r}|=\\sqrt{x^2+y^2+z^2}$; $\\hat{a}$ requires $\\vec{a}\\neq\\vec{0}$"
+  },
+  {
+   "section": "direction-cosines-ratios-and-components",
+   "label": "Direction cosines",
+   "tex": "l^2+m^2+n^2=1, \\quad \\sum\\sin^2\\alpha=2",
+   "note": "$l=\\pm a/\\sqrt{a^2+b^2+c^2}$ from DRs $a,b,c$"
+  },
+  {
+   "section": "direction-cosines-ratios-and-components",
+   "label": "Vector joining two points",
+   "tex": "\\overrightarrow{P_1P_2} = (x_2-x_1)\\hat{i}+(y_2-y_1)\\hat{j}+(z_2-z_1)\\hat{k}"
+  },
+  {
+   "section": "direction-cosines-ratios-and-components",
+   "label": "Component magnitude bounds",
+   "tex": "\\max\\{|a_i|\\} \\le |\\vec{a}| \\le \\sqrt{3}\\max\\{|a_i|\\}"
+  },
+  {
+   "section": "vector-addition-and-scalar-multiplication",
+   "label": "Quadrilateral midpoint identity",
+   "tex": "\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{CB}+\\overrightarrow{CD}=4\\overrightarrow{EF}",
+   "note": "$E, F$: midpoints of diagonals $AC, BD$"
+  },
+  {
+   "section": "vector-addition-and-scalar-multiplication",
+   "label": "2D counterclockwise rotation",
+   "tex": "x'=x\\cos\\theta-y\\sin\\theta, \\quad y'=x\\sin\\theta+y\\cos\\theta"
+  },
+  {
+   "section": "section-formula-and-triangle-centres",
+   "label": "Section formula (m : n)",
+   "tex": "\\vec{r}_{\\text{int}}=\\frac{m\\vec{b}+n\\vec{a}}{m+n}, \\quad \\vec{r}_{\\text{ext}}=\\frac{m\\vec{b}-n\\vec{a}}{m-n}"
+  },
+  {
+   "section": "section-formula-and-triangle-centres",
+   "label": "Triangle centres & Euler line",
+   "tex": "G=\\frac{\\vec{a}+\\vec{b}+\\vec{c}}{3}, \\quad H=3G-2O",
+   "note": "Incentre $I=\\frac{a\\vec{a}+b\\vec{b}+c\\vec{c}}{a+b+c}$; bisectors along $\\hat{a}\\pm\\hat{b}$"
+  },
+  {
+   "section": "linear-combination-and-independence",
+   "label": "Collinearity & coplanarity (scalars)",
+   "tex": "x\\vec{a}+y\\vec{b}+z\\vec{c}=\\vec{0} \\text{ with } x+y+z=0",
+   "note": "Not all scalars zero; 4 points coplanar adds $+w\\vec{d}$ with $\\sum=0$"
+  },
+  {
+   "section": "scalar-product-and-angles",
+   "label": "Scalar (dot) product",
+   "tex": "\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta = a_1b_1+a_2b_2+a_3b_3"
+  },
+  {
+   "section": "scalar-product-and-angles",
+   "label": "Angle between vectors",
+   "tex": "\\cos\\theta = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}||\\vec{b}|}",
+   "note": "For non-zero vectors: $>0$ acute (or $\\theta=0$); $=0$ perpendicular; $<0$ obtuse (or $\\theta=\\pi$)"
+  },
+  {
+   "section": "scalar-product-and-angles",
+   "label": "Cauchy-Schwarz & Triangle inequalities",
+   "tex": "\\begin{gathered}|\\vec{a}\\cdot\\vec{b}| \\le |\\vec{a}||\\vec{b}| \\\\[4pt] ||\\vec{a}|-|\\vec{b}|| \\le |\\vec{a}\\pm\\vec{b}| \\le |\\vec{a}|+|\\vec{b}|\\end{gathered}"
+  },
+  {
+   "section": "dot-product-magnitudes-and-extrema",
+   "label": "Parallelogram law & Polarization",
+   "tex": "|\\vec{a}+\\vec{b}|^2 \\pm |\\vec{a}-\\vec{b}|^2 = \\begin{cases}2(|\\vec{a}|^2+|\\vec{b}|^2)\\\\4(\\vec{a}\\cdot\\vec{b})\\end{cases}"
+  },
+  {
+   "section": "dot-product-magnitudes-and-extrema",
+   "label": "Pairwise dot lower bound",
+   "tex": "\\sum_{\\text{cyc}}\\vec{a}\\cdot\\vec{b} \\ge -\\frac{1}{2}\\sum |\\vec{a}|^2",
+   "note": "Equality iff $\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0}$ (for 3 unit vectors: $\\ge -3/2$)"
+  },
+  {
+   "section": "dot-product-magnitudes-and-extrema",
+   "label": "Equal-magnitude half-angle formulas",
+   "tex": "\\begin{gathered}|\\hat{a}+\\hat{b}|=2\\cos\\frac{\\theta}{2} \\\\[4pt] |\\hat{a}-\\hat{b}|=2\\sin\\frac{\\theta}{2}\\end{gathered}",
+   "note": "$p|\\hat{a}+\\hat{b}|+q|\\hat{a}-\\hat{b}| \\le 2\\sqrt{p^2+q^2}$"
+  },
+  {
+   "section": "projection-and-orthogonal-decomposition",
+   "label": "Scalar and vector projection of a on b",
+   "tex": "\\begin{gathered}\\text{proj}_{\\vec{b}}\\vec{a} = \\vec{a}\\cdot\\hat{b} \\\\[4pt] \\vec{a}_{\\parallel} = (\\vec{a}\\cdot\\hat{b})\\hat{b}\\end{gathered}"
+  },
+  {
+   "section": "projection-and-orthogonal-decomposition",
+   "label": "Orthogonal decomposition",
+   "tex": "\\begin{gathered}\\vec{v} = \\vec{v}_{\\parallel}+\\vec{v}_{\\perp} \\\\[4pt] \\vec{v}_{\\perp} = \\vec{v}-\\left(\\frac{\\vec{v}\\cdot\\vec{u}}{|\\vec{u}|^2}\\right)\\vec{u}\\end{gathered}",
+   "note": "Requires $\\vec{u}\\neq\\vec{0}$; distance from $P(\\vec{p})$ to $\\vec{r}=\\vec{a}+\\lambda\\vec{u}$ is $|(\\vec{p}-\\vec{a})\\times\\hat{u}|$"
+  },
+  {
+   "section": "vector-product-and-properties",
+   "label": "Vector (cross) product",
+   "tex": "\\vec{a}\\times\\vec{b} = |\\vec{a}||\\vec{b}|\\sin\\theta\\,\\hat{n}, \\quad \\sin\\theta = \\frac{|\\vec{a}\\times\\vec{b}|}{|\\vec{a}||\\vec{b}|}",
+   "note": "Collinear non-zero vectors iff $\\vec{a}\\times\\vec{b}=\\vec{0}$"
+  },
+  {
+   "section": "vector-product-and-properties",
+   "label": "Lagrange's identity",
+   "tex": "|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2"
+  },
+  {
+   "section": "geometric-applications-of-cross-product",
+   "label": "Area of parallelogram & triangle",
+   "tex": "\\begin{gathered}\\text{Area}_{\\parallel} = |\\vec{a}\\times\\vec{b}| = \\frac{1}{2}|\\vec{d}_1\\times\\vec{d}_2| \\\\[4pt] \\text{Area}_{\\triangle} = \\frac{1}{2}|\\vec{a}\\times\\vec{b}|\\end{gathered}"
+  },
+  {
+   "section": "geometric-applications-of-cross-product",
+   "label": "Area of triangle (vertices a, b, c)",
+   "tex": "\\text{Area}(\\triangle ABC) = \\frac{1}{2}|\\vec{a}\\times\\vec{b}+\\vec{b}\\times\\vec{c}+\\vec{c}\\times\\vec{a}|",
+   "note": "Transformed sides $p\\vec{a}+q\\vec{b}, r\\vec{a}+s\\vec{b}$ scale area by $|ps-qr|$"
+  },
+  {
+   "section": "geometric-applications-of-cross-product",
+   "label": "Triangle cyclic sides & Sine rule",
+   "tex": "\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0} \\implies \\vec{a}\\times\\vec{b}=\\vec{b}\\times\\vec{c}=\\vec{c}\\times\\vec{a}",
+   "note": "Gives $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$"
+  },
+  {
+   "section": "scalar-triple-product-and-volumes",
+   "label": "Scalar triple product (box product)",
+   "tex": "[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\vec{a}\\cdot(\\vec{b}\\times\\vec{c}) = (\\vec{a}\\times\\vec{b})\\cdot\\vec{c}",
+   "note": "Cyclic shifts preserve sign; swapping any two flips sign"
+  },
+  {
+   "section": "scalar-triple-product-and-volumes",
+   "label": "Standard STP identities",
+   "tex": "\\begin{gathered}[\\vec{a}+\\vec{b}\\ \\vec{b}+\\vec{c}\\ \\vec{c}+\\vec{a}] = 2[\\vec{a}\\ \\vec{b}\\ \\vec{c}] \\\\[4pt] [\\vec{a}-\\vec{b}\\ \\vec{b}-\\vec{c}\\ \\vec{c}-\\vec{a}] = 0 \\\\[4pt] [\\vec{a}\\times\\vec{b}\\ \\vec{b}\\times\\vec{c}\\ \\vec{c}\\times\\vec{a}] = [\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2\\end{gathered}"
+  },
+  {
+   "section": "scalar-triple-product-and-volumes",
+   "label": "Volumes from coterminous edges",
+   "tex": "\\begin{gathered}V_{\\text{box}} = |[\\vec{a}\\ \\vec{b}\\ \\vec{c}]| \\\\[4pt] V_{\\text{prism}} = \\frac{1}{2}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]| \\\\[4pt] V_{\\text{tet}} = \\frac{1}{6}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|\\end{gathered}"
+  },
+  {
+   "section": "scalar-triple-product-and-volumes",
+   "label": "Product of two STPs",
+   "tex": "[\\vec{a}\\ \\vec{b}\\ \\vec{c}][\\vec{p}\\ \\vec{q}\\ \\vec{r}] = \\begin{vmatrix} \\vec{a}\\cdot\\vec{p} & \\vec{a}\\cdot\\vec{q} & \\vec{a}\\cdot\\vec{r} \\\\ \\vec{b}\\cdot\\vec{p} & \\vec{b}\\cdot\\vec{q} & \\vec{b}\\cdot\\vec{r} \\\\ \\vec{c}\\cdot\\vec{p} & \\vec{c}\\cdot\\vec{q} & \\vec{c}\\cdot\\vec{r} \\end{vmatrix}"
+  },
+  {
+   "section": "coplanarity-and-vector-in-plane",
+   "label": "Coplanarity of 3 vectors / 4 points",
+   "tex": "\\begin{gathered}[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0 \\\\[4pt] [\\vec{b}-\\vec{a}\\ \\vec{c}-\\vec{a}\\ \\vec{d}-\\vec{a}] = 0\\end{gathered}"
+  },
+  {
+   "section": "coplanarity-and-vector-in-plane",
+   "label": "Vector in plane of b, c and ⊥ to a",
+   "tex": "\\vec{r} = \\lambda\\big(\\vec{a}\\times(\\vec{b}\\times\\vec{c})\\big)"
+  },
+  {
+   "section": "vector-triple-product",
+   "label": "BAC-CAB formulas",
+   "tex": "\\begin{gathered}\\vec{a}\\times(\\vec{b}\\times\\vec{c}) = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c} \\\\[4pt] (\\vec{a}\\times\\vec{b})\\times\\vec{c} = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{b}\\cdot\\vec{c})\\vec{a}\\end{gathered}"
+  },
+  {
+   "section": "vector-triple-product",
+   "label": "Orthonormal VTP sum",
+   "tex": "\\begin{gathered}\\hat{i}\\times(\\vec{a}\\times\\hat{i})+\\hat{j}\\times(\\vec{a}\\times\\hat{j})+\\hat{k}\\times(\\vec{a}\\times\\hat{k}) = 2\\vec{a} \\\\[4pt] |\\hat{i}\\times(\\vec{a}\\times\\hat{i})|^2 + |\\hat{j}\\times(\\vec{a}\\times\\hat{j})|^2 + |\\hat{k}\\times(\\vec{a}\\times\\hat{k})|^2 = 2|\\vec{a}|^2\\end{gathered}"
+  },
+  {
+   "section": "vector-triple-product",
+   "label": "Line of intersection of two planes",
+   "tex": "\\vec{d} = (\\vec{u}_1\\times\\vec{v}_1)\\times(\\vec{u}_2\\times\\vec{v}_2)"
+  },
+  {
+   "section": "four-vector-products-and-reciprocal-system",
+   "label": "4-vector scalar product",
+   "tex": "\\begin{aligned}(\\vec{a}\\times\\vec{b})\\cdot(\\vec{c}\\times\\vec{d}) &= (\\vec{a}\\cdot\\vec{c})(\\vec{b}\\cdot\\vec{d}) \\\\ &- (\\vec{a}\\cdot\\vec{d})(\\vec{b}\\cdot\\vec{c})\\end{aligned}"
+  },
+  {
+   "section": "four-vector-products-and-reciprocal-system",
+   "label": "4-vector cross product",
+   "tex": "\\begin{aligned}(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) &= [\\vec{a}\\ \\vec{b}\\ \\vec{d}]\\vec{c} \\\\ &- [\\vec{a}\\ \\vec{b}\\ \\vec{c}]\\vec{d}\\end{aligned}"
+  },
+  {
+   "section": "four-vector-products-and-reciprocal-system",
+   "label": "Reciprocal triad",
+   "tex": "\\begin{gathered}\\vec{a}' = \\frac{\\vec{b}\\times\\vec{c}}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]} \\\\[4pt] [\\vec{a}'\\ \\vec{b}'\\ \\vec{c}'] = \\frac{1}{[\\vec{a}\\ \\vec{b}\\ \\vec{c}]}\\end{gathered}"
+  },
+  {
+   "section": "solving-vector-equations",
+   "label": "Cross + dot system (a × r = b, a · r = k)",
+   "tex": "\\vec{r} = \\frac{\\vec{b}\\times\\vec{a}}{|\\vec{a}|^2} + \\frac{k}{|\\vec{a}|^2}\\vec{a}",
+   "note": "Requires $\\vec{a}\\cdot\\vec{b}=0$"
+  },
+  {
+   "section": "solving-vector-equations",
+   "label": "Mixed equation αr + (r × a) = b",
+   "tex": "\\vec{r} = \\frac{\\alpha^2\\vec{b} + \\alpha(\\vec{a}\\times\\vec{b}) + (\\vec{a}\\cdot\\vec{b})\\vec{a}}{\\alpha(\\alpha^2 + |\\vec{a}|^2)}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the direction of the zero vector $\\vec{0}$?",
+   "back": "**Arbitrary** (indeterminate), and its magnitude is $0$."
+  },
+  {
+   "front": "What is $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma$ for direction angles $\\alpha, \\beta, \\gamma$?",
+   "back": "**$2$** (since $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1$)."
+  },
+  {
+   "front": "How many unit vectors are equally inclined to the coordinate axis lines (all octants) vs. the positive axes $OX, OY, OZ$?",
+   "back": "**8** unit vectors $\\frac{1}{\\sqrt{3}}(\\pm\\hat{i}\\pm\\hat{j}\\pm\\hat{k})$ ignoring octant/sense; only **2** ($\\pm\\frac{1}{\\sqrt{3}}(\\hat{i}+\\hat{j}+\\hat{k})$) with the positive axes (1 if acute)."
+  },
+  {
+   "front": "In quadrilateral $ABCD$, $E$ and $F$ are midpoints of $AC$ and $BD$. What is $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{CB}+\\overrightarrow{CD}$?",
+   "back": "$4\\overrightarrow{EF}$."
+  },
+  {
+   "front": "How are circumcentre $O$, centroid $G$, and orthocentre $H$ related?",
+   "back": "$G$ divides $OH$ internally in $1:2$, so **$H = 3G - 2O$** (if $O=\\vec{0}$, $H=\\vec{a}+\\vec{b}+\\vec{c}$)."
+  },
+  {
+   "front": "What are the vectors along the internal and external angle bisectors of $\\vec{a}$ and $\\vec{b}$?",
+   "back": "Internal: $\\lambda(\\hat{a}+\\hat{b})$; External: $\\mu(\\hat{a}-\\hat{b})$."
+  },
+  {
+   "front": "When are three points with PVs $\\vec{a}, \\vec{b}, \\vec{c}$ collinear in terms of scalars?",
+   "back": "When there exist scalars $x, y, z$ (not all zero) with $x\\vec{a}+y\\vec{b}+z\\vec{c}=\\vec{0}$ and $x+y+z=0$."
+  },
+  {
+   "front": "In $\\triangle ABC$, what is the angle between $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$?",
+   "back": "$\\pi - B$ (the exterior angle at $B$), not the interior angle $B$."
+  },
+  {
+   "front": "Does $\\vec{a}\\cdot\\vec{b}=\\vec{a}\\cdot\\vec{c}$ imply $\\vec{b}=\\vec{c}$?",
+   "back": "**No.** It implies $\\vec{a}\\cdot(\\vec{b}-\\vec{c})=0$, so either $\\vec{a}=\\vec{0}$ or $\\vec{a}\\perp(\\vec{b}-\\vec{c})$."
+  },
+  {
+   "front": "If $\\hat{a},\\hat{b},\\hat{c}$ are unit vectors, what is the minimum value of $\\hat{a}\\cdot\\hat{b}+\\hat{b}\\cdot\\hat{c}+\\hat{c}\\cdot\\hat{a}$?",
+   "back": "$-\\dfrac{3}{2}$, attained when $\\hat{a}+\\hat{b}+\\hat{c}=\\vec{0}$."
+  },
+  {
+   "front": "What is the maximum value of $p|\\hat{a}+\\hat{b}|+q|\\hat{a}-\\hat{b}|$ for unit vectors $\\hat{a},\\hat{b}$ ($p,q>0$)?",
+   "back": "$2\\sqrt{p^2+q^2}$, using $|\\hat{a}+\\hat{b}|=2\\cos(\\theta/2)$ and $|\\hat{a}-\\hat{b}|=2\\sin(\\theta/2)$."
+  },
+  {
+   "front": "How do the scalar projection and vector projection of $\\vec{a}$ on $\\vec{b}$ differ?",
+   "back": "Scalar projection is $\\vec{a}\\cdot\\hat{b}$ (a signed number); vector projection is $(\\vec{a}\\cdot\\hat{b})\\hat{b}$ (a vector along $\\vec{b}$)."
+  },
+  {
+   "front": "State Lagrange's identity linking cross and dot products.",
+   "back": "$|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$."
+  },
+  {
+   "front": "What is the area of a parallelogram with diagonals $\\vec{d}_1$ and $\\vec{d}_2$?",
+   "back": "$\\dfrac{1}{2}|\\vec{d}_1\\times\\vec{d}_2|$."
+  },
+  {
+   "front": "If adjacent sides $\\vec{a},\\vec{b}$ are replaced by $p\\vec{a}+q\\vec{b}$ and $r\\vec{a}+s\\vec{b}$, by what factor does the area scale?",
+   "back": "$|ps - qr|$."
+  },
+  {
+   "front": "What is $[\\vec{a}+\\vec{b}\\ \\vec{b}+\\vec{c}\\ \\vec{c}+\\vec{a}]$ equal to?",
+   "back": "$2[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$ (whereas $[\\vec{a}-\\vec{b}\\ \\vec{b}-\\vec{c}\\ \\vec{c}-\\vec{a}] = 0$)."
+  },
+  {
+   "front": "How is the volume of a tetrahedron related to the parallelepiped on the same coterminous edges?",
+   "back": "$V_{\\text{tet}} = \\frac{1}{6}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$ ($\\frac{1}{6}$ of the parallelepiped volume)."
+  },
+  {
+   "front": "What is $[\\vec{a}\\times\\vec{b}\\ \\vec{b}\\times\\vec{c}\\ \\vec{c}\\times\\vec{a}]$?",
+   "back": "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2$."
+  },
+  {
+   "front": "If $(a,1,1), (1,b,1), (1,1,c)$ ($a,b,c\\neq 1$) are coplanar, what is $\\frac{1}{1-a}+\\frac{1}{1-b}+\\frac{1}{1-c}$?",
+   "back": "$1$."
+  },
+  {
+   "front": "Which plane does $\\vec{a}\\times(\\vec{b}\\times\\vec{c})$ lie in?",
+   "back": "The plane of $\\vec{b}$ and $\\vec{c}$, and it is perpendicular to $\\vec{a}$."
+  },
+  {
+   "front": "What is $|\\hat{i}\\times(\\vec{a}\\times\\hat{i})|^2 + |\\hat{j}\\times(\\vec{a}\\times\\hat{j})|^2 + |\\hat{k}\\times(\\vec{a}\\times\\hat{k})|^2$?",
+   "back": "$2|\\vec{a}|^2$."
+  },
+  {
+   "front": "If $\\vec{a}\\times\\vec{b}=\\vec{c}$ and $\\vec{b}\\times\\vec{c}=\\vec{a}$ for non-zero vectors, what can you conclude?",
+   "back": "$\\vec{a}, \\vec{b}, \\vec{c}$ are mutually perpendicular, $|\\vec{b}| = 1$, and $|\\vec{a}| = |\\vec{c}|$."
+  },
+  {
+   "front": "What is the consistency condition and solution for $\\vec{a}\\times\\vec{r}=\\vec{b}$ with $\\vec{a}\\cdot\\vec{r}=k$?",
+   "back": "Consistency: $\\vec{a}\\cdot\\vec{b}=0$. Solution: $\\vec{r} = \\frac{\\vec{b}\\times\\vec{a}}{|\\vec{a}|^2} + \\frac{k}{|\\vec{a}|^2}\\vec{a}$."
+  },
+  {
+   "front": "If the side vectors $\\vec{a}, \\vec{b}, \\vec{c}$ of a triangle satisfy $\\vec{a}+\\vec{b}+\\vec{c}=\\vec{0}$, how are their cross products related?",
+   "back": "$\\vec{a}\\times\\vec{b} = \\vec{b}\\times\\vec{c} = \\vec{c}\\times\\vec{a}$ (whose magnitudes yield the **Sine Rule** $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$)."
+  },
+  {
+   "front": "What is the perpendicular distance from point $P(\\vec{p})$ to the line $\\vec{r}=\\vec{a}+\\lambda\\vec{u}$ ($\\vec{u}\\neq\\vec{0}$)?",
+   "back": "$d = \\dfrac{|(\\vec{p}-\\vec{a})\\times\\vec{u}|}{|\\vec{u}|}$ (for a line through $O$ along unit vector $\\hat{u}$, simply $|\\vec{p}\\times\\hat{u}|$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Direction Cosines, Coordinate Axes & Components",
+   "section": "direction-cosines-ratios-and-components",
+   "match": [
+    "coordinate axes",
+    "positive directions",
+    "equal angles with",
+    "\\\\max\\{",
+    "a\\^2 \\+ b\\^2 \\+ c\\^2 = 1"
+   ]
+  },
+  {
+   "label": "Vector Addition, Quadrilaterals & Rotation",
+   "section": "vector-addition-and-scalar-multiplication",
+   "match": [
+    "rotat(ed|ing)",
+    "counter\\s*clockwise",
+    "mid\\s*points of the diagonals",
+    "opposite vertices of a parallelogram",
+    "side .* is rotated"
+   ]
+  },
+  {
+   "label": "Section Formula, Triangle Centres & Angle Bisectors",
+   "section": "section-formula-and-triangle-centres",
+   "match": [
+    "divides the line segment",
+    "internally in the ratio",
+    "orthocentre",
+    "orthocenter",
+    "circumcentre",
+    "circumcenter",
+    "centroid",
+    "angle bisector",
+    "bisect(s|ing) the angle",
+    "median"
+   ]
+  },
+  {
+   "label": "Collinearity & Linear Combination of Vectors",
+   "section": "linear-combination-and-independence",
+   "match": [
+    "collinear",
+    "non-collinear",
+    "length of arc",
+    "subtends? a right angle",
+    "vertices .* on the sides"
+   ]
+  },
+  {
+   "label": "Scalar (Dot) Product & Angle Conditions",
+   "section": "scalar-product-and-angles",
+   "match": [
+    "obtuse angle",
+    "acute angle",
+    "mutually orthogonal",
+    "perpendicular to each other",
+    "inclined at an (acute|obtuse|angle)",
+    "makes an angle"
+   ]
+  },
+  {
+   "label": "Magnitude Identities & Extrema",
+   "section": "dot-product-magnitudes-and-extrema",
+   "match": [
+    "greatest value of",
+    "maximum value of .*\\|",
+    "minimum value of",
+    "unit vectors such that",
+    "same magnitude"
+   ]
+  },
+  {
+   "label": "Projection & Orthogonal Decomposition",
+   "section": "projection-and-orthogonal-decomposition",
+   "match": [
+    "projection",
+    "parallel to .* perpendicular to",
+    "perpendicular to .* parallel to",
+    "altitude"
+   ]
+  },
+  {
+   "label": "Vector (Cross) Product & Lagrange's Identity",
+   "section": "vector-product-and-properties",
+   "match": [
+    "perpendicular to both",
+    "unit vector perpendicular to",
+    "\\(\\\\vec\\{a\\} - \\\\vec\\{b}\\) \\\\times \\(\\\\vec\\{a\\} \\+ \\\\vec\\{b}\\)",
+    "\\|\\\\vec\\{[a-z]\\} \\\\times \\\\vec\\{[a-z]\\}\\|"
+   ]
+  },
+  {
+   "label": "Area of Triangle, Parallelogram & Quadrilateral",
+   "section": "geometric-applications-of-cross-product",
+   "match": [
+    "area of the triangle",
+    "area of triangle",
+    "area of the parallelogram",
+    "area of parallelogram",
+    "area of the quadrilateral",
+    "area of quadrilateral",
+    "square of the area",
+    "Area\\("
+   ]
+  },
+  {
+   "label": "Scalar Triple Product & Volume of Parallelepiped",
+   "section": "scalar-triple-product-and-volumes",
+   "match": [
+    "parallelopiped",
+    "parallelepiped",
+    "tetrahedron",
+    "\\[\\\\vec",
+    "scalar triple product"
+   ]
+  },
+  {
+   "label": "Coplanarity & Vector in a Plane",
+   "section": "coplanarity-and-vector-in-plane",
+   "match": [
+    "coplanar",
+    "co-planar",
+    "in the plane of",
+    "plane containing"
+   ]
+  },
+  {
+   "label": "Vector Triple Product & Line of Intersection",
+   "section": "vector-triple-product",
+   "match": [
+    "\\\\times \\(\\s*\\\\vec\\{[a-z]\\} \\\\times",
+    "\\(\\\\vec\\{[a-z]\\} \\\\times \\\\vec\\{[a-z]\\}\\) \\\\times",
+    "line of intersection",
+    "\\\\times \\\\hat\\{i\\}\\) \\\\times \\\\hat\\{i\\}"
+   ]
+  },
+  {
+   "label": "Four-Vector Products & Basis Systems",
+   "section": "four-vector-products-and-reciprocal-system",
+   "match": [
+    "\\) \\\\cdot \\(\\\\vec\\{[a-z]\\} \\\\times",
+    "concurrent vectors",
+    "mutually perpendicular",
+    "\\\\times \\{\\(\\\\vec\\{r\\}"
+   ]
+  },
+  {
+   "label": "Solving Vector Equations",
+   "section": "solving-vector-equations",
+   "match": [
+    "\\\\vec\\{[rcbd]\\} \\\\times \\\\vec\\{[abc]\\}\\s*=\\s*\\\\vec\\{[abc]\\} \\\\times",
+    "\\\\vec\\{[abc]\\} \\\\times \\\\vec\\{[rcbd]\\}\\s*=\\s*\\\\vec\\{[abc]\\}",
+    "\\\\times \\\\vec\\{d\\}\\s*=",
+    "number of vectors .* such that"
+   ]
+  }
+ ]
+}

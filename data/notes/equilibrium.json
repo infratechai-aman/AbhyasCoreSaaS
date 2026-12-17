@@ -1,0 +1,2546 @@
+{
+ "chapterId": "equilibrium",
+ "name": "Equilibrium",
+ "subject": "Chemistry",
+ "cls": "Class11",
+ "exams": [
+  "JEE",
+  "NEET"
+ ],
+ "source": "NCERT Chemistry Class 11, Part I, Chapter 6 (Equilibrium)",
+ "intro": "Equilibrium explores how reversible physical phase changes and chemical reactions reach a dynamic balance, and how ionic systems govern pH, buffers, salt hydrolysis, and solubility in aqueous solutions. It is one of the highest-weightage Physical Chemistry units for both JEE Main and NEET, testing quantitative ICE-table stoichiometry, thermodynamic links, Le Chatelier reasoning, and multi-concept ionic pH and Ksp calculations.",
+ "readMinutes": 95,
+ "sections": [
+  {
+   "id": "physical-equilibrium",
+   "title": "Equilibrium in Physical Processes",
+   "summary": "Phase and dissolution equilibria in closed systems, vapour pressure, and Henry's law.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Physical equilibrium",
+     "text": "A state reached in a ==closed system at constant temperature== where two opposing physical processes (such as melting and freezing, or evaporation and condensation) proceed at **equal rates**, so all measurable properties stay constant."
+    },
+    {
+     "type": "panels",
+     "title": "The five physical equilibria (NCERT 6.1)",
+     "items": [
+      {
+       "title": "Solid ⇌ Liquid",
+       "icon": "droplet",
+       "points": [
+        "$\\text{H}_2\\text{O(s)} \\rightleftharpoons \\text{H}_2\\text{O(l)}$ at $273\\text{ K}$, $1\\text{ atm}$",
+        "Rate of melting = rate of freezing",
+        "Defines **normal melting/freezing point**"
+       ]
+      },
+      {
+       "title": "Liquid ⇌ Vapour",
+       "icon": "thermometer",
+       "points": [
+        "$\\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{H}_2\\text{O(g)}$ in closed vessel",
+        "Rate of evaporation = rate of condensation",
+        "Defines **normal boiling point** ($373\\text{ K}$ at $1\\text{ atm}$)"
+       ]
+      },
+      {
+       "title": "Solid ⇌ Vapour",
+       "icon": "flask",
+       "points": [
+        "Sublimation of $\\text{I}_2$, camphor, or $\\text{NH}_4\\text{Cl}$",
+        "$\\text{I}_2\\text{(s)} \\rightleftharpoons \\text{I}_2\\text{(vap)}$",
+        "Intensity of violet colour becomes constant"
+       ]
+      },
+      {
+       "title": "Solid in Liquid",
+       "icon": "atom",
+       "points": [
+        "Saturated solution: rate of dissolution = rate of crystallisation",
+        "Proven dynamic by adding **radioactive sugar** ($^{14}\\text{C}$) to saturated sugar solution: radioactivity appears in both phases"
+       ]
+      },
+      {
+       "title": "Gas in Liquid",
+       "icon": "gauge",
+       "points": [
+        "$\\text{CO}_2\\text{(g)} \\rightleftharpoons \\text{CO}_2\\text{(aq)}$ in soda water",
+        "Governed by **Henry's law**",
+        "Gas solubility decreases as $T$ rises"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In a liquid–vapour system, the ==equilibrium vapour pressure depends only on temperature and the nature of the liquid==. Changing the container volume or adding more liquid does not alter it, provided both liquid and vapour coexist."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"physical-equilibrium-up\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 1 2 L 9 5 L 1 8 z\" fill=\"#db2777\" /></marker><marker id=\"physical-equilibrium-dn\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 1 2 L 9 5 L 1 8 z\" fill=\"#059669\" /></marker></defs><path d=\"M 95 78 L 95 118 A 48 48 0 1 0 125 118 L 125 78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><rect x=\"92\" y=\"70\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#64748b\" /><path d=\"M 62 165 A 48 48 0 0 0 158 165 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\" /><line x1=\"62\" y1=\"165\" x2=\"158\" y2=\"165\" stroke=\"#0284c7\" stroke-width=\"2\" /><line x1=\"96\" y1=\"160\" x2=\"96\" y2=\"136\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#physical-equilibrium-up)\" /><line x1=\"124\" y1=\"136\" x2=\"124\" y2=\"160\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#physical-equilibrium-dn)\" /><text x=\"110\" y=\"192\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">H₂O(l)</text><text x=\"110\" y=\"128\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">Vapour</text><path d=\"M 110 70 L 110 42 L 235 42 L 235 192 A 38 38 0 0 0 311 192 L 311 55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" /><path d=\"M 235 155 L 235 192 A 38 38 0 0 0 311 192 L 311 105\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"6\" /><line x1=\"235\" y1=\"155\" x2=\"348\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\" /><line x1=\"311\" y1=\"105\" x2=\"348\" y2=\"105\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\" /><line x1=\"342\" y1=\"152\" x2=\"342\" y2=\"108\" stroke=\"#4f46e5\" stroke-width=\"2\" /><text x=\"354\" y=\"135\" font-size=\"14\" fill=\"#4f46e5\">h (p<tspan baseline-shift=\"sub\" font-size=\"14\">eq</tspan>)</text><text x=\"273\" y=\"218\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">Hg</text></svg>",
+     "caption": "U-tube mercury manometer (NCERT Fig. 6.1): at equilibrium, evaporation and condensation rates match and the mercury difference $h$ stays constant.",
+     "alt": "Closed flask of water connected to a U-tube mercury manometer showing equal evaporation and condensation arrows and a steady mercury level difference h."
+    },
+    {
+     "type": "formula",
+     "label": "Henry's law",
+     "tex": "\\begin{gathered}m = k\\,p \\\\[4pt] p = K_{\\text{H}}\\,x\\end{gathered}",
+     "where": [
+      {
+       "symbol": "m",
+       "meaning": "mass of gas dissolved in a given mass of solvent",
+       "unit": "g"
+      },
+      {
+       "symbol": "p",
+       "meaning": "partial pressure of gas above the liquid",
+       "unit": "bar or atm"
+      },
+      {
+       "symbol": "K_{\\text{H}}",
+       "meaning": "Henry's law constant (increases with $T$)",
+       "unit": "bar or atm"
+      },
+      {
+       "symbol": "x",
+       "meaning": "mole fraction of gas in solution",
+       "unit": "dimensionless"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Summary of physical equilibria (NCERT Table 6.1)",
+     "head": [
+      "Process",
+      "Example",
+      "Constant property (at given T)"
+     ],
+     "rows": [
+      [
+       "Solid ⇌ Liquid",
+       "$\\text{H}_2\\text{O(s)} \\rightleftharpoons \\text{H}_2\\text{O(l)}$",
+       "Melting point at constant $P$"
+      ],
+      [
+       "Liquid ⇌ Vapour",
+       "$\\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{H}_2\\text{O(g)}$",
+       "Vapour pressure $p_{\\text{H}_2\\text{O}}$"
+      ],
+      [
+       "Solid ⇌ Vapour",
+       "$\\text{I}_2\\text{(s)} \\rightleftharpoons \\text{I}_2\\text{(vap)}$",
+       "Vapour pressure / colour"
+      ],
+      [
+       "Solute(s) ⇌ Solute(aq)",
+       "$\\text{Sugar(s)} \\rightleftharpoons \\text{Sugar(aq)}$",
+       "Concentration of solute"
+      ],
+      [
+       "Gas(g) ⇌ Gas(aq)",
+       "$\\text{CO}_2\\text{(g)} \\rightleftharpoons \\text{CO}_2\\text{(aq)}$",
+       "$[\\text{gas(aq)}] / p_{\\text{gas}}$"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Closed system:** Physical equilibrium is possible only in a closed system at a given temperature.",
+      "**Dynamic balance:** Both opposing processes occur at equal rates; neither stops.",
+      "**Constant properties:** All measurable properties remain constant.",
+      "**Extent indicator:** The magnitude of the characteristic constant at any stage shows how far the process proceeded before reaching equilibrium."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Effect of $T$ and $P$ on phase & dissolution equilibria:** Solubility of solids with endothermic dissolution ($\\Delta_{\\text{sol}}H > 0$, e.g. sugar, $\\text{KNO}_3$) increases with $T$, whereas exothermic dissolution ($\\Delta_{\\text{sol}}H < 0$, e.g. $\\text{Ca(OH)}_2$, $\\text{Li}_2\\text{SO}_4$) decreases with $T$. For ice melting ($\\text{H}_2\\text{O(s)} \\rightleftharpoons \\text{H}_2\\text{O(l)}$, $\\Delta V < 0$), increasing pressure favours liquid water and **lowers** the melting point."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Students often think halving or doubling the container volume changes the equilibrium vapour pressure of a liquid at constant $T$. It does **not**—only more liquid evaporates or vapour condenses until $p_{\\text{eq}}$ is restored. Equilibrium also cannot exist in an open vessel."
+    },
+    {
+     "type": "example",
+     "title": "Henry's law and soft-drink pH",
+     "question": "A soft drink is bottled under a $\\text{CO}_2$ partial pressure of $2.5\\text{ bar}$ at $298\\text{ K}$. When $22\\text{ g}$ of $\\text{CO}_2$ is dissolved in $1\\text{ kg}$ of water at the same temperature, the equilibrium $\\text{CO}_2$ pressure is $25\\text{ bar}$. Find the approximate pH of the soft drink. ($K_{a_1}$ of $\\text{H}_2\\text{CO}_3 = 4.0 \\times 10^{-7}$; neglect $K_{a_2}$.)",
+     "steps": [
+      "Moles of $\\text{CO}_2$ at $25\\text{ bar}$: $n = 22 / 44 = 0.5\\text{ mol}$ in $1\\text{ kg}$ water ($\\approx 1\\text{ L}$), so $[\\text{CO}_2] = 0.5\\text{ M}$.",
+      "By Henry's law ($m \\propto p$), at $2.5\\text{ bar}$: $$[\\text{H}_2\\text{CO}_3] = 0.5 \\times \\frac{2.5}{25} = 0.05\\text{ M}$$",
+      "For weak acid $\\text{H}_2\\text{CO}_3$ (neglecting $K_{a_2}$): $$\\begin{aligned}[\\text{H}^+] &\\approx \\sqrt{K_{a_1} C} \\\\ &= \\sqrt{4.0\\times 10^{-7} \\times 0.05} \\\\ &= \\sqrt{2.0\\times 10^{-8}} \\approx 1.414\\times 10^{-4}\\text{ M}\\end{aligned}$$",
+      "$\\text{pH} = -\\log(1.414 \\times 10^{-4}) = 4 - 0.15 = 3.85$."
+     ],
+     "answer": "$\\text{pH} \\approx 3.85$"
+    }
+   ]
+  },
+  {
+   "id": "dynamic-chemical-equilibrium",
+   "title": "Dynamic Chemical Equilibrium & Law of Mass Action",
+   "summary": "Reversible reactions, dynamic equilibrium evidence, rate/concentration graphs, and Law of Mass Action.",
+   "blocks": [
+    {
+     "type": "compare",
+     "left": {
+      "title": "Irreversible reaction",
+      "points": [
+       "Proceeds in one direction to completion",
+       "Example: $\\text{CaCO}_3\\text{(s)} \\rightarrow \\text{CaO(s)} + \\text{CO}_2\\text{(g)}\\uparrow$ in an **open** vessel"
+      ]
+     },
+     "right": {
+      "title": "Reversible reaction",
+      "points": [
+       "Proceeds in both directions simultaneously",
+       "Examples: $\\text{CaCO}_3\\text{(s)} \\rightleftharpoons \\text{CaO(s)} + \\text{CO}_2\\text{(g)}$ (closed), $\\text{H}_2 + \\text{I}_2 \\rightleftharpoons 2\\text{HI}$, $\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$"
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "Chemical equilibrium is **dynamic**: at equilibrium, the forward and backward reaction rates are ==equal and non-zero== ($r_f = r_b > 0$). Macroscopic concentrations, pressure, and colour become constant, though individual molecules keep reacting."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Isotope tracer evidence:** When $\\text{D}_2$ is introduced into an equilibrium mixture of $\\text{N}_2$, $\\text{H}_2$, and $\\text{NH}_3$ (Haber synthesis), all deuterated species ($\\text{NH}_3$, $\\text{NH}_2\\text{D}$, $\\text{NHD}_2$, $\\text{ND}_3$) appear while total concentrations stay unchanged—proving both directions remain active."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"dynamic-chemical-equilibrium-ax\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 1 2 L 9 5 L 1 8 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"48\" y1=\"182\" x2=\"392\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#dynamic-chemical-equilibrium-ax)\" /><line x1=\"48\" y1=\"182\" x2=\"48\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#dynamic-chemical-equilibrium-ax)\" /><text x=\"36\" y=\"196\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"398\" y=\"186\" font-size=\"14\" fill=\"#0f172a\">t</text><text x=\"16\" y=\"34\" font-size=\"14\" fill=\"#0f172a\">Rate</text><path d=\"M 48 45 Q 120 112 225 112 L 375 112\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 48 182 Q 120 112 225 112 L 375 112\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><line x1=\"225\" y1=\"112\" x2=\"225\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><text x=\"225\" y=\"202\" font-size=\"14\" fill=\"#64748b\" text-anchor=\"middle\">t<tspan baseline-shift=\"sub\" font-size=\"14\">eq</tspan></text><text x=\"105\" y=\"65\" font-size=\"14\" fill=\"#4f46e5\">r<tspan baseline-shift=\"sub\" font-size=\"14\">f</tspan></text><text x=\"105\" y=\"164\" font-size=\"14\" fill=\"#db2777\">r<tspan baseline-shift=\"sub\" font-size=\"14\">b</tspan></text><text x=\"300\" y=\"98\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">r<tspan baseline-shift=\"sub\" font-size=\"14\">f</tspan> = r<tspan baseline-shift=\"sub\" font-size=\"14\">b</tspan> (Equilibrium)</text></svg>",
+     "caption": "Rate vs time: forward rate $r_f$ falls and backward rate $r_b$ rises until $r_f = r_b$ at $t_{\\text{eq}}$.",
+     "alt": "Graph of reaction rate versus time showing forward rate decreasing and backward rate increasing until they merge at equilibrium."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 185\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"145\" x2=\"155\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"25\" y1=\"145\" x2=\"25\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 25 38 Q 65 110 105 112 L 150 112\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 25 145 Q 65 65 105 62 L 150 62\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"135\" y=\"54\" font-size=\"14\" fill=\"#059669\">[P]</text><text x=\"135\" y=\"129\" font-size=\"14\" fill=\"#4f46e5\">[R]</text><text x=\"90\" y=\"168\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[P] &gt; [R]</text><line x1=\"185\" y1=\"145\" x2=\"315\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"185\" y1=\"145\" x2=\"185\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 185 38 Q 225 65 265 68 L 310 68\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 185 145 Q 225 112 265 110 L 310 110\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"295\" y=\"58\" font-size=\"14\" fill=\"#4f46e5\">[R]</text><text x=\"295\" y=\"127\" font-size=\"14\" fill=\"#059669\">[P]</text><text x=\"250\" y=\"168\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[R] &gt; [P]</text><line x1=\"345\" y1=\"145\" x2=\"475\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"345\" y1=\"145\" x2=\"345\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><path d=\"M 345 38 Q 385 88 425 90 L 470 90\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2\" /><path d=\"M 345 145 Q 385 92 425 90 L 470 90\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" /><text x=\"362\" y=\"48\" font-size=\"14\" fill=\"#4f46e5\">[R]</text><text x=\"382\" y=\"138\" font-size=\"14\" fill=\"#059669\">[P]</text><text x=\"410\" y=\"168\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[R] = [P]</text></svg>",
+     "caption": "Three possible equilibrium concentration profiles starting from reactants ($[\\text{P}]_0 = 0$). The same equilibrium state is also reached when starting from products.",
+     "alt": "Three concentration versus time plots showing [P] > [R], [R] > [P], and [R] = [P] at equilibrium."
+    },
+    {
+     "type": "definition",
+     "term": "Law of Mass Action (Guldberg–Waage)",
+     "text": "The rate of an elementary chemical reaction at a constant temperature is proportional to the product of the molar concentrations (active masses) of the reactants, each raised to the power of its stoichiometric coefficient."
+    },
+    {
+     "type": "formula",
+     "label": "Equilibrium constant from rate constants",
+     "tex": "\\begin{gathered}r_f = k_f[\\text{A}]^a[\\text{B}]^b, \\quad r_b = k_b[\\text{C}]^c[\\text{D}]^d \\\\[4pt] K_c = \\frac{k_f}{k_b} = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "k_f, k_b",
+       "meaning": "forward and backward rate constants"
+      },
+      {
+       "symbol": "K_c",
+       "meaning": "equilibrium constant in terms of molar concentration"
+      }
+     ],
+     "note": "For $a\\text{A} + b\\text{B} \\rightleftharpoons c\\text{C} + d\\text{D}$ at equilibrium ($r_f = r_b$)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Exams often test which statement identifies true equilibrium: concentrations/pressures/colour become **constant** (not equal), $r_f = r_b > 0$, equilibrium can be approached from either direction, and a **catalyst** speeds up attainment equally in both directions without shifting $K$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never assume $r_f = r_b = 0$ or $[\\text{reactants}] = [\\text{products}]$ at equilibrium. Only the **rates** are equal; concentrations simply stop changing."
+    },
+    {
+     "type": "example",
+     "title": "Kc and Kp from rate constants",
+     "question": "For $\\text{X(g)} \\rightleftharpoons 2\\text{Y(g)}$ at $1000\\text{ K}$, the backward rate constant is $2000$ times the forward rate constant. Find $K_c$ and $K_p$. ($R = 0.0831\\text{ L bar mol}^{-1}\\text{ K}^{-1}$.)",
+     "steps": [
+      "$K_c = \\dfrac{k_f}{k_b} = \\dfrac{1}{2000} = 5.0\\times 10^{-4}\\text{ mol L}^{-1}$.",
+      "$\\Delta n_g = 2 - 1 = 1$. Using $K_p = K_c(RT)^{\\Delta n_g}$ (see *Equilibrium Constants Kc, Kp & Algebraic Rules*):",
+      "$$K_p = 5.0\\times 10^{-4} \\times 0.0831 \\times 1000 = 4.16\\times 10^{-2}\\text{ bar}$$"
+     ],
+     "answer": "$K_c = 5.0\\times 10^{-4}\\text{ mol L}^{-1}$, $K_p = 4.16\\times 10^{-2}\\text{ bar}$"
+    },
+    {
+     "type": "example",
+     "title": "Particle-count equilibrium diagram",
+     "question": "In a $2\\text{ L}$ vessel at equilibrium for $\\text{A(g)} \\rightleftharpoons 2\\text{B(g)}$, a particle diagram shows $4$ symbols of $\\text{A}$ and $6$ symbols of $\\text{B}$ (each symbol $= 0.1\\text{ mol}$). Calculate $K_c$.",
+     "steps": [
+      "Moles at equilibrium: $n_A = 4 \\times 0.1 = 0.4\\text{ mol}$, $n_B = 6 \\times 0.1 = 0.6\\text{ mol}$.",
+      "Concentrations in $2\\text{ L}$: $[\\text{A}] = 0.4/2 = 0.2\\text{ M}$, $[\\text{B}] = 0.6/2 = 0.3\\text{ M}$.",
+      "$$K_c = \\frac{[\\text{B}]^2}{[\\text{A}]} = \\frac{(0.3)^2}{0.2} = 0.45\\text{ mol L}^{-1}$$"
+     ],
+     "answer": "$K_c = 0.45\\text{ mol L}^{-1}$ (Notice volume $V$ and the scale factor do **not** cancel when $\\Delta n_g \\neq 0$.)"
+    }
+   ]
+  },
+  {
+   "id": "equilibrium-constants-kc-kp",
+   "title": "Equilibrium Constants Kc, Kp & Algebraic Rules",
+   "summary": "Expressions and relation between Kc, Kp, and Kx, units, properties, and algebraic rules.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In a **homogeneous equilibrium**, all reactants and products are in the same phase. For a gas-phase reaction $a\\text{A(g)} + b\\text{B(g)} \\rightleftharpoons c\\text{C(g)} + d\\text{D(g)}$, we can write equilibrium constants in terms of molarity ($K_c$), partial pressure ($K_p$), or mole fraction ($K_x$)."
+    },
+    {
+     "type": "formula",
+     "label": "Kc, Kp, and Kx",
+     "tex": "\\begin{gathered}K_c = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b} \\\\[4pt] K_p = \\frac{p_{\\text{C}}^c\\,p_{\\text{D}}^d}{p_{\\text{A}}^a\\,p_{\\text{B}}^b}, \\quad K_x = \\frac{x_{\\text{C}}^c\\,x_{\\text{D}}^d}{x_{\\text{A}}^a\\,x_{\\text{B}}^b}\\end{gathered}"
+    },
+    {
+     "type": "text",
+     "text": "Using the ideal gas law $p_i = \\frac{n_i}{V}RT = [i]RT$ and Dalton's law $p_i = x_i P$ (where $P$ is total pressure), substituting into $K_p$ gives the exact link between $K_p$, $K_c$, and $K_x$:"
+    },
+    {
+     "type": "formula",
+     "label": "Relation between Kp, Kc, and Kx",
+     "tex": "\\begin{gathered}K_p = K_c(RT)^{\\Delta n_g} \\\\[4pt] K_p = K_x\\,P^{\\Delta n_g} \\\\[4pt] \\Delta n_g = n_g(\\text{products}) - n_g(\\text{reactants})\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\Delta n_g",
+       "meaning": "change in moles of **gaseous** species only"
+      },
+      {
+       "symbol": "R",
+       "meaning": "$0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$ (for atm) or $0.0831\\text{ L bar mol}^{-1}\\text{ K}^{-1}$ (for bar)"
+      }
+     ]
+    },
+    {
+     "type": "panels",
+     "title": "Comparing Kp and Kc",
+     "items": [
+      {
+       "title": "Δng = 0",
+       "icon": "calculator",
+       "points": [
+        "$K_p = K_c = K_x$",
+        "Example: $\\text{H}_2\\text{(g)} + \\text{I}_2\\text{(g)} \\rightleftharpoons 2\\text{HI(g)}$",
+        "Both $K_c$ and $K_p$ are dimensionless"
+       ]
+      },
+      {
+       "title": "Δng > 0",
+       "icon": "sun",
+       "points": [
+        "$K_p > K_c$ (when $RT > 1$)",
+        "Example: $\\text{PCl}_5\\text{(g)} \\rightleftharpoons \\text{PCl}_3\\text{(g)} + \\text{Cl}_2\\text{(g)}$",
+        "$\\Delta n_g = 2 - 1 = +1$"
+       ]
+      },
+      {
+       "title": "Δng < 0",
+       "icon": "droplet",
+       "points": [
+        "$K_p < K_c$ (when $RT > 1$)",
+        "Example: $\\text{N}_2\\text{(g)} + 3\\text{H}_2\\text{(g)} \\rightleftharpoons 2\\text{NH}_3\\text{(g)}$",
+        "$\\Delta n_g = 2 - 4 = -2$"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Units vs thermodynamic $K$:** In NCERT, thermodynamic equilibrium constants are **dimensionless** because each concentration or pressure is divided by its standard state ($c^\\circ = 1\\text{ M}$ for solutes, $p^\\circ = 1\\text{ bar}$ for gases). Practically, $K_c$ has units $(\\text{mol L}^{-1})^{\\Delta n_g}$ and $K_p$ has units $(\\text{bar})^{\\Delta n_g}$ or $(\\text{atm})^{\\Delta n_g}$."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**What $K$ depends on:** ==Only temperature== and the way the balanced equation is written.",
+      "**What $K$ is independent of:** Initial amounts, total pressure, container volume, inert gas addition, and catalysts (note: $K_x$ *does* depend on $P$ when $\\Delta n_g \\neq 0$)."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Algebraic manipulation rules for equilibrium constants",
+     "head": [
+      "Change to equation",
+      "New constant",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Reverse reaction",
+       "$K' = 1/K$",
+       "$2\\text{HI} \\rightleftharpoons \\text{H}_2 + \\text{I}_2$"
+      ],
+      [
+       "Multiply by $n$",
+       "$K' = K^n$",
+       "$2\\text{A} \\rightleftharpoons 2\\text{B}$ gives $K^2$"
+      ],
+      [
+       "Divide by $n$",
+       "$K' = K^{1/n}$",
+       "$\\frac{1}{2}\\text{N}_2 + \\frac{3}{2}\\text{H}_2 \\rightleftharpoons \\text{NH}_3$ gives $K^{1/2}$"
+      ],
+      [
+       "Add two equations",
+       "$K_{\\text{net}} = K_1 \\cdot K_2$",
+       "Eq 1 + Eq 2"
+      ],
+      [
+       "Subtract (Eq 1 − Eq 2)",
+       "$K_{\\text{net}} = K_1 / K_2$",
+       "Eq 1 + reverse(Eq 2)"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Stepwise vs overall constants",
+     "tex": "\\beta_n = K_1 K_2 \\cdots K_n, \\quad K_{\\text{diss}} = \\frac{1}{\\beta_n}",
+     "note": "For stepwise complex formation $\\text{M} + n\\text{L} \\rightleftharpoons \\text{ML}_n$, the overall stability constant is $\\beta_n$ and the overall dissociation constant is $1/\\beta_n$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Three classic traps: (1) counting solids or pure liquids in $\\Delta n_g$, (2) using $R = 0.0821$ when $K_p$ is in bar (use $0.0831$ for bar, $0.0821$ for atm), and (3) adding $K_1 + K_2$ instead of **multiplying** $K_1 \\cdot K_2$ when adding equations."
+    },
+    {
+     "type": "example",
+     "title": "Converting between Kp and Kc",
+     "question": "For $\\text{PCl}_5\\text{(g)} \\rightleftharpoons \\text{PCl}_3\\text{(g)} + \\text{Cl}_2\\text{(g)}$ at $500\\text{ K}$, $K_p = 0.4105\\text{ atm}$. Find $K_c$. ($R = 0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$.)",
+     "steps": [
+      "$\\Delta n_g = (1 + 1) - 1 = 1$, so $K_p / K_c = RT$.",
+      "$$K_c = \\frac{K_p}{RT} = \\frac{0.4105}{0.0821 \\times 500} = \\frac{0.4105}{41.05} = 1.0\\times 10^{-2}$$"
+     ],
+     "answer": "$K_c = 1.0\\times 10^{-2}\\text{ mol L}^{-1}$"
+    },
+    {
+     "type": "example",
+     "title": "Algebraic manipulation of K",
+     "question": "Given $\\text{A}_2\\text{(g)} + \\text{B}_2\\text{(g)} \\rightleftharpoons \\text{C(g)}$ ($K_1 = 6.4\\times 10^{-5}$) and $\\text{C(g)} + \\frac{1}{2}\\text{D}_2\\text{(g)} \\rightleftharpoons \\text{CD(g)}$ ($K_2 = 5.0\\times 10^2$), find: (a) $K$ for $\\frac{1}{3}\\text{A}_2 + \\frac{1}{3}\\text{B}_2 \\rightleftharpoons \\frac{1}{3}\\text{C}$, and (b) $K'$ for $2\\text{CD(g)} \\rightleftharpoons 2\\text{A}_2\\text{(g)} + 2\\text{B}_2\\text{(g)} + \\text{D}_2\\text{(g)}$.",
+     "steps": [
+      "(a) Divide Eq 1 by $3$: $K = K_1^{1/3} = (64\\times 10^{-6})^{1/3} = 4.0\\times 10^{-2}$.",
+      "(b) Add Eq 1 and Eq 2 to get $\\text{A}_2 + \\text{B}_2 + \\frac{1}{2}\\text{D}_2 \\rightleftharpoons \\text{CD}$ with $K_{\\text{sum}} = K_1 K_2 = 6.4\\times 10^{-5} \\times 500 = 0.032$.",
+      "Reverse and multiply by $2$: $$K' = \\left(\\frac{1}{0.032}\\right)^2 = (31.25)^2 \\approx 976.6$$"
+     ],
+     "answer": "(a) $4.0\\times 10^{-2}$; (b) $976.6$"
+    },
+    {
+     "type": "example",
+     "title": "Stepwise stability to dissociation constant",
+     "question": "For stepwise formation of a complex $[\\text{ML}_4]^{2+}$, the stability constants are $K_1 = 10^4$, $K_2 = 2\\times 10^3$, $K_3 = 5\\times 10^2$, and $K_4 = 10^2$. Find its overall dissociation constant.",
+     "steps": [
+      "Overall formation constant: $$\\beta_4 = K_1 K_2 K_3 K_4 = 10^4 \\times 2\\times 10^3 \\times 5\\times 10^2 \\times 10^2 = 10^{12}$$",
+      "Overall dissociation constant: $K_{\\text{diss}} = \\dfrac{1}{\\beta_4} = 10^{-12}$."
+     ],
+     "answer": "$K_{\\text{diss}} = 10^{-12}$"
+    }
+   ]
+  },
+  {
+   "id": "heterogeneous-simultaneous-equilibria",
+   "title": "Heterogeneous & Simultaneous Equilibria",
+   "summary": "Equilibria with multiple phases, omitting pure solids/liquids, and coupled gas-phase equilibria.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Heterogeneous equilibrium",
+     "text": "An equilibrium involving reactants and products in **more than one phase** (for example, a solid decomposing into a solid and a gas)."
+    },
+    {
+     "type": "text",
+     "text": "A pure solid or pure liquid has a ==constant molar concentration== ($\\text{density}/\\text{molar mass}$) at a given temperature, so its standard activity is taken as $1$. Therefore, **pure solids and pure liquids are omitted** from $K_c$, $K_p$, and $\\Delta n_g$."
+    },
+    {
+     "type": "table",
+     "caption": "Important heterogeneous equilibria",
+     "head": [
+      "Reaction",
+      "Kp expression",
+      "Δng"
+     ],
+     "rows": [
+      [
+       "$\\text{CaCO}_3\\text{(s)} \\rightleftharpoons \\text{CaO(s)} + \\text{CO}_2\\text{(g)}$",
+       "$K_p = p_{\\text{CO}_2}$",
+       "$1$"
+      ],
+      [
+       "$\\text{C(s)} + \\text{CO}_2\\text{(g)} \\rightleftharpoons 2\\text{CO(g)}$",
+       "$K_p = p_{\\text{CO}}^2 / p_{\\text{CO}_2}$",
+       "$1$"
+      ],
+      [
+       "$\\text{NH}_4\\text{HS(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$",
+       "$K_p = p_{\\text{NH}_3}\\,p_{\\text{H}_2\\text{S}}$",
+       "$2$"
+      ],
+      [
+       "$\\text{Fe}_2\\text{N(s)} + \\frac{3}{2}\\text{H}_2\\text{(g)} \\rightleftharpoons 2\\text{Fe(s)} + \\text{NH}_3\\text{(g)}$",
+       "$K_p = p_{\\text{NH}_3} / p_{\\text{H}_2}^{3/2}$",
+       "$-1/2$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Existence condition:** A non-zero amount of **every solid phase** must be present for equilibrium to hold. As long as all solids remain, the equilibrium gas pressure depends **only on temperature**—not on the mass of solid added."
+    },
+    {
+     "type": "text",
+     "text": "When two or more equilibria occur **simultaneously in the same vessel**, any common gaseous species has ==one single partial pressure== that must satisfy every equilibrium expression at once (for example, $\\text{CaCO}_3\\text{(s)}$ decomposition coupled with $\\text{C(s)} + \\text{CO}_2\\text{(g)} \\rightleftharpoons 2\\text{CO(g)}$, or two dissociating solids sharing $\\text{NH}_3$ or $\\text{H}_2\\text{O}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not include solid moles in $\\Delta n_g$ (e.g., for $\\text{Fe}_2\\text{N(s)} + \\frac{3}{2}\\text{H}_2\\text{(g)} \\rightleftharpoons 2\\text{Fe(s)} + \\text{NH}_3\\text{(g)}$, $\\Delta n_g = 1 - \\frac{3}{2} = -\\frac{1}{2}$, so $K_p = K_c(RT)^{-1/2}$). In coupled equilibria, never solve the common gas pressure separately for each reaction."
+    },
+    {
+     "type": "example",
+     "title": "Kp from total pressure and partial pressure from Kp",
+     "question": "(a) Solid $\\text{NH}_4\\text{HS}$ in an evacuated vessel dissociates as $\\text{NH}_4\\text{HS(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$, giving a total equilibrium pressure of $12\\text{ bar}$. Find $K_p$. (b) For $\\text{A(s)} \\rightleftharpoons \\text{M(s)} + \\frac{1}{2}\\text{O}_2\\text{(g)}$, $K_p = 3\\text{ atm}^{1/2}$. Find $p_{\\text{O}_2}$.",
+     "steps": [
+      "(a) Equal moles of $\\text{NH}_3$ and $\\text{H}_2\\text{S}$ form, so $p_{\\text{NH}_3} = p_{\\text{H}_2\\text{S}} = 12/2 = 6\\text{ bar}$.",
+      "$K_p = p_{\\text{NH}_3}\\,p_{\\text{H}_2\\text{S}} = 6 \\times 6 = 36\\text{ bar}^2$.",
+      "(b) $K_p = p_{\\text{O}_2}^{1/2} = 3 \\implies p_{\\text{O}_2} = 3^2 = 9\\text{ atm}$."
+     ],
+     "answer": "(a) $K_p = 36\\text{ bar}^2$; (b) $p_{\\text{O}_2} = 9\\text{ atm}$"
+    },
+    {
+     "type": "example",
+     "title": "Boudouard equilibrium pressure-rise problem",
+     "question": "A vessel at $1000\\text{ K}$ contains $\\text{CO}_2$ at $0.6\\text{ atm}$. Excess graphite is added, establishing $\\text{C(s)} + \\text{CO}_2\\text{(g)} \\rightleftharpoons 2\\text{CO(g)}$. If the total equilibrium pressure is $1.0\\text{ atm}$, find $K_p$.",
+     "steps": [
+      "Let $x\\text{ atm}$ of $\\text{CO}_2$ react: $p_{\\text{CO}_2} = 0.6 - x$, $p_{\\text{CO}} = 2x$.",
+      "Total pressure: $P_{\\text{eq}} = (0.6 - x) + 2x = 0.6 + x = 1.0\\text{ atm} \\implies x = 0.4\\text{ atm}$.",
+      "Thus $p_{\\text{CO}_2} = 0.2\\text{ atm}$ and $p_{\\text{CO}} = 0.8\\text{ atm}$.",
+      "$$K_p = \\frac{p_{\\text{CO}}^2}{p_{\\text{CO}_2}} = \\frac{(0.8)^2}{0.2} = 3.2\\text{ atm}$$"
+     ],
+     "answer": "$K_p = 3.2\\text{ atm}$"
+    },
+    {
+     "type": "example",
+     "title": "Simultaneous CaCO3 and carbon equilibria",
+     "question": "Solid $\\text{CaCO}_3$, $\\text{CaO}$, and $\\text{C}$ are mixed in a closed vessel at $T\\text{ K}$: $\\text{CaCO}_3\\text{(s)} \\rightleftharpoons \\text{CaO(s)} + \\text{CO}_2\\text{(g)}$ ($K_{p_1} = 0.08\\text{ atm}$) and $\\text{C(s)} + \\text{CO}_2\\text{(g)} \\rightleftharpoons 2\\text{CO(g)}$ ($K_{p_2} = 2\\text{ atm}$). Find the total pressure at equilibrium.",
+     "steps": [
+      "From the first equilibrium, $p_{\\text{CO}_2}$ is fixed: $p_{\\text{CO}_2} = K_{p_1} = 0.08\\text{ atm}$.",
+      "Substitute $p_{\\text{CO}_2}$ into the second equilibrium: $$K_{p_2} = \\frac{p_{\\text{CO}}^2}{p_{\\text{CO}_2}} \\implies p_{\\text{CO}}^2 = 2 \\times 0.08 = 0.16$$",
+      "So $p_{\\text{CO}} = 0.4\\text{ atm}$.",
+      "$P_{\\text{total}} = p_{\\text{CO}_2} + p_{\\text{CO}} = 0.08 + 0.4 = 0.48\\text{ atm}$."
+     ],
+     "answer": "$P_{\\text{total}} = 0.48\\text{ atm}$"
+    }
+   ]
+  },
+  {
+   "id": "ice-tables-alpha-vapour-density",
+   "title": "ICE Tables, Degree of Dissociation & Vapour Density",
+   "summary": "Systematic ICE tables, K–α–P relations, small-α approximations, inert-gas vessels, and vapour density.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When a reaction starts with known amounts and settles into equilibrium, an **ICE table** (Initial – Change – Equilibrium) tracks every species cleanly using stoichiometry. You can build the table in **moles**, **molarity** ($\\text{mol L}^{-1}$), or **partial pressure** ($\\text{atm}$ or $\\text{bar}$)."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Write the balanced equation** and choose one consistent variable ($x$ for moles/concentration reacted, or degree of dissociation $\\alpha$).",
+      "**Fill Initial ($I$)** values. If any species is absent initially, enter $0$. (If initial mass $m$ in volume $V$ at temperature $T$ is given for a $K_p$ problem, first find $P_0 = \\frac{n_0 RT}{V}$ with $n_0 = m/M$.)",
+      "**Fill Change ($C$)** using stoichiometric coefficients: $-a x$ for reactants, $+b x$ for products (or reverse if $Q > K$).",
+      "**Add to get Equilibrium ($E$)** values. If the table is in moles, ==divide by container volume $V$== before substituting into $K_c$."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Two classic traps in $K_c$ and $K_p$ calculations: (1) forgetting to divide equilibrium moles by $V$ when $V \\ne 1\\ \\text{L}$ and $\\Delta n_g \\ne 0$; (2) mixing pressure units like $\\text{kPa}$ and $\\text{Pa}$ ($1\\ \\text{kPa} = 10^3\\ \\text{Pa}$, $1\\ \\text{bar} = 100\\ \\text{kPa} = 10^5\\ \\text{Pa}$). Always convert every pressure to the same unit first."
+    },
+    {
+     "type": "example",
+     "title": "ICE table with non-unit volume and stoichiometry",
+     "question": "For $2\\text{NOCl}(g) \\rightleftharpoons 2\\text{NO}(g) + \\text{Cl}_2(g)$, $2.0\\ \\text{mol}$ of $\\text{NOCl}$ is heated in a $4.0\\ \\text{L}$ flask. At equilibrium, $0.40\\ \\text{mol}$ of $\\text{Cl}_2$ is formed. Find $K_c$.",
+     "steps": [
+      "Moles at equilibrium: $n(\\text{Cl}_2) = 0.40$, $n(\\text{NO}) = 2(0.40) = 0.80$, $n(\\text{NOCl}) = 2.0 - 2(0.40) = 1.20\\ \\text{mol}$.",
+      "Divide by $V = 4.0\\ \\text{L}$: $[\\text{NOCl}] = 0.30\\ \\text{M}$, $[\\text{NO}] = 0.20\\ \\text{M}$, $[\\text{Cl}_2] = 0.10\\ \\text{M}$.",
+      "$$K_c = \\frac{[\\text{NO}]^2[\\text{Cl}_2]}{[\\text{NOCl}]^2} = \\frac{(0.20)^2(0.10)}{(0.30)^2} = \\frac{0.0040}{0.090} = 4.44\\times 10^{-2}\\ \\text{M}$$"
+     ],
+     "answer": "$K_c = 4.44\\times 10^{-2}\\ \\text{mol L}^{-1}$"
+    },
+    {
+     "type": "example",
+     "title": "All species initially present",
+     "question": "For $A(g) + B(g) \\rightleftharpoons C(g) + D(g)$, $K_c = 100$ at $298\\ \\text{K}$. If $[A]_0 = [B]_0 = [C]_0 = [D]_0 = 0.50\\ \\text{M}$, find $[D]_{\\text{eq}}$.",
+     "steps": [
+      "Initially $Q_c = \\frac{(0.50)(0.50)}{(0.50)(0.50)} = 1 < K_c$, so the reaction shifts forward by $x\\ \\text{M}$.",
+      "$[A] = [B] = 0.50 - x$, $[C] = [D] = 0.50 + x$.",
+      "$$\\frac{(0.50+x)^2}{(0.50-x)^2} = 100 \\implies \\frac{0.50+x}{0.50-x} = 10$$",
+      "$0.50 + x = 5.0 - 10x \\implies 11x = 4.50 \\implies x = 0.409\\ \\text{M}$.",
+      "$[D]_{\\text{eq}} = 0.50 + 0.409 = 0.909\\ \\text{M}$."
+     ],
+     "answer": "$[D]_{\\text{eq}} \\approx 0.91\\ \\text{M}$"
+    },
+    {
+     "type": "definition",
+     "term": "Degree of dissociation ($\\alpha$)",
+     "text": "The ==fraction of initial moles (or pressure) of a reactant that has dissociated== at equilibrium: $\\alpha = \\frac{\\text{moles dissociated}}{\\text{initial moles}}$, with $0 \\le \\alpha \\le 1$."
+    },
+    {
+     "type": "text",
+     "text": "For gas-phase dissociations at total equilibrium pressure $P$, write equilibrium mole fractions $X_i = n_i / n_{\\text{total}}$, set $P_i = X_i P$, and substitute into $K_p$. When $\\alpha \\ll 1$, set ==$1 - \\alpha \\approx 1$ and $1 + \\alpha \\approx 1$== to avoid solving a higher-degree equation."
+    },
+    {
+     "type": "table",
+     "caption": "Exact and small-α relations between Kp, α, and total pressure P",
+     "head": [
+      "Equilibrium",
+      "Total mol (from 1 mol)",
+      "Exact $K_p$",
+      "Small-$\\alpha$ ($\\alpha \\ll 1$)"
+     ],
+     "rows": [
+      [
+       "$\\text{PCl}_5 \\rightleftharpoons \\text{PCl}_3 + \\text{Cl}_2$",
+       "$1 + \\alpha$",
+       "$\\frac{\\alpha^2 P}{1 - \\alpha^2}$",
+       "$\\alpha \\approx \\sqrt{\\frac{K_p}{P}} \\propto P^{-1/2}$"
+      ],
+      [
+       "$\\text{N}_2\\text{O}_4 \\rightleftharpoons 2\\text{NO}_2$",
+       "$1 + \\alpha$",
+       "$\\frac{4\\alpha^2 P}{1 - \\alpha^2}$",
+       "$\\alpha \\approx \\frac{1}{2}\\sqrt{\\frac{K_p}{P}} \\propto P^{-1/2}$"
+      ],
+      [
+       "$AB_2 \\rightleftharpoons AB + \\frac{1}{2}B_2$",
+       "$1 + \\frac{\\alpha}{2}$",
+       "$\\frac{\\alpha^{3/2} P^{1/2}}{(1-\\alpha)\\sqrt{2+\\alpha}}$",
+       "$\\alpha \\approx \\left(\\frac{2K_p^2}{P}\\right)^{1/3} \\propto P^{-1/3}$"
+      ],
+      [
+       "$2\\text{NH}_3 \\rightleftharpoons \\text{N}_2 + 3\\text{H}_2$",
+       "$1 + \\alpha$ (per mol $\\text{NH}_3$)",
+       "$\\frac{27\\alpha^4 P^2}{16(1-\\alpha^2)^2}$",
+       "$\\alpha \\approx \\left(\\frac{16 K_p}{27 P^2}\\right)^{1/4}$"
+      ],
+      [
+       "$\\text{H}_2 + \\text{I}_2 \\rightleftharpoons 2\\text{HI}$ (1:1)",
+       "$2$ (from $1:1\\ \\text{mol}$, $\\Delta n_g = 0$)",
+       "$\\frac{4\\alpha^2}{(1-\\alpha)^2}$",
+       "Independent of $P$ and $V$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "When comparing two dissociations at the **same $\\alpha$**, take the ratio of their $K_p$ expressions directly: for $X \\rightleftharpoons Y + Z$ ($K_{p1} = \\frac{\\alpha^2 P_1}{1-\\alpha^2}$) and $A \\rightleftharpoons 2B$ ($K_{p2} = \\frac{4\\alpha^2 P_2}{1-\\alpha^2}$), $\\alpha$ cancels out to give $P_1/P_2 = 4 K_{p1}/K_{p2}$."
+    },
+    {
+     "type": "example",
+     "title": "Two-step: find K_c first, then α",
+     "question": "At a given temperature, an equilibrium mixture of $2\\text{NO}(g) \\rightleftharpoons \\text{N}_2(g) + \\text{O}_2(g)$ has $[\\text{N}_2] = 3.0\\times 10^{-3}\\ \\text{M}$, $[\\text{O}_2] = 4.0\\times 10^{-3}\\ \\text{M}$, and $[\\text{NO}] = 2.0\\times 10^{-3}\\ \\text{M}$. If $0.10\\ \\text{M}$ of $\\text{NO}$ is placed in an empty vessel at the same temperature, find its degree of dissociation $\\alpha$.",
+     "steps": [
+      "First find $K_c$: $$K_c = \\frac{[\\text{N}_2][\\text{O}_2]}{[\\text{NO}]^2} = \\frac{(3.0\\times 10^{-3})(4.0\\times 10^{-3})}{(2.0\\times 10^{-3})^2} = 3.0$$",
+      "For $0.10\\ \\text{M}$ $\\text{NO}$ dissociating with degree $\\alpha$: $[\\text{NO}] = 0.10(1-\\alpha)$, $[\\text{N}_2] = [\\text{O}_2] = 0.050\\alpha$.",
+      "$$K_c = \\frac{(0.050\\alpha)^2}{(0.10(1-\\alpha))^2} = \\frac{\\alpha^2}{4(1-\\alpha)^2} = 3.0$$",
+      "Take the square root: $\\frac{\\alpha}{2(1-\\alpha)} = \\sqrt{3} \\approx 1.732 \\implies \\alpha = 3.464(1-\\alpha) \\implies 4.464\\alpha = 3.464 \\implies \\alpha \\approx 0.776$."
+     ],
+     "answer": "$\\alpha \\approx 0.78$ ($78\\%$)"
+    },
+    {
+     "type": "example",
+     "title": "Inert gas initially present in a rigid vessel",
+     "question": "$1.0\\ \\text{mol}$ of $\\text{He}$ and $1.0\\ \\text{mol}$ of $A(g)$ are placed in a $10\\ \\text{L}$ rigid flask at $400\\ \\text{K}$. For $A(g) \\rightleftharpoons B(g)$, $K_c = 4.0$. Find the equilibrium partial pressures of $\\text{He}$ and $B(g)$ ($R = 0.082\\ \\text{L atm mol}^{-1}\\text{K}^{-1}$).",
+     "steps": [
+      "At fixed $V$, $\\text{He}$ does not affect $K_c$: let $x\\ \\text{mol}$ of $A$ form $B$. Then $n_A = 1-x$, $n_B = x$.",
+      "$K_c = \\frac{x/V}{(1-x)/V} = \\frac{x}{1-x} = 4.0 \\implies x = 0.80\\ \\text{mol}$.",
+      "$P_{\\text{He}} = \\frac{n_{\\text{He}}RT}{V} = \\frac{1.0 \\times 0.082 \\times 400}{10} = 3.28\\ \\text{atm}$.",
+      "$P_B = \\frac{n_B RT}{V} = \\frac{0.80 \\times 0.082 \\times 400}{10} = 2.62\\ \\text{atm}$."
+     ],
+     "answer": "$P_{\\text{He}} = 3.28\\ \\text{atm}$, $P_B = 2.62\\ \\text{atm}$"
+    },
+    {
+     "type": "formula",
+     "label": "Vapour density and degree of dissociation",
+     "tex": "\\alpha = \\frac{D - d}{(n - 1)d} = \\frac{M_{\\text{th}} - M_{\\text{obs}}}{(n - 1)M_{\\text{obs}}}",
+     "where": [
+      {
+       "symbol": "D",
+       "meaning": "theoretical vapour density before dissociation ($M_{\\text{th}}/2$)"
+      },
+      {
+       "symbol": "d",
+       "meaning": "observed vapour density at equilibrium ($M_{\\text{obs}}/2$)"
+      },
+      {
+       "symbol": "n",
+       "meaning": "moles of gaseous products formed per mole of gaseous reactant"
+      }
+     ],
+     "note": "For $1\\ \\text{mol}$ reactant $\\rightleftharpoons n\\ \\text{mol}$ products, total moles become $1 + (n-1)\\alpha$, so $D/d = M_{\\text{th}}/M_{\\text{obs}} = 1 + (n-1)\\alpha$."
+    }
+   ]
+  },
+  {
+   "id": "reaction-quotient-extent",
+   "title": "Extent of Reaction & Reaction Quotient (Q)",
+   "summary": "Using Kc magnitude to judge reaction extent and comparing Q with K to predict direction.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The magnitude of $K_c$ tells you **how far** a reaction proceeds before reaching equilibrium (it says nothing about how fast)."
+    },
+    {
+     "type": "panels",
+     "title": "Predicting extent of reaction from Kc",
+     "items": [
+      {
+       "title": "Large ($K_c > 10^3$)",
+       "icon": "gauge",
+       "color": "mint",
+       "points": [
+        "==Products predominate== strongly",
+        "If $K_c$ is very large, reaction goes nearly to completion"
+       ]
+      },
+      {
+       "title": "Intermediate ($10^{-3} \\le K_c \\le 10^3$)",
+       "icon": "flask",
+       "color": "sky",
+       "points": [
+        "Appreciable amounts of ==both reactants and products== coexist at equilibrium"
+       ]
+      },
+      {
+       "title": "Small ($K_c < 10^{-3}$)",
+       "icon": "atom",
+       "color": "pink",
+       "points": [
+        "==Reactants predominate== strongly",
+        "Reaction proceeds hardly at all"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Reaction quotient ($Q_c$ or $Q_p$)",
+     "text": "Has the ==exact same algebraic form as $K_c$ (or $K_p$)==, but is evaluated using instantaneous concentrations (or partial pressures) at **any** time $t$, not necessarily at equilibrium."
+    },
+    {
+     "type": "formula",
+     "label": "Reaction quotient for aA + bB ⇌ cC + dD",
+     "tex": "Q_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}",
+     "note": "Similarly, $Q_p = \\frac{P_C^c P_D^d}{P_A^a P_B^b}$. Comparing $Q$ with $K$ tells the net direction of reaction."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 170\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"reaction-quotient-extent-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#4f46e5\" /></marker><marker id=\"reaction-quotient-extent-arrow2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#db2777\" /></marker></defs><line x1=\"40\" y1=\"90\" x2=\"440\" y2=\"90\" stroke=\"#64748b\" stroke-width=\"1.5\" /><line x1=\"240\" y1=\"76\" x2=\"240\" y2=\"104\" stroke=\"#059669\" stroke-width=\"2\" /><circle cx=\"240\" cy=\"90\" r=\"5\" fill=\"#059669\" /><line x1=\"65\" y1=\"90\" x2=\"195\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"2.5\" marker-end=\"url(#reaction-quotient-extent-arrow)\" /><line x1=\"415\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"#db2777\" stroke-width=\"2.5\" marker-end=\"url(#reaction-quotient-extent-arrow2)\" /><text x=\"125\" y=\"42\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#4f46e5\">Q &lt; K</text><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reactants &#8594; Products</text><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">Q = K</text><text x=\"240\" y=\"56\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Equilibrium</text><text x=\"355\" y=\"42\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#db2777\">Q &gt; K</text><text x=\"355\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reactants &#8592; Products</text><text x=\"125\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Forward shift</text><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">No net change</text><text x=\"355\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Backward shift</text></svg>",
+     "caption": "Predicting reaction direction by comparing Q with K (NCERT Fig. 6.6).",
+     "alt": "Number line showing Q less than K shifting forward, Q equal to K at equilibrium, and Q greater than K shifting backward."
+    },
+    {
+     "type": "example",
+     "title": "Predicting direction from instantaneous molarities",
+     "question": "For $2A(g) \\rightleftharpoons B(g) + C(g)$, $K_c = 4.0\\times 10^{-3}$. At a given instant, $[A] = [B] = [C] = 1.0\\times 10^{-3}\\ \\text{M}$. Which way does the reaction proceed?",
+     "steps": [
+      "Compute $Q_c$: $$Q_c = \\frac{[B][C]}{[A]^2} = \\frac{(1.0\\times 10^{-3})(1.0\\times 10^{-3})}{(1.0\\times 10^{-3})^2} = 1.0$$",
+      "Compare with $K_c$: $Q_c = 1.0 > K_c = 4.0\\times 10^{-3}$."
+     ],
+     "answer": "The reaction proceeds in the **backward (reverse) direction** until $Q_c$ drops to $K_c$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Never compare $Q_c$ directly with $K_p$ when $\\Delta n_g \\ne 0$—match $Q_c$ with $K_c$ and $Q_p$ with $K_p$. Also, $Q \\ne K$ does **not** mean $K$ changes; $K$ stays constant at a fixed temperature while concentrations shift until $Q = K$."
+    }
+   ]
+  },
+  {
+   "id": "thermodynamics-vant-hoff",
+   "title": "Thermodynamics of Equilibrium, van 't Hoff Equation & E° Link",
+   "summary": "Gibbs energy relation to Q and K, spontaneity vs Te, van 't Hoff plots, and cell potential link.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "At constant temperature and pressure, a reaction moves spontaneously in the direction that **lowers total Gibbs energy $G$**. The slope $\\Delta_r G = (\\partial G / \\partial \\xi)_{T,P}$ becomes zero at the minimum of $G$, which is chemical equilibrium."
+    },
+    {
+     "type": "formula",
+     "label": "Gibbs energy, reaction quotient, and equilibrium constant",
+     "tex": "\\begin{gathered}\\Delta_r G = \\Delta_r G^\\circ + RT\\ln Q \\\\[4pt] \\Delta_r G^\\circ = -RT\\ln K = -2.303\\,RT\\log_{10} K \\\\[4pt] \\Delta_r G = RT\\ln\\!\\left(\\frac{Q}{K}\\right)\\end{gathered}",
+     "where": [
+      {
+       "symbol": "\\Delta_r G^\\circ",
+       "meaning": "standard Gibbs energy of reaction",
+       "unit": "$\\text{J mol}^{-1}$"
+      },
+      {
+       "symbol": "R",
+       "meaning": "gas constant, $8.314$",
+       "unit": "$\\text{J K}^{-1}\\text{mol}^{-1}$"
+      },
+      {
+       "symbol": "T",
+       "meaning": "absolute temperature",
+       "unit": "K"
+      }
+     ],
+     "note": "Sign rule: $\\Delta_r G^\\circ < 0 \\iff K > 1$ (products favoured); $\\Delta_r G^\\circ = 0 \\iff K = 1$; $\\Delta_r G^\\circ > 0 \\iff K < 1$ (reactants favoured)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"thermodynamics-vant-hoff-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"55\" y1=\"210\" x2=\"55\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#thermodynamics-vant-hoff-arrow)\" /><line x1=\"55\" y1=\"210\" x2=\"420\" y2=\"210\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#thermodynamics-vant-hoff-arrow)\" /><path d=\"M 68 44 Q 245 326 422 44\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"245\" cy=\"185\" r=\"5\" fill=\"#059669\" /><line x1=\"245\" y1=\"185\" x2=\"245\" y2=\"210\" stroke=\"#059669\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\" /><text x=\"36\" y=\"36\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">G</text><text x=\"42\" y=\"226\" font-size=\"14\" fill=\"#64748b\">O</text><text x=\"335\" y=\"234\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Extent of reaction (&#958;)</text><text x=\"72\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Reactants</text><text x=\"418\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">Products</text><text x=\"170\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">&#916;<tspan baseline-shift=\"sub\" font-size=\"14\">r</tspan>G &lt; 0</text><text x=\"170\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Spontaneous</text><text x=\"245\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">&#916;<tspan baseline-shift=\"sub\" font-size=\"14\">r</tspan>G = 0 (Eq.)</text><text x=\"320\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">&#916;<tspan baseline-shift=\"sub\" font-size=\"14\">r</tspan>G &gt; 0</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reverse spont.</text></svg>",
+     "caption": "Gibbs energy G vs extent of reaction ξ: both sides roll downhill toward equilibrium (ΔᵣG = 0).",
+     "alt": "U-shaped curve of Gibbs energy G versus extent of reaction xi with minimum at equilibrium where delta G equals zero."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "For gas-phase reactions, the thermodynamic equilibrium constant in $\\Delta_r G^\\circ = -RT\\ln K$ is ==$K_p$ expressed in bar== (standard state $1\\ \\text{bar}$). If a question asks for $K_c$, first find $K_p$ from $\\Delta_r G^\\circ$, then convert via $K_p = K_c(RT)^{\\Delta n_g}$ using $R = 0.08314\\ \\text{L bar K}^{-1}\\text{mol}^{-1}$."
+    },
+    {
+     "type": "formula",
+     "label": "Enthalpy–entropy coupling and equilibrium temperature",
+     "tex": "\\begin{gathered}\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ \\\\[4pt] T_e = \\frac{\\Delta_r H^\\circ}{\\Delta_r S^\\circ}\\end{gathered}",
+     "note": "When $\\Delta_r H^\\circ > 0$ and $\\Delta_r S^\\circ > 0$, $\\Delta_r G^\\circ < 0$ (spontaneous) for $T > T_e$. When both are negative, spontaneous for $T < T_e$. ($T_e > 0$ exists only when $\\Delta_r H^\\circ$ and $\\Delta_r S^\\circ$ share the same sign; if $\\Delta_r H^\\circ < 0$ and $\\Delta_r S^\\circ > 0$, the reaction is spontaneous at all $T$.)"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Unit mismatch trap: $\\Delta_r H^\\circ$ is usually given in **kJ mol$^{-1}$** while $\\Delta_r S^\\circ$ is in **J K$^{-1}$ mol$^{-1}$**. Convert $\\Delta_r H^\\circ$ to $\\text{J mol}^{-1}$ (multiply by $1000$) before subtracting $T\\Delta_r S^\\circ$ or dividing by $R = 8.314\\ \\text{J K}^{-1}\\text{mol}^{-1}$."
+    },
+    {
+     "type": "example",
+     "title": "Finding Kc from ΔG° (bar standard state)",
+     "question": "For $2A(g) \\rightleftharpoons A_2(g)$ at $400\\ \\text{K}$, $\\Delta_r G^\\circ = +18.3\\ \\text{kJ mol}^{-1}$. Find $K_c$ ($R = 8.314\\ \\text{J K}^{-1}\\text{mol}^{-1} = 0.083\\ \\text{L bar K}^{-1}\\text{mol}^{-1}$, $10^{-2.39} \\approx 4.07\\times 10^{-3}$).",
+     "steps": [
+      "$\\log_{10} K_p = -\\frac{\\Delta_r G^\\circ}{2.303 RT} = -\\frac{18300}{2.303 \\times 8.314 \\times 400} = -\\frac{18300}{7659} \\approx -2.39$.",
+      "$K_p = 10^{-2.39} \\approx 4.07\\times 10^{-3}\\ \\text{bar}^{-1}$.",
+      "Here $\\Delta n_g = 1 - 2 = -1$, so $K_c = K_p(RT)^{-\\Delta n_g} = K_p(RT)^1$.",
+      "$K_c = (4.07\\times 10^{-3})(0.083 \\times 400) = (4.07\\times 10^{-3})(33.2) \\approx 0.135\\ \\text{L mol}^{-1}$."
+     ],
+     "answer": "$K_c \\approx 0.135\\ \\text{M}^{-1}$"
+    },
+    {
+     "type": "formula",
+     "label": "van 't Hoff equation (temperature dependence of K)",
+     "tex": "\\begin{gathered}\\frac{d(\\ln K)}{dT} = \\frac{\\Delta_r H^\\circ}{RT^2} \\\\[4pt] \\log_{10}\\!\\left(\\frac{K_2}{K_1}\\right) = \\frac{\\Delta_r H^\\circ}{2.303\\,R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)\\end{gathered}",
+     "note": "Assumes $\\Delta_r H^\\circ$ is constant over $[T_1, T_2]$. Plotting $\\ln K$ vs $1/T$ gives a straight line with slope $-\\Delta_r H^\\circ / R$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"thermodynamics-vant-hoff-arrow2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"65\" y1=\"205\" x2=\"65\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#thermodynamics-vant-hoff-arrow2)\" /><line x1=\"65\" y1=\"205\" x2=\"420\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#thermodynamics-vant-hoff-arrow2)\" /><line x1=\"95\" y1=\"60\" x2=\"385\" y2=\"175\" stroke=\"#db2777\" stroke-width=\"2.5\" /><line x1=\"95\" y1=\"175\" x2=\"385\" y2=\"60\" stroke=\"#0284c7\" stroke-width=\"2.5\" /><text x=\"32\" y=\"38\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">ln K</text><text x=\"48\" y=\"222\" font-size=\"14\" fill=\"#64748b\">O</text><text x=\"375\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">1/T (K&#8315;&#185;)</text><text x=\"255\" y=\"54\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0284c7\">Exothermic (&#916;H&#176; &lt; 0)</text><text x=\"305\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">Endothermic (&#916;H&#176; &gt; 0)</text></svg>",
+     "caption": "van 't Hoff plots: ln K vs 1/T has a positive slope for exothermic reactions and a negative slope for endothermic reactions.",
+     "alt": "Graph of ln K versus 1/T showing a rising straight line for exothermic reactions and a falling straight line for endothermic reactions."
+    },
+    {
+     "type": "example",
+     "title": "van 't Hoff equation and ΔG° at two temperatures",
+     "question": "For a reaction, $K_1 = 10$ at $T_1 = 300\\ \\text{K}$ and $K_2 = 100$ at $T_2 = 400\\ \\text{K}$. Find $\\Delta_r H^\\circ$ and $\\Delta_r G^\\circ$ at $300\\ \\text{K}$ ($R = 8.314\\ \\text{J K}^{-1}\\text{mol}^{-1}$).",
+     "steps": [
+      "$\\log_{10}(100/10) = 1 = \\frac{\\Delta_r H^\\circ}{2.303 \\times 8.314}\\left(\\frac{1}{300} - \\frac{1}{400}\\right) = \\frac{\\Delta_r H^\\circ}{19.15}\\left(\\frac{1}{1200}\\right)$.",
+      "$\\Delta_r H^\\circ = 19.15 \\times 1200 \\approx 22980\\ \\text{J mol}^{-1} \\approx 23.0\\ \\text{kJ mol}^{-1}$.",
+      "At $300\\ \\text{K}$: $\\Delta_r G^\\circ(300) = -2.303 \\times 8.314 \\times 300 \\times \\log_{10}(10) \\approx -5744\\ \\text{J mol}^{-1} \\approx -5.74\\ \\text{kJ mol}^{-1}$."
+     ],
+     "answer": "$\\Delta_r H^\\circ \\approx +23.0\\ \\text{kJ mol}^{-1}$, $\\Delta_r G^\\circ(300\\ \\text{K}) \\approx -5.74\\ \\text{kJ mol}^{-1}$"
+    },
+    {
+     "type": "formula",
+     "label": "Electrochemical cell potential and equilibrium constant",
+     "tex": "\\begin{gathered}\\Delta_r G^\\circ = -nFE^\\circ_{\\text{cell}} = -RT\\ln K \\\\[4pt] E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log_{10} K\\quad (\\text{at } 298\\ \\text{K})\\end{gathered}",
+     "where": [
+      {
+       "symbol": "n",
+       "meaning": "moles of electrons transferred in the balanced redox equation"
+      },
+      {
+       "symbol": "F",
+       "meaning": "Faraday constant, $96487\\ \\text{C mol}^{-1}$"
+      },
+      {
+       "symbol": "E^\\circ_{\\text{cell}}",
+       "meaning": "standard cell EMF ($E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$)",
+       "unit": "V"
+      }
+     ],
+     "note": "Always balance the redox equation first to get the exact $n$ (e.g. $2\\text{MnO}_4^- + 5\\text{H}_2\\text{C}_2\\text{O}_4 + 6\\text{H}^+ \\rightleftharpoons 2\\text{Mn}^{2+} + 10\\text{CO}_2 + 8\\text{H}_2\\text{O}$ has $n = 10$)."
+    }
+   ]
+  },
+  {
+   "id": "le-chateliers-principle",
+   "title": "Le Chatelier's Principle & Factors Affecting Equilibrium",
+   "summary": "How concentration, pressure, inert gas, temperature, and catalysts affect Q, K, and yield.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Le Chatelier's principle",
+     "text": "A change in any of the factors that determine the equilibrium conditions of a system will cause the system to ==shift in such a manner so as to reduce or counteract the effect of the change==."
+    },
+    {
+     "type": "text",
+     "text": "Every shift follows directly from comparing $Q$ and $K$. Adding or removing species, or changing volume, alters $Q$ while $K$ stays fixed, so the reaction shifts until $Q = K$ again. Changing **temperature** alters $K$ itself."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Concentration change**: Adding a reactant (or removing a product) makes $Q < K$, shifting ==forward==. Adding or removing a **pure solid or pure liquid** (e.g. $\\text{Fe}_2\\text{O}_3(s)$ or $\\text{Fe}(l)$ in a blast furnace) does **not** change its active mass ($1$), so there is **no shift**.",
+      "**NCERT tests**: In $\\text{Fe}^{3+}(\\text{yellow}) + \\text{SCN}^- \\rightleftharpoons [\\text{Fe(SCN)}]^{2+}(\\text{deep red})$, adding $\\text{FeCl}_3$ or $\\text{KSCN}$ deepens the red colour; adding oxalic acid removes $\\text{Fe}^{3+}$ as $[\\text{Fe(C}_2\\text{O}_4)_3]^{3-}$ (or adding $\\text{HgCl}_2$ removes $\\text{SCN}^-$ as $[\\text{Hg(SCN)}_4]^{2-}$) and fades it. For chromate–dichromate, $\\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O} \\rightleftharpoons 2\\text{CrO}_4^{2-} + 2\\text{H}^+$: adding alkali ($\\text{OH}^-$) consumes $\\text{H}^+$ and shifts **right** (yellow); adding acid shifts **left** (orange). Similarly, $3\\text{MnO}_4^{2-} + 4\\text{H}^+ \\rightleftharpoons 2\\text{MnO}_4^- + \\text{MnO}_2 + 2\\text{H}_2\\text{O}$ (or $3\\text{MnO}_4^{2-} + 2\\text{H}_2\\text{O} \\rightleftharpoons 2\\text{MnO}_4^- + \\text{MnO}_2 + 4\\text{OH}^-$) shifts forward when $\\text{OH}^-$ is removed by adding acid or passing $\\text{CO}_2$.",
+      "**Pressure / volume change**: Increasing $P$ (decreasing $V$) increases all gas concentrations immediately and shifts toward ==fewer moles of gas== (no shift if $\\Delta n_g = 0$). Even after the shift, the concentrations of **all** gaseous reactants and products remain higher than before compression.",
+      "**Inert gas addition**: (a) At **constant $V$**, partial pressures and molarities of reacting gases are unchanged ($Q = K$), so **no shift**. (b) At **constant $P$**, total volume increases, partial pressures drop, and equilibrium shifts toward **more moles of gas** (no shift if $\\Delta n_g = 0$).",
+      "**Temperature change**: The ==only factor that changes $K$==. Raising $T$ favours **endothermic** reactions ($\\Delta H > 0$, $K$ increases) and disfavours **exothermic** reactions ($\\Delta H < 0$, $K$ decreases). In $2\\text{NO}_2(\\text{brown}) \\rightleftharpoons \\text{N}_2\\text{O}_4(\\text{colourless})$ ($\\Delta H < 0$), cooling fades the brown colour. In $[\\text{Co(H}_2\\text{O)}_6]^{2+}(\\text{pink}) + 4\\text{Cl}^- \\rightleftharpoons [\\text{CoCl}_4]^{2-}(\\text{blue}) + 6\\text{H}_2\\text{O}$ ($\\Delta H > 0$), heating turns the solution blue and cooling turns it pink.",
+      "**Catalyst**: Lowers the activation energy $E_a$ of ==both forward and reverse reactions equally==. It speeds up reaching equilibrium, but does **not** alter $K$ or equilibrium composition (true for both homogeneous and heterogeneous catalysts)."
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"le-chateliers-principle-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"25\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#le-chateliers-principle-arrow)\" /><line x1=\"55\" y1=\"215\" x2=\"425\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1.5\" marker-end=\"url(#le-chateliers-principle-arrow)\" /><line x1=\"75\" y1=\"155\" x2=\"140\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"330\" y1=\"185\" x2=\"405\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\" /><line x1=\"140\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4,4\" /><path d=\"M 140 155 C 185 155, 200 45, 235 45 C 270 45, 285 185, 330 185\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><path d=\"M 140 155 C 185 155, 205 100, 235 100 C 265 100, 285 185, 330 185\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\" /><text x=\"36\" y=\"38\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">PE</text><text x=\"335\" y=\"236\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reaction coordinate</text><text x=\"107\" y=\"144\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Reactants</text><text x=\"368\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">Products</text><text x=\"235\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#4f46e5\">Uncatalysed (higher E<tspan baseline-shift=\"sub\" font-size=\"14\">a</tspan>)</text><line x1=\"256\" y1=\"104\" x2=\"326\" y2=\"102\" stroke=\"#059669\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" /><text x=\"375\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">Catalysed</text><text x=\"375\" y=\"114\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">(lower E<tspan baseline-shift=\"sub\" font-size=\"14\">a</tspan>)</text><text x=\"368\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">&#916;H unchanged</text></svg>",
+     "caption": "A catalyst lowers both forward and reverse activation energies equally without changing ΔH or K.",
+     "alt": "Potential energy profile showing uncatalysed peak higher than catalysed dashed peak, with identical reactant and product levels."
+    },
+    {
+     "type": "table",
+     "caption": "Summary of factors affecting chemical equilibrium",
+     "head": [
+      "Change applied",
+      "Effect on $Q$",
+      "Effect on $K$",
+      "Direction of shift"
+     ],
+     "rows": [
+      [
+       "Add reactant / remove product",
+       "$Q$ decreases",
+       "No change",
+       "Forward"
+      ],
+      [
+       "Increase $P$ (decrease $V$)",
+       "Changes if $\\Delta n_g \\ne 0$",
+       "No change",
+       "Toward fewer gas mol"
+      ],
+      [
+       "Inert gas at constant $V$",
+       "No change",
+       "No change",
+       "No shift"
+      ],
+      [
+       "Inert gas at constant $P$",
+       "Changes if $\\Delta n_g \\ne 0$",
+       "No change",
+       "Toward more gas mol"
+      ],
+      [
+       "Increase temperature $T$",
+       "No instant change",
+       "Increases if $\\Delta H > 0$",
+       "Endothermic direction"
+      ],
+      [
+       "Add catalyst",
+       "No change",
+       "No change",
+       "No shift (faster eq.)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Industrial conditions** balance yield (thermodynamics) with rate (kinetics): **Haber's process** ($\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$, $\\Delta H = -92.4\\ \\text{kJ mol}^{-1}$) uses $\\sim 200\\ \\text{atm}$, $\\sim 700\\ \\text{K}$, and an iron catalyst; **Contact process** ($2\\text{SO}_2 + \\text{O}_2 \\rightleftharpoons 2\\text{SO}_3$, $\\Delta H < 0$) uses excess $\\text{O}_2$, $\\sim 2\\ \\text{bar}$, $\\sim 720\\ \\text{K}$, and $\\text{V}_2\\text{O}_5$ catalyst."
+    },
+    {
+     "type": "example",
+     "title": "Applying Le Chatelier's principle to pressure and inert gas",
+     "question": "For $\\text{CO}(g) + 3\\text{H}_2(g) \\rightleftharpoons \\text{CH}_4(g) + \\text{H}_2\\text{O}(g)$, what happens if (a) pressure is doubled by halving volume at constant $T$, and (b) $\\text{Xe}$ gas is added at constant $T$ and $P$?",
+     "steps": [
+      "Here $\\Delta n_g = (1 + 1) - (1 + 3) = -2$.",
+      "(a) Halving $V$ doubles all concentrations immediately; since $\\Delta n_g = -2 < 0$, $Q_c = \\frac{[\\text{CH}_4][\\text{H}_2\\text{O}]}{[\\text{CO}][\\text{H}_2]^3}$ drops by a factor of $2^2 = 4$, so $Q_c < K_c$ and equilibrium shifts **forward**. All equilibrium concentrations remain higher than before compression, and $K_c$ is unchanged.",
+      "(b) Adding $\\text{Xe}$ at constant $T$ and $P$ increases total volume $V$, lowering all partial pressures and shifting equilibrium toward **more moles of gas** (backward)."
+     ],
+     "answer": "(a) Forward shift, all concentrations increase, $K_c$ unchanged; (b) Backward shift."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Common misconceptions: (1) adding an inert gas at **constant volume** does **not** shift equilibrium; (2) increasing pressure by pumping in $\\text{N}_2$ at constant $V$ (for a reaction not involving $\\text{N}_2$) also causes **no shift**; (3) a catalyst **never** increases equilibrium yield."
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-acid-base-theories",
+   "title": "Electrolytes & Acid–Base Theories",
+   "summary": "Faraday's electrolyte classes and the Arrhenius, Brønsted–Lowry, and Lewis acid–base concepts.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Michael Faraday classified substances based on whether their aqueous solutions conduct electricity. Substances that produce ions in water are **electrolytes**, while those that dissolve as neutral molecules are **non-electrolytes**."
+    },
+    {
+     "type": "panels",
+     "title": "Faraday's classification",
+     "items": [
+      {
+       "title": "Non-electrolytes",
+       "points": [
+        "Do not ionise in water ($\\alpha = 0$); non-conducting",
+        "Examples: sugar, urea, glucose"
+       ],
+       "icon": "droplet",
+       "color": "sky"
+      },
+      {
+       "title": "Strong electrolytes",
+       "points": [
+        "Almost completely ionised ($\\alpha \\approx 1$)",
+        "Examples: $\\text{HCl}$, $\\text{HNO}_3$, $\\text{NaOH}$, $\\text{NaCl}$"
+       ],
+       "icon": "zap",
+       "color": "mint"
+      },
+      {
+       "title": "Weak electrolytes",
+       "points": [
+        "Partially ionised ($\\alpha \\ll 1$); ions and molecules in equilibrium",
+        "Examples: $\\text{CH}_3\\text{COOH}$, $\\text{NH}_4\\text{OH}$, $\\text{HCN}$"
+       ],
+       "icon": "flask",
+       "color": "peach"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Arrhenius concept",
+     "text": "An **acid** dissociates in water to give $\\text{H}^+$ ions (hydrated as $\\text{H}_3\\text{O}^+$), and a **base** produces $\\text{OH}^-$ ions in aqueous solution."
+    },
+    {
+     "type": "text",
+     "text": "The Arrhenius model applies ==only to aqueous solutions==. It cannot explain why $\\text{NH}_3$ or $\\text{Na}_2\\text{CO}_3$ behave as bases without $\\text{OH}^-$, or why $\\text{BF}_3$ and $\\text{CO}_2$ act as acids without $\\text{H}^+$."
+    },
+    {
+     "type": "definition",
+     "term": "Brønsted–Lowry concept",
+     "text": "A **Brønsted acid** is a ==proton ($\\text{H}^+$) donor== and a **Brønsted base** is a ==proton ($\\text{H}^+$) acceptor==."
+    },
+    {
+     "type": "text",
+     "text": "Every proton-transfer reaction forms two **conjugate acid–base pairs** that differ by **one $\\text{H}^+$**. Removing $\\text{H}^+$ from an acid gives its **conjugate base**; adding $\\text{H}^+$ to a base gives its **conjugate acid**."
+    },
+    {
+     "type": "formula",
+     "label": "Conjugate acid–base relation",
+     "tex": "\\text{Acid} \\xrightleftharpoons[+\\text{H}^+]{-\\text{H}^+} \\text{Conjugate Base}",
+     "note": "Inverse strength rule: a **stronger acid** has a **weaker conjugate base** (and vice versa). Since acid strength follows $\\text{HCl} > \\text{CH}_3\\text{COOH} > \\text{H}_2\\text{O} > \\text{ROH}$, conjugate base strength follows $\\text{RO}^- > \\text{OH}^- > \\text{CH}_3\\text{COO}^- > \\text{Cl}^-$."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Amphiprotic species",
+      "points": [
+       "Can both **donate** and **accept** $\\text{H}^+$",
+       "Have at least one ionisable $\\text{H}$ and a lone pair",
+       "Examples: $\\text{H}_2\\text{O}$, $\\text{HCO}_3^-$, $\\text{HSO}_4^-$, $\\text{H}_2\\text{PO}_4^-$, $\\text{HPO}_4^{2-}$, $\\text{HS}^-$"
+      ]
+     },
+     "right": {
+      "title": "Non-amphiprotic (single-role)",
+      "points": [
+       "**Only acid** (no lone pair to accept $\\text{H}^+$): $\\text{NH}_4^+$, $\\text{H}_3\\text{O}^+$",
+       "**Only base** (no ionisable $\\text{H}$ to donate): $\\text{CO}_3^{2-}$, $\\text{SO}_4^{2-}$, $\\text{PO}_4^{3-}$",
+       "Cannot act as both Brønsted acid and base"
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "term": "Lewis concept",
+     "text": "A **Lewis acid** is an ==electron-pair acceptor==, and a **Lewis base** is an ==electron-pair donor==."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Lewis acids**: electron-deficient molecules ($\\text{BF}_3$, $\\text{AlCl}_3$, $\\text{BeCl}_2$, $\\text{FeCl}_3$), cations ($\\text{H}^+$, $\\text{Ag}^+$, $\\text{Co}^{3+}$), and molecules with vacant d-orbitals or polarised multiple bonds ($\\text{SiF}_4$, $\\text{CO}_2$).",
+      "**Lewis bases**: neutral molecules or anions with a lone pair ($\\text{NH}_3$, $\\text{H}_2\\text{O}$, $\\text{OH}^-$, $\\text{CN}^-$, $\\text{Cl}^-$, $\\text{CO}$).",
+      "**Cannot act as a Lewis base**: species with no available lone pair on the central atom, such as $\\text{BF}_3$ (incomplete octet), $\\text{CH}_4$ (no lone pair), and $\\text{NH}_4^+$ (lone pair already coordinated to $\\text{H}^+$)."
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Boron trihalide Lewis acid order",
+     "text": "Lewis acid strength follows ==$\\text{BI}_3 > \\text{BBr}_3 > \\text{BCl}_3 > \\text{BF}_3$==. In $\\text{BF}_3$, strong $2\\text{p}\\text{–}2\\text{p}$ **back-bonding** from filled $\\text{F}$ orbitals into the vacant $2\\text{p}$ orbital of $\\text{B}$ reduces its electron deficiency. Orbital overlap weakens down the group ($2\\text{p}\\text{–}3\\text{p}$ to $2\\text{p}\\text{–}5\\text{p}$), making $\\text{BI}_3$ the strongest Lewis acid."
+    },
+    {
+     "type": "mnemonic",
+     "title": "Boron trihalide Lewis acidity",
+     "key": "Big Ions Beat Fluorine",
+     "expansion": "**B**I₃ > **B**Br₃ > **B**Cl₃ > **B**F₃ — bigger halide means weaker $\\text{p}\\pi\\text{–p}\\pi$ back-bonding and stronger Lewis acidity.",
+     "color": "lilac"
+    },
+    {
+     "type": "table",
+     "caption": "Comparison of the three acid–base theories",
+     "head": [
+      "Theory",
+      "Acid",
+      "Base",
+      "Key scope"
+     ],
+     "rows": [
+      [
+       "Arrhenius",
+       "Produces $\\text{H}^+$",
+       "Produces $\\text{OH}^-$",
+       "Aqueous only"
+      ],
+      [
+       "Brønsted–Lowry",
+       "Donates $\\text{H}^+$",
+       "Accepts $\\text{H}^+$",
+       "Any proton-transfer solvent"
+      ],
+      [
+       "Lewis",
+       "Accepts $e^-$ pair",
+       "Donates $e^-$ pair",
+       "Broadest; no $\\text{H}^+$ needed"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. Do not confuse the conjugate acid of $\\text{H}_2\\text{PO}_4^-$ ($\\text{H}_3\\text{PO}_4$) with its conjugate base ($\\text{HPO}_4^{2-}$).\n2. Do not rank $\\text{BF}_3 > \\text{BCl}_3$ by electronegativity — back-bonding reverses the order.\n3. Water acting as an acid with $\\text{NH}_3$ and as a base with $\\text{H}_2\\text{S}$ shows its amphoteric nature under the **Brønsted–Lowry** concept, not the Lewis concept."
+    },
+    {
+     "type": "example",
+     "title": "Conjugate pairs and amphiprotic behaviour",
+     "question": "(a) Write the conjugate bases of $\\text{H}_2\\text{O}$ and $\\text{HF}$. (b) In which reaction does $\\text{H}_2\\text{PO}_4^-$ act as a Brønsted acid?\\n(i) $\\text{H}_3\\text{PO}_4 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_3\\text{O}^+ + \\text{H}_2\\text{PO}_4^-$\\n(ii) $\\text{H}_2\\text{PO}_4^- + \\text{H}_2\\text{O} \\rightarrow \\text{HPO}_4^{2-} + \\text{H}_3\\text{O}^+$\\n(iii) $\\text{H}_2\\text{PO}_4^- + \\text{OH}^- \\rightarrow \\text{H}_3\\text{PO}_4 + \\text{O}^{2-}$",
+     "steps": [
+      "(a) Remove one $\\text{H}^+$: $\\text{H}_2\\text{O} \\rightarrow \\text{OH}^-$ and $\\text{HF} \\rightarrow \\text{F}^-$.",
+      "(b) In (i), $\\text{H}_2\\text{PO}_4^-$ is formed as a product (conjugate base of $\\text{H}_3\\text{PO}_4$).",
+      "In (ii), $\\text{H}_2\\text{PO}_4^-$ loses $\\text{H}^+$ to form $\\text{HPO}_4^{2-}$, so it acts as a Brønsted **acid**.",
+      "In (iii), $\\text{H}_2\\text{PO}_4^-$ gains $\\text{H}^+$ to form $\\text{H}_3\\text{PO}_4$, so it acts as a base."
+     ],
+     "answer": "(a) $\\text{OH}^-$ and $\\text{F}^-$; (b) reaction (ii) only."
+    }
+   ]
+  },
+  {
+   "id": "water-autoionization-ph-scale",
+   "title": "Auto-ionization of Water, Kw, pH Scale & Strong Acid/Base Mixing",
+   "summary": "Self-ionisation of water, temperature dependence of Kw, the pH scale, dilution traps, and strong acid–base mixing.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Pure water undergoes slight **self-ionisation** (auto-ionisation), acting as both a Brønsted acid and a Brønsted base:"
+    },
+    {
+     "type": "formula",
+     "label": "Ionic product of water",
+     "tex": "\\begin{gathered}2\\text{H}_2\\text{O}(\\text{l}) \\rightleftharpoons \\text{H}_3\\text{O}^+(\\text{aq}) + \\text{OH}^-(\\text{aq}) \\\\[4pt] K_w = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 1.0 \\times 10^{-14}\\ \\text{M}^2\\ (298\\ \\text{K})\\end{gathered}",
+     "note": "At $298\\ \\text{K}$, $pK_w = -\\log_{10} K_w = 14$, and in pure water $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = 1.0 \\times 10^{-7}\\ \\text{M}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Temperature dependence of Kw",
+     "text": "Auto-ionisation of water is ==endothermic== ($\\Delta H^\\circ > 0$). Increasing temperature shifts the equilibrium forward, so **$K_w$ increases** and **$pK_w$ decreases**. Since $[\\text{H}^+] = [\\text{OH}^-]$ still holds, neutral $\\text{pH} = \\frac{1}{2} pK_w$ drops below $7$ above $25^\\circ\\text{C}$ — hot pure water is **still neutral**, never acidic."
+    },
+    {
+     "type": "definition",
+     "term": "pH and pOH",
+     "text": "The **pH** of a solution is the negative base-10 logarithm of hydrogen-ion activity (approximated by molarity $[\\text{H}^+]$ in dilute solutions)."
+    },
+    {
+     "type": "formula",
+     "label": "pH relations",
+     "tex": "\\begin{gathered}\\text{pH} = -\\log_{10}[\\text{H}^+] \\\\[4pt] \\text{pOH} = -\\log_{10}[\\text{OH}^-] \\\\[4pt] \\text{pH} + \\text{pOH} = pK_w\\end{gathered}",
+     "note": "Changing $[\\text{H}^+]$ by a factor of $10^n$ shifts $\\text{pH}$ by $-n$. Experimentally, pH is measured using a pH meter or a $\\text{Pt},\\text{H}_2|\\text{H}^+$ half-cell via the Nernst equation ($E = -0.0591\\,\\text{pH}$ at $298\\ \\text{K}$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 500 210\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"water-autoionization-ph-scale-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#db2777\" /><stop offset=\"50%\" stop-color=\"#059669\" /><stop offset=\"100%\" stop-color=\"#4f46e5\" /></linearGradient></defs><text x=\"250\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">pH Scale at 298 K (Kw = 10⁻¹⁴)</text><rect x=\"30\" y=\"90\" width=\"440\" height=\"16\" rx=\"4\" fill=\"url(#water-autoionization-ph-scale-grad)\" /><line x1=\"30\" y1=\"86\" x2=\"30\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"30\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">0</text><line x1=\"93\" y1=\"86\" x2=\"93\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"93\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">2</text><line x1=\"156\" y1=\"86\" x2=\"156\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"156\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">4</text><line x1=\"250\" y1=\"82\" x2=\"250\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"2\" /><text x=\"250\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#059669\">7</text><line x1=\"344\" y1=\"86\" x2=\"344\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"344\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">10</text><line x1=\"407\" y1=\"86\" x2=\"407\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"407\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">12</text><line x1=\"470\" y1=\"86\" x2=\"470\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"470\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">14</text><line x1=\"68\" y1=\"90\" x2=\"68\" y2=\"56\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"68\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">1.2 Gastric</text><line x1=\"99\" y1=\"90\" x2=\"99\" y2=\"76\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"124\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">2.2 Lemon</text><line x1=\"206\" y1=\"90\" x2=\"206\" y2=\"52\" stroke=\"#d97706\" stroke-width=\"1.5\" /><text x=\"206\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" fill=\"#d97706\">5.6 Rain (CO₂)</text><line x1=\"263\" y1=\"90\" x2=\"263\" y2=\"74\" stroke=\"#059669\" stroke-width=\"1.5\" /><text x=\"302\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">7.4 Blood</text><line x1=\"470\" y1=\"90\" x2=\"470\" y2=\"52\" stroke=\"#4f46e5\" stroke-width=\"1.5\" /><text x=\"470\" y=\"46\" text-anchor=\"end\" font-size=\"14\" fill=\"#4f46e5\">14 (1 M NaOH)</text><text x=\"125\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Acidic ([H⁺] &gt; [OH⁻])</text><text x=\"250\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#059669\">Neutral</text><text x=\"375\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4f46e5\">Basic ([OH⁻] &gt; [H⁺])</text><text x=\"30\" y=\"188\" font-size=\"14\" fill=\"#64748b\">[H⁺] = 10⁰</text><text x=\"250\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" fill=\"#64748b\">[H⁺] = [OH⁻] = 10⁻⁷ M</text><text x=\"470\" y=\"188\" text-anchor=\"end\" font-size=\"14\" fill=\"#64748b\">[H⁺] = 10⁻¹⁴</text></svg>",
+     "caption": "The pH scale at 298 K with representative NCERT Table 6.5 solutions and normal (slightly acidic) rainwater (pH ≈ 5.6 due to dissolved CO₂).",
+     "alt": "Horizontal pH scale from 0 to 14 at 298 K marking gastric juice, lemon juice, rainwater, pure water, blood, and 1 M NaOH."
+    },
+    {
+     "type": "text",
+     "text": "When diluting a strong acid or base, $M_1 V_1 = M_2 V_2$ holds as long as the solute concentration $C > 10^{-6}\\ \\text{M}$. For **very dilute** solutions ($C \\le 10^{-6}\\ \\text{M}$), water's own $\\text{H}^+$ ($10^{-7}\\ \\text{M}$) cannot be ignored."
+    },
+    {
+     "type": "formula",
+     "label": "Exact charge balance for very dilute strong acid",
+     "tex": "[\\text{H}^+]^2 - C[\\text{H}^+] - K_w = 0",
+     "note": "For $10^{-8}\\ \\text{M}\\ \\text{HCl}$, solving gives $[\\text{H}^+] \\approx 1.05 \\times 10^{-7}\\ \\text{M}$ and ==$\\text{pH} \\approx 6.98$==. An acid solution at $298\\ \\text{K}$ can **never** have $\\text{pH} > 7$."
+    },
+    {
+     "type": "formula",
+     "label": "Mixing strong acids and strong bases",
+     "tex": "N_{\\text{net}} = \\frac{\\left|\\sum N_a V_a - \\sum N_b V_b\\right|}{V_{\\text{total}}}",
+     "where": [
+      {
+       "symbol": "N",
+       "meaning": "normality ($n\\text{-factor} \\times M$)",
+       "unit": "eq L⁻¹"
+      },
+      {
+       "symbol": "V_{\\text{total}}",
+       "meaning": "sum of all mixed volumes",
+       "unit": "L or mL"
+      }
+     ],
+     "note": "Remember $n = 2$ for $\\text{H}_2\\text{SO}_4$ and $\\text{Ca(OH)}_2$. If $\\sum N_a V_a > \\sum N_b V_b$, $[\\text{H}^+] = N_{\\text{net}}$; if $\\sum N_b V_b > \\sum N_a V_a$, $[\\text{OH}^-] = N_{\\text{net}}$. At exact neutralisation, $n_a M_a V_a = n_b M_b V_b$."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. Never report $\\text{pH} = 8$ for $10^{-8}\\ \\text{M}\\ \\text{HCl}$.\n2. Always multiply molarity by $n = 2$ for $\\text{H}_2\\text{SO}_4$ and $\\text{Ca(OH)}_2$ when counting equivalents.\n3. Never forget to divide by the **total** volume $V_1 + V_2$ after mixing."
+    },
+    {
+     "type": "example",
+     "title": "Neutral pH at 100 °C and dilution",
+     "question": "(a) At $100^\\circ\\text{C}$, $K_w$ is $55$ times its value at $25^\\circ\\text{C}$ ($\\log 55 = 1.74$). Find the pH of a neutral solution. (b) How much water must be added to $1\\ \\text{L}$ of $\\text{pH}\\ 1\\ \\text{HCl}$ to make $\\text{pH}\\ 2$?",
+     "steps": [
+      "(a) $K_w = 55 \\times 10^{-14} \\implies pK_w = 14 - \\log 55 = 14 - 1.74 = 12.26$.",
+      "For a neutral solution, $\\text{pH} = \\frac{1}{2} pK_w = 12.26/2 = 6.13$.",
+      "(b) Initial $[\\text{H}^+] = 0.1\\ \\text{M}$, final $[\\text{H}^+] = 0.01\\ \\text{M}$. By $M_1 V_1 = M_2 V_2$: $0.1 \\times 1 = 0.01 \\times V_2 \\implies V_2 = 10\\ \\text{L}$.",
+      "Water to add $= V_2 - V_1 = 10 - 1 = 9\\ \\text{L}$."
+     ],
+     "answer": "(a) $\\text{pH} = 6.13$; (b) $9\\ \\text{L}$ of water."
+    },
+    {
+     "type": "example",
+     "title": "Mixing strong acids and neutralisation",
+     "question": "(a) $600\\ \\text{mL}$ of $0.01\\ \\text{M}\\ \\text{HCl}$ is mixed with $400\\ \\text{mL}$ of $0.01\\ \\text{M}\\ \\text{H}_2\\text{SO}_4$. Find the pH ($\\log 2 = 0.30$, $\\log 7 = 0.84$). (b) $10\\ \\text{mL}$ of $0.1\\ \\text{M}$ acid A neutralises $30\\ \\text{mL}$ of $0.05\\ \\text{M}\\ \\text{M(OH)}_2$. Find the basicity of acid A.",
+     "steps": [
+      "(a) $\\text{meq}(\\text{H}^+) = (1 \\times 0.01 \\times 600) + (2 \\times 0.01 \\times 400) = 6 + 8 = 14\\ \\text{meq}$.",
+      "$V_{\\text{total}} = 600 + 400 = 1000\\ \\text{mL}$, so $[\\text{H}^+] = 14/1000 = 1.4 \\times 10^{-2}\\ \\text{M}$.",
+      "$\\text{pH} = 2 - \\log(1.4) = 2 - (\\log 7 + \\log 2 - 1) = 2 - 0.14 = 1.86$.",
+      "(b) At neutralisation, $n_a M_a V_a = n_b M_b V_b \\implies n_a \\times 0.1 \\times 10 = 2 \\times 0.05 \\times 30 \\implies n_a = 3$."
+     ],
+     "answer": "(a) $\\text{pH} = 1.86$ ($186 \\times 10^{-2}$); (b) basicity $= 3$."
+    }
+   ]
+  },
+  {
+   "id": "weak-acids-bases-ostwald",
+   "title": "Weak Acids, Weak Bases & Ostwald's Dilution Law",
+   "summary": "Ionisation constants Ka and Kb, Ostwald's dilution law, exact quadratic vs small-α limits, and H–A acid strength trends.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Weak acids ($\\text{HA}$) and weak bases ($\\text{BOH}$) ionise only partially in water. Their equilibrium constants are the **acid ionisation constant ($K_a$)** and **base ionisation constant ($K_b$)**, with $pK_a = -\\log_{10} K_a$ and $pK_b = -\\log_{10} K_b$."
+    },
+    {
+     "type": "formula",
+     "label": "Ostwald's dilution law",
+     "tex": "\\begin{gathered}K_a = \\frac{c\\alpha^2}{1 - \\alpha} \\\\[4pt] K_b = \\frac{c\\alpha^2}{1 - \\alpha}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "c",
+       "meaning": "initial molar concentration",
+       "unit": "M"
+      },
+      {
+       "symbol": "\\alpha",
+       "meaning": "degree of dissociation",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "As $c \\to 0$ (infinite dilution), $\\alpha \\to 1$."
+    },
+    {
+     "type": "text",
+     "text": "When $\\alpha \\le 0.05$ (satisfied when $c/K_a \\ge 400$), $1 - \\alpha \\approx 1$, giving the ==small-$\\alpha$ approximation==. If $\\alpha > 0.05$ (high dilution or moderately strong weak acid), solve the exact quadratic $c\\alpha^2 + K_a\\alpha - K_a = 0$."
+    },
+    {
+     "type": "formula",
+     "label": "Weak acid and base pH (small α)",
+     "tex": "\\begin{gathered}\\alpha = \\sqrt{\\frac{K_a}{c}}, \\quad [\\text{H}^+] = \\sqrt{K_a c} \\\\[4pt] \\text{pH} = \\frac{1}{2}(pK_a - \\log_{10} c) \\\\[4pt] \\text{pOH} = \\frac{1}{2}(pK_b - \\log_{10} c)\\end{gathered}",
+     "note": "For any weak acid $\\text{HA}$ with degree of dissociation $\\alpha$, $K_a = [\\text{H}^+]\\frac{\\alpha}{1-\\alpha}$, so ==$\\text{pH} - pK_a = \\log_{10}\\left(\\frac{\\alpha}{1 - \\alpha}\\right)$== holds **without** any approximation."
+    },
+    {
+     "type": "formula",
+     "label": "General weak electrolyte AxBy",
+     "tex": "\\begin{gathered}K = \\frac{x^x y^y c^{x+y-1}\\alpha^{x+y}}{1 - \\alpha} \\\\[4pt] \\alpha_{\\text{conc}} \\approx \\left(\\frac{K}{x^x y^y c^{x+y-1}}\\right)^{\\frac{1}{x+y}}\\end{gathered}",
+     "note": "For $\\text{A}_2\\text{B}_3$ ($x=2, y=3$) in concentrated solution ($1-\\alpha \\approx 1$): $x^x y^y = 2^2 \\cdot 3^3 = 108$, so $\\alpha = \\left(\\frac{K}{108 c^4}\\right)^{1/5}$."
+    },
+    {
+     "type": "formula",
+     "label": "Conjugate acid–base relation",
+     "tex": "\\begin{gathered}K_a \\cdot K_b = K_w \\\\[4pt] pK_a + pK_b = pK_w = 14\\ (298\\ \\text{K})\\end{gathered}",
+     "note": "Here $K_a$ is for the acid and $K_b$ is for its **conjugate base** (or $K_b$ for a base and $K_a$ for its conjugate acid)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Acid strength across a period",
+      "points": [
+       "Controlled by **electronegativity** (bond polarity)",
+       "$\\text{CH}_4 < \\text{NH}_3 < \\text{H}_2\\text{O} < \\text{HF}$"
+      ]
+     },
+     "right": {
+      "title": "Acid strength down a group",
+      "points": [
+       "Controlled by **bond strength** (atomic size of $\\text{A}$)",
+       "$\\text{HF} < \\text{HCl} < \\text{HBr} < \\text{HI}$",
+       "$\\text{H}_2\\text{O} < \\text{H}_2\\text{S} < \\text{H}_2\\text{Se} < \\text{H}_2\\text{Te}$"
+      ]
+     }
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not apply $[\\text{H}^+] = \\sqrt{K_a c}$ at very high dilution when $\\alpha > 0.05$. Use the exact relation $c = \\dfrac{[\\text{H}^+]^2 + K_a[\\text{H}^+]}{K_a}$ (and include water's $[\\text{OH}^-]$ if $\\text{pH}$ approaches $7$)."
+    },
+    {
+     "type": "example",
+     "title": "Ka and pH from degree of dissociation",
+     "question": "(a) A $0.1\\ \\text{M}$ weak acid $\\text{HA}$ is $1\\%$ dissociated. Find $K_a$. (b) Find the pH of $0.2\\ \\text{M}$ butyric acid ($K_a = 2 \\times 10^{-5}$, $\\log 2 = 0.30$).",
+     "steps": [
+      "(a) $\\alpha = 0.01 \\ll 1$, so $K_a \\approx c\\alpha^2 = 0.1 \\times (10^{-2})^2 = 10^{-5}$.",
+      "(b) Check $c/K_a = 0.2/(2\\times 10^{-5}) = 10^4 \\ge 400$, so small-$\\alpha$ holds.",
+      "$[\\text{H}^+] = \\sqrt{K_a c} = \\sqrt{2\\times 10^{-5} \\times 0.2} = \\sqrt{4\\times 10^{-6}} = 2\\times 10^{-3}\\ \\text{M}$.",
+      "$\\text{pH} = 3 - \\log 2 = 3 - 0.30 = 2.70 = 27 \\times 10^{-1}$."
+     ],
+     "answer": "(a) $K_a = 10^{-5}$; (b) $\\text{pH} = 2.70$."
+    },
+    {
+     "type": "example",
+     "title": "Diluting a weak acid (exact relation)",
+     "question": "A $0.01\\ \\text{M}$ weak acid $\\text{HX}$ ($K_a = 4 \\times 10^{-10}$) has $\\text{pH} = 5$. It is diluted with water until $\\text{pH} = 6$. Find the new concentration $c$ in the form $x \\times 10^{-4}\\ \\text{M}$.",
+     "steps": [
+      "At $\\text{pH} = 6$, $[\\text{H}^+] = 10^{-6}\\ \\text{M}$ and $[\\text{OH}^-] = 10^{-8}\\ \\text{M}$.",
+      "Charge balance gives $[\\text{X}^-] = [\\text{H}^+] - [\\text{OH}^-] = 0.99 \\times 10^{-6}\\ \\text{M}$.",
+      "From $K_a = \\dfrac{[\\text{H}^+][\\text{X}^-]}{[\\text{HX}]}$, $[\\text{HX}] = \\dfrac{10^{-6} \\times 0.99 \\times 10^{-6}}{4\\times 10^{-10}} = 2.475 \\times 10^{-3}\\ \\text{M}$.",
+      "$c = [\\text{HX}] + [\\text{X}^-] \\approx 2.476 \\times 10^{-3}\\ \\text{M} \\approx 25 \\times 10^{-4}\\ \\text{M}$."
+     ],
+     "answer": "$c \\approx 25 \\times 10^{-4}\\ \\text{M}$ ($x = 25$)."
+    }
+   ]
+  },
+  {
+   "id": "polyprotic-acids-common-ion",
+   "title": "Polyprotic Acids, Acid Mixtures & Common Ion Effect",
+   "summary": "Stepwise ionisation of polyprotic acids, common ion suppression, acid mixtures, and isoelectric point.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Polyprotic acids ($\\text{H}_2\\text{C}_2\\text{O}_4$, $\\text{H}_2\\text{CO}_3$, $\\text{H}_2\\text{S}$, $\\text{H}_2\\text{SO}_3$, $\\text{H}_3\\text{PO}_4$) ionise in steps, each with its own constant ($K_{a1}, K_{a2}, K_{a3}$). Because removing $\\text{H}^+$ from a negatively charged ion faces strong electrostatic attraction, ==$K_{a1} \\gg K_{a2} \\gg K_{a3}$==."
+    },
+    {
+     "type": "formula",
+     "label": "Overall ionisation constant",
+     "tex": "\\begin{gathered}K = K_{a1}\\,K_{a2}\\,K_{a3} \\\\[4pt] \\log K = \\log K_{a1} + \\log K_{a2} + \\log K_{a3}\\end{gathered}",
+     "note": "In a pure diprotic acid $\\text{H}_2\\text{A}$ of concentration $c$, almost all $\\text{H}^+$ comes from the first step: $[\\text{H}^+] \\approx [\\text{HA}^-] \\approx \\sqrt{K_{a1} c}$ (use the quadratic if $c/K_{a1} < 400$), and $[\\text{A}^{2-}] \\approx K_{a2}$."
+    },
+    {
+     "type": "definition",
+     "term": "Common ion effect",
+     "text": "The ==suppression of the degree of dissociation== of a weak electrolyte when a strong electrolyte sharing a common ion is added (e.g., $\\text{CH}_3\\text{COONa}$ added to $\\text{CH}_3\\text{COOH}$, or $\\text{NH}_4\\text{Cl}$ to $\\text{NH}_4\\text{OH}$)."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 185\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"polyprotic-acids-common-ion-arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#4f46e5\" /></marker><marker id=\"polyprotic-acids-common-ion-pink\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#db2777\" /></marker></defs><rect x=\"18\" y=\"20\" width=\"140\" height=\"48\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"88\" y=\"49\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">CH₃COOH</text><line x1=\"166\" y1=\"38\" x2=\"230\" y2=\"38\" stroke=\"#4f46e5\" stroke-width=\"2\" marker-end=\"url(#polyprotic-acids-common-ion-arr)\" /><line x1=\"230\" y1=\"50\" x2=\"166\" y2=\"50\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#polyprotic-acids-common-ion-pink)\" /><rect x=\"238\" y=\"20\" width=\"222\" height=\"48\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><text x=\"349\" y=\"49\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">H⁺  +  CH₃COO⁻</text><rect x=\"258\" y=\"108\" width=\"182\" height=\"44\" rx=\"8\" fill=\"#fdf2f8\" stroke=\"#db2777\" stroke-width=\"1.5\" /><text x=\"349\" y=\"135\" text-anchor=\"middle\" font-size=\"14\" fill=\"#db2777\">Add CH₃COONa (strong)</text><line x1=\"349\" y1=\"108\" x2=\"349\" y2=\"74\" stroke=\"#db2777\" stroke-width=\"2\" marker-end=\"url(#polyprotic-acids-common-ion-pink)\" /><text x=\"125\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#db2777\">Equilibrium shifts LEFT</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">α decreases, [H⁺] drops</text></svg>",
+     "caption": "Common ion effect: excess CH₃COO⁻ from CH₃COONa drives the acetic acid equilibrium to the left, suppressing α.",
+     "alt": "Diagram showing CH3COONa adding CH3COO- ions, shifting CH3COOH equilibrium to the left and lowering alpha and H+ concentration."
+    },
+    {
+     "type": "formula",
+     "label": "Polyprotic acid in strong acid (HCl)",
+     "tex": "\\begin{gathered}[\\text{S}^{2-}] = \\frac{K_{a1}K_{a2}[\\text{H}_2\\text{S}]}{[\\text{H}^+]^2} \\\\[4pt] [\\text{HA}^-] = \\frac{K_{a1}[\\text{H}_2\\text{A}]}{[\\text{H}^+]}\\end{gathered}",
+     "note": "Here $[\\text{H}^+]$ is fixed by the strong acid ($\text{HCl}$), suppressing the weak acid's dissociation."
+    },
+    {
+     "type": "formula",
+     "label": "Acid mixtures and amphiprotic pH",
+     "tex": "\\begin{gathered}[\\text{H}^+]_{\\text{2 WA}} = \\sqrt{K_{a1}c_1 + K_{a2}c_2} \\\\[4pt] \\alpha_{\\text{WA in SA}} \\approx \\frac{K_a}{c_{\\text{SA}}} \\\\[4pt] \\text{pH}_{\\text{amphiprotic}} = \\frac{pK_{a1} + pK_{a2}}{2}\\end{gathered}",
+     "note": "The last formula also gives the **isoelectric point ($\\text{pI}$)** of an amino acid by averaging the two $pK_a$ values flanking its neutral zwitterion form."
+    },
+    {
+     "type": "example",
+     "title": "Quadratic for H₂SO₃ and polyprotic + HCl",
+     "question": "(a) Find the pH of $0.588\\ \\text{M}\\ \\text{H}_2\\text{SO}_3$ ($K_{a1} = 1.7 \\times 10^{-2}$, $K_{a2} = 6.4 \\times 10^{-8}$). (b) A solution has $0.10\\ \\text{M}\\ \\text{H}_2\\text{S}$ and $0.20\\ \\text{M}\\ \\text{HCl}$ ($K_{a1} = 1.0 \\times 10^{-7}$, $K_{a2} = 1.2 \\times 10^{-13}$). Find $[\\text{S}^{2-}]$.",
+     "steps": [
+      "(a) Since $c/K_{a1} = 0.588/0.017 \\approx 34.6 < 400$, solve $[\\text{H}^+]^2 + K_{a1}[\\text{H}^+] - K_{a1}c = 0$.",
+      "$K_{a1}c = 0.017 \\times 0.588 \\approx 0.010$, so $[\\text{H}^+] = \\dfrac{-0.017 + \\sqrt{0.017^2 + 0.04}}{2} \\approx 0.092\\ \\text{M}$.",
+      "$\\text{pH} = -\\log(0.092) \\approx 1.04$ (nearest integer: $1$).",
+      "(b) $[\\text{H}^+] = 0.20\\ \\text{M}$ from $\\text{HCl}$. Thus $[\\text{S}^{2-}] = \\dfrac{1.0\\times 10^{-7} \\times 1.2\\times 10^{-13} \\times 0.10}{(0.20)^2} = 3.0 \\times 10^{-20}\\ \\text{M}$."
+     ],
+     "answer": "(a) $\\text{pH} \\approx 1$; (b) $[\\text{S}^{2-}] = 3.0 \\times 10^{-20}\\ \\text{M}$."
+    },
+    {
+     "type": "example",
+     "title": "Isoelectric point (pI) of aspartic acid",
+     "question": "For aspartic acid, the three ionisation steps have $pK_{a1} = 1.88$ ($\\text{cation} \\to \\text{zwitterion}$), $pK_{a2} = 3.65$ ($\\text{zwitterion} \\to \\text{monoanion}$), and $pK_{a3} = 9.60$ ($\\text{monoanion} \\to \\text{dianion}$). Find its isoelectric point $\\text{pI}$.",
+     "steps": [
+      "The neutral zwitterion sits between the first ($pK_{a1}$) and second ($pK_{a2}$) steps.",
+      "$\\text{pI} = \\dfrac{pK_{a1} + pK_{a2}}{2} = \\dfrac{1.88 + 3.65}{2} = 2.765$."
+     ],
+     "answer": "$\\text{pI} \\approx 2.77$"
+    }
+   ]
+  },
+  {
+   "id": "salt-hydrolysis",
+   "title": "Hydrolysis of Salts & pH of Salt Solutions",
+   "summary": "Hydrolysis constants, degree of hydrolysis, and pH formulas for all four salt classes.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Salt hydrolysis",
+     "text": "The reaction of the cation or anion (or both) of a salt with water to produce $\\text{H}_3\\text{O}^+$ or $\\text{OH}^-$, shifting the solution pH away from $7$."
+    },
+    {
+     "type": "text",
+     "text": "Only ions derived from **weak** acids or **weak** bases hydrolyse. Salts of a strong acid and strong base (e.g. $\\text{NaCl}$, $\\text{KNO}_3$) do not hydrolyse and stay neutral ($\\text{pH} = 7$ at $298\\ \\text{K}$)."
+    },
+    {
+     "type": "table",
+     "caption": "Salt hydrolysis formulas at 298 K (valid for degree of hydrolysis h ≪ 1)",
+     "head": [
+      "Salt type",
+      "Hydrolysis",
+      "Kh and h",
+      "pH at 298 K"
+     ],
+     "rows": [
+      [
+       "SA + SB ($\\text{NaCl}$)",
+       "None",
+       "—",
+       "$7$ (neutral)"
+      ],
+      [
+       "WA + SB ($\\text{CH}_3\\text{COONa}$)",
+       "Anionic (basic)",
+       "$K_h = \\frac{K_w}{K_a},\\ h = \\sqrt{\\frac{K_w}{K_a c}}$",
+       "$7 + \\frac{1}{2}(pK_a + \\log c)$"
+      ],
+      [
+       "SA + WB ($\\text{NH}_4\\text{Cl}$)",
+       "Cationic (acidic)",
+       "$K_h = \\frac{K_w}{K_b},\\ h = \\sqrt{\\frac{K_w}{K_b c}}$",
+       "$7 - \\frac{1}{2}(pK_b + \\log c)$"
+      ],
+      [
+       "WA + WB ($\\text{CH}_3\\text{COONH}_4$)",
+       "Both ions",
+       "$K_h = \\frac{K_w}{K_a K_b},\\ h = \\sqrt{K_h}$",
+       "$7 + \\frac{1}{2}(pK_a - pK_b)$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "For a **WA + WB salt**, both $h = \\sqrt{K_w/(K_a K_b)}$ and $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b)$ are ==independent of concentration $c$== (when $h \\ll 1$). If $pK_a = pK_b$, $\\text{pH} = 7$. For polyprotic WA + WB salts like $(\\text{NH}_4)_3\\text{PO}_4$, exams apply the same $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b)$ formula using the relevant $pK_a$ step."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Three classic salt-pH traps",
+     "text": "1. **Polyvalent salts**: $0.005\\ \\text{M}\\ \\text{Ca(lactate)}_2$ gives ==$c_{\\text{lactate}} = 2 \\times 0.005 = 0.01\\ \\text{M}$== (do not use $0.005\\ \\text{M}$).\n2. **Mixing acid + base to equivalence**: first find the salt molarity in the **total volume** $V_1 + V_2$.\n3. **Equivalence point**: only SA + SB has $\\text{pH} = 7$; WA + SB is basic and SA + WB is acidic at equivalence."
+    },
+    {
+     "type": "example",
+     "title": "pH of NH₄Cl formed by mixing",
+     "question": "$20\\ \\text{mL}$ of $0.1\\ \\text{M}\\ \\text{NH}_4\\text{OH}$ ($K_b = 10^{-5}$) is mixed with $40\\ \\text{mL}$ of $0.05\\ \\text{M}\\ \\text{HCl}$. Find the pH of the mixture ($\\log 2 = 0.30$, $\\log 3 = 0.48$).",
+     "steps": [
+      "$\\text{mmol}(\\text{NH}_4\\text{OH}) = 20 \\times 0.1 = 2$; $\\text{mmol}(\\text{HCl}) = 40 \\times 0.05 = 2$.",
+      "Exact neutralisation forms $2\\ \\text{mmol}$ of $\\text{NH}_4\\text{Cl}$ in $V_{\\text{total}} = 60\\ \\text{mL}$, so $c = 2/60 = 1/30\\ \\text{M}$.",
+      "$pK_b = -\\log(10^{-5}) = 5$; $\\log c = -\\log 30 = -1.48$.",
+      "$\\text{pH} = 7 - \\frac{1}{2}(5 - 1.48) = 7 - 1.76 = 5.24$."
+     ],
+     "answer": "$\\text{pH} \\approx 5.24$ (nearest to $5.2$)."
+    },
+    {
+     "type": "example",
+     "title": "Calcium lactate and WA + WB salts",
+     "question": "(a) Find the pH of $0.005\\ \\text{M}$ calcium lactate at $25^\\circ\\text{C}$ ($pK_a = 5$). (b) Find the pH of dimethylammonium acetate ($pK_b = 3.27$, $pK_a = 4.77$).",
+     "steps": [
+      "(a) $c_{\\text{lactate}} = 2 \\times 0.005 = 0.01\\ \\text{M}$.",
+      "$\\text{pH} = 7 + \\frac{1}{2}(5 + \\log 10^{-2}) = 7 + \\frac{1}{2}(5 - 2) = 8.5$.",
+      "(b) WA + WB salt: $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b) = 7 + \\frac{1}{2}(4.77 - 3.27) = 7.75$."
+     ],
+     "answer": "(a) $\\text{pH} = 8.5$ ($85 \\times 10^{-1}$); (b) $\\text{pH} = 7.75$."
+    }
+   ]
+  },
+  {
+   "id": "buffer-solutions",
+   "title": "Buffer Solutions & Henderson–Hasselbalch Equation",
+   "summary": "What buffers are, how they resist pH change, Henderson–Hasselbalch equations, buffer capacity, and partial neutralisation.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Buffer solution (NCERT 6.12)",
+     "text": "A solution that ==resists drastic change in pH== upon moderate dilution or upon adding small amounts of a strong acid or strong alkali."
+    },
+    {
+     "type": "panels",
+     "title": "Three types of buffer solutions",
+     "items": [
+      {
+       "title": "Acidic buffer",
+       "points": [
+        "Weak acid + its salt with a strong base",
+        "Example: $\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONa}$ ($\\text{pH} < 7$)"
+       ],
+       "icon": "flask",
+       "color": "pink"
+      },
+      {
+       "title": "Basic buffer",
+       "points": [
+        "Weak base + its salt with a strong acid",
+        "Example: $\\text{NH}_4\\text{OH} + \\text{NH}_4\\text{Cl}$ ($\\text{pH} > 7$)"
+       ],
+       "icon": "droplet",
+       "color": "sky"
+      },
+      {
+       "title": "Simple buffer",
+       "points": [
+        "Aqueous solution of a weak acid–weak base salt",
+        "Example: $\\text{CH}_3\\text{COONH}_4$ (reserve $\\text{CH}_3\\text{COO}^-$ and $\\text{NH}_4^+$)"
+       ],
+       "icon": "atom",
+       "color": "mint"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Mechanism of buffer action:** An acidic buffer ($\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-$) holds **reserve acidity** ($\\text{CH}_3\\text{COOH}$) and **reserve basicity** ($\\text{CH}_3\\text{COO}^-$). Added $\\text{H}^+$ is mopped up by $\\text{CH}_3\\text{COO}^-$ to form unionised $\\text{CH}_3\\text{COOH}$; added $\\text{OH}^-$ is neutralised by $\\text{CH}_3\\text{COOH}$ to form $\\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O}$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Blood buffer:** Human blood is a natural buffer whose pH is maintained near ==$7.4$== by the $\\text{H}_2\\text{CO}_3 / \\text{HCO}_3^-$ conjugate pair."
+    },
+    {
+     "type": "text",
+     "text": "**Derivation (NCERT 6.12.1):** For a weak acid $\\text{HA} \\rightleftharpoons \\text{H}^+ + \\text{A}^-$, $K_a = \\frac{[\\text{H}^+][\\text{A}^-]}{[\\text{HA}]}$. Taking $-\\log_{10}$ gives $\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]}$. Since $\\text{HA}$ is weakly ionised and the salt supplies $\\text{A}^-$, we replace $[\\text{A}^-]$ with $[\\text{Salt}]$ and $[\\text{HA}]$ with $[\\text{Acid}]$."
+    },
+    {
+     "type": "formula",
+     "label": "Henderson–Hasselbalch equations (at 298 K)",
+     "tex": "\\begin{gathered}\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{Salt}]}{[\\text{Acid}]} \\\\[6pt] \\text{pOH} = \\text{p}K_b + \\log_{10}\\frac{[\\text{Salt}]}{[\\text{Base}]} \\\\[6pt] \\text{pH} = 14 - \\text{pOH}\\end{gathered}",
+     "note": "For a conjugate pair $\\text{HB}/\\text{B}^-$, use $\\text{p}K_a(\\text{HB}) = 14 - \\text{p}K_b(\\text{B}^-)$ at $298\\text{ K}$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Predominant form vs pH",
+     "text": "From $\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]}$: if **$\\text{pH} > \\text{p}K_a$**, the **deprotonated (basic) form** $[\\text{A}^-]$ predominates; if **$\\text{pH} < \\text{p}K_a$**, the **protonated (acidic) form** $[\\text{HA}]$ predominates; at $\\text{pH} = \\text{p}K_a$, both are $50\\%\\text{–}50\\%$ (e.g., in blood at $\\text{pH} = 7.4$, a group with $\\text{p}K_a = 6.0$ exists mainly in its deprotonated form)."
+    },
+    {
+     "type": "formula",
+     "label": "Buffer capacity",
+     "tex": "\\beta = \\frac{\\Delta n}{|\\Delta \\text{pH}|}",
+     "where": [
+      {
+       "symbol": "\\Delta n",
+       "meaning": "moles of strong acid/base added per litre",
+       "unit": "mol L⁻¹"
+      },
+      {
+       "symbol": "|\\Delta \\text{pH}|",
+       "meaning": "magnitude of pH change",
+       "unit": "dimensionless"
+      }
+     ],
+     "note": "Maximum capacity occurs at $[\\text{Salt}] = [\\text{Acid}]$ ($\\text{pH} = \\text{p}K_a$). Effective buffer range is $\\text{p}K_a \\pm 1$ (ratio $1:10$ to $10:1$). Upon moderate dilution, the ratio $[\\text{Salt}]/[\\text{Acid}]$ stays unchanged, so buffer pH is invariant."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"buffer-solutions-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><rect x=\"180\" y=\"36\" width=\"120\" height=\"164\" fill=\"#0284c7\" fill-opacity=\"0.12\" /><line x1=\"60\" y1=\"200\" x2=\"440\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#buffer-solutions-arrow)\" /><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#buffer-solutions-arrow)\" /><line x1=\"180\" y1=\"36\" x2=\"180\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><line x1=\"240\" y1=\"36\" x2=\"240\" y2=\"200\" stroke=\"#db2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><line x1=\"300\" y1=\"36\" x2=\"300\" y2=\"200\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" /><path d=\"M 80 198 Q 140 194 180 150 Q 210 60 240 50 Q 270 60 300 150 Q 340 194 400 198\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"240\" cy=\"50\" r=\"4\" fill=\"#db2777\" /><text x=\"448\" y=\"205\" font-size=\"15\" fill=\"#0f172a\">pH</text><text x=\"36\" y=\"22\" font-size=\"15\" fill=\"#0f172a\">β</text><text x=\"42\" y=\"214\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"180\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">pKₐ − 1</text><text x=\"240\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">pKₐ</text><text x=\"300\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">pKₐ + 1</text><text x=\"240\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">Max β ([Salt] = [Acid])</text><line x1=\"344\" y1=\"96\" x2=\"302\" y2=\"96\" stroke=\"#0284c7\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" /><circle cx=\"300\" cy=\"96\" r=\"3\" fill=\"#0284c7\" /><text x=\"350\" y=\"92\" font-size=\"14\" fill=\"#0284c7\">Effective range</text><text x=\"350\" y=\"110\" font-size=\"14\" fill=\"#0284c7\">(pKₐ ± 1)</text></svg>",
+     "caption": "Buffer capacity β peaks at pH = pKₐ ([Salt] = [Acid]) and drops sharply outside the effective range pKₐ ± 1.",
+     "alt": "Bell-shaped buffer capacity curve peaking at pH equals pKa with shaded effective range pKa minus 1 to pKa plus 1."
+    },
+    {
+     "type": "text",
+     "text": "**Preparing a buffer by partial neutralisation:** Mix a weak acid with a **limiting** strong base ($n_{\\text{SB}} < n_{\\text{WA}}$), or a weak base with a **limiting** strong acid ($n_{\\text{SA}} < n_{\\text{WB}}$). At the **half-neutralisation point** ($n_{\\text{SB}} = \\frac{1}{2}n_{\\text{WA}}$), $[\\text{Salt}] = [\\text{Acid}]$, so $\\text{pH} = \\text{p}K_a$."
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "text": "**Sequential neutralisation & adding SA/SB to a buffer:** When $\\text{NaOH}$ is added to a mixture of $\\text{HCl}$ and $\\text{CH}_3\\text{COOH}$, $\\text{NaOH}$ neutralises strong **$\\text{HCl}$ first**; only the leftover $\\text{NaOH}$ reacts with $\\text{CH}_3\\text{COOH}$. Similarly, when adding small SA/SB to an existing buffer, update **moles stoichiometrically** first, then plug the new mole ratio into Henderson–Hasselbalch."
+    },
+    {
+     "type": "example",
+     "title": "Buffer volume design & conjugate pKa",
+     "question": "(a) How many mL of $1\\text{ M}$ benzoic acid ($\\text{p}K_a = 4.20$) must be mixed with $1\\text{ M}$ sodium benzoate to prepare $300\\text{ mL}$ of a buffer of $\\text{pH} = 4.50$? ($\\log 2 = 0.30$)\n(b) Find the pH of a buffer with equal concentrations of $\\text{HB}$ and $\\text{B}^-$ if $K_b(\\text{B}^-) = 10^{-10}$.",
+     "steps": [
+      "(a) Using $\\text{pH} = \\text{p}K_a + \\log([\\text{Salt}]/[\\text{Acid}])$: $$4.50 = 4.20 + \\log\\frac{V_{\\text{salt}}}{V_{\\text{acid}}}$$",
+      "$\\log(V_{\\text{salt}}/V_{\\text{acid}}) = 0.30 = \\log 2 \\implies V_{\\text{salt}} = 2V_{\\text{acid}}$.",
+      "Since $V_{\\text{acid}} + V_{\\text{salt}} = 300\\text{ mL}$, we get $3V_{\\text{acid}} = 300 \\implies V_{\\text{acid}} = 100\\text{ mL}$.",
+      "(b) For conjugate pair $\\text{HB}/\\text{B}^-$, $\\text{p}K_b(\\text{B}^-) = 10$, so $\\text{p}K_a(\\text{HB}) = 14 - 10 = 4$. Since $[\\text{B}^-] = [\\text{HB}]$, $\\text{pH} = \\text{p}K_a = 4$."
+     ],
+     "answer": "(a) $100\\text{ mL}$ benzoic acid; (b) $\\text{pH} = 4$"
+    },
+    {
+     "type": "example",
+     "title": "Sequential neutralisation (HCl + CH₃COOH + NaOH)",
+     "question": "$2.4\\text{ g}$ of $\\text{CH}_3\\text{COOH}$ ($M = 60\\text{ g mol}^{-1}$, $\\text{p}K_a = 4.75$) is added to $200\\text{ mL}$ of $0.1\\text{ M}$ $\\text{HCl}$ and made up to $400\\text{ mL}$. To $20\\text{ mL}$ of this solution, $1.0\\text{ mL}$ of $2.5\\text{ M}$ $\\text{NaOH}$ is added. Find the final pH ($\\log 3 = 0.477$).",
+     "steps": [
+      "Total moles in $400\\text{ mL}$: $n(\\text{CH}_3\\text{COOH}) = 2.4/60 = 0.04\\text{ mol}$; $n(\\text{HCl}) = 0.2 \\times 0.1 = 0.02\\text{ mol}$.",
+      "In $20\\text{ mL}$ ($1/20$ of total): $\\text{CH}_3\\text{COOH} = 2.0\\text{ mmol}$, $\\text{HCl} = 1.0\\text{ mmol}$.",
+      "Added $\\text{NaOH} = 1.0 \\times 2.5 = 2.5\\text{ mmol}$. First, $1.0\\text{ mmol}$ $\\text{NaOH}$ neutralises $1.0\\text{ mmol}$ $\\text{HCl}$, leaving $1.5\\text{ mmol}$ $\\text{NaOH}$.",
+      "Next, $1.5\\text{ mmol}$ $\\text{NaOH}$ converts $1.5\\text{ mmol}$ $\\text{CH}_3\\text{COOH}$ into $1.5\\text{ mmol}$ $\\text{CH}_3\\text{COONa}$, leaving $0.5\\text{ mmol}$ $\\text{CH}_3\\text{COOH}$.",
+      "$$\\text{pH} = 4.75 + \\log\\frac{1.5}{0.5} = 4.75 + 0.477 = 5.23$$"
+     ],
+     "answer": "$\\text{pH} = 5.23$"
+    },
+    {
+     "type": "example",
+     "title": "pH change on adding strong acid to a basic buffer",
+     "question": "A $1\\text{ L}$ buffer contains $0.20\\text{ mol}$ $\\text{NH}_3$ and $0.20\\text{ mol}$ $\\text{NH}_4\\text{Cl}$ ($\\text{p}K_b = 4.75$, $\\log 3 = 0.477$). Find $|\\Delta\\text{pH}|$ when $0.10\\text{ mol}$ $\\text{HCl}$ is added.",
+     "steps": [
+      "Initially $[\\text{Salt}] = [\\text{Base}] = 0.20\\text{ M}$, so $\\text{pOH}_1 = \\text{p}K_b = 4.75$.",
+      "$\\text{HCl}$ reacts with $\\text{NH}_3$: $n(\\text{NH}_3) = 0.20 - 0.10 = 0.10\\text{ mol}$; $n(\\text{NH}_4^+) = 0.20 + 0.10 = 0.30\\text{ mol}$.",
+      "$\\text{pOH}_2 = 4.75 + \\log(0.30/0.10) = 4.75 + 0.477 = 5.227$.",
+      "Since $\\text{pH} = 14 - \\text{pOH}$, $|\\Delta\\text{pH}| = |\\Delta\\text{pOH}| = 5.227 - 4.75 = 0.477$."
+     ],
+     "answer": "$|\\Delta\\text{pH}| \\approx 0.48$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. Mixing a salt and an acid/base in **any** arbitrary quantities does **not** make a buffer; you need a weak acid/base and its conjugate salt in comparable amounts (strong acid + its salt like $\\text{HCl} + \\text{NaCl}$ or $\\text{HClO}_4 + \\text{NaClO}_4$, and weak acid + equal/excess strong base with $n_{\\text{SB}} \\ge n_{\\text{WA}}$ are **not** buffers).\n2. Never plug $\\text{p}K_b$ directly into the $\\text{pH}$ formula—calculate $\\text{pOH}$ first, then $\\text{pH} = 14 - \\text{pOH}$."
+    }
+   ]
+  },
+  {
+   "id": "acid-base-titrations-indicators",
+   "title": "Acid–Base Titration Curves & Indicators",
+   "summary": "The four pH titration curves, Ostwald's indicator theory, phenolphthalein vs methyl orange, and indicator selection.",
+   "blocks": [
+    {
+     "type": "panels",
+     "title": "Four standard acid–base titration curves",
+     "items": [
+      {
+       "title": "Strong Acid vs Strong Base",
+       "points": [
+        "Sharp vertical pH jump from **3 to 11**",
+        "Equivalence point at **$\\text{pH} = 7$**"
+       ],
+       "icon": "zap",
+       "color": "lilac"
+      },
+      {
+       "title": "Weak Acid vs Strong Base",
+       "points": [
+        "Initial buffer region; half-eq: **$\\text{pH} = \\text{p}K_a$**",
+        "Equivalence **$6\\text{–}10$** ($\\text{pH} > 7$, anionic hydrolysis)"
+       ],
+       "icon": "flask",
+       "color": "pink"
+      },
+      {
+       "title": "Weak Base vs Strong Acid",
+       "points": [
+        "Buffer region; half-eq: **$\\text{pOH} = \\text{p}K_b$**",
+        "Equivalence **$4\\text{–}7.5$** ($\\text{pH} < 7$, cationic hydrolysis)"
+       ],
+       "icon": "droplet",
+       "color": "sky"
+      },
+      {
+       "title": "Weak Acid vs Weak Base",
+       "points": [
+        "Gradual pH change throughout",
+        "**No sharp vertical jump** at equivalence"
+       ],
+       "icon": "gauge",
+       "color": "peach"
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 540 270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"acid-base-titrations-indicators-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><rect x=\"55\" y=\"90\" width=\"340\" height=\"25\" fill=\"#db2777\" fill-opacity=\"0.12\" /><rect x=\"55\" y=\"168\" width=\"340\" height=\"19\" fill=\"#d97706\" fill-opacity=\"0.14\" /><line x1=\"55\" y1=\"230\" x2=\"415\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#acid-base-titrations-indicators-arrow)\" /><line x1=\"55\" y1=\"230\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#acid-base-titrations-indicators-arrow)\" /><line x1=\"51\" y1=\"132\" x2=\"55\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"51\" y1=\"34\" x2=\"55\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.5\" /><line x1=\"225\" y1=\"28\" x2=\"225\" y2=\"230\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><path d=\"M 55 216 C 150 212 213 204 221 182 L 229 76 C 237 54 300 46 395 44\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.2\" /><path d=\"M 55 190 C 105 170 175 156 216 146 C 222 140 225 110 232 76 C 242 54 305 47 395 45\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2\" /><path d=\"M 55 74 C 105 94 175 106 216 118 C 222 125 225 155 232 186 C 242 206 305 213 395 216\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2\" /><path d=\"M 55 196 C 115 178 180 156 225 132 C 275 108 335 95 395 86\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"5 3\" /><circle cx=\"225\" cy=\"132\" r=\"3.5\" fill=\"#4f46e5\" /><circle cx=\"225\" cy=\"108\" r=\"3.5\" fill=\"#db2777\" /><circle cx=\"140\" cy=\"164\" r=\"3.5\" fill=\"#db2777\" /><text x=\"422\" y=\"235\" font-size=\"14\" fill=\"#0f172a\">V</text><text x=\"32\" y=\"24\" font-size=\"15\" fill=\"#0f172a\">pH</text><text x=\"40\" y=\"235\" font-size=\"14\" fill=\"#0f172a\">0</text><text x=\"36\" y=\"137\" font-size=\"14\" fill=\"#0f172a\">7</text><text x=\"28\" y=\"39\" font-size=\"14\" fill=\"#0f172a\">14</text><text x=\"225\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\">V eq</text><text x=\"140\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">½V eq</text><text x=\"132\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#db2777\">pH = pK<tspan baseline-shift=\"sub\" font-size=\"14\">a</tspan></text><text x=\"300\" y=\"34\" font-size=\"14\" fill=\"#4f46e5\">SA–SB</text><text x=\"265\" y=\"64\" font-size=\"14\" fill=\"#db2777\">WA–SB</text><text x=\"345\" y=\"78\" font-size=\"14\" fill=\"#059669\">WA–WB</text><text x=\"72\" y=\"64\" font-size=\"14\" fill=\"#0284c7\">WB–SA (titrant: SA)</text><text x=\"402\" y=\"100\" font-size=\"14\" fill=\"#db2777\">Phenolphthalein</text><text x=\"402\" y=\"117\" font-size=\"14\" fill=\"#db2777\">(pH 8.2–10.0)</text><text x=\"402\" y=\"175\" font-size=\"14\" fill=\"#d97706\">Methyl orange</text><text x=\"402\" y=\"192\" font-size=\"14\" fill=\"#d97706\">(pH 3.1–4.4)</text></svg>",
+     "caption": "Titration curves for SA–SB, WA–SB, WA–WB (base added to acid) and WB–SA (acid added to base), with indicator colour-change bands.",
+     "alt": "Four pH titration curves plotted against titrant volume showing equivalence point Veq, half-equivalence pH equals pKa, and shaded bands for phenolphthalein and methyl orange."
+    },
+    {
+     "type": "definition",
+     "term": "Ostwald's indicator theory",
+     "text": "Acid–base indicators are **weak organic acids** ($\\text{HIn}$) or **weak organic bases** ($\\text{InOH}$) whose unionised and ionised forms have distinct colours."
+    },
+    {
+     "type": "formula",
+     "label": "Indicator pH & transition range",
+     "tex": "\\text{pH} = \\text{p}K_{\\text{In}} + \\log_{10}\\frac{[\\text{In}^-]}{[\\text{HIn}]}",
+     "note": "A visible colour change occurs over the range $\\text{p}K_{\\text{In}} \\pm 1$ (ratio $[\\text{In}^-]/[\\text{HIn}]$ from $1:10$ to $10:1$)."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Phenolphthalein (HPh)",
+      "points": [
+       "**Weak organic acid** ($\\text{p}K_{\\text{In}} \\approx 9.3$)",
+       "Transition range: **$\\text{pH } 8.2\\text{–}10.0$**",
+       "Acidic/neutral: **colourless** (benzenoid)",
+       "Basic: **pink** (quinonoid)"
+      ]
+     },
+     "right": {
+      "title": "Methyl orange (MeOH)",
+      "points": [
+       "**Weak organic base**",
+       "Transition range: **$\\text{pH } 3.1\\text{–}4.4$**",
+       "Acidic: **red** (quinonoid — deeper/more intense)",
+       "Basic: **yellow** (benzenoid)"
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "caption": "Indicator selection by titration type",
+     "head": [
+      "Titration",
+      "Eq. pH",
+      "Suitable indicator"
+     ],
+     "rows": [
+      [
+       "SA vs SB",
+       "$7$",
+       "Both phenolphthalein & methyl orange"
+      ],
+      [
+       "WA vs SB",
+       "$> 7$",
+       "Phenolphthalein"
+      ],
+      [
+       "WB vs SA",
+       "$< 7$",
+       "Methyl orange"
+      ],
+      [
+       "WA vs WB",
+       "$\\approx 7$",
+       "None (no sharp jump)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**Primary standards:** A primary standard must be pure, stable, and non-hygroscopic. **$\\text{K}_2\\text{Cr}_2\\text{O}_7$** is a primary standard in titrimetric analysis, whereas **$\\text{Na}_2\\text{Cr}_2\\text{O}_7$** is hygroscopic and is **not** a primary standard."
+    },
+    {
+     "type": "example",
+     "title": "Initial and half-neutralisation pH in WA vs SB",
+     "question": "$25.0\\text{ mL}$ of $0.2\\text{ M}$ weak monoprotic acid $\\text{HX}$ ($K_a = 2 \\times 10^{-5}$, $\\text{p}K_a = 4.70$, $\\log 2 = 0.30$) is titrated with $0.2\\text{ M}$ $\\text{NaOH}$. Find the pH (a) at the start and (b) after adding $12.5\\text{ mL}$ of $\\text{NaOH}$.",
+     "steps": [
+      "(a) Initially, check $\\alpha = \\sqrt{K_a/C} = \\sqrt{2\\times 10^{-5}/0.2} = 10^{-2} = 1\\% \\ll 5\\%$.",
+      "So $[\\text{H}^+] = \\sqrt{K_a C} = \\sqrt{4\\times 10^{-6}} = 2 \\times 10^{-3}\\text{ M}$, giving $\\text{pH} = 3 - \\log 2 = 2.70$.",
+      "(b) $12.5\\text{ mL}$ of $0.2\\text{ M}$ $\\text{NaOH}$ neutralises exactly half of $25.0\\text{ mL}$ of $0.2\\text{ M}$ $\\text{HX}$ (half-equivalence point).",
+      "Here $[\\text{X}^-] = [\\text{HX}]$, so $\\text{pH} = \\text{p}K_a = 4.70$."
+     ],
+     "answer": "(a) $\\text{pH} = 2.70$; (b) $\\text{pH} = 4.70$"
+    },
+    {
+     "type": "example",
+     "title": "Indicator transition pH from K_In",
+     "question": "Phenolphthalein has $K_{\\text{In}} = 4 \\times 10^{-10}$ ($\\log 2 = 0.30$, $\\log 3 = 0.48$). Find $\\text{p}K_{\\text{In}}$ and the pH at which $75\\%$ of the indicator is in its pink $\\text{In}^-$ form.",
+     "steps": [
+      "$\\text{p}K_{\\text{In}} = -\\log(4 \\times 10^{-10}) = 10 - 2\\log 2 = 9.40$.",
+      "At $75\\%$ $\\text{In}^-$, $[\\text{In}^-]/[\\text{HIn}] = 75/25 = 3$.",
+      "$$\\text{pH} = 9.40 + \\log 3 = 9.40 + 0.48 = 9.88$$"
+     ],
+     "answer": "$\\text{p}K_{\\text{In}} = 9.40$; $\\text{pH} = 9.88$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. Phenolphthalein is a **weak acid** (not a weak base), and methyl orange is a **weak base** (not a weak acid).\n2. In methyl orange, the **quinonoid (red)** form is more deeply coloured than the **benzenoid (yellow)** form.\n3. Never pick methyl orange for $\\text{CH}_3\\text{COOH} + \\text{NaOH}$ or phenolphthalein for $\\text{NH}_4\\text{OH} + \\text{HCl}$."
+    }
+   ]
+  },
+  {
+   "id": "solubility-product-ksp",
+   "title": "Solubility Product (Ksp) & Molar Solubility",
+   "summary": "Equilibrium of sparingly soluble salts, Ksp–S relations, unit conversions, and Ksp from pH of hydroxides.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Solubility product (NCERT 6.13.1)",
+     "text": "In a saturated solution of a sparingly soluble salt, an equilibrium exists between the undissolved solid and its hydrated ions. The **solubility product** $K_{sp}$ is the product of the equilibrium molar concentrations of the ions, each raised to its stoichiometric coefficient; it depends ==only on temperature==."
+    },
+    {
+     "type": "formula",
+     "label": "General Ksp–S relation",
+     "tex": "\\begin{gathered}\\text{A}_x\\text{B}_y(s) \\rightleftharpoons x\\text{A}^{y+}(aq) + y\\text{B}^{x-}(aq) \\\\[6pt] K_{sp} = [\\text{A}^{y+}]^x[\\text{B}^{x-}]^y = x^x y^y S^{x+y}\\end{gathered}",
+     "where": [
+      {
+       "symbol": "S",
+       "meaning": "molar solubility in pure water",
+       "unit": "mol L⁻¹"
+      }
+     ],
+     "note": "To convert from $\\text{g L}^{-1}$: $S\\text{ (mol L}^{-1}) = \\frac{\\text{solubility (g L}^{-1})}{M\\text{ (g mol}^{-1})}$."
+    },
+    {
+     "type": "table",
+     "caption": "Ksp in terms of molar solubility S",
+     "head": [
+      "Salt type",
+      "Examples",
+      "Ksp",
+      "S"
+     ],
+     "rows": [
+      [
+       "$\\text{AB}$ ($1:1$)",
+       "$\\text{AgCl},\\ \\text{BaSO}_4$",
+       "$S^2$",
+       "$\\sqrt{K_{sp}}$"
+      ],
+      [
+       "$\\text{AB}_2, \\text{A}_2\\text{B}$",
+       "$\\text{CaF}_2,\\ \\text{Ag}_2\\text{CrO}_4$",
+       "$4S^3$",
+       "$(K_{sp}/4)^{1/3}$"
+      ],
+      [
+       "$\\text{AB}_3, \\text{A}_3\\text{B}$",
+       "$\\text{Cr(OH)}_3,\\ \\text{Fe(OH)}_3$",
+       "$27S^4$",
+       "$(K_{sp}/27)^{1/4}$"
+      ],
+      [
+       "$\\text{A}_3\\text{B}_2, \\text{A}_2\\text{B}_3$",
+       "$\\text{Ca}_3(\\text{PO}_4)_2$",
+       "$108S^5$",
+       "$(K_{sp}/108)^{1/5}$"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**$K_{sp}$ from pH of saturated metal hydroxides $\\text{M(OH)}_n$:** When $\\text{pH} > 8$, water's $\\text{OH}^-$ contribution is negligible. Find $\\text{pOH} = 14 - \\text{pH}$ and $[\\text{OH}^-] = 10^{-\\text{pOH}}$. By stoichiometry, $[\\text{M}^{n+}] = \\frac{[\\text{OH}^-]}{n}$, so $K_{sp} = \\left(\\frac{[\\text{OH}^-]}{n}\\right)[\\text{OH}^-]^n = \\frac{[\\text{OH}^-]^{n+1}}{n}$."
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"solubility-product-ksp-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"65\" y1=\"205\" x2=\"435\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#solubility-product-ksp-arrow)\" /><line x1=\"65\" y1=\"205\" x2=\"65\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#solubility-product-ksp-arrow)\" /><path d=\"M 105 38 Q 130 148 210 178 Q 290 194 405 198\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"124\" cy=\"95\" r=\"4\" fill=\"#db2777\" /><circle cx=\"210\" cy=\"178\" r=\"4\" fill=\"#db2777\" /><line x1=\"65\" y1=\"95\" x2=\"124\" y2=\"95\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"124\" y1=\"95\" x2=\"124\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"65\" y1=\"178\" x2=\"210\" y2=\"178\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><line x1=\"210\" y1=\"178\" x2=\"210\" y2=\"205\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" /><text x=\"442\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">[B⁻]</text><text x=\"30\" y=\"24\" font-size=\"14\" fill=\"#0f172a\">[A²⁺]</text><text x=\"48\" y=\"218\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"134\" y=\"90\" font-size=\"14\" fill=\"#db2777\">(0.05, 0.40)</text><text x=\"218\" y=\"168\" font-size=\"14\" fill=\"#db2777\">(0.10, 0.10)</text><text x=\"235\" y=\"62\" font-size=\"14\" fill=\"#4f46e5\">[A²⁺][B⁻]² = Ksp = 10⁻³</text><text x=\"240\" y=\"82\" font-size=\"14\" fill=\"#64748b\">(check: 0.40×0.05² = 0.10×0.10²)</text></svg>",
+     "caption": "Reading a solubility curve: test two points to find the exponents $x$ and $y$ such that $[\\text{A}^{y+}]^x [\\text{B}^{x-}]^y = \\text{constant} = K_{sp}$.",
+     "alt": "Graph of cation concentration versus anion concentration showing a steep curve with two marked points verifying A B2 stoichiometry and Ksp equals 10^-3."
+    },
+    {
+     "type": "example",
+     "title": "Molar solubility, g L⁻¹ conversion & A₃B₂ stoichiometry",
+     "question": "(a) Find $S$ of $\\text{Cr(OH)}_3$ ($K_{sp} = 2.7 \\times 10^{-31}$).\n(b) $\\text{M}_3\\text{A}_2$ (molar mass $y\\text{ g mol}^{-1}$) has solubility $x\\text{ g L}^{-1}$. Express $K_{sp}$ and the ratio $[\\text{A}^{3-}]/K_{sp}$ in terms of $x$ and $y$.",
+     "steps": [
+      "(a) $\\text{Cr(OH)}_3$ is $\\text{AB}_3$: $K_{sp} = 27S^4 = 2.7 \\times 10^{-31} \\implies S^4 = 10^{-32} \\implies S = 10^{-8}\\text{ mol L}^{-1}$.",
+      "(b) Molar solubility $S = x/y\\text{ mol L}^{-1}$. Since $\\text{M}_3\\text{A}_2 \\rightleftharpoons 3\\text{M}^{2+} + 2\\text{A}^{3-}$, $[\\text{A}^{3-}] = 2S$ and $K_{sp} = 108S^5 = 108(x/y)^5$.",
+      "$$\\frac{[\\text{A}^{3-}]}{K_{sp}} = \\frac{2S}{108S^5} = \\frac{1}{54S^4} = \\frac{y^4}{54x^4}$$"
+     ],
+     "answer": "(a) $10^{-8}\\text{ mol L}^{-1}$; (b) $K_{sp} = 108(x/y)^5$, $[\\text{A}^{3-}]/K_{sp} = y^4/(54x^4)$"
+    },
+    {
+     "type": "example",
+     "title": "Comparing solubilities across types & Ksp from pH",
+     "question": "(a) Salts $\\text{A}_2\\text{X}$ and $\\text{MX}$ both have $K_{sp} = 4.0 \\times 10^{-12}$. Find $S(\\text{A}_2\\text{X})/S(\\text{MX})$.\n(b) A saturated solution of $\\text{Ca(OH)}_2$ has $\\text{pH} = 10$. Find $K_{sp}$.",
+     "steps": [
+      "(a) $S(\\text{A}_2\\text{X}) = (K_{sp}/4)^{1/3} = (10^{-12})^{1/3} = 10^{-4}\\text{ M}$.",
+      "$S(\\text{MX}) = \\sqrt{4.0 \\times 10^{-12}} = 2.0 \\times 10^{-6}\\text{ M}$. Ratio $= 10^{-4}/(2.0 \\times 10^{-6}) = 50$.",
+      "(b) $\\text{pOH} = 14 - 10 = 4 \\implies [\\text{OH}^-] = 10^{-4}\\text{ M}$.",
+      "$[\\text{Ca}^{2+}] = [\\text{OH}^-]/2 = 5 \\times 10^{-5}\\text{ M}$, so $K_{sp} = (5 \\times 10^{-5})(10^{-4})^2 = 5 \\times 10^{-13}$."
+     ],
+     "answer": "(a) $50$; (b) $K_{sp} = 5 \\times 10^{-13}$"
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Relative Ksp order of common salts (NCERT Table 6.9)",
+     "text": "At $298\\text{ K}$, heavy-metal sulphides have the smallest $K_{sp}$ values, followed by silver halides, while slightly soluble hydroxides like $\\text{Ca(OH)}_2$ are much larger:\n$$\\text{HgS}\\ (\\sim 10^{-53}) \\ll \\text{PbS}\\ (8\\times 10^{-28}) \\ll \\text{AgI}\\ (8.3\\times 10^{-17}) < \\text{AgBr}\\ (5.0\\times 10^{-13}) < \\text{AgCl}\\ (1.8\\times 10^{-10}) \\ll \\text{Ca(OH)}_2\\ (5.5\\times 10^{-6})$$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. **Never compare raw $K_{sp}$** across different salt types to rank solubility: $\\text{Ag}_2\\text{CrO}_4$ ($K_{sp} = 1.1\\times 10^{-12}$) is *more* soluble ($6.5\\times 10^{-5}\\text{ M}$) than $\\text{AgCl}$ ($K_{sp} = 1.8\\times 10^{-10}$, $S = 1.34\\times 10^{-5}\\text{ M}$).\n2. For $\\text{Ca(OH)}_2$ from pH, remember $[\\text{Ca}^{2+}] = [\\text{OH}^-]/2$."
+    }
+   ]
+  },
+  {
+   "id": "common-ion-precipitation-ph",
+   "title": "Common Ion Effect on Solubility, Precipitation & pH Effects",
+   "summary": "Suppression of solubility by a common ion, Qsp vs Ksp precipitation rules, selective precipitation, and pH or complexation effects.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Common ion effect (NCERT 6.13.2):** Adding a strong electrolyte with a common ion at concentration $c$ shifts the dissolution equilibrium backward, suppressing molar solubility from $S$ to $S'$. For $\\text{A}_x\\text{B}_y$ in $c\\text{ M}$ $\\text{B}^{x-}$:"
+    },
+    {
+     "type": "formula",
+     "label": "Solubility in presence of a common ion",
+     "tex": "K_{sp} = (xS')^x(yS' + c)^y \\approx x^x (S')^x c^y",
+     "note": "Valid when $yS' \\ll c$. Beware stoichiometry of the added salt: $0.1\\text{ M}$ $\\text{K}_2\\text{SO}_4$ gives $c = 0.1\\text{ M}$ $\\text{SO}_4^{2-}$ (not $0.2\\text{ M}$)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "text": "**NCERT applications of common ion effect:**\n1. Passing $\\text{HCl}(g)$ through saturated $\\text{NaCl}$ precipitates pure $\\text{NaCl}$ (purification; more soluble $\\text{CaCl}_2$ and $\\text{MgCl}_2$ remain in solution), and through saturated $\\text{BaCl}_2$ produces white turbidity.\n2. **Salting out of soap:** Adding $\\text{NaCl}$ precipitates sodium stearate.\n3. **Boiling temporary hard water:** $\\text{Mg(HCO}_3)_2$ decomposes to $\\text{Mg(OH)}_2$ rather than $\\text{MgCO}_3$ because $K_{sp}(\\text{Mg(OH)}_2) \\ll K_{sp}(\\text{MgCO}_3)$."
+    },
+    {
+     "type": "table",
+     "caption": "Ionic product (Qsp) vs Solubility product (Ksp)",
+     "head": [
+      "Condition",
+      "Solution state",
+      "Outcome"
+     ],
+     "rows": [
+      [
+       "$Q_{sp} < K_{sp}$",
+       "Unsaturated",
+       "No precipitation"
+      ],
+      [
+       "$Q_{sp} = K_{sp}$",
+       "Saturated",
+       "Precipitation just begins"
+      ],
+      [
+       "$Q_{sp} > K_{sp}$",
+       "Supersaturated",
+       "Precipitation occurs until $Q_{sp} = K_{sp}$"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"common-ion-precipitation-ph-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><path d=\"M 95 35 Q 130 145 215 175 Q 300 192 420 197 L 420 35 Z\" fill=\"#db2777\" fill-opacity=\"0.10\" /><path d=\"M 65 205 L 420 205 L 420 197 Q 300 192 215 175 Q 130 145 95 35 L 65 35 Z\" fill=\"#059669\" fill-opacity=\"0.08\" /><line x1=\"65\" y1=\"205\" x2=\"435\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#common-ion-precipitation-ph-arrow)\" /><line x1=\"65\" y1=\"205\" x2=\"65\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#common-ion-precipitation-ph-arrow)\" /><path d=\"M 95 35 Q 130 145 215 175 Q 300 192 420 197\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"442\" y=\"210\" font-size=\"14\" fill=\"#0f172a\">[B⁻]</text><text x=\"34\" y=\"24\" font-size=\"14\" fill=\"#0f172a\">[A⁺]</text><text x=\"48\" y=\"218\" font-size=\"14\" fill=\"#0f172a\">O</text><text x=\"265\" y=\"85\" font-size=\"15\" fill=\"#db2777\">Precipitate forms</text><text x=\"265\" y=\"105\" font-size=\"14\" fill=\"#db2777\">(Qsp &gt; Ksp)</text><text x=\"78\" y=\"175\" font-size=\"14\" fill=\"#059669\">Unsaturated</text><text x=\"78\" y=\"193\" font-size=\"14\" fill=\"#059669\">(Qsp &lt; Ksp)</text><text x=\"190\" y=\"148\" font-size=\"14\" fill=\"#4f46e5\">Qsp = Ksp</text></svg>",
+     "caption": "The Qsp = Ksp hyperbola divides the concentration plane into an unsaturated zone (below) and a precipitation zone (above).",
+     "alt": "Hyperbolic curve Qsp equals Ksp separating the shaded unsaturated region below from the shaded precipitate region above."
+    },
+    {
+     "type": "text",
+     "text": "**Mixing two solutions:** Always dilute both ion concentrations to $V_{\\text{total}} = V_1 + V_2$ before evaluating $Q_{sp}$.\n**Selective precipitation:** When adding a common precipitant, the salt needing the ==smallest precipitant concentration== precipitates **first** (and the one needing the largest precipitates **last**). In qualitative analysis, Group II sulphides (very low $K_{sp}$) precipitate in **acidic $\\text{H}_2\\text{S}$** (low $[\\text{S}^{2-}]$), whereas Group IV sulphides require **alkaline $\\text{H}_2\\text{S}$**."
+    },
+    {
+     "type": "formula",
+     "label": "Simultaneous solubility & pH-dependent solubility",
+     "tex": "\\begin{gathered}\\frac{[\\text{Cl}^-]}{[\\text{Br}^-]} = \\frac{K_{sp}(\\text{AgCl})}{K_{sp}(\\text{AgBr})}, \\quad [\\text{Ag}^+] = \\sqrt{K_{sp1} + K_{sp2}} \\\\[6pt] S = \\sqrt{K_{sp}\\left(1 + \\frac{[\\text{H}^+]}{K_a}\\right)} \\quad (1:1\\text{ salt of weak acid})\\end{gathered}",
+     "note": "Complexation also boosts solubility: $\\text{AgCl}$ dissolves in $\\text{NH}_4\\text{OH}$ by forming $[\\text{Ag(NH}_3)_2]^+$, so $\\text{AgCl}$ solubility is **highest in $\\text{NH}_4\\text{OH}$** ($> \\text{pure water} > \\text{NaCl}$ or $\\text{AgNO}_3$). Electrochemistry link: $E_{\\text{Cu}^{2+}/\\text{Cu}}$ at $\\text{pH } 14$ uses $[\\text{Cu}^{2+}] = K_{sp}(\\text{Cu(OH)}_2)$."
+    },
+    {
+     "type": "example",
+     "title": "Common ion solubility (CaF₂ and BaSO₄)",
+     "question": "(a) Find molar solubility of $\\text{CaF}_2$ ($K_{sp} = 4.0 \\times 10^{-11}$) in $0.1\\text{ M}$ $\\text{NaF}$.\n(b) Find solubility of $\\text{BaSO}_4$ ($K_{sp} = 1.0 \\times 10^{-10}$, $M = 233\\text{ g mol}^{-1}$) in $0.1\\text{ M}$ $\\text{K}_2\\text{SO}_4$ in $\\text{g L}^{-1}$.\n(c) Find the ratio of solubility of $\\text{AgCl}$ ($K_{sp} = 1.0 \\times 10^{-10}$) in $0.1\\text{ M}$ $\\text{KCl}$ to its solubility in pure water.",
+     "steps": [
+      "(a) In $0.1\\text{ M}$ $\\text{NaF}$, $[\\text{F}^-] \\approx 0.1\\text{ M}$ and $[\\text{Ca}^{2+}] = S'$.",
+      "$S'(0.1)^2 = 4.0 \\times 10^{-11} \\implies S' = 4.0 \\times 10^{-9}\\text{ mol L}^{-1}$.",
+      "(b) $0.1\\text{ M}$ $\\text{K}_2\\text{SO}_4$ supplies $[\\text{SO}_4^{2-}] = 0.1\\text{ M}$, so $S' = \\frac{1.0 \\times 10^{-10}}{0.1} = 10^{-9}\\text{ mol L}^{-1}$.",
+      "In $\\text{g L}^{-1}$: $10^{-9} \\times 233 = 2.33 \\times 10^{-7}\\text{ g L}^{-1}$.",
+      "(c) In pure water, $S = \\sqrt{K_{sp}} = 1.0 \\times 10^{-5}\\text{ M}$. In $0.1\\text{ M}$ $\\text{KCl}$, $S' = K_{sp}/0.1 = 1.0 \\times 10^{-9}\\text{ M}$, so $S'/S = 10^{-9}/10^{-5} = 10^{-4}$."
+     ],
+     "answer": "(a) $4.0 \\times 10^{-9}\\text{ M}$; (b) $2.33 \\times 10^{-7}\\text{ g L}^{-1}$; (c) $10^{-4}$"
+    },
+    {
+     "type": "example",
+     "title": "Mixing solutions (Qsp vs Ksp) & minimum pH",
+     "question": "(a) Does $\\text{PbCl}_2$ ($K_{sp} = 1.6 \\times 10^{-5}$) precipitate on mixing $300\\text{ mL}$ of $0.12\\text{ M}$ $\\text{Pb(NO}_3)_2$ and $100\\text{ mL}$ of $0.4\\text{ M}$ $\\text{NaCl}$?\n(b) At what minimum pH does $0.01\\text{ M}$ $\\text{Mg}^{2+}$ start precipitating as $\\text{Mg(OH)}_2$ ($K_{sp} = 1.0 \\times 10^{-11}$)?",
+     "steps": [
+      "(a) $V_{\\text{total}} = 400\\text{ mL}$. $[\\text{Pb}^{2+}] = 0.12 \\times \\frac{300}{400} = 0.09\\text{ M}$; $[\\text{Cl}^-] = 0.4 \\times \\frac{100}{400} = 0.10\\text{ M}$.",
+      "$Q_{sp} = (0.09)(0.10)^2 = 9.0 \\times 10^{-4} > 1.6 \\times 10^{-5}$, so $\\text{PbCl}_2$ precipitates.",
+      "(b) Precipitation begins when $[\\text{OH}^-] = \\sqrt{K_{sp}/[\\text{Mg}^{2+}]} = \\sqrt{1.0\\times 10^{-11}/0.01} = 10^{-4.5}\\text{ M}$.",
+      "Thus $\\text{pOH} = 4.5 \\implies \\text{pH} = 14 - 4.5 = 9.5$."
+     ],
+     "answer": "(a) Yes, $Q_{sp} > K_{sp}$; (b) $\\text{pH} = 9.5$"
+    },
+    {
+     "type": "example",
+     "title": "Selective precipitation & pH-dependent solubility",
+     "question": "(a) $\\text{AgNO}_3$ is added to a solution $0.01\\text{ M}$ each in $\\text{Cl}^-, \\text{Br}^-, \\text{I}^-, \\text{CrO}_4^{2-}$ ($K_{sp}$: $\\text{AgI } 8.3\\times 10^{-17}$, $\\text{AgBr } 5.0\\times 10^{-13}$, $\\text{AgCl } 1.8\\times 10^{-10}$, $\\text{Ag}_2\\text{CrO}_4\\ 1.1\\times 10^{-12}$). Which precipitates last?\n(b) Find solubility of $\\text{AgCN}$ ($K_{sp} = 2.0 \\times 10^{-16}$, $K_a(\\text{HCN}) = 5.0 \\times 10^{-10}$) at $\\text{pH} = 3$.",
+     "steps": [
+      "(a) Required $[\\text{Ag}^+]$: $\\text{AgI}: 8.3\\times 10^{-15}\\text{ M}$; $\\text{AgBr}: 5.0\\times 10^{-11}\\text{ M}$; $\\text{AgCl}: 1.8\\times 10^{-8}\\text{ M}$; $\\text{Ag}_2\\text{CrO}_4: \\sqrt{1.1\\times 10^{-12}/0.01} = 1.05\\times 10^{-5}\\text{ M}$.",
+      "$\\text{Ag}_2\\text{CrO}_4$ needs the largest $[\\text{Ag}^+]$, so it precipitates **last**.",
+      "(b) At $\\text{pH} = 3$, $[\\text{H}^+] = 10^{-3}\\text{ M}$: $$S = \\sqrt{2.0\\times 10^{-16}\\left(1 + \\frac{10^{-3}}{5.0\\times 10^{-10}}\\right)} \\approx \\sqrt{4.0\\times 10^{-10}} = 2.0\\times 10^{-5}\\text{ M}$$"
+     ],
+     "answer": "(a) $\\text{Ag}_2\\text{CrO}_4$ precipitates last; (b) $2.0 \\times 10^{-5}\\text{ M}$"
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "1. Always dilute to $V_1 + V_2$ when mixing two solutions before computing $Q_{sp}$.\n2. Never compare raw $K_{sp}$ between $1:2$ $\\text{Ag}_2\\text{CrO}_4$ and $1:1$ $\\text{AgCl}$ for precipitation order—compare the required $[\\text{Ag}^+]$.\n3. Use $c$ (not $2c$) for $[\\text{SO}_4^{2-}]$ from $\\text{K}_2\\text{SO}_4$."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "physical-equilibrium",
+   "label": "Henry's law",
+   "tex": "p = K_{\\text{H}}\\,x",
+   "note": "$m = k\\,p$; solubility of a gas decreases with increasing $T$"
+  },
+  {
+   "section": "dynamic-chemical-equilibrium",
+   "label": "Equilibrium constant from rate constants",
+   "tex": "K_c = \\frac{k_f}{k_b}",
+   "note": "At equilibrium, $r_f = r_b > 0$"
+  },
+  {
+   "section": "equilibrium-constants-kc-kp",
+   "label": "Kp–Kc–Kx relation",
+   "tex": "K_p = K_c(RT)^{\\Delta n_g} = K_x\\,P^{\\Delta n_g}",
+   "note": "$\\Delta n_g = n_g(\\text{products}) - n_g(\\text{reactants})$"
+  },
+  {
+   "section": "equilibrium-constants-kc-kp",
+   "label": "Algebraic manipulation of K",
+   "tex": "\\begin{gathered}\\text{Reverse: }1/K, \\quad \\times n:\\ K^n \\\\[4pt] \\text{Add: }K_1 K_2, \\quad \\text{Subtract: }K_1/K_2\\end{gathered}"
+  },
+  {
+   "section": "equilibrium-constants-kc-kp",
+   "label": "Stepwise and overall constants",
+   "tex": "\\beta_n = K_1 K_2 \\cdots K_n, \\quad K_{\\text{diss}} = \\frac{1}{\\beta_n}"
+  },
+  {
+   "section": "heterogeneous-simultaneous-equilibria",
+   "label": "Pure solids and liquids",
+   "tex": "a_{\\text{solid}} = a_{\\text{pure liquid}} = 1",
+   "note": "Omitted from $K_c$, $K_p$, and $\\Delta n_g$"
+  },
+  {
+   "section": "ice-tables-alpha-vapour-density",
+   "label": "$K_p$–$\\alpha$–$P$ for $A \\rightleftharpoons B + C$",
+   "tex": "K_p = \\frac{\\alpha^2 P}{1 - \\alpha^2}",
+   "note": "Small $\\alpha$: $\\alpha \\approx \\sqrt{K_p/P}$"
+  },
+  {
+   "section": "ice-tables-alpha-vapour-density",
+   "label": "$K_p$–$\\alpha$–$P$ for $\\text{N}_2\\text{O}_4 \\rightleftharpoons 2\\text{NO}_2$",
+   "tex": "K_p = \\frac{4\\alpha^2 P}{1 - \\alpha^2}",
+   "note": "Small $\\alpha$: $\\alpha \\approx \\frac{1}{2}\\sqrt{K_p/P}$"
+  },
+  {
+   "section": "ice-tables-alpha-vapour-density",
+   "label": "Vapour density and $\\alpha$",
+   "tex": "\\alpha = \\frac{D - d}{(n - 1)d} = \\frac{M_{\\text{th}} - M_{\\text{obs}}}{(n - 1)M_{\\text{obs}}}",
+   "note": "$n$ = gaseous product moles per mol reactant"
+  },
+  {
+   "section": "reaction-quotient-extent",
+   "label": "Reaction quotient $Q_c$",
+   "tex": "Q_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}",
+   "note": "$Q < K$ forward; $Q = K$ eq.; $Q > K$ backward"
+  },
+  {
+   "section": "thermodynamics-vant-hoff",
+   "label": "Gibbs energy and $Q$",
+   "tex": "\\Delta_r G = \\Delta_r G^\\circ + RT\\ln Q = RT\\ln\\!\\left(\\frac{Q}{K}\\right)"
+  },
+  {
+   "section": "thermodynamics-vant-hoff",
+   "label": "Standard Gibbs energy and $K$",
+   "tex": "\\Delta_r G^\\circ = -RT\\ln K = -2.303\\,RT\\log_{10} K",
+   "note": "Use $K_p$ in bar for gas-phase reactions"
+  },
+  {
+   "section": "thermodynamics-vant-hoff",
+   "label": "Equilibrium temperature",
+   "tex": "T_e = \\frac{\\Delta_r H^\\circ}{\\Delta_r S^\\circ}"
+  },
+  {
+   "section": "thermodynamics-vant-hoff",
+   "label": "Integrated van 't Hoff equation",
+   "tex": "\\log_{10}\\!\\left(\\frac{K_2}{K_1}\\right) = \\frac{\\Delta_r H^\\circ}{2.303\\,R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)"
+  },
+  {
+   "section": "thermodynamics-vant-hoff",
+   "label": "Redox $E^\\circ_{\\text{cell}}$ and $K$",
+   "tex": "E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log_{10} K\\quad (298\\ \\text{K})"
+  },
+  {
+   "section": "electrolytes-acid-base-theories",
+   "label": "Boron trihalide Lewis acidity",
+   "tex": "\\text{BI}_3 > \\text{BBr}_3 > \\text{BCl}_3 > \\text{BF}_3",
+   "note": "Due to strongest $\\text{p}\\pi\\text{–p}\\pi$ back-bonding in $\\text{BF}_3$"
+  },
+  {
+   "section": "water-autoionization-ph-scale",
+   "label": "Ionic product of water",
+   "tex": "K_w = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}\\ \\text{M}^2\\ (298\\ \\text{K})",
+   "note": "Endothermic: $K_w$ increases with $T$; neutral $\\text{pH} = \\frac{1}{2}pK_w$"
+  },
+  {
+   "section": "water-autoionization-ph-scale",
+   "label": "pH and pOH",
+   "tex": "\\text{pH} + \\text{pOH} = pK_w",
+   "note": "$\\text{pH} = -\\log_{10}[\\text{H}^+]$"
+  },
+  {
+   "section": "water-autoionization-ph-scale",
+   "label": "Very dilute strong acid",
+   "tex": "[\\text{H}^+]^2 - C[\\text{H}^+] - K_w = 0",
+   "note": "Use when $C \\le 10^{-6}\\ \\text{M}$"
+  },
+  {
+   "section": "water-autoionization-ph-scale",
+   "label": "Strong acid–base mixing",
+   "tex": "N_{\\text{net}} = \\frac{|\\sum N_a V_a - \\sum N_b V_b|}{V_{\\text{total}}}"
+  },
+  {
+   "section": "weak-acids-bases-ostwald",
+   "label": "Ostwald's dilution law",
+   "tex": "K_a = \\frac{c\\alpha^2}{1 - \\alpha}",
+   "note": "Small $\\alpha$ ($c/K_a \\ge 400$): $\\alpha = \\sqrt{K_a/c}$, $[\\text{H}^+] = \\sqrt{K_a c}$"
+  },
+  {
+   "section": "weak-acids-bases-ostwald",
+   "label": "Exact pH–pKa–α link",
+   "tex": "\\text{pH} - pK_a = \\log_{10}\\left(\\frac{\\alpha}{1 - \\alpha}\\right)"
+  },
+  {
+   "section": "weak-acids-bases-ostwald",
+   "label": "Concentrated AxBy dissociation",
+   "tex": "\\alpha = \\left(\\frac{K}{x^x y^y c^{x+y-1}}\\right)^{\\frac{1}{x+y}}"
+  },
+  {
+   "section": "weak-acids-bases-ostwald",
+   "label": "Conjugate Ka–Kb relation",
+   "tex": "K_a \\cdot K_b = K_w, \\quad pK_a + pK_b = 14\\ (298\\ \\text{K})"
+  },
+  {
+   "section": "polyprotic-acids-common-ion",
+   "label": "Polyprotic overall K",
+   "tex": "K = K_{a1}K_{a2}K_{a3}"
+  },
+  {
+   "section": "polyprotic-acids-common-ion",
+   "label": "H₂S in strong acid",
+   "tex": "[\\text{S}^{2-}] = \\frac{K_{a1}K_{a2}[\\text{H}_2\\text{S}]}{[\\text{H}^+]^2}"
+  },
+  {
+   "section": "polyprotic-acids-common-ion",
+   "label": "Two weak acids mixture",
+   "tex": "[\\text{H}^+] = \\sqrt{K_{a1}c_1 + K_{a2}c_2}"
+  },
+  {
+   "section": "polyprotic-acids-common-ion",
+   "label": "Amphiprotic salt / pI",
+   "tex": "\\text{pH} = \\frac{pK_{a1} + pK_{a2}}{2}"
+  },
+  {
+   "section": "salt-hydrolysis",
+   "label": "WA + SB salt pH",
+   "tex": "\\text{pH} = 7 + \\frac{1}{2}(pK_a + \\log c)",
+   "note": "$K_h = K_w/K_a$"
+  },
+  {
+   "section": "salt-hydrolysis",
+   "label": "SA + WB salt pH",
+   "tex": "\\text{pH} = 7 - \\frac{1}{2}(pK_b + \\log c)",
+   "note": "$K_h = K_w/K_b$"
+  },
+  {
+   "section": "salt-hydrolysis",
+   "label": "WA + WB salt pH",
+   "tex": "\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b)",
+   "note": "$K_h = K_w/(K_a K_b)$; independent of $c$"
+  },
+  {
+   "section": "buffer-solutions",
+   "label": "Henderson–Hasselbalch (acidic buffer)",
+   "tex": "\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{Salt}]}{[\\text{Acid}]}",
+   "note": "Effective range: $\\text{p}K_a \\pm 1$; max capacity at $[\\text{Salt}] = [\\text{Acid}]$"
+  },
+  {
+   "section": "buffer-solutions",
+   "label": "Henderson–Hasselbalch (basic buffer)",
+   "tex": "\\text{pOH} = \\text{p}K_b + \\log_{10}\\frac{[\\text{Salt}]}{[\\text{Base}]}",
+   "note": "$\\text{pH} = 14 - \\text{pOH}$ at $298\\text{ K}$"
+  },
+  {
+   "section": "buffer-solutions",
+   "label": "Buffer capacity",
+   "tex": "\\beta = \\frac{\\Delta n}{|\\Delta\\text{pH}|}"
+  },
+  {
+   "section": "acid-base-titrations-indicators",
+   "label": "Indicator equation (Ostwald)",
+   "tex": "\\text{pH} = \\text{p}K_{\\text{In}} + \\log_{10}\\frac{[\\text{In}^-]}{[\\text{HIn}]}",
+   "note": "Transition range: $\\text{p}K_{\\text{In}} \\pm 1$"
+  },
+  {
+   "section": "solubility-product-ksp",
+   "label": "General Ksp–S relation",
+   "tex": "K_{sp} = x^x y^y S^{x+y}",
+   "note": "$\\text{AB}: S^2$; $\\text{AB}_2: 4S^3$; $\\text{AB}_3: 27S^4$; $\\text{A}_3\\text{B}_2: 108S^5$"
+  },
+  {
+   "section": "common-ion-precipitation-ph",
+   "label": "Solubility in common ion (conc. c)",
+   "tex": "K_{sp} \\approx x^x (S')^x c^y"
+  },
+  {
+   "section": "common-ion-precipitation-ph",
+   "label": "Simultaneous solubility (AB + AC)",
+   "tex": "[\\text{A}^+] = \\sqrt{K_{sp1} + K_{sp2}}"
+  },
+  {
+   "section": "common-ion-precipitation-ph",
+   "label": "pH-dependent solubility (1:1 WA salt)",
+   "tex": "S = \\sqrt{K_{sp}\\left(1 + \\frac{[\\text{H}^+]}{K_a}\\right)}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Does the equilibrium vapour pressure of a liquid change if the container volume is doubled at constant $T$?",
+   "back": "**No.** It depends only on temperature and the nature of the liquid (provided both liquid and vapour coexist)."
+  },
+  {
+   "front": "What happens to the solubility of a gas in a liquid when temperature increases?",
+   "back": "It **decreases** ($K_{\\text{H}}$ increases with $T$)."
+  },
+  {
+   "front": "Are reactant and product concentrations necessarily equal at chemical equilibrium?",
+   "back": "**No.** Concentrations become **constant**, while forward and backward **rates** become equal ($r_f = r_b > 0$)."
+  },
+  {
+   "front": "Which experiment proves that chemical equilibrium is dynamic?",
+   "back": "Adding **$\\text{D}_2$** to an equilibrium Haber mixture ($\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$) produces $\\text{NH}_2\\text{D}$, $\\text{NHD}_2$, and $\\text{ND}_3$."
+  },
+  {
+   "front": "When is $K_p = K_c$?",
+   "back": "When $\\Delta n_g = 0$ (equal moles of gaseous products and reactants)."
+  },
+  {
+   "front": "How does $K$ change if a balanced equation is reversed and multiplied by $1/2$?",
+   "back": "$K' = K^{-1/2} = \\dfrac{1}{\\sqrt{K}}$."
+  },
+  {
+   "front": "Does a catalyst change $K_c$ or $K_p$?",
+   "back": "**No.** $K_c$ and $K_p$ depend only on temperature and how the equation is written."
+  },
+  {
+   "front": "Why are pure solids and pure liquids omitted from $K_c$ and $K_p$?",
+   "back": "Their molar density is constant at a given $T$, so their standard activity is $1$."
+  },
+  {
+   "front": "What is the small-$\\alpha$ relation between $\\alpha$ and total pressure $P$ for $AB_2(g) \\rightleftharpoons AB(g) + \\frac{1}{2}B_2(g)$?",
+   "back": "$\\alpha \\approx \\left(\\frac{2K_p^2}{P}\\right)^{1/3}$, so $\\alpha \\propto P^{-1/3}$."
+  },
+  {
+   "front": "How does vapour density give the degree of dissociation $\\alpha$?",
+   "back": "$\\alpha = \\frac{D - d}{(n - 1)d}$, where $D = M_{\\text{th}}/2$, $d = M_{\\text{obs}}/2$, and $n$ is the moles of gaseous products per mole of reactant."
+  },
+  {
+   "front": "If $Q_c > K_c$, which way does the reaction proceed?",
+   "back": "**Backward (reverse)** direction, until $Q_c$ decreases to $K_c$."
+  },
+  {
+   "front": "What is the sign of $\\Delta_r G^\\circ$ when $K > 1$?",
+   "back": "**Negative** ($\\Delta_r G^\\circ = -RT\\ln K < 0$)."
+  },
+  {
+   "front": "What is the slope of a van 't Hoff plot ($\\ln K$ vs $1/T$)?",
+   "back": "$-\\frac{\\Delta_r H^\\circ}{R}$ (negative for endothermic, positive for exothermic)."
+  },
+  {
+   "front": "How does adding an inert gas affect equilibrium at constant $V$ vs constant $P$?",
+   "back": "Constant $V$: **no shift**. Constant $P$: shifts toward **more moles of gas** (no shift if $\\Delta n_g = 0$)."
+  },
+  {
+   "front": "Which factor(s) can change the numerical value of the equilibrium constant $K$?",
+   "back": "**Only temperature** (not concentration, pressure, volume, inert gas, or catalyst)."
+  },
+  {
+   "front": "Which boron trihalide is the strongest Lewis acid, and why?",
+   "back": "$\\text{BI}_3$ ($\\text{BI}_3 > \\text{BBr}_3 > \\text{BCl}_3 > \\text{BF}_3$), because $\\text{p}\\pi\\text{–p}\\pi$ back-bonding is strongest in $\\text{BF}_3$ and weakest in $\\text{BI}_3$."
+  },
+  {
+   "front": "What happens to $K_w$ and neutral pH of pure water when temperature increases?",
+   "back": "$K_w$ **increases** (endothermic) and neutral $\\text{pH} = \\frac{1}{2}pK_w$ **decreases** below $7$, while water remains **neutral** ($[\\text{H}^+] = [\\text{OH}^-]$)."
+  },
+  {
+   "front": "What is the pH of $10^{-8}\\ \\text{M}\\ \\text{HCl}$ at $298\\ \\text{K}$?",
+   "back": "Approximately **$6.98$** (never $8$), obtained from $[\\text{H}^+]^2 - 10^{-8}[\\text{H}^+] - 10^{-14} = 0$."
+  },
+  {
+   "front": "What is the exact relation between $\\text{pH}$, $pK_a$, and degree of dissociation $\\alpha$?",
+   "back": "$\\text{pH} - pK_a = \\log_{10}\\left(\\dfrac{\\alpha}{1 - \\alpha}\\right)$."
+  },
+  {
+   "front": "What is $\\alpha$ for a concentrated weak electrolyte $\\text{A}_2\\text{B}_3$?",
+   "back": "$\\alpha = \\left(\\dfrac{K}{108\\,c^4}\\right)^{1/5}$ (from $x^x y^y = 2^2 \\cdot 3^3 = 108$)."
+  },
+  {
+   "front": "How is the overall ionisation constant $K$ of $\\text{H}_3\\text{PO}_4$ related to $K_{a1}, K_{a2}, K_{a3}$?",
+   "back": "$K = K_{a1}\\,K_{a2}\\,K_{a3}$, so $\\log K = \\log K_{a1} + \\log K_{a2} + \\log K_{a3}$."
+  },
+  {
+   "front": "Which salt class has a pH independent of concentration (when $h \\ll 1$)?",
+   "back": "**Weak acid + weak base** salts: $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b)$."
+  },
+  {
+   "front": "What is the effective anion concentration $c$ in $0.005\\ \\text{M}\\ \\text{Ca(lactate)}_2$?",
+   "back": "$c = 2 \\times 0.005 = 0.01\\ \\text{M}$ (two lactate ions per formula unit)."
+  },
+  {
+   "front": "What is the effective pH range of a buffer, and when is its buffer capacity maximum?",
+   "back": "Range: **$\\text{p}K_a \\pm 1$**. Maximum capacity at **$[\\text{Salt}] = [\\text{Acid}]$** (where $\\text{pH} = \\text{p}K_a$)."
+  },
+  {
+   "front": "Which conjugate pair buffers human blood, and at what pH?",
+   "back": "**$\\text{H}_2\\text{CO}_3 / \\text{HCO}_3^-$** at $\\text{pH} \\approx 7.4$."
+  },
+  {
+   "front": "Does moderate dilution change the pH of a buffer?",
+   "back": "**No.** The ratio $[\\text{Salt}]/[\\text{Acid}]$ is unchanged (though buffer capacity decreases)."
+  },
+  {
+   "front": "Which indicator is used for weak acid vs strong base, and what is its colour change?",
+   "back": "**Phenolphthalein** (weak organic acid, $\\text{pH } 8.2\\text{–}10.0$): colourless (benzenoid) in acid to **pink** (quinonoid) in base."
+  },
+  {
+   "front": "Which indicator is used for weak base vs strong acid, and which form is more deeply coloured?",
+   "back": "**Methyl orange** (weak organic base, $\\text{pH } 3.1\\text{–}4.4$): **red quinonoid** (deeper) in acid to yellow benzenoid in base."
+  },
+  {
+   "front": "What is $K_{sp}$ in terms of $S$ for $\\text{A}_3\\text{B}_2$?",
+   "back": "**$108S^5$** ($3^3 \\cdot 2^2 \\cdot S^{3+2}$)."
+  },
+  {
+   "front": "When does precipitation occur on mixing two ionic solutions?",
+   "back": "When **$Q_{sp} > K_{sp}$** (computed after diluting concentrations to $V_1 + V_2$)."
+  },
+  {
+   "front": "In fractional precipitation, which salt precipitates first?",
+   "back": "The salt requiring the **smallest concentration of the added precipitant** (not necessarily the smallest $K_{sp}$ across different stoichiometries)."
+  },
+  {
+   "front": "Which form of an ionisable group predominates when $\\text{pH} > \\text{p}K_a$ vs $\\text{pH} < \\text{p}K_a$?",
+   "back": "For $\\text{pH} > \\text{p}K_a$, the **deprotonated (basic)** form predominates; for $\\text{pH} < \\text{p}K_a$, the **protonated (acidic)** form predominates."
+  },
+  {
+   "front": "Why is $\\text{AgCl}$ more soluble in $\\text{NH}_4\\text{OH}$ than in pure water or $\\text{NaCl}$?",
+   "back": "$\\text{NH}_3$ forms the soluble complex **$[\\text{Ag(NH}_3)_2]^+$**, shifting $\\text{AgCl}(s) \\rightleftharpoons \\text{Ag}^+ + \\text{Cl}^-$ forward (whereas $\\text{NaCl}$ suppresses solubility via common $\\text{Cl}^-$)."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Physical Equilibrium & Henry's Law",
+   "section": "physical-equilibrium",
+   "match": [
+    "reversible process in a state of equilibrium",
+    "partial pressure of CO₂",
+    "Henry",
+    "physical equilibrium"
+   ]
+  },
+  {
+   "label": "Dynamic Equilibrium & Rate Constants",
+   "section": "dynamic-chemical-equilibrium",
+   "match": [
+    "backward reaction rate constant",
+    "forward reaction rate constant",
+    "attainment of equilibrium",
+    "square.*circle.*equilibrium"
+   ]
+  },
+  {
+   "label": "Kc, Kp & Equilibrium Constant Rules",
+   "section": "equilibrium-constants-kc-kp",
+   "match": [
+    "K[ₚp]\\s*and\\s*K_?[cC]",
+    "K_?P\\s*/\\s*K_?C",
+    "K[ₚp]\\s*=.*K_?[cC]",
+    "relation between K₁ and K₂",
+    "K₁.*K₂.*K₃",
+    "equilibrium constant for the reaction.*at the same temperature",
+    "stability constants K₁"
+   ]
+  },
+  {
+   "label": "Heterogeneous & Simultaneous Equilibria",
+   "section": "heterogeneous-simultaneous-equilibria",
+   "match": [
+    "CaCO₃\\(s\\).*CO₂",
+    "Fe₂N\\(s\\)",
+    "solid XY",
+    "graphite.*CO₂",
+    "A\\(s\\)\\s*⇌\\s*M\\(s\\)"
+   ]
+  },
+  {
+   "label": "ICE Tables & Degree of Dissociation",
+   "section": "ice-tables-alpha-vapour-density",
+   "match": [
+    "degree of dissociation",
+    "equimolar solution",
+    "total pressure at equilibrium",
+    "sealed.*vessel",
+    "initial concentration.*equilibrium",
+    "2NOCl",
+    "PCl₅.*dissociates"
+   ]
+  },
+  {
+   "label": "Reaction Quotient & Extent of Reaction",
+   "section": "reaction-quotient-extent",
+   "match": [
+    "composition of reaction mixture",
+    "1\\.6\\s*×\\s*10¹²",
+    "reaction quotient"
+   ]
+  },
+  {
+   "label": "Gibbs Energy, van 't Hoff & E° Link",
+   "section": "thermodynamics-vant-hoff",
+   "match": [
+    "Gibbs free energy",
+    "standard free energy",
+    "Δ\\s*G",
+    "Δ\\s*H.*Δ\\s*S",
+    "van.*t Hoff",
+    "temperature dependence of equilibrium constant",
+    "T₁\\s*=.*K₁.*T₂\\s*=.*K₂",
+    "E_.*°|E\\^°"
+   ]
+  },
+  {
+   "label": "Le Chatelier's Principle & Factors",
+   "section": "le-chateliers-principle",
+   "match": [
+    "Le[- ]?Chatelier",
+    "catalyst",
+    "xenon gas",
+    "adding N₂",
+    "pressure applied over the system",
+    "favoured in forward",
+    "Higher yield of NO",
+    "Cr₂\\s*O₇²⁻.*CrO₄²⁻"
+   ]
+  },
+  {
+   "label": "Brønsted–Lowry & Lewis Acids/Bases",
+   "section": "electrolytes-acid-base-theories",
+   "match": [
+    "Bronsted",
+    "Brønsted",
+    "conjugate base",
+    "Lewis acid",
+    "Lewis base",
+    "boron tri\\s*halides",
+    "amphoteric nature of water"
+   ]
+  },
+  {
+   "label": "Kw, pH Scale & Strong Acid/Base Mixing",
+   "section": "water-autoionization-ph-scale",
+   "match": [
+    "K_w of water",
+    "pH of water",
+    "Ionic product of water",
+    "diluted by adding",
+    "litres of water must be added",
+    "1\\s*×\\s*10⁻⁸.*HCl",
+    "mixing.*HCl.*NaOH",
+    "HCl is mixed with.*H₂\\s*SO₄",
+    "basicity of the acid"
+   ]
+  },
+  {
+   "label": "Weak Acids, Bases & Ostwald Dilution",
+   "section": "weak-acids-bases-ostwald",
+   "match": [
+    "weak acid",
+    "weak electrolyte",
+    "Ostwald",
+    "acetic acid solution is 1%",
+    "butyric acid",
+    "pH\\s*-\\s*pK[ₐa]",
+    "diluted with excess of water.*pH.*changes"
+   ]
+  },
+  {
+   "label": "Polyprotic Acids & Common Ion Effect",
+   "section": "polyprotic-acids-common-ion",
+   "match": [
+    "Phosphoric acid ionizes",
+    "K_?a₁.*K_?a₂",
+    "Sulphurous acid",
+    "H₂S.*HCl",
+    "H₂C₂O₄",
+    "H₂PO₄\\^?−",
+    "dibasic acid H₂A",
+    "isoelectric point"
+   ]
+  },
+  {
+   "label": "Salt Hydrolysis & Salt Solution pH",
+   "section": "salt-hydrolysis",
+   "match": [
+    "ammonium acetate",
+    "dimethyl ammonium acetate",
+    "ammonium phosphate",
+    "NH₄Cl solution",
+    "calcium lactate",
+    "pH of their salt"
+   ]
+  },
+  {
+   "label": "Buffer Solutions & Henderson–Hasselbalch",
+   "section": "buffer-solutions",
+   "match": [
+    "buffer",
+    "sodium acetate.*acetic acid",
+    "sodium benzoate",
+    "CH₃COONa.*CH₃COOH",
+    "NH₃.*NH₄\\s*Cl",
+    "NH₄OH.*NH₄Cl",
+    "predominant form"
+   ]
+  },
+  {
+   "label": "Acid–Base Titration Curves & Indicators",
+   "section": "acid-base-titrations-indicators",
+   "match": [
+    "titrat",
+    "indicator",
+    "phenolphthalein",
+    "methyl orange",
+    "primary standards"
+   ]
+  },
+  {
+   "label": "Solubility Product (Ksp) & Molar Solubility",
+   "section": "solubility-product-ksp",
+   "match": [
+    "sparingly soluble salt",
+    "solubility product.*Kₛₚ|Kₛₚ.*solubility",
+    "molar solubility of.*in water",
+    "solubility of BaSO₄ in water",
+    "saturated solution of.*pH.*Kₛₚ|pH of a saturated solution",
+    "solubility curve given below"
+   ]
+  },
+  {
+   "label": "Common Ion Solubility, Precipitation & pH",
+   "section": "common-ion-precipitation-ph",
+   "match": [
+    "solubility of AgCl in",
+    "molar solubility of.*in.*0\\.",
+    "solubility of.*in a buffer",
+    "start.*precipitat|precipitat.*last|just begins to precipitate",
+    "HCl.*saturated solution of.*(BaCl₂|NaCl)",
+    "mixture of.*Pb\\(NO₃\\)₂.*NaCl",
+    "solubility of AgCl will be maximum"
+   ]
+  }
+ ]
+}
