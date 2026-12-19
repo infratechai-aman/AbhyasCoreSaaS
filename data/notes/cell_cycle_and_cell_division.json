@@ -1,0 +1,1830 @@
+{
+ "chapterId": "cell_cycle_and_cell_division",
+ "name": "Cell Cycle and Cell Division",
+ "subject": "Biology",
+ "cls": "Class11",
+ "exams": [
+  "NEET"
+ ],
+ "source": "NCERT Biology Class 11, Chapter 10 (Cell Cycle and Cell Division, Rationalised Edition)",
+ "intro": "This chapter explains how a single cell grows, duplicates its genome and cytoplasmic organelles, and divides accurately by mitosis or meiosis. It is one of the highest-yield Class 11 chapters in NEET, consistently contributing 3–5 direct, statement-based, match-the-following, and chromosome/DNA-counting questions every year.",
+ "readMinutes": 55,
+ "sections": [
+  {
+   "id": "cell-cycle-overview",
+   "title": "Cell Cycle: Concept, Duration and Overview",
+   "summary": "What the cell cycle is, why it is genetically controlled, typical durations, and the canonical order of phases.",
+   "color": "mint",
+   "cover": {
+    "src": "/notes/cell_cycle_and_cell_division/cell-cycle-overview-cover.webp",
+    "alt": "Diagrammatic overview of a dividing eukaryotic cell progressing through the cell cycle"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Growth and reproduction** are fundamental characteristics of all living cells and organisms. Every cell reproduces by dividing into two daughter cells, each of which can grow and divide again so that a single parental cell gives rise to a population of millions of cells."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "**Rudolf Virchow** (1855) stated *==Omnis cellula-e cellula==* — all cells arise from pre-existing cells through cell division."
+    },
+    {
+     "type": "definition",
+     "term": "Cell cycle",
+     "text": "The ==ordered sequence of events== by which a cell duplicates its genome, synthesises the other cell constituents, and eventually divides into two daughter cells."
+    },
+    {
+     "type": "text",
+     "text": "Cell growth (in terms of **cytoplasmic increase**) is a ==continuous process== throughout the cycle, whereas **DNA synthesis** occurs during only one specific stage. The replicated chromosomes are then distributed to daughter nuclei by a complex series of events; all of these events are under **genetic control**."
+    },
+    {
+     "type": "table",
+     "caption": "Typical cell cycle durations (NCERT)",
+     "head": [
+      "Organism / Cell type",
+      "Total cycle duration",
+      "Key split"
+     ],
+     "rows": [
+      [
+       "Human cells in culture",
+       "~24 hours",
+       "Interphase >95%; M phase ~1 hour"
+      ],
+      [
+       "Yeast (*Saccharomyces*)",
+       "~90 minutes",
+       "Varies across organisms & cell types"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A typical eukaryotic cell cycle is divided into two basic phases: **Interphase** (the preparatory phase between two successive M phases) and **M Phase** (the actual cell division phase)."
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/cell-cycle-diagram.webp",
+     "alt": "Diagrammatic view of the eukaryotic cell cycle showing G1, S, G2, M phase, cytokinesis and G0",
+     "caption": "NCERT Fig. 10.1: Diagrammatic view of the cell cycle showing Interphase (G₁, S, G₂), M phase (karyokinesis + cytokinesis) and G₀ exit.",
+     "labels": [
+      {
+       "x": 28,
+       "y": 24,
+       "text": "G₁ (Gap 1)"
+      },
+      {
+       "x": 75,
+       "y": 32,
+       "text": "S (Synthesis)"
+      },
+      {
+       "x": 70,
+       "y": 76,
+       "text": "G₂ (Gap 2)"
+      },
+      {
+       "x": 34,
+       "y": 80,
+       "text": "M Phase (P, M, A, T)"
+      },
+      {
+       "x": 18,
+       "y": 64,
+       "text": "Cytokinesis"
+      },
+      {
+       "x": 14,
+       "y": 38,
+       "text": "G₀ (Quiescent stage)"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "M phase begins with **karyokinesis** (nuclear division, separating the daughter chromosomes across Prophase, Metaphase, Anaphase and Telophase; see *M Phase Overview and Prophase*) and usually ends with **cytokinesis** (division of the cytoplasm)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Canonical sequence of the cell cycle",
+     "text": "The strict chronological order of stages in a mitotic cell cycle is:\n$$\\text{G}_1 \\rightarrow \\text{S} \\rightarrow \\text{G}_2 \\rightarrow \\text{Karyokinesis (P} \\rightarrow \\text{M} \\rightarrow \\text{A} \\rightarrow \\text{T)} \\rightarrow \\text{Cytokinesis}$$"
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Mitosis in Animals",
+      "points": [
+       "Seen **only in diploid somatic cells**",
+       "Exceptions: haploid cells divide by mitosis in some **social insects** (e.g., **male honeybees / drones**)"
+      ]
+     },
+     "right": {
+      "title": "Mitosis in Plants",
+      "points": [
+       "Seen in **both haploid and diploid cells**",
+       "Occurs in both gametophytic (n) and sporophytic (2n) tissues, as well as lower plants"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "interphase-phases",
+   "title": "Interphase: G₁, S and G₂ Phases",
+   "summary": "Events of G₁, S and G₂ phases, why 'resting phase' is a misnomer, and DNA vs chromosome count.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Although interphase is historically called the **resting phase**, this is a misnomer: ==interphase is the most metabolically active phase==, during which the cell prepares for division by undergoing both orderly cell growth and DNA replication. It has three subdivisions: **G₁**, **S** and **G₂**."
+    },
+    {
+     "type": "panels",
+     "title": "The three subdivisions of Interphase",
+     "items": [
+      {
+       "title": "1. G₁ Phase (Gap 1)",
+       "icon": "sun",
+       "color": "mint",
+       "points": [
+        "Interval between **mitosis** and initiation of **DNA replication**",
+        "Cell is metabolically active and continuously grows",
+        "RNA, protein synthesis and most organelle duplication occur",
+        "**No DNA replication** takes place"
+       ]
+      },
+      {
+       "title": "2. S Phase (Synthesis)",
+       "icon": "atom",
+       "color": "sky",
+       "points": [
+        "**DNA synthesis / replication** occurs",
+        "DNA content doubles ($2C \\rightarrow 4C$)",
+        "Chromosome number stays **unchanged** ($2n \\rightarrow 2n$)",
+        "In animal cells: DNA replicates in **nucleus**; **centriole** duplicates in **cytoplasm**"
+       ]
+      },
+      {
+       "title": "3. G₂ Phase (Gap 2)",
+       "icon": "flask",
+       "color": "lilac",
+       "points": [
+        "Interval between S phase and M phase",
+        "**RNA and proteins are synthesised** (e.g., **tubulin** for spindle fibres) in preparation for mitosis",
+        "Cell growth continues"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/s-phase-duplication.webp",
+     "alt": "Animal cell in S phase showing DNA replication inside the nucleus and centriole duplication in the cytoplasm",
+     "caption": "Subcellular compartmentalisation in animal S phase: DNA replicates inside the nucleus while the centrosome (centriole pair) duplicates in the cytoplasm.",
+     "labels": [
+      {
+       "x": 50,
+       "y": 48,
+       "text": "Nucleus (DNA replication: 2C → 4C)"
+      },
+      {
+       "x": 76,
+       "y": 28,
+       "text": "Duplicating centrioles in cytoplasm"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Most-tested NEET trap: DNA vs Chromosome number",
+     "text": "In S phase, DNA content doubles from **$2C$ to $4C$**, ==but chromosome number does NOT double== ($2n$ stays $2n$). Each chromosome now consists of two sister chromatids joined at a single centromere."
+    },
+    {
+     "type": "table",
+     "caption": "Comparison of G₁, S and G₂ phases (typical diploid cell, 2n, 2C initial)",
+     "head": [
+      "Feature",
+      "G₁ Phase",
+      "S Phase",
+      "G₂ Phase"
+     ],
+     "rows": [
+      [
+       "Relative duration",
+       "Longest ($\\text{G}_1 > \\text{S} > \\text{G}_2$)",
+       "Intermediate",
+       "Shortest of interphase"
+      ],
+      [
+       "Key synthesis",
+       "RNA, proteins, organelles",
+       "DNA & histones; centrioles",
+       "RNA & mitotic proteins (tubulin)"
+      ],
+      [
+       "DNA content",
+       "$2C$",
+       "Doubles $2C \\rightarrow 4C$",
+       "$4C$"
+      ],
+      [
+       "Chromosome count",
+       "$2n$ (1 chromatid each)",
+       "$2n$ (2 chromatids each)",
+       "$2n$ (2 chromatids each)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "NEET frequently pairs **G₁** with *interval before DNA replication / organelle duplication*, **S** with *DNA replication & centrosome duplication*, **G₂** with *protein (and RNA) synthesis*, and **G₀** with *quiescent stage*. Remember that **Metaphase** (not interphase) is where chromosomes align at the equator (see *Metaphase: Kinetochores and Equatorial Alignment*)."
+    }
+   ]
+  },
+  {
+   "id": "quiescent-stage-and-checkpoints",
+   "title": "Quiescent Stage (G₀) and Cell Cycle Regulation",
+   "summary": "Exit from G₁ into G₀, metabolic status of G₀ cells, checkpoints, cyclins/CDKs, and APC.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Quiescent stage (G₀)",
+     "text": "An inactive stage (with respect to division) entered by cells that do not divide further or divide only occasionally for repair, by ==exiting the cell cycle at the end of $\\text{G}_1$ phase==."
+    },
+    {
+     "type": "text",
+     "text": "In adult animals, some cells such as **heart cells** do not appear to exhibit division, while many other cells divide only occasionally to replace cells lost through injury or cell death. Such cells exit $\\text{G}_1$ and enter $\\text{G}_0$."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "G₀ cells are metabolically ACTIVE",
+     "text": "NCERT calls $\\text{G}_0$ an \"inactive stage\" only because **proliferation is suspended**. Cells in $\\text{G}_0$ remain ==metabolically active== and do not divide unless called upon by organismal signals. Do **not** mark them as metabolically inactive!"
+    },
+    {
+     "type": "callout",
+     "kind": "remember",
+     "text": "Cells exit the cell cycle to enter $\\text{G}_0$ from **$\\text{G}_1$ phase** (before entering S phase — tested in NEET as at the **end of $\\text{G}_1$ phase**), never from S or $\\text{G}_2$."
+    },
+    {
+     "type": "text",
+     "text": "To prevent damaged DNA or unequal chromosome distribution, the cell cycle is regulated at three major **checkpoints** driven by **Cyclins** and **Cyclin-Dependent Kinases (CDKs)**. CDK levels stay nearly constant, while **cyclin** levels rise and fall to activate specific CDKs at each transition."
+    },
+    {
+     "type": "panels",
+     "title": "Major Cell Cycle Checkpoints",
+     "items": [
+      {
+       "title": "1. G₁/S Checkpoint",
+       "icon": "gauge",
+       "color": "mint",
+       "points": [
+        "Major / **restriction point** (START in yeast)",
+        "Checks cell size, nutrients, growth factors and DNA damage",
+        "Cell either commits to S phase or exits to **G₀**"
+       ]
+      },
+      {
+       "title": "2. G₂/M Checkpoint",
+       "icon": "flask",
+       "color": "sky",
+       "points": [
+        "Triggered by **MPF** (Maturation Promoting Factor = Cyclin B + CDK1)",
+        "Verifies complete, undamaged DNA replication before mitosis begins"
+       ]
+      },
+      {
+       "title": "3. Spindle Checkpoint",
+       "icon": "magnet",
+       "color": "peach",
+       "points": [
+        "Operates at **Metaphase → Anaphase** transition",
+        "Checks that every chromosome's kinetochores are attached to spindle fibres"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Anaphase Promoting Complex (APC)",
+     "text": "A ==protein degradation machinery== (E3 ubiquitin ligase) essential for proper mitosis in animal cells. It tags **securin** and mitotic cyclins for destruction, releasing **separase** to cleave cohesin so sister chromatids can separate."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "If **APC is defective** in a human cell, sister chromatids fail to separate — ==chromosomes will not segregate==, and the cell arrests at **metaphase**."
+    }
+   ]
+  },
+  {
+   "id": "dna-content-and-chromosome-tracking",
+   "title": "Quantitative DNA (C) and Chromosome (n) Tracking",
+   "summary": "Tracking C and n across mitosis and meiosis, DNA-content graphs, colchicine polyploidy, and NEET numericals.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Two quantities are tracked separately across division: **$n$** is the number of chromosomes in a haploid set, and **$C$** is the DNA content (in picograms) of a haploid set. The golden rule for counting chromosomes is simple: ==number of chromosomes = number of centromeres==."
+    },
+    {
+     "type": "table",
+     "caption": "Phase-wise tracking in Mitosis (initial diploid cell: 2n, 2C)",
+     "head": [
+      "Stage",
+      "Chromosomes",
+      "DNA content",
+      "Chromatids / chrom."
+     ],
+     "rows": [
+      [
+       "$\\text{G}_1$ phase",
+       "$2n$",
+       "$2C$",
+       "1"
+      ],
+      [
+       "End of S, $\\text{G}_2$, Prophase, Metaphase",
+       "$2n$",
+       "$4C$",
+       "2"
+      ],
+      [
+       "Anaphase (inside one cell)",
+       "$4n$ (temporary)",
+       "$4C$",
+       "1"
+      ],
+      [
+       "Each daughter cell (after Telophase & cytokinesis)",
+       "$2n$",
+       "$2C$",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Phase-wise tracking in Meiosis (initial diploid meiocyte: 2n, 2C)",
+     "head": [
+      "Stage",
+      "Chromosomes",
+      "DNA content",
+      "Chromatids / chrom."
+     ],
+     "rows": [
+      [
+       "$\\text{G}_1$ phase",
+       "$2n$",
+       "$2C$",
+       "1"
+      ],
+      [
+       "End of S, $\\text{G}_2$, Meiosis I (up to Anaphase I)",
+       "$2n$",
+       "$4C$",
+       "2"
+      ],
+      [
+       "Each dyad cell (after Telophase I & cytokinesis)",
+       "$n$",
+       "$2C$",
+       "2"
+      ],
+      [
+       "Anaphase II (inside one dyad cell)",
+       "$2n$ (temporary)",
+       "$2C$",
+       "1"
+      ],
+      [
+       "Each haploid cell (after Telophase II & cytokinesis)",
+       "$n$",
+       "$C$",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "svg",
+     "svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"dna-content-and-chromosome-tracking-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f172a\" /></marker></defs><line x1=\"60\" y1=\"215\" x2=\"60\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#dna-content-and-chromosome-tracking-arrow)\" /><line x1=\"60\" y1=\"215\" x2=\"455\" y2=\"215\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#dna-content-and-chromosome-tracking-arrow)\" /><line x1=\"60\" y1=\"55\" x2=\"435\" y2=\"55\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"60\" y1=\"135\" x2=\"435\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"60\" y1=\"175\" x2=\"435\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"260\" y1=\"45\" x2=\"260\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"340\" y1=\"45\" x2=\"340\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><line x1=\"430\" y1=\"45\" x2=\"430\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.4\" /><path d=\"M 60 135 L 130 135 L 200 55 L 325 55 L 340 135\" fill=\"none\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><circle cx=\"340\" cy=\"135\" r=\"3.5\" fill=\"#4f46e5\" /><path d=\"M 60 139 L 130 139 L 200 59 L 325 59 L 340 139 L 405 139 L 420 175 L 430 175\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" /><text x=\"30\" y=\"32\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" text-anchor=\"middle\">DNA</text><text x=\"48\" y=\"60\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">4C</text><text x=\"48\" y=\"140\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">2C</text><text x=\"48\" y=\"180\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">C</text><text x=\"48\" y=\"220\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"end\">O</text><text x=\"95\" y=\"236\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">G₁</text><text x=\"165\" y=\"236\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">S</text><text x=\"230\" y=\"236\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">G₂</text><text x=\"300\" y=\"236\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">M / M-I</text><text x=\"385\" y=\"236\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">M-II</text><line x1=\"275\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#4f46e5\" stroke-width=\"2.5\" /><text x=\"307\" y=\"35\" font-size=\"14\" fill=\"#0f172a\">Mitosis</text><line x1=\"365\" y1=\"30\" x2=\"390\" y2=\"30\" stroke=\"#db2777\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" /><text x=\"397\" y=\"35\" font-size=\"14\" fill=\"#0f172a\">Meiosis</text></svg>",
+     "caption": "Variation of DNA content (C) across cell cycle phases in Mitosis (solid) and Meiosis (dashed).",
+     "alt": "Graph of DNA content C versus cell cycle phase showing 2C in G1, rise to 4C in S, maintenance through G2, drop to 2C after Mitosis or Meiosis I, and drop to C after Meiosis II"
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "Starting from $2C$ in $\\text{G}_1$, DNA content reaches $4C$ at the end of S phase and ==remains at $4C$ throughout $\\text{G}_2$ and M phase until cytokinesis== (i.e. before daughter cells separate)."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Colchicine and Polyploidy (C-mitosis)",
+     "text": "**Colchicine** (an alkaloid from *Colchicum autumnale*) inhibits **microtubule / spindle fibre assembly** (**c-mitosis**). Dividing cells arrest initially at c-metaphase, and even after centromeres split and sister chromatids separate, the absence of a spindle prevents **polar segregation and cytokinesis**, leaving all separated chromosomes inside a single **$4n$ restitution nucleus** (==polyploidy==). In general, **disrupting mitotic cell division soon after Anaphase** (once centromeres split) achieves chromosome doubling."
+    },
+    {
+     "type": "example",
+     "title": "Chromosome count after S phase (Fruit fly)",
+     "question": "A fruit fly (*Drosophila*) somatic cell has $2n = 8$ chromosomes at $\\text{G}_1$. How many chromosomes and chromatids will it have after S phase?",
+     "steps": [
+      "During S phase, DNA replicates ($2C \\rightarrow 4C$), forming two sister chromatids per chromosome.",
+      "Both sister chromatids remain attached to one centromere, so the centromere count does not change."
+     ],
+     "answer": "$8$ chromosomes ($2n = 8$) and $16$ chromatids."
+    },
+    {
+     "type": "example",
+     "title": "Somatic cell after S phase vs Gamete",
+     "question": "Compare a somatic cell that has just completed S phase with a gamete of the same species.",
+     "steps": [
+      "Gamete is haploid: $n$ chromosomes, $C$ DNA.",
+      "Somatic cell at $\\text{G}_1$ is diploid: $2n$ chromosomes, $2C$ DNA.",
+      "Just after S phase, the somatic cell has $2n$ chromosomes and $4C$ DNA."
+     ],
+     "answer": "**Twice the number of chromosomes** ($2n$ vs $n$) and **four times the amount of DNA** ($4C$ vs $C$)."
+    },
+    {
+     "type": "example",
+     "title": "DNA mass in picograms (pg) across stages",
+     "question": "If a diploid cell at $\\text{G}_1$ contains $20\\text{ pg}$ of DNA, find the DNA mass per cell at: (a) $\\text{G}_2$, (b) end of Meiosis I, and (c) end of Meiosis II.",
+     "steps": [
+      "At $\\text{G}_1$: $2C = 20\\text{ pg} \\implies C = 10\\text{ pg}$.",
+      "(a) At $\\text{G}_2$, DNA is $4C = 4 \\times 10 = 40\\text{ pg}$.",
+      "(b) Each dyad cell after Meiosis I has $2C = 20\\text{ pg}$.",
+      "(c) Each haploid cell after Meiosis II has $C = 10\\text{ pg}$."
+     ],
+     "answer": "(a) $40\\text{ pg}$, (b) $20\\text{ pg}$, (c) $10\\text{ pg}$."
+    },
+    {
+     "type": "example",
+     "title": "Bivalents, chromosomes and chromatids in Meiosis (2n = 16)",
+     "question": "A diploid meiocyte has $2n = 16$ chromosomes at $\\text{G}_1$. Find the number of bivalents (tetrads), chromosomes and chromatids per cell at: (a) Pachytene / Metaphase I, (b) after Meiosis I (each dyad cell), and (c) after Meiosis II (each haploid cell).",
+     "steps": [
+      "Here $2n = 16$, so the haploid number is $n = 8$.",
+      "(a) At Pachytene / Metaphase I: homologous chromosomes pair into $n = 8$ bivalents (tetrads). The cell has $2n = 16$ chromosomes, each with $2$ sister chromatids, giving $4n = 32$ chromatids.",
+      "(b) After Meiosis I (dyad cell): homologues separate while centromeres stay intact, so each cell has $n = 8$ chromosomes (0 bivalents) and $8 \\times 2 = 16$ chromatids.",
+      "(c) After Meiosis II (tetrad of 4 haploid cells): centromeres split at Anaphase II, so each haploid cell has $n = 8$ chromosomes and $8$ chromatids ($1$ per chromosome)."
+     ],
+     "answer": "(a) **8 bivalents, 16 chromosomes, 32 chromatids**; (b) **8 chromosomes, 16 chromatids** (0 bivalents); (c) **8 chromosomes, 8 chromatids**."
+    }
+   ]
+  },
+  {
+   "id": "mitosis-overview-and-prophase",
+   "title": "M Phase Overview and Prophase",
+   "summary": "Equational nuclear division, centrosome migration, aster formation and disappearance of cell organelles.",
+   "color": "mint",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The **M phase** (mitosis phase) is the ==most dramatic period of the cell cycle==, involving a major reorganisation of virtually all components of the cell. Since the number of chromosomes in the parent and progeny cells remains the same, mitosis is called **equational division** (for DNA and chromosome tracking, see \"Quantitative DNA (C) and Chromosome (n) Tracking\")."
+    },
+    {
+     "type": "text",
+     "text": "Mitosis begins with nuclear division (**karyokinesis**), corresponding to the separation of daughter chromosomes, and usually ends with division of cytoplasm (**cytokinesis**). Although cell division is a **progressive process** with no sharp boundaries between stages, karyokinesis is divided into four stages for convenience: **Prophase**, **Metaphase**, **Anaphase** and **Telophase**."
+    },
+    {
+     "type": "mnemonic",
+     "title": "Four stages of karyokinesis in order",
+     "key": "PMAT: Pass Me A Tissue",
+     "expansion": "**P**rophase · **M**etaphase · **A**naphase · **T**elophase",
+     "color": "mint"
+    },
+    {
+     "type": "definition",
+     "term": "Prophase",
+     "text": "The first stage of mitotic karyokinesis, following the S and $\\text{G}_2$ phases of interphase, marked by the ==initiation of condensation of chromosomal material==."
+    },
+    {
+     "type": "text",
+     "text": "In the S and $\\text{G}_2$ phases (see \"Interphase: G₁, S and G₂ Phases\"), the newly formed DNA molecules are not distinct but intertwined. During prophase, this chromosomal material **untangles** as chromatin condenses."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Centrosome movement:** The centrosome, which duplicated during S phase of interphase, begins moving towards **opposite poles** of the cell.",
+      "**Mitotic apparatus:** Each centrosome radiates out microtubules called **asters**. The **two asters together with spindle fibres** form the **mitotic apparatus**.",
+      "**Chromosome compaction:** By the end of prophase, chromosomal material condenses into compact mitotic chromosomes, each seen to consist of **two sister chromatids** attached together at the **centromere**.",
+      "**Spindle assembly:** Microtubules and proteinaceous components of the cytoplasm initiate assembly of the mitotic spindle.",
+      "**Organelle disappearance:** When viewed under the microscope at the end of prophase, cells do not show **Golgi complexes**, **endoplasmic reticulum (ER)**, **nucleolus** or the **nuclear envelope**."
+     ]
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Astral (Amphiastral) Mitosis",
+      "points": [
+       "Occurs in **animal cells**",
+       "Centrioles present; each pole forms an **aster**",
+       "Spindle converges at focused poles with asters (fusiform)"
+      ]
+     },
+     "right": {
+      "title": "Anastral Mitosis",
+      "points": [
+       "Occurs in **most plant cells**",
+       "**Centrioles and asters are absent**",
+       "Spindle poles are broad (barrel-shaped), without astral rays"
+      ]
+     }
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/prophase-stages.webp",
+     "alt": "Diagram comparing Early Prophase with tangled chromatin and intact nuclear envelope against Late Prophase with condensed two-chromatid chromosomes and migrating centrosomes",
+     "caption": "Early Prophase (left) vs Late Prophase (right): chromatin untangles and condenses while the nuclear envelope and nucleolus disappear.",
+     "labels": [
+      {
+       "x": 22,
+       "y": 18,
+       "text": "Intact nuclear envelope"
+      },
+      {
+       "x": 25,
+       "y": 48,
+       "text": "Condensing chromatin"
+      },
+      {
+       "x": 20,
+       "y": 78,
+       "text": "Nucleolus (fading)"
+      },
+      {
+       "x": 75,
+       "y": 16,
+       "text": "Centrosome with aster"
+      },
+      {
+       "x": 76,
+       "y": 50,
+       "text": "Compact chromosome (2 chromatids)"
+      },
+      {
+       "x": 76,
+       "y": 82,
+       "text": "Disintegrating nuclear envelope"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "Early vs Late Prophase in NEET",
+     "text": "NEET tests **when organelles begin to disappear** (ER and nucleolus begin disappearing in **prophase / early prophase** and are completely absent by the **end of prophase**), as well as the **exact sequence of mitotic events**: Condensation $\\rightarrow$ Nuclear membrane disassembly $\\rightarrow$ Equatorial alignment $\\rightarrow$ Centromere splitting $\\rightarrow$ Segregation $\\rightarrow$ Telophase."
+    }
+   ]
+  },
+  {
+   "id": "metaphase",
+   "title": "Metaphase: Kinetochores and Equatorial Alignment",
+   "summary": "Complete nuclear envelope breakdown, kinetochore attachment and chromosome alignment at the metaphase plate.",
+   "color": "sky",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The ==complete disintegration of the nuclear envelope== marks the start of **metaphase**, the second phase of mitosis. Because the nuclear boundary is gone, chromosomes are spread throughout the cytoplasm of the cell."
+    },
+    {
+     "type": "text",
+     "text": "By metaphase, **condensation of chromosomes is complete**, so they can be observed clearly under a light microscope. Metaphase is therefore the ==best stage to study the morphology of chromosomes== (their size and shape)."
+    },
+    {
+     "type": "definition",
+     "term": "Kinetochores",
+     "text": "Small **disc-shaped proteinaceous structures** located on the surface of the **centromere** that serve as the ==sites of attachment of spindle fibres== to the chromosomes."
+    },
+    {
+     "type": "text",
+     "text": "At metaphase, each chromosome is made up of **two sister chromatids** held together by the **centromere** (which plays a central role in cell division). During congression, all chromosomes move to the equator and align along the **metaphase plate** (the plane of alignment at the equator). One chromatid of each chromosome attaches via its kinetochore to spindle fibres from one pole, while its sister chromatid attaches via its kinetochore to spindle fibres from the **opposite pole**."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Key feature 1:** Spindle fibres attach to **kinetochores** of chromosomes (main function of spindle fibres: attach to kinetochores and move/segregate chromosomes to opposite poles).",
+      "**Key feature 2:** Chromosomes move to the spindle equator and align along the **metaphase plate** through spindle fibres connected to both poles."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/metaphase-alignment.webp",
+     "alt": "Diagram showing Transition to Metaphase on the left and Metaphase on the right with chromosomes aligned at the equatorial metaphase plate attached to spindle fibres via kinetochores",
+     "caption": "Transition to Metaphase (left) and Metaphase (right): chromosomes align at the metaphase plate with kinetochores attached to opposite poles.",
+     "labels": [
+      {
+       "x": 24,
+       "y": 18,
+       "text": "Broken nuclear envelope"
+      },
+      {
+       "x": 24,
+       "y": 54,
+       "text": "Spindle fibres attaching"
+      },
+      {
+       "x": 75,
+       "y": 14,
+       "text": "Centrosome at pole"
+      },
+      {
+       "x": 75,
+       "y": 34,
+       "text": "Spindle fibre"
+      },
+      {
+       "x": 75,
+       "y": 50,
+       "text": "Metaphase plate (equator)"
+      },
+      {
+       "x": 75,
+       "y": 64,
+       "text": "Kinetochore at centromere"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Three classic Metaphase traps",
+     "text": "1. The **centromere does NOT split** at metaphase — it stays intact until anaphase.\n2. **Bivalents / synapsis do NOT occur** in mitotic metaphase; each chromosome aligns independently at the equator (bivalents align in meiosis I; see \"Meiosis Overview and Prophase I (Leptotene, Zygotene, Pachytene)\").\n3. **Kinetochore vs centromere:** Spindle fibres attach specifically to the disc-shaped **kinetochores** on the centromere surface — statements claiming they attach directly to the **centromere** (when contrasted with kinetochores) are marked incorrect in NEET."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "NEET has asked **six times** where spindle fibres attach (**kinetochores** of chromosomes during **metaphase**) and also tests the main function of spindle fibres (**movement/segregation of chromosomes to poles**) and matching **Centromere $\\rightarrow$ Cell division**."
+    }
+   ]
+  },
+  {
+   "id": "anaphase-and-telophase",
+   "title": "Anaphase and Telophase",
+   "summary": "Simultaneous centromere splitting, poleward migration of daughter chromosomes and reformation of two daughter nuclei.",
+   "color": "lilac",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "At the onset of **anaphase**, each chromosome arranged at the metaphase plate is ==split simultaneously==. The two daughter chromatids, now referred to as **daughter chromosomes** of the future daughter nuclei, begin their migration towards the two opposite poles."
+    },
+    {
+     "type": "text",
+     "text": "As each chromosome moves away from the equatorial plate, the **centromere** of each chromosome remains directed towards the pole and thus acts as the **leading edge**, with the **arms of the chromosome trailing behind**."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Key event 1 (Anaphase):** Centromeres split and sister chromatids separate.",
+      "**Key event 2 (Anaphase):** Daughter chromosomes move towards opposite poles."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Anaphase is the best stage to study chromosome shapes based on centromere position.",
+     "head": [
+      "Chromosome type",
+      "Centromere position",
+      "Anaphase shape"
+     ],
+     "rows": [
+      [
+       "**Metacentric**",
+       "Middle (two equal arms)",
+       "**V-shaped**"
+      ],
+      [
+       "**Sub-metacentric**",
+       "Slightly away from middle",
+       "**L-shaped**"
+      ],
+      [
+       "**Acrocentric**",
+       "Close to one end",
+       "**J-shaped**"
+      ],
+      [
+       "**Telocentric**",
+       "Terminal (at the tip)",
+       "**I-shaped**"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Telophase** is the final stage of karyokinesis and behaves as the ==reverse of prophase==. Chromosomes that have reached their respective poles **decondense** and **lose their individuality**, so individual chromosomes can no longer be seen and chromatin collects at each pole."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "**Key event 1 (Telophase):** Chromosomes cluster at opposite spindle poles and lose discrete identity.",
+      "**Key event 2 (Telophase):** **Nuclear envelope** develops around the chromosome clusters at each pole, forming two daughter nuclei.",
+      "**Key event 3 (Telophase):** **Nucleolus**, **Golgi complex** and **ER** reform."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/anaphase-telophase.webp",
+     "alt": "Diagram showing Anaphase with daughter chromosomes migrating toward poles centromeres first and Telophase with two reforming daughter nuclei",
+     "caption": "Anaphase (left) and Telophase (right): centromeres lead daughter chromosomes to opposite poles; nuclear envelopes and nucleoli reform in telophase.",
+     "labels": [
+      {
+       "x": 24,
+       "y": 24,
+       "text": "Centromere (leading edge)"
+      },
+      {
+       "x": 24,
+       "y": 42,
+       "text": "Trailing chromosome arms"
+      },
+      {
+       "x": 24,
+       "y": 76,
+       "text": "Daughter chromosomes at opposite pole"
+      },
+      {
+       "x": 75,
+       "y": 18,
+       "text": "Reforming nuclear envelope"
+      },
+      {
+       "x": 75,
+       "y": 31,
+       "text": "Decondensing chromatin"
+      },
+      {
+       "x": 75,
+       "y": 74,
+       "text": "Reappearing nucleolus"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "trick",
+     "title": "Quick stage-identification cues for diagrams",
+     "text": "Look at chromosome arrangement first: tangled threads inside intact nuclear membrane = **Early Prophase**; compact X-shaped chromosomes with disintegrating/fragmenting nuclear membrane = **Late Prophase**; no nuclear membrane and scattered chromosomes with spindle fibres attaching = **Transition to Metaphase**; single-file line at equator = **Metaphase**; V/L/J shapes moving towards poles = **Anaphase**; two chromatin clusters with reforming membranes = **Telophase**."
+    }
+   ]
+  },
+  {
+   "id": "cytokinesis-and-syncytium",
+   "title": "Cytokinesis: Animal Furrow, Plant Cell Plate and Syncytium",
+   "summary": "Cytoplasmic division by centripetal furrow in animals vs centrifugal cell plate in plants, plus syncytium and ploidy errors.",
+   "color": "peach",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Cytokinesis",
+     "text": "The division of cytoplasm following karyokinesis that separates the parent cell into ==two daughter cells==, completing cell division."
+    },
+    {
+     "type": "text",
+     "text": "During cytoplasmic division, organelles such as **mitochondria** and **plastids** get distributed between the two daughter cells. Because animal cells lack a rigid wall while plant cells have one, they divide their cytoplasm in opposite directions."
+    },
+    {
+     "type": "compare",
+     "left": {
+      "title": "Animal Cytokinesis (Furrow)",
+      "points": [
+       "A **furrow** appears in the plasma membrane",
+       "Deepens **centripetally** (outside-in) via a contractile ring",
+       "Joins in the centre to divide the cytoplasm into two"
+      ]
+     },
+     "right": {
+      "title": "Plant Cytokinesis (Cell Plate)",
+      "points": [
+       "Inextensible **cell wall** prevents furrowing",
+       "**Cell-plate** forms at the centre (phragmoplast + Golgi vesicles)",
+       "Grows **centrifugally** (inside-out) to meet lateral walls; forms **middle lamella**"
+      ]
+     }
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/cytokinesis-animal-plant.webp",
+     "alt": "Side-by-side comparison of animal cell cleavage furrow deepening inward and plant cell plate growing outward toward the cell wall",
+     "caption": "Animal cytokinesis (left, centripetal cleavage furrow) vs Plant cytokinesis (right, centrifugal cell plate forming the middle lamella).",
+     "labels": [
+      {
+       "x": 12,
+       "y": 50,
+       "text": "Cleavage furrow (outside-in)"
+      },
+      {
+       "x": 24,
+       "y": 72,
+       "text": "Daughter nucleus"
+      },
+      {
+       "x": 92,
+       "y": 30,
+       "text": "Rigid cell wall"
+      },
+      {
+       "x": 75,
+       "y": 50,
+       "text": "Cell plate (inside-out)"
+      },
+      {
+       "x": 66,
+       "y": 52,
+       "text": "Phragmoplast vesicles"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Syncytium",
+     "text": "A **multinucleate condition** formed when karyokinesis is ==not followed by cytokinesis==; classic NCERT example: **liquid endosperm in coconut**."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Polyploidy vs Aneuploidy (NEET PYQ trap)",
+     "text": "**Failure of cytokinesis** after telophase stage leads to an increase in a **whole set of chromosomes** (**polyploidy**, e.g. $2n \\rightarrow 4n$). **Failure of segregation of chromatids** (nondisjunction) results in the gain or loss of **one or a few individual chromosomes** (**aneuploidy**, e.g. $2n \\pm 1$). NEET statements often swap these two definitions."
+    },
+    {
+     "type": "panels",
+     "title": "Two special division modes (coaching notes)",
+     "items": [
+      {
+       "title": "Amitosis",
+       "points": [
+        "Direct nuclear division **without spindle formation** or distinct chromosomes",
+        "Seen in some unicellular organisms (e.g., macronucleus of *Paramecium*)"
+       ],
+       "icon": "eye",
+       "color": "yellow"
+      },
+      {
+       "title": "Endomitosis",
+       "points": [
+        "Chromosome replication and chromatid separation **inside an intact nuclear envelope**",
+        "No nuclear division or cytokinesis; produces polyploidy or **polytene chromosomes** (e.g., salivary glands of Dipteran insects such as *Drosophila*)"
+       ],
+       "icon": "atom",
+       "color": "sky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "significance-of-mitosis",
+   "title": "Significance of Mitosis",
+   "summary": "Genetic stability, multicellular growth, nucleo-cytoplasmic ratio restoration, cell repair and continuous plant growth.",
+   "color": "pink",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Mitosis (equational division) is usually restricted to **diploid cells**, though in some **lower plants** and in some **social insects**, haploid cells also divide by mitosis. It produces diploid daughter cells with ==identical genetic complement==."
+    },
+    {
+     "type": "panels",
+     "title": "Four major roles of mitosis (NCERT)",
+     "items": [
+      {
+       "title": "Growth of multicellular organisms",
+       "points": [
+        "A single-celled **zygote** develops into a multicellular organism through repeated mitotic divisions"
+       ],
+       "icon": "leaf",
+       "color": "mint"
+      },
+      {
+       "title": "Nucleo-cytoplasmic ratio",
+       "points": [
+        "Cell growth disturbs the ratio between nucleus and cytoplasm; mitosis divides the cell to **restore this ratio**"
+       ],
+       "icon": "gauge",
+       "color": "sky"
+      },
+      {
+       "title": "Cell repair & replacement",
+       "points": [
+        "Constantly replaces cells of the **upper layer of epidermis**, **lining of the gut**, and **blood cells**"
+       ],
+       "icon": "heart",
+       "color": "pink"
+      },
+      {
+       "title": "Continuous plant growth",
+       "points": [
+        "Divisions in **meristematic tissues** (**apical** and **lateral cambium**) give plants continuous growth throughout life"
+       ],
+       "icon": "sun",
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "What NEVER occurs in somatic mitosis",
+     "text": "NEET frequently asks which events are absent in somatic mitosis. **Synapsis** (homologous pairing), **bivalent / tetrad formation**, **crossing over**, and **reduction of chromosome number** ($2n \\rightarrow n$) ==never occur in mitosis== — all four belong exclusively to Meiosis I (see \"Meiosis Overview and Prophase I (Leptotene, Zygotene, Pachytene)\")."
+    }
+   ]
+  },
+  {
+   "id": "meiosis-overview-and-prophase-i-early",
+   "title": "Meiosis Overview and Prophase I (Leptotene, Zygotene, Pachytene)",
+   "summary": "Core features of meiosis and the first three substages of Prophase I: compaction, synapsis, and crossing over.",
+   "blocks": [
+    {
+     "type": "definition",
+     "term": "Meiosis",
+     "text": "A specialised cell division that reduces the chromosome number by half, producing **haploid daughter cells** from a diploid parent cell."
+    },
+    {
+     "type": "text",
+     "text": "In sexually reproducing organisms, ==meiosis ensures the production of the haploid phase== during gametogenesis (in plants and animals), while **fertilisation** restores the diploid phase in the zygote."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Two sequential divisions** (Meiosis I and Meiosis II) occur, but there is ==only a single cycle of DNA replication== during the preceding S phase.",
+      "Meiosis I begins after parental chromosomes have replicated at S phase to form identical **sister chromatids**.",
+      "It involves **pairing of homologous chromosomes** and **recombination** between non-sister chromatids of homologous chromosomes.",
+      "**Four haploid cells** ($n$, $C$) are formed at the end of Meiosis II."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Prophase I** is typically longer and more complex than mitotic prophase. Based on chromosomal behaviour, it is divided into five sequential substages: **Leptotene → Zygotene → Pachytene → Diplotene → Diakinesis**."
+    },
+    {
+     "type": "mnemonic",
+     "title": "Order of Prophase I substages",
+     "key": "Lazy Zebras Play Drums Daily",
+     "expansion": "**L**eptotene (Lazy) → **Z**ygotene (Zebras) → **P**achytene (Play) → **D**iplotene (Drums — precedes Diakinesis) → **D**iakinesis (Daily — final stage)",
+     "color": "lilac"
+    },
+    {
+     "type": "panels",
+     "title": "Early Prophase I substages",
+     "items": [
+      {
+       "title": "1. Leptotene",
+       "icon": "eye",
+       "color": "sky",
+       "points": [
+        "Compaction of chromosomes continues throughout this stage.",
+        "Chromosomes become ==gradually visible under the light microscope== as thin threads."
+       ]
+      },
+      {
+       "title": "2. Zygotene",
+       "icon": "magnet",
+       "color": "mint",
+       "points": [
+        "Homologous chromosomes start pairing together, a process called **synapsis**.",
+        "Electron micrographs show formation of the **synaptonemal complex**.",
+        "The synapsed pair of homologous chromosomes is called a **bivalent** or **tetrad** ($n$ bivalents, $4n$ chromatids)."
+       ]
+      },
+      {
+       "title": "3. Pachytene",
+       "icon": "atom",
+       "color": "pink",
+       "points": [
+        "Longest of the three early substages (leptotene and zygotene are relatively short-lived).",
+        "The four chromatids of each bivalent become distinct and ==clearly appear as tetrads==.",
+        "**Recombination nodules** appear at sites where **crossing over** occurs between **non-sister chromatids** of homologous chromosomes."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Crossing over** is the exchange of genetic material between two homologous chromosomes. It is an enzyme-mediated process catalysed by **recombinase**. ==Recombination is completed by the end of pachytene==, leaving the homologous chromosomes linked at the crossover sites."
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/prophase-i-early.webp",
+     "alt": "Diagram showing chromosome compaction in leptotene, synapsis and synaptonemal complex in zygotene, and tetrad formation with recombination nodule and crossing over in pachytene.",
+     "caption": "Early Prophase I: chromosome pairing (synapsis), synaptonemal complex, recombination nodule, and crossing over between non-sister chromatids.",
+     "labels": [
+      {
+       "x": 16,
+       "y": 14,
+       "text": "Leptotene: thin thread chromosomes"
+      },
+      {
+       "x": 50,
+       "y": 14,
+       "text": "Zygotene: synapsis and synaptonemal complex"
+      },
+      {
+       "x": 84,
+       "y": 14,
+       "text": "Pachytene: tetrad and recombination nodule"
+      },
+      {
+       "x": 84,
+       "y": 78,
+       "text": "Crossing over (non-sister chromatids)"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "NEET frequently tests two nuances: (1) **bivalent/tetrad formation** begins in **zygotene**, though tetrads are most clearly visible in **pachytene**; (2) crossing over always occurs between **non-sister chromatids** of homologous chromosomes, catalysed by **recombinase**, and finishes by the end of **pachytene**."
+    }
+   ]
+  },
+  {
+   "id": "prophase-i-late-and-meiosis-i",
+   "title": "Prophase I (Diplotene, Diakinesis) and Meiosis I Completion",
+   "summary": "Chiasmata formation, oocyte arrest, terminalisation, and reductional separation of homologous chromosomes into dyads.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "After recombination finishes at the end of pachytene, Prophase I proceeds through **diplotene** and **diakinesis** before entering the division stages of Meiosis I."
+    },
+    {
+     "type": "definition",
+     "term": "Diplotene and Chiasmata",
+     "text": "The beginning of **diplotene** is recognised by the ==dissolution of the synaptonemal complex== and the tendency of the recombined homologous chromosomes to separate from each other except at the crossover sites. These X-shaped structures are called **chiasmata**."
+    },
+    {
+     "type": "callout",
+     "kind": "important",
+     "title": "Vertebrate oocyte arrest (Dictyotene)",
+     "text": "In oocytes of some vertebrates, **diplotene** can last for ==months or years==. In coaching terminology, this prolonged arrest is called **dictyotene**, where chromosomes decondense into **lampbrush chromosomes** (prominent in **amphibian / vertebrate oocytes**) for active RNA synthesis."
+    },
+    {
+     "type": "text",
+     "text": "**Diakinesis** is the final stage of meiotic prophase I. It is marked by ==terminalisation of chiasmata== (chiasmata shift toward the chromosome tips). Chromosomes become fully condensed, the **meiotic spindle** assembles to prepare homologues for separation, and by the end of diakinesis the **nucleolus disappears** and the **nuclear envelope breaks down**. Diakinesis represents the **transition to metaphase**."
+    },
+    {
+     "type": "panels",
+     "title": "Metaphase I to Telophase I",
+     "items": [
+      {
+       "title": "Metaphase I",
+       "icon": "gauge",
+       "color": "yellow",
+       "points": [
+        "Bivalent chromosomes align on the **equatorial plate** (forming a double equatorial plate).",
+        "Microtubules from opposite poles attach to the **kinetochore of homologous chromosomes**."
+       ]
+      },
+      {
+       "title": "Anaphase I",
+       "icon": "zap",
+       "color": "peach",
+       "points": [
+        "==Homologous chromosomes separate==, while **sister chromatids remain associated at their centromeres**.",
+        "No centromere splitting occurs; actual chromosome reduction ($2n \\rightarrow n$) happens here."
+       ]
+      },
+      {
+       "title": "Telophase I & Cytokinesis",
+       "icon": "droplet",
+       "color": "mint",
+       "points": [
+        "Nuclear membrane and nucleolus reappear; cytokinesis forms a **dyad of cells**.",
+        "Chromosomes disperse slightly but do not reach the full interphase state. Each cell has $n$ chromosomes and $2C$ DNA."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "term": "Interkinesis",
+     "text": "The short-lived stage between Meiosis I and Meiosis II. ==There is no replication of DNA during interkinesis== (though **centrioles/centrosomes may duplicate** in animal cells for the Meiosis II spindle). It is followed by **prophase II**, which is much simpler than prophase I."
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/meiosis-i-stages.webp",
+     "alt": "Stages of Meiosis I showing Prophase I with chiasmata, Metaphase I with bivalents on the equatorial plate, Anaphase I with homologous chromosomes separating, and Telophase I forming a dyad of cells.",
+     "caption": "NCERT Figure 10.3: Stages of Meiosis I from Prophase I to Telophase I (dyad formation).",
+     "labels": [
+      {
+       "x": 14,
+       "y": 15,
+       "text": "Prophase I"
+      },
+      {
+       "x": 38,
+       "y": 15,
+       "text": "Metaphase I (bivalents at equator)"
+      },
+      {
+       "x": 63,
+       "y": 15,
+       "text": "Anaphase I (homologues separate)"
+      },
+      {
+       "x": 87,
+       "y": 15,
+       "text": "Telophase I (dyad of cells)"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "text": "Do not confuse **diplotene** with **anaphase I**: separation of paired homologous chromosomes *begins* in **diplotene** (except at chiasmata), whereas complete separation of homologues to opposite poles occurs in **anaphase I**."
+    }
+   ]
+  },
+  {
+   "id": "meiosis-ii",
+   "title": "Meiosis II: Equational Division of Dyads",
+   "summary": "How the dyad of cells undergoes a mitosis-like equational division to produce four haploid daughter cells.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Meiosis II** is initiated immediately after cytokinesis I, usually before the chromosomes have fully elongated. Unlike Meiosis I (reductional), Meiosis II ==resembles a normal mitosis== (equational division)."
+    },
+    {
+     "type": "panels",
+     "title": "Stages of Meiosis II",
+     "items": [
+      {
+       "title": "Prophase II",
+       "icon": "eye",
+       "color": "sky",
+       "points": [
+        "Much simpler than Prophase I.",
+        "Chromosomes become compact again; the **nuclear membrane disappears** by the end of prophase II."
+       ]
+      },
+      {
+       "title": "Metaphase II",
+       "icon": "gauge",
+       "color": "yellow",
+       "points": [
+        "Chromosomes align at the **equator** (single equatorial plate).",
+        "Microtubules from opposite poles attach to the **kinetochores of sister chromatids**."
+       ]
+      },
+      {
+       "title": "Anaphase II",
+       "icon": "zap",
+       "color": "pink",
+       "points": [
+        "Begins with ==simultaneous splitting of the centromere== of each chromosome.",
+        "Sister chromatids separate and move toward opposite poles by **shortening of kinetochore microtubules**."
+       ]
+      },
+      {
+       "title": "Telophase II & Cytokinesis",
+       "icon": "droplet",
+       "color": "mint",
+       "points": [
+        "Nuclear envelopes enclose the two groups of chromosomes.",
+        "Cytokinesis forms a **tetrad of cells** — **four haploid daughter cells** (each $n$, $C$)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/notes/cell_cycle_and_cell_division/meiosis-ii-stages.webp",
+     "alt": "Stages of Meiosis II in two cells of the dyad: Prophase II, Metaphase II with single equatorial alignment, Anaphase II with sister chromatids separating, and Telophase II forming four haploid cells.",
+     "caption": "NCERT Figure 10.4: Stages of Meiosis II resulting in a tetrad of four haploid cells.",
+     "labels": [
+      {
+       "x": 14,
+       "y": 15,
+       "text": "Prophase II"
+      },
+      {
+       "x": 38,
+       "y": 15,
+       "text": "Metaphase II"
+      },
+      {
+       "x": 63,
+       "y": 15,
+       "text": "Anaphase II (centromere splits)"
+      },
+      {
+       "x": 87,
+       "y": 15,
+       "text": "Telophase II (tetrad of 4 cells)"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Comparison of Anaphase stages across Mitosis and Meiosis",
+     "head": [
+      "Feature",
+      "Mitotic Anaphase",
+      "Meiotic Anaphase I",
+      "Meiotic Anaphase II"
+     ],
+     "rows": [
+      [
+       "Centromere splitting",
+       "Yes",
+       "**No**",
+       "Yes"
+      ],
+      [
+       "What separates?",
+       "Sister chromatids",
+       "Homologous chromosomes",
+       "Sister chromatids"
+      ],
+      [
+       "Net ploidy change (parent → daughters)",
+       "$2n \\rightarrow 2n$ (equational)",
+       "$2n \\rightarrow n$ (reductional)",
+       "$n \\rightarrow n$ (equational)"
+      ],
+      [
+       "DNA per cell (before → after cytokinesis)",
+       "$4C \\rightarrow 2C$",
+       "$4C \\rightarrow 2C$",
+       "$2C \\rightarrow C$"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "text": "After **Meiosis I**, each daughter cell has **half the chromosome number** ($n$) of the parent cell, but **twice the DNA** ($2C$) of a haploid gamete. Centromeres split in **Mitotic Anaphase** and **Meiotic Anaphase II**, never in Anaphase I."
+    }
+   ]
+  },
+  {
+   "id": "significance-of-meiosis",
+   "title": "Significance of Meiosis and Life-Cycle Types",
+   "summary": "How meiosis conserves chromosome number, generates evolutionary variation, and fits into different life cycles.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Meiosis serves two essential roles in sexually reproducing organisms:"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Conservation of specific chromosome number**: Even though meiosis halves the chromosome number in each generation, it ensures that fertilisation restores the species-specific diploid number across generations.",
+      "**Genetic variability**: Crossing over (pachytene) and independent assortment of homologous chromosomes (anaphase I) create ==new genetic combinations== from one generation to the next, providing the raw material for **evolution**."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Side-by-side comparison of Mitosis and Meiosis",
+     "head": [
+      "Feature",
+      "Mitosis",
+      "Meiosis"
+     ],
+     "rows": [
+      [
+       "Site of occurrence",
+       "Somatic cells (and some haploid cells)",
+       "Reproductive / germ cells (meiocytes)"
+      ],
+      [
+       "Number of divisions",
+       "1",
+       "2 (Meiosis I and II)"
+      ],
+      [
+       "DNA replication cycles",
+       "1",
+       "1 (before Meiosis I only)"
+      ],
+      [
+       "Prophase complexity",
+       "Short, simple",
+       "Long, 5 substages in Prophase I"
+      ],
+      [
+       "Synapsis & bivalents",
+       "Absent",
+       "Present (Zygotene)"
+      ],
+      [
+       "Crossing over",
+       "Absent",
+       "Present (Pachytene)"
+      ],
+      [
+       "Centromere splitting",
+       "In Anaphase",
+       "In Anaphase II only"
+      ],
+      [
+       "Daughter cells",
+       "2 cells",
+       "4 cells"
+      ],
+      [
+       "Ploidy of daughters",
+       "Same as parent ($2n \\rightarrow 2n$)",
+       "Halved ($2n \\rightarrow n$)"
+      ],
+      [
+       "Genetic identity",
+       "Identical to parent and each other",
+       "Genetically variable"
+      ]
+     ]
+    },
+    {
+     "type": "panels",
+     "title": "Classification of meiosis by timing in the life cycle",
+     "items": [
+      {
+       "title": "Gametic (Terminal) Meiosis",
+       "icon": "heart",
+       "color": "pink",
+       "points": [
+        "Occurs during **gametogenesis** to form haploid gametes directly.",
+        "Seen in **animals** (diplontic life cycle)."
+       ]
+      },
+      {
+       "title": "Zygotic (Initial) Meiosis",
+       "icon": "leaf",
+       "color": "mint",
+       "points": [
+        "Occurs in the **zygote** immediately after fertilisation.",
+        "Seen in haploid algae and fungi like *Chlamydomonas* and *Spirogyra* (haplontic life cycle)."
+       ]
+      },
+      {
+       "title": "Sporic (Intermediate) Meiosis",
+       "icon": "sun",
+       "color": "yellow",
+       "points": [
+        "Occurs during **sporogenesis** to produce haploid spores that grow into a gametophyte.",
+        "Seen in **bryophytes, pteridophytes, gymnosperms, and angiosperms**."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "division-counting-and-neet-traps",
+   "title": "Cell Division Counting Formulas and High-Yield NEET Traps",
+   "summary": "Exam formulas for counting mitotic and meiotic divisions in gametogenesis and embryo sac development, plus NEET traps.",
+   "blocks": [
+    {
+     "type": "formula",
+     "label": "Mitotic counting from 1 cell to N cells",
+     "tex": "\\begin{gathered}N = 2^k \\\\[4pt] \\text{Total mitotic divisions} = N - 1\\end{gathered}",
+     "where": [
+      {
+       "symbol": "N",
+       "meaning": "final number of cells"
+      },
+      {
+       "symbol": "k",
+       "meaning": "number of mitotic generations (cycles)"
+      }
+     ],
+     "note": "Each mitotic division increases the cell count by $1$, so forming $N$ cells from $1$ cell always takes $N - 1$ individual divisions."
+    },
+    {
+     "type": "formula",
+     "label": "Meiotic divisions in plants and animals",
+     "tex": "\\begin{gathered}\\text{For } N \\text{ pollen grains / sperms} = \\frac{N}{4} \\\\[4pt] \\text{For } N \\text{ eggs / functional megaspores} = N \\\\[4pt] \\text{For } N \\text{ seeds / zygotes} = N + \\frac{N}{4} = \\frac{5N}{4}\\end{gathered}",
+     "note": "In plants, 1 microspore mother cell (PMC) yields 4 microspores (pollen grains), and 1 megaspore mother cell (MMC) yields 1 functional megaspore (3 degenerate) → 1 egg. In animals, 1 primary spermatocyte forms 4 equal spermatozoa, whereas 1 primary oocyte undergoes unequal meiotic division to form 1 functional ovum plus polar bodies (1–3). Spermatogenesis and microsporogenesis yield equal daughter cells, whereas oogenesis is unequal."
+    },
+    {
+     "type": "text",
+     "text": "In male gametogenesis:\n$$1\\text{ primary spermatocyte} \\xrightarrow{\\text{Meiosis I}} 2\\text{ secondary spermatocytes} \\xrightarrow{\\text{Meiosis II}} 4\\text{ spermatozoa}$$\nThus, $N$ spermatozoa require ==$N/2$ secondary spermatocytes==. In human oogenesis, **Meiosis II** completes only **after sperm entry into the ovum and before fertilisation (syngamy)**, marked by the **extrusion of the second polar body**."
+    },
+    {
+     "type": "text",
+     "text": "In angiosperms, both **microsporogenesis** and **megasporogenesis** involve **meiosis** to form haploid microspores and megaspores from diploid mother cells. To form a mature **female gametophyte (embryo sac)** from a **megaspore mother cell (MMC)**, 1 MMC undergoes **1 meiotic division** (producing 4 megaspores, 3 degenerate) followed by **3 sequential mitotic divisions** ($1 \\rightarrow 2 \\rightarrow 4 \\rightarrow 8$ nuclei)."
+    },
+    {
+     "type": "callout",
+     "kind": "pyq",
+     "title": "3 sequential mitoses vs 7 individual mitoses",
+     "text": "In NEET (including 2025), the standard answer for mature embryo sac development from an MMC is **1 meiotic and 3 mitotic divisions** (counting the 3 sequential free-nuclear mitotic rounds: 2-nucleate, 4-nucleate, 8-nucleate stages). Note that counting individual nuclear divisions gives $1 + 2 + 4 = 7$ mitoses."
+    },
+    {
+     "type": "example",
+     "title": "Mitotic generations vs total divisions",
+     "question": "How many mitotic generations and how many total mitotic divisions are needed to form 64 cells from a single cell?",
+     "steps": [
+      "Using $N = 2^k$: $64 = 2^6$, so $k = 6$ generations.",
+      "Total mitotic divisions $= N - 1 = 64 - 1 = 63$."
+     ],
+     "answer": "**6** mitotic generations and **63** total mitotic divisions."
+    },
+    {
+     "type": "example",
+     "title": "Seeds and secondary spermatocytes",
+     "question": "(a) How many meiotic divisions are required to produce 100 wheat grains? (b) How many secondary spermatocytes are needed to form 400 million spermatozoa?",
+     "steps": [
+      "(a) Using $5N/4$: $\\dfrac{5 \\times 100}{4} = 125$ meiotic divisions ($25$ for $100$ pollen grains + $100$ for $100$ eggs).",
+      "(b) Each secondary spermatocyte forms $2$ spermatozoa: $\\dfrac{400\\text{ million}}{2} = 200\\text{ million}$ secondary spermatocytes."
+     ],
+     "answer": "(a) **125** meiotic divisions; (b) **200 million** secondary spermatocytes."
+    },
+    {
+     "type": "callout",
+     "kind": "mistake",
+     "title": "Consolidated NEET trap checklist",
+     "text": "Watch out for these six classic traps:\n1. **$G_0$ cells** are **metabolically active**, not dead or inactive (see *Quiescent Stage ($G_0$) and Cell Cycle Regulation*).\n2. In **S phase**, DNA doubles ($2C \\rightarrow 4C$) while chromosome number stays $2n$; in animal cells, **centriole duplicates in the cytoplasm** (see *Interphase: $G_1$, S and $G_2$ Phases*).\n3. **No DNA replication** occurs during **interkinesis**.\n4. Centromere splits in **Mitotic Anaphase** and **Meiotic Anaphase II**, **never** in Anaphase I.\n5. Crossing over occurs in **Pachytene** (not Zygotene or Diplotene); synaptonemal complex forms in **Zygotene**; chiasmata appear in **Diplotene**; terminalisation occurs in **Diakinesis**.\n6. **1 MMC** forms only **1 functional megaspore** (3 degenerate), whereas **1 PMC** forms **4 functional microspores**."
+    }
+   ]
+  }
+ ],
+ "formulaSheet": [
+  {
+   "section": "cell-cycle-overview",
+   "label": "Human cell cycle duration",
+   "tex": "T_{\\text{human}} \\approx 24\\text{ h}",
+   "note": "Interphase >95%; M phase $\\approx 1\\text{ h}$"
+  },
+  {
+   "section": "cell-cycle-overview",
+   "label": "Yeast cell cycle duration",
+   "tex": "T_{\\text{yeast}} \\approx 90\\text{ min}",
+   "note": "Varies by organism and cell type"
+  },
+  {
+   "section": "cell-cycle-overview",
+   "label": "Canonical mitotic cycle order",
+   "tex": "\\begin{gathered}\\text{G}_1 \\rightarrow \\text{S} \\rightarrow \\text{G}_2 \\\\[4pt] \\rightarrow \\text{P} \\rightarrow \\text{M} \\rightarrow \\text{A} \\rightarrow \\text{T} \\rightarrow \\text{Cytokinesis}\\end{gathered}"
+  },
+  {
+   "section": "interphase-phases",
+   "label": "S-phase DNA and chromosome rule",
+   "tex": "\\begin{gathered}2C \\xrightarrow{\\text{S}} 4C \\\\[4pt] 2n \\xrightarrow{\\text{S}} 2n\\end{gathered}",
+   "note": "DNA doubles; chromosome count stays constant"
+  },
+  {
+   "section": "interphase-phases",
+   "label": "Interphase duration order",
+   "tex": "\\text{G}_1 > \\text{S} > \\text{G}_2",
+   "note": "Applies to typical somatic cells (durations vary in early embryonic or specialised cells)"
+  },
+  {
+   "section": "dna-content-and-chromosome-tracking",
+   "label": "Mitosis C and n tracking",
+   "tex": "\\begin{gathered}(2n,2C) \\xrightarrow{\\text{S}} (2n,4C) \\\\[4pt] \\xrightarrow{\\text{Anaphase}} (4n,4C) \\xrightarrow{\\text{Cytokinesis}} 2\\times(2n,2C)\\end{gathered}"
+  },
+  {
+   "section": "dna-content-and-chromosome-tracking",
+   "label": "Meiosis C and n tracking",
+   "tex": "\\begin{gathered}(2n,2C) \\xrightarrow{\\text{S}} (2n,4C) \\\\[4pt] \\xrightarrow{\\text{M-I}} 2\\times(n,2C) \\xrightarrow{\\text{M-II}} 4\\times(n,C)\\end{gathered}"
+  },
+  {
+   "section": "dna-content-and-chromosome-tracking",
+   "label": "Somatic cell after S vs gamete",
+   "tex": "\\begin{gathered}\\frac{\\text{DNA}_{\\text{post-S}}}{\\text{DNA}_{\\text{gamete}}} = \\frac{4C}{C} = 4 \\\\[4pt] \\frac{\\text{Chr}_{\\text{post-S}}}{\\text{Chr}_{\\text{gamete}}} = \\frac{2n}{n} = 2\\end{gathered}"
+  },
+  {
+   "section": "mitosis-overview-and-prophase",
+   "label": "Equational division (mitosis)",
+   "tex": "2n \\text{ (parent)} \\rightarrow 2n \\text{ (each daughter)}",
+   "note": "DNA content halves per nucleus at M phase ($4\\text{C} \\rightarrow 2\\text{C}$), while chromosome number stays $2n$."
+  },
+  {
+   "section": "anaphase-and-telophase",
+   "label": "Anaphase chromosome shapes (by centromere position)",
+   "tex": "\\text{Metacentric: V} \\mid \\text{Sub-metacentric: L} \\mid \\text{Acrocentric: J} \\mid \\text{Telocentric: I}",
+   "note": "Centromere leads towards the pole; arms trail behind."
+  },
+  {
+   "section": "cytokinesis-and-syncytium",
+   "label": "Cytokinesis vs segregation errors",
+   "tex": "\\begin{gathered}\\text{No cytokinesis} \\Rightarrow \\text{Polyploidy (whole set)} \\\\[4pt] \\text{Nondisjunction} \\Rightarrow \\text{Aneuploidy } (2n \\pm 1)\\end{gathered}",
+   "note": "Syncytium (multinucleate cell) forms when karyokinesis is not followed by cytokinesis (e.g., coconut liquid endosperm)."
+  },
+  {
+   "section": "meiosis-overview-and-prophase-i-early",
+   "label": "Bivalent and chromatid count in Zygotene/Pachytene",
+   "tex": "\\text{Bivalents} = n, \\quad \\text{Chromatids} = 4n",
+   "note": "For a diploid cell with $2n$ chromosomes"
+  },
+  {
+   "section": "prophase-i-late-and-meiosis-i",
+   "label": "Product of Meiosis I (dyad of cells)",
+   "tex": "2\\text{ cells, each with } n \\text{ chromosomes and } 2C \\text{ DNA}",
+   "note": "No DNA replication during interkinesis"
+  },
+  {
+   "section": "meiosis-ii",
+   "label": "Product of Meiosis II (tetrad of cells)",
+   "tex": "4\\text{ haploid cells, each with } n \\text{ chromosomes and } C \\text{ DNA}"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Mitotic generations and total divisions",
+   "tex": "\\begin{gathered}N = 2^k \\\\[4pt] \\text{Total divisions} = N - 1\\end{gathered}"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Meiotic divisions for N pollen grains / sperms",
+   "tex": "\\text{Meiotic divisions} = \\frac{N}{4}"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Meiotic divisions for N eggs / functional megaspores",
+   "tex": "\\text{Meiotic divisions} = N"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Meiotic divisions for N seeds / zygotes",
+   "tex": "\\text{Meiotic divisions} = N + \\frac{N}{4} = \\frac{5N}{4}"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Secondary spermatocytes for N spermatozoa",
+   "tex": "\\text{Secondary spermatocytes} = \\frac{N}{2}"
+  },
+  {
+   "section": "division-counting-and-neet-traps",
+   "label": "Angiosperm embryo sac from MMC",
+   "tex": "1\\text{ meiosis} + 3\\text{ sequential mitoses}"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Who proposed *Omnis cellula-e cellula*?",
+   "back": "**Rudolf Virchow** (cells arise from pre-existing cells)."
+  },
+  {
+   "front": "What is the approximate cell cycle duration in human cells in culture and in yeast?",
+   "back": "Human cells: **~24 hours** (M phase ~1 h, Interphase >95%). Yeast: **~90 minutes**."
+  },
+  {
+   "front": "In an animal cell during S phase, where do DNA replication and centriole duplication occur?",
+   "back": "DNA replication occurs in the **nucleus**; centriole (centrosome) duplication occurs in the **cytoplasm**."
+  },
+  {
+   "front": "If a diploid cell has $2n = 16$ chromosomes and $2C$ DNA at $\\text{G}_1$, what are $n$ and $C$ after S phase?",
+   "back": "**16 chromosomes** ($2n$) and **$4C$ DNA** (each chromosome has 2 sister chromatids)."
+  },
+  {
+   "front": "At which stage do cells exit the cell cycle to enter $\\text{G}_0$, and are $\\text{G}_0$ cells metabolically active?",
+   "back": "They exit at the **end of $\\text{G}_1$ phase**. Yes, $\\text{G}_0$ cells are **metabolically active** (only proliferation is suspended)."
+  },
+  {
+   "front": "What happens if the Anaphase Promoting Complex (APC) is defective in a human cell?",
+   "back": "**Chromosomes fail to segregate** (sister chromatids cannot separate), arresting the cell at metaphase."
+  },
+  {
+   "front": "How does a somatic cell just after S phase compare to a gamete of the same species?",
+   "back": "It has **4 times the DNA** ($4C$ vs $C$) and **2 times the chromosomes** ($2n$ vs $n$)."
+  },
+  {
+   "front": "How does colchicine induce polyploidy?",
+   "back": "It inhibits **microtubule / spindle fibre assembly** (c-mitosis), so after centromeres split, sister chromatids cannot segregate to opposite poles and cytokinesis fails — leaving separated chromosomes in one **$4n$ nucleus**."
+  },
+  {
+   "front": "Which organelles disappear by the end of mitotic prophase?",
+   "back": "**Golgi complexes, endoplasmic reticulum (ER), nucleolus and nuclear envelope.** (ER and nucleolus begin disappearing in early prophase.)"
+  },
+  {
+   "front": "Which stage of mitosis is best to study chromosome morphology (size and shape)?",
+   "back": "**Metaphase**, because chromosome condensation is complete and chromosomes are aligned at the equator."
+  },
+  {
+   "front": "Where exactly do spindle fibres attach on a metaphase chromosome?",
+   "back": "To the **kinetochores** — small disc-shaped proteinaceous structures on the surface of the centromere."
+  },
+  {
+   "front": "At which mitotic stage do centromeres split and sister chromatids separate?",
+   "back": "**Anaphase** (simultaneous splitting of centromeres; daughter chromosomes migrate with centromeres leading)."
+  },
+  {
+   "front": "How does plant cytokinesis differ in direction from animal cytokinesis?",
+   "back": "Plant cytokinesis grows **centrifugally** (inside-out via a **cell plate** forming the middle lamella); animal cytokinesis deepens **centripetally** (outside-in via a **cleavage furrow**)."
+  },
+  {
+   "front": "What is a syncytium? Give NCERT's example.",
+   "back": "A **multinucleate cell** formed when karyokinesis is not followed by cytokinesis. Example: **liquid endosperm in coconut**."
+  },
+  {
+   "front": "Failure of cytokinesis after telophase causes polyploidy or aneuploidy?",
+   "back": "**Polyploidy** (gain of a whole set of chromosomes). Nondisjunction of chromatids causes **aneuploidy** ($2n \\pm 1$)."
+  },
+  {
+   "front": "Name three tissues where mitosis constantly replaces cells in humans (NCERT).",
+   "back": "**Upper layer of epidermis**, **lining of the gut**, and **blood cells**."
+  },
+  {
+   "front": "What is the exact sequence of the five substages of Prophase I?",
+   "back": "**Leptotene → Zygotene → Pachytene → Diplotene → Diakinesis**."
+  },
+  {
+   "front": "In which substage does crossing over occur, between which chromatids, and which enzyme catalyses it?",
+   "back": "**Pachytene**, between **non-sister chromatids** of homologous chromosomes, catalysed by **recombinase**."
+  },
+  {
+   "front": "How is the beginning of diplotene recognised?",
+   "back": "By the **dissolution of the synaptonemal complex** and formation of X-shaped **chiasmata**."
+  },
+  {
+   "front": "Which substage of Prophase I shows terminalisation of chiasmata?",
+   "back": "**Diakinesis** (represents transition to metaphase)."
+  },
+  {
+   "front": "Which meiotic stage can last for months or years in vertebrate oocytes?",
+   "back": "**Diplotene** (dictyotene stage)."
+  },
+  {
+   "front": "In which stages of mitosis and meiosis does the centromere split?",
+   "back": "**Anaphase** of mitosis and **Anaphase II** of meiosis (never Anaphase I)."
+  },
+  {
+   "front": "What are the chromosome number and DNA content of each cell after Meiosis I?",
+   "back": "**$n$ chromosomes** and **$2C$ DNA** (half the chromosomes, twice the DNA of a haploid gamete)."
+  },
+  {
+   "front": "How many meiotic divisions are needed to produce 100 seeds/zygotes?",
+   "back": "**125** ($5N/4 = 100 + 25$)."
+  },
+  {
+   "front": "How many secondary spermatocytes are required to form 400 million spermatozoa?",
+   "back": "**200 million** ($1$ secondary spermatocyte $\\rightarrow 2$ spermatozoa)."
+  },
+  {
+   "front": "How many meiotic and mitotic divisions form a mature angiosperm embryo sac from an MMC?",
+   "back": "**1 meiotic** division and **3 sequential mitotic** divisions."
+  },
+  {
+   "front": "What is synthesised during $\\text{G}_2$ phase of interphase?",
+   "back": "**RNA and proteins** (such as **tubulin** for spindle fibres) in preparation for mitosis, while cell growth continues."
+  },
+  {
+   "front": "Why does disrupting mitosis soon after Anaphase double the chromosome number?",
+   "back": "Centromeres have already split into **$4n$** chromosomes at Anaphase; preventing polar segregation or cytokinesis keeps all $4n$ chromosomes inside one nucleus."
+  },
+  {
+   "front": "When does extrusion of the second polar body occur during human oogenesis?",
+   "back": "At completion of **Meiosis II**, **after sperm entry into the ovum and before fertilisation (syngamy)**."
+  }
+ ],
+ "pyqTopics": [
+  {
+   "label": "Cell Cycle Concept & Phase Sequence",
+   "section": "cell-cycle-overview",
+   "match": [
+    "omnis cellula",
+    "sequence of (phases|stages) (of|in|from)",
+    "mitotic cycle.*sequence"
+   ]
+  },
+  {
+   "label": "Interphase (G₁, S, G₂) & Centrosome Duplication",
+   "section": "interphase-phases",
+   "match": [
+    "G.?[₁1] phase|Gap 1",
+    "G.?[₂2] phase|Gap 2",
+    "\\bS[- ]phase\\b|Synthesis phase",
+    "centrosome undergoes duplication"
+   ]
+  },
+  {
+   "label": "Quiescent Stage (G₀) & APC Checkpoint",
+   "section": "quiescent-stage-and-checkpoints",
+   "match": [
+    "quiescent stage",
+    "G.?[₀0] phase",
+    "Anaphase Promoting Complex"
+   ]
+  },
+  {
+   "label": "DNA Content (C) & Chromosome Number (n) Tracking",
+   "section": "dna-content-and-chromosome-tracking",
+   "match": [
+    "amount of DNA",
+    "number of chromosomes at G",
+    "just completed the S phase",
+    "doubling of the number of chromosomes"
+   ]
+  },
+  {
+   "label": "Mitosis Overview, Sequence & Prophase",
+   "section": "mitosis-overview-and-prophase",
+   "match": [
+    "ER and nucleolus begin to disappear",
+    "sequence of events during mitosis",
+    "stages of cell division do the following"
+   ]
+  },
+  {
+   "label": "Metaphase & Kinetochore Spindle Attachment",
+   "section": "metaphase",
+   "match": [
+    "kinetochore",
+    "with respect to metaphase",
+    "spindle fi(bre|ber)s.*(mitosis|attach)",
+    "at metaphase"
+   ]
+  },
+  {
+   "label": "Anaphase, Telophase & Diagram Identification",
+   "section": "anaphase-and-telophase",
+   "match": [
+    "centromere.*split|centromeres split",
+    "nucleolus, golgi complex and er are reformed",
+    "respect to mitosis",
+    "incorrect statement with reference to mitosis",
+    "stage of mitosis is shown"
+   ]
+  },
+  {
+   "label": "Cytokinesis, Cell Plate & Polyploidy",
+   "section": "cytokinesis-and-syncytium",
+   "match": [
+    "cell plate",
+    "failure of cytokinesis",
+    "failure of segregation of chromatids"
+   ]
+  },
+  {
+   "label": "Features Absent in Somatic Mitosis",
+   "section": "significance-of-mitosis",
+   "match": [
+    "never occurs during mitotic",
+    "not a characteristic feature during mitosis"
+   ]
+  },
+  {
+   "label": "Prophase I Sequence, Leptotene & Zygotene (Synapsis)",
+   "section": "meiosis-overview-and-prophase-i-early",
+   "match": [
+    "substages of prophase",
+    "events during prophase I",
+    "events of meiosis in correct sequence",
+    "leptotene",
+    "zygotene",
+    "synapsis",
+    "bivalent or tetrad",
+    "chromosomes start pairing"
+   ]
+  },
+  {
+   "label": "Pachytene: Crossing Over, Nodules & Recombinase",
+   "section": "meiosis-overview-and-prophase-i-early",
+   "match": [
+    "recombination nodules",
+    "crossing over",
+    "recombinase",
+    "recombination between homologous"
+   ]
+  },
+  {
+   "label": "Diplotene (Chiasmata, Oocytes) & Diakinesis (Terminalisation)",
+   "section": "prophase-i-late-and-meiosis-i",
+   "match": [
+    "diplotene",
+    "dissolution of (the )?synaptonemal complex",
+    "chiasmata",
+    "terminalisation|terminalization",
+    "oocytes of some vertebrates",
+    "diakinesis",
+    "separation of the paired homologous"
+   ]
+  },
+  {
+   "label": "Meiosis I vs Meiosis II & Centromere Division",
+   "section": "meiosis-ii",
+   "match": [
+    "division of centromere",
+    "centromeres do not separate",
+    "homologous chromosomes separate while the sister chromatids",
+    "after meiosis I",
+    "mitosis and meiosis.*centromere"
+   ]
+  },
+  {
+   "label": "Significance of Meiosis & Genetic Variation",
+   "section": "significance-of-meiosis",
+   "match": [
+    "regarding meiosis",
+    "new genetic combinations leading to variation",
+    "genetic variation in a population"
+   ]
+  },
+  {
+   "label": "Division Counting in Gametogenesis & Sporogenesis",
+   "section": "division-counting-and-neet-traps",
+   "match": [
+    "how many (meiotic|secondary spermatocytes)",
+    "microsporogenesis and mega-sporogenesis",
+    "megaspores are produced",
+    "second polar body"
+   ]
+  }
+ ]
+}

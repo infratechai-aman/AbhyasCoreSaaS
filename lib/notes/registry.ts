@@ -2,6 +2,8 @@
 import type { ChapterNotes, ChapterPyqStats } from "./types";
 import n_biomolecules from "@/data/notes/biomolecules.json";
 import p_biomolecules from "@/data/notes/biomolecules.pyq.json";
+import n_cell_cycle_and_cell_division from "@/data/notes/cell_cycle_and_cell_division.json";
+import p_cell_cycle_and_cell_division from "@/data/notes/cell_cycle_and_cell_division.pyq.json";
 import n_cell_the_unit_of_life from "@/data/notes/cell_the_unit_of_life.json";
 import p_cell_the_unit_of_life from "@/data/notes/cell_the_unit_of_life.pyq.json";
 import n_chemical_bonding from "@/data/notes/chemical_bonding.json";
@@ -14,6 +16,8 @@ import n_current_electricity from "@/data/notes/current_electricity.json";
 import p_current_electricity from "@/data/notes/current_electricity.pyq.json";
 import n_differential_equations from "@/data/notes/differential_equations.json";
 import p_differential_equations from "@/data/notes/differential_equations.pyq.json";
+import n_electrostatic_potential_and_capacitance from "@/data/notes/electrostatic_potential_and_capacitance.json";
+import p_electrostatic_potential_and_capacitance from "@/data/notes/electrostatic_potential_and_capacitance.pyq.json";
 import n_equilibrium from "@/data/notes/equilibrium.json";
 import p_equilibrium from "@/data/notes/equilibrium.pyq.json";
 import n_haloalkanes_and_haloarenes from "@/data/notes/haloalkanes_and_haloarenes.json";
@@ -68,12 +72,14 @@ import p_work_energy_power from "@/data/notes/work_energy_power.pyq.json";
 /** Every chapter with finished notes. */
 export const NOTES_REGISTRY: Record<string, { notes: ChapterNotes; pyq: ChapterPyqStats | null }> = {
   "biomolecules": { notes: n_biomolecules as ChapterNotes, pyq: p_biomolecules as ChapterPyqStats },
+  "cell_cycle_and_cell_division": { notes: n_cell_cycle_and_cell_division as ChapterNotes, pyq: p_cell_cycle_and_cell_division as ChapterPyqStats },
   "cell_the_unit_of_life": { notes: n_cell_the_unit_of_life as ChapterNotes, pyq: p_cell_the_unit_of_life as ChapterPyqStats },
   "chemical_bonding": { notes: n_chemical_bonding as ChapterNotes, pyq: p_chemical_bonding as ChapterPyqStats },
   "chemical_kinetics": { notes: n_chemical_kinetics as ChapterNotes, pyq: p_chemical_kinetics as ChapterPyqStats },
   "conic_sections": { notes: n_conic_sections as ChapterNotes, pyq: p_conic_sections as ChapterPyqStats },
   "current_electricity": { notes: n_current_electricity as ChapterNotes, pyq: p_current_electricity as ChapterPyqStats },
   "differential_equations": { notes: n_differential_equations as ChapterNotes, pyq: p_differential_equations as ChapterPyqStats },
+  "electrostatic_potential_and_capacitance": { notes: n_electrostatic_potential_and_capacitance as ChapterNotes, pyq: p_electrostatic_potential_and_capacitance as ChapterPyqStats },
   "equilibrium": { notes: n_equilibrium as ChapterNotes, pyq: p_equilibrium as ChapterPyqStats },
   "haloalkanes_and_haloarenes": { notes: n_haloalkanes_and_haloarenes as ChapterNotes, pyq: p_haloalkanes_and_haloarenes as ChapterPyqStats },
   "human_health_and_disease": { notes: n_human_health_and_disease as ChapterNotes, pyq: p_human_health_and_disease as ChapterPyqStats },
