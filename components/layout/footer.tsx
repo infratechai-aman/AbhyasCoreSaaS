@@ -79,6 +79,7 @@ export function Footer() {
                     <li key={link.label}>
                       <Link
                         href={link.href}
+                        prefetch={false}
                         className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-slate-400 transition-colors hover:text-white"
                       >
                         {link.label}

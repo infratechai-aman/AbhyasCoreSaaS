@@ -106,8 +106,8 @@ const testimonials = [
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const fadeInUp = {
-  hidden: { opacity: 0, y: 30, filter: "blur(8px)" },
-  visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.7, ease: EASE } }
+  hidden: { opacity: 0, y: 16 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.38, ease: EASE } }
 };
 
 const staggerContainer = {
@@ -127,27 +127,6 @@ function ScrollProgress() {
       style={{ scaleX }}
       className="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-indigo-600 via-violet-600 to-cyan-500"
     />
-  );
-}
-
-/* headline that rises in word by word */
-function RevealWords({ text, className = "", delay = 0 }: { text: string; className?: string; delay?: number }) {
-  return (
-    <>
-      {text.split(" ").map((w, i) => (
-        <span key={i} className="inline-block overflow-hidden pb-[0.08em] align-bottom">
-          <motion.span
-            className={`inline-block ${className}`}
-            initial={{ y: "110%", opacity: 0, filter: "blur(6px)" }}
-            animate={{ y: "0%", opacity: 1, filter: "blur(0px)" }}
-            transition={{ duration: 0.7, delay: delay + i * 0.07, ease: EASE }}
-          >
-            {w}
-          </motion.span>
-          {"\u00a0"}
-        </span>
-      ))}
-    </>
   );
 }
 
@@ -232,12 +211,9 @@ function useSpotlight() {
 /* ─── header ─── */
 function HomeHeader() {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 lg:px-6 lg:pt-4">
-      <motion.div 
-        initial={{ y: -20, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.5, ease: "easeOut" }}
-        className="mx-auto flex max-w-[1400px] items-center justify-between rounded-2xl border border-white/60 bg-white/40 px-4 py-2 lg:px-5 lg:py-3 backdrop-blur-2xl shadow-[0_8px_32px_0_rgba(31,38,135,0.07)]"
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-[calc(var(--safe-top)+12px)] lg:px-6 lg:pt-4">
+      <div
+        className="mx-auto flex max-w-[1400px] items-center justify-between rounded-2xl border border-white/60 bg-white/95 px-4 py-2 lg:px-5 lg:py-3 md:bg-white/40 md:backdrop-blur-2xl shadow-[0_8px_32px_0_rgba(31,38,135,0.07)]"
       >
         {/* logo */}
         <Link href="/" className="inline-flex min-h-[44px] min-w-[44px] items-center gap-3">
@@ -266,7 +242,7 @@ function HomeHeader() {
             Premium Portal
           </Link>
         </div>
-      </motion.div>
+      </div>
     </header>
   );
 }
@@ -286,7 +262,7 @@ export default function HomePage() {
 
   return (
     <MotionConfig reducedMotion="user">
-    <div style={homeTheme} className="min-h-screen bg-[var(--bg)] text-slate-900 selection:bg-indigo-100 font-sans">
+    <div style={homeTheme} className="landing-page min-h-screen bg-[var(--bg)] text-slate-900 selection:bg-indigo-100 font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -314,12 +290,9 @@ export default function HomePage() {
 
       <main className="overflow-hidden">
         {/* ═══════════════════ HERO ═══════════════════ */}
-        <section className="relative w-full pt-32 pb-16 sm:pt-40 lg:pt-48 lg:pb-24 mix-blend-multiply bg-[#fafafc]">
+        <section className="relative w-full pt-[calc(var(--safe-top)+8rem)] pb-16 sm:pt-40 lg:pt-48 lg:pb-24 bg-[#fafafc]">
           {/* Subtle parallax grid pattern */}
-          <motion.div 
-             initial={{ opacity: 0 }}
-             animate={{ opacity: 1 }}
-             transition={{ duration: 1 }}
+          <div
              className="absolute inset-0"
              style={{ 
                 backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(99,102,241,0.05) 1px, transparent 0)',
@@ -329,30 +302,20 @@ export default function HomePage() {
 
           <div className="relative z-10 mx-auto flex max-w-[1400px] flex-col justify-center px-4 lg:flex-row lg:items-center lg:gap-16 lg:px-8">
             {/* left */}
-            <motion.div 
-               initial="hidden"
-               animate="visible"
-               variants={staggerContainer}
-               className="max-w-[680px] flex-1 relative z-20"
-            >
-              <motion.div variants={fadeInUp} className="inline-flex items-center gap-2.5 rounded-full border border-indigo-200/50 bg-indigo-50/50 backdrop-blur-md px-4 py-2">
+            <div className="max-w-[680px] flex-1 relative z-20">
+              <div className="inline-flex items-center gap-2.5 rounded-full border border-indigo-200/50 bg-indigo-50/50 backdrop-blur-md px-4 py-2">
                 <span className="h-2 w-2 rounded-full bg-indigo-500 shadow-[0_0_8px_rgba(99,102,241,0.8)]" />
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-700">
+                <span className="text-[11px] font-bold uppercase tracking-[0.14em] sm:tracking-[0.2em] text-indigo-700">
                   AI Mock Testing Engine v3.0
                 </span>
-              </motion.div>
+              </div>
 
-              <h1 className="mt-8 font-landing text-[40px] font-extrabold leading-[1.02] tracking-[-0.035em] text-slate-900 sm:text-[60px] lg:text-[78px]">
-                <RevealWords text="Crack" delay={0.15} />
-                <span className="relative inline-block overflow-hidden pb-[0.12em] align-bottom">
-                  <motion.span
-                    className="lp-gradient-text inline-block pr-[0.08em] font-accent text-[1.12em] font-normal italic tracking-[-0.01em]"
-                    initial={{ y: "110%", opacity: 0, filter: "blur(6px)" }}
-                    animate={{ y: "0%", opacity: 1, filter: "blur(0px)" }}
-                    transition={{ duration: 0.8, delay: 0.25, ease: EASE }}
-                  >
+              <h1 className="mt-8 font-landing text-[clamp(31px,10vw,40px)] font-extrabold leading-[1.02] tracking-[-0.035em] text-slate-900 sm:text-[60px] lg:text-[78px]">
+                Crack{" "}
+                <span className="relative inline-block pb-[0.08em] align-baseline">
+                  <span className="lp-gradient-text inline-block pr-[0.08em] font-accent text-[1.12em] font-normal italic tracking-[-0.01em]">
                     JEE &amp; NEET
-                  </motion.span>
+                  </span>
                   <svg aria-hidden viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute bottom-0 left-0 h-[0.2em] w-full text-cyan-400">
                     <motion.path
                       d="M4 14 C 70 4, 160 4, 296 10"
@@ -362,35 +325,31 @@ export default function HomePage() {
                       strokeLinecap="round"
                       initial={{ pathLength: 0, opacity: 0 }}
                       animate={{ pathLength: 1, opacity: 1 }}
-                      transition={{ duration: 0.9, delay: 0.9, ease: EASE }}
+                      transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
                     />
                   </svg>
                 </span>
                 <br />
-                <RevealWords text="with AI-Powered Mocks" delay={0.4} />
+                with <span className="whitespace-nowrap">AI-Powered</span> Mocks
               </h1>
 
-              <motion.p variants={fadeInUp} className="mt-6 max-w-xl text-[17px] leading-relaxed text-slate-500 font-medium">
+              <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-slate-500 font-medium">
                 Exam-real simulations, intelligent AI analytics, rank prediction, and personalized revision loops — built meticulously for serious aspirants.
-              </motion.p>
+              </p>
 
-              <motion.div variants={fadeInUp} className="mt-8 md:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full">
-                <Link href="/dashboard" className="w-full sm:w-auto">
-                  <button className="lp-shine group w-full sm:w-auto flex justify-center items-center gap-2.5 rounded-[16px] bg-slate-900 px-6 sm:px-8 py-3.5 sm:py-4 text-[14px] sm:text-[15px] font-bold text-white shadow-xl shadow-slate-900/20 transition-all hover:bg-indigo-600 hover:shadow-indigo-600/30 hover:-translate-y-0.5">
+              <div className="mt-8 md:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full">
+                <Link href="/dashboard" className="lp-shine group w-full sm:w-auto flex justify-center items-center gap-2.5 rounded-[16px] bg-slate-900 px-6 sm:px-8 py-3.5 sm:py-4 text-[14px] sm:text-[15px] font-bold text-white shadow-xl shadow-slate-900/20 transition-all hover:bg-indigo-600 hover:shadow-indigo-600/30 hover:-translate-y-0.5">
                     Start Learning Free
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </button>
                 </Link>
-                <Link href="#how-it-works" className="w-full sm:w-auto">
-                  <button className="w-full sm:w-auto flex justify-center items-center gap-3 rounded-[16px] border border-slate-200/80 bg-white/60 backdrop-blur-md px-6 sm:px-8 py-3.5 sm:py-4 text-[14px] sm:text-[15px] font-bold text-slate-700 shadow-sm transition-all hover:bg-white hover:border-slate-300">
+                <Link href="#how-it-works" className="w-full sm:w-auto flex justify-center items-center gap-3 rounded-[16px] border border-slate-200/80 bg-white/60 backdrop-blur-md px-6 sm:px-8 py-3.5 sm:py-4 text-[14px] sm:text-[15px] font-bold text-slate-700 shadow-sm transition-all hover:bg-white hover:border-slate-300">
                     <div className="flex items-center justify-center w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-indigo-50 text-indigo-600">
                         <Play className="h-3 sm:h-3.5 w-3 sm:w-3.5 fill-current" />
                     </div>
                     See Demo
-                  </button>
                 </Link>
-              </motion.div>
-            </motion.div>
+              </div>
+            </div>
 
             {/* right — floating product mockup with glassmorphism */}
             <motion.div 
@@ -403,10 +362,8 @@ export default function HomePage() {
                 {/* Glow behind */}
                 <div className="absolute -inset-10 rounded-[40px] bg-[radial-gradient(circle,rgba(99,102,241,0.15),transparent_60%)] blur-3xl mix-blend-multiply" />
 
-                <motion.div 
-                   animate={{ y: [-8, 8, -8] }}
-                   transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
-                   className="relative overflow-hidden rounded-[32px] border border-white/60 bg-white/40 backdrop-blur-2xl shadow-[0_30px_100px_rgba(31,38,135,0.12)] p-2"
+                <div
+                   className="lp-float relative overflow-hidden rounded-[32px] border border-white/60 bg-white/40 backdrop-blur-2xl shadow-[0_30px_100px_rgba(31,38,135,0.12)] p-2"
                 >
                   <div className="rounded-[28px] border border-slate-200/50 bg-white/90 overflow-hidden shadow-sm">
                     {/* Top bar */}
@@ -422,7 +379,7 @@ export default function HomePage() {
                     </div>
 
                     {/* Content */}
-                    <div className="p-7">
+                    <div className="p-4 sm:p-7">
                       <div className="flex items-center justify-between mb-6">
                         <div>
                           <div className="text-[11px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-1">Live Test Instance</div>
@@ -457,7 +414,7 @@ export default function HomePage() {
                       </div>
                     </div>
                   </div>
-                </motion.div>
+                </div>
 
                 {/* Floating parallax elements */}
                 <motion.div 
@@ -501,7 +458,7 @@ export default function HomePage() {
         <motion.section 
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true, margin: "160px 0px" }}
             variants={staggerContainer}
             id="how-it-works" 
             className="px-4 py-20 lg:px-8"
@@ -570,7 +527,7 @@ export default function HomePage() {
         <motion.section 
            initial="hidden"
            whileInView="visible"
-           viewport={{ once: true, margin: "-100px" }}
+           viewport={{ once: true, margin: "160px 0px" }}
            variants={staggerContainer}
            id="features" 
            className="px-4 py-20 lg:py-28 lg:px-8 bg-[#fafafc]"

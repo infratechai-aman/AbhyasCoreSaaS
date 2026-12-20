@@ -20,14 +20,16 @@ const spaceGrotesk = Space_Grotesk({
 const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
   variable: "--font-landing",
+  preload: false,
   display: "swap",
 });
 
 const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
   weight: "400",
-  style: ["normal", "italic"],
+  style: "italic",
   variable: "--font-accent",
+  preload: false,
   display: "swap",
 });
 

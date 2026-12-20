@@ -42,10 +42,7 @@ export default function ForgotPasswordPage() {
 
   return (
     <div className="min-h-[100dvh] bg-[var(--app-bg)] md:bg-[#fafafc] flex flex-col md:items-center md:justify-center md:p-4 selection:bg-indigo-100 font-sans">
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
+      <div
         className="w-full md:max-w-[440px] flex-1 md:flex-none flex flex-col px-5 md:px-0 pt-[calc(env(safe-area-inset-top,0px)+12px)] md:pt-0 pb-[calc(env(safe-area-inset-bottom,0px)+20px)] md:pb-0"
       >
         {/* Back · phone */}
@@ -139,7 +136,7 @@ export default function ForgotPasswordPage() {
             <ArrowLeft className="h-3 w-3" /> Back to Login
           </Link>
         </p>
-      </motion.div>
+      </div>
     </div>
   );
 }
