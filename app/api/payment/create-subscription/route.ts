@@ -1,3 +1,4 @@
+import { trialCheckout, effectivePlan } from "@/lib/free-access";
 import { NextResponse } from 'next/server';
 import Razorpay from 'razorpay';
 import { requireAuth } from '@/lib/auth-middleware';
@@ -73,7 +74,13 @@ export async function POST(req: Request) {
       );
     }
 
-    const useTrial = !(isReferred || skipTrial);
+    if (body.trialOffer === true && (skipTrial || rawPlanType !== 'monthly')) {
+      return NextResponse.json({ error: 'Invalid trial selection.' }, { status: 400 });
+    }
+    const useTrial = trialCheckout(rawPlanType === "monthly", isReferred, skipTrial, body.trialOffer === true);
+    if (body.trialOffer && (!userData || effectivePlan(userData.subscription) !== "Free")) {
+      return NextResponse.json({ error: "Please check your subscription before starting a trial." }, { status: 409 });
+    }
 
     // 4. Reuse recent unpaid ('created') subscription for the same user/plan/mode
     //    so double-clicks or modal dismissals do not pile up orphan Razorpay orders.
@@ -121,7 +128,7 @@ export async function POST(req: Request) {
         notes: sharedNotes,
       });
     } else {
-      // Non-referred trial flow: 7-day trial with ₹7 upfront addon
+      // Trial flow: 7-day trial with ₹7 upfront addon
       const trialDays = PRICING.TRIAL_DAYS;
       const upfrontAmount = PRICING.TRIAL_UPFRONT * 100; // ₹7 in paise
       const trialEndTimestamp = Math.floor(Date.now() / 1000) + trialDays * 24 * 60 * 60;

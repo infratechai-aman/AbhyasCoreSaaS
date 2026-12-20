@@ -1,3 +1,4 @@
+import { prepareExam } from "@/lib/exam-preview";
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
 import fs from 'fs';
@@ -14,7 +15,6 @@ import {
   sanitizeOptionText,
   padOptionsToFour,
   processQuestion,
-  stripAnswersForClient,
   buildAnswerKey,
 } from "@/lib/exam-utils";
 
@@ -232,6 +232,7 @@ export async function GET(request: Request) {
         const examSessionId = crypto.randomUUID();
 
         const answerKey = buildAnswerKey(finalQuestions);
+        const { questionData, preview } = prepareExam(finalQuestions);
 
         if (adminDb) {
           await adminDb.collection("exam_sessions").doc(examSessionId).set({
@@ -240,19 +241,19 @@ export async function GET(request: Request) {
             chapterName: `Tier ${tier} Simulation Mock`,
             subject: examParam,
             answerKey,
+            questionData,
             questionCount: finalQuestions.length,
             createdAt: new Date().toISOString(),
             expiresAt: new Date(Date.now() + 6 * 60 * 60 * 1000).toISOString(), // 6 hours for mock
           });
         }
 
-        const clientQuestions = stripAnswersForClient(finalQuestions);
 
         return NextResponse.json({
             examSessionId,
             chapterName: `Tier ${tier} Simulation Mock`,
             subject: examParam,
-            questions: clientQuestions
+            questions: preview
         });
 
     } catch (error: any) {

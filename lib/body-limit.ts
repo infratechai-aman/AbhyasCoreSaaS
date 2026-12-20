@@ -9,6 +9,7 @@
 import { NextResponse } from "next/server";
 
 const SIZE_MAP: Record<string, number> = {
+  "1kb": 1024,
   "256kb": 256 * 1024,
   "512kb": 512 * 1024,
   "1mb": 1 * 1024 * 1024,

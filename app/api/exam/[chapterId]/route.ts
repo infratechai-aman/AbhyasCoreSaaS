@@ -1,3 +1,4 @@
+import { prepareExam } from "@/lib/exam-preview";
 import crypto from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { XMLParser } from "fast-xml-parser";
@@ -15,7 +16,6 @@ import {
   sanitizeOptionText,
   padOptionsToFour,
   processQuestion,
-  stripAnswersForClient,
   formatRawOptions,
   buildAnswerKey,
 } from "@/lib/exam-utils";
@@ -147,6 +147,7 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
 
     // Build answer key map (server-side only)
     const answerKey = buildAnswerKey(drillQuestions);
+    const { questionData, preview } = prepareExam(drillQuestions);
 
     // Store answer key in Firestore (readable only by Admin SDK)
     if (adminDb) {
@@ -156,14 +157,13 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
         chapterName: resolvedChapterName,
         subject: result.chapter["@_subject"] || "Unknown",
         answerKey,
+        questionData,
         questionCount: drillQuestions.length,
         createdAt: new Date().toISOString(),
         expiresAt: new Date(Date.now() + 4 * 60 * 60 * 1000).toISOString(), // 4 hours
       });
     }
 
-    // Strip answers and explanations from client response
-    const clientQuestions = stripAnswersForClient(drillQuestions);
 
     return NextResponse.json({
       examSessionId,
@@ -171,7 +171,7 @@ export async function GET(req: NextRequest, { params }: { params: { chapterId: s
       subject: result.chapter["@_subject"] || "Unknown",
       difficultyMode,
       recommendedDurationSeconds,
-      questions: clientQuestions
+      questions: preview
     });
 
   } catch (error: any) {

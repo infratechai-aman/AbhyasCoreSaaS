@@ -1,12 +1,12 @@
 "use client";
 
 import React, { Suspense, useEffect, useState } from "react";
-import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, PlayCircle, Loader2, Lock, Crown, ShieldAlert } from "lucide-react";
+import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, PlayCircle, Loader2 } from "lucide-react";
 import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useExamStart } from "@/lib/hooks/useExamStart";
 import { useAuth } from "@/lib/auth-context";
-import { usePremium } from "@/lib/hooks/usePremium";
 import { authenticatedFetch } from "@/lib/api";
 import { TestQuestionView } from "@/components/exam/test-question-view";
 import { ExamInstructionsModal } from "@/components/exam/exam-instructions-modal";
@@ -16,8 +16,7 @@ import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 function ExamConsoleInner({ chapterId }: { chapterId: string }) {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { user, userData } = useAuth();
-  const { canAttemptExam, canRepeatExam, remainingExamsToday, isPro } = usePremium();
+  const { user, userData, loading: authLoading } = useAuth();
   const rawMode = (searchParams.get("mode") || "mixed").toLowerCase();
   const modeParam = (["easy", "medium", "hard", "mixed"].includes(rawMode) ? rawMode : "mixed") as
     | "easy"
@@ -30,14 +29,13 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[]; examSessionId?: string } | null>(null);
-  const [blocked, setBlocked] = useState(false);
-  const [blockReason, setBlockReason] = useState("");
   
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(3600); // 1 hour for 30 questions
   const [initialTime, setInitialTime] = useState(3600);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const access = useExamStart();
   const [hasStarted, setHasStarted] = useState(false);
   const [restoredDraft, setRestoredDraft] = useState(false);
   
@@ -47,20 +45,7 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
   const examDraftKey = `chapter_${repeatKey}_${userData?.targetExam || "JEE"}`;
 
   useEffect(() => {
-    // Check exam access before fetching
-    if (!canAttemptExam) {
-      setBlocked(true);
-      setBlockReason("You have reached your daily exam limit (1 exam/day on Free plan). Upgrade to Pro for unlimited exams.");
-      setLoading(false);
-      return;
-    }
-    if (!canRepeatExam(repeatKey)) {
-      setBlocked(true);
-      setBlockReason("You have already attempted this exam. Free plan users cannot repeat exams. Upgrade to Pro for unlimited retakes.");
-      setLoading(false);
-      return;
-    }
-
+    if (authLoading) return;
     // Set dynamic timer based on exam & difficulty mode
     const examTarget = userData?.targetExam || "JEE";
     const examTime = examTarget === "NEET" ? (modeParam === "mixed" ? 2700 : 1800) : 3600;
@@ -86,6 +71,7 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
     authenticatedFetch(`/api/exam/${chapterId}?exam=${examTarget}&mode=${modeParam}`)
       .then(res => res.json())
       .then(json => {
+        if (json.code === "FREE_TEST_USED") access.block();
         if (json.questions) {
           setData({ ...json, examSessionId: json.examSessionId });
           if (typeof json.recommendedDurationSeconds === "number" && json.recommendedDurationSeconds > 0) {
@@ -105,7 +91,7 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
         console.error(e);
         setLoading(false);
       });
-  }, [chapterId, repeatKey, modeParam, canAttemptExam, userData?.targetExam]);
+  }, [chapterId, repeatKey, modeParam, authLoading, userData?.targetExam]);
 
   // Timer logic
   useEffect(() => {
@@ -138,9 +124,9 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
     loadDraft,
     clearDraft,
   } = useExamTimingAndDraft({
-    draftKey: examDraftKey,
+    draftKey: user?.uid + "_" + examDraftKey,
     activeKey: currentQ?.id,
-    isActive: !loading && !submitting && !blocked && hasStarted,
+    isActive: !loading && !submitting && hasStarted,
     data,
     answers,
     statuses,
@@ -228,6 +214,7 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
 
       const result = await res.json();
 
+      if (result.code === "FREE_TEST_USED") { clearDraft(); access.block(); return; }
       if (!res.ok) {
         if (res.status === 409 || res.status === 410) clearDraft();
         throw new Error(result.error || "Submission failed");
@@ -262,6 +249,7 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
         resultId: result.resultId,
       }));
 
+      if (result.freeTest) sessionStorage.setItem("freeTestResult", result.resultId);
       router.push(`/test-results/${chapterId}`);
     } catch (error: any) {
       console.error("Submission failed:", error);
@@ -282,45 +270,13 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
     }
   };
 
+  if (access.gate) return access.gate;
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white">
          <Loader2 className="w-12 h-12 text-indigo-500 animate-spin mb-4" />
          <h2 className="font-display text-2xl font-bold tracking-widest">ABHYASCORE</h2>
          <p className="text-slate-400 mt-2 tracking-widest text-sm uppercase">Initializing Exam Environment...</p>
-      </div>
-    );
-  }
-
-  if (blocked) {
-    return (
-      <div className="min-h-screen bg-[#fafafc] flex flex-col items-center justify-center text-center p-6">
-         <div className="relative mx-auto w-20 h-20 mb-6">
-           <div className="absolute inset-0 bg-red-500/15 rounded-full blur-[30px] animate-pulse" />
-           <div className="relative w-20 h-20 bg-gradient-to-br from-red-500 to-rose-600 rounded-[24px] flex items-center justify-center shadow-2xl shadow-red-600/25">
-             <ShieldAlert className="w-9 h-9 text-white" />
-           </div>
-         </div>
-         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-50 border border-red-200 text-red-700 text-[11px] font-bold tracking-[0.2em] uppercase mb-4">
-           <Lock className="w-3.5 h-3.5" /> Exam Access Restricted
-         </div>
-         <h2 className="text-2xl font-display font-bold text-slate-900 mb-3 max-w-md">You cannot attempt this exam right now</h2>
-         <p className="text-slate-500 text-[14px] max-w-md mb-8 leading-relaxed">{blockReason}</p>
-         <div className="flex flex-col sm:flex-row gap-3">
-           <Link href="/dashboard?checkout=Pro%20Monthly">
-              <button className="px-8 py-3.5 bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-bold rounded-2xl shadow-xl shadow-indigo-600/25 hover:scale-[1.02] transition-all flex items-center gap-2">
-                <Crown className="w-5 h-5" /> Upgrade to Pro — ₹7 Trial
-              </button>
-            </Link>
-           <Link href="/dashboard/tests">
-             <button className="px-8 py-3.5 bg-white border border-slate-200 text-slate-700 font-bold rounded-2xl shadow-sm hover:bg-slate-50 transition-all">
-               Back to Test Library
-             </button>
-           </Link>
-         </div>
-         {!isPro && (
-           <p className="mt-5 text-[11px] text-slate-400 font-medium">Free plan: 1 exam/day • No repeats • Upgrade anytime</p>
-         )}
       </div>
     );
   }
@@ -355,7 +311,10 @@ function ExamConsoleInner({ chapterId }: { chapterId: string }) {
       {/* Pre-Exam Instructions Window */}
       <ExamInstructionsModal
         isOpen={!hasStarted}
-        onStart={() => setHasStarted(true)}
+        onStart={() => access.start(data.examSessionId, questions => {
+          setData({ ...data, questions });
+          setHasStarted(true);
+        })}
         onCancel={() => router.back()}
         examTitle={data.chapterName}
         examLabel={`${data.subject} Chapter Test`}

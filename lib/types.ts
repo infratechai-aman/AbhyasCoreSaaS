@@ -30,7 +30,7 @@ export type PlanType = "Free" | "Pro Trial" | "Pro Monthly" | "Pro Yearly" | "We
 
 export interface UserSubscription {
   plan: PlanType;
-  status: "active" | "past_due" | "canceled" | "none";
+  status: "active" | "cancelling" | "past_due" | "canceled" | "none";
   razorpaySubscriptionId?: string;
   razorpayCustomerId?: string;
   trialStartDate?: string;   // ISO date when free trial started
@@ -38,6 +38,8 @@ export interface UserSubscription {
 }
 
 export interface UserUsage {
+  freeNotesChapter?: string;
+  freeExamSessionId?: string;
   /** ISO date string (YYYY-MM-DD) of the last tracked day */
   lastTrackedDate: string;
   /** Number of exams attempted on lastTrackedDate */

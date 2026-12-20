@@ -5,6 +5,7 @@ import { Clock, LayoutTemplate, AlertCircle, ChevronLeft, ChevronRight, Bookmark
 import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useExamStart } from "@/lib/hooks/useExamStart";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
 import { Syllabus } from "@/lib/syllabus";
@@ -48,13 +49,14 @@ function CustomExamConsoleInner() {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [data, setData] = useState<{ chapterName: string; subject: string; isPyq?: boolean; recommendedDurationSeconds?: number; questions: any[] } | null>(null);
+  const [data, setData] = useState<{ chapterName: string; subject: string; isPyq?: boolean; recommendedDurationSeconds?: number; questions: any[]; examSessionId?: string } | null>(null);
   const [dataFetched, setDataFetched] = useState(false);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const access = useExamStart();
   const [hasStarted, setHasStarted] = useState(false);
   const [restoredDraft, setRestoredDraft] = useState(false);
 
@@ -121,6 +123,7 @@ function CustomExamConsoleInner() {
     authenticatedFetch(apiUrl)
       .then(res => res.json())
       .then(json => {
+        if (json.code === "FREE_TEST_USED") access.block();
         if (json.questions) {
           if (typeof json.recommendedDurationSeconds === "number" && json.recommendedDurationSeconds > 0) {
             setTimeLeft(json.recommendedDurationSeconds);
@@ -191,7 +194,7 @@ function CustomExamConsoleInner() {
     loadDraft,
     clearDraft,
   } = useExamTimingAndDraft({
-    draftKey,
+    draftKey: user?.uid + "_" + draftKey,
     activeKey: currentSafeId,
     isActive: !loading && !submitting && hasStarted,
     data,
@@ -298,6 +301,7 @@ function CustomExamConsoleInner() {
       });
 
       const result = await res.json();
+      if (result.code === "FREE_TEST_USED") { clearDraft(); access.block(); return; }
       if (!res.ok) {
         if (res.status === 409 || res.status === 410) clearDraft();
         throw new Error(result.error || "Submission failed");
@@ -332,6 +336,7 @@ function CustomExamConsoleInner() {
         resultId: result.resultId,
       }));
 
+      if (result.freeTest) sessionStorage.setItem("freeTestResult", result.resultId);
       router.push(`/test-results/${customTestId}`);
     } catch (error: any) {
       console.error("Submission failed:", error);
@@ -352,6 +357,7 @@ function CustomExamConsoleInner() {
     }
   };
 
+  if (access.gate) return access.gate;
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white">
@@ -362,7 +368,7 @@ function CustomExamConsoleInner() {
     );
   }
 
-  if (!data || (!searchParams.get("c") && !searchParams.get("pyqChapter"))) {
+  if (!data || (!searchParams.get("c") && !searchParams.get("pyqChapter") && !searchParams.get("pyqUniverse"))) {
     return (
       <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center text-center p-4">
         <AlertCircle className="w-16 h-16 text-red-500 mb-4" />
@@ -392,7 +398,10 @@ function CustomExamConsoleInner() {
       {/* Pre-Exam Instructions Window */}
       <ExamInstructionsModal
         isOpen={!hasStarted}
-        onStart={() => setHasStarted(true)}
+        onStart={() => access.start(data.examSessionId, questions => {
+          setData({ ...data, questions });
+          setHasStarted(true);
+        })}
         onCancel={() => router.back()}
         examTitle={
           data?.chapterName && data.chapterName !== "Custom Drill"

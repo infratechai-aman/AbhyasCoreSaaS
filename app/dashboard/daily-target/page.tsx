@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { AccessDialog } from "@/components/access-dialog";
 import { useAuth } from "@/lib/auth-context";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { Target, Clock, Flame, RotateCcw, Play, Loader2 } from "lucide-react";
@@ -25,6 +26,7 @@ export default function DailyTargetPage() {
   const [examSessionId, setExamSessionId] = useState("");
   const [date, setDate]             = useState("");
   const [countdown, setCountdown]   = useState(0);
+  const [blocked, setBlocked] = useState(false);
   const [error, setError]           = useState("");
 
   // Fetch today's questions
@@ -34,6 +36,7 @@ export default function DailyTargetPage() {
     authenticatedFetch(`/api/exam/daily-target?exam=${exam}&uid=${uid}&q=10`)
       .then(r => r.json())
       .then(data => {
+        setBlocked(data.code === "FREE_TEST_USED");
         if (data.error) { setError(data.error); return; }
         setQuestions(data.questions || []);
         setExamSessionId(data.examSessionId || "");
@@ -64,6 +67,7 @@ export default function DailyTargetPage() {
 
   return (
     <DashboardShell>
+      {blocked && <AccessDialog kind="test" onClose={() => router.replace("/dashboard")} />}
       <div className="p-4 md:p-8 max-w-3xl mx-auto space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">

@@ -53,22 +53,12 @@ export async function POST(request: Request) {
     }
 
     const sanitizedName = name.trim().replace(/<[^>]*>/g, "");
-    const now = new Date();
-
     await adminDb.collection("users").doc(uid).set({
       name: sanitizedName,
       email: email || null,
       academicClass,
       targetExam,
-      usage: {
-        lastTrackedDate: now.toISOString().split("T")[0],
-        examsAttemptedToday: 0,
-        aiTokensUsedToday: 0,
-        customExamsCreatedToday: 0,
-        lastTrackedWeek: "",
-        customExamsCreatedWeek: 0,
-        completedExamIds: [],
-      }
+      // Usage is initialized lazily. Repeating onboarding must never reset a quota.
     }, { merge: true });
 
     return NextResponse.json({ success: true });

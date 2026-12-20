@@ -5,6 +5,7 @@ import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, Loader2 
 import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useExamStart } from "@/lib/hooks/useExamStart";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
 import { TestQuestionView } from "@/components/exam/test-question-view";
@@ -16,17 +17,18 @@ import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 function CustomExamConsoleInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
 
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[] } | null>(null);
+  const [data, setData] = useState<{ chapterName: string; subject: string; questions: any[]; examSessionId?: string } | null>(null);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const access = useExamStart();
   const [hasStarted, setHasStarted] = useState(false);
 
   const [statuses, setStatuses] = useState<Record<string, string>>({});
@@ -51,11 +53,25 @@ function CustomExamConsoleInner() {
       return;
     }
 
+    if (authLoading) return;
+    const draft = loadDraft();
+    if (draft && draft.data?.questions?.length) {
+      setData(draft.data);
+      setAnswers(draft.answers);
+      setStatuses(draft.statuses);
+      setCurrentIndex(draft.currentIndex);
+      setTimeLeft(draft.timeLeft);
+      hydrateQuestionTimes(draft.questionTimes);
+      setHasStarted(true);
+      setLoading(false);
+      return;
+    }
     setTimeLeft(10800); // 3 hours
 
     authenticatedFetch(`/api/exam/tiered?tier=${tier}&exam=${exam}`)
       .then(res => res.json())
       .then(json => {
+        if (json.code === "FREE_TEST_USED") access.block();
         if (json.questions) {
           setData(json);
           const initialStatuses: any = {};
@@ -73,7 +89,7 @@ function CustomExamConsoleInner() {
         console.error(e);
         setLoading(false);
       });
-  }, [searchParams]);
+  }, [searchParams, authLoading]);
 
   useEffect(() => {
     if (loading || !hasStarted) return;
@@ -103,9 +119,11 @@ function CustomExamConsoleInner() {
   const {
     currentQuestionSeconds,
     getQuestionTimes,
+    loadDraft,
+    hydrateQuestionTimes,
     clearDraft,
   } = useExamTimingAndDraft({
-    draftKey: tieredDraftKey,
+    draftKey: user?.uid + "_" + tieredDraftKey,
     activeKey: currentSafeId,
     isActive: !loading && !submitting && hasStarted,
     data,
@@ -205,6 +223,7 @@ function CustomExamConsoleInner() {
       });
 
       const result = await res.json();
+      if (result.code === "FREE_TEST_USED") { clearDraft(); access.block(); return; }
       if (!res.ok) {
         if (res.status === 409 || res.status === 410) clearDraft();
         throw new Error(result.error || "Submission failed");
@@ -240,6 +259,7 @@ function CustomExamConsoleInner() {
         resultId: result.resultId,
       }));
 
+      if (result.freeTest) sessionStorage.setItem("freeTestResult", result.resultId);
       router.push(`/test-results/${customTestId}`);
     } catch (error: any) {
       console.error("Submission failed:", error);
@@ -259,6 +279,7 @@ function CustomExamConsoleInner() {
     }
   };
 
+  if (access.gate) return access.gate;
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white">
@@ -299,7 +320,10 @@ function CustomExamConsoleInner() {
       {/* Pre-Exam Instructions Window */}
       <ExamInstructionsModal
         isOpen={!hasStarted}
-        onStart={() => setHasStarted(true)}
+        onStart={() => access.start(data.examSessionId, questions => {
+          setData({ ...data, questions });
+          setHasStarted(true);
+        })}
         onCancel={() => router.back()}
         examTitle={`Tiered Simulation Mock — Tier ${searchParams.get("tier") || "1"}`}
         examLabel={searchParams.get("exam") === "NEET" ? "NEET Pattern" : "JEE Pattern"}

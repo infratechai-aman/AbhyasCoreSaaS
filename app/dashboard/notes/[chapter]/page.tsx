@@ -1,13 +1,9 @@
 import { notFound } from "next/navigation";
-import { NOTES_REGISTRY } from "@/lib/notes/registry";
+import { PYQ_CHAPTER_CATALOG } from "@/lib/pyq-chapter-catalog";
 import { NotesChapterClient } from "./client";
 
-export function generateStaticParams() {
-  return Object.keys(NOTES_REGISTRY).map((chapter) => ({ chapter }));
-}
-
 export default function NotesChapterPage({ params }: { params: { chapter: string } }) {
-  const entry = NOTES_REGISTRY[params.chapter];
-  if (!entry) notFound();
-  return <NotesChapterClient notes={entry.notes} pyq={entry.pyq} />;
+  const chapter = PYQ_CHAPTER_CATALOG.find(c => c.fileId === params.chapter);
+  if (!chapter) notFound();
+  return <NotesChapterClient key={chapter.fileId} chapter={chapter.fileId} name={chapter.name} />;
 }

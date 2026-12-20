@@ -7,9 +7,10 @@ import { Target, Search, CheckCircle2, Circle, Flame, Rocket, ChevronRight, Slid
 import { useRouter } from "next/navigation";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { useAuth } from "@/lib/auth-context";
-import Link from "next/link";
+import { AccessDialog } from "@/components/access-dialog";
 
 export default function CustomExamBuilder() {
+  const [showTrial, setShowTrial] = useState(true);
   const router = useRouter();
   const { canUseCustomBuilder, remainingCustomExams, isPro, plan } = usePremium();
   const { userData } = useAuth();
@@ -109,21 +110,22 @@ export default function CustomExamBuilder() {
                 <div>
                   <div className={`text-[13px] font-bold ${canUseCustomBuilder ? 'text-emerald-900' : 'text-red-900'}`}>
                     {canUseCustomBuilder
-                      ? `${remainingCustomExams} custom exam${remainingCustomExams !== 1 ? 's' : ''} remaining ${isPro ? 'today' : 'this week'}`
-                      : `Custom exam limit reached (${isPro ? 'daily' : 'weekly'})`
+                      ? `${remainingCustomExams} ${isPro ? "custom exams remaining today" : "free test remaining"}`
+                      : isPro ? "Daily custom exam limit reached" : "Free test used"
                     }
                   </div>
                   <div className="text-[11px] text-slate-500 font-medium">
-                    {isPro ? 'Pro plan: 10 custom exams/day' : 'Free plan: 1 custom exam/week'}
+                    {isPro ? 'Pro plan: 10 custom exams/day' : 'Free plan · One test across all modes'}
                   </div>
                 </div>
              </div>
              {!canUseCustomBuilder && !isPro && (
-               <Link href="/dashboard?checkout=Pro%20Monthly&direct=1">
-                 <button className="flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white rounded-xl text-[12px] font-bold hover:bg-indigo-700 transition-colors shadow-md">
+               <>
+                 {showTrial && <AccessDialog kind="test" onClose={() => setShowTrial(false)} />}
+                 <button onClick={() => setShowTrial(true)} className="flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white rounded-xl text-[12px] font-bold hover:bg-indigo-700 transition-colors shadow-md">
                    <Crown className="w-3.5 h-3.5" /> Upgrade
                  </button>
-               </Link>
+               </>
              )}
           </div>
 

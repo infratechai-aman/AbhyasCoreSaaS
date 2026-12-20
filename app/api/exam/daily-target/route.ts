@@ -1,3 +1,4 @@
+import { prepareExam } from "@/lib/exam-preview";
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
 import fs from 'fs';
@@ -15,7 +16,6 @@ import {
   hasQuestionContent,
   padOptionsToFour,
   reassignShuffledOptions,
-  stripAnswersForClient,
 } from '@/lib/exam-utils';
 
 export const dynamic = 'force-dynamic';
@@ -201,6 +201,7 @@ export async function GET(request: Request) {
     const examSessionId = crypto.randomUUID();
 
     const answerKey = buildAnswerKey(finalQuestions);
+    const { questionData, preview } = prepareExam(finalQuestions);
 
     if (adminDb) {
       await adminDb.collection("exam_sessions").doc(examSessionId).set({
@@ -209,13 +210,13 @@ export async function GET(request: Request) {
         chapterName: `Daily ${exam} Target`,
         subject: "Mixed",
         answerKey,
+        questionData,
         questionCount: finalQuestions.length,
         createdAt: new Date().toISOString(),
         expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString(),
       });
     }
 
-    const clientQuestions = stripAnswersForClient(finalQuestions);
 
     // Calculate seconds until next midnight IST
     const nowUTC = Date.now();
@@ -228,7 +229,7 @@ export async function GET(request: Request) {
       examSessionId,
       chapterName: `Daily ${exam} Target`,
       subject: "Mixed",
-      questions: clientQuestions,
+      questions: preview,
       date: dateStr,
       exam,
       secondsUntilReset,

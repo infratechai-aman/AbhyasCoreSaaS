@@ -1,5 +1,6 @@
 "use client";
 
+import { AccessDialog } from "@/components/access-dialog";
 import React, { useEffect, useState, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
@@ -52,13 +53,19 @@ export default function TestResultsPage() {
   const [history, setHistory] = useState<any[]>([]);
   const [expandedQ, setExpandedQ] = useState<string | null>(null);
   const [filterMode, setFilterMode] = useState<"all" | "correct" | "wrong" | "unattempted">("all");
+  const [showTrial, setShowTrial] = useState(false);
   const [isDownloading, setIsDownloading] = useState(false);
 
   useEffect(() => {
     async function fetchResult() {
       const stored = localStorage.getItem(`test_results_${params.chapterId}`);
       if (stored) {
-        setData(JSON.parse(stored));
+        const result = JSON.parse(stored);
+        setData(result);
+        if (result.resultId && sessionStorage.getItem("freeTestResult") === result.resultId) {
+          sessionStorage.removeItem("freeTestResult");
+          setShowTrial(true);
+        }
       } else {
         const dbResult = await getTestResultById(params.chapterId as string) as any;
         if (dbResult && dbResult.questions) {
@@ -207,6 +214,7 @@ export default function TestResultsPage() {
 
   return (
     <div className="min-h-[100dvh] bg-[var(--app-bg)] md:bg-[#fafafc] font-sans pb-[calc(env(safe-area-inset-bottom,0px)+96px)] md:pb-20">
+      {showTrial && <AccessDialog kind="result" onClose={() => setShowTrial(false)} />}
       <header className="bg-slate-900 text-white px-4 md:px-8 pt-[calc(env(safe-area-inset-top,0px)+12px)] md:pt-5 pb-4 md:pb-5 md:static sticky top-0 z-30">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">

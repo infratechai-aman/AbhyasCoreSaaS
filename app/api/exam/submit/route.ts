@@ -1,3 +1,5 @@
+import { effectivePlan, freeTestAvailable } from "@/lib/free-access";
+import { freeTestLimit } from "@/lib/subscription-middleware";
 import { NextResponse } from "next/server";
 import { requireAuth } from "@/lib/auth-middleware";
 import { isRateLimited } from "@/lib/rate-limit";
@@ -46,7 +48,7 @@ export async function POST(request: Request) {
     }
 
     // Validate input
-    if (!examSessionId || typeof examSessionId !== "string") {
+    if (typeof examSessionId !== "string" || !/^[a-f0-9-]{36}$/i.test(examSessionId)) {
       return NextResponse.json({ error: "Missing exam session ID." }, { status: 400 });
     }
     if (!answers || typeof answers !== "object") {
@@ -131,15 +133,8 @@ export async function POST(request: Request) {
     const today = new Date().toISOString().split("T")[0];
     const userRef = adminDb.collection("users").doc(authResult.uid);
 
-    // Use a batch for atomic writes
-    const batch = adminDb.batch();
-
-    // Mark session as submitted (prevents double submission)
-    batch.update(sessionRef, { submitted: true, submittedAt: new Date().toISOString() });
-
-    // Save the test result
     const resultRef = adminDb.collection("results").doc();
-    batch.set(resultRef, {
+    const resultData = {
       userId: authResult.uid,
       examSessionId,
       chapterId: session.chapterId,
@@ -155,7 +150,7 @@ export async function POST(request: Request) {
       timeTaken,
       ...(Object.keys(sanitizedQuestionTimes).length > 0 && { questionTimes: sanitizedQuestionTimes }),
       timestamp: FieldValue.serverTimestamp(),
-    });
+    };
 
     // Increment daily exam counter atomically (Fix #4: TOCTOU race prevention)
     const updateData: any = {
@@ -177,12 +172,26 @@ export async function POST(request: Request) {
       updateData["usage.lastTrackedWeek"] = currentWeek;
     }
 
-    batch.update(userRef, updateData);
-
-    await batch.commit();
+    const freeTest = await adminDb.runTransaction(async tx => {
+      const [accountSnap, latest] = await tx.getAll(userRef, sessionRef);
+      const account = accountSnap.data();
+      if (!account || !latest.exists || latest.get("submitted") ||
+          !latest.updateTime?.isEqual(sessionSnap.updateTime!)) {
+        return NextResponse.json({ error: "This session is no longer available." }, { status: 409 });
+      }
+      const free = effectivePlan(account.subscription) === "Free";
+      if (free && !freeTestAvailable(account.usage, examSessionId)) return freeTestLimit();
+      // A legacy session may have started before the Start endpoint was deployed.
+      tx.update(userRef, free ? { ...updateData, "usage.freeExamSessionId": examSessionId } : updateData);
+      tx.update(sessionRef, { submitted: true, submittedAt: new Date().toISOString(), questionData: FieldValue.delete() });
+      tx.set(resultRef, resultData);
+      return free;
+    });
+    if (freeTest instanceof NextResponse) return freeTest;
 
     // 6. Return graded results (answers are now safe to reveal)
     return NextResponse.json({
+      freeTest,
       resultId: resultRef.id,
       chapterName: session.chapterName,
       subject: session.subject,

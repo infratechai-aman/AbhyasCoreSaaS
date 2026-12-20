@@ -1,24 +1,14 @@
 "use client";
 
 import { useAuth } from "@/lib/auth-context";
-import { PLAN_LIMITS, type PlanType } from "@/lib/types";
+import { effectivePlan, freeTestAvailable } from "@/lib/free-access";
+import { PLAN_LIMITS } from "@/lib/types";
 
 /**
  * Returns the current ISO date string in YYYY-MM-DD format.
  */
 function getTodayISO(): string {
   return new Date().toISOString().split("T")[0];
-}
-
-/**
- * Returns the current ISO week string (YYYY-Wxx).
- */
-function getCurrentWeek(): string {
-  const now = new Date();
-  const oneJan = new Date(now.getFullYear(), 0, 1);
-  const days = Math.floor((now.getTime() - oneJan.getTime()) / 86400000);
-  const weekNumber = Math.ceil((days + oneJan.getDay() + 1) / 7);
-  return `${now.getFullYear()}-W${weekNumber.toString().padStart(2, "0")}`;
 }
 
 /**
@@ -32,25 +22,7 @@ export function usePremium() {
 
   // ── Resolve the effective plan ──
   const subscription = userData?.subscription;
-  let plan: PlanType = "Free";
-
-  if (subscription) {
-    // Check if trial has expired
-    if (subscription.plan === "Pro Trial" && subscription.expiryDate) {
-      const now = new Date();
-      const expiry = new Date(subscription.expiryDate);
-      if (now > expiry) {
-        plan = "Free"; // Trial expired → downgrade
-      } else {
-        plan = "Pro Trial";
-      }
-    } else if (subscription.plan === "Pro Monthly" || subscription.plan === "Pro Yearly" || subscription.plan === "Weekly Pass") {
-      plan = subscription.plan;
-    } else {
-      plan = subscription.plan || "Free";
-    }
-  }
-
+  const plan = effectivePlan(subscription);
   const isPro = plan === "Pro Trial" || plan === "Pro Monthly" || plan === "Pro Yearly" || plan === "Weekly Pass";
   const isTrial = plan === "Pro Trial";
   const isTrialExpired =
@@ -61,7 +33,6 @@ export function usePremium() {
   // ── Usage tracking ──
   const usage = userData?.usage;
   const today = getTodayISO();
-  const currentWeek = getCurrentWeek();
 
   // Reset daily counters if the tracked day is stale
   const examsAttemptedToday =
@@ -71,10 +42,6 @@ export function usePremium() {
   const customExamsCreatedToday =
     usage?.lastTrackedDate === today ? (usage?.customExamsCreatedToday ?? 0) : 0;
 
-  // Reset weekly counter if the tracked week is stale
-  const customExamsCreatedWeek =
-    usage?.lastTrackedWeek === currentWeek ? (usage?.customExamsCreatedWeek ?? 0) : 0;
-
   const completedExamIds: string[] = usage?.completedExamIds ?? [];
 
   const limits = PLAN_LIMITS[plan] ?? PLAN_LIMITS.Free;
@@ -83,14 +50,14 @@ export function usePremium() {
   const canAccessMarketPractice = limits.canAccessMarketPractice;
   const canAccessRepository = limits.canAccessRepository;
 
-  const canAttemptExam = isPro || examsAttemptedToday < limits.examsPerDay;
+  const canAttemptExam = isPro || freeTestAvailable(usage);
   const remainingExamsToday = isPro
     ? 999999
-    : Math.max(0, limits.examsPerDay - examsAttemptedToday);
+    : Number(canAttemptExam);
 
   const canRepeatExam = (examId: string) => {
     if (limits.canRepeatExams) return true;
-    return !completedExamIds.includes(examId);
+    return canAttemptExam && !completedExamIds.includes(examId);
   };
 
   const canUseAITutor = aiTokensUsedToday < limits.aiTokensPerDay;
@@ -98,10 +65,10 @@ export function usePremium() {
 
   const canUseCustomBuilder = isPro
     ? customExamsCreatedToday < limits.customExamsPerDay
-    : customExamsCreatedWeek < limits.customExamsPerWeek;
+    : canAttemptExam;
   const remainingCustomExams = isPro
     ? Math.max(0, limits.customExamsPerDay - customExamsCreatedToday)
-    : Math.max(0, limits.customExamsPerWeek - customExamsCreatedWeek);
+    : Number(canAttemptExam);
 
   // Trial remaining days
   const trialDaysRemaining = (() => {

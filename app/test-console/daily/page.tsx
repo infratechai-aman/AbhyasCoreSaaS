@@ -5,6 +5,7 @@ import { Clock, LayoutTemplate, AlertCircle, ChevronRight, Bookmark, X, Loader2 
 import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useExamStart } from "@/lib/hooks/useExamStart";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
 import { TestQuestionView } from "@/components/exam/test-question-view";
@@ -16,7 +17,7 @@ import { useExamTimingAndDraft } from "@/lib/hooks/useExamTimingAndDraft";
 function CustomExamConsoleInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -27,6 +28,7 @@ function CustomExamConsoleInner() {
   const [timeLeft, setTimeLeft] = useState(0); 
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const access = useExamStart();
   const [hasStarted, setHasStarted] = useState(false);
   
   const [statuses, setStatuses] = useState<Record<string, string>>({});
@@ -36,6 +38,19 @@ function CustomExamConsoleInner() {
   const dailyDraftKey = `daily_${new Date().toISOString().split("T")[0]}`;
 
   useEffect(() => {
+    if (authLoading) return;
+    const draft = loadDraft();
+    if (draft && draft.data?.questions?.length) {
+      setData(draft.data);
+      setAnswers(draft.answers);
+      setStatuses(draft.statuses);
+      setCurrentIndex(draft.currentIndex);
+      setTimeLeft(draft.timeLeft);
+      hydrateQuestionTimes(draft.questionTimes);
+      setHasStarted(true);
+      setLoading(false);
+      return;
+    }
     try {
       const qStr = sessionStorage.getItem("daily_target_questions");
       const eStr = sessionStorage.getItem("daily_target_exam") || "JEE";
@@ -68,7 +83,7 @@ function CustomExamConsoleInner() {
       console.error(e);
       setLoading(false);
     }
-  }, []);
+  }, [authLoading]);
 
   useEffect(() => {
     if (loading || !hasStarted) return;
@@ -98,9 +113,11 @@ function CustomExamConsoleInner() {
   const {
     currentQuestionSeconds,
     getQuestionTimes,
+    loadDraft,
+    hydrateQuestionTimes,
     clearDraft,
   } = useExamTimingAndDraft({
-    draftKey: dailyDraftKey,
+    draftKey: user?.uid + "_" + dailyDraftKey,
     activeKey: currentSafeId,
     isActive: !loading && !submitting && hasStarted,
     data,
@@ -198,6 +215,7 @@ function CustomExamConsoleInner() {
       });
 
       const result = await res.json();
+      if (result.code === "FREE_TEST_USED") { clearDraft(); access.block(); return; }
       if (!res.ok) {
         if (res.status === 409 || res.status === 410) clearDraft();
         throw new Error(result.error || "Submission failed");
@@ -232,6 +250,7 @@ function CustomExamConsoleInner() {
         resultId: result.resultId,
       }));
 
+      if (result.freeTest) sessionStorage.setItem("freeTestResult", result.resultId);
       router.push(`/test-results/${customTestId}`);
     } catch (error: any) {
       console.error("Submission failed:", error);
@@ -251,6 +270,7 @@ function CustomExamConsoleInner() {
     }
   };
 
+  if (access.gate) return access.gate;
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white">
@@ -291,7 +311,10 @@ function CustomExamConsoleInner() {
       {/* Pre-Exam Instructions Window */}
       <ExamInstructionsModal
         isOpen={!hasStarted}
-        onStart={() => setHasStarted(true)}
+        onStart={() => access.start(data.examSessionId, questions => {
+          setData({ ...data, questions });
+          setHasStarted(true);
+        })}
         onCancel={() => router.back()}
         examTitle="Daily Target Drill"
         examLabel={`${data.subject} Daily Target`}

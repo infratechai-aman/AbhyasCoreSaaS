@@ -7,6 +7,7 @@ import { authenticatedFetch } from "@/lib/api";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { Syllabus } from "@/lib/syllabus";
 import { useAuth } from "@/lib/auth-context";
+import { trialCheckout } from "@/lib/free-access";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { useRazorpay } from "@/lib/hooks/useRazorpay";
 import { PRICING, getYearlyPrice, getYearlySavingsPercent } from "@/lib/pricing";
@@ -98,14 +99,14 @@ function DashboardContent() {
   const yearlyPrice = getYearlyPrice(isReferredUser);
   const yearlySavingsPercent = getYearlySavingsPercent(isReferredUser);
 
-  const handleCheckout = async (planType: "monthly" | "yearly" = "monthly", skipTrial: boolean = false) => {
+  const handleCheckout = async (planType: "monthly" | "yearly" = "monthly", skipTrial: boolean = false, trialOffer = false) => {
     if (isDebouncing || paymentInFlightRef.current) return;
     paymentInFlightRef.current = true;
     setIsDebouncing(true);
     setTimeout(() => setIsDebouncing(false), 3000);
 
     // Determine if this is a direct purchase (no trial)
-    const isDirect = skipTrial || isReferredUser;
+    const isDirect = !trialCheckout(planType === "monthly", isReferredUser, skipTrial, trialOffer);
 
     try {
       setIsProcessingPayment(true);
@@ -123,7 +124,7 @@ function DashboardContent() {
       const res = await authenticatedFetch("/api/payment/create-subscription", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ planType, skipTrial }),
+        body: JSON.stringify({ planType, skipTrial, trialOffer }),
       });
       const data = await res.json();
 
@@ -271,6 +272,7 @@ function DashboardContent() {
   const checkoutTriggered = useRef(false);
   const checkoutIntent = searchParams?.get("checkout");
   const isReferredFromUrl = searchParams?.get("referred") === "1";
+  const trialOffer = checkoutIntent === "Pro Monthly" && searchParams?.get("offer") === "trial";
   const isDirectFromUrl = searchParams?.get("direct") === "1";
   useEffect(() => {
     // IMPORTANT: Wait until user session and userData are fully loaded before triggering checkout
@@ -282,25 +284,25 @@ function DashboardContent() {
       router.replace("/dashboard", { scroll: false });
 
       // Don't trigger if they already have this exact plan
-      if (userData?.subscription?.plan === checkoutIntent) return;
+      if (trialOffer ? isPremium : userData?.subscription?.plan === checkoutIntent) return;
 
       checkoutTriggered.current = true;
-      if (isReferredFromUrl || userData?.referredBy) {
+      if (!trialOffer && (isReferredFromUrl || userData?.referredBy)) {
         // Referred users: show the Pro modal with their ₹699/yr offer
         setSelectedProPlan(checkoutIntent === "Pro Yearly" ? "yearly" : "monthly");
         setTimeout(() => setShowProModal(true), 300);
       } else {
         // direct=1 means user clicked upgrade from sidebar/settings/lock-screen → skip trial
         // No direct param means user came from onboarding ₹7 trial flow
-        const shouldSkipTrial = isDirectFromUrl;
+        const shouldSkipTrial = isDirectFromUrl && !trialOffer;
         if (checkoutIntent === "Pro Monthly") {
-          setTimeout(() => handleCheckout("monthly", shouldSkipTrial), 300);
+          setTimeout(() => handleCheckout("monthly", shouldSkipTrial, trialOffer), 300);
         } else if (checkoutIntent === "Pro Yearly") {
           setTimeout(() => handleCheckout("yearly", shouldSkipTrial), 300);
         }
       }
     }
-  }, [checkoutIntent, isProcessingPayment, isPremium, userData, user, router, isReferredFromUrl, isDirectFromUrl]);
+  }, [checkoutIntent, isProcessingPayment, isPremium, userData, user, router, isReferredFromUrl, isDirectFromUrl, trialOffer]);
 
   const startTest = () => {
     setGenerating(true);

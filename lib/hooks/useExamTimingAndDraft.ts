@@ -24,6 +24,7 @@ export function useExamTimingAndDraft({
   currentIndex,
   timeLeft,
 }: UseExamTimingAndDraftOptions) {
+  const clearedSession = useRef<string>();
   const questionTimesRef = useRef<Record<string, number>>({});
   const [currentQuestionSeconds, setCurrentQuestionSeconds] = useState(0);
   const timeLeftRef = useRef(timeLeft);
@@ -51,6 +52,7 @@ export function useExamTimingAndDraft({
 
   const persistNow = useCallback(() => {
     if (!draftKey || !isActive || !data?.questions?.length || !data?.examSessionId) return;
+    if (clearedSession.current === data.examSessionId) return;
     saveExamDraft(draftKey, {
       data,
       answers,
@@ -90,8 +92,10 @@ export function useExamTimingAndDraft({
   );
 
   const clearDraft = useCallback(() => {
+    // A final render while navigating to results must not recreate the draft.
+    clearedSession.current = data?.examSessionId;
     clearExamDraft(draftKey);
-  }, [draftKey]);
+  }, [draftKey, data?.examSessionId]);
 
   return {
     currentQuestionSeconds,

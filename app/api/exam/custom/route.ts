@@ -1,3 +1,4 @@
+import { prepareExam } from "@/lib/exam-preview";
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
 import fs from 'fs';
@@ -5,7 +6,7 @@ import path from 'path';
 import { XMLParser } from 'fast-xml-parser';
 import { requireAuth } from '@/lib/auth-middleware';
 import { isRateLimited } from '@/lib/rate-limit';
-import { getUserSubscription } from '@/lib/subscription-middleware';
+import { checkExamAccess } from '@/lib/subscription-middleware';
 import { Syllabus } from '@/lib/syllabus';
 import { sanitizeChapterId } from '@/lib/sanitize';
 import { PYQ_CATALOG } from '@/lib/pyq-catalog';
@@ -17,7 +18,6 @@ import {
   sanitizeOptionText,
   padOptionsToFour,
   processQuestion,
-  stripAnswersForClient,
   buildAnswerKey,
   hasQuestionContent,
   distributeQuestionsBySubject,
@@ -287,6 +287,7 @@ async function finalizeCustomExamSession({
   const { adminDb } = await import("@/lib/firebase-admin");
   const examSessionId = crypto.randomUUID();
   const answerKey = buildAnswerKey(finalQuestions);
+  const { questionData, preview } = prepareExam(finalQuestions);
 
   if (adminDb) {
     const batch = adminDb.batch();
@@ -296,6 +297,7 @@ async function finalizeCustomExamSession({
       chapterName: resolvedChapterName,
       subject: resolvedSubject,
       answerKey,
+      questionData,
       questionCount: finalQuestions.length,
       createdAt: new Date().toISOString(),
       expiresAt: new Date(Date.now() + 4 * 60 * 60 * 1000).toISOString(),
@@ -305,7 +307,6 @@ async function finalizeCustomExamSession({
     await batch.commit();
   }
 
-  const clientQuestions = stripAnswersForClient(finalQuestions);
 
   return NextResponse.json({
     examSessionId,
@@ -313,7 +314,7 @@ async function finalizeCustomExamSession({
     subject: resolvedSubject,
     isPyq: isPyqPaper,
     recommendedDurationSeconds,
-    questions: clientQuestions,
+    questions: preview,
     totalAvailable,
   });
 }
@@ -347,14 +348,8 @@ export async function GET(request: Request) {
         const limit = Math.min(Math.max(Number.isFinite(parsedCount) ? parsedCount : 30, 1), 300); // Cap at 300 to allow full NEET papers
 
         // Server-side subscription enforcement
-        const subInfo = await getUserSubscription(authResult);
-        if (!subInfo) {
-          return NextResponse.json({ error: 'Server error checking subscription.' }, { status: 500 });
-        }
-        // Free users: enforce weekly custom exam limit
-        if (!subInfo.isPro && subInfo.usage.customExamsCreatedWeek >= subInfo.limits.customExamsPerWeek) {
-          return NextResponse.json({ error: 'Weekly custom exam limit reached. Upgrade to Pro for more.' , limitReached: true }, { status: 403 });
-        }
+        const subInfo = await checkExamAccess(authResult);
+        if (subInfo instanceof NextResponse) return subInfo;
         // Pro users: enforce daily custom exam limit
         if (subInfo.isPro && subInfo.usage.customExamsCreatedToday >= subInfo.limits.customExamsPerDay) {
           return NextResponse.json({ error: 'Daily custom exam limit reached.' , limitReached: true }, { status: 403 });

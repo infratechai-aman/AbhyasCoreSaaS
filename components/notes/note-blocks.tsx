@@ -377,7 +377,7 @@ function LabelledImage({ block }: { block: Extract<NoteBlock, { type: "image" }>
         <img ref={img} src={block.src} alt={block.alt} className="w-full h-auto rounded-xl" loading="lazy" onError={() => setMissing(true)} />
         {block.labels?.map((l, i) => (
           <span key={i} aria-hidden style={{ left: `${l.x}%`, top: `${l.y}%` }}
-            className="absolute flex h-4 w-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-indigo-300 bg-white/90 text-[10px] font-semibold leading-none text-indigo-700 md:h-[22px] md:w-[22px] md:text-[12px]">
+            className="absolute flex h-4 w-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-indigo-300 bg-white/90 text-[11px] font-semibold leading-none text-indigo-700 md:h-[22px] md:w-[22px] md:text-[12px]">
             {i + 1}
           </span>
         ))}

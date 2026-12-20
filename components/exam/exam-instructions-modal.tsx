@@ -1,5 +1,6 @@
 "use client";
 
+import { usePremium } from "@/lib/hooks/usePremium";
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, FileText, Info, X } from "lucide-react";
 
@@ -40,6 +41,7 @@ export function ExamInstructionsModal({
   const [activeStep, setActiveStep] = useState<number>(1);
   const [acknowledged, setAcknowledged] = useState(false);
 
+  const { isPro } = usePremium();
   if (!isOpen) return null;
 
   const hours = Math.floor(durationMinutes / 60);
@@ -366,7 +368,7 @@ export function ExamInstructionsModal({
                   onClick={() => (acknowledged ? onStart() : setActiveStep(STEPS.length))}
                   className={`${acknowledged ? "" : "opacity-60"} min-h-[44px] px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-[14px] font-bold shadow-lg shadow-blue-600/25 flex items-center gap-2 transition-all ml-auto`}
                 >
-                  <span>Start Exam</span>
+                  <span>{isPro ? "Start Exam" : "Start my 1 free test"}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>

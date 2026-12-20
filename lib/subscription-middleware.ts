@@ -1,3 +1,4 @@
+import { effectivePlan, freeTestAvailable } from "./free-access";
 import { adminDb } from "./firebase-admin";
 import { NextResponse } from "next/server";
 import type { AuthenticatedUser } from "./auth-middleware";
@@ -51,6 +52,7 @@ export interface UserSubscriptionInfo {
   isPro: boolean;
   limits: (typeof SERVER_PLAN_LIMITS)[PlanName];
   usage: {
+    freeTestAvailable: boolean;
     examsAttemptedToday: number;
     aiTokensUsedToday: number;
     customExamsCreatedToday: number;
@@ -98,6 +100,7 @@ export async function getUserSubscription(
         isPro: false,
         limits: SERVER_PLAN_LIMITS.Free,
         usage: {
+          freeTestAvailable: true,
           examsAttemptedToday: 0,
           aiTokensUsedToday: 0,
           customExamsCreatedToday: 0,
@@ -110,72 +113,20 @@ export async function getUserSubscription(
 
     const data = snap.data()!;
     const subscription = data.subscription || {};
-    let plan: PlanName = "Free";
-
-    if ((subscription.status === "active" || subscription.status === "cancelling") && subscription.plan) {
-      // Check Weekly Pass expiry
-      if (subscription.plan === "Weekly Pass" && subscription.expiryDate) {
-        const now = new Date();
-        const expiry = new Date(subscription.expiryDate);
-        if (now > expiry) {
-          // Auto-downgrade expired Weekly Pass
-          await userRef.update({
-            "subscription.plan": "Free",
-            "subscription.status": "none",
-            "subscription.expiredAt": new Date().toISOString(),
-            updatedAt: new Date().toISOString(),
-          });
-          plan = "Free";
-        } else {
-          plan = "Weekly Pass";
-        }
-      } else if (subscription.plan === "Pro Trial" && subscription.expiryDate) {
-        const now = new Date();
-        const expiry = new Date(subscription.expiryDate);
-        if (now > expiry) {
-          // Auto-downgrade expired Pro Trial (mirror Weekly Pass pattern)
-          await userRef.update({
-            "subscription.plan": "Free",
-            "subscription.status": "none",
-            "subscription.expiredAt": new Date().toISOString(),
-            updatedAt: new Date().toISOString(),
-          });
-          plan = "Free";
-        } else {
-          plan = "Pro Trial";
-        }
-      } else if (
-        subscription.plan === "Pro Monthly" ||
-        subscription.plan === "Pro Yearly" ||
-        subscription.plan === "Weekly Pass"
-      ) {
-        // For cancelling subscriptions with an expiry, check if the paid period is over
-        if (subscription.status === "cancelling" && subscription.expiryDate) {
-          const now = new Date();
-          const expiry = new Date(subscription.expiryDate);
-          if (now > expiry) {
-            // Billing cycle ended — downgrade
-            await userRef.update({
-              "subscription.plan": "Free",
-              "subscription.status": "none",
-              "subscription.expiredAt": new Date().toISOString(),
-              updatedAt: new Date().toISOString(),
-            });
-            plan = "Free";
-          } else {
-            plan = subscription.plan;
-          }
-        } else {
-          plan = subscription.plan;
-        }
-      }
+    const plan = effectivePlan(subscription);
+    const isPro = plan !== "Free";
+    // Guard against downgrading a renewal that arrived after this read.
+    if (!isPro && (subscription.status === "active" || subscription.status === "cancelling") &&
+        (subscription.plan === "Weekly Pass" || subscription.plan === "Pro Trial" || subscription.status === "cancelling") &&
+        Date.parse(subscription.expiryDate) <= Date.now()) {
+      const now = new Date().toISOString();
+      await userRef.update({
+        "subscription.plan": "Free",
+        "subscription.status": "none",
+        "subscription.expiredAt": now,
+        updatedAt: now,
+      }, { lastUpdateTime: snap.updateTime! });
     }
-
-    const isPro =
-      plan === "Pro Trial" ||
-      plan === "Pro Monthly" ||
-      plan === "Pro Yearly" ||
-      plan === "Weekly Pass";
 
     const limits = SERVER_PLAN_LIMITS[plan] || SERVER_PLAN_LIMITS.Free;
 
@@ -191,6 +142,7 @@ export async function getUserSubscription(
       isPro,
       limits,
       usage: {
+        freeTestAvailable: freeTestAvailable(usage),
         examsAttemptedToday: isNewDay ? 0 : usage.examsAttemptedToday || 0,
         aiTokensUsedToday: isNewDay ? 0 : usage.aiTokensUsedToday || 0,
         customExamsCreatedToday: isNewDay
@@ -232,7 +184,7 @@ export async function requirePro(
 }
 
 /**
- * Check if the user can attempt an exam (enforces daily limit for free users).
+ * Check if the user can attempt an exam (one free attempt per account).
  */
 export async function checkExamAccess(
   user: AuthenticatedUser
@@ -245,15 +197,14 @@ export async function checkExamAccess(
     );
   }
 
-  if (!sub.isPro && sub.usage.examsAttemptedToday >= sub.limits.examsPerDay) {
-    return NextResponse.json(
-      {
-        error: `Daily exam limit reached (${sub.limits.examsPerDay}/day on Free plan). Upgrade to Pro for unlimited exams.`,
-        limitReached: true,
-      },
-      { status: 403 }
-    );
-  }
-
+  if (!sub.isPro && !sub.usage.freeTestAvailable) return freeTestLimit();
   return sub;
+}
+
+export function freeTestLimit() {
+  return NextResponse.json({
+    error: "Your free test has been used. Join Pro to take another test.",
+    limitReached: true,
+    code: "FREE_TEST_USED",
+  }, { status: 403 });
 }
