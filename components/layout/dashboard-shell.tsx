@@ -205,7 +205,8 @@ export function DashboardShell({
   };
 
   const isHome = pathname === "/dashboard";
-  const pageTitle = pageTitles[pathname] || "Dashboard";
+  const readingNotes = pathname.startsWith("/dashboard/notes/");
+  const pageTitle = pageTitles[pathname] || (readingNotes ? "Chapter Notes" : "Dashboard");
   const mobileTitle = mobileTitles[pathname] || pageTitle;
   const planLabel = isPro ? (isTrial ? `Trial · ${trialDaysRemaining}d left` : plan) : "Free plan";
   const firstName = (userData?.name || "Aspirant").split(" ")[0];
@@ -224,7 +225,7 @@ export function DashboardShell({
   return (
     <div className="min-h-[100dvh] bg-[var(--app-bg)] text-slate-800 font-sans md:flex md:h-[100dvh] md:overflow-hidden md:bg-[#fafafc]">
       <OnboardingModal />
-      <InstallAppBanner />
+      {!readingNotes && <InstallAppBanner />}
 
       {/* ───────────── Sidebar · desktop ───────────── */}
       <aside className="hidden md:flex w-[260px] bg-[#1e1e2f] shrink-0 flex-col h-[100dvh] text-slate-300">

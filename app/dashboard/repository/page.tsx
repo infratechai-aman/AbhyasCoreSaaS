@@ -8,6 +8,7 @@ import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { Card } from "@/components/ui/card";
 import { Archive, Calendar, Target, ChevronRight, BarChart2, Loader2 } from "lucide-react";
 import Link from "next/link";
+import { attemptSummary } from "@/lib/attempt-summary";
 import { getUserTestHistory } from "@/lib/firebase-service";
 
 export default function RepositoryPage() {
@@ -81,15 +82,8 @@ export default function RepositoryPage() {
               ) : pastExams.map((exam) => {
                 const d = exam.timestamp?.toDate ? exam.timestamp.toDate() : new Date();
                 const dateStr = d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-                const correct = exam.correctCount || 0;
-                const wrong = exam.wrongCount || 0;
-                const attempted = correct + wrong;
-                const totalQs = exam.questionCount || exam.totalQuestions || attempted || 30;
-                
-                const score = exam.score ?? (correct * 4 - wrong);
-                const totalScore = exam.maxScore ?? (totalQs * 4);
-                const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-                
+                const { score, maxScore, accuracy } = attemptSummary(exam);
+
                 return (
                 <div key={exam.id} className="flex flex-col md:grid md:grid-cols-[1.5fr_1fr_1fr_1fr_auto] gap-3 md:gap-4 px-5 md:px-6 py-5 hover:bg-slate-50/80 transition-colors group md:items-center relative">
                   
@@ -118,7 +112,7 @@ export default function RepositoryPage() {
                     <div>
                       <div className="text-[11px] md:hidden font-bold text-slate-400 uppercase tracking-widest mb-0.5">Score</div>
                       <div className="text-[16px] font-bold text-slate-900">
-                        {score} <span className="text-slate-400 text-sm font-medium">/ {totalScore}</span>
+                        {score ?? "—"} <span className="text-slate-400 text-sm font-medium">/ {maxScore ?? "—"}</span>
                       </div>
                     </div>
 

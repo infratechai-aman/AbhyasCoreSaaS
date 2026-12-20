@@ -14,11 +14,11 @@ import { RichText, MathBlock, stripMarkup } from "./rich-text";
 
 type Tab = "notes" | "formulas" | "cards" | "pyq";
 
-const TABS: { id: Tab; label: string; icon: React.ElementType }[] = [
-  { id: "notes", label: "Notes", icon: BookOpenText },
-  { id: "formulas", label: "Formula sheet", icon: Sigma },
-  { id: "cards", label: "Flashcards", icon: Layers },
-  { id: "pyq", label: "PYQ insights", icon: BarChart3 },
+const TABS: { id: Tab; label: string; compact: string; icon: React.ElementType }[] = [
+  { id: "notes", label: "Notes", compact: "Notes", icon: BookOpenText },
+  { id: "formulas", label: "Formula sheet", compact: "Formulas", icon: Sigma },
+  { id: "cards", label: "Flashcards", compact: "Flashcards", icon: Layers },
+  { id: "pyq", label: "PYQ insights", compact: "PYQs", icon: BarChart3 },
 ];
 
 function useDoneSections(chapterId: string) {
@@ -46,6 +46,10 @@ function useDoneSections(chapterId: string) {
   return { done, toggle };
 }
 
+// KaTeX-heavy chapters can create thousands of nodes in one commit. Mount one
+// section at a time, keeping navigation and the first section interactive.
+const ChapterBlock = React.memo(NoteBlockView);
+
 export function ChapterNotesView({
   notes,
   pyq,
@@ -56,6 +60,26 @@ export function ChapterNotesView({
   exam: "JEE" | "NEET";
 }) {
   const [tab, setTab] = useState<Tab>("notes");
+  const [sectionCount, setSectionCount] = useState(1);
+  const toolbar = React.useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (tab !== "notes" || sectionCount >= notes.sections.length) return;
+    const timer = window.setTimeout(() => setSectionCount(n => n + 1), 60);
+    return () => window.clearTimeout(timer);
+  }, [tab, sectionCount, notes.sections.length]);
+
+  const selectTab = (next: Tab) => {
+    if (next === tab) return;
+    // A sticky tab can be tapped halfway down a long chapter. Start the
+    // new tool at its first item instead of leaving the student at its end.
+    const bar = toolbar.current;
+    if (bar && bar.getBoundingClientRect().top <= parseFloat(getComputedStyle(bar).top) + 1) {
+      bar.previousElementSibling?.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+    setSectionCount(1);
+    setTab(next);
+  };
+
   const { done, toggle } = useDoneSections(notes.chapterId);
   const pct = Math.round((done.size / notes.sections.length) * 100);
 
@@ -78,6 +102,7 @@ export function ChapterNotesView({
   }, [notes]);
 
   const goSection = (id: string) => {
+    setSectionCount(n => Math.max(n, notes.sections.findIndex(s => s.id === id) + 1));
     setTab("notes");
     requestAnimationFrame(() => document.getElementById(`sec-${id}`)?.scrollIntoView({ behavior: "smooth", block: "start" }));
   };
@@ -93,7 +118,7 @@ export function ChapterNotesView({
         </Link>
       </div>
       <header className="nb-paper nb-tape relative mt-4 border-2 border-slate-800/80 rounded-[28px_14px_30px_16px/16px_28px_14px_30px] px-5 pt-8 pb-6 md:px-10 md:pt-10 md:pb-8 shadow-[6px_6px_0_rgba(79,70,229,0.16)]">
-        <Zap aria-hidden className="absolute right-5 top-6 h-9 w-9 rotate-12 text-amber-400" />
+        <Zap aria-hidden className="absolute right-5 top-6 hidden sm:block h-9 w-9 rotate-12 text-amber-400" />
         <Lightbulb aria-hidden className="absolute right-16 top-16 hidden md:block h-8 w-8 -rotate-12 text-pink-400" />
         <div className="flex flex-wrap items-center gap-2">
           {[notes.subject, notes.cls === "Class11" ? "Class 11" : "Class 12", ...notes.exams].map((t, i) => (
@@ -134,27 +159,30 @@ export function ChapterNotesView({
       </header>
 
       {/* Tabs */}
-      <div className="sticky top-[56px] md:top-0 z-20 -mx-4 md:mx-0 mt-5 bg-[var(--app-bg)]/90 backdrop-blur px-4 md:px-0 py-2">
-        <div role="tablist" className="flex gap-1.5 overflow-x-auto scrollbar-hide rounded-2xl bg-white border border-slate-200 p-1.5">
+      <div aria-hidden className="mt-5 scroll-mt-[calc(56px+var(--safe-top))] md:scroll-mt-0" />
+      <div ref={toolbar} className="sticky top-[calc(56px+var(--safe-top))] md:top-0 z-20 -mx-4 md:mx-0 bg-[var(--app-bg)]/90 backdrop-blur px-4 md:px-0 py-2">
+        <div role="tablist" aria-label="Chapter tools" className="grid grid-cols-4 gap-0.5 sm:gap-1.5 rounded-2xl bg-white border border-slate-200 p-1 sm:p-1.5">
           {TABS.map((t) => (
             <button
               key={t.id}
               role="tab"
+              aria-label={t.label}
               aria-selected={tab === t.id}
-              onClick={() => setTab(t.id)}
-              className={`tap flex-1 min-w-max min-h-[42px] inline-flex items-center justify-center gap-2 rounded-xl px-3.5 text-[13.5px] font-bold transition-colors ${
+              onClick={() => selectTab(t.id)}
+              className={`tap min-w-0 min-h-[48px] flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 rounded-xl text-[clamp(11px,3.2vw,13px)] sm:text-[13.5px] font-bold transition-colors ${
                 tab === t.id ? "bg-indigo-600 text-white shadow-sm" : "text-slate-600 hover:bg-slate-50"
               }`}
             >
               <t.icon className="h-4 w-4" aria-hidden />
-              {t.label}
+              <span className="sm:hidden">{t.compact}</span>
+              <span className="hidden sm:inline">{t.label}</span>
             </button>
           ))}
         </div>
       </div>
 
       {tab === "notes" && (
-        <div className="mt-4 grid gap-8 lg:grid-cols-[260px_1fr]">
+        <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
           {/* TOC */}
           <nav aria-label="Sections" className="hidden lg:block">
             <div className="nb-paper sticky top-24 border-2 border-slate-800/70 rounded-[20px_10px_22px_12px/12px_20px_10px_22px] p-3">
@@ -178,14 +206,14 @@ export function ChapterNotesView({
             {/* mobile TOC chips */}
             <div className="lg:hidden -mx-4 px-4 flex gap-2 overflow-x-auto scrollbar-hide">
               {notes.sections.map((s, i) => (
-                <button key={s.id} onClick={() => goSection(s.id)} className={`tap shrink-0 min-h-[36px] rounded-full border-2 px-3 text-[12.5px] font-semibold ${done.has(s.id) ? "border-emerald-300 bg-emerald-50 text-emerald-700" : "border-slate-800/60 bg-[#fffdf6] text-slate-700"}`}>
+                <button key={s.id} onClick={() => goSection(s.id)} className={`tap shrink-0 max-w-full min-h-[44px] rounded-2xl border-2 px-3 py-1 text-[12.5px] font-semibold ${done.has(s.id) ? "border-emerald-300 bg-emerald-50 text-emerald-700" : "border-slate-800/60 bg-[#fffdf6] text-slate-700"}`}>
                   {i + 1}. {s.title}
                 </button>
               ))}
             </div>
 
-            {notes.sections.map((s, si) => (
-              <section key={s.id} id={`sec-${s.id}`} className="nb-paper scroll-mt-28 border-2 border-slate-800/70 rounded-[26px_12px_28px_14px/14px_26px_12px_28px] p-5 md:p-8 shadow-[5px_5px_0_rgba(15,23,42,0.06)]">
+            {notes.sections.slice(0, sectionCount).map((s, si) => (
+              <section key={s.id} id={`sec-${s.id}`} className="nb-paper scroll-mt-[calc(var(--safe-top)+136px)] md:scroll-mt-24 border-2 border-slate-800/70 rounded-[26px_12px_28px_14px/14px_26px_12px_28px] p-5 md:p-8 shadow-[5px_5px_0_rgba(15,23,42,0.06)]">
                 <div className="flex items-start gap-3 md:gap-4">
                   <span className={`nb-hand h-12 w-12 shrink-0 border-[2.5px] border-current rounded-[50%_45%_52%_48%/48%_52%_45%_50%] flex items-center justify-center text-[24px] font-bold ${INK[colorOf(s, si)]}`}>
                     {si + 1}
@@ -208,7 +236,7 @@ export function ChapterNotesView({
                 )}
                 <div className="mt-6 space-y-5">
                   {s.blocks.map((b, bi) => (
-                    <NoteBlockView key={bi} block={b} figNo={figNos.get(`${si}.${bi}`)} accent={colorOf(s, si)} />
+                    <ChapterBlock key={bi} block={b} figNo={figNos.get(`${si}.${bi}`)} accent={colorOf(s, si)} />
                   ))}
                 </div>
                 <div className="mt-7 flex justify-end">
@@ -225,7 +253,7 @@ export function ChapterNotesView({
               </section>
             ))}
 
-            {notes.review && (
+            {sectionCount >= notes.sections.length && notes.review && (
               <p className="flex items-center gap-2 text-[12.5px] text-slate-500 px-1">
                 <ShieldCheck className="h-4 w-4 text-emerald-600" />
                 Facts checked against {notes.source}. Independent review on {notes.review.date}.

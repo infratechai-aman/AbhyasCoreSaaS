@@ -261,11 +261,8 @@ function PyqArchiveInner() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={
-                archiveMode === "CHAPTERS"
-                  ? `Search ${selectedSubject} chapters (e.g. Electrostatics, Equilibrium)...`
-                  : selectedExam === "JEE"
-                    ? "Search shift or date (e.g. 27 Jan, April, AIEEE)..."
-                    : "Search paper or phase (e.g. Re-Exam, Manipur, AIPMT)..."
+                archiveMode === "CHAPTERS" ? "Search chapters" :
+                  selectedExam === "JEE" ? "Search shift or date" : "Search paper or phase"
               }
               className="w-full pl-10 pr-9 py-2.5 min-h-[44px] rounded-xl bg-white border border-slate-200 text-[13px] font-medium text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100 transition-all"
             />

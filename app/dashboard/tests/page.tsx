@@ -80,9 +80,18 @@ export default function TestsPage() {
           <p className="text-slate-500 text-[14px]">
             Simulate the actual examination environment. Mocks are generated using historical data and proper marking schemes.
           </p>
+          <button
+            type="button"
+            aria-haspopup="dialog"
+            onClick={() => setShowUniverseModal(true)}
+            className="tap mt-4 flex min-h-[48px] w-full items-center gap-2.5 rounded-xl border border-indigo-100 bg-indigo-50 px-4 text-sm font-semibold text-indigo-700 md:hidden"
+          >
+            <History className="h-4 w-4" aria-hidden />
+            Previous year papers &amp; PYQs
+            <ChevronRight className="ml-auto h-4 w-4" aria-hidden />
+          </button>
         </div>
 
-        {/* Global Full Syllabus Mocks */}
         {/* Global Full Syllabus Mocks */}
         <div className="mb-8">
             <h3 className="font-display text-[20px] font-bold text-slate-900 mb-5 flex items-center gap-2">
@@ -184,7 +193,7 @@ export default function TestsPage() {
                         const isUniverse = Boolean((mock as any).isUniverse);
                         const isLocked = !isUniverse && mock.level > totalMaxTierPassed + 1;
                         return (
-                        <div key={mock.level} onClick={() => handleTieredMock(mock.level, isUniverse)} className={`relative rounded-[20px] p-5 overflow-hidden group w-[300px] shrink-0 flex flex-col h-[200px] ${isUniverse ? 'bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-500/40 text-white cursor-pointer shadow-lg hover:border-amber-400 hover:shadow-xl transition-all' : `bg-white border border-slate-200 text-slate-800 ${isLocked ? 'cursor-not-allowed opacity-75' : 'cursor-pointer shadow-sm hover:border-indigo-400 hover:shadow-lg transition-all'}`}`}>
+                        <div key={mock.level} onClick={() => handleTieredMock(mock.level, isUniverse)} className={`relative rounded-[20px] p-5 overflow-hidden group w-[min(300px,calc(100vw-32px))] shrink-0 flex flex-col min-h-[200px] ${isUniverse ? 'bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-500/40 text-white cursor-pointer shadow-lg hover:border-amber-400 hover:shadow-xl transition-all' : `bg-white border border-slate-200 text-slate-800 ${isLocked ? 'cursor-not-allowed opacity-75' : 'cursor-pointer shadow-sm hover:border-indigo-400 hover:shadow-lg transition-all'}`}`}>
                           <div className={`absolute -right-10 -top-10 w-24 h-24 ${mock.glow} rounded-full blur-[40px] ${isUniverse ? 'opacity-25 group-hover:opacity-40' : 'opacity-10 group-hover:opacity-20'} transition-all pointer-events-none`} />
                           
                           <div className="flex justify-between items-start mb-3 relative z-10">

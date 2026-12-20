@@ -2,6 +2,7 @@
 
 import { useState, Suspense, useEffect, useRef } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import { attemptSummary } from "@/lib/attempt-summary";
 import { getUserTestHistory } from "@/lib/firebase-service";
 import { authenticatedFetch } from "@/lib/api";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
@@ -514,7 +515,7 @@ function DashboardContent() {
               <ul className="rounded-[18px] bg-white border border-slate-200/70 overflow-hidden divide-y divide-slate-100 md:divide-y-0 md:bg-transparent md:border-0 md:rounded-none md:grid md:grid-cols-2 md:gap-4">
                 {recentMocks.slice(0, 4).map((paper: any, i: number) => {
                   const isJEE = userData?.targetExam === "JEE";
-                  const acc = Math.round(paper.accuracy || 0);
+                  const { score, maxScore, accuracy: acc } = attemptSummary(paper);
                   return (
                     <li key={i} className="md:bg-white md:rounded-[16px] md:border md:border-slate-200/70">
                       <div className="flex items-center gap-3 md:gap-4 px-4 py-3.5 md:p-5">
@@ -528,7 +529,7 @@ function DashboardContent() {
                           </div>
                         </div>
                         <div className="text-right shrink-0">
-                          <div className="text-[15px] font-semibold text-slate-900 tabular">{paper.totalScore}/{paper.maxScore}</div>
+                          <div className="text-[15px] font-semibold text-slate-900 tabular">{score ?? "—"}/{maxScore ?? "—"}</div>
                           <div className={`text-[12px] font-medium tabular ${acc >= 70 ? "text-emerald-600" : acc >= 40 ? "text-amber-600" : "text-rose-600"}`}>{acc}% acc.</div>
                         </div>
                       </div>
