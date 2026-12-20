@@ -147,7 +147,7 @@ export async function POST(req: Request) {
             },
           },
         ],
-        notes: sharedNotes,
+        notes: { ...sharedNotes, trial_end: String(trialEndTimestamp) },
       });
     }
 

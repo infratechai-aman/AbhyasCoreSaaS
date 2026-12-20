@@ -7,7 +7,7 @@ import { isRateLimited } from '@/lib/rate-limit';
 import { parseBodyWithLimit } from '@/lib/body-limit';
 import {
   activateSubscriptionAndCountReferral,
-  inferPlanFromRazorpayData,
+  subscriptionEntitlement,
 } from '@/lib/payment-server';
 import { PRICING } from '@/lib/pricing';
 
@@ -39,7 +39,6 @@ export async function POST(req: Request) {
       razorpay_subscription_id,
       razorpay_order_id,
       razorpay_signature,
-      planType,
     } = body;
 
     if (!razorpay_payment_id || typeof razorpay_payment_id !== 'string' ||
@@ -82,10 +81,20 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Server configuration error.' }, { status: 500 });
     }
 
-    if (isOrderVerification) {
+    const keyId = process.env.RAZORPAY_KEY_ID;
+    if (!keyId) return NextResponse.json({ success: false }, { status: 503 });
+    const razorpay = new Razorpay({ key_id: keyId, key_secret: secret });
+    if (!isSubVerification && isOrderVerification) {
+      const order = await razorpay.orders.fetch(razorpay_order_id);
+      if (order.status !== 'paid' || order.notes?.user_id !== authResult.uid ||
+          order.notes?.plan_type !== 'weekly_pass' || order.currency !== 'INR' ||
+          Number(order.amount_paid) !== PRICING.WEEKLY * 100) {
+        return NextResponse.json({ success: false, message: 'Order not confirmed.' }, { status: 409 });
+      }
       const { alreadyActive } = await activateSubscriptionAndCountReferral(adminDb, {
         userId: authResult.uid,
         plan: 'Weekly Pass',
+        orderId: razorpay_order_id,
         amountPaid: PRICING.WEEKLY,
         isReferralPrice: false,
         paymentId: razorpay_payment_id,
@@ -98,40 +107,22 @@ export async function POST(req: Request) {
     }
 
     // Fetch authoritative subscription details from Razorpay so plan/price cannot be spoofed by client
-    let subPlanId: string | null = null;
-    let subNotes: Record<string, any> | null = null;
-
-    if (process.env.RAZORPAY_KEY_ID) {
-      try {
-        const razorpay = new Razorpay({
-          key_id: process.env.RAZORPAY_KEY_ID,
-          key_secret: secret,
-        });
-        const rzpSub: any = await razorpay.subscriptions.fetch(razorpay_subscription_id);
-        subPlanId = rzpSub?.plan_id || null;
-        subNotes = rzpSub?.notes || null;
-      } catch (fetchErr) {
-        console.warn('[verify] Failed to fetch subscription details from Razorpay:', fetchErr);
-      }
+    const sub = await razorpay.subscriptions.fetch(razorpay_subscription_id);
+    const entitlement = subscriptionEntitlement(sub, authResult.uid);
+    if (!entitlement || sub.id !== razorpay_subscription_id) {
+      return NextResponse.json({ success: false, message: 'Subscription not confirmed.' }, { status: 409 });
     }
 
-    const inferred = inferPlanFromRazorpayData({
-      planId: subPlanId,
-      notes: subNotes,
-      fallbackPlanType: planType,
-    });
-
-    const { alreadyActive } = await activateSubscriptionAndCountReferral(adminDb, {
+    const { alreadyActive, ignored } = await activateSubscriptionAndCountReferral(adminDb, {
       userId: authResult.uid,
-      plan: inferred.plan,
-      amountPaid: inferred.amountPaid,
-      planId: subPlanId,
-      isReferralPrice: inferred.isReferralPrice,
+      ...entitlement,
+      planId: sub.plan_id,
       razorpaySubscriptionId: razorpay_subscription_id,
       paymentId: razorpay_payment_id,
       preserveActivatedAt: true,
     });
 
+    if (ignored) return NextResponse.json({ success: false }, { status: 409 });
     return NextResponse.json(
       { success: true, ...(alreadyActive ? { message: 'Already activated.' } : {}) },
       { status: 200 }

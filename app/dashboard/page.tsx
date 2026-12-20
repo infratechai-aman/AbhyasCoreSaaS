@@ -162,8 +162,10 @@ function DashboardContent() {
               setToast({ message: `Payment successful! Your Pro plan is now active.`, type: "success" });
               setTimeout(() => window.location.reload(), 1500);
             } else {
-              setToast({ message: "Payment verified but activation failed. Contact support.", type: "error" });
+              setToast({ message: "Activation not confirmed yet. Check your plan before paying again.", type: "error" });
             }
+          } catch {
+            setToast({ message: "Could not confirm activation. Check your plan before paying again.", type: "error" });
           } finally {
             setIsProcessingPayment(false);
             paymentInFlightRef.current = false;
@@ -241,11 +243,11 @@ function DashboardContent() {
               setToast({ message: "Weekly Pass activated! Enjoy 7 days of Pro access.", type: "success" });
               setTimeout(() => window.location.reload(), 1500);
             } else {
-              setToast({ message: "Payment captured. Syncing your Weekly Pass shortly.", type: "success" });
+              setToast({ message: "Weekly Pass pending confirmation. Check your plan before paying again.", type: "error" });
               setTimeout(() => window.location.reload(), 2000);
             }
           } catch {
-            setToast({ message: "Weekly Pass activated! Enjoy 7 days of Pro access.", type: "success" });
+            setToast({ message: "Could not confirm activation. Check your plan before paying again.", type: "error" });
             setTimeout(() => window.location.reload(), 1500);
           } finally {
             setIsProcessingPayment(false);

@@ -140,11 +140,45 @@ export function inferPlanFromRazorpayData(opts: {
   };
 }
 
+// Only call with an entity fetched from Razorpay or from a verified subscription webhook.
+// The upfront add-on authorizes future billing. It is not the first recurring charge.
+export function subscriptionEntitlement(sub: {
+  id: string;
+  plan_id: string;
+  status: string;
+  start_at?: number | null;
+  paid_count?: number;
+  notes?: Record<string, any> | null;
+}, userId: string, now = Date.now()) {
+  if (!userId || !sub?.id || !sub.plan_id || sub.notes?.user_id !== userId) return null;
+  const renewal = inferPlanFromRazorpayData({ planId: sub.plan_id, notes: sub.notes });
+  if (renewal.plan === "Weekly Pass") return null;
+
+  if (sub.status === "authenticated") {
+    const end = Number(sub.start_at ?? sub.notes?.trial_end) * 1000;
+    if (!Number.isSafeInteger(end) || end <= now || end > 8.64e15) return null;
+    return {
+      plan: "Pro Trial" as const,
+      amountPaid: PRICING.TRIAL_UPFRONT,
+      trialExpiry: new Date(end).toISOString(),
+      renewalPlan: renewal.plan,
+      renewalAmount: renewal.amountPaid,
+      isReferralPrice: renewal.isReferralPrice,
+    };
+  }
+  if (sub.status !== "active" || (sub.notes?.trial_end && !(Number(sub.paid_count) > 0))) return null;
+  return renewal;
+}
+
 export async function activateSubscriptionAndCountReferral(
   db: Firestore,
   params: {
     userId: string;
-    plan: "Pro Monthly" | "Pro Yearly" | "Weekly Pass";
+    plan: "Pro Monthly" | "Pro Yearly" | "Weekly Pass" | "Pro Trial";
+    trialExpiry?: string;
+    renewalPlan?: string;
+    renewalAmount?: number;
+    orderId?: string;
     amountPaid: number;
     planId?: string | null;
     isReferralPrice?: boolean;
@@ -152,7 +186,7 @@ export async function activateSubscriptionAndCountReferral(
     paymentId?: string | null;
     preserveActivatedAt?: boolean;
   }
-): Promise<{ alreadyActive: boolean }> {
+): Promise<{ alreadyActive: boolean; ignored?: boolean }> {
   const {
     userId,
     plan,
@@ -169,11 +203,32 @@ export async function activateSubscriptionAndCountReferral(
   return db.runTransaction(async (tx) => {
     const userSnap = await tx.get(userRef);
     if (!userSnap.exists) {
-      return { alreadyActive: false };
+      throw new Error("Payment account not found");
     }
 
     const userData = userSnap.data()!;
     const existingSub = userData.subscription || {};
+
+    const sameSubscription = !!razorpaySubscriptionId &&
+      existingSub.razorpaySubscriptionId === razorpaySubscriptionId;
+    if (plan === "Weekly Pass") {
+      if (paymentId && existingSub.paymentId === paymentId) return { alreadyActive: true };
+      if (!params.orderId || userData.pendingWeeklyOrder?.orderId !== params.orderId || userData.weeklyPassUsed) {
+        throw new Error("Weekly order does not match pending checkout");
+      }
+    } else {
+      if (!razorpaySubscriptionId) throw new Error("Missing subscription reference");
+      if (!sameSubscription && existingSub.razorpaySubscriptionId &&
+          userData.pendingSubscription?.subscriptionId !== razorpaySubscriptionId) {
+        return { alreadyActive: false, ignored: true };
+      }
+      if (sameSubscription && (existingSub.status === "cancelling" ||
+          existingSub.status === "canceled" || existingSub.refundedAt ||
+          (existingSub.status === "none" && existingSub.cancelledAt) ||
+          (plan === "Pro Trial" && existingSub.plan !== "Pro Trial"))) {
+        return { alreadyActive: existingSub.status === "active", ignored: true };
+      }
+    }
 
     // Read promo doc BEFORE any writes if referral has not yet been counted
     let promoRefToIncrement: DocumentReference | null = null;
@@ -204,12 +259,17 @@ export async function activateSubscriptionAndCountReferral(
       "subscription.amountPaid": amountPaid,
       "subscription.isReferralPrice": isReferralPrice,
       "subscription.activatedAt":
-        preserveActivatedAt && existingSub.activatedAt ? existingSub.activatedAt : nowIso,
+        sameSubscription && preserveActivatedAt && existingSub.activatedAt ? existingSub.activatedAt : nowIso,
       updatedAt: nowIso,
       pendingSubscription: FieldValue.delete(),
       pendingWeeklyOrder: FieldValue.delete(),
     };
 
+    if (!sameSubscription) {
+      for (const key of ["cancelledAt", "cancelReason", "refundedAt", "refundId", "expiredAt", "paymentId"]) {
+        updateData[`subscription.${key}`] = FieldValue.delete();
+      }
+    }
     if (planId) {
       updateData["subscription.planId"] = planId;
     }
@@ -225,6 +285,22 @@ export async function activateSubscriptionAndCountReferral(
       expiry.setDate(expiry.getDate() + PRICING.TRIAL_DAYS);
       updateData["subscription.expiryDate"] = expiry.toISOString();
       updateData.weeklyPassUsed = true;
+      updateData["subscription.razorpaySubscriptionId"] = FieldValue.delete();
+      updateData["subscription.planId"] = FieldValue.delete();
+    } else if (plan === "Pro Trial") {
+      if (!params.trialExpiry || !(Date.parse(params.trialExpiry) > Date.now())) {
+        throw new Error("Invalid trial expiry");
+      }
+      updateData["subscription.expiryDate"] = params.trialExpiry;
+      updateData["subscription.renewalPlan"] = params.renewalPlan;
+      updateData["subscription.renewalAmount"] = params.renewalAmount;
+    } else {
+      updateData["subscription.expiryDate"] = FieldValue.delete();
+      if (existingSub.plan === "Pro Trial") updateData["subscription.activatedAt"] = nowIso;
+    }
+    if (plan !== "Pro Trial") {
+      updateData["subscription.renewalPlan"] = FieldValue.delete();
+      updateData["subscription.renewalAmount"] = FieldValue.delete();
     }
 
     if (promoRefToIncrement) {

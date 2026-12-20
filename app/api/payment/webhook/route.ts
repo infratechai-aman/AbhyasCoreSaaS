@@ -1,9 +1,10 @@
 import { NextResponse } from 'next/server';
 import crypto from 'crypto';
+import { PRICING } from '@/lib/pricing';
 import { adminDb } from '@/lib/firebase-admin';
 import {
   activateSubscriptionAndCountReferral,
-  inferPlanFromRazorpayData,
+  subscriptionEntitlement,
 } from '@/lib/payment-server';
 
 /**
@@ -15,7 +16,7 @@ import {
  * Setup: Go to Razorpay Dashboard → Webhooks → Add New Webhook
  * URL: https://abhyascore.com/api/payment/webhook
  * Events: payment.captured, subscription.authenticated, subscription.activated,
- *         subscription.charged, subscription.cancelled, subscription.halted,
+ *         subscription.charged, subscription.cancelled, subscription.pending, subscription.halted,
  *         subscription.completed, payment.failed, refund.created, refund.processed
  * Secret: Set RAZORPAY_WEBHOOK_SECRET in your .env.local and Vercel
  */
@@ -87,22 +88,16 @@ export async function POST(req: Request) {
         const userId = payment.notes?.user_id;
         const planType = payment.notes?.plan_type;
 
-        if (userId && planType) {
-          const inferred = inferPlanFromRazorpayData({
-            planId: payment.notes?.plan_id || null,
-            notes: payment.notes,
-            fallbackPlanType: planType,
-          });
-
+        // A capture alone cannot distinguish a trial add-on from a renewal.
+        // Recurring access comes from the subscription events or checkout verification.
+        if (userId && planType === 'weekly_pass' && payment.order_id &&
+            payment.currency === 'INR' && Number(payment.amount) === PRICING.WEEKLY * 100) {
           await activateSubscriptionAndCountReferral(adminDb, {
             userId,
-            plan: inferred.plan,
-            amountPaid: inferred.amountPaid,
-            planId: payment.notes?.plan_id || null,
-            isReferralPrice: inferred.isReferralPrice,
-            razorpaySubscriptionId: payment.subscription_id || null,
+            plan: 'Weekly Pass',
+            amountPaid: PRICING.WEEKLY,
+            orderId: payment.order_id,
             paymentId: payment.id,
-            preserveActivatedAt: true,
           });
         }
         break;
@@ -116,20 +111,15 @@ export async function POST(req: Request) {
 
         const userId = subscription.notes?.user_id;
         if (userId) {
-          const inferred = inferPlanFromRazorpayData({
-            planId: subscription.plan_id || null,
-            notes: subscription.notes,
-          });
-
+          const entitlement = subscriptionEntitlement(subscription, userId);
+          if (!entitlement) break;
           await activateSubscriptionAndCountReferral(adminDb, {
             userId,
-            plan: inferred.plan,
-            amountPaid: inferred.amountPaid,
-            planId: subscription.plan_id || null,
-            isReferralPrice: inferred.isReferralPrice,
+            ...entitlement,
+            planId: subscription.plan_id,
             razorpaySubscriptionId: subscription.id,
             paymentId: payload.payment?.entity?.id || null,
-            preserveActivatedAt: eventType === 'subscription.charged',
+            preserveActivatedAt: true,
           });
         }
         break;
@@ -146,8 +136,11 @@ export async function POST(req: Request) {
           const userRef = adminDb.collection('users').doc(userId);
           const userSnap = await userRef.get();
 
-          if (userSnap.exists) {
-            const endTimestamp = subscription.ended_at || subscription.end_at || subscription.current_end;
+          if (userSnap.exists && subscription.id && userSnap.data()?.subscription?.razorpaySubscriptionId === subscription.id) {
+            const current = userSnap.data()?.subscription;
+            const endTimestamp = current.plan === 'Pro Trial'
+              ? Date.parse(current.expiryDate) / 1000
+              : subscription.ended_at || subscription.current_end;
             const nowSec = Math.floor(Date.now() / 1000);
 
             if (endTimestamp && endTimestamp > nowSec) {
@@ -157,7 +150,7 @@ export async function POST(req: Request) {
                 'subscription.expiryDate': expiryDate,
                 'subscription.cancelledAt': new Date().toISOString(),
                 updatedAt: new Date().toISOString(),
-              });
+              }, { lastUpdateTime: userSnap.updateTime! });
               console.info(`[webhook] User ${userId} cancel-at-cycle-end. Access until ${expiryDate}`);
             } else {
               await userRef.update({
@@ -165,7 +158,7 @@ export async function POST(req: Request) {
                 'subscription.status': 'none',
                 'subscription.cancelledAt': new Date().toISOString(),
                 updatedAt: new Date().toISOString(),
-              });
+              }, { lastUpdateTime: userSnap.updateTime! });
               console.info(`[webhook] User ${userId} fully downgraded to Free.`);
             }
           }
@@ -173,6 +166,7 @@ export async function POST(req: Request) {
         break;
       }
 
+      case 'subscription.pending':
       case 'subscription.halted': {
         const subscription = payload.subscription?.entity;
         if (!subscription) break;
@@ -182,11 +176,11 @@ export async function POST(req: Request) {
           const userRef = adminDb.collection('users').doc(userId);
           const userSnap = await userRef.get();
 
-          if (userSnap.exists) {
+          if (userSnap.exists && subscription.id && userSnap.data()?.subscription?.razorpaySubscriptionId === subscription.id) {
             await userRef.update({
               'subscription.status': 'past_due',
               updatedAt: new Date().toISOString(),
-            });
+            }, { lastUpdateTime: userSnap.updateTime! });
           }
         }
         break;

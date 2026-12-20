@@ -51,18 +51,16 @@ export async function POST(req: Request) {
       const keyId = process.env.RAZORPAY_KEY_ID;
       const keySecret = process.env.RAZORPAY_KEY_SECRET;
 
-      if (keyId && keySecret) {
-        try {
-          const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
-          // cancel_at_cycle_end = true: user keeps access until billing cycle ends
-          await razorpay.subscriptions.cancel(razorpaySubId, true);
-        } catch (rpErr: any) {
-          // If subscription is already cancelled or not found, proceed with Firestore update
-          if (rpErr.statusCode !== 400 && rpErr.statusCode !== 404) {
-            console.error("[cancel-subscription] Razorpay error:", rpErr);
-            return NextResponse.json({ error: "Failed to cancel subscription with payment provider." }, { status: 500 });
-          }
-        }
+      if (!keyId || !keySecret) {
+        return NextResponse.json({ error: "Payment provider unavailable." }, { status: 503 });
+      }
+      try {
+        const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
+        // Trials have no paid recurring cycle yet. Stop the mandate now and
+        // keep the prepaid trial access until its original expiry.
+        await razorpay.subscriptions.cancel(razorpaySubId, sub.plan !== "Pro Trial");
+      } catch {
+        return NextResponse.json({ error: "Could not confirm cancellation with Razorpay. Please retry or contact support." }, { status: 502 });
       }
     }
 

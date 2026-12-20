@@ -8,6 +8,7 @@ import {
   Crown, Calendar, CreditCard, Clock, AlertTriangle,
   Sparkles, ArrowUpRight, X, Trash2
 } from "lucide-react";
+import { effectivePlan } from "@/lib/free-access";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
 import { PRICING, getYearlyPrice, getYearlySavingsPercent, resolveUserRevenue } from "@/lib/pricing";
@@ -51,15 +52,17 @@ export default function SettingsPage() {
 
   // Derive subscription info
   const sub = userData?.subscription;
-  const isPro = sub?.status === "active" && sub?.plan && sub.plan !== "Free";
+  const isPro = effectivePlan(sub) !== "Free";
+  const isTrial = sub?.plan === "Pro Trial";
+  const endsWithoutRenewal = sub?.status === "cancelling" || sub?.plan === "Weekly Pass";
   const planName = isPro ? sub.plan : "Free Tier";
-  const isMonthly = sub?.plan?.includes("Monthly");
   const isYearly = sub?.plan?.includes("Yearly");
   const isWeekly = sub?.plan?.includes("Weekly");
 
   // Calculate next billing date
   const nextBillingDate = useMemo(() => {
     if (!isPro) return null;
+    if (sub?.expiryDate && (isTrial || endsWithoutRenewal)) return new Date(sub.expiryDate);
     const activatedStr = sub?.activatedAt || userData?.createdAt;
     const activated = activatedStr ? new Date(activatedStr) : new Date();
     const now = new Date();
@@ -85,7 +88,7 @@ export default function SettingsPage() {
       }
       return next;
     }
-  }, [isPro, sub?.activatedAt, userData?.createdAt, isYearly, isWeekly]);
+  }, [isPro, isTrial, endsWithoutRenewal, sub?.expiryDate, sub?.activatedAt, userData?.createdAt, isYearly, isWeekly]);
 
   const daysUntilBilling = useMemo(() => {
     if (!nextBillingDate) return null;
@@ -100,7 +103,7 @@ export default function SettingsPage() {
   const isReferredUser = !!userData?.referredBy;
   const effectiveYearlyPrice = getYearlyPrice(isReferredUser);
   const yearlySavingsPercent = getYearlySavingsPercent(isReferredUser);
-  const resolvedAmount = resolveUserRevenue(userData);
+  const resolvedAmount = isTrial ? sub.renewalAmount ?? PRICING.MONTHLY : resolveUserRevenue(userData);
   const planPrice = resolvedAmount > 0
     ? `₹${resolvedAmount}`
     : isYearly
@@ -108,7 +111,7 @@ export default function SettingsPage() {
       : isWeekly
         ? `₹${PRICING.WEEKLY}`
         : `₹${PRICING.MONTHLY}`;
-  const billingCycle = isYearly ? "year" : isWeekly ? "week" : "month";
+  const billingCycle = isYearly || (isTrial && sub.renewalPlan === "Pro Yearly") ? "year" : isWeekly ? "week" : "month";
 
   const handleCancelSubscription = async () => {
     setCancelling(true);
@@ -205,7 +208,9 @@ export default function SettingsPage() {
                     </div>
                     <p className="text-[12px] text-slate-500 leading-relaxed">
                       {isPro 
-                        ? `Unlimited mocks, AI tutor, PYQ archive, and full analytics — ${planPrice}/${billingCycle}.`
+                        ? endsWithoutRenewal ? "Access continues until the end of your current period."
+                          : isTrial ? `₹${PRICING.TRIAL_UPFRONT} trial, then ${planPrice}/${billingCycle} with AutoPay.`
+                          : `Unlimited mocks, AI tutor, PYQ archive, and full analytics — ${planPrice}/${billingCycle}.`
                         : "Limited access. Upgrade to Pro for unlimited mocks, AI tutor, and more."
                       }
                     </p>
@@ -257,11 +262,11 @@ export default function SettingsPage() {
                           <Calendar className="w-5 h-5" />
                         </div>
                         <div className="flex-1">
-                          <div className="text-[14px] font-bold text-slate-900 mb-0.5">Next payment</div>
+                          <div className="text-[14px] font-bold text-slate-900 mb-0.5">{endsWithoutRenewal ? "Access until" : "Next payment"}</div>
                           <div className="text-[13px] text-slate-700 font-medium">{formatDate(nextBillingDate)}</div>
                           <div className="text-[11px] text-slate-500 mt-1 flex items-center gap-1.5">
                             <Clock className="w-3 h-3" />
-                            {daysUntilBilling === 0 
+                            {endsWithoutRenewal ? "No further payment" : daysUntilBilling === 0
                               ? "Due today"
                               : daysUntilBilling === 1 
                                 ? "Due tomorrow"
@@ -269,10 +274,10 @@ export default function SettingsPage() {
                             }
                           </div>
                         </div>
-                        <div className="text-right">
+                        {!endsWithoutRenewal && <div className="text-right">
                           <span className="text-[18px] font-display font-black text-slate-900">{planPrice}</span>
                           <div className="text-[11px] text-slate-400 font-medium">/{billingCycle}</div>
-                        </div>
+                        </div>}
                       </div>
                     )}
 
@@ -291,7 +296,7 @@ export default function SettingsPage() {
                       <span className="text-[11px] text-slate-500 font-medium">Auto-renewal</span>
                       <span className="inline-flex items-center gap-1.5 text-[11px] text-emerald-700 font-bold">
                         <div className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                        Enabled
+                        {endsWithoutRenewal ? "Off" : "Enabled"}
                       </span>
                     </div>
                   </div>
@@ -307,7 +312,7 @@ export default function SettingsPage() {
               </div>
 
               {/* Cancel Membership */}
-              {isPro && (
+              {isPro && !endsWithoutRenewal && (
                 <>
                   <div className="border-t border-slate-100" />
                   <div className="p-6 pt-4 pb-5">
