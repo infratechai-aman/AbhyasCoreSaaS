@@ -4,6 +4,7 @@
 
 /* Stay inside mobile browser chrome as the address bar expands or collapses. */
 dialog.pyq-universe {
+  inset: var(--safe-top) env(safe-area-inset-right, 0px) var(--safe-bottom) env(safe-area-inset-left, 0px);
   width: calc(100% - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
   max-height: calc(100vh - 24px);
   max-height: calc(100dvh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
@@ -216,6 +217,13 @@ button, a, [role="button"] { touch-action: manipulation; }
 .pt-safe { padding-top: var(--safe-top); }
 .pb-safe { padding-bottom: var(--safe-bottom); }
 .pb-tabbar { padding-bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 24px); }
+
+/* WebKit may keep the last page scroll when returning from the home screen. */
+@media (display-mode: standalone) and (max-width: 767px) {
+  html { scroll-padding: calc(var(--safe-top) + 60px) 0 calc(var(--safe-bottom) + var(--tabbar-h) + 24px); }
+  body { min-height: 100dvh; }
+  .app-bar, .tab-bar { backdrop-filter: none; -webkit-backdrop-filter: none; background: #fafafc; }
+}
 
 /* Horizontal swipe rows (cards you flick sideways on a phone) */
 .snap-row {

@@ -54,10 +54,11 @@ const useRazorpayScript = () => {
       return;
     }
     let mounted = true;
-    loadRazorpayScript().then((ok) => {
+    const timer = window.setTimeout(() => loadRazorpayScript().then((ok) => {
       if (mounted && ok) setIsLoaded(true);
-    });
+    }), 3500);
     return () => {
+      window.clearTimeout(timer);
       mounted = false;
     };
   }, []);

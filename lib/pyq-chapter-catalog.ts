@@ -737,9 +737,9 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Alternating Current",
     "subject": "Physics",
     "cls": "Class12",
-    "total": 179,
+    "total": 180,
     "jee": 137,
-    "neet": 42,
+    "neet": 43,
     "figs": 49
   },
   {
@@ -1237,10 +1237,10 @@ export const PYQ_CHAPTER_CATALOG: PyqChapterMeta[] = [
     "name": "Ecosystem",
     "subject": "Biology",
     "cls": "Class12",
-    "total": 48,
+    "total": 49,
     "jee": 0,
-    "neet": 48,
-    "figs": 3
+    "neet": 49,
+    "figs": 4
   },
   {
     "fileId": "biodiversity_and_conservation",

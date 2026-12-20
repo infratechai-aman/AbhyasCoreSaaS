@@ -1,3 +1,4 @@
+import { neetPaperRules, scorePaper } from "@/lib/neet-paper";
 import { effectivePlan, freeTestAvailable } from "@/lib/free-access";
 import { freeTestLimit } from "@/lib/subscription-middleware";
 import { NextResponse } from "next/server";
@@ -85,11 +86,13 @@ export async function POST(request: Request) {
 
     // 4. Grade the exam server-side
     const answerKey: Record<string, { answer: string; explanation: string; explanationImage?: string }> = session.answerKey;
-    const totalQuestions = session.questionCount || Object.keys(answerKey).length;
+    const count = Object.keys(answerKey).length;
+    const rules = session.isPyq ? neetPaperRules(session.chapterId, count) : undefined;
+    const totalQuestions = rules?.attemptLimit ?? count;
 
     let correctCount = 0;
     let wrongCount = 0;
-    let skippedCount = 0;
+
 
     // Build graded results with answers + explanations (now safe to send)
     const gradedQuestions: Array<{
@@ -106,13 +109,8 @@ export async function POST(request: Request) {
       const correct = answerKey[qId].answer;
       const isCorrect = userAnswer === correct;
 
-      if (!userAnswer) {
-        skippedCount++;
-      } else if (isCorrect) {
-        correctCount++;
-      } else {
-        wrongCount++;
-      }
+      if (isCorrect) correctCount++;
+      else if (userAnswer) wrongCount++;
 
       gradedQuestions.push({
         id: qId,
@@ -124,10 +122,10 @@ export async function POST(request: Request) {
       });
     }
 
-    // JEE/NEET marking scheme: +4 correct, -1 wrong
-    const score = correctCount * 4 - wrongCount * 1;
-    const maxScore = totalQuestions * 4;
-    const percentage = Math.round((correctCount / totalQuestions) * 100);
+    const grading = scorePaper(count, correctCount, wrongCount, rules);
+    if (!grading) {
+      return NextResponse.json({ error: "Attempt up to 180 questions. Clear an answer before submitting." }, { status: 400 });
+    }
 
     // 5. Atomically: mark session as submitted + increment usage counter + save result
     const today = new Date().toISOString().split("T")[0];
@@ -142,11 +140,8 @@ export async function POST(request: Request) {
       subject: session.subject,
       correctCount,
       wrongCount,
-      skippedCount,
       totalQuestions,
-      score,
-      maxScore,
-      percentage,
+      ...grading,
       timeTaken,
       ...(Object.keys(sanitizedQuestionTimes).length > 0 && { questionTimes: sanitizedQuestionTimes }),
       timestamp: FieldValue.serverTimestamp(),
@@ -198,10 +193,7 @@ export async function POST(request: Request) {
       totalQuestions,
       correctCount,
       wrongCount,
-      skippedCount,
-      score,
-      maxScore,
-      percentage,
+      ...grading,
       timeTaken,
       ...(Object.keys(sanitizedQuestionTimes).length > 0 && { questionTimes: sanitizedQuestionTimes }),
       gradedQuestions,

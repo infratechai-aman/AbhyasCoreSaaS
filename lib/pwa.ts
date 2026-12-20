@@ -108,17 +108,33 @@ export function usePwaInstall() {
 
   useEffect(() => {
     setPlatform(detectPlatform(navigator.userAgent, navigator.maxTouchPoints, navigator.platform));
-    setStandalone(isStandalone());
+    const updateDisplay = () => setStandalone(isStandalone());
+    const standaloneQuery = window.matchMedia("(display-mode: standalone)");
+    updateDisplay();
+    standaloneQuery.addEventListener?.("change", updateDisplay);
+    window.addEventListener("pageshow", updateDisplay);
+    return () => {
+      standaloneQuery.removeEventListener?.("change", updateDisplay);
+      window.removeEventListener("pageshow", updateDisplay);
+    };
   }, []);
 
   const promptInstall = async (): Promise<"accepted" | "dismissed" | "unavailable"> => {
-    if (!deferredPrompt) return "unavailable";
+    if (isStandalone() || installedNow || !deferredPrompt) return "unavailable";
     const ev = deferredPrompt;
     deferredPrompt = null; // an event can only be prompted once
     emit();
-    await ev.prompt();
-    const { outcome } = await ev.userChoice;
-    return outcome;
+    try {
+      await ev.prompt();
+      const { outcome } = await ev.userChoice;
+      if (outcome === "accepted") {
+        installedNow = true;
+        emit();
+      }
+      return outcome;
+    } catch {
+      return "unavailable";
+    }
   };
 
   return {

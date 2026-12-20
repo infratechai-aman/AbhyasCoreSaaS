@@ -86,8 +86,8 @@ export default function RepositoryPage() {
                 const attempted = correct + wrong;
                 const totalQs = exam.questionCount || exam.totalQuestions || attempted || 30;
                 
-                const score = (correct * 4) - (wrong * 1); 
-                const totalScore = totalQs * 4;
+                const score = exam.score ?? (correct * 4 - wrong);
+                const totalScore = exam.maxScore ?? (totalQs * 4);
                 const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
                 
                 return (

@@ -1,5 +1,6 @@
 "use client";
 
+import { neetPaperRules } from "@/lib/neet-paper";
 import { useMemo } from "react";
 import Link from "next/link";
 import { DashboardShell } from "@/components/layout/dashboard-shell";
@@ -95,7 +96,7 @@ export default function MockTestsPage() {
                  latestNeet && {
                    title: latestNeet.title,
                    type: `Official NEET (UG) Paper (${latestNeet.year})`,
-                   time: "3h 20m",
+                   time: `${neetPaperRules(latestNeet.id, latestNeet.count)?.minutes ?? 180} mins`,
                    qps: `${latestNeet.count} Questions`,
                    href: `/test-console/custom?c=${latestNeet.id}&q=${latestNeet.count}`,
                    cta: "Start Paper",
@@ -160,7 +161,7 @@ export default function MockTestsPage() {
                 <div className="divide-y divide-slate-100">
                    {vaultPapers.map((paper) => {
                      const isAttempted = completedIds.has(paper.id);
-                     const durationLabel = paper.exam === "NEET" ? "200 mins" : "180 mins";
+                     const durationLabel = `${neetPaperRules(paper.id, paper.count)?.minutes ?? 180} mins`;
                      return (
                        <Link
                          key={paper.id}

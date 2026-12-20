@@ -43,6 +43,10 @@ interface ResultData {
   answers: Record<string, string>;
   questionTimes?: Record<string, number>;
   timeTaken: number;
+  attemptLimit?: number;
+  totalScore?: number;
+  rawScore?: number;
+  maxScore?: number;
 }
 
 export default function TestResultsPage() {
@@ -76,7 +80,7 @@ export default function TestResultsPage() {
       }
 
       if (user) {
-        const userHist = await getUserTestHistory(user.uid);
+        const userHist = await getUserTestHistory(user.uid, 6);
         if (userHist) {
           let formatted = [...userHist].reverse().map((h: any, i: number) => ({
             name: `Test ${i + 1}`,
@@ -106,18 +110,25 @@ export default function TestResultsPage() {
   }
 
   const { questions, answers, questionTimes, chapterName, subject, timeTaken } = data;
+  // Retain the entire paper for review. Optional blanks have no penalty.
+  const total = data.attemptLimit ?? questions.length;
+  const optionalCount = questions.length - total;
+  const optionalIds = new Set(optionalCount > 0
+    ? questions.filter(q => !answers[q.id]).slice(-optionalCount).map(q => q.id)
+    : []);
+  const scoredQuestions = questions.filter(q => !optionalIds.has(q.id));
+  const questionNumbers = new Map(questions.map((q, i) => [q.id, i + 1]));
   const diagnostics = computeExamDiagnostics({
-    questions,
+    questions: scoredQuestions,
     answers,
     questionTimes,
     subjectFallback: subject,
   });
-  const total = questions.length;
   const correct = questions.filter(q => answers[q.id] === q.answer).length;
   const wrong = questions.filter(q => answers[q.id] && answers[q.id] !== q.answer).length;
-  const unattempted = questions.filter(q => !answers[q.id]).length;
-  const score = correct * 4 - wrong * 1;
-  const maxScore = total * 4;
+  const unattempted = total - correct - wrong;
+  const score = data.totalScore ?? (correct * 4 - wrong);
+  const maxScore = data.maxScore ?? (total * 4);
   const percentage = Math.max(0, Math.round((score / maxScore) * 100));
   const accuracy = total - unattempted > 0 ? Math.round((correct / (total - unattempted)) * 100) : 0;
   const attempted = total - unattempted;
@@ -147,7 +158,7 @@ export default function TestResultsPage() {
       Medium: { correct: 0, total: 0 },
       Hard: { correct: 0, total: 0 },
     };
-    questions.forEach(q => {
+    scoredQuestions.forEach(q => {
       const d = (q.difficulty || 'medium').toLowerCase();
       const key = d === 'easy' ? 'Easy' : d === 'hard' ? 'Hard' : 'Medium';
       groups[key].total++;
@@ -181,7 +192,7 @@ export default function TestResultsPage() {
   const filteredQs = questions.filter(q => {
     if (filterMode === "correct") return answers[q.id] === q.answer;
     if (filterMode === "wrong") return answers[q.id] && answers[q.id] !== q.answer;
-    if (filterMode === "unattempted") return !answers[q.id];
+    if (filterMode === "unattempted") return !answers[q.id] && !optionalIds.has(q.id);
     return true;
   });
 
@@ -291,6 +302,9 @@ export default function TestResultsPage() {
                   </h2>
                   <p className="text-slate-500 text-[13px] font-medium">
                     {subline}
+                    {optionalCount > 0 && ` ${optionalCount} optional blanks excluded. All ${questions.length} questions are available for review.`}
+                    {data.rawScore != null && total * 4 !== maxScore &&
+                      ` Original score: ${data.rawScore}/${total * 4}. Final score: ${score}/${maxScore} (×1.5).`}
                   </p>
                 </div>
 
@@ -420,7 +434,7 @@ export default function TestResultsPage() {
                 <TrendingUp className="w-5 h-5 text-emerald-500" />
               </div>
               <div>
-                <div className="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-0.5">Expected Score</div>
+                <div className="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-0.5">Final Score</div>
                 <div className="font-display text-[20px] font-bold text-slate-800 leading-none mb-1">{score} / {maxScore}</div>
                 <div className="text-[11px] text-slate-400 font-medium">Based on marking scheme</div>
               </div>
@@ -626,7 +640,7 @@ export default function TestResultsPage() {
             <h3 className="text-[18px] font-display font-bold text-slate-900">Review Mistakes</h3>
             <div className="flex flex-wrap gap-2 bg-white border border-slate-200 rounded-xl p-1 shadow-sm">
               {([
-                { key: "all", label: `All (${total})` },
+                { key: "all", label: `All (${questions.length})` },
                 { key: "correct", label: `✓ Correct (${correct})` },
                 { key: "wrong", label: `✗ Wrong (${wrong})` },
                 { key: "unattempted", label: `− Skipped (${unattempted})` },
@@ -648,12 +662,12 @@ export default function TestResultsPage() {
               const userAnswer = answers[q.id];
               const isCorrect = userAnswer === q.answer;
               const isWrong = userAnswer && !isCorrect;
-              const isSkipped = !userAnswer;
+              const isSkipped = !userAnswer && !optionalIds.has(q.id);
               const isExpanded = expandedQ === q.id;
               const qDiag = diagnostics.perQuestionTag[q.id];
 
               return (
-                <div key={q.id} className={`bg-white rounded-[20px] border-2 overflow-hidden transition-all shadow-sm ${isCorrect ? "border-emerald-200" : isWrong ? "border-rose-200" : "border-slate-200"
+                <div key={q.id} style={{ contentVisibility: "auto", containIntrinsicSize: "auto 116px" }} className={`bg-white rounded-[20px] border-2 overflow-hidden transition-all shadow-sm ${isCorrect ? "border-emerald-200" : isWrong ? "border-rose-200" : "border-slate-200"
                   }`}>
                   <div
                     role="button"
@@ -675,7 +689,8 @@ export default function TestResultsPage() {
                     </div>
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-1">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Q{questions.indexOf(q) + 1}</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Q{questionNumbers.get(q.id)}</span>
+                        {optionalIds.has(q.id) && <span className="text-xs text-slate-500">Optional</span>}
                         <span className={`text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${q.difficulty === "easy" ? "bg-emerald-50 text-emerald-600"
                           : q.difficulty === "medium" ? "bg-amber-50 text-amber-600" : "bg-rose-50 text-rose-600"
                           }`}>{q.difficulty}</span>
@@ -707,7 +722,7 @@ export default function TestResultsPage() {
                         ) : q.image ? (
                           "Refer to the diagram"
                         ) : (
-                          `Question ${questions.indexOf(q) + 1}`
+                          `Question ${questionNumbers.get(q.id)}`
                         )}
                       </p>
                     </div>
@@ -722,7 +737,7 @@ export default function TestResultsPage() {
                         image={q.image}
                         images={q.images}
                         variant="question"
-                        alt={`Question ${questions.indexOf(q) + 1} diagram`}
+                        alt={`Question ${questionNumbers.get(q.id)} diagram`}
                         className="mb-4 mt-0"
                       />
                       <div className="space-y-2 mb-4">
@@ -764,7 +779,7 @@ export default function TestResultsPage() {
                             <QuestionDiagram
                               image={q.explanationImage}
                               variant="explanation"
-                              alt={`Question ${questions.indexOf(q) + 1} explanation diagram`}
+                              alt={`Question ${questionNumbers.get(q.id)} explanation diagram`}
                             />
                           </div>
                         </div>

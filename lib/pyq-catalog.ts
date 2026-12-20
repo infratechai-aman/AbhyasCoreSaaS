@@ -157,8 +157,8 @@ export const PYQ_CATALOG: PyqPaperMeta[] = [
     "exam": "NEET",
     "year": 2016,
     "title": "NEET 2016 Phase 1",
-    "subtitle": "Official Paper • 179 Real Qs",
-    "count": 179,
+    "subtitle": "Official Paper • 180 Real Qs",
+    "count": 180,
     "diagrams": 7,
     "isPrimary": true
   },
@@ -277,9 +277,9 @@ export const PYQ_CATALOG: PyqPaperMeta[] = [
     "exam": "NEET",
     "year": 2010,
     "title": "AIPMT 2010 Mains",
-    "subtitle": "Official Paper • 119 Real Qs",
-    "count": 119,
-    "diagrams": 15,
+    "subtitle": "Official Paper • 120 Real Qs",
+    "count": 120,
+    "diagrams": 16,
     "isPrimary": false
   },
   {

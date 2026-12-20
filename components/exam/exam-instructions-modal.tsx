@@ -1,5 +1,6 @@
 "use client";
 
+import type { PaperRules } from "@/lib/neet-paper";
 import { usePremium } from "@/lib/hooks/usePremium";
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, FileText, Info, X } from "lucide-react";
@@ -15,6 +16,7 @@ interface ExamInstructionsModalProps {
   onCancel?: () => void;
   examTitle: string;
   examLabel?: string;
+  paperRules?: PaperRules;
   questionCount: number;
   durationMinutes: number;
   sections?: ExamInstructionsSection[];
@@ -34,6 +36,7 @@ export function ExamInstructionsModal({
   onCancel,
   examTitle,
   examLabel = "Computer-Based Test",
+  paperRules,
   questionCount,
   durationMinutes,
   sections = [],
@@ -63,7 +66,16 @@ export function ExamInstructionsModal({
       ? ` (${effectiveSections.map((s) => s.name).join(", ")})`
       : "";
 
-  const maxMarks = questionCount * 4;
+  const maxMarks = paperRules?.maxScore ?? questionCount * 4;
+  const specialFormat = paperRules && questionCount !== 180;
+  const formatNotice = specialFormat && (
+    <div className="mb-4 rounded-xl border border-indigo-200 bg-indigo-50 p-3 text-sm leading-6 text-indigo-950">
+      <strong className="block">{questionCount} questions · Final score out of {maxMarks}</strong>
+      {questionCount > paperRules.attemptLimit
+        ? "Choose any 180 of the 200 questions. The other 20 are optional and won’t count as skipped. To switch questions at the limit, clear a previous answer first."
+        : "This AIPMT Mains paper originally had 120 questions. Attempt all 120. Your raw score (+4 correct, −1 wrong, 0 blank) out of 480 is multiplied by 1.5 for a final score out of 720."}
+    </div>
+  );
 
   return (
     <div
@@ -72,7 +84,7 @@ export function ExamInstructionsModal({
       aria-labelledby="exam-instructions-heading"
       className="fixed inset-0 z-[90] bg-slate-950/65 sm:backdrop-blur-sm flex items-end sm:items-center justify-center sm:p-6 overflow-y-auto"
     >
-      <div className="w-full max-w-4xl bg-white rounded-t-[28px] sm:rounded-2xl shadow-2xl border border-slate-200/80 overflow-hidden flex flex-col max-h-[94dvh] sm:max-h-[92vh] animate-sheet-up sm:animate-rise-in pb-[env(safe-area-inset-bottom,0px)] sm:pb-0">
+      <div className="w-full max-w-4xl bg-white rounded-t-[28px] sm:rounded-2xl shadow-2xl border border-slate-200/80 overflow-hidden flex flex-col max-h-[calc(100dvh-var(--safe-top)-12px)] sm:max-h-[92dvh] animate-sheet-up sm:animate-rise-in pb-[env(safe-area-inset-bottom,0px)] sm:pb-0">
         {/* Top Royal Blue Header */}
         <div className="bg-gradient-to-r from-[#0d245d] via-[#13388f] to-[#1a47b8] px-5 sm:px-7 py-4 sm:py-5 text-white flex items-start justify-between gap-4 shrink-0">
           <div className="flex items-start gap-3.5 min-w-0">
@@ -145,8 +157,9 @@ export function ExamInstructionsModal({
           </nav>
 
           {/* Right Detailed Instructions Area */}
-          <div className="flex-1 p-5 sm:p-7 overflow-y-auto flex flex-col justify-between gap-5">
+          <div key={activeStep} className="flex-1 min-h-0 min-w-0 p-4 sm:p-7 overflow-y-auto overscroll-contain flex flex-col justify-between gap-5">
             <div>
+              {activeStep !== 3 && formatNotice}
               {activeStep === 1 && (
                 <div>
                   <h3 className="text-[17px] font-bold text-slate-900 border-l-4 border-blue-600 pl-3 mb-4">
@@ -183,13 +196,13 @@ export function ExamInstructionsModal({
                   <p className="text-[13px] text-slate-600 mb-4">
                     Structure of <span className="font-semibold text-slate-800">{examTitle}</span>:
                   </p>
-                  <div className="overflow-hidden rounded-xl border border-slate-200">
-                    <table className="w-full text-left text-[13px]">
+                  <div className="overflow-x-auto rounded-xl border border-slate-200">
+                    <table className="w-full text-left text-[13px] [&_td]:px-2 [&_th]:px-2">
                       <thead className="bg-slate-50 border-b border-slate-200 text-slate-600 uppercase text-[11px] tracking-wider">
                         <tr>
                           <th className="px-4 py-3 font-bold">Section / Subject</th>
                           <th className="px-4 py-3 font-bold text-right">Questions</th>
-                          <th className="px-4 py-3 font-bold text-right">Max Marks</th>
+                          <th className="px-4 py-3 font-bold text-right">{specialFormat ? "Scoring" : "Max Marks"}</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-slate-100">
@@ -198,7 +211,7 @@ export function ExamInstructionsModal({
                             <tr key={sec.name} className="bg-white">
                               <td className="px-4 py-3 font-semibold text-slate-800">{sec.name}</td>
                               <td className="px-4 py-3 text-right text-slate-600 font-medium">{sec.count}</td>
-                              <td className="px-4 py-3 text-right text-slate-800 font-bold">{sec.count * 4}</td>
+                              <td className="px-4 py-3 text-right text-slate-800 font-bold">{specialFormat ? "+4 / −1" : sec.count * 4}</td>
                             </tr>
                           ))
                         ) : (
@@ -283,7 +296,7 @@ export function ExamInstructionsModal({
                     </div>
                   </div>
                   <p className="text-[13px] text-slate-600 leading-relaxed">
-                    Every question in this test carries <span className="font-semibold text-slate-800">4 marks</span> (maximum score: <span className="font-semibold text-slate-800">{maxMarks}</span>). Only one option should be marked per question. Leaving a question blank or using Clear avoids the -1 penalty.
+                    Each correct answer earns 4 raw marks. The final score is out of <strong>{maxMarks}</strong>. Only one option should be marked per question. Leaving a question blank or using Clear avoids the -1 penalty.
                   </p>
                 </div>
               )}

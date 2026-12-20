@@ -5,6 +5,7 @@ import { Clock, LayoutTemplate, AlertCircle, ChevronLeft, ChevronRight, Bookmark
 import { SubmitConfirm } from "@/components/exam/submit-confirm";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import type { PaperRules } from "@/lib/neet-paper";
 import { useExamStart } from "@/lib/hooks/useExamStart";
 import { useAuth } from "@/lib/auth-context";
 import { authenticatedFetch } from "@/lib/api";
@@ -49,12 +50,20 @@ function CustomExamConsoleInner() {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [data, setData] = useState<{ chapterName: string; subject: string; isPyq?: boolean; recommendedDurationSeconds?: number; questions: any[]; examSessionId?: string } | null>(null);
+  const [data, setData] = useState<{ chapterName: string; subject: string; paperRules?: PaperRules; isPyq?: boolean; recommendedDurationSeconds?: number; questions: any[]; examSessionId?: string } | null>(null);
   const [dataFetched, setDataFetched] = useState(false);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const [desktopPalette, setDesktopPalette] = useState(false);
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 1024px)");
+    const sync = () => setDesktopPalette(media.matches);
+    sync();
+    media.addEventListener?.("change", sync);
+    return () => media.removeEventListener?.("change", sync);
+  }, []);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const access = useExamStart();
   const [hasStarted, setHasStarted] = useState(false);
@@ -110,9 +119,8 @@ function CustomExamConsoleInner() {
       return;
     }
 
-    const isNeetPyq = Boolean(c?.startsWith("neet_"));
-    const isJeePyq = Boolean(c?.startsWith("jee_"));
-    setTimeLeft(isNeetPyq ? 200 * 60 : isJeePyq ? 180 * 60 : parseInt(q) * 120);
+    const isPaper = c?.startsWith("neet_") || c?.startsWith("jee_");
+    setTimeLeft(isPaper ? 180 * 60 : parseInt(q) * 120);
 
     const apiUrl = pyqUniverse
       ? `/api/exam/custom?pyqUniverse=${encodeURIComponent(pyqUniverse)}&exam=${encodeURIComponent(examFilter)}&q=${encodeURIComponent(q)}`
@@ -204,7 +212,11 @@ function CustomExamConsoleInner() {
     timeLeft,
   });
 
+  const attemptLimit = data?.paperRules?.attemptLimit;
+  const answered = useMemo(() => Object.keys(answers).length, [answers]);
+  const limitReached = !!attemptLimit && answered >= attemptLimit && (data?.questions.length ?? 0) > attemptLimit;
   const handleOptionSelect = (optionId: string) => {
+    if (limitReached && !answers[currentSafeId]) return;
     setAnswers({ ...answers, [currentSafeId]: optionId });
   };
 
@@ -272,7 +284,7 @@ function CustomExamConsoleInner() {
 
     try {
       const cParam = searchParams.get("c") || "";
-      const totalAllocatedTime = data?.recommendedDurationSeconds || (cParam.startsWith("neet_") ? 200 * 60 : cParam.startsWith("jee_") ? 180 * 60 : data.questions.length * 120);
+      const totalAllocatedTime = data.recommendedDurationSeconds || (/^(neet|jee)_/.test(cParam) ? 180 * 60 : data.questions.length * 120);
       const timeUsed = Math.max(0, totalAllocatedTime - timeLeft);
       const safeTimes = getQuestionTimes();
 
@@ -309,12 +321,13 @@ function CustomExamConsoleInner() {
 
       clearDraft();
 
+      const gradedById = new Map<string, any>(result.gradedQuestions.map((item: any) => [item.id, item]));
       localStorage.setItem(`test_results_${customTestId}`, JSON.stringify({
         chapterId: customTestId,
         chapterName: result.chapterName || data?.chapterName || "Custom Generation Drill",
         subject: result.subject || data?.subject || "Mixed Syllabus",
         questions: data.questions.map((q: any) => {
-          const graded = result.gradedQuestions?.find((g: any) => g.id === q.id);
+          const graded = gradedById.get(q.id);
           return {
             ...q,
             id: q._safeId,
@@ -329,6 +342,8 @@ function CustomExamConsoleInner() {
         wrongCount: result.wrongCount,
         skippedCount: result.skippedCount,
         totalScore: result.score,
+        rawScore: result.rawScore,
+        attemptLimit: result.attemptLimit,
         maxScore: result.maxScore,
         timeTaken: timeUsed,
         accuracy: (result.correctCount + result.wrongCount) > 0
@@ -414,13 +429,10 @@ function CustomExamConsoleInner() {
         }
         examLabel={data.subject || "Official CBT Simulation"}
         questionCount={data.questions.length}
+        paperRules={data.paperRules}
         durationMinutes={Math.round(
           (data.recommendedDurationSeconds ||
-            (searchParams.get("c")?.startsWith("neet_")
-              ? 200 * 60
-              : searchParams.get("c")?.startsWith("jee_")
-                ? 180 * 60
-                : data.questions.length * 120)) / 60
+            (/^(neet|jee)_/.test(cParamKey) ? 180 * 60 : data.questions.length * 120)) / 60
         )}
         sections={sections.map((s) => ({ name: s.name, count: s.items.length }))}
       />
@@ -490,23 +502,29 @@ function CustomExamConsoleInner() {
         </div>
       )}
 
+      {attemptLimit && data.questions.length > attemptLimit && (
+        <div role="status" className="shrink-0 border-b border-indigo-100 bg-indigo-50 px-3 py-2 text-xs text-indigo-950">
+          <strong>{answered}/{attemptLimit} answered</strong>
+          {limitReached ? " · Limit reached. Clear an answer to switch questions." : " · Choose any 180 of 200"}
+        </div>
+      )}
       {/* ─── Main Content ─── */}
       <div className="flex flex-1 overflow-hidden relative">
 
         {/* Left Side: Question Panel */}
-        <div className="flex-1 flex flex-col relative bg-white border-r border-slate-200 shadow-[20px_0_40px_rgba(0,0,0,0.02)] z-10">
+        <div className="min-w-0 flex-1 flex flex-col relative bg-white border-r border-slate-200 shadow-[20px_0_40px_rgba(0,0,0,0.02)] z-10">
 
           <div className="px-4 md:px-8 py-3 border-b border-slate-100 flex items-center justify-between bg-slate-50/50 shrink-0">
             <div className="flex items-center gap-2">
               <span className="text-[14px] md:text-[15px] font-display font-bold text-slate-900">Question {currentIndex + 1}</span>
               <span className="text-[12px] md:text-[13px] font-medium text-slate-400">of {data.questions.length}</span>
             </div>
-            <div className="flex items-center gap-2 px-2.5 py-1 rounded bg-slate-200 text-slate-600 text-[11px] md:text-[11px] font-bold uppercase tracking-wider max-w-[260px] truncate">
+            <div className="flex items-center gap-2 px-2.5 py-1 rounded bg-slate-200 text-slate-600 text-[11px] md:text-[11px] font-bold uppercase tracking-wider max-w-[40%] truncate md:max-w-[260px]">
               {currentQ?.paperTitle || currentQ?.inferredSubject || (currentQ?.chapterSource ? `Source: ${currentQ.chapterSource.replace(/_/g, ' ')}` : 'Mixed')}
             </div>
           </div>
 
-          <div className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar relative z-0">
+          <div key={currentSafeId} className="flex-1 min-h-0 overflow-y-auto overscroll-contain p-4 md:p-8 custom-scrollbar relative z-0">
             <div className="max-w-3xl pb-6">
               <TestQuestionView
                 question={currentQ}
@@ -517,7 +535,7 @@ function CustomExamConsoleInner() {
             </div>
           </div>
 
-          <div className="min-h-[64px] md:h-[70px] pb-[env(safe-area-inset-bottom,0px)] md:pb-0 bg-white border-t border-slate-200 px-3 md:px-8 flex items-center justify-between gap-2 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] shrink-0 z-10 w-full">
+          <div className="min-h-[calc(64px+var(--safe-bottom))] pb-safe bg-white border-t border-slate-200 px-2 md:px-8 flex items-center justify-between gap-1 max-[374px]:[&_button]:px-2 max-[374px]:[&>div]:gap-1 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] shrink-0 z-10 w-full">
             <div className="flex gap-2">
               <button onClick={handleClearResponse} className="h-11 md:h-auto px-3.5 md:px-5 md:py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1.5 md:gap-2">
                 <X className="w-4 h-4 hidden sm:block" /> Clear
@@ -532,7 +550,7 @@ function CustomExamConsoleInner() {
                 <LayoutTemplate className="w-4 h-4 md:w-5 md:h-5" />
               </button>
               {currentIndex > 0 && (
-                <button onClick={handlePrevious} className="px-3 md:px-5 py-2 md:py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg md:rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1 whitespace-nowrap">
+                <button onClick={handlePrevious} aria-label="Previous question" className="h-11 min-w-[44px] justify-center px-3 md:px-5 py-2 md:py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg md:rounded-xl text-[12px] md:text-[13px] font-bold transition-colors flex items-center gap-1 whitespace-nowrap">
                   <ChevronLeft className="w-4 h-4" />
                   <span className="hidden sm:inline">Prev</span>
                 </button>
@@ -554,8 +572,8 @@ function CustomExamConsoleInner() {
           />
         )}
 
-        <div className={`
-          fixed inset-x-0 bottom-0 max-h-[80dvh] rounded-t-[28px] overflow-hidden lg:overflow-visible lg:rounded-none lg:max-h-none z-[70] w-full lg:w-[320px] bg-slate-50 flex flex-col shrink-0 shadow-2xl lg:shadow-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]
+        {(desktopPalette || isPaletteOpen) && <div className={`
+          fixed inset-x-0 bottom-0 pb-safe max-h-[80dvh] rounded-t-[28px] overflow-hidden lg:overflow-visible lg:rounded-none lg:max-h-none z-[70] w-full lg:w-[320px] bg-slate-50 flex flex-col shrink-0 shadow-2xl lg:shadow-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]
           lg:translate-y-0 lg:static
           ${isPaletteOpen ? 'translate-y-0' : 'translate-y-full'}
         `}>
@@ -627,7 +645,7 @@ function CustomExamConsoleInner() {
               );
             })}
           </div>
-        </div>
+        </div>}
 
       </div>
 
@@ -637,6 +655,7 @@ function CustomExamConsoleInner() {
         statuses={statuses}
         answers={answers}
         total={data?.questions?.length ?? 0}
+        attemptLimit={attemptLimit}
         timeLeft={timeLeft}
         onCancel={() => setConfirmSubmit(false)}
         onConfirm={async () => {

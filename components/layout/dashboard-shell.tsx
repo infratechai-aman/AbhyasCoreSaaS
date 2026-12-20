@@ -41,6 +41,7 @@ const pageTitles: Record<string, string> = {
   "/dashboard/formula-blitz": "Formula Blitz Arena",
   "/dashboard/flashcard-drive": "Flashcard Formula Drive",
   "/dashboard/tests": "Test Library",
+  "/dashboard/notes": "Chapter Notes",
   "/dashboard/mock-tests": "Mock Tests",
   "/dashboard/custom-test": "Custom Test",
   "/dashboard/daily-target": "Daily Target",
@@ -221,12 +222,12 @@ export function DashboardShell({
   };
 
   return (
-    <div className="min-h-[100dvh] bg-[var(--app-bg)] text-slate-800 font-sans md:flex md:h-screen md:overflow-hidden md:bg-[#fafafc]">
+    <div className="min-h-[100dvh] bg-[var(--app-bg)] text-slate-800 font-sans md:flex md:h-[100dvh] md:overflow-hidden md:bg-[#fafafc]">
       <OnboardingModal />
       <InstallAppBanner />
 
       {/* ───────────── Sidebar · desktop ───────────── */}
-      <aside className="hidden md:flex w-[260px] bg-[#1e1e2f] shrink-0 flex-col h-screen text-slate-300">
+      <aside className="hidden md:flex w-[260px] bg-[#1e1e2f] shrink-0 flex-col h-[100dvh] text-slate-300">
         <div className="px-5 pt-6 pb-4">
           <Link href="/dashboard" className="flex items-center gap-2 rounded-xl">
             <Image src="/logo.png" alt="AbhyasCore" width={112} height={56} className="h-12 w-auto object-contain" />
@@ -248,7 +249,7 @@ export function DashboardShell({
               return (
                 <Link
                   key={item.href}
-                  href={item.href}
+                  href={item.href} prefetch={item.href === "/dashboard/tests" || item.href === "/dashboard" ? null : false}
                   aria-current={active ? "page" : undefined}
                   className={`relative flex items-center gap-3 h-10 px-3 rounded-lg text-[13px] font-medium transition-colors ${
                     active ? "bg-white/[0.07] text-white" : "text-slate-400 hover:text-white hover:bg-white/[0.04]"
@@ -275,7 +276,7 @@ export function DashboardShell({
                 return (
                   <Link
                     key={item.href}
-                    href={item.href}
+                    href={item.href} prefetch={item.href === "/dashboard/tests" || item.href === "/dashboard" ? null : false}
                     aria-current={active ? "page" : undefined}
                     className={`flex items-center gap-3 h-10 px-3 rounded-lg text-[13px] font-medium transition-colors ${
                       active ? "bg-white/[0.07] text-white" : "text-slate-400 hover:text-white hover:bg-white/[0.04]"
@@ -312,7 +313,7 @@ export function DashboardShell({
       </aside>
 
       {/* ───────────── Main column ───────────── */}
-      <div className="flex-1 flex flex-col min-w-0 md:h-screen md:overflow-hidden">
+      <div className="flex-1 flex flex-col min-w-0 md:h-[100dvh] md:overflow-hidden">
         {/* App bar · phone */}
         <header
           className={`md:hidden sticky top-0 z-40 app-bar pt-safe transition-shadow duration-200 ${
@@ -420,7 +421,7 @@ export function DashboardShell({
             return (
               <li key={item.href} className="flex">
                 <Link
-                  href={item.href}
+                  href={item.href} prefetch={item.href === "/dashboard/tests" || item.href === "/dashboard" ? null : false}
                   aria-current={active ? "page" : undefined}
                   className="tap relative flex-1 flex flex-col items-center justify-center gap-1"
                 >
@@ -560,7 +561,7 @@ export function DashboardShell({
                         return (
                           <li key={item.href}>
                             <Link
-                              href={item.href}
+                              href={item.href} prefetch={item.href === "/dashboard/tests" || item.href === "/dashboard" ? null : false}
                               onClick={() => setIsMoreOpen(false)}
                               aria-current={active ? "page" : undefined}
                               className="flex items-center gap-3 px-4 min-h-[60px] active:bg-slate-50 transition-colors"

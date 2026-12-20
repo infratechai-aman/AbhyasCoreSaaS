@@ -20,11 +20,22 @@ export function formatStopwatch(seconds: number): string {
   return `${min}:${sec.toString().padStart(2, "0")}`;
 }
 
+// A paper can contain 200 formatted questions. Persist that static payload
+// once, then checkpoint only the answers, timing and palette on each tap.
+const savedPapers = new Map<string, string>();
+
 export function saveExamDraft(draftKey: string, payload: Omit<ExamDraftPayload, "examKey" | "savedAt">): void {
   if (typeof window === "undefined" || !draftKey) return;
   try {
+    const id = payload.data.examSessionId;
+    const paperKey = `exam_paper_${draftKey}`;
+    if (savedPapers.get(draftKey) !== id || !(paperKey in localStorage)) {
+      localStorage.setItem(paperKey, JSON.stringify(payload.data));
+      savedPapers.set(draftKey, id);
+    }
     const full: ExamDraftPayload = {
       ...payload,
+      data: { examSessionId: id },
       examKey: draftKey,
       savedAt: Date.now(),
     };
@@ -41,8 +52,13 @@ export function loadExamDraft(draftKey: string): ExamDraftPayload | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as ExamDraftPayload;
     if (!parsed || typeof parsed.savedAt !== "number" || Date.now() - parsed.savedAt > DRAFT_TTL_MS) {
-      localStorage.removeItem(`exam_draft_${draftKey}`);
+      clearExamDraft(draftKey);
       return null;
+    }
+    if (!parsed.data?.questions && parsed.data?.examSessionId) {
+      const paper = JSON.parse(localStorage.getItem(`exam_paper_${draftKey}`) || "null");
+      if (paper?.examSessionId !== parsed.data.examSessionId) return null;
+      parsed.data = paper;
     }
     if (!parsed.data?.questions?.length || !parsed.data?.examSessionId) {
       return null;
@@ -56,6 +72,8 @@ export function loadExamDraft(draftKey: string): ExamDraftPayload | null {
 export function clearExamDraft(draftKey: string): void {
   if (typeof window === "undefined" || !draftKey) return;
   try {
+    savedPapers.delete(draftKey);
+    localStorage.removeItem(`exam_paper_${draftKey}`);
     localStorage.removeItem(`exam_draft_${draftKey}`);
   } catch {
     // Ignore

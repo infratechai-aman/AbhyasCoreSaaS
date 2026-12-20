@@ -85,9 +85,14 @@ function ManualSteps({ platform }: { platform: InstallPlatform }) {
 function StepsSheet({ open, platform, onClose }: { open: boolean; platform: InstallPlatform; onClose: () => void }) {
   useEffect(() => {
     if (!open) return;
+    const previousOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      document.documentElement.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", onKey);
+    };
   }, [open, onClose]);
 
   const title =
@@ -107,7 +112,7 @@ function StepsSheet({ open, platform, onClose }: { open: boolean; platform: Inst
             role="dialog"
             aria-modal="true"
             aria-labelledby="install-steps-title"
-            className="relative w-full max-w-md rounded-t-[28px] bg-white px-6 pt-3 shadow-[0_-12px_40px_rgba(15,23,42,0.18)] md:rounded-[28px] md:pt-6"
+            className="relative max-h-[calc(100dvh-var(--safe-top)-12px)] overflow-y-auto overscroll-contain w-full max-w-md rounded-t-[28px] bg-white px-6 pt-3 shadow-[0_-12px_40px_rgba(15,23,42,0.18)] md:rounded-[28px] md:pt-6"
             style={{ paddingBottom: "calc(env(safe-area-inset-bottom, 0px) + 24px)" }}
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
@@ -156,10 +161,8 @@ function useInstallAction() {
   const pwa = usePwaInstall();
   const [stepsOpen, setStepsOpen] = useState(false);
   const install = async () => {
-    if (pwa.canPrompt) {
-      await pwa.promptInstall();
-      return;
-    }
+    if (pwa.installed) return;
+    if (pwa.canPrompt && await pwa.promptInstall() !== "unavailable") return;
     setStepsOpen(true);
   };
   // Something to offer: a one-tap prompt, or manual steps on iOS / in-app browsers / mobile browsers.
@@ -172,15 +175,19 @@ function useInstallAction() {
 export function InstallAppBanner() {
   const a = useInstallAction();
   const [visible, setVisible] = useState(false);
+  const { installed, supported, setStepsOpen } = a;
 
   useEffect(() => {
-    if (a.installed || !a.supported || wasDismissedRecently()) {
+    if (installed) setStepsOpen(false);
+    if (installed || !supported || wasDismissedRecently()) {
       setVisible(false);
       return;
     }
     const t = setTimeout(() => setVisible(true), 2500); // let the dashboard settle first
     return () => clearTimeout(t);
-  }, [a.installed, a.supported]);
+  }, [installed, supported, setStepsOpen]);
+
+  if (installed) return null;
 
   const dismiss = () => {
     rememberDismiss();

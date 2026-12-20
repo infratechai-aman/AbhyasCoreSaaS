@@ -9,6 +9,13 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { PYQ_CATALOG } from "@/lib/pyq-catalog";
 import { PYQ_CHAPTER_CATALOG } from "@/lib/pyq-chapter-catalog";
 
+function paperFormat(paper: typeof PYQ_CATALOG[number]) {
+  if (paper.exam !== "NEET") return paper.subtitle;
+  if (paper.count === 200) return "Choose 180 of 200 · 720 marks";
+  if (paper.count === 120) return "120 questions · Score scaled to 720";
+  return "180 questions · 720 marks";
+}
+
 function PyqArchiveInner() {
   const { userData } = useAuth();
   const router = useRouter();
@@ -530,7 +537,7 @@ function PyqArchiveInner() {
                         <p className="text-[13px] text-slate-500 leading-relaxed mb-4">
                           {yg.papers.length > 1
                             ? `Browse all ${yg.papers.length} official ${selectedExam === "JEE" ? "shifts & sessions" : "papers & phases"} (${yg.totalQ.toLocaleString()} real Qs).`
-                            : `${yg.papers[0].subtitle}${yg.totalDiag > 0 ? ` • ${yg.totalDiag} figs` : ""}`}
+                            : `${paperFormat(yg.papers[0])}${yg.totalDiag > 0 ? ` • ${yg.totalDiag} figs` : ""}`}
                         </p>
                       </div>
 
@@ -611,7 +618,7 @@ function PyqArchiveInner() {
                           {paper.title}
                         </h3>
                         <p className="text-[13px] text-slate-500 line-clamp-2 mb-4">
-                          {paper.subtitle}
+                          {paperFormat(paper)}
                         </p>
                       </div>
 

@@ -1,3 +1,4 @@
+import { neetPaperRules } from "@/lib/neet-paper";
 import { prepareExam } from "@/lib/exam-preview";
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
@@ -286,6 +287,7 @@ async function finalizeCustomExamSession({
   // ── SECURITY: Store answer key server-side, strip from client response ──
   const { adminDb } = await import("@/lib/firebase-admin");
   const examSessionId = crypto.randomUUID();
+  const paperRules = isPyqPaper ? neetPaperRules(resolvedChapterId, finalQuestions.length) : undefined;
   const answerKey = buildAnswerKey(finalQuestions);
   const { questionData, preview } = prepareExam(finalQuestions);
 
@@ -313,7 +315,8 @@ async function finalizeCustomExamSession({
     chapterName: resolvedChapterName,
     subject: resolvedSubject,
     isPyq: isPyqPaper,
-    recommendedDurationSeconds,
+    paperRules,
+    recommendedDurationSeconds: paperRules ? paperRules.minutes * 60 : recommendedDurationSeconds,
     questions: preview,
     totalAvailable,
   });
@@ -504,8 +507,12 @@ export async function GET(request: Request) {
             subjects.forEach(subject => {
                 finalQuestionsArray.push(...questionsBySubject[subject]);
             });
-            // Cap at the requested limit just in case
-            if (finalQuestionsArray.length > limit) {
+            // Old archive links may still carry q=179 or q=119. Never truncate a full NEET paper.
+            const official = PYQ_CATALOG.find(p => p.exam === "NEET" && p.id === chapters[0]);
+            if (official && finalQuestionsArray.length !== official.count) {
+              return NextResponse.json({ error: "Incomplete paper. Try again later." }, { status: 503 });
+            }
+            if (!official && finalQuestionsArray.length > limit) {
                 finalQuestionsArray.length = limit;
             }
         } else {
@@ -545,7 +552,7 @@ export async function GET(request: Request) {
         const resolvedChapterName = pyqMeta ? pyqMeta.title : "Custom Drill";
         const resolvedSubject = pyqMeta ? (pyqMeta.exam === "NEET" ? "NEET (UG) Official Paper" : "JEE Main Official Paper") : "Mixed";
         const isPyqPaper = Boolean(pyqMeta);
-        const recommendedDurationSeconds = pyqMeta ? (pyqMeta.exam === "NEET" ? 200 * 60 : 180 * 60) : finalQuestionsArray.length * 120;
+        const recommendedDurationSeconds = pyqMeta ? 180 * 60 : finalQuestionsArray.length * 120;
 
         return finalizeCustomExamSession({
           userId: authResult.uid,

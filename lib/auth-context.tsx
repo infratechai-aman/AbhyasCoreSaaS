@@ -46,6 +46,8 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     }
   }, []);
 
+  const rolesChecked = React.useRef<{ uid: string; at: number } | null>(null);
+
   // Helper to update userData and persist to sessionStorage
   const updateUserData = (data: any | null) => {
     setUserData(data);
@@ -65,6 +67,10 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
           // MED-03 FIX: Check admin status via server-side endpoint instead of
           // exposing admin email in NEXT_PUBLIC env var. Fire-and-forget.
           const currentUser = auth?.currentUser;
+          // Exam/notes usage snapshots should not re-run both role checks.
+          if (currentUser && rolesChecked.current?.uid === currentUser.uid &&
+              Date.now() - rolesChecked.current.at < 60_000) return;
+          if (currentUser) rolesChecked.current = { uid: currentUser.uid, at: Date.now() };
           if (currentUser) {
             currentUser.getIdToken().then((idToken) => {
               fetch("/api/admin/verify", {
@@ -123,6 +129,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     let unsubscribeSnapshot: (() => void) | null = null;
 
     const unsubscribeAuth = onAuthStateChanged(auth, async (user) => {
+      rolesChecked.current = null;
       setUser(user);
 
       if (unsubscribeSnapshot) {

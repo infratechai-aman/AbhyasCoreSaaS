@@ -9,6 +9,7 @@ type Props = {
   statuses: Record<string, string>;
   answers: Record<string, string>;
   total: number;
+  attemptLimit?: number;
   timeLeft: number;
   onCancel: () => void;
   onConfirm: () => void;
@@ -25,7 +26,7 @@ const fmt = (s: number) => {
  * Confirmation step before an exam is submitted. A single accidental tap on
  * "Submit" used to end the whole attempt; this mirrors the NTA summary screen.
  */
-export function SubmitConfirm({ open, submitting, statuses, answers, total, timeLeft, onCancel, onConfirm }: Props) {
+export function SubmitConfirm({ open, submitting, statuses, answers, total, attemptLimit = total, timeLeft, onCancel, onConfirm }: Props) {
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && !submitting && onCancel();
@@ -38,8 +39,8 @@ export function SubmitConfirm({ open, submitting, statuses, answers, total, time
   const answered = Object.values(answers).filter(Boolean).length;
   const marked = Object.values(statuses).filter((s) => s === "marked").length;
   const visited = Object.values(statuses).filter((s) => s !== "not_visited").length;
-  const notVisited = Math.max(0, total - Math.max(visited, answered));
-  const unanswered = Math.max(0, total - answered);
+  const unanswered = Math.max(0, attemptLimit - answered);
+  const notVisited = Math.min(unanswered, Math.max(0, total - Math.max(visited, answered)));
 
   const rows = [
     { label: "Answered", value: answered, dot: "bg-emerald-500" },
@@ -51,7 +52,7 @@ export function SubmitConfirm({ open, submitting, statuses, answers, total, time
   return (
     <div className="fixed inset-0 z-[100] flex items-end justify-center md:items-center" role="dialog" aria-modal="true" aria-labelledby="submit-confirm-title">
       <div className="absolute inset-0 bg-slate-950/50 animate-fade-in" onClick={() => !submitting && onCancel()} />
-      <div className="relative w-full max-w-md rounded-t-[28px] bg-white p-6 pb-[calc(env(safe-area-inset-bottom,0px)+24px)] shadow-2xl animate-sheet-up md:rounded-[24px] md:pb-6">
+      <div className="relative max-h-[calc(100dvh-var(--safe-top)-12px)] overflow-y-auto overscroll-contain w-full max-w-md rounded-t-[28px] bg-white p-6 pb-[calc(env(safe-area-inset-bottom,0px)+24px)] shadow-2xl md:rounded-[24px] md:pb-6">
         <div className="mx-auto mb-4 h-1.5 w-10 rounded-full bg-slate-200 md:hidden" />
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-50 text-amber-600">
@@ -76,9 +77,12 @@ export function SubmitConfirm({ open, submitting, statuses, answers, total, time
           ))}
         </dl>
 
+        {attemptLimit < total && (
+          <p className="mt-3 text-sm text-indigo-800">{answered} of {attemptLimit} attempted. The {total - attemptLimit} optional questions do not affect your score.</p>
+        )}
         {unanswered > 0 && (
           <p className="mt-4 rounded-xl bg-rose-50 px-3 py-2.5 text-[13px] text-rose-700">
-            {unanswered} of {total} questions are still unanswered.
+            {unanswered} of {attemptLimit} questions are still unanswered.
           </p>
         )}
 
