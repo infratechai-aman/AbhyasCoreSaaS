@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Stay inside mobile browser chrome as the address bar expands or collapses. */
+dialog.pyq-universe {
+  width: calc(100% - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+}
+
 /* ── Design tokens ── */
 :root {
   --bg: #ffffff;
